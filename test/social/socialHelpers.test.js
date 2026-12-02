@@ -217,20 +217,25 @@ test("avatar: kartochkada telefon va username YO'Q (o'quvchiga ham ko'rinadi)", 
     phone: "+998901234567",
     username: "ali",
     avatarUrl: null,
-    avatarPreset: "a07",
+    avatarPreset: "math-03",
   });
 
   assert.equal(card.fullName, "Ali Valiyev");
-  assert.equal(card.avatar.preset, "a07");
+  assert.equal(card.avatar.preset, "math-03");
   assert.equal(card.avatar.initials, "AV");
   assert.ok(!("phone" in card));
   assert.ok(!("username" in card));
 });
 
-test("avatar: tayyor avatar kodi ro'yxatdan tashqarida bo'lsa rad etiladi", () => {
-  assert.equal(assertPreset("A07"), "a07");
-  assert.equal(AVATAR_PRESETS.length, 24);
-  assert.throws(() => assertPreset("a99"), /noto'g'ri/);
+test("avatar: faqat katalog kodi (16 guruh × 01…10); eski a01…a24 rad etiladi", () => {
+  assert.equal(assertPreset("MATH-03"), "math-03");
+  assert.equal(assertPreset("teacher-01"), "teacher-01");
+  assert.equal(assertPreset("other-10"), "other-10");
+  assert.equal(AVATAR_PRESETS.length, 160);
+  assert.throws(() => assertPreset("math-11"), /noto'g'ri/);
+  assert.throws(() => assertPreset("math-00"), /noto'g'ri/);
+  assert.throws(() => assertPreset("cooking-01"), /noto'g'ri/);
+  assert.throws(() => assertPreset("a07"), /noto'g'ri/);
   assert.throws(() => assertPreset(""), /noto'g'ri/);
 });
 

@@ -120,7 +120,7 @@ async function uploadAvatar({ actor, file }) {
 /* ───────────────────────── TAYYOR AVATAR ───────────────────────── */
 
 /**
- * Tayyor avatarni tanlaydi ("a07").
+ * Tayyor avatarni tanlaydi ("math-03").
  *
  * ⚠️ RASM SERVERDA SAQLANMAYDI — faqat KOD. Rasmning o'zi `mbsi_social`
  * paketi ichida (`assets/avatars/a07.webp`), shuning uchun u tarmoqsiz ham
