@@ -202,6 +202,15 @@ const config = {
     1000000,
     Math.max(10000, parseInt(process.env.PARENTAL_PIN_ITERATIONS, 10) || 100000),
   ),
+  // PIN'ning SHIFRLANGAN nusxasi uchun kalit (AES-256-GCM, 32 bayt: 64 hex
+  // yoki base64). Bo'sh — PIN'lar shifrlanmaydi va ko'ruvchida "noma'lum"
+  // bo'ladi (server baribir ishlaydi). ⚠️ Kalit almashsa eski nusxalar
+  // ochilmaydi — ota-ona PIN'ni bir marta almashtirguncha "noma'lum".
+  parentalPinVaultKey: process.env.PARENTAL_PIN_VAULT_KEY || "",
+  // PM2 nusxa raqami (cluster rejimida 0, 1, 2…). Cron joblar FAQAT 0-nusxada
+  // (yoki o'zgaruvchi yo'q bo'lsa — bitta jarayon) ishga tushadi (`index.js`).
+  appInstance: process.env.NODE_APP_INSTANCE ?? null,
+  isPrimaryInstance: [undefined, "", "0"].includes(process.env.NODE_APP_INSTANCE),
   // PIN bilan olinadigan boshqaruv tokenining umri (daqiqa), 1..60.
   parentalTokenTtlMin: Math.min(
     60,
