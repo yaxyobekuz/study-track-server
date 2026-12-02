@@ -347,3 +347,53 @@ sinxronizatsiya qiling. Tasdiqlangan ruxsat policy'ning `unlocks` ida ham bor.
 4. Davriy (15–30 daq) va `parental_policy` push kelganda: `GET /device/policy?version=N`,
    `POST /device/usage` (bugun + yuborilmagan kunlar), navbatdagi `POST /device/events`.
 5. Ruxsat o'zgarsa darhol `PUT /device/health`.
+
+
+---
+
+## 9. 2026-11-27 tuzatishlari (server 2026-12-02)
+
+### 9.1 PIN — tiklash yo'q, almashtirish eski PIN bilan
+
+- `POST /parental/pin { pin }` — **faqat birinchi o'rnatish**. PIN bor bo'lsa 409 `details.reason = "pin_already_set"` (token bilan ham).
+- `POST /parental/pin/change { oldPin, pin }` — eski PIN `verify` bilan AYNI cheklov (5 xato → blok). Javob: yangi `parentalToken`.
+- `POST /parental/pin/reset` — **410** `details.reason = "pin_reset_removed"`. Ilovada tiklash tugmasi yo'q, faqat «PIN'ni unutdingizmi? Maktab ma'muriyatiga murojaat qiling».
+- Ilova PIN'ni saqlamaydi va ko'rsatmaydi.
+
+### 9.2 Dars vaqti va uyqu uchun blok
+
+- `GET /parental/schedules` → `[{ kind: "lessons"|"sleep", enabled, days: [1..7], from, to }]` (1 = dushanba). Bola ham ko'radi.
+- `PUT /parental/schedules/:kind` [T, ota-ona kanali] — `{ enabled, days?, from?, to? }` (`from/to` faqat `sleep`, "HH:MM", yarim tundan o'tishi mumkin). `lessons` vaqtni jadvaldan o'zi oladi.
+- Policy: `blockWindows: [{ kind, from, to }]` (ISO, keyingi 48 soat) — qurilma internetsiz qo'llaydi; oyna ichida `alwaysAllowed` va o'quvchi ilovasi ochiq.
+- Policy: `protectUninstall: true` — PIN bor (Android: Device Admin + Accessibility PIN oynasi; iOS: `denyAppRemoval`). Har urinish — `uninstall_attempt`, PIN bilan ruxsat — `uninstall_allowed` hodisasi.
+
+### 9.3 Ruxsatni muddatidan oldin bekor qilish
+
+- `POST /parental/unlock-requests/:id/revoke` [T] — `approved` va hali amaldagi ruxsat; aks holda 409 `not_active`. Jim push + `unlock_revoked` hodisasi.
+- Ro'yxat qatorida `active: true|false` — «Bekor qilish» tugmasi shunga qarab.
+
+### 9.4 Ota-ona PIN'i bilan himoyalangan amallar
+
+- `DELETE /auth/sessions/:id` — o'quvchi hisobida `parent` kanalidagi seansni yopish uchun `X-Parental-Pin: 1234` (bolaning telefonidan) yoki `X-Parental-Token` (ota-ona ilovasidan). Bo'lmasa 403 `parental_pin_required`; PIN xato bo'lsa `verify` bilan AYNI javob (`wrong_pin`, `attemptsLeft`).
+- `DELETE /auth/sessions/others` — PIN'siz `parent` seanslarini **o'tkazib yuboradi** (javobda `skippedParent`).
+- Yangi hodisalar: `password_reset` («Parol admin tomonidan tiklandi»), `parent_session_closed`, `uninstall_allowed`, `unlock_revoked`, `schedule_changed`.
+
+### 9.5 Ota-onadan bolaga kunlik xabar
+
+| Kim | Yo'l | Javob |
+|---|---|---|
+| ota-ona | `GET /parental/messages/today` | `{ day, morning: { message, open, opensAt, closesAt, opensAtLabel, closesAtLabel }, evening: {…}, current, nextSlot }` |
+| ota-ona | `PUT /parental/messages/today/:slot { text }` | 1..1000 belgi; 201 yangi, 200 tahrir; yopiq oyna — 409 `slot_closed` + `nextSlot`; bola o'qigan — 409 `message_read` |
+| ota-ona | `DELETE /parental/messages/today/:slot` | oyna ochiq va bola o'qimagan bo'lsa |
+| ota-ona | `GET /parental/messages?page&limit` | tarix + `readAt` |
+| bola | `GET /parental/inbox/latest` | oxirgi xabar yoki `null` (bosh sahifa kartasi) |
+| bola | `GET /parental/inbox?page&limit` | tarix |
+| bola | `POST /parental/inbox/:id/read` | `readAt` bir marta |
+
+Oynalar (Toshkent): `morning` — 05:00 dan bolaning bugungi 1-darsi boshlanguncha (dars yo'q kun — 08:30 gacha); `evening` — 19:00–20:30. PIN so'ralmaydi; bola yo'llari `X-Device-Id` talab qilmaydi.
+
+Push: xabar yozilganda bolaga — `data.type = "parent_message"`, `messageId`, `slot`, `branchId`; Android kanali `parental`; tahrirda qayta ketmaydi. Ota-onaga eslatma 07:00 va 19:00 — `data.type = "parent_message_reminder"` (ota-ona ilovasida Firebase ulangach yetadi).
+
+### 9.6 PIN'larni ko'rish (faqat skript belgilagan xodim) — `/api/parental-vault`
+
+`GET /parental-vault/me` → `{ isViewer }` (bo'lim tugmasi faqat `true` da) · `POST /parental-vault/unlock { code }` → `{ vaultToken, expiresAt }` (10 daqiqa, shu seansga bog'langan; 5 xato → 15 daqiqa blok) · `GET /parental-vault/pins?search&page&limit` sarlavhada `X-Vault-Token` → `[{ studentName, className, branchName, pin, pinUpdatedAtLabel }]`. `pin = null` — «noma'lum» (eski PIN, ota-ona bir marta almashtirguncha). Token xotirada tursin, ilova fonga o'tsa o'chsin. Faqat o'qish.
