@@ -31,11 +31,11 @@ const prisma = require("../config/prisma");
 const { getBranch } = require("../config/branchContext");
 const { config } = require("../config/env.config");
 const { generateParentalToken } = require("../utils/jwt");
-const { matchPassword } = require("../utils/password");
 const { isValidId } = require("../utils/objectId");
 const { formatPaginationResponse } = require("../utils/pagination");
 const { PARENTAL_EVENT_LABELS } = require("../utils/constants");
 const {
+  GoneError,
   BadRequestError,
   ConflictError,
   ForbiddenError,
@@ -43,6 +43,7 @@ const {
   TooManyRequestsError,
   UnauthorizedError,
 } = require("../utils/errors");
+const { encryptPin } = require("../helpers/parentalPinVault.helpers");
 const { formatDateUz, formatDateTimeUz } = require("../helpers/date.helpers");
 const { currentDayDate, parseDayDate } = require("../helpers/month.helpers");
 const { DEVICE_ID_PATTERN } = require("../helpers/request.helpers");
@@ -243,7 +244,12 @@ const pinSavedDto = (row, ctx) => ({
   ...issueToken({ studentId: row.studentId, jti: ctx.jti, branchId: ctx.branchId, settings: row }),
 });
 
-/** Yangi PIN yozuvi — o'rnatish, almashtirish va tiklash uchun AYNI. */
+/**
+ * Yangi PIN yozuvi — o'rnatish va almashtirish uchun AYNI.
+ *
+ * ⚠️ HASH VA SHIFRLANGAN NUSXA BIRGA YOZILADI: biri eskirib, ikkinchisi
+ * yangilansa ko'ruvchi ota-onaga noto'g'ri PIN aytib yuborardi.
+ */
 async function newPinData(pin) {
   const { hash, salt, iterations } = await hashPin(pin, {
     iterations: config.parentalPinIterations,
@@ -251,6 +257,7 @@ async function newPinData(pin) {
   return {
     pinHash: hash,
     pinSalt: salt,
+    pinSecret: encryptPin(pin),
     pinIterations: iterations,
     pinUpdatedAt: new Date(),
     failedAttempts: 0,
@@ -276,24 +283,60 @@ async function setPin(user, body, ctx) {
   const pin = body?.pin;
   if (!isValidPin(pin)) throw new BadRequestError("PIN 4 ta raqamdan iborat bo'lishi kerak");
 
+  // ⚠️ FAQAT BIRINCHI O'RNATISH (2026-11-27): token bilan ham PIN bu yo'ldan
+  // ALMASHMAYDI — almashtirish faqat `/pin/change` (eski PIN bilan). Aks
+  // holda 15 daqiqalik tokeni bor bola PIN'ni o'zi almashtirib olardi.
   await policyService.ensureSettings(studentId);
   const [row] = await prisma.parentalSettings.updateManyAndReturn({
-    where: ctx.authorized ? { studentId } : { studentId, pinHash: null },
+    where: { studentId, pinHash: null },
     data: await newPinData(pin),
   });
 
   if (!row) {
-    throw forbidden(
-      "PIN allaqachon o'rnatilgan — almashtirish uchun avval PIN'ni tasdiqlang",
-      "parental_token_required",
-    );
+    throw new ConflictError("PIN allaqachon o'rnatilgan — almashtirish uchun eski PIN'ni kiriting", {
+      reason: "pin_already_set",
+    });
   }
 
   policyService.notifyPolicy(studentId, row.policyVersion);
   await eventService.recordEventSafe({
     studentId,
     deviceId: ctx.deviceId ?? null,
-    type: ctx.authorized ? "pin_changed" : "pin_set",
+    type: "pin_set",
+    alert: false,
+  });
+
+  return pinSavedDto(row, ctx);
+}
+
+/**
+ * `POST /parental/pin/change { oldPin, pin }` — PIN'ni ESKI PIN bilan
+ * almashtirish.
+ *
+ * ⚠️ ESKI PIN `verifyPin` BILAN TEKSHIRILADI — urinishlar cheklovi, ijara
+ * va blok AYNAN o'sha (5 xato → blok, 3-xatodan ota-onaga push). Ikkinchi
+ * tekshiruv yozilsa, almashtirish yo'li PIN'ni terib topish yo'li bo'lardi.
+ * Javobda YANGI token (eski PIN tokenlari `pv` bilan o'ladi).
+ */
+async function changePin(user, body, ctx) {
+  const studentId = user.id;
+  const pin = body?.pin;
+  if (!isValidPin(pin)) throw new BadRequestError("Yangi PIN 4 ta raqamdan iborat bo'lishi kerak");
+  if (!isValidPin(body?.oldPin)) throw new BadRequestError("Eski PIN 4 ta raqamdan iborat bo'lishi kerak");
+
+  await verifyPin(user, { pin: body.oldPin }, ctx);
+
+  const [row] = await prisma.parentalSettings.updateManyAndReturn({
+    where: { studentId, pinHash: { not: null } },
+    data: await newPinData(pin),
+  });
+  if (!row) throw new ConflictError("PIN hali o'rnatilmagan", { reason: "pin_not_set" });
+
+  policyService.notifyPolicy(studentId, row.policyVersion);
+  await eventService.recordEventSafe({
+    studentId,
+    deviceId: ctx.deviceId ?? null,
+    type: "pin_changed",
     alert: false,
   });
 
@@ -427,50 +470,20 @@ async function verifyPin(user, body, { jti, branchId, deviceId = null }) {
 }
 
 /**
- * `POST /parental/pin/reset` — PIN unutilganda, HISOB PAROLI bilan.
+ * `POST /parental/pin/reset` — OLIB TASHLANGAN (410 `pin_reset_removed`).
  *
- * ⚠️ Har tiklash ota-onaga ko'rinadigan push (`pin_reset`) va tarixda
- * yozuv: bola parolni bilsa ham, bu jimgina o'tib ketmasligi kerak.
- * Eski PIN bilan olingan tokenlar o'ladi (`pv`). Urinishlar soni route
- * darajasida cheklangan (`pinResetLimiter`).
- *
- * @param {{ id: string, firstName?: string }} user
- * @param {{ password: string, pin: string }} body
- * @param {{ jti?: string|null, branchId?: string|null, deviceId?: string|null }} ctx
+ * ⚠️ ASOSIY TESHIK SHU EDI (biznes qarori, 2026-11-27): ota-ona ilovasi
+ * O'QUVCHI hisobi bilan kiradi va parolni bola ham biladi — parol bilan
+ * PIN tiklash bolaga hamma blokni yechish yo'lini ochardi. Unutilgan PIN'ni
+ * maktabdagi PIN ko'ruvchisi KO'RADI va ota-onaga aytadi
+ * (`parentalVault.service.js`). Eski ilova shu xabarni ko'rsatadi.
  */
-async function resetPin(user, body, ctx = {}) {
-  const studentId = user.id;
-  const password = body?.password;
-  const pin = body?.pin;
-
-  if (typeof password !== "string" || password.length === 0 || password.length > 256) {
-    throw new BadRequestError("Parol majburiy");
-  }
-  if (!isValidPin(pin)) throw new BadRequestError("PIN 4 ta raqamdan iborat bo'lishi kerak");
-
-  const account = await prisma.user.findUnique({
-    where: { id: studentId },
-    select: { password: true },
-  });
-  if (!account?.password || !(await matchPassword(password, account.password))) {
-    throw forbidden("Parol noto'g'ri", "wrong_password");
-  }
-
-  await policyService.ensureSettings(studentId);
-  const row = await prisma.parentalSettings.update({
-    where: { studentId },
-    data: await newPinData(pin),
-  });
-
-  policyService.notifyPolicy(studentId, row.policyVersion);
-  await eventService.recordEventSafe({
-    studentId,
-    deviceId: ctx.deviceId ?? null,
-    type: "pin_reset",
-    studentName: user.firstName ?? null,
-  });
-
-  return pinSavedDto(row, ctx);
+async function resetPin() {
+  const error = new GoneError(
+    "PIN'ni tiklash yo'q — PIN'ni unutgan bo'lsangiz maktab ma'muriyatiga murojaat qiling",
+  );
+  error.details = { reason: "pin_reset_removed" };
+  throw error;
 }
 
 /* ───────────────────────────── Statistika ───────────────────────────── */
@@ -907,6 +920,8 @@ function requestDto(row, app, deviceModel) {
     createdAt: iso(row.createdAt),
     createdAtLabel: formatDateTimeUz(row.createdAt),
     decidedAt: iso(row.decidedAt),
+    // Ruxsat HOZIR amaldami — «Bekor qilish» tugmasi shunga qarab chiqadi.
+    active: row.status === "approved" && Boolean(row.unlockUntil) && row.unlockUntil > new Date(),
   };
 }
 
@@ -1041,11 +1056,56 @@ async function decideUnlockRequest(user, id, body = {}) {
   };
 }
 
+/**
+ * `POST /parental/unlock-requests/:id/revoke` [token] — tasdiqlangan ruxsatni
+ * MUDDATIDAN OLDIN bekor qilish.
+ *
+ * ⚠️ COMPARE-AND-SWAP (`approved` + `unlockUntil > now`): muddati o'tgan
+ * yoki allaqachon bekor qilingan ruxsat ikkinchi marta "bekor" bo'lmaydi.
+ * Versiya qoida yozuvi bilan BITTA tranzaksiyada, jim push undan KEYIN
+ * (`parental.md` §3).
+ */
+async function revokeUnlockRequest(user, id, ctx = {}) {
+  const studentId = user.id;
+  if (!isValidId(id)) throw new BadRequestError("So'rov id si noto'g'ri");
+
+  const now = new Date();
+  const policyVersion = await prisma.$transaction(async (tx) => {
+    const { count } = await tx.parentalUnlockRequest.updateMany({
+      where: { id, studentId, status: "approved", unlockUntil: { gt: now } },
+      data: { unlockUntil: now },
+    });
+    if (count !== 1) return null;
+    return policyService.bumpPolicy(studentId, tx);
+  });
+
+  const row = await prisma.parentalUnlockRequest.findFirst({ where: { id, studentId } });
+  if (!row) throw new NotFoundError("So'rov topilmadi");
+  if (policyVersion == null) {
+    throw new ConflictError("Bu ruxsat amalda emas", { reason: "not_active", status: row.status });
+  }
+
+  policyService.notifyPolicy(studentId, policyVersion);
+  await eventService.recordEventSafe({
+    studentId,
+    deviceId: ctx.deviceId ?? null,
+    type: "unlock_revoked",
+    payload: { requestId: id },
+    alert: false,
+  });
+
+  const app = row.appKeyHash
+    ? await prisma.parentalApp.findFirst({ where: { studentId, appKeyHash: row.appKeyHash } })
+    : null;
+  return requestDto(row, app, null);
+}
+
 module.exports = {
   ONLINE_WINDOW_MS,
   VERIFY_LEASE_MS,
   getStatus,
   setPin,
+  changePin,
   verifyPin,
   resetPin,
   getUsage,
@@ -1058,4 +1118,5 @@ module.exports = {
   expirePendingRequests,
   listUnlockRequests,
   decideUnlockRequest,
+  revokeUnlockRequest,
 };

@@ -24,7 +24,6 @@ const {
   rejectParentChannel,
   requireParentChannel,
   requireParentalToken,
-  parentalTokenIfPinSet,
 } = require("../middleware/parental.middleware");
 const { TooManyRequestsError } = require("../utils/errors");
 const parentalController = require("../controllers/parental.controller");
@@ -92,9 +91,14 @@ router.use("/device", device);
 router.get("/status", parentalController.getStatus);
 
 // PIN: birinchi o'rnatish tokensiz, almashtirish — [T]
-router.post("/pin", requireParentChannel, parentalTokenIfPinSet, parentalController.setPin);
+// ⚠️ FAQAT BIRINCHI O'RNATISH (servisda CAS `pinHash: null`); PIN bor bo'lsa
+// 409 `pin_already_set` — almashtirish `/pin/change` (eski PIN bilan).
+router.post("/pin", requireParentChannel, parentalController.setPin);
 router.post("/pin/verify", requireParentChannel, parentalController.verifyPin);
+// ⚠️ PAROL BILAN TIKLASH OLIB TASHLANGAN — 410 `pin_reset_removed` (eski ilova
+// xabarni ko'rsatadi). Almashtirish faqat eski PIN bilan (`/pin/change`).
 router.post("/pin/reset", requireParentChannel, pinResetLimiter, parentalController.resetPin);
+router.post("/pin/change", requireParentChannel, pinResetLimiter, parentalController.changePin);
 
 router.get("/usage", parentalController.getUsage);
 
@@ -113,5 +117,37 @@ router.post(
   requireParentalToken,
   parentalController.decideUnlockRequest,
 );
+router.post(
+  "/unlock-requests/:id/revoke",
+  requireParentChannel,
+  requireParentalToken,
+  parentalController.revokeUnlockRequest,
+);
+
+// Dars vaqti va uyqu uchun blok — o'qish tokensiz (bola ham ko'radi, etik
+// talab), o'zgartirish faqat ota-ona PIN tokeni bilan.
+router.get("/schedules", parentalController.listSchedules);
+router.put(
+  "/schedules/:kind",
+  requireParentChannel,
+  requireParentalToken,
+  parentalController.updateSchedule,
+);
+
+// ═════════════════════════════════════════════════════════════
+// OTA-ONADAN BOLAGA KUNLIK XABAR
+// ═════════════════════════════════════════════════════════════
+// ⚠️ PIN SO'RALMAYDI (`parentMessage.service.js` izohi). Ota-ona yo'llari
+// — faqat `parent` kanali, bola yo'llari — `parent` kanaliga yopiq; bola
+// yo'llari qurilma ro'yxatini (`X-Device-Id`) TALAB QILMAYDI: bosh sahifa
+// nazoratsiz ham ishlasin.
+router.get("/messages/today", requireParentChannel, parentalController.getTodayMessages);
+router.put("/messages/today/:slot", requireParentChannel, parentalController.putTodayMessage);
+router.delete("/messages/today/:slot", requireParentChannel, parentalController.deleteTodayMessage);
+router.get("/messages", requireParentChannel, parentalController.messageHistory);
+
+router.get("/inbox/latest", rejectParentChannel, parentalController.inboxLatest);
+router.get("/inbox", rejectParentChannel, parentalController.messageHistory);
+router.post("/inbox/:id/read", rejectParentChannel, parentalController.inboxRead);
 
 module.exports = router;

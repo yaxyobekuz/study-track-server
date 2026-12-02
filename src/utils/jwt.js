@@ -326,6 +326,48 @@ const verifyKioskToken = (token) => {
   }
 };
 
+/* ───────────────────── PIN KO'RUVCHISI TOKENI ───────────────────── */
+
+/** PIN ko'ruvchisi tokeni maqsadi — `purpose` da majburiy. */
+const PARENTAL_VAULT_PURPOSE = "parental_vault";
+/** Kod kiritilgandan keyin 10 daqiqa. */
+const PARENTAL_VAULT_TTL_SEC = 10 * 60;
+
+/**
+ * KALIT `JWT_SECRET` DAN HOSILA (parental token bilan AYNI naqsh): access
+ * token yoki parental token bu yerda imzo bosqichidayoq rad etiladi.
+ */
+const parentalVaultSecret = () =>
+  crypto.createHmac("sha256", String(config.jwtSecret)).update("parental-vault:v1").digest("hex");
+
+/**
+ * `X-Vault-Token` — maxsus kod tasdiqlangach. ⚠️ SEANSGA BOG'LANGAN (`jti`):
+ * boshqa telefondagi so'rov bu token bilan o'tmaydi.
+ *
+ * @param {{ userId: string, jti: string }} input
+ * @returns {{ token: string, expiresAt: Date }}
+ */
+const generateParentalVaultToken = ({ userId, jti }) => {
+  const token = jwt.sign(
+    { purpose: PARENTAL_VAULT_PURPOSE, sub: String(userId), jti: String(jti) },
+    parentalVaultSecret(),
+    { algorithm: "HS256", expiresIn: PARENTAL_VAULT_TTL_SEC },
+  );
+  const { exp } = jwt.decode(token);
+  return { token, expiresAt: new Date(exp * 1000) };
+};
+
+/** Imzo, muddat yoki `purpose` mos kelmasa `null`. */
+const verifyParentalVaultToken = (token) => {
+  if (!token || typeof token !== "string") return null;
+  try {
+    const decoded = jwt.verify(token, parentalVaultSecret(), { algorithms: ["HS256"] });
+    return decoded?.purpose === PARENTAL_VAULT_PURPOSE ? decoded : null;
+  } catch {
+    return null;
+  }
+};
+
 module.exports = {
   generateToken,
   generateAggregateToken,
@@ -335,6 +377,9 @@ module.exports = {
   generateParentalToken,
   verifyParentalToken,
   PARENTAL_PURPOSE,
+  generateParentalVaultToken,
+  verifyParentalVaultToken,
+  PARENTAL_VAULT_PURPOSE,
   generateBranchSelectToken,
   verifyBranchSelectToken,
   BRANCH_SELECT_PURPOSE,

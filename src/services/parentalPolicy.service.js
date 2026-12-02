@@ -210,6 +210,10 @@ async function buildPolicy(studentId, { platform = null, settings = null } = {})
   const keyByHash = new Map(unlockApps.map((a) => [a.appKeyHash, a.appKey]));
 
   const lockAll = effectiveLockAll(s, now);
+  // ⚠️ `require` FUNKSIYA ICHIDA: `parentalSchedule.service` shu faylni
+  // import qiladi (aylanma bog'lanish modul yuklanishida yiqilmasin).
+  // eslint-disable-next-line global-require
+  const blockWindows = await require("./parentalSchedule.service").blockWindows(studentId, now);
 
   return {
     changed: true,
@@ -238,6 +242,11 @@ async function buildPolicy(studentId, { platform = null, settings = null } = {})
     pin: s.pinHash
       ? { algo: PIN_ALGO, hash: s.pinHash, salt: s.pinSalt, iterations: s.pinIterations }
       : null,
+    // Dars vaqti va uyqu — keyingi 48 soatning ANIQ oraliqlari (ISO).
+    blockWindows,
+    // PIN bor bo'lsa ilovani o'chirish PIN so'raydi (Android: Device Admin +
+    // Accessibility oynasi, iOS: denyAppRemoval) — internetsiz, hash bilan.
+    protectUninstall: Boolean(s.pinHash),
     alwaysAllowed: [...PARENTAL_ALWAYS_ALLOWED],
   };
 }

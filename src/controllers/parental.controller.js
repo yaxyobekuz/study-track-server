@@ -10,6 +10,9 @@ const asyncHandler = require("../middleware/async.middleware");
 const { getPaginationParams } = require("../utils/pagination");
 const { clientDeviceId } = require("../helpers/request.helpers");
 const parentalService = require("../services/parental.service");
+const { formatPaginationResponse } = require("../utils/pagination");
+const parentalScheduleService = require("../services/parentalSchedule.service");
+const parentMessageService = require("../services/parentMessage.service");
 const parentalDeviceService = require("../services/parentalDevice.service");
 
 /* ─────────────────────── OTA-ONA ILOVASI ─────────────────────── */
@@ -36,6 +39,16 @@ const verifyPin = asyncHandler(async (req, res) => {
     deviceId: clientDeviceId(req),
   });
   res.json({ success: true, data });
+});
+
+/** `POST /parental/pin/change { oldPin, pin }` — eski PIN bilan almashtirish. */
+const changePin = asyncHandler(async (req, res) => {
+  const data = await parentalService.changePin(req.user, req.body, {
+    jti: req.tokenJti,
+    branchId: req.branch?.id ?? null,
+    deviceId: clientDeviceId(req),
+  });
+  res.json({ success: true, message: "PIN almashtirildi", data });
 });
 
 const resetPin = asyncHandler(async (req, res) => {
@@ -146,7 +159,72 @@ const getUnlockRequest = asyncHandler(async (req, res) => {
   res.json({ success: true, data });
 });
 
+
+/* ─────────────── JADVAL BO'YICHA BLOK (dars vaqti, uyqu) ─────────────── */
+
+const listSchedules = asyncHandler(async (req, res) => {
+  res.json({ success: true, data: await parentalScheduleService.list(req.user.id) });
+});
+
+const updateSchedule = asyncHandler(async (req, res) => {
+  const data = await parentalScheduleService.update(req.user.id, req.params.kind, req.body, {
+    deviceId: clientDeviceId(req),
+  });
+  res.json({ success: true, data });
+});
+
+/** Tasdiqlangan ruxsatni muddatidan oldin bekor qilish [token]. */
+const revokeUnlockRequest = asyncHandler(async (req, res) => {
+  const data = await parentalService.revokeUnlockRequest(req.user, req.params.id, {
+    deviceId: clientDeviceId(req),
+  });
+  res.json({ success: true, data, message: "Ruxsat bekor qilindi" });
+});
+
+/* ─────────────── OTA-ONADAN BOLAGA KUNLIK XABAR ─────────────── */
+
+const getTodayMessages = asyncHandler(async (req, res) => {
+  res.json({ success: true, data: await parentMessageService.getToday(req.user.id) });
+});
+
+const putTodayMessage = asyncHandler(async (req, res) => {
+  const { message, created } = await parentMessageService.upsertToday(
+    req.user.id,
+    req.params.slot,
+    req.body,
+  );
+  res.status(created ? 201 : 200).json({ success: true, data: message });
+});
+
+const deleteTodayMessage = asyncHandler(async (req, res) => {
+  await parentMessageService.deleteToday(req.user.id, req.params.slot);
+  res.json({ success: true });
+});
+
+const messageHistory = asyncHandler(async (req, res) => {
+  const { total, page, limit, items } = await parentMessageService.history(req.user.id, req.query);
+  res.json(formatPaginationResponse(items, total, page, limit));
+});
+
+const inboxLatest = asyncHandler(async (req, res) => {
+  res.json({ success: true, data: await parentMessageService.latest(req.user.id) });
+});
+
+const inboxRead = asyncHandler(async (req, res) => {
+  res.json({ success: true, data: await parentMessageService.markRead(req.user.id, req.params.id) });
+});
+
 module.exports = {
+  changePin,
+  listSchedules,
+  updateSchedule,
+  revokeUnlockRequest,
+  getTodayMessages,
+  putTodayMessage,
+  deleteTodayMessage,
+  messageHistory,
+  inboxLatest,
+  inboxRead,
   getStatus,
   setPin,
   verifyPin,

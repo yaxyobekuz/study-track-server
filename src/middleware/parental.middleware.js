@@ -185,8 +185,51 @@ const parentalTokenIfPinSet = asyncHandler(async (req, res, next) => {
   next();
 });
 
+/**
+ * OTA-ONA PIN'I BILAN HIMOYALANGAN AMAL (biznes qarori, 2026-11-27):
+ * bola ota-onani chetlab o'tadigan amalda (ota-ona qurilmasini chiqarish)
+ * nazorat PIN'i so'raladi. PIN hali qo'yilmagan bo'lsa SO'RALMAYDI.
+ *
+ * Qabul qilinadi: ota-ona ilovasidan `X-Parental-Token` yoki (bolaning
+ * telefonidan) `X-Parental-Pin`. ⚠️ PIN `verifyPin` BILAN AYNI tekshiruvdan
+ * o'tadi — urinishlar cheklovi, 5 xato → blok, 3-xatodan ota-onaga push;
+ * xato bo'lsa o'sha xato (`wrong_pin`, `attemptsLeft`) qaytadi.
+ *
+ * @param {import("express").Request} req
+ * @returns {Promise<boolean>} `true` — amal ruxsat etilgan
+ */
+async function parentalPinSatisfied(req) {
+  const settings = await prisma.parentalSettings.findUnique({
+    where: { studentId: req.user.id },
+    select: { pinHash: true, pinUpdatedAt: true },
+  });
+  if (!settings?.pinHash) return true;
+
+  if (req.headers?.["x-parental-token"]) {
+    try {
+      await checkParentalToken(req, settings);
+      return true;
+    } catch {
+      // PIN sarlavhasiga o'tamiz
+    }
+  }
+
+  const raw = req.headers?.["x-parental-pin"];
+  const pin = String(Array.isArray(raw) ? raw[0] : raw || "").trim();
+  if (!pin) return false;
+
+  // eslint-disable-next-line global-require
+  await require("../services/parental.service").verifyPin(
+    req.user,
+    { pin },
+    { jti: req.tokenJti, branchId: req.branch?.id ?? null, deviceId: clientDeviceId(req) },
+  );
+  return true;
+}
+
 module.exports = {
   PARENT_CHANNEL,
+  parentalPinSatisfied,
   requireStudentAccount,
   requireDeviceId,
   rejectParentChannel,

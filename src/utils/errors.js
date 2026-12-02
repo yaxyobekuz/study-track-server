@@ -122,7 +122,21 @@ class InternalServerError extends Error {
   }
 }
 
+/**
+ * Yo'l OLIB TASHLANGAN — eski ilova aniq xabar ko'rsatsin
+ * HTTP status code: 410
+ */
+class GoneError extends Error {
+  constructor(message = "Bu imkoniyat olib tashlangan") {
+    super(message);
+    this.name = "GoneError";
+    this.statusCode = 410;
+    Error.captureStackTrace(this, this.constructor);
+  }
+}
+
 module.exports = {
+  GoneError,
   ValidationError,
   NotFoundError,
   UnauthorizedError,
