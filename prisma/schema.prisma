@@ -7761,6 +7761,11 @@ model ParentalSettings {
   // Telefonda PIN kiritilgach blok shuncha daqiqaga ochiladi.
   unlockMinutes  Int       @default(30) @map("unlock_minutes")
   policyVersion  Int       @default(1) @map("policy_version")
+  // PIN'ning SHIFRLANGAN nusxasi (AES-256-GCM, `PARENTAL_PIN_VAULT_KEY`) —
+  // faqat PIN ko'ruvchisi (`parentalVault.service.js`) ochadi, ota-ona
+  // unutsa maktab aytib beradi. Hash (qurilma uchun) avvalgidek qoladi.
+  // ⚠️ Eski PIN'larda bo'sh — ota-ona bir marta almashtirguncha "noma'lum".
+  pinSecret      String?   @map("pin_secret") @db.VarChar(200)
   createdAt      DateTime  @default(now()) @map("created_at")
   updatedAt      DateTime  @updatedAt @map("updated_at")
 
@@ -8279,4 +8284,70 @@ model FaceSettings {
   updatedAt DateTime @updatedAt @map("updated_at")
 
   @@map("face_settings")
+}
+
+
+// ═════════════════════════════════════════════════════════════════════
+// OTA-ONADAN BOLAGA KUNLIK XABAR — ertalab va kechqurun bittadan
+// ═════════════════════════════════════════════════════════════════════
+//
+// ⚠️ OTA-ONA VA BOLA BITTA `userId` (`parental.md` §1): `studentId` doim
+// `req.user.id`, tanadan qabul qilinmaydi. Kim yozgani SEANS KANALIDAN
+// (`parent`) ajratiladi.
+// ⚠️ OYNA CHEGARALARI BITTA JOYDA: `helpers/parentMessage.helpers.js`
+// (`slotWindow`) — ertalabki oyna bolaning sinfi jadvalidagi 1-darsdan.
+enum ParentMessageSlot {
+  morning
+  evening
+}
+
+model ParentMessage {
+  id        String            @id @db.Char(24)
+  studentId String            @map("student_id") @db.Char(24)
+  slot      ParentMessageSlot
+  /// Toshkent kuni ("2026-12-02") — bir oynaga bitta xabar shu bo'yicha.
+  dayKey    String            @map("day_key") @db.Char(10)
+  text      String            @db.VarChar(1000)
+  /// Yozilgan vaqt = yetkazilgan vaqt (xabar darhol yetadi).
+  deliverAt DateTime          @default(now()) @map("deliver_at")
+  editedAt  DateTime?         @map("edited_at")
+  /// Bola o'qigan vaqt — bir marta yoziladi; shundan keyin xabar qotadi.
+  readAt    DateTime?         @map("read_at")
+  createdAt DateTime          @default(now()) @map("created_at")
+
+  @@unique([studentId, dayKey, slot])
+  @@index([studentId, deliverAt(sort: Desc)])
+  @@index([createdAt])
+  @@map("parent_messages")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// OTA-ONA NAZORATI — DARS VAQTI VA UYQU UCHUN JADVAL BO'YICHA BLOK
+// ═════════════════════════════════════════════════════════════════════
+//
+// `lessons` — vaqtni o'zi oladi: bolaning sinfi jadvalidagi 1-dars
+// boshlanishidan oxirgi dars tugashigacha (bayram va ta'til kuni blok yo'q).
+// `sleep` — `fromTime`–`toTime`, yarim tundan o'tishi mumkin ("22:00"–"07:00").
+// ⚠️ Qurilma INTERNETSIZ qo'llashi uchun server policy'da keyingi 48 soatning
+// ANIQ oraliqlarini beradi (`blockWindows`, `parentalSchedule.service.js`).
+enum ParentalScheduleKind {
+  lessons
+  sleep
+}
+
+model ParentalSchedule {
+  id        String               @id @db.Char(24)
+  studentId String               @map("student_id") @db.Char(24)
+  kind      ParentalScheduleKind
+  /// Hafta kunlari 1..7 (1 = dushanba, 7 = yakshanba).
+  days      Int[]                @default([1, 2, 3, 4, 5, 6])
+  /// "HH:MM" — faqat `sleep` da.
+  fromTime  String?              @map("from_time") @db.VarChar(5)
+  toTime    String?              @map("to_time") @db.VarChar(5)
+  enabled   Boolean              @default(false)
+  createdAt DateTime             @default(now()) @map("created_at")
+  updatedAt DateTime             @updatedAt @map("updated_at")
+
+  @@unique([studentId, kind])
+  @@map("parental_schedules")
 }

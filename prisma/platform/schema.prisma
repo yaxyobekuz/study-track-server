@@ -130,11 +130,11 @@ model UserDirectory {
   //
   // `avatarUrl` — `sm` (128 px) variantning havolasi, rasm har
   // o'zgarganda qayta yoziladi (`avatar.service.js`).
-  // `avatarPreset` — tayyor avatar kodi ("a07"); rasm yuklansa
+  // `avatarPreset` — tayyor avatar kodi ("math-03" yoki eski "a07"); rasm yuklansa
   // tozalanadi va aksincha. Ikkalasi ham bo'sh bo'lsa ilova ism bosh
   // harflarini chizadi.
   avatarUrl    String? @map("avatar_url")
-  avatarPreset String? @map("avatar_preset") @db.VarChar(8)
+  avatarPreset String? @map("avatar_preset") @db.VarChar(16)
 
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
@@ -213,6 +213,14 @@ model Role {
   // bo'lishi mumkin. Kalitni kodga qotirsak, boshqacha nomlangan rol egasi
   // jimgina sinfsiz qolardi.
   isClassLeader Boolean @default(false) @map("is_class_leader")
+
+  // RAHBAR — bu rol (asosiy YOKI qo'shimcha) egasi «Rahbarlar» chat
+  // guruhiga avtomatik qo'shiladi (`networkChat.service.js`) va to'lov
+  // kuzatuvida filial rahbari bo'ladi (`tuitionAccess.service.js`).
+  //
+  // ⚠️ BELGI, `value` EMAS (`isTutor` bilan AYNI sabab): rollar dinamik.
+  // ⚠️ SINF RAHBARI (`isClassLeader`) BU EMAS — u sinf darajasidagi rol.
+  isLeader Boolean @default(false) @map("is_leader")
 
   workStartTime  String?  @map("work_start_time")
   workEndTime    String?  @map("work_end_time")
@@ -1242,6 +1250,9 @@ enum MediaKind {
   video
   file
   voice
+  /// Dumaloq video xabar (Telegramdagi kabi): kvadrat, ≤ 60 s, ≤ 8 MB,
+  /// faqat chatda va faqat xodimlarga.
+  video_note
 }
 
 /// Yuklash holati: `pending` — kalit band qilindi, fayl hali kelmadi;
@@ -1262,6 +1273,30 @@ enum ConvType {
   direct // 1:1 (xodim ↔ xodim)
   group // xodimlar guruhi (qo'lda yaratiladi)
   class // sinf guruhi (a'zolik AVTOMATIK sinxronlanadi)
+  staff // «Barcha xodimlar» — butun tarmoqda BITTA, a'zolik avtomatik
+  leaders // «Rahbarlar» — `Role.isLeader` egalari + ta'sischi, avtomatik
+}
+
+/// Istoriya turi: rasm/video yoki rangli fondagi matn.
+enum StoryType {
+  media
+  text
+}
+
+/// Istoriyani kim ko'radi. `everyone` — xodimlar + o'quvchi + ota-ona
+/// (faqat muallif ishlaydigan filialda); `staff` — faqat xodimlar.
+enum StoryAudience {
+  everyone
+  staff
+}
+
+/// Ko'rgan / layk bosgan kim. ⚠️ Ota-ona va bola BITTA `userId` bilan
+/// kiradi (`parental.md` §1), shuning uchun ularni faqat SEANS KANALI
+/// ajratadi va u kalitning bir qismi bo'lishi shart.
+enum ViewerKind {
+  staff
+  student
+  parent
 }
 
 /// A'zo qanday qo'shilgan. ⚠️ `auto` ni FAQAT sinxron chiqaradi
@@ -1284,6 +1319,7 @@ enum MessageType {
   video
   file
   voice
+  video_note // dumaloq video xabar
   system // "Ali guruhga qo'shildi" — odam yozmagan qator
   story_reply // istoriyaga shaxsiy javob
 }
@@ -1318,6 +1354,12 @@ model MediaUpload {
   durationMs Int?    @map("duration_ms")
   /// Yuklanayotganda ko'rsatiladigan xira oldindan ko'rinish.
   blurhash   String? @db.VarChar(64)
+  /// Asl fayl nomi — chatdagi hujjat pufagida ko'rinadi ("hisobot.pdf").
+  /// ⚠️ KALITGA KIRMAYDI: kalit faqat MIME jadvalidan quriladi.
+  fileName   String? @map("file_name") @db.VarChar(200)
+  /// Yuklash maqsadi (`story` | `chat` | `avatar` | `feed` | `tuition_receipt`).
+  /// Chek rasmi faqat o'z endpointi orqali ochiladi — maqsad shuni ajratadi.
+  purpose    String? @db.VarChar(20)
 
   status    UploadStatus @default(pending)
   createdAt DateTime     @default(now()) @map("created_at")
@@ -1353,8 +1395,18 @@ model Story {
   /// (istoriya butun tarmoqqa ochiq).
   authorBranchId String @map("author_branch_id") @db.Char(24)
 
-  mediaId String  @unique @map("media_id") @db.Char(24)
-  caption String? @db.VarChar(300)
+  type     StoryType     @default(media)
+  /// ⚠️ SUKUT `everyone` (biznes qarori, 2026-11-27): istoriya maktab
+  /// hayotini oilaga ko'rsatadi. O'quvchi va ota-ona uni faqat muallif
+  /// ishlaydigan filialda ko'radi.
+  audience StoryAudience @default(everyone)
+
+  /// Matnli istoriyada BO'SH (`type = text`).
+  mediaId    String? @unique @map("media_id") @db.Char(24)
+  caption    String? @db.VarChar(300)
+  /// Matnli istoriyaning yozuvi va fon kodi (`bg01`…`bg12`).
+  text       String? @db.VarChar(300)
+  background String? @db.VarChar(8)
 
   /// "2026-11-26" — TOSHKENT kuni. Kunlik limit shu bo'yicha sanaladi.
   dayKey String @map("day_key") @db.Char(10)
@@ -1372,7 +1424,7 @@ model Story {
   deletedAt DateTime? @map("deleted_at")
   deletedBy String?   @map("deleted_by") @db.Char(24)
 
-  media    MediaUpload    @relation(fields: [mediaId], references: [id], onDelete: Restrict)
+  media    MediaUpload?   @relation(fields: [mediaId], references: [id], onDelete: Restrict)
   views    StoryView[]
   likes    StoryLike[]
   comments StoryComment[]
@@ -1388,35 +1440,42 @@ model Story {
 /// qayta yuborsa ham sanoqchi ikki marta oshmaydi (idempotent).
 /// Muallifning O'Z ko'rishi umuman yozilmaydi — statistika toza qoladi.
 model StoryView {
-  storyId  String   @map("story_id") @db.Char(24)
-  viewerId String   @map("viewer_id") @db.Char(24)
-  viewedAt DateTime @default(now()) @map("viewed_at")
+  storyId    String     @map("story_id") @db.Char(24)
+  viewerId   String     @map("viewer_id") @db.Char(24)
+  /// ⚠️ KALITNING QISMI: bola va ota-ona bitta `userId` — ota-ona ko'rgani
+  /// bolaning ko'rishini "yutib" yubormasligi kerak (ro'yxatda alohida).
+  viewerKind ViewerKind @default(staff) @map("viewer_kind")
+  viewedAt   DateTime   @default(now()) @map("viewed_at")
 
   story Story @relation(fields: [storyId], references: [id], onDelete: Cascade)
 
-  @@id([storyId, viewerId])
+  @@id([storyId, viewerId, viewerKind])
   @@index([viewerId, storyId])
   @@index([storyId, viewedAt(sort: Desc)])
   @@map("story_view")
 }
 
 model StoryLike {
-  storyId String @map("story_id") @db.Char(24)
-  userId  String @map("user_id") @db.Char(24)
+  storyId  String     @map("story_id") @db.Char(24)
+  userId   String     @map("user_id") @db.Char(24)
+  /// `StoryView.viewerKind` bilan AYNI sabab.
+  userKind ViewerKind @default(staff) @map("user_kind")
   /// Kelajakdagi reaksiyalar uchun joy — hozircha faqat ❤️.
-  emoji   String @default("❤️") @db.VarChar(16)
+  emoji    String     @default("❤️") @db.VarChar(16)
 
   createdAt DateTime @default(now()) @map("created_at")
 
   story Story @relation(fields: [storyId], references: [id], onDelete: Cascade)
 
-  @@id([storyId, userId])
+  @@id([storyId, userId, userKind])
   @@index([storyId, createdAt(sort: Desc)])
   @@map("story_like")
 }
 
-/// IZOH — istoriya ostida HAMMAGA ko'rinadi (ko'rish va layk esa faqat
-/// muallifga: biznes qarori, 2026-11-26).
+/// IZOH — FAQAT XODIMLAR o'qiydi va yozadi (biznes qarori, 2026-11-27):
+/// istoriya aktiv paytida hamma xodimga, keyin faqat muallifga.
+/// ⚠️ Izohni faqat UNING MUALLIFI tahrirlaydi va o'chiradi — istoriya
+/// muallifi ham, moderator ham emas.
 model StoryComment {
   id       String @id @db.Char(24)
   storyId  String @map("story_id") @db.Char(24)
@@ -1424,6 +1483,7 @@ model StoryComment {
   text     String @db.VarChar(500)
 
   createdAt DateTime  @default(now()) @map("created_at")
+  editedAt  DateTime? @map("edited_at")
   deletedAt DateTime? @map("deleted_at")
   deletedBy String?   @map("deleted_by") @db.Char(24)
 
@@ -1507,6 +1567,9 @@ model ConversationMember {
 
   pinnedAt   DateTime? @map("pinned_at")
   archivedAt DateTime? @map("archived_at")
+  /// «Chatni o'chirish» (faqat 1:1) — suhbat FAQAT MENDAN yashiriladi.
+  /// Yangi xabar `lastSeq` ni `clearedSeq` dan oshirgach o'zi qaytadi.
+  hiddenAt   DateTime? @map("hidden_at")
   /// «Tarixni tozalash» — FAQAT O'ZIM uchun: shu `seq` dan oldingi
   /// xabarlar menga berilmaydi, boshqalarda qoladi.
   clearedSeq Int       @default(0) @map("cleared_seq")
@@ -1595,4 +1658,224 @@ model ContentReport {
   @@index([resolvedAt, createdAt(sort: Desc)])
   @@index([targetType, targetId])
   @@map("content_report")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// SHAXSIY ESLATMALAR — xodimning o'z yozuvlari (`/api/notes`)
+// ═════════════════════════════════════════════════════════════════════
+//
+// ⚠️ PLATFORMADA: xodim filial almashtirganda eslatmalari u bilan birga
+// o'tadi. `userId` FK EMAS (`users` har filial schema'sida).
+// ⚠️ FAQAT EGASIGA ko'rinadi — ta'sischi ham, moderator ham ko'rmaydi.
+model PersonalNote {
+  id       String  @id @db.Char(24)
+  userId   String  @map("user_id") @db.Char(24)
+  /// Ilova yaratgan kalit (UUID yoki eski lokal id): qayta yuborish va
+  /// import nusxa yaratmasin.
+  clientId String? @map("client_id") @db.VarChar(64)
+  title    String? @db.VarChar(200)
+  text     String  @db.Text
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@unique([userId, clientId])
+  @@index([userId, createdAt(sort: Desc)])
+  @@map("personal_note")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// TA'LIM VIDEOLARI LENTASI — YouTube havolasi yoki o'z video fayli
+// ═════════════════════════════════════════════════════════════════════
+//
+// ⚠️ HUQUQ ROL VA RUXSATLAR KATALOGIGA KIRMAYDI (biznes qarori,
+// 2026-11-27): kim qo'yishi va o'chirishini faqat lenta BOSHQARUVCHISI
+// hal qiladi; ta'sischi uchun odatdagi "owner hamma narsaga" qoidasi bu
+// bo'limga ISHLAMAYDI. Tekshiruv faqat `FeedEditor` jadvalidan.
+
+enum FeedAudience {
+  staff // mbsi_school va mbsi_staff lentasi
+  students // mbsi student (ota-ona rejimida ham)
+}
+
+enum FeedSource {
+  youtube
+  upload
+}
+
+/// Boshqaruvchi va muharrirlar. Boshqaruvchi FAQAT server skripti bilan
+/// tayinlanadi (`npm run feed:set-owner -- --username ...`).
+model FeedEditor {
+  userId    String   @id @map("user_id") @db.Char(24)
+  isOwner   Boolean  @default(false) @map("is_owner")
+  canPost   Boolean  @default(false) @map("can_post")
+  canDelete Boolean  @default(false) @map("can_delete")
+  addedBy   String?  @map("added_by") @db.Char(24)
+  addedAt   DateTime @default(now()) @map("added_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("feed_editor")
+}
+
+/// Video turi (Dars videolari, Metodika, Motivatsiya…) — ikkala
+/// auditoriyada ham ishlatiladi. Ichida post bor kategoriya o'chirilmaydi,
+/// faqat yashiriladi (`isActive = false`).
+model FeedCategory {
+  id        String   @id @db.Char(24)
+  name      String   @db.VarChar(80)
+  order     Int      @default(0)
+  isActive  Boolean  @default(true) @map("is_active")
+  createdBy String   @map("created_by") @db.Char(24)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  posts FeedPost[]
+
+  @@index([isActive, order])
+  @@map("feed_category")
+}
+
+/// Lentadagi video.
+///
+/// ⚠️ `activeKey` — "bir video bir auditoriyaga BIR MARTA": `yt:<auditoriya>:<videoId>`.
+/// O'chirilganda NULL ga tushadi, ya'ni o'sha videoni qayta qo'yish mumkin
+/// (`class_leaders` / `coin_block` doktrinasi — poyga strukturaviy imkonsiz).
+model FeedPost {
+  id         String       @id @db.Char(24)
+  categoryId String       @map("category_id") @db.Char(24)
+  audience   FeedAudience
+  source     FeedSource   @default(youtube)
+
+  url          String? @db.VarChar(300)
+  /// YouTube video id (11 belgi); `upload` da bo'sh.
+  videoId      String? @map("video_id") @db.VarChar(11)
+  /// O'z video fayli (`MediaUpload`, purpose = feed); `youtube` da bo'sh.
+  mediaId      String? @unique @map("media_id") @db.Char(24)
+  /// Boshqaruvchi qo'ygan muqova rasmi (ixtiyoriy).
+  coverMediaId String? @unique @map("cover_media_id") @db.Char(24)
+  title        String  @db.VarChar(200)
+  thumbnailUrl String? @map("thumbnail_url") @db.VarChar(300)
+  durationMs   Int?    @map("duration_ms")
+
+  activeKey String? @unique @map("active_key") @db.VarChar(40)
+
+  createdBy String    @map("created_by") @db.Char(24)
+  createdAt DateTime  @default(now()) @map("created_at")
+  deletedAt DateTime? @map("deleted_at")
+  deletedBy String?   @map("deleted_by") @db.Char(24)
+
+  category FeedCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+
+  @@index([audience, deletedAt, createdAt(sort: Desc)])
+  @@index([categoryId, audience, deletedAt])
+  @@map("feed_post")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// TO'LOV KUZATUVI — tyutor ota-ona bilan bog'lanadi, natijani yozadi
+// ═════════════════════════════════════════════════════════════════════
+//
+// ⚠️ BU MOLIYA EMAS (biznes qarori): "To'landi", chek, sana — faqat
+// KUZATUV yozuvi. O'quvchining hisobiga pul kirim qilinmaydi, balans va
+// qarz o'zgarmaydi; moliyaviy yozuvni ta'sischi yoki rahbar hisobotni
+// ko'rib o'zi kiritadi (`finance.md` qoidalari tegilmaydi).
+//
+// ⚠️ PLATFORMADA: tyutor va ta'sischi bir nechta filialni ko'radi.
+// `studentId` — filialdagi `User.id` (FK yo'q).
+
+enum CallOutcome {
+  reached
+  not_reached
+}
+
+enum PaymentState {
+  unpaid
+  promised
+  paid
+  left
+}
+
+/// Har aloqa yozuvi — faqat qo'shiladi, o'chirilmaydi (tarix).
+model TuitionCall {
+  id          String      @id @db.Char(24)
+  branchId    String      @map("branch_id") @db.Char(24)
+  classId     String      @map("class_id") @db.Char(24)
+  studentId   String      @map("student_id") @db.Char(24)
+  tutorId     String      @map("tutor_id") @db.Char(24)
+  /// Ilova UUID — qayta yuborishda dublikat yo'q.
+  clientId    String      @map("client_id") @db.VarChar(36)
+  /// `null` — faqat sana/izoh yozildi (qo'ng'iroqsiz, yuzma-yuz gaplashildi).
+  outcome     CallOutcome?
+  /// Ota-ona aytgan to'lov sanasi (har qanday natijada).
+  plannedDate DateTime?   @map("planned_date") @db.Date
+  note        String?     @db.VarChar(300)
+  /// O'sha paytdagi raqam (snapshot) — keyin o'zgarsa ham eski yozuv o'zgarmaydi.
+  parentPhone String?     @map("parent_phone") @db.VarChar(20)
+  createdAt   DateTime    @default(now()) @map("created_at")
+
+  @@unique([tutorId, clientId])
+  @@index([studentId, createdAt(sort: Desc)])
+  @@index([branchId, createdAt])
+  @@map("tuition_call")
+}
+
+/// Joriy holat — har o'quvchiga bitta qator.
+///
+/// ⚠️ `version` — real vaqt hodisasining tartibi: ilova eski versiyali
+/// hodisani e'tiborsiz qoldiradi (uzilish va qayta ulanishda tartib
+/// buzilmasin).
+model TuitionStatus {
+  studentId   String       @id @map("student_id") @db.Char(24)
+  branchId    String       @map("branch_id") @db.Char(24)
+  classId     String       @map("class_id") @db.Char(24)
+  state       PaymentState @default(unpaid)
+  plannedDate DateTime?    @map("planned_date") @db.Date
+  paidAt      DateTime?    @map("paid_at")
+  leftAt      DateTime?    @map("left_at")
+  /// Oxirgi qo'ng'iroq natijasi — ro'yxat kartasi uchun.
+  lastOutcome CallOutcome? @map("last_outcome")
+  lastNote    String?      @map("last_note") @db.VarChar(300)
+  lastCallAt  DateTime?    @map("last_call_at")
+  updatedBy   String       @map("updated_by") @db.Char(24)
+  version     Int          @default(1)
+  updatedAt   DateTime     @updatedAt @map("updated_at")
+
+  @@index([branchId, state, plannedDate])
+  @@index([classId, updatedAt(sort: Desc)])
+  @@map("tuition_status")
+}
+
+/// Chek — to'lov tasdig'i rasmi (har to'lov uchun bitta yoki undan ko'p).
+model TuitionReceipt {
+  id         String   @id @db.Char(24)
+  branchId   String   @map("branch_id") @db.Char(24)
+  classId    String   @map("class_id") @db.Char(24)
+  studentId  String   @map("student_id") @db.Char(24)
+  /// `MediaUpload`, purpose = tuition_receipt.
+  mediaId    String   @unique @map("media_id") @db.Char(24)
+  uploadedBy String   @map("uploaded_by") @db.Char(24)
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([studentId, createdAt(sort: Desc)])
+  @@index([branchId, createdAt])
+  @@map("tuition_receipt")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// OTA-ONA PIN'LARINI KO'RUVCHI — faqat server skripti yozadi
+// ═════════════════════════════════════════════════════════════════════
+//
+// ⚠️ API ORQALI O'ZGARMAYDI va rol/ruxsatga bog'liq EMAS: ta'sischi va admin
+// ham ko'rmaydi, owner-bypass ishlamaydi (`parentalVault.service.js`).
+// Kalit — USERNAME (biznes qarori): username o'zgarsa huquq yo'qoladi va
+// skript qayta ishga tushiriladi.
+model ParentalVaultViewer {
+  username    String    @id @db.VarChar(100)
+  /// Kodni noto'g'ri kiritishlar (5 xato → 15 daqiqa blok).
+  failedCount Int       @default(0) @map("failed_count")
+  lockedUntil DateTime? @map("locked_until")
+  addedAt     DateTime  @default(now()) @map("added_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  @@map("parental_vault_viewer")
 }
