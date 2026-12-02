@@ -57,7 +57,9 @@ const {
   validateUploadRequest,
   assertActualMatchesDeclared,
   buildMediaKey,
+  ruleFor,
 } = require("../helpers/socialMedia.helpers");
+const { readMvhdDurationMs } = require("../helpers/mp4Duration.helpers");
 
 /** Qayta ishlangan rasm formati — bitta joyda. */
 const PROCESSED_FORMAT = "webp";
@@ -109,7 +111,7 @@ async function createUpload({ actor, body }) {
   // Kadr-rasm FAQAT video uchun: ilova uni o'zi yuklaydi (server ffmpeg
   // ishlatmaydi). Rasmning thumbnail'i serverda hosil qilinadi.
   const thumbKey =
-    spec.kind === "video"
+    spec.kind === "video" || spec.kind === "video_note"
       ? buildMediaKey({
           prefix: config.socialMediaPrefix,
           ownerId: actor.id,
@@ -132,6 +134,8 @@ async function createUpload({ actor, body }) {
       width: spec.width,
       height: spec.height,
       durationMs: spec.durationMs,
+      fileName: spec.fileName,
+      purpose: spec.purpose,
       status: "pending",
     },
   });
@@ -216,7 +220,7 @@ async function completeUpload({ actor, uploadId }) {
   if (!head) throw new BadRequestError("Fayl Spaces'ga yuklanmagan");
 
   assertActualMatchesDeclared(
-    { declaredMime: row.mime, declaredSize: row.size, kind: row.kind },
+    { declaredMime: row.mime, declaredSize: row.size, kind: row.kind, purpose: row.purpose },
     head,
   );
 
@@ -224,8 +228,14 @@ async function completeUpload({ actor, uploadId }) {
 
   if (row.kind === "image") {
     patch = { ...patch, ...(await processImage(row)) };
-  } else if (row.kind === "video") {
+  } else if (row.kind === "video" || row.kind === "video_note") {
     patch = { ...patch, ...(await processVideoThumb(row)) };
+  }
+
+  // ⚠️ LENTA VIDEOSI: davomiylik FAYLDAN o'qiladi, mijozning soniga
+  // ishonilmaydi (biznes qarori, 2026-11-27 — 10 daqiqadan oshmaydi).
+  if (row.purpose === "feed" && row.kind === "video") {
+    patch.durationMs = await assertFeedVideoDuration(row, head.size);
   }
 
   const updated = await platformPrisma.mediaUpload.update({
@@ -323,6 +333,43 @@ async function processVideoThumb(row) {
     logger.warn(`[social] video kadr-rasmini o'qishda xato: ${error.message}`);
     return {};
   }
+}
+
+/** Lenta videosining eng uzun davomiyligi (ms). */
+const FEED_VIDEO_MAX_MS = ruleFor("video", "feed").maxMs;
+/** `moov` qidiriladigan bo'lak: boshidan va oxiridan. */
+const PROBE_HEAD_BYTES = 512 * 1024;
+const PROBE_TAIL_BYTES = 8 * 1024 * 1024;
+
+/**
+ * LENTA VIDEOSI ≤ 10 DAQIQA — fayldan tekshiriladi.
+ *
+ * ⚠️ ANIQLAB BO'LMASA HAM RAD ETILADI: "aniqlab bo'lmadi — o'tkazib
+ * yuboramiz" degan qoida chegarani chetlab o'tish yo'li bo'lardi.
+ *
+ * @returns {Promise<number>} haqiqiy davomiylik (ms)
+ */
+async function assertFeedVideoDuration(row, size) {
+  let durationMs = readMvhdDurationMs(
+    await fileStorage.getObjectRange(row.key, { start: 0, end: PROBE_HEAD_BYTES - 1 }),
+  );
+  if (durationMs == null && size > PROBE_HEAD_BYTES) {
+    durationMs = readMvhdDurationMs(
+      await fileStorage.getObjectRange(row.key, { suffix: Math.min(size, PROBE_TAIL_BYTES) }),
+    );
+  }
+
+  if (durationMs == null) {
+    const error = new BadRequestError("Video davomiyligini aniqlab bo'lmadi — MP4 yoki MOV yuklang");
+    error.details = { code: "FEED_VIDEO_UNREADABLE" };
+    throw error;
+  }
+  if (durationMs > FEED_VIDEO_MAX_MS) {
+    const error = new BadRequestError("Video 10 daqiqadan oshmasin");
+    error.details = { code: "FEED_VIDEO_TOO_LONG", durationMs, maxMs: FEED_VIDEO_MAX_MS };
+    throw error;
+  }
+  return durationMs;
 }
 
 /**
@@ -434,6 +481,7 @@ async function present(row) {
     height: row.height,
     durationMs: row.durationMs,
     blurhash: row.blurhash,
+    fileName: row.fileName || null,
     // Lokal rejimda imzo yo'q — server o'zi tarqatadigan yo'l beriladi.
     url: url || `/api/social/media/${row.id}`,
     thumbUrl: row.thumbKey ? thumbUrl || `/api/social/media/${row.id}?thumb=1` : null,

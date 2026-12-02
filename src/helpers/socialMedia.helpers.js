@@ -17,15 +17,30 @@
  * guruhiga zip tashlab yuborardi.
  */
 
-const { BadRequestError } = require("../utils/errors");
+const { BadRequestError, ForbiddenError } = require("../utils/errors");
 
 const MB = 1024 * 1024;
 
-/** Yuklanadigan faylning maqsadi — chegaralar shunga ham bog'liq. */
-const PURPOSES = Object.freeze(["story", "chat", "avatar"]);
+/**
+ * Yuklanadigan faylning maqsadi — chegaralar shunga ham bog'liq.
+ *
+ * `feed` — ta'lim videolari lentasiga o'z video fayli (`feed.service.js`),
+ * `tuition_receipt` — to'lov cheki rasmi (`tuition.service.js`).
+ */
+const PURPOSES = Object.freeze(["story", "chat", "avatar", "feed", "tuition_receipt"]);
 
 /** `MediaKind` enumi bilan AYNI qiymatlar (prisma/platform/schema.prisma). */
-const KINDS = Object.freeze(["image", "video", "file", "voice"]);
+const KINDS = Object.freeze(["image", "video", "file", "voice", "video_note"]);
+
+/**
+ * O'QUVCHI NIMA YUKLAY OLADI — faqat sinf guruhiga ovoz va rasm.
+ *
+ * ⚠️ OQ RO'YXAT (biznes qarori, 2026-11-27): istoriya va avatar uchun
+ * yuklash o'quvchiga YOPIQ. Media yo'llari o'quvchiga ochilganda (sinf
+ * chatidagi ovoz va rasm uchun) bu tekshiruv bo'lmasa, o'quvchi istoriya
+ * yoki avatar maqsadida ham fayl yuklay olardi.
+ */
+const STUDENT_UPLOADS = Object.freeze({ chat: ["voice", "image"] });
 
 /**
  * MIME → kengaytma. ⚠️ Kengaytma MIJOZNING fayl nomidan OLINMAYDI:
@@ -37,6 +52,7 @@ const MIME_EXTENSION = Object.freeze({
   "image/png": "png",
   "image/webp": "webp",
   "video/mp4": "mp4",
+  "video/quicktime": "mov",
   "audio/m4a": "m4a",
   "audio/mp4": "m4a",
   "audio/x-m4a": "m4a",
@@ -74,7 +90,7 @@ const KIND_RULES = Object.freeze({
     // cheklamaydi — faqat xatoni YUKLASHDAN OLDIN beradi.
     mimes: ["image/jpeg", "image/png", "image/webp"],
     maxBytes: 10 * MB,
-    purposes: ["story", "chat", "avatar"],
+    purposes: ["story", "chat", "avatar", "feed", "tuition_receipt"],
     staffOnly: false,
   },
   video: {
@@ -82,10 +98,24 @@ const KIND_RULES = Object.freeze({
     mimes: ["video/mp4"],
     maxBytes: 25 * MB,
     maxMs: 60 * 1000,
-    purposes: ["story", "chat"],
+    purposes: ["story", "chat", "feed"],
     // ⚠️ O'quvchi video yubormaydi (`.claude/rules` — sinf guruhi qoidalari):
     // 25 MB lik fayl sinf guruhida tarqatma kanalga aylanardi.
     staffOnly: true,
+  },
+  /**
+   * DUMALOQ VIDEO XABAR — kvadrat (480×480), ≤ 60 s, ≤ 8 MB.
+   * ⚠️ Kvadratlik TEKSHIRILADI: ilova uni doira ichida chizadi, to'rtburchak
+   * video esa chetlari kesilib, yuzning yarmi ko'rinmay qolardi.
+   */
+  video_note: {
+    label: "Video xabar",
+    mimes: ["video/mp4"],
+    maxBytes: 8 * MB,
+    maxMs: 60 * 1000,
+    purposes: ["chat"],
+    staffOnly: true,
+    square: true,
   },
   voice: {
     label: "Ovozli xabar",
@@ -113,6 +143,28 @@ const KIND_RULES = Object.freeze({
     staffOnly: true,
   },
 });
+
+/**
+ * MAQSADGA QARAB CHEGARA — tur qoidasining ustiga yoziladi.
+ *
+ * ⚠️ LENTA VIDEOSI ISTORIYADAN KATTA (biznes qarori, 2026-11-27): dars
+ * videosi 10 daqiqagacha bo'ladi va telefon kamerasi `mov` ham beradi.
+ * Istoriya chegarasini ko'tarib bo'lmaydi (u 60 s va 25 MB), shuning
+ * uchun chegara MAQSADGA bog'lanadi.
+ */
+const PURPOSE_LIMITS = Object.freeze({
+  feed: {
+    video: { mimes: ["video/mp4", "video/quicktime"], maxBytes: 500 * MB, maxMs: 600 * 1000 },
+  },
+});
+
+/** Tur + maqsad uchun AMALDAGI qoida. */
+function ruleFor(kind, purpose) {
+  const base = KIND_RULES[kind];
+  if (!base) return null;
+  const override = PURPOSE_LIMITS[purpose]?.[kind];
+  return override ? { ...base, ...override } : base;
+}
 
 /** Avatar faylining alohida chegarasi (`image` dan qattiqroq). */
 const AVATAR_MAX_BYTES = 5 * MB;
@@ -162,7 +214,7 @@ function validateUploadRequest(input = {}, actor = {}) {
   }
 
   const kind = String(input.kind || "").trim();
-  const rule = KIND_RULES[kind];
+  const rule = ruleFor(kind, purpose);
   if (!rule) {
     throw new BadRequestError(`Fayl turi noto'g'ri — ${KINDS.join(" / ")}`);
   }
@@ -171,8 +223,13 @@ function validateUploadRequest(input = {}, actor = {}) {
     throw new BadRequestError(`${rule.label} bu bo'limga yuklanmaydi`);
   }
 
+  // ⚠️ 403, 400 EMAS: so'rov to'g'ri, faqat bu odamga yopiq. Turga xos
+  // sabab (video, fayl) umumiy sababdan OLDIN — odam aniq javob ko'rsin.
   if (rule.staffOnly && actor.isStaff === false) {
-    throw new BadRequestError(`${rule.label} yuborish faqat xodimlar uchun`);
+    throw new ForbiddenError(`${rule.label} yuborish faqat xodimlar uchun`);
+  }
+  if (actor.isStaff === false && !STUDENT_UPLOADS[purpose]?.includes(kind)) {
+    throw new ForbiddenError("O'quvchi faqat sinf guruhiga ovozli xabar va rasm yubora oladi");
   }
 
   const mime = String(input.mime || "").toLowerCase().trim();
@@ -199,16 +256,38 @@ function validateUploadRequest(input = {}, actor = {}) {
     );
   }
 
+  const width = toPositiveInt(input.width);
+  const height = toPositiveInt(input.height);
+  if (rule.square && width && height && width !== height) {
+    throw new BadRequestError(`${rule.label} kvadrat bo'lishi kerak (masalan 480×480)`);
+  }
+
   return {
     kind,
     mime,
     size,
     purpose,
-    width: toPositiveInt(input.width),
-    height: toPositiveInt(input.height),
+    width,
+    height,
     durationMs,
+    fileName: cleanFileName(input.fileName),
     extension: MIME_EXTENSION[mime],
   };
+}
+
+/**
+ * Asl fayl nomi — faqat KO'RSATISH uchun (chatdagi hujjat pufagi).
+ * ⚠️ Yo'l qismi kesiladi va boshqaruv belgilari olib tashlanadi: nom
+ * ekranda chiziladi va kalitga hech qachon kirmaydi.
+ */
+function cleanFileName(value) {
+  if (value == null) return null;
+  const name = String(value)
+    .split(/[\\/]/)
+    .pop()
+    .replace(/[\u0000-\u001f\u007f]/g, "")
+    .trim();
+  return name ? name.slice(0, 200) : null;
 }
 
 /**
@@ -224,7 +303,7 @@ function validateUploadRequest(input = {}, actor = {}) {
  * @param {{size?: number, contentType?: string|null}} actual
  */
 function assertActualMatchesDeclared(declared, actual = {}) {
-  const rule = KIND_RULES[declared.kind];
+  const rule = ruleFor(declared.kind, declared.purpose);
   const size = Number(actual.size);
 
   if (!Number.isFinite(size) || size <= 0) {
@@ -296,7 +375,11 @@ module.exports = {
   PURPOSES,
   KINDS,
   KIND_RULES,
+  PURPOSE_LIMITS,
+  STUDENT_UPLOADS,
   MIME_EXTENSION,
+  ruleFor,
+  cleanFileName,
   AVATAR_MAX_BYTES,
   AVATAR_SIZE,
   IMAGE_MAX_WIDTH,
