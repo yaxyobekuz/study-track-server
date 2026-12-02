@@ -41,6 +41,11 @@ const FILE_MIME_TYPES = {
   // keladi — Chrome/Firefox `audio/webm` (ba'zan `video/webm`), Safari
   // `audio/mp4` yuboradi. `audio` kengaytirilsa, mavjud yuklash yo'llari
   // ham jimgina yangi turlarni qabul qilib ketardi.
+  // ⚠️ IJTIMOIY QATLAMNING OVOZLI XABARI (lokal dev, multipart yo'li):
+  // mobil ilova ovozni `audio/m4a` deb e'lon qiladi va u `audio` ro'yxatida
+  // yo'q edi. `audio` kengaytirilmaydi (yuqoridagi sabab) — ro'yxat
+  // `socialMedia.helpers.js` dagi `voice` qoidasi bilan AYNI.
+  socialAudio: ["audio/m4a", "audio/mp4", "audio/x-m4a", "audio/aac", "audio/ogg"],
   voice: [
     "audio/webm",
     "video/webm",
@@ -64,6 +69,7 @@ const CATEGORY_LABELS = {
   json: "JSON fayl",
   spreadsheet: "jadval (XLSX, XLS, CSV)",
   voice: "ovozli xabar (WEBM, OGG, MP3, M4A, WAV)",
+  socialAudio: "ovozli xabar (M4A, AAC, OGG)",
 };
 
 /** "Faqat jadval (XLSX, XLS, CSV) yuklash mumkin" ko'rinishidagi xabar. */

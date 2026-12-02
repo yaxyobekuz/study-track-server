@@ -36,7 +36,7 @@ const REASON_MAX = 300;
  *
  * @param {{actor: object, body: {targetType: string, targetId: string, reason: string}}} input
  */
-async function create({ actor, body = {} }) {
+async function create({ actor, viewer = null, body = {} }) {
   const targetType = String(body.targetType || "");
   if (!TARGET_TYPES.includes(targetType)) {
     throw new BadRequestError(`Nishon turi noto'g'ri — ${TARGET_TYPES.join(" / ")}`);
@@ -48,6 +48,7 @@ async function create({ actor, body = {} }) {
   if (!reason) throw new BadRequestError("Sabab majburiy");
 
   await assertTargetExists(targetType, targetId);
+  if (viewer && viewer.kind !== "staff") await assertFamilyCanReport(viewer, targetType, targetId);
 
   const existing = await platformPrisma.contentReport.findUnique({
     where: {
@@ -68,6 +69,39 @@ async function create({ actor, body = {} }) {
   await notifyModerators(targetType, targetId);
 
   return { id: report.id, created: true };
+}
+
+/**
+ * O'QUVCHI VA OTA-ONA FAQAT O'ZI KO'RADIGAN NARSAGA shikoyat qiladi.
+ *
+ * ⚠️ Izohga — yo'q (ular izohni umuman ko'rmaydi). Istoriyaga — faqat
+ * ko'rinadiganiga; xabarga — faqat o'quvchi a'zo bo'lgan sinf guruhida
+ * (ota-ona chatda yo'q). Aks holda shikoyat oynasi "bu id bormi" degan
+ * savolga javob beradigan tekshiruv yo'li bo'lib qolardi.
+ */
+async function assertFamilyCanReport(viewer, targetType, targetId) {
+  if (targetType === "story") {
+    const story = await platformPrisma.story.findUnique({ where: { id: targetId } });
+    // eslint-disable-next-line global-require
+    await require("./story.service").assertCanSee(story, viewer);
+    return;
+  }
+  if (targetType === "message" && viewer.kind === "student") {
+    const message = await platformPrisma.message.findUnique({
+      where: { id: targetId },
+      select: { conversationId: true },
+    });
+    const member = message
+      ? await platformPrisma.conversationMember.findUnique({
+          where: {
+            conversationId_userId: { conversationId: message.conversationId, userId: viewer.id },
+          },
+          select: { leftAt: true },
+        })
+      : null;
+    if (member && !member.leftAt) return;
+  }
+  throw new ForbiddenError("Bu narsaga shikoyat qila olmaysiz");
 }
 
 /**

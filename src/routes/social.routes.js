@@ -1,10 +1,8 @@
 /**
  * ISTORIYALAR, MEDIA VA SHIKOYATLAR — `/api/social/*`.
  *
- * ⚠️ BUTUN ROUTER XODIMLAR UCHUN. Darvoza `router.use` da bir marta
- * qo'yiladi: har endpointga alohida yozilsa, keyin qo'shilgan bitta yo'l
- * jimgina o'quvchiga ochilib ketardi (`finance.md` §15 bilan AYNI
- * mulohaza — darvoza BITTA joyda).
+ * ⚠️ SUKUT — FAQAT XODIM. O'quvchi va ota-onaga ochiq yo'llar fayl
+ * o'rtasidagi `router.use(staffOnly)` dan OLDIN aniq sanab o'tilgan.
  *
  * ⚠️ RUXSAT KALITI YO'Q (`stories.moderate` dan tashqari): huquq XODIM
  * BO'LISHDAN keladi — `/tutor-groups/my` va `/class-leaders/my` bilan
@@ -49,48 +47,76 @@ const viewLimiter = perUser(30, 60_000, "Juda ko'p so'rov, biroz kuting");
 const uploadLimiter = perUser(30, 60_000, "Juda ko'p fayl yuklandi, biroz kuting");
 
 router.use(protect);
-
-// ⚠️ IKKI DARVOZA, BITTA JOYDA: bo'lim shu filialda yoqilganmi (pilot
-// bayrog'i) va odam xodimmi (ota-ona kanali ham shu yerda to'siladi).
 router.use((req, res, next) => {
   socialAccess.assertEnabled(req.branch);
-  socialAccess.assertStaff(req.user, req.sessionChannel);
   next();
 });
 
+/**
+ * ⚠️ UCH XIL ODAM, UCH DARVOZA (biznes qarori, 2026-11-27):
+ *   `noParent`   — xodim va o'quvchi (sinf chatidagi ovoz/rasm uchun);
+ *                  o'quvchi nimani yuklay olishi `socialMedia.helpers.js`
+ *                  (`STUDENT_UPLOADS`) da;
+ *   `anyViewer`  — xodim, o'quvchi va ota-ona: istoriyani ko'rish, layk,
+ *                  shikoyat. Nimani ko'rishi `story.service.js` da;
+ *   `staffOnly`  — QOLGAN HAMMASI.
+ *
+ * ⚠️ SUKUT — XODIM: ochiq yo'llar yuqorida ANIQ sanab o'tiladi, keyin
+ * `router.use(staffOnly)` turadi. Keyin qo'shilgan har bir yo'l o'z-o'zidan
+ * faqat xodimga ochiq bo'ladi — unutilgan darvoza o'quvchiga yo'l ochmaydi
+ * (`finance.md` §15 bilan AYNI mulohaza: darvoza BITTA joyda).
+ */
+const staffOnly = (req, res, next) => {
+  socialAccess.assertStaff(req.user, req.sessionChannel);
+  next();
+};
+const noParent = (req, res, next) => {
+  socialAccess.assertNotParentChannel(req.sessionChannel);
+  next();
+};
+
 /* ─────────────────────────── MEDIA ─────────────────────────── */
 
-router.post("/uploads", uploadLimiter, controller.createUpload);
-router.post("/uploads/:id/complete", validateObjectId("id"), controller.completeUpload);
+router.post("/uploads", noParent, uploadLimiter, controller.createUpload);
+router.post("/uploads/:id/complete", noParent, validateObjectId("id"), controller.completeUpload);
 // LOKAL DEV: presign bo'lmaganda ilova faylni serverga yuboradi.
 // ⚠️ `createSingleFileUpload` MAJBURIY (bare `multer` EMAS): u filial
 // kontekstini saqlaydi (`fileUpload.middleware.js` izohi).
 router.post(
   "/uploads/:id/binary",
+  noParent,
   validateObjectId("id"),
   ...createSingleFileUpload({
     fieldName: "file",
-    categories: ["image", "video", "audio", "document"],
+    categories: ["image", "video", "socialAudio", "document"],
   }),
   controller.putBinary,
 );
+// Kim ochishi `controller.getMedia` da (egasi / istoriya / lenta / suhbat a'zosi).
 router.get("/media/:id", validateObjectId("id"), controller.getMedia);
 
-/* ─────────────────────────── ISTORIYALAR ─────────────────────────── */
+/* ───────────── ISTORIYALAR — xodim, o'quvchi va ota-ona ───────────── */
 
 // ⚠️ STATIK YO'LLAR `/:id` DAN OLDIN: aks holda "feed" va "quota"
-// istoriya id si sifatida o'qilardi (`/class-leaders/my` bilan AYNI qoida).
+// istoriya id si sifatida o'qilardi.
 router.get("/stories/feed", controller.getFeed);
-router.get("/stories/quota", controller.getQuota);
+router.get("/stories/quota", staffOnly, controller.getQuota);
 router.post("/stories/views", viewLimiter, controller.recordViews);
+router.post("/stories", staffOnly, controller.createStory);
 
-router.post("/stories", controller.createStory);
 router.get("/stories/:id", validateObjectId("id"), controller.getStory);
-router.delete("/stories/:id", validateObjectId("id"), controller.deleteStory);
-
 router.post("/stories/:id/like", validateObjectId("id"), likeLimiter, controller.likeStory);
 router.delete("/stories/:id/like", validateObjectId("id"), likeLimiter, controller.unlikeStory);
+router.get("/users/:userId/stories", validateObjectId("userId"), controller.getUserStories);
 
+// Shikoyat — o'quvchi va ota-ona ham (faqat o'zi ko'radigan narsaga).
+router.post("/reports", controller.createReport);
+
+/* ───────────────────── QOLGANI — FAQAT XODIM ───────────────────── */
+
+router.use(staffOnly);
+
+router.delete("/stories/:id", validateObjectId("id"), controller.deleteStory);
 router.get("/stories/:id/viewers", validateObjectId("id"), controller.listViewers);
 router.get("/stories/:id/likes", validateObjectId("id"), controller.listLikes);
 router.get("/stories/:id/comments", validateObjectId("id"), controller.listComments);
@@ -100,6 +126,13 @@ router.post(
   commentLimiter,
   controller.addComment,
 );
+router.patch(
+  "/stories/:id/comments/:commentId",
+  validateObjectId("id"),
+  validateObjectId("commentId"),
+  commentLimiter,
+  controller.editComment,
+);
 router.delete(
   "/stories/:id/comments/:commentId",
   validateObjectId("id"),
@@ -107,9 +140,6 @@ router.delete(
   controller.deleteComment,
 );
 
-/* ─────────────────────────── PROFIL ─────────────────────────── */
-
-router.get("/users/:userId/stories", validateObjectId("userId"), controller.getUserStories);
 // Nomaqbul profil rasmini olib tashlash — moderator huquqi
 router.delete(
   "/users/:userId/avatar",
@@ -118,9 +148,6 @@ router.delete(
   controller.removeUserAvatar,
 );
 
-/* ─────────────────────────── SHIKOYATLAR ─────────────────────────── */
-
-router.post("/reports", controller.createReport);
 router.get(
   "/reports",
   authorizePermission(PERMISSIONS.STORIES_MODERATE),

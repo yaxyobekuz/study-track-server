@@ -1,30 +1,33 @@
 /**
- * ISTORIYALAR — xodimlarning kunlik rasm/video lentasi.
+ * ISTORIYALAR — xodimlarning kunlik rasm/video/matn lentasi.
  *
  * Qoida bitta jumlada:
  *
  * > Xodim kuniga 3 ta istoriya qo'yadi; u 24 soat LENTADA turadi, keyin
  * > muallif PROFILIDA doimiy qoladi va faqat muallifning o'z qo'li bilan
- * > yo'qoladi.
+ * > yo'qoladi. O'quvchi va ota-ona uni faqat KO'RADI va LAYK bosadi.
  *
  * ⚠️ KUNLIK LIMIT POYGASIZ BO'LISHI SHART. Ikki tugmani bir vaqtda bosish
  * (yoki ikki telefon) 4-chi istoriya bermasligi kerak, shuning uchun
- * sanoq ADVISORY LOCK ichida bajariladi: `count` → tekshir → `insert`
- * ketma-ketligi qulfsiz bo'lsa, ikkala so'rov ham "2 ta bor" deb ko'rib,
- * ikkalasi ham yozib ketardi.
+ * sanoq ADVISORY LOCK ichida bajariladi.
  *
  * ⚠️ O'CHIRILGANI HAM HISOBLANADI. Aks holda "qo'y → o'chir → qo'y"
- * bilan limitni cheksiz aylanib o'tib bo'lardi. Shuning uchun qator
- * O'CHIRILMAYDI (`deletedAt` qo'yiladi) va sanoqdan chiqmaydi.
+ * bilan limitni cheksiz aylanib o'tib bo'lardi. Matnli istoriya ham
+ * o'sha 3 taga kiradi.
  *
  * ⚠️ KUN — TOSHKENT KUNI (`tashkentDayKey`, `helpers/lessonHours.js`).
- * `new Date().toISOString().slice(0,10)` ISHLATILMAYDI: u UTC kuni va
- * 00:30 da qo'yilgan istoriya kechagi hisobga tushib, odamga qo'shimcha
- * imkon berardi.
  *
- * ⚠️ KO'RGANLAR VA LAYKLAR RO'YXATI — FAQAT MUALLIFGA (va moderatorga),
- * IZOHLAR esa hammaga (biznes qarori, 2026-11-26). Boshqalar faqat SONni
- * ko'radi — Telegramdagidek.
+ * ⚠️ KIM NIMANI KO'RADI (biznes qarori, 2026-11-27) — `viewer.kind`:
+ *   staff   — hamma istoriya; izohlarni o'qiydi va yozadi;
+ *   student — faqat `audience = everyone` va muallif O'Z filialida
+ *   parent    ishlaydigan istoriyalar; ko'radi va layk bosadi, xolos:
+ *             izoh yo'q (403), sonlar umuman kelmaydi.
+ * Ota-ona va bola BITTA `userId` — ularni faqat seans kanali ajratadi,
+ * shuning uchun ko'rish/layk kaliti `viewerKind` ni ham o'z ichiga oladi.
+ *
+ * ⚠️ SONLAR (layk, izoh): istoriya AKTIV (24 soat) paytida hamma xodimga,
+ * keyin (profilda) faqat muallifga. Ko'rganlar soni va ro'yxati — faqat
+ * muallif va moderatorga.
  */
 
 const platformPrisma = require("../config/platformPrisma");
@@ -62,14 +65,22 @@ const LIST_LIMIT_MAX = 100;
 /** Xato kodi — mobil ilova shu bo'yicha oyna ko'rsatadi. */
 const DAILY_LIMIT_CODE = "STORY_DAILY_LIMIT";
 
+/** Matnli istoriya: yozuv chegarasi va tayyor fonlar (`bg01`…`bg12`). */
+const STORY_TEXT_MAX = 300;
+const STORY_BACKGROUNDS = Object.freeze(
+  Array.from({ length: 12 }, (_, i) => `bg${String(i + 1).padStart(2, "0")}`),
+);
+
+const AUDIENCES = Object.freeze(["everyone", "staff"]);
+const VIEWER_KINDS = Object.freeze(["staff", "student", "parent"]);
+
 /* ───────────────────────────── KVOTA ───────────────────────────── */
 
 /**
  * Toshkent kunining TUGASHI (UTC instant) — limit qachon tiklanadi.
  *
  * ⚠️ Mahalliy `setHours` ISHLATILMAYDI: server mintaqasi UTC bo'lsa ham,
- * Toshkent yarim tuni UTC da 19:00. Hisob `tashkentDayKey` bilan AYNI
- * usulda (+5 soat) olinadi.
+ * Toshkent yarim tuni UTC da 19:00.
  *
  * @param {Date} [at]
  * @returns {Date}
@@ -108,16 +119,53 @@ async function getQuota(actor) {
 /* ──────────────────────────── YARATISH ──────────────────────────── */
 
 /**
+ * So'rov tanasidan istoriya ma'lumoti — media yoki matnli.
+ *
+ * ⚠️ IKKI SHAKL ARALASHMAYDI: `uploadId` bilan `text` birga kelsa — xato.
+ * Aks holda ilovadagi xato rasmli istoriyaga ko'rinmas yozuv qo'shib
+ * yuborardi.
+ */
+function parseStoryBody(body = {}) {
+  const uploadId = String(body.uploadId || "").trim();
+  const hasText = body.text != null && String(body.text).trim() !== "";
+
+  const audience = body.audience == null ? "everyone" : String(body.audience);
+  if (!AUDIENCES.includes(audience)) {
+    throw new BadRequestError("Auditoriya noto'g'ri — everyone yoki staff");
+  }
+
+  if (uploadId && hasText) {
+    throw new BadRequestError("Istoriya yoki rasm/video, yoki matnli bo'ladi — ikkalasi birga emas");
+  }
+
+  if (hasText) {
+    const text = cleanText(body.text, STORY_TEXT_MAX);
+    const background = String(body.background || "").trim();
+    if (!STORY_BACKGROUNDS.includes(background)) {
+      throw new BadRequestError("Fon kodi noto'g'ri — bg01 … bg12 dan biri");
+    }
+    return { type: "text", text, background, caption: null, uploadId: null, audience };
+  }
+
+  if (!uploadId) throw new BadRequestError("Fayl tanlanmagan yoki matn yozilmagan");
+  return {
+    type: "media",
+    uploadId,
+    caption: cleanText(body.caption, STORY_CAPTION_MAX),
+    text: null,
+    background: null,
+    audience,
+  };
+}
+
+/**
  * Istoriya qo'yadi.
  *
- * @param {{ actor: object, branchId: string, body: {uploadId: string, caption?: string} }} input
+ * @param {{ actor: object, branchId: string, body: object }} input
  * @returns {Promise<object>}
  */
 async function createStory({ actor, branchId, body = {} }) {
-  const uploadId = String(body.uploadId || "").trim();
-  if (!uploadId) throw new BadRequestError("Fayl tanlanmagan");
-
-  const caption = cleanText(body.caption, STORY_CAPTION_MAX);
+  const input = parseStoryBody(body);
   const dayKey = tashkentDayKey(new Date());
   const limit = config.storyDailyLimit;
 
@@ -134,19 +182,25 @@ async function createStory({ actor, branchId, body = {} }) {
       throw error;
     }
 
-    const media = await mediaService.attachUploadInTx(tx, {
-      uploadId,
-      ownerId: String(actor.id),
-      kind: ["image", "video"],
-    });
+    const media = input.uploadId
+      ? await mediaService.attachUploadInTx(tx, {
+          uploadId: input.uploadId,
+          ownerId: String(actor.id),
+          kind: ["image", "video"],
+        })
+      : null;
 
     const now = new Date();
     return tx.story.create({
       data: {
         authorId: String(actor.id),
         authorBranchId: String(branchId),
-        mediaId: media.id,
-        caption,
+        type: input.type,
+        audience: input.audience,
+        mediaId: media?.id || null,
+        caption: input.caption,
+        text: input.text,
+        background: input.background,
         dayKey,
         expiresAt: new Date(now.getTime() + FEED_TTL_MS),
       },
@@ -157,22 +211,52 @@ async function createStory({ actor, branchId, body = {} }) {
   // ⚠️ YANGI ISTORIYA UCHUN PUSH YUBORILMAYDI (biznes qarori): 60 xodim
   // kuniga 3 ta qo'ysa, bu kuniga 180 bildirishnoma bo'lardi. Lentada
   // halqa yonishi yetarli — u socket orqali darhol keladi.
-  const card = await socialAccess.loadUserCard(actor.id);
-  emitter.emitToUsers(await staffAudience(actor.id), "story:new", {
-    story: await presentStory(story, { viewerId: actor.id, isAuthor: true }),
-    author: card,
+  const author = await socialAccess.loadUserCard(actor.id);
+  const presented = await presentStory(story, { viewer: authorViewer(actor) });
+  emitter.emitToUsers(await storyAudience(story, actor.id), "story:new", {
+    story: presented,
+    author,
   });
 
-  return presentStory(story, { viewerId: actor.id, isAuthor: true });
+  return presented;
+}
+
+/** Muallifning o'zi — javob shakli uchun. */
+const authorViewer = (actor) => ({ id: String(actor.id), kind: "staff", isModerator: false });
+
+/**
+ * Hodisani kimga yuborish kerak.
+ *
+ * Xodimlar — hamma (istoriya butun tarmoqqa ko'rinadi). `everyone`
+ * istoriyada qo'shimcha: muallif ishlaydigan filiallarning o'quvchilari
+ * (ota-ona ilovasi bola bilan bir `userId`, socket xonasi ham bitta).
+ *
+ * @param {{audience: string, authorId: string}} story
+ * @param {string} [exceptId]
+ * @returns {Promise<string[]>}
+ */
+async function storyAudience(story, exceptId = null) {
+  const ids = new Set(await staffAudience(exceptId));
+  if (story.audience === "everyone") {
+    const branches = await authorBranchIds(story.authorId);
+    if (branches.length) {
+      const students = await platformPrisma.userDirectory.findMany({
+        where: {
+          role: "student",
+          isActive: true,
+          isArchived: false,
+          branchId: { in: branches },
+        },
+        select: { id: true },
+      });
+      for (const row of students) ids.add(row.id);
+    }
+  }
+  return [...ids];
 }
 
 /**
- * Hodisani kimga yuborish kerak — lentani ko'radigan BARCHA xodimlar.
- *
- * ⚠️ O'QUVCHI CHIQARIB TASHLANADI: istoriya xodimlar muhiti
- * (`socialAccess.js`). Ro'yxat katalogdan olinadi, chunki xodim bir
- * nechta filialda bo'lishi mumkin va filial bazasidan yig'ilsa
- * takrorlanib ketardi.
+ * Lentani ko'radigan BARCHA xodimlar.
  *
  * @param {string} [exceptId] - o'zini chiqarib tashlash (`story:new` da)
  * @returns {Promise<string[]>}
@@ -185,51 +269,152 @@ async function staffAudience(exceptId = null) {
   return rows.map((r) => r.id).filter((id) => id !== String(exceptId || ""));
 }
 
+/* ───────────────────── O'QUVCHI / OTA-ONA QAMROVI ───────────────────── */
+
+/**
+ * Muallif qaysi filiallarda ishlaydi (uy filiali ham).
+ *
+ * ⚠️ OWNER HAMMA FILIALDA (root `CLAUDE.md`): u har filial schema'sida
+ * biriktirish yozuvisiz mavjud, ya'ni `user_branch_access` da qatori
+ * bo'lmasligi mumkin.
+ */
+async function authorBranchIds(authorId) {
+  const [dir, access] = await Promise.all([
+    platformPrisma.userDirectory.findUnique({
+      where: { id: String(authorId) },
+      select: { branchId: true, role: true },
+    }),
+    platformPrisma.userBranchAccess.findMany({
+      where: { userId: String(authorId) },
+      select: { branchId: true },
+    }),
+  ]);
+  if (!dir) return [];
+  if (dir.role === "owner") {
+    const all = await platformPrisma.branch.findMany({ select: { id: true } });
+    return all.map((b) => b.id);
+  }
+  return [...new Set([dir.branchId, ...access.map((a) => a.branchId)])];
+}
+
+/**
+ * Berilgan mualliflardan qaysilari `branchId` filialida ishlaydi.
+ *
+ * ⚠️ BITTA SO'ROV JUFTI, N+1 YO'Q: lenta 300 muallifni bir vaqtda
+ * tekshiradi.
+ *
+ * @param {string[]} authorIds
+ * @param {string} branchId
+ * @returns {Promise<Set<string>>}
+ */
+async function authorsWorkingIn(authorIds, branchId) {
+  const ids = [...new Set(authorIds.map(String))];
+  if (ids.length === 0 || !branchId) return new Set();
+
+  const [dirs, access] = await Promise.all([
+    platformPrisma.userDirectory.findMany({
+      where: { id: { in: ids } },
+      select: { id: true, branchId: true, role: true },
+    }),
+    platformPrisma.userBranchAccess.findMany({
+      where: { userId: { in: ids }, branchId: String(branchId) },
+      select: { userId: true },
+    }),
+  ]);
+
+  const result = new Set(access.map((a) => a.userId));
+  for (const d of dirs) {
+    if (d.branchId === String(branchId) || d.role === "owner") result.add(d.id);
+  }
+  return result;
+}
+
+/**
+ * Istoriya shu odamga ko'rinadimi.
+ *
+ * ⚠️ O'QUVCHIGA "YO'Q" DEGANI 404, 403 EMAS: 403 istoriya BORLIGINI
+ * aytib qo'yardi ("faqat xodimlarga" istoriyalarni id bo'yicha sanab
+ * chiqish yo'li).
+ */
+async function assertCanSee(story, viewer) {
+  if (viewer.kind === "staff") return;
+  if (story.audience !== "everyone") throw new NotFoundError("Istoriya topilmadi");
+  const allowed = await authorsWorkingIn([story.authorId], viewer.branchId);
+  if (!allowed.has(story.authorId)) throw new NotFoundError("Istoriya topilmadi");
+}
+
+/**
+ * «MENING USTOZLARIM» — o'quvchining sinf guruhlaridagi xodimlar
+ * (dars beradiganlar, sinf rahbari, tyutor).
+ *
+ * ⚠️ MANBA — SINF GURUHI A'ZOLIGI (platforma): u `classChat.service.js`
+ * sinxroni bilan AYNI qoidada yuritiladi, ya'ni filial bazasiga qayta
+ * borib ikkinchi "ustozlar ro'yxati" yozilmaydi.
+ */
+async function myTeacherIds(studentId) {
+  const mine = await platformPrisma.conversationMember.findMany({
+    where: { userId: String(studentId), leftAt: null, conversation: { type: "class" } },
+    select: { conversationId: true },
+  });
+  if (mine.length === 0) return new Set();
+
+  const admins = await platformPrisma.conversationMember.findMany({
+    where: {
+      conversationId: { in: mine.map((m) => m.conversationId) },
+      leftAt: null,
+      role: { in: ["admin", "owner"] },
+    },
+    select: { userId: true },
+  });
+  return new Set(admins.map((a) => a.userId));
+}
+
 /* ─────────────────────────────── LENTA ─────────────────────────────── */
 
 /**
  * BOSH SAHIFADAGI LENTA — muallif bo'yicha guruhlangan aktiv istoriyalar.
  *
- * Tartib: o'zim birinchi → ko'rilmaganlar (eng yangisi tepada) →
- * ko'rilganlar. Muallif ichida eskidan yangiga (o'qish tartibi).
+ * Tartib (xodim): o'zim → ko'rilmaganlar (eng yangisi tepada) →
+ * ko'rilganlar. O'quvchi va ota-ona: «Mening ustozlarim» → ko'rilmaganlar
+ * → ko'rilganlar. Muallif ichida eskidan yangiga (o'qish tartibi).
  *
- * ⚠️ N+1 YO'Q, lekin XOM SQL HAM YO'Q: Prisma filtrlangan relation bilan
- * DOIMIY sondagi so'rov yuboradi (istoriyalar + mening ko'rishlarim +
- * mening layklarim + katalog = 4 ta), ya'ni 300 xodimda ham so'rovlar
- * soni o'zgarmaydi. Xom SQL beshta jadvalni qo'lda joinlab, natijani
- * qo'lda shaklga solishni talab qilardi — va `media` imzolash mantiqi
- * baribir JS da qolardi.
- *
- * @param {{ actor: object, branchId: string, scope?: "all"|"branch" }} input
+ * @param {{ viewer: object, scope?: "all"|"branch" }} input
  */
-async function getFeed({ actor, branchId, scope = "all" }) {
+async function getFeed({ viewer, scope = "all" }) {
   const now = new Date();
-  const viewerId = String(actor.id);
+  const viewerId = String(viewer.id);
+  const isFamily = viewer.kind !== "staff";
 
   const stories = await platformPrisma.story.findMany({
     where: {
       deletedAt: null,
       expiresAt: { gt: now },
-      ...(scope === "branch" ? { authorBranchId: String(branchId) } : {}),
+      ...(isFamily ? { audience: "everyone" } : {}),
+      ...(!isFamily && scope === "branch" ? { authorBranchId: String(viewer.branchId) } : {}),
     },
     include: {
       media: true,
-      views: { where: { viewerId }, select: { viewedAt: true } },
-      likes: { where: { userId: viewerId }, select: { createdAt: true } },
+      views: { where: { viewerId, viewerKind: viewer.kind }, select: { viewedAt: true } },
+      likes: { where: { userId: viewerId, userKind: viewer.kind }, select: { createdAt: true } },
     },
     orderBy: { createdAt: "asc" },
   });
 
   if (stories.length === 0) return [];
 
-  // ⚠️ ARXIVLANGAN / FAOLSIZ MUALLIF LENTADAN CHIQADI (o'chirilmaydi):
-  // ketgan odamning istoriyasi bir kun ko'rinib turmasligi kerak.
+  const visibleAuthors = isFamily
+    ? await authorsWorkingIn(stories.map((s) => s.authorId), viewer.branchId)
+    : null;
+  const teachers = isFamily ? await myTeacherIds(viewerId) : new Set();
+
+  // ⚠️ ARXIVLANGAN / FAOLSIZ MUALLIF LENTADAN CHIQADI (o'chirilmaydi).
   const cards = await socialAccess.loadUserCards(stories.map((s) => s.authorId));
 
   const groups = new Map();
   for (const story of stories) {
+    if (visibleAuthors && !visibleAuthors.has(story.authorId)) continue;
     const author = cards.get(story.authorId);
-    if (!author || author.isArchived) continue;
+    if (!author || author.isArchived || author.isActive === false) continue;
 
     if (!groups.has(story.authorId)) {
       groups.set(story.authorId, { author, stories: [], hasUnseen: false, latestAt: story.createdAt });
@@ -237,12 +422,7 @@ async function getFeed({ actor, branchId, scope = "all" }) {
     const group = groups.get(story.authorId);
     const seen = story.views.length > 0;
     group.stories.push(
-      await presentStory(story, {
-        viewerId,
-        isAuthor: story.authorId === viewerId,
-        seen,
-        liked: story.likes.length > 0,
-      }),
+      await presentStory(story, { viewer, seen, liked: story.likes.length > 0 }),
     );
     if (!seen && story.authorId !== viewerId) group.hasUnseen = true;
     if (story.createdAt > group.latestAt) group.latestAt = story.createdAt;
@@ -250,16 +430,16 @@ async function getFeed({ actor, branchId, scope = "all" }) {
 
   const list = [...groups.values()].map((g) => ({
     author: g.author,
+    isMyTeacher: teachers.has(g.author.id),
     hasUnseen: g.hasUnseen,
     latestAt: g.latestAt.toISOString(),
     stories: g.stories,
   }));
 
-  // O'zim — har doim birinchi halqa ("Mening istoriyam").
   list.sort((a, b) => {
-    const mineA = a.author.id === viewerId ? 0 : 1;
-    const mineB = b.author.id === viewerId ? 0 : 1;
-    if (mineA !== mineB) return mineA - mineB;
+    const firstA = isFamily ? (a.isMyTeacher ? 0 : 1) : a.author.id === viewerId ? 0 : 1;
+    const firstB = isFamily ? (b.isMyTeacher ? 0 : 1) : b.author.id === viewerId ? 0 : 1;
+    if (firstA !== firstB) return firstA - firstB;
     if (a.hasUnseen !== b.hasUnseen) return a.hasUnseen ? -1 : 1;
     return b.latestAt.localeCompare(a.latestAt);
   });
@@ -270,30 +450,35 @@ async function getFeed({ actor, branchId, scope = "all" }) {
 /**
  * BITTA ISTORIYA — push'dan yoki havoladan ochilganda.
  *
- * ⚠️ 24 SOATDAN O'TGANI 404 BERMAYDI: u profil istoriyasi bo'lib qoladi
- * (biznes qarori). 404 faqat O'CHIRILGANDA.
+ * ⚠️ 24 SOATDAN O'TGANI 404 BERMAYDI: u profil istoriyasi bo'lib qoladi.
+ * 404 faqat O'CHIRILGANDA (yoki o'quvchiga ko'rinmasa).
  */
-async function getStory({ actor, id }) {
+async function getStory({ viewer, id }) {
   const story = await loadStory(id);
+  await assertCanSee(story, viewer);
+
   const [view, like] = await Promise.all([
     platformPrisma.storyView.findUnique({
-      where: { storyId_viewerId: { storyId: story.id, viewerId: String(actor.id) } },
+      where: {
+        storyId_viewerId_viewerKind: {
+          storyId: story.id,
+          viewerId: String(viewer.id),
+          viewerKind: viewer.kind,
+        },
+      },
       select: { viewedAt: true },
     }),
     platformPrisma.storyLike.findUnique({
-      where: { storyId_userId: { storyId: story.id, userId: String(actor.id) } },
+      where: {
+        storyId_userId_userKind: { storyId: story.id, userId: String(viewer.id), userKind: viewer.kind },
+      },
       select: { createdAt: true },
     }),
   ]);
 
   const author = await socialAccess.loadUserCard(story.authorId);
   return {
-    ...(await presentStory(story, {
-      viewerId: actor.id,
-      isAuthor: story.authorId === String(actor.id),
-      seen: Boolean(view),
-      liked: Boolean(like),
-    })),
+    ...(await presentStory(story, { viewer, seen: Boolean(view), liked: Boolean(like) })),
     author,
   };
 }
@@ -301,27 +486,35 @@ async function getStory({ actor, id }) {
 /**
  * PROFIL ISTORIYALARI — odamning hamma istoriyalari, eng yangisi tepada.
  *
- * ⚠️ HAMMA XODIM KO'RADI va KO'RISH HAM YOZILADI (lenta bilan AYNI
- * qoida): profilni ochgan odam ham "ko'rganlar" ro'yxatiga tushadi,
- * aks holda sanoqchi haqiqatni ko'rsatmasdi.
+ * ⚠️ O'QUVCHI VA OTA-ONA faqat `everyone` istoriyalarni va faqat o'z
+ * filialida ishlaydigan ustozning profilida ko'radi.
  *
- * @param {{actor: object, userId: string, cursor?: string, limit?: number}} input
+ * @param {{viewer: object, userId: string, cursor?: string, limit?: number}} input
  */
-async function getUserStories({ actor, userId, cursor, limit }) {
+async function getUserStories({ viewer, userId, cursor, limit }) {
   const take = clampLimit(limit);
   const author = await socialAccess.loadUserCard(userId);
   if (!author) throw new NotFoundError("Foydalanuvchi topilmadi");
 
-  const viewerId = String(actor.id);
-  const isAuthor = String(userId) === viewerId;
-  const canSeeStats = isAuthor || socialAccess.isStoryModerator(actor);
+  const isFamily = viewer.kind !== "staff";
+  if (isFamily) {
+    const ok = await authorsWorkingIn([String(userId)], viewer.branchId);
+    if (!ok.has(String(userId))) throw new NotFoundError("Foydalanuvchi topilmadi");
+  }
+
+  const viewerId = String(viewer.id);
+  const where = {
+    authorId: String(userId),
+    deletedAt: null,
+    ...(isFamily ? { audience: "everyone" } : {}),
+  };
 
   const rows = await platformPrisma.story.findMany({
-    where: { authorId: String(userId), deletedAt: null },
+    where,
     include: {
       media: true,
-      views: { where: { viewerId }, select: { viewedAt: true } },
-      likes: { where: { userId: viewerId }, select: { createdAt: true } },
+      views: { where: { viewerId, viewerKind: viewer.kind }, select: { viewedAt: true } },
+      likes: { where: { userId: viewerId, userKind: viewer.kind }, select: { createdAt: true } },
     },
     orderBy: { createdAt: "desc" },
     take: take + 1,
@@ -334,9 +527,9 @@ async function getUserStories({ actor, userId, cursor, limit }) {
   const items = [];
   for (const story of page) {
     items.push(
+      // eslint-disable-next-line no-await-in-loop
       await presentStory(story, {
-        viewerId,
-        isAuthor: canSeeStats,
+        viewer,
         seen: story.views.length > 0,
         liked: story.likes.length > 0,
       }),
@@ -345,9 +538,7 @@ async function getUserStories({ actor, userId, cursor, limit }) {
 
   return {
     author,
-    storiesCount: await platformPrisma.story.count({
-      where: { authorId: String(userId), deletedAt: null },
-    }),
+    storiesCount: await platformPrisma.story.count({ where }),
     items,
     pagination: { nextCursor: hasMore ? page[page.length - 1].id : null, hasMore },
   };
@@ -359,8 +550,7 @@ async function getUserStories({ actor, userId, cursor, limit }) {
  * Muallif yoki moderator o'chiradi.
  *
  * ⚠️ SOFT DELETE: qator qoladi (kunlik limitda hisoblanadi) va media
- * 30 kundan keyin o'chiriladi (`storyMediaPurge.job.js`) — shikoyatni
- * tekshirish uchun oyna kerak.
+ * 30 kundan keyin o'chiriladi (`storyMediaPurge`).
  */
 async function deleteStory({ actor, id }) {
   const story = await loadStory(id);
@@ -374,11 +564,9 @@ async function deleteStory({ actor, id }) {
     data: { deletedAt: new Date(), deletedBy: String(actor.id) },
   });
 
-  emitter.emitToUsers(await staffAudience(), "story:deleted", { storyId: story.id });
+  emitter.emitToUsers(await storyAudience(story), "story:deleted", { storyId: story.id });
 
   if (!isAuthor) {
-    // Moderator o'chirgan bo'lsa muallif BILISHI kerak — aks holda u
-    // "istoriyam qayerga ketdi" degan savol bilan qolardi.
     pushService.sendToUsers([story.authorId], {
       title: "Istoriyangiz olib tashlandi",
       body: "Moderator istoriyangizni olib tashladi",
@@ -392,36 +580,39 @@ async function deleteStory({ actor, id }) {
 /* ──────────────────── KO'RISH / LAYK / IZOH ──────────────────── */
 
 /**
- * KO'RISHLAR PAKETI — ilova 2–3 sekundda bir yuboradi, har kadrda EMAS.
+ * KO'RISHLAR PAKETI — ilova 2–3 sekundda bir yuboradi.
  *
  * ⚠️ IDEMPOTENT: `createMany` + `skipDuplicates`, sanoqchi esa faqat
- * HAQIQATAN yozilgan qatorlar soniga oshadi. Aks holda ilovaning qayta
- * yuborishi "24 ko'rish" ni "96 ko'rish" qilib qo'yardi.
+ * HAQIQATAN yozilgan qatorlar soniga oshadi.
  *
- * ⚠️ MUALLIFNING O'Z KO'RISHI YOZILMAYDI (biznes qarori): statistika
- * toza qolishi kerak.
+ * ⚠️ MUALLIFNING O'Z KO'RISHI YOZILMAYDI; ko'rinmaydigan istoriya
+ * (o'quvchi "faqat xodimlarga" id sini yuborsa) jim o'tkazib yuboriladi.
  */
-async function recordViews({ actor, storyIds = [] }) {
+async function recordViews({ viewer, storyIds = [] }) {
   const ids = [...new Set(storyIds.filter(Boolean).map(String))].slice(0, MAX_VIEW_BATCH);
   if (ids.length === 0) return { recorded: 0 };
 
+  const isFamily = viewer.kind !== "staff";
   const stories = await platformPrisma.story.findMany({
-    where: { id: { in: ids }, deletedAt: null },
+    where: { id: { in: ids }, deletedAt: null, ...(isFamily ? { audience: "everyone" } : {}) },
     select: { id: true, authorId: true },
   });
 
-  const viewerId = String(actor.id);
-  const targets = stories.filter((s) => s.authorId !== viewerId);
+  const viewerId = String(viewer.id);
+  let targets = stories.filter((s) => !(viewer.kind === "staff" && s.authorId === viewerId));
+  if (isFamily && targets.length) {
+    const allowed = await authorsWorkingIn(targets.map((s) => s.authorId), viewer.branchId);
+    targets = targets.filter((s) => allowed.has(s.authorId));
+  }
   if (targets.length === 0) return { recorded: 0 };
 
   let recorded = 0;
   for (const story of targets) {
-    // Har istoriya O'Z tranzaksiyasida: bittasi yiqilsa qolganlari
-    // baribir yoziladi (ommaviy amallar doktrinasi, `finance.md` §5).
+    // Har istoriya O'Z tranzaksiyasida (ommaviy amallar doktrinasi).
     // eslint-disable-next-line no-await-in-loop
     const added = await platformPrisma.$transaction(async (tx) => {
       const { count } = await tx.storyView.createMany({
-        data: [{ storyId: story.id, viewerId }],
+        data: [{ storyId: story.id, viewerId, viewerKind: viewer.kind }],
         skipDuplicates: true,
       });
       if (count === 1) {
@@ -435,7 +626,11 @@ async function recordViews({ actor, storyIds = [] }) {
 
     if (added === 1) {
       recorded += 1;
-      emitter.emitToUser(story.authorId, "story:viewed", { storyId: story.id, viewerId });
+      emitter.emitToUser(story.authorId, "story:viewed", {
+        storyId: story.id,
+        viewerId,
+        viewerKind: viewer.kind,
+      });
     }
   }
 
@@ -443,13 +638,14 @@ async function recordViews({ actor, storyIds = [] }) {
 }
 
 /** Layk qo'yish — idempotent. */
-async function like({ actor, id }) {
+async function like({ viewer, id }) {
   const story = await loadStory(id);
-  const userId = String(actor.id);
+  await assertCanSee(story, viewer);
+  const userId = String(viewer.id);
 
   const added = await platformPrisma.$transaction(async (tx) => {
     const { count } = await tx.storyLike.createMany({
-      data: [{ storyId: story.id, userId }],
+      data: [{ storyId: story.id, userId, userKind: viewer.kind }],
       skipDuplicates: true,
     });
     if (count === 1) {
@@ -458,94 +654,142 @@ async function like({ actor, id }) {
     return count;
   });
 
-  if (added === 1 && story.authorId !== userId) {
-    emitter.emitToUser(story.authorId, "story:liked", { storyId: story.id, userId });
-    // ⚠️ PUSH BU YERDA YUBORILMAYDI — `storyLikeDigest.job.js` 10
-    // daqiqada bir paket qilib yuboradi ("Ali va yana 4 kishi"):
-    // mashhur istoriya egasining telefoni uzluksiz jiringlamasin.
+  if (added === 1 && !(viewer.kind === "staff" && story.authorId === userId)) {
+    emitter.emitToUser(story.authorId, "story:liked", {
+      storyId: story.id,
+      userId,
+      userKind: viewer.kind,
+    });
+    // ⚠️ PUSH BU YERDA YUBORILMAYDI — `storyLikeDigest` 10 daqiqada bir
+    // paket qilib yuboradi ("Ali va yana 4 kishi").
   }
 
-  const fresh = await platformPrisma.story.findUnique({
-    where: { id: story.id },
-    select: { likesCount: true },
-  });
-  return { liked: true, likesCount: fresh.likesCount };
+  return likeResult(story.id, viewer, true);
 }
 
 /** Laykni olish — idempotent. */
-async function unlike({ actor, id }) {
+async function unlike({ viewer, id }) {
   const story = await loadStory(id);
-  const userId = String(actor.id);
+  await assertCanSee(story, viewer);
+  const userId = String(viewer.id);
 
   const removed = await platformPrisma.$transaction(async (tx) => {
-    const { count } = await tx.storyLike.deleteMany({ where: { storyId: story.id, userId } });
+    const { count } = await tx.storyLike.deleteMany({
+      where: { storyId: story.id, userId, userKind: viewer.kind },
+    });
     if (count === 1) {
       await tx.story.update({ where: { id: story.id }, data: { likesCount: { decrement: 1 } } });
     }
     return count;
   });
 
-  const fresh = await platformPrisma.story.findUnique({
-    where: { id: story.id },
-    select: { likesCount: true },
-  });
   if (removed === 1) {
-    emitter.emitToUser(story.authorId, "story:unliked", { storyId: story.id, userId });
+    emitter.emitToUser(story.authorId, "story:unliked", {
+      storyId: story.id,
+      userId,
+      userKind: viewer.kind,
+    });
   }
-  return { liked: false, likesCount: fresh.likesCount };
+  return likeResult(story.id, viewer, false);
 }
 
-/** IZOH — hammaga ko'rinadi. */
-async function addComment({ actor, id, text }) {
+/** `{ liked, likesCount? }` — son LENTADAGI qoida bo'yicha. */
+async function likeResult(storyId, viewer, liked) {
+  const fresh = await platformPrisma.story.findUnique({ where: { id: storyId } });
+  const counts = visibleCounts(fresh, viewer);
+  return { liked, ...(counts.likesCount != null ? { likesCount: counts.likesCount } : {}) };
+}
+
+/**
+ * Izoh yozish va o'qish huquqi — FAQAT XODIM (route darajasida ham
+ * to'silgan). Aktiv istoriyada hamma xodim, profildagisida faqat muallif
+ * (o'qishda — moderator ham).
+ */
+function assertCommentAccess(story, viewer, { write = false } = {}) {
+  if (viewer.kind !== "staff") {
+    throw new ForbiddenError("Izohlar faqat xodimlar uchun");
+  }
+  if (isActive(story)) return;
+  const isAuthor = story.authorId === String(viewer.id);
+  if (isAuthor) return;
+  if (!write && viewer.isModerator) return;
+  throw new ForbiddenError(
+    write
+      ? "Bu istoriya lentadan chiqqan — izohni faqat muallif yozadi"
+      : "Bu istoriyaning izohlari faqat muallifga ko'rinadi",
+  );
+}
+
+/** IZOH yozish. */
+async function addComment({ viewer, id, text }) {
   const story = await loadStory(id);
+  assertCommentAccess(story, viewer, { write: true });
+
   const clean = cleanText(text, STORY_COMMENT_MAX);
   if (!clean) throw new BadRequestError("Izoh matni bo'sh");
 
   const comment = await platformPrisma.$transaction(async (tx) => {
     const row = await tx.storyComment.create({
-      data: { storyId: story.id, authorId: String(actor.id), text: clean },
+      data: { storyId: story.id, authorId: String(viewer.id), text: clean },
     });
     await tx.story.update({ where: { id: story.id }, data: { commentsCount: { increment: 1 } } });
     return row;
   });
 
-  const author = await socialAccess.loadUserCard(actor.id);
+  const author = await socialAccess.loadUserCard(viewer.id);
 
-  if (story.authorId !== String(actor.id)) {
+  if (story.authorId !== String(viewer.id)) {
     emitter.emitToUser(story.authorId, "story:commented", {
       storyId: story.id,
       comment: presentComment(comment, author),
     });
-    const push = storyCommentPush({
-      storyId: story.id,
-      authorName: author?.fullName || "Xodim",
-      text: clean,
-    });
-    pushService.sendToUsers([story.authorId], push);
+    pushService.sendToUsers(
+      [story.authorId],
+      storyCommentPush({ storyId: story.id, authorName: author?.fullName || "Xodim", text: clean }),
+    );
   }
 
   return presentComment(comment, author);
 }
 
-/** Izohni o'chirish: izoh muallifi, istoriya muallifi yoki moderator. */
-async function deleteComment({ actor, id, commentId }) {
+/**
+ * Izohni TAHRIRLASH — faqat izoh muallifi (biznes qarori, 2026-11-27).
+ */
+async function editComment({ viewer, id, commentId, text }) {
   const story = await loadStory(id);
-  const comment = await platformPrisma.storyComment.findUnique({
-    where: { id: String(commentId) },
-  });
-  if (!comment || comment.storyId !== story.id || comment.deletedAt) {
-    throw new NotFoundError("Izoh topilmadi");
+  const comment = await loadComment(story, commentId);
+  if (viewer.kind !== "staff" || comment.authorId !== String(viewer.id)) {
+    throw new ForbiddenError("Faqat o'z izohingizni tahrirlaysiz");
   }
 
-  const me = String(actor.id);
-  const allowed =
-    comment.authorId === me || story.authorId === me || socialAccess.isStoryModerator(actor);
-  if (!allowed) throw new ForbiddenError("Bu izohni o'chirish huquqi sizda yo'q");
+  const clean = cleanText(text, STORY_COMMENT_MAX);
+  if (!clean) throw new BadRequestError("Izoh matni bo'sh");
+
+  const updated = await platformPrisma.storyComment.update({
+    where: { id: comment.id },
+    data: { text: clean, editedAt: new Date() },
+  });
+  return presentComment(updated, await socialAccess.loadUserCard(viewer.id));
+}
+
+/**
+ * Izohni O'CHIRISH — FAQAT izoh muallifi.
+ *
+ * ⚠️ ISTORIYA MUALLIFI HAM, MODERATOR HAM O'CHIRA OLMAYDI (biznes qarori,
+ * 2026-11-27): izoh — yozgan odamning gapi. Nomaqbul izoh shikoyat orqali
+ * ko'rib chiqiladi.
+ */
+async function deleteComment({ viewer, id, commentId }) {
+  const story = await loadStory(id);
+  const comment = await loadComment(story, commentId);
+  if (viewer.kind !== "staff" || comment.authorId !== String(viewer.id)) {
+    throw new ForbiddenError("Izohni faqat uni yozgan odam o'chiradi");
+  }
 
   await platformPrisma.$transaction(async (tx) => {
     await tx.storyComment.update({
       where: { id: comment.id },
-      data: { deletedAt: new Date(), deletedBy: me },
+      data: { deletedAt: new Date(), deletedBy: String(viewer.id) },
     });
     await tx.story.update({ where: { id: story.id }, data: { commentsCount: { decrement: 1 } } });
   });
@@ -555,70 +799,151 @@ async function deleteComment({ actor, id, commentId }) {
 
 /* ───────────────────────── RO'YXATLAR ───────────────────────── */
 
+/**
+ * `?kind=staff|student|parent` filtri (statistika oynasidagi tablar).
+ * Noma'lum qiymat — filtrsiz.
+ */
+const kindFilter = (kind) => (VIEWER_KINDS.includes(String(kind)) ? String(kind) : null);
+
+/** Kursor: `<userId>:<kind>` — bola va ota-ona bitta `userId`. */
+function parseKindCursor(cursor) {
+  if (!cursor) return null;
+  const [userId, kind] = String(cursor).split(":");
+  if (!userId || !VIEWER_KINDS.includes(kind)) return null;
+  return { userId, kind };
+}
+
 /** KO'RGANLAR — faqat muallif (va moderator). */
-async function listViewers({ actor, id, cursor, limit }) {
-  const story = await assertStatsAccess(actor, id);
+async function listViewers({ viewer, id, cursor, limit, kind }) {
+  const story = await assertStatsAccess(viewer, id);
   const take = clampLimit(limit);
+  const only = kindFilter(kind);
+  const from = parseKindCursor(cursor);
 
   const rows = await platformPrisma.storyView.findMany({
-    where: { storyId: story.id },
-    orderBy: { viewedAt: "desc" },
+    where: { storyId: story.id, ...(only ? { viewerKind: only } : {}) },
+    orderBy: [{ viewedAt: "desc" }, { viewerId: "asc" }],
     take: take + 1,
-    ...(cursor
-      ? { cursor: { storyId_viewerId: { storyId: story.id, viewerId: String(cursor) } }, skip: 1 }
+    ...(from
+      ? {
+          cursor: {
+            storyId_viewerId_viewerKind: {
+              storyId: story.id,
+              viewerId: from.userId,
+              viewerKind: from.kind,
+            },
+          },
+          skip: 1,
+        }
       : {}),
   });
 
   const hasMore = rows.length > take;
   const page = hasMore ? rows.slice(0, take) : rows;
-  const cards = await socialAccess.loadUserCards(page.map((r) => r.viewerId));
+  const people = await loadPeople(page.map((r) => ({ userId: r.viewerId, kind: r.viewerKind })));
   const likes = await platformPrisma.storyLike.findMany({
     where: { storyId: story.id, userId: { in: page.map((r) => r.viewerId) } },
-    select: { userId: true },
+    select: { userId: true, userKind: true },
   });
-  const liked = new Set(likes.map((l) => l.userId));
+  const liked = new Set(likes.map((l) => `${l.userId}:${l.userKind}`));
 
   return {
     items: page.map((row) => ({
-      user: cards.get(row.viewerId) || null,
+      ...people(row.viewerId, row.viewerKind),
       viewedAt: row.viewedAt.toISOString(),
-      liked: liked.has(row.viewerId),
+      liked: liked.has(`${row.viewerId}:${row.viewerKind}`),
     })),
-    pagination: { nextCursor: hasMore ? page[page.length - 1].viewerId : null, hasMore },
+    pagination: {
+      nextCursor: hasMore ? `${page[page.length - 1].viewerId}:${page[page.length - 1].viewerKind}` : null,
+      hasMore,
+    },
   };
 }
 
 /** LAYK BOSGANLAR — faqat muallif (va moderator). */
-async function listLikes({ actor, id, cursor, limit }) {
-  const story = await assertStatsAccess(actor, id);
+async function listLikes({ viewer, id, cursor, limit, kind }) {
+  const story = await assertStatsAccess(viewer, id);
   const take = clampLimit(limit);
+  const only = kindFilter(kind);
+  const from = parseKindCursor(cursor);
 
   const rows = await platformPrisma.storyLike.findMany({
-    where: { storyId: story.id },
-    orderBy: { createdAt: "desc" },
+    where: { storyId: story.id, ...(only ? { userKind: only } : {}) },
+    orderBy: [{ createdAt: "desc" }, { userId: "asc" }],
     take: take + 1,
-    ...(cursor
-      ? { cursor: { storyId_userId: { storyId: story.id, userId: String(cursor) } }, skip: 1 }
+    ...(from
+      ? {
+          cursor: {
+            storyId_userId_userKind: { storyId: story.id, userId: from.userId, userKind: from.kind },
+          },
+          skip: 1,
+        }
       : {}),
   });
 
   const hasMore = rows.length > take;
   const page = hasMore ? rows.slice(0, take) : rows;
-  const cards = await socialAccess.loadUserCards(page.map((r) => r.userId));
+  const people = await loadPeople(page.map((r) => ({ userId: r.userId, kind: r.userKind })));
 
   return {
     items: page.map((row) => ({
-      user: cards.get(row.userId) || null,
+      ...people(row.userId, row.userKind),
       emoji: row.emoji,
       createdAt: row.createdAt.toISOString(),
     })),
-    pagination: { nextCursor: hasMore ? page[page.length - 1].userId : null, hasMore },
+    pagination: {
+      nextCursor: hasMore ? `${page[page.length - 1].userId}:${page[page.length - 1].userKind}` : null,
+      hasMore,
+    },
   };
 }
 
-/** IZOHLAR — HAMMAGA, eskidan yangiga. */
-async function listComments({ actor, id, cursor, limit }) {
+/**
+ * Ro'yxat qatoridagi odam: kartochka + KIMLIGI.
+ *
+ * Xodim — kartochkadagi rol va filial; o'quvchi — «o'quvchi, 7-A»;
+ * ota-ona — «Ali Valiyevning ota-onasi». Sinf nomi sinf guruhidan
+ * (platforma) olinadi — filial bazasiga borilmaydi.
+ *
+ * @returns {Promise<(userId: string, kind: string) => object>}
+ */
+async function loadPeople(pairs = []) {
+  const ids = [...new Set(pairs.map((p) => p.userId))];
+  const cards = await socialAccess.loadUserCards(ids);
+
+  const familyIds = [...new Set(pairs.filter((p) => p.kind !== "staff").map((p) => p.userId))];
+  const classByStudent = new Map();
+  if (familyIds.length) {
+    const rows = await platformPrisma.conversationMember.findMany({
+      where: {
+        userId: { in: familyIds },
+        leftAt: null,
+        role: "member",
+        conversation: { type: "class", closedAt: null },
+      },
+      select: { userId: true, conversation: { select: { title: true } } },
+    });
+    for (const row of rows) {
+      if (!classByStudent.has(row.userId)) classByStudent.set(row.userId, row.conversation.title);
+    }
+  }
+
+  return (userId, kind) => {
+    const user = cards.get(userId) || null;
+    const className = classByStudent.get(userId) || null;
+    let kindLabel = null;
+    if (kind === "student") kindLabel = className ? `o'quvchi, ${className}` : "o'quvchi";
+    if (kind === "parent") {
+      kindLabel = user?.fullName ? `${user.fullName}ning ota-onasi` : "ota-ona";
+    }
+    return { user, kind, kindLabel, className: kind === "staff" ? null : className };
+  };
+}
+
+/** IZOHLAR — faqat xodim; profildagi istoriyada faqat muallif va moderator. */
+async function listComments({ viewer, id, cursor, limit }) {
   const story = await loadStory(id);
+  assertCommentAccess(story, viewer);
   const take = clampLimit(limit);
 
   const rows = await platformPrisma.storyComment.findMany({
@@ -643,14 +968,9 @@ async function listComments({ actor, id, cursor, limit }) {
 /**
  * O'CHIRILGANIGA 30 KUN BO'LGAN istoriyalarning media'si va qatori.
  *
- * ⚠️ O'CHIRILMAGAN ISTORIYA HECH QACHON O'CHMAYDI: 24 soat faqat
- * lentadan chiqaradi, profilda u doimiy (biznes qarori, 2026-11-26).
- * Shu sababli shart `deletedAt` bo'yicha, `expiresAt` bo'yicha EMAS —
- * bu ikkisini aralashtirish butun arxivni yo'q qilardi.
- *
- * ⚠️ 30 KUNLIK OYNA: shikoyat qilingan istoriyani moderator ko'rib
- * chiqishi uchun vaqt kerak. Darhol o'chirilsa, "nimaga shikoyat
- * qilingan" degan savolga javob qolmasdi.
+ * ⚠️ O'CHIRILMAGAN ISTORIYA HECH QACHON O'CHMAYDI: shart `deletedAt`
+ * bo'yicha, `expiresAt` bo'yicha EMAS — bu ikkisini aralashtirish butun
+ * arxivni yo'q qilardi.
  */
 async function purgeDeleted({ olderThanDays = 30, batch = 200 } = {}) {
   const cutoff = new Date(Date.now() - olderThanDays * 24 * 3600 * 1000);
@@ -666,8 +986,9 @@ async function purgeDeleted({ olderThanDays = 30, batch = 200 } = {}) {
       // Tartib: avval istoriya (media'ga FK bilan ishora qiladi), keyin fayl.
       // eslint-disable-next-line no-await-in-loop
       await platformPrisma.story.delete({ where: { id: story.id } });
+      // Matnli istoriyada fayl yo'q.
       // eslint-disable-next-line no-await-in-loop
-      await mediaService.destroy(story.media);
+      if (story.media) await mediaService.destroy(story.media);
       purged += 1;
     } catch (error) {
       logger.warn(`[social] istoriyani tozalashda xato (${story.id}): ${error.message}`);
@@ -688,35 +1009,74 @@ async function loadStory(id) {
   return story;
 }
 
+async function loadComment(story, commentId) {
+  const comment = await platformPrisma.storyComment.findUnique({
+    where: { id: String(commentId) },
+  });
+  if (!comment || comment.storyId !== story.id || comment.deletedAt) {
+    throw new NotFoundError("Izoh topilmadi");
+  }
+  return comment;
+}
+
 /** Ko'rganlar / layklar ro'yxati — faqat muallif va moderator. */
-async function assertStatsAccess(actor, id) {
+async function assertStatsAccess(viewer, id) {
   const story = await loadStory(id);
-  if (story.authorId !== String(actor.id) && !socialAccess.isStoryModerator(actor)) {
+  if (viewer.kind !== "staff") throw new ForbiddenError("Bu ro'yxat faqat muallifga ko'rinadi");
+  if (story.authorId !== String(viewer.id) && !viewer.isModerator) {
     throw new ForbiddenError("Ko'rganlar ro'yxati faqat muallifga ko'rinadi");
   }
   return story;
 }
 
+/** Istoriya hali lentadami (24 soat). */
+const isActive = (story, now = new Date()) => story.expiresAt > now;
+
 /**
- * Javob shakli.
+ * Qaysi SONLAR ko'rinadi.
  *
- * ⚠️ `likesCount` MUALLIFGA, `commentsCount` HAMMAGA (biznes qarori):
- * boshqalar layk SONINI ham ko'rmaydi, aks holda "kim bosdi" ni taxmin
- * qilish mumkin bo'lardi (kichik jamoada 1 layk = bitta odam).
+ * ⚠️ O'QUVCHI VA OTA-ONAGA HECH QANDAY SON YO'Q (maydon javobda umuman
+ * bo'lmaydi, `null` emas). Xodimga: aktiv istoriyada layk va izoh soni;
+ * profildagisida faqat muallifga. Ko'rishlar soni — faqat muallif va
+ * moderatorga.
  */
-async function presentStory(story, { isAuthor = false, seen = false, liked = false } = {}) {
+function visibleCounts(story, viewer) {
+  if (!viewer || viewer.kind !== "staff") return {};
+  const isAuthor = story.authorId === String(viewer.id);
+  const owner = isAuthor || viewer.isModerator;
+  if (owner) {
+    return {
+      viewsCount: story.viewsCount,
+      likesCount: story.likesCount,
+      commentsCount: story.commentsCount,
+    };
+  }
+  if (isActive(story)) {
+    return { likesCount: story.likesCount, commentsCount: story.commentsCount };
+  }
+  return {};
+}
+
+/** Javob shakli. */
+async function presentStory(story, { viewer, seen = false, liked = false } = {}) {
+  const isStaffViewer = viewer?.kind === "staff";
   return {
     id: story.id,
-    media: await mediaService.present(story.media),
+    type: story.type || "media",
+    audience: story.audience || "everyone",
+    media: story.media ? await mediaService.present(story.media) : null,
+    text: story.text || null,
+    background: story.background || null,
     caption: story.caption,
     createdAt: story.createdAt.toISOString(),
     expiresAt: story.expiresAt.toISOString(),
     // Lentadan chiqqan, lekin profilda turgan istoriya
-    inFeed: story.expiresAt > new Date(),
+    inFeed: isActive(story),
     seen,
     liked,
-    commentsCount: story.commentsCount,
-    ...(isAuthor ? { viewsCount: story.viewsCount, likesCount: story.likesCount } : {}),
+    ...visibleCounts(story, viewer),
+    // So'kinish filtri BELGILAYDI, bloklamaydi — faqat xodimga ko'rinadi.
+    ...(isStaffViewer && story.text ? { flagged: containsProfanity(story.text) } : {}),
   };
 }
 
@@ -725,6 +1085,7 @@ function presentComment(comment, author) {
     id: comment.id,
     text: comment.text,
     createdAt: comment.createdAt.toISOString(),
+    editedAt: comment.editedAt ? comment.editedAt.toISOString() : null,
     author,
     flagged: containsProfanity(comment.text),
   };
@@ -740,7 +1101,11 @@ module.exports = {
   FEED_TTL_MS,
   MAX_VIEW_BATCH,
   DAILY_LIMIT_CODE,
+  STORY_BACKGROUNDS,
+  STORY_TEXT_MAX,
   tashkentDayEnd,
+  parseStoryBody,
+  visibleCounts,
   getQuota,
   createStory,
   getFeed,
@@ -751,10 +1116,13 @@ module.exports = {
   like,
   unlike,
   addComment,
+  editComment,
   deleteComment,
   listViewers,
   listLikes,
   listComments,
   purgeDeleted,
   staffAudience,
+  authorsWorkingIn,
+  assertCanSee,
 };

@@ -87,6 +87,37 @@ function assertNotParentChannel(sessionChannel) {
   if (sessionChannel === "parent") throw new ForbiddenError(PARENT_CHANNEL_MESSAGE);
 }
 
+/**
+ * ISTORIYANI KIM KO'RYAPTI — `staff` | `student` | `parent`.
+ *
+ * ⚠️ OTA-ONA `userId` BO'YICHA AJRATILMAYDI: u o'quvchi hisobi bilan
+ * kiradi (`parental.md` §1). Yagona ajratgich — SEANS KANALI. Xodim
+ * hisobi `parent` kanalidan kirsa ham u — ota-ona ekrani.
+ *
+ * @param {object} user - `req.user`
+ * @param {string|null} sessionChannel - `req.sessionChannel`
+ */
+function viewerKindOf(user, sessionChannel = null) {
+  if (sessionChannel === "parent") return "parent";
+  return isStaff(user) ? "staff" : "student";
+}
+
+/**
+ * Istoriya bo'limidagi "kim ko'ryapti" obyekti — servisga shu beriladi.
+ *
+ * @param {import("express").Request} req
+ */
+function viewerOf(req) {
+  const kind = viewerKindOf(req.user, req.sessionChannel);
+  return {
+    id: String(req.user.id),
+    kind,
+    branchId: req.branch?.id ? String(req.branch.id) : null,
+    isModerator: kind === "staff" && isStoryModerator(req.user),
+    user: req.user,
+  };
+}
+
 /** Moderator — istoriya/izohni istalgan joyda o'chira oladi. */
 const isStoryModerator = (user) =>
   hasRole(user, ROLES.OWNER) || hasPermission(user?.permissions || [], PERMISSIONS.STORIES_MODERATE);
@@ -206,6 +237,8 @@ async function assertDirectoryStaff(userId) {
 
 module.exports = {
   isStaff,
+  viewerKindOf,
+  viewerOf,
   assertStaff,
   assertEnabled,
   assertNotParentChannel,

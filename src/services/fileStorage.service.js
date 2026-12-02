@@ -173,6 +173,45 @@ const getObjectBuffer = async (key) => {
 };
 
 /**
+ * Obyektning BIR QISMI — `Range` bilan (butun faylni yuklab olmasdan).
+ *
+ * Nima uchun: 500 MB lik lenta videosining davomiyligi faylning boshida
+ * yoki oxiridagi bir necha baytda yozilgan (`mp4Duration.helpers.js`).
+ * Butun faylni xotiraga olish server xotirasini tugatardi.
+ *
+ * @param {string} key
+ * @param {{start?: number, end?: number, suffix?: number}} range -
+ *   `start..end` (inklyuziv) yoki oxirgi `suffix` bayt
+ * @returns {Promise<Buffer>}
+ */
+const getObjectRange = async (key, { start, end, suffix } = {}) => {
+  if (isLocalStorage) {
+    const filePath = path.resolve(LOCAL_PRIVATE_DIR, key);
+    if (!filePath.startsWith(path.resolve(LOCAL_PRIVATE_DIR))) {
+      throw new Error("Fayl kaliti papkadan tashqariga ishora qiladi");
+    }
+    const handle = await fs.promises.open(filePath, "r");
+    try {
+      const { size } = await handle.stat();
+      const from = suffix ? Math.max(0, size - suffix) : Math.max(0, start || 0);
+      const to = suffix ? size - 1 : Math.min(size - 1, end ?? size - 1);
+      const length = Math.max(0, to - from + 1);
+      const buffer = Buffer.alloc(length);
+      await handle.read(buffer, 0, length, from);
+      return buffer;
+    } finally {
+      await handle.close();
+    }
+  }
+
+  const range = suffix ? `bytes=-${suffix}` : `bytes=${start || 0}-${end ?? ""}`;
+  const response = await spacesClient.send(
+    new GetObjectCommand({ Bucket: config.doBucketName, Key: key, Range: range }),
+  );
+  return Buffer.from(await response.Body.transformToByteArray());
+};
+
+/**
  * Deletes an object from DigitalOcean Spaces.
  * @param {string} key Object key to delete.
  * @returns {Promise<void>}
@@ -317,6 +356,7 @@ module.exports = {
   uploadBuffer,
   uploadPrivateBuffer,
   getObjectBuffer,
+  getObjectRange,
   deleteObject,
   getPublicUrl,
   createPresignedPutUrl,
