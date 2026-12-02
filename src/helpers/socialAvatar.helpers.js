@@ -17,7 +17,7 @@
  * ilovada (brend palitrasi), server faqat 0..7 indeksni beradi.
  *
  * ⚠️ TAYYOR AVATARLAR SERVERDA RASM BO'LIB TURMAYDI — faqat KOD saqlanadi
- * ("a07"), rasmning o'zi `mbsi_social` paketi ichida. Shu sababli u
+ * ("math-03"), emoji va guruh rangi `mbsi_social` paketi ichida. Shu sababli u
  * tarmoqsiz ham darhol chiziladi va yangi avatar qo'shish = paketning
  * yangi versiyasi. ⚠️ Noma'lum kod kelsa ilova bosh harflarni ko'rsatadi,
  * ya'ni server ro'yxatini kengaytirish eski ilovani SINDIRMAYDI.
@@ -28,10 +28,49 @@ const { BadRequestError } = require("../utils/errors");
 /** Rang indekslari soni — ilovadagi palitra uzunligi bilan AYNI. */
 const AVATAR_COLORS = 8;
 
-/** Tayyor avatar kodlari: a01 … a24. */
+/**
+ * TAYYOR AVATAR KATALOGI — mbsi_school emoji katalogi (Flutter bilan
+ * kelishuv, 2026-12-02): 16 fan guruhi × 10 belgi = 160 kod,
+ * shakli `<kalit>-NN`, NN = 01…10 ("math-03" = 🧮).
+ *
+ * ⚠️ SERVER FAQAT KODNI SAQLAYDI: emoji va guruhning fon rangini ilova
+ * kodga qarab o'zi chizadi.
+ *
+ * ⚠️ TARTIB O'ZGARMAYDI (kelishuv): yangi belgi faqat guruh OXIRIGA
+ * qo'shiladi, o'rtadan hech narsa o'chirilmaydi — aks holda saqlangan
+ * kodlar boshqa belgiga aylanib qolardi. Guruhga 11-belgi qo'shilsa
+ * `AVATAR_GROUP_SIZE` shu yerda oshiriladi.
+ *
+ * Eski `a01…a24` kodlari OLIB TASHLANGAN: ilovada ular rasm sifatida hech
+ * qachon ishlatilmagan. Bazada qolgan bo'lsa ilova bosh harflarni chizadi.
+ */
+const AVATAR_GROUPS = Object.freeze([
+  "teacher",
+  "math",
+  "physics",
+  "chemistry",
+  "biology",
+  "geography",
+  "history",
+  "literature",
+  "languages",
+  "informatics",
+  "art",
+  "music",
+  "sport",
+  "technology",
+  "animals",
+  "other",
+]);
+const AVATAR_GROUP_SIZE = 10;
+
+/** Barcha ruxsat etilgan kodlar: teacher-01 … other-10. */
 const AVATAR_PRESETS = Object.freeze(
-  Array.from({ length: 24 }, (_, i) => `a${String(i + 1).padStart(2, "0")}`),
+  AVATAR_GROUPS.flatMap((group) =>
+    Array.from({ length: AVATAR_GROUP_SIZE }, (_, i) => `${group}-${String(i + 1).padStart(2, "0")}`),
+  ),
 );
+const PRESET_SET = new Set(AVATAR_PRESETS);
 
 /**
  * `userId` dan barqaror rang indeksi (0..7).
@@ -107,6 +146,8 @@ function buildUserCard(row, extra = {}) {
     branchId: row.branchId || null,
     branchName: extra.branchName ?? null,
     isArchived: Boolean(row.isArchived),
+    // ⚠️ Faolsizlantirilgan (login o'chirilgan) xodim ham lentadan chiqadi.
+    isActive: row.isActive !== false,
     avatar: buildAvatar(row),
   };
 }
@@ -119,7 +160,7 @@ function buildUserCard(row, extra = {}) {
  */
 function assertPreset(value) {
   const preset = String(value || "").trim().toLowerCase();
-  if (!AVATAR_PRESETS.includes(preset)) {
+  if (!PRESET_SET.has(preset)) {
     throw new BadRequestError("Tayyor avatar kodi noto'g'ri");
   }
   return preset;
@@ -140,6 +181,8 @@ const USER_CARD_SELECT = Object.freeze({
 
 module.exports = {
   AVATAR_COLORS,
+  AVATAR_GROUPS,
+  AVATAR_GROUP_SIZE,
   AVATAR_PRESETS,
   USER_CARD_SELECT,
   avatarColor,
