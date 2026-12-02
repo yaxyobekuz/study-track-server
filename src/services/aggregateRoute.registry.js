@@ -156,6 +156,17 @@ const RULES = [
   // yangi `Image` qatori yaratardi.
   { pattern: "* /profile", mode: "anchor" },
   { pattern: "* /profile/*", mode: "anchor" },
+  // Shaxsiy eslatmalar, ta'lim videolari lentasi, to'lov kuzatuvi va PIN
+  // ko'ruvchisi — PLATFORMADA: fan-out yozuvni har filialda qayta yozardi,
+  // ro'yxatni esa filial soniga ko'paytirardi.
+  { pattern: "* /notes", mode: "anchor" },
+  { pattern: "* /notes/*", mode: "anchor" },
+  { pattern: "* /feed", mode: "anchor" },
+  { pattern: "* /feed/*", mode: "anchor" },
+  { pattern: "* /tuition", mode: "anchor" },
+  { pattern: "* /tuition/*", mode: "anchor" },
+  { pattern: "* /parental-vault", mode: "anchor" },
+  { pattern: "* /parental-vault/*", mode: "anchor" },
 
   /* ── Platforma kataloglari: barcha filiallarda AYNI ─────────────────── */
   // ⚠️ Ularni fan-out qilish ro'yxatni filial soniga ko'paytirardi, yozuvni

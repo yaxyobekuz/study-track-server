@@ -106,6 +106,10 @@ const kioskRoutes = require("./kiosk.routes");
 const socialRoutes = require("./social.routes");
 const chatRoutes = require("./chat.routes");
 const profileRoutes = require("./profile.routes");
+const noteRoutes = require("./note.routes");
+const feedRoutes = require("./feed.routes");
+const tuitionRoutes = require("./tuition.routes");
+const parentalVaultRoutes = require("./parentalVault.routes");
 
 // Routes
 router.use("/auth", authRoutes);
@@ -247,6 +251,14 @@ router.use("/social", socialRoutes);
 router.use("/chat", chatRoutes);
 // PROFIL RASMI (avatar) — rasm uy filialida, havolasi platformada.
 router.use("/profile", profileRoutes);
+// SHAXSIY ESLATMALAR — faqat egasiga (platforma, `note.service.js`).
+router.use("/notes", noteRoutes);
+// TA'LIM VIDEOLARI LENTASI — huquq `FeedEditor` dan (rol/ruxsat EMAS).
+router.use("/feed", feedRoutes);
+// TO'LOV KUZATUVI — tyutor, filial rahbari, ta'sischi (moliya EMAS).
+router.use("/tuition", tuitionRoutes);
+// OTA-ONA PIN'LARINI KO'RISH — faqat skript belgilagan odam + maxsus kod.
+router.use("/parental-vault", parentalVaultRoutes);
 
 // Health check
 router.get("/health", (req, res) => {
