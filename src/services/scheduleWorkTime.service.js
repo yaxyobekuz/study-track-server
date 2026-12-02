@@ -406,11 +406,56 @@ function summarizeWeek(row) {
   };
 }
 
+/**
+ * SINFNING BIR KUNLIK OYNASI — 1-dars boshlanishidan oxirgi dars tugashigacha.
+ *
+ * Kim ishlatadi: ota-onadan bolaga ertalabki xabar oynasi
+ * (`parentMessage.helpers.js`) va dars vaqtidagi blok
+ * (`parentalSchedule.service.js`). Dars vaqti O'QITUVCHI oynasi bilan AYNI
+ * manbadan (`resolveLessonTime` — darsning o'zi, bo'lmasa "Dars vaqtlari"),
+ * ikkinchi hisob yozilmaydi.
+ *
+ * ⚠️ BAYRAM VA TA'TIL OYI — `null` (dars yo'q kun). Yakshanba ham.
+ * Vaqtsiz darslar oynaga ta'sir qilmaydi.
+ *
+ * @param {string[]} classIds - bolaning sinflari (odatda bittasi)
+ * @param {string} day - Toshkent kuni "YYYY-MM-DD"
+ * @returns {Promise<{start: string, end: string, lessonCount: number}|null>}
+ */
+async function getClassDayWindow(classIds, day) {
+  const ids = [...new Set((classIds || []).filter(Boolean).map(String))];
+  if (ids.length === 0) return null;
+
+  const date = new Date(`${day}T00:00:00.000Z`);
+  const dayNumber = date.getUTCDay();
+  if (dayNumber === 0) return null;
+
+  const [settings, holidays, vacations, schedules] = await Promise.all([
+    getScheduleSettings(),
+    buildHolidaySet(date, date),
+    getVacationSet(),
+    prisma.schedule.findMany({
+      where: { classId: { in: ids }, day: DAYS_UZ[dayNumber] },
+      select: { lessons: { select: { order: true, startTime: true, endTime: true } } },
+    }),
+  ]);
+  if (holidays.has(dayKey(date)) || vacations.has(monthKeyOfDate(date))) return null;
+
+  const periodMap = periodMapOf(settings);
+  const acc = emptyWindow();
+  for (const schedule of schedules) {
+    for (const lesson of schedule.lessons) addLesson(acc, resolveLessonTime(lesson, periodMap));
+  }
+  if (acc.firstMin == null || acc.lastMin == null) return null;
+  return { start: timeOf(acc.firstMin), end: timeOf(acc.lastMin), lessonCount: acc.lessonCount };
+}
+
 module.exports = {
   getScheduleWorkTimes,
   getScheduleWorkTime,
   getScheduleDayWindows,
   getScheduleDayWindow,
+  getClassDayWindow,
   summarizeWeek,
   // Testlar va qo'shni servislar uchun
   resolveLessonTime,

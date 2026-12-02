@@ -22,7 +22,7 @@
  */
 
 const platformPrisma = require("../config/platformPrisma");
-const { BadRequestError, NotFoundError } = require("../utils/errors");
+const { BadRequestError, ForbiddenError, NotFoundError } = require("../utils/errors");
 const { formatDateTimeUz } = require("../helpers/date.helpers");
 const { ACTIVITY_CHANNEL_LABELS } = require("../utils/constants");
 const securityService = require("./security.service");
@@ -178,11 +178,18 @@ async function terminateWhere(where, actorId) {
  * @param {string|null} currentJti - `req.tokenJti`
  * @returns {Promise<{ closed: number }>}
  */
-async function terminateMine(user, sessionId, currentJti) {
+async function terminateMine(user, sessionId, currentJti, options = {}) {
   // ⚠️ `userId` sharti MAJBURIY: boshqa odamning seans id si "topilmadi"
   const session = await platformPrisma.userSession.findFirst({
     where: { id: sessionId, userId: user.id },
-    select: { id: true, jti: true, endReason: true, expiresAt: true, lastSeenAt: true },
+    select: {
+      id: true,
+      jti: true,
+      channel: true,
+      endReason: true,
+      expiresAt: true,
+      lastSeenAt: true,
+    },
   });
   if (!session) throw new NotFoundError("Seans topilmadi");
 
@@ -197,12 +204,46 @@ async function terminateMine(user, sessionId, currentJti) {
     throw new BadRequestError("Bu seans allaqachon yakunlangan");
   }
 
+  // ⚠️ OTA-ONA QURILMASINI CHIQARISH — ota-ona PIN'i bilan (biznes qarori,
+  // 2026-11-27): ota-ona ilovasi bolaning hisobi bilan kiradi, ya'ni bola
+  // "Qurilmalar" dan ota-onani PIN'siz chiqarib yuborib, nazoratni uzib
+  // qo'ya olardi. PIN hali qo'yilmagan bo'lsa so'ralmaydi.
+  const isParentDevice = isStudentAccount(user) && session.channel === "parent";
+  if (isParentDevice && options.parentalPinOk && !(await options.parentalPinOk())) {
+    const error = new ForbiddenError("Ota-ona qurilmasini chiqarish uchun nazorat PIN'ini kiriting");
+    error.details = { reason: "parental_pin_required" };
+    throw error;
+  }
+
   const closed = await terminateWhere(
     { ...securityService.liveSessionWhere(user.id), id: sessionId },
     user.id,
   );
 
+  if (isParentDevice && closed) await recordParentSessionClosed(user.id, options.branchId);
   return { closed };
+}
+
+/** O'quvchi hisobimi (ota-ona nazorati faqat o'quvchida). */
+const isStudentAccount = (user) =>
+  user?.role === "student" || (user?.extraRoles || []).includes("student");
+
+/**
+ * Ota-ona nazorati jurnaliga `parent_session_closed` — filial schema'sida.
+ * ⚠️ Xatosi yutiladi: seans allaqachon yopilgan.
+ */
+async function recordParentSessionClosed(studentId, branchId) {
+  try {
+    // eslint-disable-next-line global-require
+    await require("./parentalEvent.service").recordEventSafe({
+      studentId,
+      deviceId: null,
+      type: "parent_session_closed",
+      payload: { branchId: branchId ?? null },
+    });
+  } catch {
+    // jurnal — qulaylik
+  }
 }
 
 /**
@@ -216,12 +257,21 @@ async function terminateMine(user, sessionId, currentJti) {
  * @param {string|null} currentJti - `req.tokenJti`
  * @returns {Promise<{ closed: number }>}
  */
-async function terminateOthers(user, currentJti) {
+async function terminateOthers(user, currentJti, options = {}) {
   const where = securityService.liveSessionWhere(user.id);
   if (currentJti) where.jti = { not: currentJti };
 
+  // ⚠️ «BOSHQALARINI YOPISH» PIN'SIZ OTA-ONA SEANSLARINI O'TKAZIB YUBORADI:
+  // bitta tugma bilan ota-ona nazoratini uzib bo'lmasin. PIN berilsa
+  // (yoki PIN yo'q bo'lsa) ular ham yopiladi.
+  let skippedParent = 0;
+  if (isStudentAccount(user) && options.parentalPinOk && !(await options.parentalPinOk())) {
+    skippedParent = await platformPrisma.userSession.count({ where: { ...where, channel: "parent" } });
+    where.NOT = { channel: "parent" };
+  }
+
   const closed = await terminateWhere(where, user.id);
-  return { closed };
+  return { closed, skippedParent };
 }
 
 module.exports = {

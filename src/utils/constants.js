@@ -84,6 +84,11 @@ const PARENTAL_EVENT_LABELS = Object.freeze({
   pin_set: "PIN o'rnatildi",
   pin_changed: "PIN almashtirildi",
   pin_reset: "PIN tiklandi (parol bilan)",
+  unlock_revoked: "Ruxsat muddatidan oldin bekor qilindi",
+  schedule_changed: "Blok jadvali o'zgartirildi",
+  password_reset: "Parol admin tomonidan tiklandi",
+  parent_session_closed: "Ota-ona qurilmasi chiqarildi",
+  uninstall_allowed: "Ilovani o'chirishga ruxsat berildi",
 });
 
 // Days of the week

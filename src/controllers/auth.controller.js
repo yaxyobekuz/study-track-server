@@ -1,3 +1,4 @@
+const { parentalPinSatisfied } = require("../middleware/parental.middleware");
 const asyncHandler = require("../middleware/async.middleware");
 const authService = require("../services/auth.service");
 const userSessionService = require("../services/userSession.service");
@@ -110,12 +111,16 @@ const terminateMySession = asyncHandler(async (req, res) => {
     req.user,
     req.params.id,
     req.tokenJti,
+    { parentalPinOk: () => parentalPinSatisfied(req), branchId: req.branch?.id ?? null },
   );
   res.json({ success: true, message: "Seans yakunlandi", data });
 });
 
 const terminateOtherSessions = asyncHandler(async (req, res) => {
-  const data = await userSessionService.terminateOthers(req.user, req.tokenJti);
+  const data = await userSessionService.terminateOthers(req.user, req.tokenJti, {
+    parentalPinOk: () => parentalPinSatisfied(req),
+    branchId: req.branch?.id ?? null,
+  });
   res.json({
     success: true,
     message:

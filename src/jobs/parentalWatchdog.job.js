@@ -20,6 +20,10 @@
  * jarayonni yiqitmaydi; bir pass tugamasdan keyingisi boshlanmaydi.
  */
 
+const parentMessageService = require("../services/parentMessage.service");
+
+/** Ota-onadan bolaga xabarlar shuncha kun saqlanadi. */
+const MESSAGE_RETENTION_DAYS = 180;
 const cron = require("node-cron");
 
 const prisma = require("../config/prisma");
@@ -170,10 +174,13 @@ async function runParentalCleanupPass() {
     }),
   ]);
 
-  if (usage.count || events.count || requests.count || devices.count) {
+  // Ota-onadan bolaga xabarlar — 180 kun (saqlash muddati majburiyat).
+  const messages = await parentMessageService.purgeOld(MESSAGE_RETENTION_DAYS);
+
+  if (usage.count || events.count || requests.count || devices.count || messages) {
     logger.info(
       `${tag} o'chirildi — statistika: ${usage.count}, hodisa: ${events.count}, ` +
-        `so'rov: ${requests.count}, qurilma: ${devices.count}`,
+        `so'rov: ${requests.count}, qurilma: ${devices.count}, xabar: ${messages}`,
     );
   }
 
@@ -182,6 +189,7 @@ async function runParentalCleanupPass() {
     events: events.count,
     requests: requests.count,
     devices: devices.count,
+    messages,
   };
 }
 
