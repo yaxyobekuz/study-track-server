@@ -27,7 +27,13 @@
     "diagnostics:demo": "node src/scripts/seed-diagnostics-demo/index.js",
     "penalty:recheck": "node src/scripts/recheck-grade-penalties.js",
     "avatar:backfill": "node src/scripts/avatar-backfill.js",
-    "chat:bootstrap-class-groups": "node src/scripts/bootstrap-class-groups.js"
+    "chat:bootstrap-class-groups": "node src/scripts/bootstrap-class-groups.js",
+    "chat:bootstrap-staff-group": "node src/scripts/bootstrap-network-groups.js",
+    "chat:bootstrap-leaders-group": "node src/scripts/bootstrap-network-groups.js",
+    "roles:mark-leaders": "node src/scripts/mark-leader-roles.js",
+    "feed:set-owner": "node src/scripts/feedSetOwner.js",
+    "parental-vault:set-viewer": "node src/scripts/parentalVaultViewer.js set",
+    "parental-vault:remove-viewer": "node src/scripts/parentalVaultViewer.js remove"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.888.0",

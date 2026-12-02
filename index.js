@@ -86,6 +86,8 @@ const { startGroupSignalCron } = require("./src/jobs/groupSignal.job");
 const { startSocialSweepCrons } = require("./src/jobs/socialSweep.job");
 // Sinf guruhlari: a'zolikni filial ma'lumoti bilan solishtirish
 const { startClassChatSyncCron } = require("./src/jobs/classChatSync.job");
+const { startNetworkChatSyncCron } = require("./src/jobs/networkChatSync.job");
+const { startParentMessageReminderCron } = require("./src/jobs/parentMessage.job");
 
 // ================================
 
@@ -284,50 +286,63 @@ const bootstrap = async () => {
   await initOwner(defaultBranch);
 
   // Cron job'larni faqat DB ulanganidan keyin ishga tushirish
-  startWeeklyStatsCron();
-  startAcademicInsightCron();
-  startGradeAnalysisCron();
-  startDailyCoinCron();
-  await startTaskPenaltyCron();
-  startTaskScheduleCron();
-  await startAttendanceAbsentCron();
-  await startStudentAttendanceAbsentCron();
-  startGradePenaltyCron();
-  startTestSessionExpiryCron();
-  // Diagnostika: ochiq qolgan urinishlarni yopish + navbatdagi AI tahlili
-  startDiagnosticExpiryCron();
-  startDiagnosticScheduleCron();
-  startDiagnosticInsightCron();
-  startSeasonStatusCron();
-  startPremiumExpiryCron();
-  startInvoiceGenerationCron();
-  startFinanceReconcileCron();
-  startInventoryReconcileCron();
-  startInventoryCheckReminderCron();
-  startChangelogNotificationCron();
-  startSecuritySweepCron();
-  startFaceSnapshotSweepCron();
-  // O'chirilgan mobil ilovalar seansini yopish (PUSH_TOKEN_PROBE_ENABLED bilan)
-  startPushTokenProbeCron();
-  // Dars jadvali: Google Sheets manbasini avtomatik tekshirish (faqat sheet rejimida)
-  startScheduleSheetSyncCron();
-  // Qurilma nazorati: muddati o'tgan ochishlar/kodlar va eski ekran vaqti hisoboti
-  startDeviceSweepCron();
-  // Ota-ona nazorati: jim qurilma, muddati o'tgan so'rov/blok va eski statistika
-  startParentalWatchdogCron();
-  // Filiallararo ko'chirish: ko'chgan sinfning jadvalini keyingi oy boshida
-  // manbadan olib tashlash (oy o'rtasida o'chirish o'tilgan darslarni
-  // o'qituvchi oyligidan olib tashlardi)
-  startScheduleRemovalCron();
-  // Guruh kuzatuvi: rasmiy Telegram guruhlaridan kelgan xabarlarni AI bilan
-  // tahlil qilib, shikoyat/taklif/savolni "Guruh signallari" tabiga chiqaradi
-  startGroupSignalCron();
-  // Istoriyalar: o'chirilganlarning media'si (04:30), yetim fayllar (har
-  // soat) va layk bildirishnomalari paketi (har 10 daqiqa)
-  startSocialSweepCrons();
-  // Sinf guruhlari: hodisa o'tkazib yuborilgan bo'lsa ham ertalabgacha
-  // to'g'rilanadi (03:30, har filialda)
-  startClassChatSyncCron();
+  //
+  // ⚠️ FAQAT BITTA NUSXADA (PM2 cluster / bir nechta jarayon): har nusxa
+  // hamma jobni ishga tushirsa layk push'i, jarima, hisob-faktura N marta
+  // takrorlanardi. Bitta nusxada (fork) `NODE_APP_INSTANCE` yo'q yoki "0" —
+  // xatti-harakat o'zgarmaydi (`config.isPrimaryInstance`).
+  if (config.isPrimaryInstance) {
+    startWeeklyStatsCron();
+    startAcademicInsightCron();
+    startGradeAnalysisCron();
+    startDailyCoinCron();
+    await startTaskPenaltyCron();
+    startTaskScheduleCron();
+    await startAttendanceAbsentCron();
+    await startStudentAttendanceAbsentCron();
+    startGradePenaltyCron();
+    startTestSessionExpiryCron();
+    // Diagnostika: ochiq qolgan urinishlarni yopish + navbatdagi AI tahlili
+    startDiagnosticExpiryCron();
+    startDiagnosticScheduleCron();
+    startDiagnosticInsightCron();
+    startSeasonStatusCron();
+    startPremiumExpiryCron();
+    startInvoiceGenerationCron();
+    startFinanceReconcileCron();
+    startInventoryReconcileCron();
+    startInventoryCheckReminderCron();
+    startChangelogNotificationCron();
+    startSecuritySweepCron();
+    startFaceSnapshotSweepCron();
+    // O'chirilgan mobil ilovalar seansini yopish (PUSH_TOKEN_PROBE_ENABLED bilan)
+    startPushTokenProbeCron();
+    // Dars jadvali: Google Sheets manbasini avtomatik tekshirish (faqat sheet rejimida)
+    startScheduleSheetSyncCron();
+    // Qurilma nazorati: muddati o'tgan ochishlar/kodlar va eski ekran vaqti hisoboti
+    startDeviceSweepCron();
+    // Ota-ona nazorati: jim qurilma, muddati o'tgan so'rov/blok va eski statistika
+    startParentalWatchdogCron();
+    // Filiallararo ko'chirish: ko'chgan sinfning jadvalini keyingi oy boshida
+    // manbadan olib tashlash (oy o'rtasida o'chirish o'tilgan darslarni
+    // o'qituvchi oyligidan olib tashlardi)
+    startScheduleRemovalCron();
+    // Guruh kuzatuvi: rasmiy Telegram guruhlaridan kelgan xabarlarni AI bilan
+    // tahlil qilib, shikoyat/taklif/savolni "Guruh signallari" tabiga chiqaradi
+    startGroupSignalCron();
+    // Istoriyalar: o'chirilganlarning media'si (04:30), yetim fayllar (har
+    // soat) va layk bildirishnomalari paketi (har 10 daqiqa)
+    startSocialSweepCrons();
+    // Sinf guruhlari: hodisa o'tkazib yuborilgan bo'lsa ham ertalabgacha
+    // to'g'rilanadi (03:30, har filialda)
+    startClassChatSyncCron();
+    // «Barcha xodimlar» va «Rahbarlar» guruhlari (03:45, platforma)
+    startNetworkChatSyncCron();
+    // Ota-onaga «Farzandingizga xabar yozing» eslatmasi (07:00, 19:00)
+    startParentMessageReminderCron();
+  } else {
+    logger.info(`[Cron] nusxa ${config.appInstance}: cron joblar faqat 0-nusxada ishlaydi`);
+  }
 
   // Tizimga o'tishdan oldingi (sentabr, 2026 dan avvalgi) fantom oylik
   // majburiyatlarini bir marta tozalaydi + polni o'rnatadi. Bloklamaydi.
