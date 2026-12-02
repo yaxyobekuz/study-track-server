@@ -4,7 +4,7 @@ Server: `study-track-server`. Uch prefiks:
 
 | Prefiks | Nima | Kim ishlatadi |
 |---|---|---|
-| `/api/social/*` | istoriyalar, media yuklash, shikoyatlar | **faqat xodimlar** (`mbsi_school`, `mbsi_staff`) |
+| `/api/social/*` | istoriyalar, media yuklash, shikoyatlar | xodimlar; o'quvchi va ota-ona — istoriyani **ko'rish va layk** (§10), o'quvchi — sinf chatiga ovoz/rasm yuklash |
 | `/api/chat/*` | suhbatlar va xabarlar | xodimlar + o'quvchi (o'quvchi faqat SINF guruhini) |
 | `/api/profile/avatar` | profil rasmi | faqat xodimlar |
 | Socket.IO | real vaqt | ikkalasi |
@@ -53,6 +53,12 @@ tushib qolardi.
 | `SLOW_MODE` | 429 | sekin rejim (`details.waitSec`) |
 | `RATE_LIMITED` | 429 | daqiqadagi xabar chegarasi (`details.limit`) |
 | `CLASS_GROUP_IMMUTABLE` | 403 | sinf guruhidan chiqib bo'lmaydi / a'zolik avtomatik |
+| `STAFF_GROUP_IMMUTABLE` | 403 | «Barcha xodimlar» — a'zolik avtomatik, chiqib bo'lmaydi |
+| `LEADERS_GROUP_IMMUTABLE` | 403 | «Rahbarlar» — a'zolik avtomatik, chiqib bo'lmaydi |
+| `NIGHT_QUIET` | 403 | o'quvchi 22:00–07:00 (Toshkent) sinf guruhiga yoza olmaydi, `details.until` — ertalabki 07:00 |
+| `CHAT_DELETE_DIRECT_ONLY` | 403 | faqat shaxsiy (1:1) chatni o'chirish mumkin |
+| `FEED_VIDEO_TOO_LONG` | 400 | lenta videosi 10 daqiqadan uzun (`details.durationMs`) |
+| `FEED_VIDEO_UNREADABLE` | 400 | video davomiyligini fayldan o'qib bo'lmadi (MP4/MOV emas) |
 
 ⚠️ `details.code` **bo'lmasligi ham mumkin** (oddiy validatsiya xatolari) —
 ilova `message` ni ko'rsatadi, `code` ni esa faqat maxsus oyna uchun o'qiydi.
@@ -70,7 +76,7 @@ ilova `message` ni ko'rsatadi, `code` ni esa faqat maxsus oyna uchun o'qiydi.
 ```
 
 `avatar` uchun **bitta vidjet** yoziladi (`SocialAvatar`): `url` bo'lsa rasm,
-bo'lmasa `preset` (paketdagi `assets/avatars/a07.webp`), u ham bo'lmasa
+bo'lmasa `preset` (paketdagi emoji katalogi, masalan `math-03` = 🧮), u ham bo'lmasa
 `initials` + `color` (0..7, brend palitrasidan). ⚠️ Noma'lum `preset` kelsa
 bosh harflarni ko'rsating — server ro'yxatini kengaytirish eski ilovani
 sindirmasligi kerak. ⚠️ Telefon va `username` bu kartochkada **yo'q** va
@@ -533,7 +539,7 @@ e'tiborsiz qoldiradi** (mavjud qoida, `docs/parental-control-api.md` §6).
 
 ```
 PUT    /api/profile/avatar          multipart, maydon nomi: image   (≤ 5 MB, jpeg/png/webp)
-PUT    /api/profile/avatar/preset   { "preset": "a07" }             (a01 … a24)
+PUT    /api/profile/avatar/preset   { "preset": "math-03" }         (16 guruh × 01…10, §10.8)
 DELETE /api/profile/avatar
 DELETE /api/social/users/:userId/avatar    — moderator (stories.moderate)
 ```
@@ -584,3 +590,110 @@ xato bo'lsa eskisiga qaytadi.
 | Socket va handshake | `realtime/socket.js`, `realtime/chat.handlers.js` |
 | Push matni va `data` | `helpers/socialPush.helpers.js` |
 | Chegaralar (MIME, hajm, davomiylik) | `helpers/socialMedia.helpers.js` |
+
+
+---
+
+## 10. 2026-11-27 QARORLARI — o'zgarishlar (server 2026-12-02)
+
+> Bu bo'lim yuqoridagi qismlarning USTIDAN yoziladi: farq bo'lsa shu bo'lim to'g'ri.
+
+### 10.1 Istoriya: auditoriya, matnli istoriya, o'quvchi va ota-ona
+
+`POST /api/social/stories` (faqat xodim):
+
+```jsonc
+// rasm/video
+{ "uploadId": "…", "caption": "…", "audience": "everyone" }   // audience: everyone (sukut) | staff
+// matnli — yuklash bosqichi YO'Q
+{ "text": "Bugun ochiq dars!", "background": "bg07", "audience": "staff" }
+```
+
+- `background` — `bg01`…`bg12`, noma'lum kod → 400. Matn ≤ 300. Matnli istoriya ham kunlik 3 taga kiradi.
+- Istoriya obyektida yangi maydonlar: `type` (`media`|`text`), `audience`, `text`, `background`, `media` (matnlida `null`); xodimga matnli istoriyada `flagged` (so'kinish belgisi).
+- **Sonlar (`likesCount`, `commentsCount`)**: aktiv istoriyada (24 soat) — hamma xodimga; profildagisida — faqat muallifga. `viewsCount` — faqat muallifga. **O'quvchi va ota-onaga hech qanday son kelmaydi** (maydon javobda yo'q).
+- O'quvchi va ota-ona ochiq yo'llari: `GET /stories/feed`, `GET /stories/:id`, `POST /stories/views`, `POST|DELETE /stories/:id/like`, `GET /users/:userId/stories`, `POST /reports`. Qolgani — 403.
+  - Ular faqat `audience = everyone` va muallif O'Z filialida ishlaydigan istoriyalarni ko'radi; boshqasini id bilan so'rasa — **404**.
+  - Lentada o'quvchiga `isMyTeacher: true` guruhlari birinchi keladi («Mening ustozlarim»).
+- Ota-ona va bola bitta `userId` — ko'rish/layk **seans kanali** bo'yicha alohida yoziladi (ota-ona ko'rgani bolaning ko'rishini yutmaydi).
+- `GET /stories/:id/viewers|likes?kind=staff|student|parent` — statistika filtri. Har qatorda: `user`, `kind`, `kindLabel` («o'quvchi, 7-A» / «Ali Valiyevning ota-onasi»), `className`. Kursor endi `"<userId>:<kind>"` (javobdagi `nextCursor` ni o'zgartirmasdan qaytaring).
+
+### 10.2 Izohlar — faqat xodim
+
+- O'qish va yozish: aktiv istoriyada hamma xodim; profildagisida faqat muallif (o'qishda moderator ham).
+- `PATCH /api/social/stories/:id/comments/:commentId { text }` — **faqat izoh muallifi** (1–500), javobda `editedAt` (ilovada «tahrirlangan»).
+- `DELETE …/comments/:commentId` → **204**, faqat izoh muallifi. Istoriya muallifi va moderator ham o'chira OLMAYDI (403).
+
+### 10.3 Media yuklash — o'zgarishlar
+
+- O'quvchi `POST /social/uploads` ga kiradi, lekin faqat `purpose: chat` + `kind: voice|image`; qolgani 403. Ota-ona kanali — hamma media yo'lida 403.
+- Yangi `kind: video_note` (dumaloq video xabar): `video/mp4`, **kvadrat** (`width = height`, aks holda 400), ≤ 8 MB, ≤ 60 s, faqat chat va faqat xodim. Kadr-rasm `thumbPutUrl` ga (video kabi).
+- Yangi `purpose`: `feed` (lenta videosi, ≤ 500 MB, ≤ 10 daqiqa, `video/mp4` yoki `video/quicktime`) va `tuition_receipt` (chek rasmi, faqat `image`).
+- Ixtiyoriy `fileName` — chatdagi hujjat nomi; media obyektida `fileName` qaytadi.
+- ⚠️ Lenta videosi uchun server davomiylikni **fayldan** o'qiydi (`complete` bosqichida), mijozning soniga ishonmaydi. Server **kadr chiqarmaydi** (ffmpeg yo'q) — video kadr-rasmini ilova `thumbPutUrl` ga yuklaydi.
+
+### 10.4 Chat
+
+- Yangi xabar turi `video_note` (`uploadId` bilan). Ro'yxatdagi matn: «📹 Video xabar».
+- **Chatni o'chirish**: `DELETE /api/chat/conversations/:id` — faqat `direct`, faqat o'zimdan. Javob `{ conversationId, deleted: true, clearedSeq }`. Ilova suhbat va xabarlarni lokal bazadan o'chiradi; yangi xabar kelsa chat bo'sh tarix bilan qaytadi (`conversation:updated` keladi).
+- **Bo'sh shaxsiy chat** (hech kim yozmagan) ro'yxatda ham, `sync` da ham **yo'q**. Chat ochilganda suhbatdoshga `conversation:updated` YUBORILMAYDI — u suhbatni birinchi xabar bilan oladi.
+- Suhbat obyektida `hidden` maydoni (`true` — ro'yxatda ko'rsatilmaydi; asosan `POST /chat/direct` javobida).
+- **Tungi taqiq**: o'quvchi 22:00–07:00 sinf guruhiga yoza olmaydi (403 `NIGHT_QUIET`, `details.until`). O'qish mumkin. Kiritish paneli o'rnida: «Soat 07:00 dan keyin yoza olasiz».
+- Yangi suhbat turlari: `staff` («Barcha xodimlar») va `leaders` («Rahbarlar»). Ikkalasi avtomatik, qo'lda a'zo qo'shib/chiqarib bo'lmaydi, chiqib bo'lmaydi (faqat ovozsiz). Ilovada ro'yxat tepasida pinlab ko'rsatiladi (`type` bo'yicha). O'quvchiga ko'rinmaydi.
+  - E'lon rejimi (`onlyStaffPost: true`) bu guruhlarda — **faqat adminlar** yozadi (ta'sischi va `chat.moderate` egalari).
+  - `GET /chat/conversations/:id/members?q=&cursor=&limit=` — bu guruhlarda qidiruv va kursor (`pagination.nextCursor`).
+
+### 10.5 Ta'lim videolari lentasi — `/api/feed`
+
+Auditoriya TOKENDAN: xodim — `staff`, o'quvchi va ota-ona — `students`. Huquq rol/ruxsatdan emas, `FeedEditor` dan (boshqaruvchi — skript bilan).
+
+| Yo'l | Kim | Javob / qoida |
+|---|---|---|
+| `GET /feed/me` | hamma | `{ isOwner, canPost, canDelete }` (o'quvchida hammasi `false`) |
+| `GET /feed?categoryId=&cursor=&limit=&audience=` | hamma | `data: [post]`, `pagination.nextCursor`; `audience=students` faqat boshqaruvchi/muharrirga |
+| `GET /feed/categories?audience=&all=true` | hamma | `[{ id, name, order, isActive, videosCount }]` — `videosCount = 0` ni ko'rsatmang |
+| `POST /feed` | `canPost` | YouTube: `{ url, audience: "staff"|"students", categoryId, title? }`; o'z fayli: `{ source: "upload", mediaId, coverMediaId?, title, audience, categoryId }`. Takror video — 409 |
+| `DELETE /feed/:id` | o'z posti yoki `canDelete` | 204 |
+| `GET/POST /feed/editors`, `PATCH/DELETE /feed/editors/:userId` | boshqaruvchi | `{ canPost, canDelete }` |
+| `POST /feed/categories`, `PATCH /feed/categories/:id`, `POST /feed/categories/reorder { ids }`, `DELETE /feed/categories/:id` | boshqaruvchi | ichida post bor kategoriya o'chirilmaydi — `{ hidden: true }` |
+
+Post: `{ id, source, audience, category, title, url, videoId, thumbnailUrl, media, durationMs, createdAt }`. YouTube'da `media = null`, pleyer `videoId` bilan; o'z faylida `media.url` (imzolangan, kesh kaliti `media.id`).
+
+O'z video fayli oqimi: `POST /social/uploads { purpose: "feed", kind: "video", mime, size, durationMs }` → PUT (+ kadr `thumbPutUrl`) → `complete` (server davomiylikni tekshiradi, 10:00 dan uzun — 400 `FEED_VIDEO_TOO_LONG`) → `POST /feed { source: "upload", mediaId }`.
+
+### 10.6 Shaxsiy eslatmalar — `/api/notes` (xodim)
+
+`GET /notes?page&limit(≤200)&search` · `POST /notes { clientId?, title?, text }` (201; shu `clientId` bor bo'lsa 200 + mavjudi) · `GET|PATCH|DELETE /notes/:id` · `POST /notes/import { notes: [{ clientId, title, text, createdAt }] }` (≤ 500) → `{ imported, skipped, total }`. Begona eslatma — 404. Chegaralar: sarlavha 200, matn 20 000, bir odamga 2 000.
+
+### 10.7 To'lov kuzatuvi — `/api/tuition` (tyutor, filial rahbari, ta'sischi)
+
+⚠️ Bu MOLIYA EMAS: hech qanday yo'l o'quvchi hisobiga pul yozmaydi.
+
+| Yo'l | Kim | Vazifa |
+|---|---|---|
+| `GET /tuition/me` | xodim | `{ isTutor, isLeader, isOwner, tutorClassIds }` — ilova oynalarni shunga qarab ochadi |
+| `GET /tuition/home` | tyutor | bugun (Toshkent) to'lov va'da qilganlar: `{ date, dateLabel, items }` |
+| `GET /tuition/classes` | tyutor — o'z sinflari; rahbar/ta'sischi — filialdagi hammasi | `[{ id, name }]` |
+| `GET /tuition/classes/:classId/students` | o'z sinfi / filial | `{ class, items: [row] }` — eng so'nggi o'zgarish tepada |
+| `POST /tuition/calls` | tyutor | `{ clientId, studentId, outcome?: "reached"|"not_reached", plannedDate?: "YYYY-MM-DD", note? }` — kamida bittasi; sana bugun yoki keyin; idempotent (`clientId`) |
+| `PUT /tuition/students/:studentId/state` | `paid` — tyutor/rahbar/ta'sischi; `left` — faqat tyutor | `{ state: "paid", receiptUploadId }` yoki `{ state: "left" }` |
+| `GET /tuition/students/:studentId/receipts` | rahbar/ta'sischi — hammasi; tyutor — o'zi yuklagani | `[{ id, media: { url… }, uploadedBy, createdAt }]` (havola vaqtinchalik) |
+| `GET /tuition/reports/daily?date=YYYY-MM-DD&branchId=` | ta'sischi (barcha / bitta filial), rahbar (o'z filiali) | `{ totals, byTutor, paid, payingToday, left }` |
+
+`row`: `{ student: { id, fullName }, class, parent: { name, phone }, payment: { month, amount, paidAmount, debt } | null, status: { state, plannedDate, plannedDateLabel, paidAt, lastOutcome, lastNote, lastCallAt, updatedBy, updatedAt, version }, receipt }`. `parent.name` hozircha `null` (o'quvchi kartasida ota-ona ismi saqlanmaydi).
+
+Chek: `POST /social/uploads { purpose: "tuition_receipt", kind: "image", … }` → PUT → `complete` → `PUT …/state { state: "paid", receiptUploadId }`.
+
+Real vaqt: socket `tuition:status` — `{ studentId, classId, branchId, state, plannedDate, paidAt, leftAt, lastOutcome, lastCallAt, receiptMediaId, updatedBy, version }`. Telefon hodisada YO'Q. **`version` eski bo'lsa e'tiborsiz qoldiring**; qayta ulanganda ro'yxatni REST bilan qayta o'qing.
+
+### 10.8 Profil rasmi — tayyor avatar kodlari
+
+`PUT /api/profile/avatar/preset { preset }` faqat mbsi_school emoji katalogi kodini qabul qiladi: `<kalit>-NN`, NN = `01…10`, kalitlar — `teacher, math, physics, chemistry, biology, geography, history, literature, languages, informatics, art, music, sport, technology, animals, other` (16 × 10 = 160 kod). Boshqa kod — 400. Eski `a01…a24` endi qabul qilinmaydi. Server faqat KODNI saqlaydi — emoji va guruh rangi paketda. Yangi belgi faqat guruh oxiriga qo'shiladi (11-belgi kerak bo'lsa serverda bitta son oshiriladi).
+
+### 10.9 Socket — yangi hodisalar
+
+| Hodisa | Ma'lumot |
+|---|---|
+| `story:viewed`, `story:liked`, `story:unliked` | endi `viewerKind` / `userKind` ham (`staff`|`student`|`parent`) |
+| `story:new`, `story:deleted` | `everyone` istoriyada muallif filiallaridagi o'quvchilarga ham |
+| `tuition:status` | §10.7 |

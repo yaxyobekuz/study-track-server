@@ -29,7 +29,7 @@ const schemas = {
     type: "object",
     properties: {
       url: { type: "string", nullable: true, example: "https://cdn/.../sm.webp" },
-      preset: { type: "string", nullable: true, example: "a07" },
+      preset: { type: "string", nullable: true, example: "math-03" },
       initials: { type: "string", example: "AV" },
       color: { type: "integer", example: 6, description: "0..7 — ilovadagi palitra indeksi" },
     },
@@ -53,7 +53,7 @@ const schemas = {
     type: "object",
     properties: {
       id: { type: "string" },
-      kind: { type: "string", enum: ["image", "video", "file", "voice"] },
+      kind: { type: "string", enum: ["image", "video", "file", "voice", "video_note"] },
       mime: { type: "string", example: "image/webp" },
       size: { type: "integer" },
       width: { type: "integer", nullable: true },
@@ -458,11 +458,18 @@ const paths = {
     },
   },
   "/social/stories/{id}/comments/{commentId}": {
+    patch: {
+      tags: ["Istoriyalar"],
+      summary: "Izohni tahrirlash — faqat izoh muallifi (1–500, `editedAt`)",
+      parameters: [idParam(), idParam("commentId")],
+      requestBody: jsonBody({ text: { type: "string" } }, ["text"]),
+      responses: { 200: ok({ type: "object" }), 403: responses.Forbidden },
+    },
     delete: {
       tags: ["Istoriyalar"],
-      summary: "Izohni o'chirish (izoh muallifi, istoriya muallifi yoki moderator)",
+      summary: "Izohni o'chirish — FAQAT izoh muallifi (istoriya muallifi va moderator — 403)",
       parameters: [idParam(), idParam("commentId")],
-      responses: { 200: ok({ type: "object" }), 403: responses.Forbidden },
+      responses: { 204: { description: "O'chirildi" }, 403: responses.Forbidden },
     },
   },
   "/social/users/{userId}/stories": {
@@ -851,7 +858,7 @@ const paths = {
             schema: {
               type: "object",
               required: ["preset"],
-              properties: { preset: { type: "string", example: "a07" } },
+              properties: { preset: { type: "string", example: "math-03" } },
             },
           },
         },
@@ -860,6 +867,100 @@ const paths = {
     },
   },
 };
+
+/** Qisqa JSON tana (yangi bo'limlar uchun). */
+function jsonBody(properties, required = []) {
+  return {
+    required: true,
+    content: { "application/json": { schema: { type: "object", required, properties } } },
+  };
+}
+
+const obj = { type: "object" };
+const str = { type: "string" };
+const queryParam = (name, description) => ({ name, in: "query", required: false, schema: str, description });
+
+/* ═══════════════════ 2026-11-27 QARORLARI — yangi yo'llar ═══════════════════ */
+Object.assign(paths, {
+  "/chat/conversations/{id}": {
+    ...(paths["/chat/conversations/{id}"] || {}),
+    delete: {
+      tags: ["Chat"],
+      summary: "Chatni o'chirish — faqat shaxsiy (1:1), faqat o'zimdan (403 CHAT_DELETE_DIRECT_ONLY)",
+      parameters: [idParam()],
+      responses: { 200: ok(obj), 403: responses.Forbidden },
+    },
+  },
+  "/feed/me": { get: { tags: ["Lenta"], summary: "Mening huquqlarim { isOwner, canPost, canDelete }", responses: { 200: ok(obj) } } },
+  "/feed": {
+    get: {
+      tags: ["Lenta"],
+      summary: "Ta'lim videolari — auditoriya tokendan (xodim / o'quvchi va ota-ona)",
+      parameters: [queryParam("categoryId"), queryParam("audience", "students — faqat boshqaruvchi/muharrir"), ...cursorParams],
+      responses: { 200: okList(obj) },
+    },
+    post: {
+      tags: ["Lenta"],
+      summary: "Video qo'yish (canPost): YouTube havolasi yoki o'z fayli (source: upload)",
+      requestBody: jsonBody(
+        { url: str, audience: { type: "string", enum: ["staff", "students"] }, categoryId: str, source: { type: "string", enum: ["youtube", "upload"] }, mediaId: str, coverMediaId: str, title: str },
+        ["audience", "categoryId"],
+      ),
+      responses: { 201: ok(obj), 403: responses.Forbidden, 409: { description: "Bu video lentada bor" } },
+    },
+  },
+  "/feed/{id}": { delete: { tags: ["Lenta"], summary: "O'chirish (o'z posti yoki canDelete)", parameters: [idParam()], responses: { 204: { description: "O'chirildi" } } } },
+  "/feed/categories": {
+    get: { tags: ["Lenta"], summary: "Kategoriyalar + videolar soni", parameters: [queryParam("audience"), queryParam("all")], responses: { 200: ok({ type: "array", items: obj }) } },
+    post: { tags: ["Lenta"], summary: "Kategoriya yaratish (boshqaruvchi)", requestBody: jsonBody({ name: str }, ["name"]), responses: { 201: ok(obj) } },
+  },
+  "/feed/categories/reorder": { post: { tags: ["Lenta"], summary: "Tartiblash (boshqaruvchi)", requestBody: jsonBody({ ids: { type: "array", items: str } }, ["ids"]), responses: { 200: ok(obj) } } },
+  "/feed/categories/{id}": {
+    patch: { tags: ["Lenta"], summary: "Nomi / tartibi / yashirish", parameters: [idParam()], requestBody: jsonBody({ name: str, order: { type: "integer" }, isActive: { type: "boolean" } }), responses: { 200: ok(obj) } },
+    delete: { tags: ["Lenta"], summary: "O'chirish — ichida post bo'lsa yashiriladi", parameters: [idParam()], responses: { 200: ok(obj) } },
+  },
+  "/feed/editors": {
+    get: { tags: ["Lenta"], summary: "Muharrirlar (boshqaruvchi)", responses: { 200: ok({ type: "array", items: obj }) } },
+    post: { tags: ["Lenta"], summary: "Muharrir qo'shish", requestBody: jsonBody({ userId: str, canPost: { type: "boolean" }, canDelete: { type: "boolean" } }, ["userId"]), responses: { 200: ok(obj) } },
+  },
+  "/feed/editors/{userId}": {
+    patch: { tags: ["Lenta"], summary: "Huquqlarni o'zgartirish", parameters: [idParam("userId")], requestBody: jsonBody({ canPost: { type: "boolean" }, canDelete: { type: "boolean" } }), responses: { 200: ok(obj) } },
+    delete: { tags: ["Lenta"], summary: "Muharrirni olib tashlash", parameters: [idParam("userId")], responses: { 200: ok(obj) } },
+  },
+  "/notes": {
+    get: { tags: ["Eslatmalar"], summary: "Mening eslatmalarim (yangisi tepada)", parameters: [queryParam("page"), queryParam("limit"), queryParam("search")], responses: { 200: okList(obj) } },
+    post: { tags: ["Eslatmalar"], summary: "Yangi eslatma (clientId bilan idempotent)", requestBody: jsonBody({ clientId: str, title: str, text: str }, ["text"]), responses: { 201: ok(obj), 200: ok(obj, "Shu clientId bilan bor") } },
+  },
+  "/notes/import": { post: { tags: ["Eslatmalar"], summary: "Lokal eslatmalarni ko'chirish (≤ 500)", requestBody: jsonBody({ notes: { type: "array", items: obj } }, ["notes"]), responses: { 200: ok(obj) } } },
+  "/notes/{id}": {
+    get: { tags: ["Eslatmalar"], summary: "Bitta eslatma", parameters: [idParam()], responses: { 200: ok(obj), 404: responses.NotFound || { description: "Topilmadi" } } },
+    patch: { tags: ["Eslatmalar"], summary: "Tahrir", parameters: [idParam()], requestBody: jsonBody({ title: str, text: str }), responses: { 200: ok(obj) } },
+    delete: { tags: ["Eslatmalar"], summary: "O'chirish", parameters: [idParam()], responses: { 200: ok(obj) } },
+  },
+  "/tuition/me": { get: { tags: ["To'lov kuzatuvi"], summary: "{ isTutor, isLeader, isOwner, tutorClassIds }", responses: { 200: ok(obj) } } },
+  "/tuition/home": { get: { tags: ["To'lov kuzatuvi"], summary: "Bugun to'lov qilishi kutilayotganlar (tyutor)", responses: { 200: ok(obj) } } },
+  "/tuition/classes": { get: { tags: ["To'lov kuzatuvi"], summary: "Sinflar (tyutor — o'ziniki, rahbar — filial)", responses: { 200: ok({ type: "array", items: obj }) } } },
+  "/tuition/classes/{classId}/students": { get: { tags: ["To'lov kuzatuvi"], summary: "O'quvchilar: holat, summa, ota-ona telefoni, chek", parameters: [idParam("classId")], responses: { 200: ok(obj), 403: responses.Forbidden } } },
+  "/tuition/calls": {
+    post: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Qo'ng'iroq natijasi / sana / izoh (tyutor, clientId bilan idempotent)",
+      requestBody: jsonBody({ clientId: str, studentId: str, outcome: { type: "string", enum: ["reached", "not_reached"] }, plannedDate: { type: "string", example: "2026-12-16" }, note: str }, ["clientId", "studentId"]),
+      responses: { 201: ok(obj), 200: ok(obj, "Shu clientId bilan bor") },
+    },
+  },
+  "/tuition/students/{studentId}/state": {
+    put: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "paid (chek bilan) yoki left (faqat tyutor)",
+      parameters: [idParam("studentId")],
+      requestBody: jsonBody({ state: { type: "string", enum: ["paid", "left"] }, receiptUploadId: str }, ["state"]),
+      responses: { 200: ok(obj), 400: responses.BadRequest || { description: "Chek majburiy" } },
+    },
+  },
+  "/tuition/students/{studentId}/receipts": { get: { tags: ["To'lov kuzatuvi"], summary: "Cheklar (vaqtinchalik havola)", parameters: [idParam("studentId")], responses: { 200: ok({ type: "array", items: obj }) } } },
+  "/tuition/reports/daily": { get: { tags: ["To'lov kuzatuvi"], summary: "Kunlik hisobot (ta'sischi / filial rahbari)", parameters: [queryParam("date", "YYYY-MM-DD"), queryParam("branchId", "faqat ta'sischi")], responses: { 200: ok(obj) } } },
+});
 
 const socialApiSpec = {
   openapi: "3.0.3",
@@ -882,10 +983,13 @@ const socialApiSpec = {
   security: [{ bearerAuth: [] }],
   tags: [
     { name: "Media", description: "Yuklash: presign → PUT → complete" },
-    { name: "Istoriyalar", description: "Faqat xodimlar" },
+    { name: "Istoriyalar", description: "Qo'yish va izoh — xodim; ko'rish va layk — o'quvchi va ota-ona ham" },
     { name: "Chat", description: "Xodimlar yozishmasi va sinf guruhlari" },
     { name: "Moderatsiya", description: "Shikoyatlar va begona kontentni o'chirish" },
     { name: "Avatar", description: "Profil rasmi" },
+    { name: "Lenta", description: "Ta'lim videolari (YouTube va o'z fayli)" },
+    { name: "Eslatmalar", description: "Xodimning shaxsiy eslatmalari" },
+    { name: "To'lov kuzatuvi", description: "Tyutor qo'ng'iroqlari, chek, kunlik hisobot — MOLIYA EMAS" },
   ],
   paths,
 };
