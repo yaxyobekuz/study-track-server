@@ -134,6 +134,7 @@ async function getRoleOptions() {
       isSystem: true,
       isTutor: true,
       isClassLeader: true,
+      isLeader: true,
     },
     orderBy: [{ isSystem: "desc" }, { name: "asc" }],
   });
@@ -143,7 +144,7 @@ async function getRoleOptions() {
  * Yangi rol yaratish.
  */
 async function createRole(data, createdBy) {
-  const { name, value, permissions, isTutor, isClassLeader } = data;
+  const { name, value, permissions, isTutor, isClassLeader, isLeader } = data;
 
   if (!name || !value) {
     throw new BadRequestError("Rol nomi va qiymati majburiy");
@@ -159,6 +160,7 @@ async function createRole(data, createdBy) {
         ...(isClassLeader !== undefined && {
           isClassLeader: Boolean(isClassLeader),
         }),
+        ...(isLeader !== undefined && { isLeader: Boolean(isLeader) }),
         ...(permissions !== undefined && {
           permissions: validatePermissions(permissions),
         }),
@@ -183,6 +185,7 @@ async function updateRole(id, data) {
     weeklySchedule,
     isTutor,
     isClassLeader,
+    isLeader,
   } = data;
 
   const role = await platformPrisma.role.findUnique({ where: { id } });
@@ -220,6 +223,9 @@ async function updateRole(id, data) {
   // (qo'shimcha oylik ustamasi), sinf rahbarligi esa faqat davomat huquqini
   // beradi. Bir odam ikkalasi ham bo'lishi mumkin.
   if (isClassLeader !== undefined) update.isClassLeader = Boolean(isClassLeader);
+  // RAHBAR — «Rahbarlar» chat guruhi va to'lov kuzatuvidagi filial rahbari.
+  // ⚠️ Sinf rahbari (`isClassLeader`) bilan chalkashmasin.
+  if (isLeader !== undefined) update.isLeader = Boolean(isLeader);
 
   if (workStartTime !== undefined) update.workStartTime = workStartTime || null;
   if (workEndTime !== undefined) update.workEndTime = workEndTime || null;
@@ -227,7 +233,13 @@ async function updateRole(id, data) {
   if (weeklySchedule !== undefined) update.weeklySchedule = weeklySchedule || {};
 
   try {
-    return await platformPrisma.role.update({ where: { id }, data: update });
+    const updated = await platformPrisma.role.update({ where: { id }, data: update });
+    // Belgi o'zgardi — «Rahbarlar» guruhi a'zoligi qayta hisoblanadi.
+    if (isLeader !== undefined && Boolean(isLeader) !== role.isLeader) {
+      // eslint-disable-next-line global-require
+      require("./networkChat.service").requestSync();
+    }
+    return updated;
   } catch (error) {
     handleUnique(error);
   }

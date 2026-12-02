@@ -69,7 +69,29 @@ const PAGE_MAX = 100;
 const MAX_PINNED = 50;
 
 /** Xabar turlari — matn/media mosligi tekshiriladi. */
-const MEDIA_TYPES = Object.freeze({ image: "image", video: "video", voice: "voice", file: "file" });
+const MEDIA_TYPES = Object.freeze({
+  image: "image",
+  video: "video",
+  voice: "voice",
+  file: "file",
+  video_note: "video_note",
+});
+
+/**
+ * Ro'yxatda va sinxronda ko'rinmaydigan SHAXSIY suhbatmi.
+ *
+ * ⚠️ IKKI HOL (biznes qarori, 2026-11-27):
+ *   1. bo'sh — ochilgan, lekin hech kim yozmagan (`lastSeq = 0`): "chat
+ *      ochdim-u yozmadim" ikkala odamning ro'yxatini ham to'ldirmasin;
+ *   2. men o'chirganman (`hiddenAt`) va undan beri yangi xabar yo'q
+ *      (`lastSeq <= clearedSeq`). Yangi xabar kelsa chat O'ZI qaytadi —
+ *      alohida tiklash kerak emas.
+ */
+function isHiddenDirect(conversation, me) {
+  if (conversation.type !== "direct") return false;
+  if (conversation.lastSeq === 0) return true;
+  return Boolean(me?.hiddenAt) && conversation.lastSeq <= (me?.clearedSeq ?? 0);
+}
 
 /** Platforma jadvalining to'liq nomi — xom SQL uchun. */
 const table = (name) => `${quoteIdent(config.platformSchema)}.${quoteIdent(name)}`;
@@ -130,7 +152,7 @@ async function listConversations({ actor, cursor, limit, archived = false }) {
   const page = hasMore ? rows.slice(0, take) : rows;
 
   const all = [...pinnedRows, ...page.filter((r) => !pinnedIds.has(r.id))];
-  const items = await presentConversations(all, userId);
+  const items = (await presentConversations(all, userId)).filter((i) => !i.hidden);
 
   return {
     pinned: items.filter((i) => i.pinned),
@@ -178,6 +200,8 @@ async function presentConversations(conversations, userId) {
     return {
       id: conv.id,
       type: conv.type,
+      // `true` — ro'yxat va sinxronda ko'rinmaydi (`isHiddenDirect`).
+      hidden: isHiddenDirect(conv, me),
       title: conv.type === "direct" ? cards.get(partner?.userId)?.fullName || "Xodim" : conv.title,
       partner: partner ? cards.get(partner.userId) || null : null,
       classId: conv.classId,
@@ -247,10 +271,9 @@ async function openDirect({ actor, userId }) {
 
   const [presented] = await presentConversations([conversation], me);
 
-  // Sherikda suhbat DARHOL paydo bo'lishi kerak (hali xabar bo'lmasa ham):
-  // aks holda u birinchi xabarni "qayerdan keldi" deb ko'rardi.
-  emitter.emitToUser(other, "conversation:updated", { conversationId: conversation.id });
-
+  // ⚠️ SHERIKKA `conversation:updated` YUBORILMAYDI (2026-11-27): chat
+  // ochilib, hech narsa yozilmasa u sherikning ro'yxatida paydo bo'lmasligi
+  // kerak. Sherik suhbatni BIRINCHI XABAR bilan oladi (`fanOut`).
   return presented;
 }
 
@@ -324,6 +347,9 @@ async function updateConversation({ actor, id, body = {} }) {
     }
     if (conversation.type === "direct") {
       throw new BadRequestError("Shaxsiy yozishmaning nomi o'zgartirilmaydi");
+    }
+    if (chatAccess.isNetworkGroup(conversation)) {
+      throw new BadRequestError("Bu guruhning nomi o'zgartirilmaydi");
     }
     const title = cleanText(body.title, 80);
     if (!title) throw new BadRequestError("Guruh nomi bo'sh");
@@ -422,6 +448,12 @@ async function leave({ actor, id }) {
   if (conversation.type === "direct") {
     throw new ForbiddenError("Shaxsiy yozishmadan chiqib bo'lmaydi");
   }
+  if (chatAccess.isNetworkGroup(conversation)) {
+    throw chatAccess.networkGroupImmutable(
+      conversation,
+      "Bu guruhdan chiqib bo'lmaydi — bildirishnomani o'chirishingiz mumkin",
+    );
+  }
 
   await platformPrisma.conversationMember.update({
     where: { conversationId_userId: { conversationId: conversation.id, userId: String(actor.id) } },
@@ -467,6 +499,33 @@ async function updateMyState({ actor, id, body = {} }) {
     mutedUntil: updated.mutedUntil ? updated.mutedUntil.toISOString() : null,
     clearedSeq: updated.clearedSeq,
   };
+}
+
+/**
+ * «CHATNI O'CHIRISH» — faqat SHAXSIY suhbat va faqat O'ZIMDAN.
+ *
+ * ⚠️ BAZADAGI XABARLAR O'CHIRILMAYDI: ular suhbatdoshniki ham. Menda
+ * tarix tozalanadi (`clearedSeq = lastSeq`) va chat ro'yxatdan yo'qoladi
+ * (`hiddenAt`); yangi xabar kelsa u bo'sh tarix bilan o'zi qaytadi.
+ *
+ * ⚠️ GURUH VA SINF GURUHIDA YO'Q (403 `CHAT_DELETE_DIRECT_ONLY`): u yerda
+ * chiqish / arxiv / ovozsiz bor, "o'chirish" esa boshqalarning ham
+ * tarixini o'chirgandek tuyulardi.
+ */
+async function deleteDirect({ actor, id }) {
+  const { conversation, member } = await chatAccess.assertMember(id, actor);
+  if (conversation.type !== "direct") {
+    const error = new ForbiddenError("Faqat shaxsiy chatni o'chirish mumkin");
+    error.details = { code: chatAccess.CODES.CHAT_DELETE_DIRECT_ONLY };
+    throw error;
+  }
+
+  await platformPrisma.conversationMember.update({
+    where: { conversationId_userId: { conversationId: conversation.id, userId: member.userId } },
+    data: { hiddenAt: new Date(), clearedSeq: conversation.lastSeq, pinnedAt: null },
+  });
+
+  return { conversationId: conversation.id, deleted: true, clearedSeq: conversation.lastSeq };
 }
 
 /**
@@ -592,7 +651,7 @@ async function sync({ actor, since }) {
     },
   });
 
-  const presented = await presentConversations(conversations, userId);
+  const presented = (await presentConversations(conversations, userId)).filter((c) => !c.hidden);
   const floors = new Map(memberships.map((m) => [m.conversationId, m.clearedSeq]));
 
   const result = [];
@@ -677,8 +736,8 @@ async function sendMessage({ actor, conversationId, body = {}, isStaff }) {
   // ⚠️ O'QUVCHI VIDEO VA FAYL YUBORMAYDI — tekshiruv yuklash bosqichida
   // ham bor (`socialMedia.helpers.js`), bu ikkinchi qavat: `uploadId`
   // boshqa maqsadda olingan bo'lishi mumkin.
-  if (!isStaff && (type === "video" || type === "file")) {
-    throw new ForbiddenError("Video va fayl yuborish faqat ustozlar uchun");
+  if (!isStaff && (type === "video" || type === "file" || type === "video_note")) {
+    throw new ForbiddenError("Video, video xabar va fayl yuborish faqat ustozlar uchun");
   }
 
   const replyToId = body.replyToId ? String(body.replyToId) : null;
@@ -768,11 +827,22 @@ async function sendMessage({ actor, conversationId, body = {}, isStaff }) {
 async function fanOut({ conversation, message, senderId, isStaff }) {
   const members = await platformPrisma.conversationMember.findMany({
     where: { conversationId: conversation.id, leftAt: null },
-    select: { userId: true, mutedUntil: true },
+    select: { userId: true, mutedUntil: true, hiddenAt: true, clearedSeq: true },
   });
 
   const others = members.filter((m) => m.userId !== senderId);
   const userIds = others.map((m) => m.userId);
+
+  // ⚠️ SHAXSIY SUHBAT SHERIKDA BIRINCHI XABAR BILAN (yoki o'chirgandan
+  // keyin qaytib) PAYDO BO'LADI: ochilganda unga hech narsa yuborilmaydi.
+  if (conversation.type === "direct") {
+    const appearing = others
+      .filter((m) => message.seq === 1 || (m.hiddenAt && m.clearedSeq === message.seq - 1))
+      .map((m) => m.userId);
+    if (appearing.length) {
+      emitter.emitToUsers(appearing, "conversation:updated", { conversationId: conversation.id });
+    }
+  }
 
   emitter.emitToUsers([...userIds, senderId], "message:new", {
     conversationId: conversation.id,
@@ -952,18 +1022,63 @@ async function listReaders({ actor, messageId }) {
   return { items: rows.map((r) => ({ user: cards.get(r.userId) || null })) };
 }
 
-/** A'ZOLAR RO'YXATI. */
-async function listMembers({ actor, id }) {
+/**
+ * A'ZOLAR RO'YXATI.
+ *
+ * ⚠️ UMUMIY GURUHLARDA (`staff`, `leaders`) QIDIRUV VA KURSOR: «Barcha
+ * xodimlar» da yuzlab a'zo bor va ularni bitta javobda berish ekranni
+ * sekinlashtirardi. Qolgan guruhlar (≤ 200) avvalgidek to'liq.
+ */
+async function listMembers({ actor, id, q, cursor, limit }) {
   const { conversation } = await chatAccess.assertMember(id, actor, { allowModerator: true });
-  const rows = await platformPrisma.conversationMember.findMany({
-    where: { conversationId: conversation.id, leftAt: null },
-    orderBy: [{ role: "asc" }, { joinedAt: "asc" }],
-  });
+
+  let rows;
+  let pagination;
+  if (chatAccess.isNetworkGroup(conversation)) {
+    const take = clampPage(limit);
+    const query = String(q || "").trim();
+    let userFilter = {};
+    if (query) {
+      const found = await platformPrisma.userDirectory.findMany({
+        where: {
+          OR: [
+            { firstName: { contains: query, mode: "insensitive" } },
+            { lastName: { contains: query, mode: "insensitive" } },
+          ],
+        },
+        select: { id: true },
+        take: 500,
+      });
+      userFilter = { userId: { in: found.map((f) => f.id) } };
+    }
+    const page = await platformPrisma.conversationMember.findMany({
+      where: { conversationId: conversation.id, leftAt: null, ...userFilter },
+      orderBy: [{ role: "asc" }, { userId: "asc" }],
+      take: take + 1,
+      ...(cursor
+        ? {
+            cursor: {
+              conversationId_userId: { conversationId: conversation.id, userId: String(cursor) },
+            },
+            skip: 1,
+          }
+        : {}),
+    });
+    const hasMore = page.length > take;
+    rows = hasMore ? page.slice(0, take) : page;
+    pagination = { nextCursor: hasMore ? rows[rows.length - 1].userId : null, hasMore };
+  } else {
+    rows = await platformPrisma.conversationMember.findMany({
+      where: { conversationId: conversation.id, leftAt: null },
+      orderBy: [{ role: "asc" }, { joinedAt: "asc" }],
+    });
+  }
   const cards = await socialAccess.loadUserCards(rows.map((r) => r.userId));
 
   return {
     conversationId: conversation.id,
     type: conversation.type,
+    ...(pagination ? { pagination } : {}),
     items: rows.map((row) => ({
       user: cards.get(row.userId) || null,
       role: row.role,
@@ -1124,6 +1239,7 @@ module.exports = {
   removeMember,
   leave,
   updateMyState,
+  deleteDirect,
   banMember,
   listMessages,
   listMembers,
