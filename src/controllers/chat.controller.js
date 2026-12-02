@@ -92,8 +92,20 @@ const banMember = asyncHandler(async (req, res) => {
 });
 
 const listMembers = asyncHandler(async (req, res) => {
-  const data = await chatService.listMembers({ actor: req.user, id: req.params.id });
+  const data = await chatService.listMembers({
+    actor: req.user,
+    id: req.params.id,
+    q: req.query.q,
+    cursor: req.query.cursor,
+    limit: req.query.limit,
+  });
   res.json({ success: true, ...data });
+});
+
+/** «Chatni o'chirish» — faqat shaxsiy suhbat, faqat o'zimdan. */
+const deleteDirect = asyncHandler(async (req, res) => {
+  const data = await chatService.deleteDirect({ actor: req.user, id: req.params.id });
+  res.json({ success: true, data, message: "Chat o'chirildi" });
 });
 
 /* ───────────────────────── XABARLAR ───────────────────────── */
@@ -204,6 +216,7 @@ function assertStaffOnly(req) {
 }
 
 module.exports = {
+  deleteDirect,
   listConversations,
   openDirect,
   createGroup,

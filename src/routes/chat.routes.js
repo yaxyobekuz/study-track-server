@@ -38,6 +38,8 @@ router.post("/class-groups/resync", controller.resyncClassGroups);
 /* ── SUHBATLAR ─────────────────────────────────────────────────────── */
 router.get("/conversations", controller.listConversations);
 router.patch("/conversations/:id", validateObjectId("id"), controller.updateConversation);
+// Faqat SHAXSIY suhbat (guruh / sinf guruhi — 403 `CHAT_DELETE_DIRECT_ONLY`).
+router.delete("/conversations/:id", validateObjectId("id"), controller.deleteDirect);
 router.get("/conversations/:id/members", validateObjectId("id"), controller.listMembers);
 router.post("/conversations/:id/members", validateObjectId("id"), controller.addMembers);
 router.delete(

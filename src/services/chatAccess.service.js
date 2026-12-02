@@ -25,6 +25,7 @@
 const platformPrisma = require("../config/platformPrisma");
 const { ForbiddenError, NotFoundError, TooManyRequestsError } = require("../utils/errors");
 const { formatTimeUz } = require("../helpers/date.helpers");
+const { isQuietHours, quietHoursEnd } = require("../helpers/socialPush.helpers");
 const socialAccess = require("./socialAccess.service");
 
 /** Xato kodlari — MOBIL ILOVA BILAN SHARTNOMA (`docs/social-api.md`). */
@@ -36,7 +37,25 @@ const CODES = Object.freeze({
   SLOW_MODE: "SLOW_MODE",
   RATE_LIMITED: "RATE_LIMITED",
   CLASS_GROUP_IMMUTABLE: "CLASS_GROUP_IMMUTABLE",
+  STAFF_GROUP_IMMUTABLE: "STAFF_GROUP_IMMUTABLE",
+  LEADERS_GROUP_IMMUTABLE: "LEADERS_GROUP_IMMUTABLE",
+  NIGHT_QUIET: "NIGHT_QUIET",
+  CHAT_DELETE_DIRECT_ONLY: "CHAT_DELETE_DIRECT_ONLY",
 });
+
+/** Avtomatik a'zolikli umumiy guruhlar — butun tarmoqda bittadan. */
+const NETWORK_GROUP_TYPES = Object.freeze(["staff", "leaders"]);
+const isNetworkGroup = (conversation) => NETWORK_GROUP_TYPES.includes(conversation?.type);
+
+/** Umumiy guruh uchun "qo'lda o'zgarmaydi" xatosi. */
+function networkGroupImmutable(conversation, message) {
+  const error = new ForbiddenError(message);
+  error.details = {
+    code:
+      conversation.type === "leaders" ? CODES.LEADERS_GROUP_IMMUTABLE : CODES.STAFF_GROUP_IMMUTABLE,
+  };
+  return error;
+}
 
 /**
  * YOZISH TEZLIGI — xodim 30 xabar/daqiqa, o'quvchi 10.
@@ -138,17 +157,38 @@ async function assertMember(conversationId, user, { allowModerator = false } = {
  *
  * @param {{conversation: object, member: object, user: object, isStaff: boolean}} input
  */
-async function assertCanPost({ conversation, member, user, isStaff }) {
+async function assertCanPost({ conversation, member, user, isStaff, now = new Date() }) {
   if (conversation.closedAt) {
     const error = new ForbiddenError("Bu suhbat yopilgan — faqat o'qish mumkin");
     error.details = { code: CODES.CONVERSATION_CLOSED };
     throw error;
   }
 
+  // ⚠️ UMUMIY GURUHDA "E'LON REJIMI" — FAQAT ADMINLAR YOZADI (xodimlar
+  // orasida ham): u yerda hamma xodim, ya'ni `isStaff` farq qilmaydi.
+  if (isNetworkGroup(conversation) && member.role === "member") {
+    if (conversation.onlyStaffPost) {
+      const error = new ForbiddenError("Bu guruhda faqat adminlar yozadi");
+      error.details = { code: CODES.ONLY_STAFF_POST };
+      throw error;
+    }
+    await assertSlowMode(conversation, user);
+  }
+
   if (!isStaff) {
     if (conversation.onlyStaffPost) {
       const error = new ForbiddenError("Bu guruhda faqat ustozlar yozadi");
       error.details = { code: CODES.ONLY_STAFF_POST };
+      throw error;
+    }
+
+    // ⚠️ TUNGI TAQIQ (biznes qarori, 2026-11-27): 22:00–07:00 (Toshkent)
+    // o'quvchi sinf guruhiga YOZA OLMAYDI — o'qish mumkin. REST ham,
+    // socket ham shu yerdan o'tadi, ya'ni ikkinchi nusxa yo'q.
+    if (conversation.type === "class" && isQuietHours(now)) {
+      const until = quietHoursEnd(now);
+      const error = new ForbiddenError(`Soat ${formatTimeUz(until)} dan keyin yoza olasiz`);
+      error.details = { code: CODES.NIGHT_QUIET, until: until.toISOString() };
       throw error;
     }
 
@@ -164,26 +204,29 @@ async function assertCanPost({ conversation, member, user, isStaff }) {
       throw error;
     }
 
-    if (conversation.slowModeSec > 0) {
-      const last = await platformPrisma.message.findFirst({
-        where: { conversationId: conversation.id, senderId: String(user.id) },
-        orderBy: { createdAt: "desc" },
-        select: { createdAt: true },
-      });
-      if (last) {
-        const waitMs = conversation.slowModeSec * 1000 - (Date.now() - last.createdAt.getTime());
-        if (waitMs > 0) {
-          const error = new TooManyRequestsError(
-            `Sekin rejim: ${Math.ceil(waitMs / 1000)} sekunddan keyin yozing`,
-          );
-          error.details = { code: CODES.SLOW_MODE, waitSec: Math.ceil(waitMs / 1000) };
-          throw error;
-        }
-      }
-    }
+    await assertSlowMode(conversation, user);
   }
 
   assertSendRate(user, isStaff);
+}
+
+/** Sekin rejim — oxirgi xabardan beri o'tgan vaqt. */
+async function assertSlowMode(conversation, user) {
+  if (!(conversation.slowModeSec > 0)) return;
+  const last = await platformPrisma.message.findFirst({
+    where: { conversationId: conversation.id, senderId: String(user.id) },
+    orderBy: { createdAt: "desc" },
+    select: { createdAt: true },
+  });
+  if (!last) return;
+  const waitMs = conversation.slowModeSec * 1000 - (Date.now() - last.createdAt.getTime());
+  if (waitMs > 0) {
+    const error = new TooManyRequestsError(
+      `Sekin rejim: ${Math.ceil(waitMs / 1000)} sekunddan keyin yozing`,
+    );
+    error.details = { code: CODES.SLOW_MODE, waitSec: Math.ceil(waitMs / 1000) };
+    throw error;
+  }
 }
 
 /* ─────────────────────── BOSHQARISH ─────────────────────── */
@@ -211,6 +254,12 @@ function assertCanManage({ conversation, member, user }) {
 
 /** Sinf guruhida a'zolikni qo'lda o'zgartirish — har doim rad etiladi. */
 function assertMembershipEditable(conversation) {
+  if (isNetworkGroup(conversation)) {
+    throw networkGroupImmutable(
+      conversation,
+      "Bu guruhning a'zolari avtomatik sinxronlanadi — qo'lda o'zgartirilmaydi",
+    );
+  }
   if (conversation.type === "class") {
     const error = new ForbiddenError(
       "Sinf guruhining a'zolari avtomatik sinxronlanadi — qo'lda o'zgartirilmaydi",
@@ -225,6 +274,9 @@ function assertMembershipEditable(conversation) {
 
 module.exports = {
   CODES,
+  NETWORK_GROUP_TYPES,
+  isNetworkGroup,
+  networkGroupImmutable,
   RATE_STAFF,
   RATE_STUDENT,
   assertMember,

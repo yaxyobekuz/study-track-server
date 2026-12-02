@@ -130,9 +130,13 @@ test("suhbat umuman yo'q bo'lsa — 404", async () => {
 
 /* ═════════════════════════ YOZISH ═════════════════════════ */
 
-const postAs = async (user, isStaff) => {
+// ⚠️ KUNDUZGI VAQT QOTIRILADI: o'quvchiga 22:00–07:00 tungi taqiq bor va
+// test kechasi ishga tushirilsa natija soatga bog'liq bo'lib qolardi.
+const DAYTIME = new Date("2026-12-02T07:00:00.000Z"); // 12:00 Toshkent
+
+const postAs = async (user, isStaff, now = DAYTIME) => {
   const { conversation, member } = await chatAccess.assertMember(CONV, user);
-  return chatAccess.assertCanPost({ conversation, member, user, isStaff });
+  return chatAccess.assertCanPost({ conversation, member, user, isStaff, now });
 };
 
 test("odatiy holatda ikkalasi ham yozadi", async () => {
@@ -248,5 +252,64 @@ test("sinf guruhini sozlash: ustoz (admin) mumkin, o'quvchi — yo'q", async () 
   assert.throws(
     () => chatAccess.assertCanManage({ ...student, user: studentUser }),
     /huquqi sizda yo'q/,
+  );
+});
+
+/* ═════════════════════════ TUNGI TAQIQ ═════════════════════════ */
+
+// Toshkent = UTC+5: 21:59 → 16:59Z, 22:00 → 17:00Z, 06:59 → 01:59Z, 07:00 → 02:00Z
+test("o'quvchi 22:00–07:00 (Toshkent) sinf guruhiga YOZA OLMAYDI, chegaralar aniq", async () => {
+  await assert.doesNotReject(() => postAs(studentUser, false, new Date("2026-12-02T16:59:00Z")));
+  chatAccess.resetRateLimits();
+
+  for (const at of ["2026-12-02T17:00:00Z", "2026-12-03T01:59:00Z"]) {
+    await assert.rejects(
+      () => postAs(studentUser, false, new Date(at)),
+      (error) => {
+        assert.equal(error.statusCode, 403);
+        assert.equal(error.details.code, "NIGHT_QUIET");
+        // Ertalabki 07:00 (Toshkent) = 02:00Z
+        assert.equal(error.details.until, "2026-12-03T02:00:00.000Z");
+        return true;
+      },
+    );
+  }
+
+  await assert.doesNotReject(() => postAs(studentUser, false, new Date("2026-12-03T02:00:00Z")));
+});
+
+test("tungi taqiq XODIMGA tegmaydi", async () => {
+  await assert.doesNotReject(() => postAs(staffUser, true, new Date("2026-12-02T19:00:00Z")));
+});
+
+test("umumiy guruhda e'lon rejimi — faqat adminlar yozadi", async () => {
+  db.conversations.push({
+    id: "5".repeat(24),
+    type: "staff",
+    onlyStaffPost: true,
+    slowModeSec: 0,
+    closedAt: null,
+    lastSeq: 0,
+  });
+  db.members.push(
+    { conversationId: "5".repeat(24), userId: STAFF, role: "member", leftAt: null },
+    { conversationId: "5".repeat(24), userId: OUTSIDER, role: "admin", leftAt: null },
+  );
+  const post = async (user) => {
+    const { conversation, member } = await chatAccess.assertMember("5".repeat(24), user);
+    return chatAccess.assertCanPost({ conversation, member, user, isStaff: true, now: DAYTIME });
+  };
+  await assert.rejects(() => post(staffUser), (error) => error.details.code === "ONLY_STAFF_POST");
+  await assert.doesNotReject(() => post(outsiderUser));
+});
+
+test("umumiy guruhda a'zolikni qo'lda o'zgartirib bo'lmaydi", () => {
+  assert.throws(
+    () => chatAccess.assertMembershipEditable({ type: "staff" }),
+    (error) => error.details.code === "STAFF_GROUP_IMMUTABLE",
+  );
+  assert.throws(
+    () => chatAccess.assertMembershipEditable({ type: "leaders" }),
+    (error) => error.details.code === "LEADERS_GROUP_IMMUTABLE",
   );
 });

@@ -49,11 +49,24 @@ function isQuietHours(at = new Date()) {
   return hour >= QUIET_FROM_HOUR || hour < QUIET_TO_HOUR;
 }
 
+/**
+ * Tungi sukunat QACHON TUGAYDI — eng yaqin 07:00 (Toshkent), UTC instant.
+ * @param {Date} [at]
+ * @returns {Date}
+ */
+function quietHoursEnd(at = new Date()) {
+  const shifted = new Date(at.getTime() + 5 * 3600000);
+  let day = Date.UTC(shifted.getUTCFullYear(), shifted.getUTCMonth(), shifted.getUTCDate());
+  if (shifted.getUTCHours() >= QUIET_TO_HOUR) day += 24 * 3600000;
+  return new Date(day + QUIET_TO_HOUR * 3600000 - 5 * 3600000);
+}
+
 /** Media turi uchun qisqa yorliq — matnsiz xabarda shu ko'rinadi. */
 const MEDIA_LABELS = Object.freeze({
   image: "📷 Rasm",
   video: "🎥 Video",
   voice: "🎤 Ovozli xabar",
+  video_note: "📹 Video xabar",
   file: "📎 Fayl",
   story_reply: "💬 Istoriyaga javob",
   system: "ℹ️ Ma'lumot",
@@ -179,6 +192,7 @@ module.exports = {
   QUIET_FROM_HOUR,
   QUIET_TO_HOUR,
   isQuietHours,
+  quietHoursEnd,
   messagePreview,
   chatMessagePush,
   chatReadPush,

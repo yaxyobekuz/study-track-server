@@ -151,6 +151,13 @@ async function syncDirectory(id) {
     currentBranchId: branch.id,
     currentRole: user.role,
   });
+
+  // «Barcha xodimlar» / «Rahbarlar» guruhlari: katalog o'zgardi (yaratish,
+  // arxivlash, faolsizlantirish, rol). Fon ishi — kutilmaydi, xatosi
+  // asosiy amalni yiqitmaydi. ⚠️ `require` FUNKSIYA ICHIDA: aylanma
+  // bog'lanish (networkChat → user model) modul yuklanishida yiqilmasin.
+  // eslint-disable-next-line global-require
+  require("./networkChat.service").requestSync();
 }
 
 /**
@@ -737,6 +744,10 @@ async function setExtraRoles(userId, extraRoles, actor) {
       `(+${added.length} / -${removed.length}, ` +
       `${revoke.size} ruxsat qaytarib olindi, aktyor: ${actor?.id ?? "—"})`,
   );
+
+  // Qo'shimcha rol rahbar rolini berishi/olishi mumkin («Rahbarlar» guruhi).
+  // eslint-disable-next-line global-require
+  require("./networkChat.service").requestSync();
 
   return loadUser(userId);
 }
@@ -1518,6 +1529,18 @@ async function resetPassword(id, newPassword) {
   // BARCHA filiallarga: parol odamga tegishli, filialga emas. Faqat joriy
   // filialga yozilsa, xodim boshqa filialda eski parol bilan qolib ketardi.
   await propagateIdentity(id, { password: hashed, plainPassword: newPassword });
+
+  // OTA-ONA NAZORATI JURNALI: o'quvchi parolini admin tiklasa PIN
+  // so'ralmaydi, lekin ota-ona buni ko'radi (`password_reset`) — parol
+  // bolaning ham, ota-ona ilovasining ham kaliti.
+  if (user.role === "student") {
+    // eslint-disable-next-line global-require
+    await require("./parentalEvent.service").recordEventSafe({
+      studentId: id,
+      deviceId: null,
+      type: "password_reset",
+    });
+  }
 }
 
 /**
