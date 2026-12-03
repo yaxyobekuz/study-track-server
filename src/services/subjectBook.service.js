@@ -239,9 +239,31 @@ function _resolveTitle(title, fileName) {
   return (base || "Kitob").slice(0, 200);
 }
 
+/**
+ * YUKLAGAN ODAMNING ISMI — ALOHIDA SO'ROV BILAN.
+ *
+ * ⚠️ `uploadedBy` — SOFT REF (FK yo'q, relatsiya yo'q), domendagi boshqa
+ * aktyor ustunlari bilan AYNI (`Image.uploadedBy`, `Holiday.createdBy`…).
+ * Shuning uchun uni `include` bilan olib bo'lmaydi va nomlar `gradingUnlock`
+ * dagi `loadNames` naqshi bo'yicha qo'lda yuklanadi. Ilgari bu yerda
+ * `include: { uploader: … }` turardi va Prisma har YUKLASHDA
+ * "Unknown field `uploader`" bilan yiqilardi — fayl omborga ketgan,
+ * qator esa yozilmagan holat.
+ */
+async function _loadUploaders(ids) {
+  const unique = [...new Set((ids || []).filter(Boolean))];
+  if (!unique.length) return new Map();
+  const users = await prisma.user.findMany({
+    where: { id: { in: unique } },
+    select: { id: true, firstName: true, lastName: true },
+  });
+  return new Map(users.map((user) => [user.id, user]));
+}
+
 /** Javobdagi bitta qator (panel uchun yorliqlari bilan). */
-function _shape(book) {
+function _shape(book, uploaders) {
   if (!book) return null;
+  const uploader = uploaders?.get(book.uploadedBy) || null;
   return {
     id: book.id,
     subjectId: book.subjectId,
@@ -269,12 +291,8 @@ function _shape(book) {
     processedAt: book.processedAt,
     createdAt: book.createdAt,
     uploadedBy: book.uploadedBy,
-    uploader: book.uploader
-      ? {
-          id: book.uploader.id,
-          firstName: book.uploader.firstName,
-          lastName: book.uploader.lastName,
-        }
+    uploader: uploader
+      ? { id: uploader.id, firstName: uploader.firstName, lastName: uploader.lastName }
       : null,
     questionCount: book._count?.questions ?? undefined,
   };
@@ -282,7 +300,6 @@ function _shape(book) {
 
 const BOOK_INCLUDE = Object.freeze({
   subject: { select: { id: true, name: true } },
-  uploader: { select: { id: true, firstName: true, lastName: true } },
 });
 
 /* ═══════════════════════════════════════════════════════════════
@@ -644,7 +661,7 @@ async function uploadBook(payload, file, actorId) {
   }
 
   enqueueProcessing(book.id, { localPath: workPath });
-  return _shape(book);
+  return _shape(book, await _loadUploaders([book.uploadedBy]));
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -710,7 +727,8 @@ async function listBooks(query = {}, { page = 1, limit = 20, skip = 0 } = {}) {
     prisma.subjectBook.count({ where }),
   ]);
 
-  return { items: rows.map(_shape), total, page, limit };
+  const uploaders = await _loadUploaders(rows.map((row) => row.uploadedBy));
+  return { items: rows.map((row) => _shape(row, uploaders)), total, page, limit };
 }
 
 /**
@@ -728,6 +746,7 @@ async function getBook(bookId, { sampleSize = 5 } = {}) {
   });
   if (!book) throw new NotFoundError("Kitob topilmadi");
 
+  const uploaders = await _loadUploaders([book.uploadedBy]);
   const samples = book.chunkCount
     ? await prisma.subjectBookChunk.findMany({
         where: { bookId },
@@ -738,7 +757,7 @@ async function getBook(bookId, { sampleSize = 5 } = {}) {
     : [];
 
   return {
-    ...(_shape(book) || {}),
+    ...(_shape(book, uploaders) || {}),
     samples: samples.map((chunk) => ({
       index: chunk.index,
       page: chunk.page,
@@ -775,7 +794,7 @@ async function updateBook(bookId, payload = {}) {
     data,
     include: BOOK_INCLUDE,
   });
-  return _shape(updated);
+  return _shape(updated, await _loadUploaders([updated.uploadedBy]));
 }
 
 /**
