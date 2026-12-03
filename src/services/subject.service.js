@@ -33,7 +33,14 @@ async function createSubject(data, createdBy) {
   }
 
   return prisma.subject.create({
-    data: { name, description: description ?? null, createdBy },
+    data: {
+      name,
+      description: description ?? null,
+      // READING/WRITING testlari shu fanga ochiqmi (`education.md` §17).
+      // Sukut bo'yicha o'chiq — faqat ingliz tiliga yoqiladi.
+      skillTests: Boolean(data.skillTests),
+      createdBy,
+    },
   });
 }
 
@@ -52,6 +59,7 @@ async function updateSubject(id, data) {
   if (name) update.name = name;
   if (description !== undefined) update.description = description;
   if (isActive !== undefined) update.isActive = isActive;
+  if (data.skillTests !== undefined) update.skillTests = Boolean(data.skillTests);
 
   return prisma.subject.update({ where: { id }, data: update });
 }

@@ -858,6 +858,27 @@ model Subject {
   name        String   @unique
   description String?
   isActive    Boolean  @default(true) @map("is_active")
+
+  /// READING VA WRITING TESTLARI shu fanga tuziladimi
+  /// (`.claude/rules/education.md` §17).
+  ///
+  /// ⚠️ SUKUT BO'YICHA O'CHIQ va u FAQAT INGLIZ TILIGA yoqiladi (biznes
+  /// qarori, 2026-12-03): o'qib tushunish matni va yozma ish topshirig'i
+  /// boshqa fanlarning o'quv rejasida yo'q, ya'ni tanlov u yerda ma'nosiz
+  /// bo'lib, ekranni chalkashtirardi.
+  ///
+  /// ⚠️ FAN NOMIDAN ANIQLANMAYDI ("Ingliz tili", "English", "Inglizcha") —
+  /// §10 dagi "moslash taxmin qilmaydi" doktrinasi: nom bir harf bilan
+  /// farq qilsa yoki maktab uni boshqacha atasa, tanlov jimgina
+  /// yo'qolardi. Belgini ODAM qo'yadi (Fanlar sahifasi), migratsiya esa
+  /// uni BIR MARTA ingliz tili uchun yoqib qo'yadi.
+  ///
+  /// ⚠️ `Class.language` BILAN CHALKASHMASIN: u guruh QAYSI TILDA
+  /// o'qishini bildiradi (o'zbek guruhi, rus guruhi), bu esa FANNING
+  /// o'ziga tegishli. Ingliz tili o'zbek guruhiga ham o'qitiladi — aynan
+  /// shu farq bir marta chalkashtirilgan edi.
+  skillTests  Boolean  @default(false) @map("skill_tests")
+
   createdBy   String   @map("created_by") @db.Char(24)
   createdAt   DateTime @default(now()) @map("created_at")
   updatedAt   DateTime @updatedAt @map("updated_at")

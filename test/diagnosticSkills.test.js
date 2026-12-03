@@ -324,40 +324,56 @@ test("manba tartibi: boshqa ko'nikmaning materiali QATNASHMAYDI", () => {
 });
 
 // ═══════════════════════════════════════════════
-// TIL CHEKLOVI YO'Q
+// FAN DARVOZASI — FAQAT INGLIZ TILI
 // ═══════════════════════════════════════════════
 
 /**
- * ⚠️ TIL BO'YICHA CHEKLOV QAYTA KIRITILMAYDI (2026-12-03 da olib
- * tashlandi). Dastlab reading/writing faqat `Class.language === "en"`
- * bo'lgan guruhlarga ochilgan edi va bu AMALDA XATO bo'lib chiqdi:
- * ingliz tili O'ZBEK guruhlariga ham fan sifatida o'qitiladi, ya'ni
- * "guruh qaysi tilda o'qiydi" degan belgi "bu fan til fanimi" degan
- * savolga javob BERMAYDI — natijada "Ingliz tili" tanlangan qatorda
- * ko'nikma tanlovi umuman ko'rinmasdi.
+ * ⚠️ TEKSHIRUV FANNING BELGISIGA (`Subject.skillTests`) qaraydi, fan
+ * NOMIGA emas (§10 "moslash taxmin qilmaydi") va `Class.language` ga ham
+ * emas: u guruh qaysi tilda o'qishini bildiradi, ingliz tili esa o'zbek
+ * guruhlariga ham o'qitiladi — bu farq bir marta chalkashtirilib, tanlov
+ * "Ingliz tili" tanlangan qatorda ham ko'rinmay qolgan edi.
  */
-test("til: ko'nikma HAR QANDAY tildagi qatorda qabul qilinadi", () => {
-  for (const skill of ["general", "reading", "writing"]) {
-    const rows = parseBlueprint([
-      { subjectId: SUBJECT, topicMode: "current", medium: 2, skill },
-    ]);
-    assert.equal(rows[0].skill, skill);
+const { assertSkillSubjects } = require("../src/services/diagnosticTest.service");
+
+test("fan: belgisi yoqilgan fanda reading/writing ochiq", () => {
+  const rows = [{ skill: "reading" }, { skill: "writing" }];
+  const scopes = [
+    { subjectName: "Ingliz tili", subjectSkillTests: true },
+    { subjectName: "Ingliz tili", subjectSkillTests: true },
+  ];
+  assert.deepEqual(assertSkillSubjects(rows, scopes), []);
+});
+
+test("fan: belgisi yo'q fanda reading/writing RAD ETILADI, sababi aytiladi", () => {
+  // ⚠️ Jim `general` ga tushirilmaydi: "reading tanladim, oddiy savollar
+  // keldi" degan holatni odam faqat testni ochganda bilardi.
+  const errors = assertSkillSubjects(
+    [{ skill: "reading" }, { skill: "writing" }],
+    [
+      { subjectName: "Dasturlash va AI", subjectSkillTests: false },
+      { subjectName: "Matematika", subjectSkillTests: false },
+    ],
+  );
+  assert.equal(errors.length, 2);
+  assert.match(errors[0], /Dasturlash va AI/);
+  assert.match(errors[0], /Reading/);
+  for (const message of errors) {
+    assert.match(message, /Fanlar sahifasida/);
   }
 });
 
-test("til: taqsimotda til bo'yicha cheklov yo'q (`SKILL_LANGUAGES` olib tashlangan)", () => {
-  const helpers = require("../src/helpers/diagnosticBlueprint.helpers");
-  assert.equal(
-    helpers.SKILL_LANGUAGES,
-    undefined,
-    "til ro'yxati qaytib kelgan — qoida buzilgan",
-  );
+test("fan: bilim savollari HAR FANDA ochiq (mavjud oqim o'zgarmaydi)", () => {
+  const scopes = [
+    { subjectName: "Matematika", subjectSkillTests: false },
+    { subjectName: "Tarix", subjectSkillTests: false },
+  ];
+  assert.deepEqual(assertSkillSubjects([{ skill: "general" }, {}], scopes), []);
 });
 
 test("prompt: ko'nikma promptlari INGLIZ TILIGA qotirilmagan", () => {
-  // Savolning tili `LANGUAGE_RULES` bilan aytiladi, "ingliz tili
-  // o'qituvchisi" deb qotirilsa, ona tilidan reading testi so'ralganda
-  // model noto'g'ri ko'rsatma olardi.
+  // Savolning tili `LANGUAGE_RULES` bilan aytiladi: fan belgisi yoqilgan
+  // bo'lsa, matn sinfning tilida yoziladi.
   const uz = ai._readingSystemPrompt({
     subjectName: "Ona tili",
     grade: 7,
