@@ -56,6 +56,7 @@ const diagnosticRoutes = require("./diagnostic.routes");
 const diagnosticQuestionRoutes = require("./diagnosticQuestion.routes");
 const diagnosticTestRoutes = require("./diagnosticTest.routes");
 const diagnosticAttemptRoutes = require("./diagnosticAttempt.routes");
+const diagnosticBookRoutes = require("./diagnosticBook.routes");
 const scheduleSettingsRoutes = require("./scheduleSettings.routes");
 const tariffRoutes = require("./tariff.routes");
 const studentTariffRoutes = require("./studentTariff.routes");
@@ -173,6 +174,8 @@ router.use("/diagnostics", diagnosticRoutes);
 router.use("/diagnostic-questions", diagnosticQuestionRoutes);
 router.use("/diagnostic-tests", diagnosticTestRoutes);
 router.use("/diagnostic-attempts", diagnosticAttemptRoutes);
+// KITOB VA TEST MANBALARI — AI savol yozganda birinchi manba (`education.md` §16)
+router.use("/diagnostic-books", diagnosticBookRoutes);
 router.use("/schedule-settings", scheduleSettingsRoutes);
 router.use("/tariffs", tariffRoutes);
 router.use("/student-tariffs", studentTariffRoutes);

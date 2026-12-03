@@ -1,6 +1,13 @@
 // Load environment variables
 require("dotenv").config();
 
+// ⚠️ TARMOQ SOZLAMASI — HAR QANDAY HTTP MIJOZIDAN OLDIN.
+// IPv6 yo'li yo'q serverda Node sukut bo'yicha IPv4 ulanishiga atigi
+// 250 ms beradi va undan keyin yiqilgan IPv6 ga o'tadi: natijada
+// `api.openai.com` ga har so'rov `ETIMEDOUT` bo'lardi. Izohi —
+// `src/config/network.config.js`.
+require("./src/config/network.config").applyNetworkDefaults();
+
 // Validate environment variables
 const { validateEnv, config } = require("./src/config/env.config");
 validateEnv();
@@ -58,6 +65,7 @@ const {
   startDiagnosticExpiryCron,
   startDiagnosticScheduleCron,
   startDiagnosticInsightCron,
+  startSubjectBookRecoveryCron,
 } = require("./src/jobs/diagnostic.job");
 const { startSeasonStatusCron } = require("./src/jobs/seasonStatus.job");
 const { startPremiumExpiryCron } = require("./src/jobs/premiumExpiry.job");
@@ -306,6 +314,7 @@ const bootstrap = async () => {
     startDiagnosticExpiryCron();
     startDiagnosticScheduleCron();
     startDiagnosticInsightCron();
+    startSubjectBookRecoveryCron();
     startSeasonStatusCron();
     startPremiumExpiryCron();
     startInvoiceGenerationCron();

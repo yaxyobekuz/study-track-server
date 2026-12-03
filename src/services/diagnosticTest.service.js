@@ -31,6 +31,7 @@ const {
 const { getDiagnosticSettings } = require("./settings.service");
 const topicScopeService = require("./diagnosticTopicScope.service");
 const aiQuestionService = require("./diagnosticAiQuestion.service");
+const bookGrounding = require("./subjectBookGrounding.service");
 const questionService = require("./diagnosticQuestion.service");
 
 const MODES = ["adaptive", "practice", "timed", "section"];
@@ -900,6 +901,14 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
   const generated = { requested: 0, written: 0, duplicates: 0, failed: 0, requests: 0 };
   const idsByRow = new Map();
   const budget = { value: aiQuestionService.MAX_REQUESTS_PER_BUILD };
+  /**
+   * ⚠️ KITOB KORPUSI BIR MARTA O'QILADI (`seenText` va `budget` bilan AYNI
+   * naqsh): har qator uchun qaytadan o'qilsa, bir nechta fanli testda
+   * minglab bo'lak bir necha marta bazadan kelardi. Kesh shu yig'ish bilan
+   * birga o'ladi — global kesh ko'p filialli tizimda boshqa filialning
+   * matnini qaytarib yuborishi mumkin edi.
+   */
+  const books = bookGrounding.createCache();
   // Butun test bo'ylab takrorni ushlaydi: model bir xil savolni turli
   // paketlarda qaytarishi odatiy hol.
   const seenText = new Set();
@@ -920,6 +929,7 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
       language,
       seenText,
       budget,
+      books,
     });
     generated.requests += result.requests;
     warnings.push(...result.warnings);

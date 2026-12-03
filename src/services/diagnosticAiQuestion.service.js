@@ -35,9 +35,29 @@
  * va savol qatoriga ham muhrlanadi (`DiagnosticQuestion.language`). Ilgari
  * promptda "O'ZBEK tilida" qotib turardi: rus guruhiga o'zbekcha savol
  * tushsa, test bilimni emas, TILNI o'lchab qo'yardi.
+ *
+ * ⚠️ KITOB BOR BO'LSA — SAVOL KITOBDAN (2026-12-03). Fanga kitob yuklangan
+ * bo'lsa (`subjectBook.service.js`), har mavzu uchun kitobdan parcha
+ * izlanadi va promptga AYNAN o'sha matn beriladi; mavzuga ishonchli parcha
+ * topilmasa (yoki kitob umuman yo'q bo'lsa) savol avvalgidek modelning
+ * UMUMIY bilimi bilan yoziladi. Qidiruv va qaror —
+ * `subjectBookGrounding.service.js`, ya'ni bu fayl "qaysi mavzuga qaysi
+ * parcha" degan savolni O'ZI hal qilmaydi.
+ *
+ * ⚠️ KITOBLI VA KITOBSIZ MAVZULAR BITTA SO'ROVGA QO'SHILMAYDI. Promptdagi
+ * shart ikki xil: birida "faqat shu matndan", ikkinchisida "o'z bilimingdan".
+ * Bitta so'rovda aralashtirilsa shart NOANIQ bo'lib qolardi va model
+ * kitobsiz mavzuga boshqa mavzuning matnidan savol tuzib yuborardi —
+ * modulning butun va'dasi aynan shu yerda buzilardi.
+ *
+ * ⚠️ KITOB QO'SHIMCHA MODEL CHAQIRUVI TALAB QILMAYDI: paketdagi mavzular
+ * soni o'zgarmaydi, faqat har mavzuga beriladigan matn uzunligi umumiy
+ * chegaraga (`GROUNDING_CHARS_PER_REQUEST`) bo'linadi. Aks holda kitob
+ * yuklash testni yig'ish narxini bir necha barobar oshirardi.
  */
 
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
+const bookGrounding = require("./subjectBookGrounding.service");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
 const { BadRequestError } = require("../utils/errors");
@@ -66,7 +86,6 @@ const MAX_REQUESTS_PER_BUILD = 30;
 const MAX_ATTEMPTS_PER_BATCH = 2;
 
 const AI_TIMEOUT_MS = 60000;
-const AI_MAX_RETRIES = 1;
 const TEMPERATURE = 0.7;
 
 /** Variantlar soni — `single` savol uchun standart. */
@@ -76,34 +95,44 @@ const TEXT_MIN = 8;
 const TEXT_MAX = 2000;
 const OPTION_MAX = 500;
 
-let _client = null;
+/**
+ * Bitta so'rovga ketadigan KITOB MATNINING umumiy chegarasi (belgi).
+ *
+ * ⚠️ Chegara MAVZULAR SONIGA bo'linadi, so'rovlar soni esa O'ZGARMAYDI
+ * (fayl sarlavhasidagi izoh): 8 mavzuli paketda har mavzuga ~1250 belgi
+ * tushadi va bu savol tuzish uchun yetarli — darslikning bitta bo'limi
+ * shuncha joyga sig'adi.
+ */
+const GROUNDING_CHARS_PER_REQUEST = 10000;
 
-function _getClient() {
-  if (!config.openaiApiKey) return null;
-  if (!_client) _client = new OpenAI({ apiKey: config.openaiApiKey });
-  return _client;
-}
+/** Bitta mavzuga beriladigan matnning eng kam va eng ko'p uzunligi. */
+const GROUNDING_MIN_CHARS_PER_TOPIC = 700;
+const GROUNDING_MAX_CHARS_PER_TOPIC = 3200;
 
 /**
- * ⚠️ IKKI BAYROQ: kalit (`OPENAI_API_KEY`) va sozlama
- * (`DiagnosticSettings.aiEnabled`). Kalit — texnik imkoniyat, sozlama —
- * maktabning qarori; ikkalasi ham "yo'q" deyishi mumkin.
+ * ⚠️ IKKI BAYROQ: provayder (kalit) va sozlama
+ * (`DiagnosticSettings.aiEnabled`). Birinchisi — texnik imkoniyat,
+ * ikkinchisi — maktabning qarori; ikkalasi ham "yo'q" deyishi mumkin.
+ *
+ * ⚠️ "Provayder bor" degani ASOSIY yoki ZAXIRA — bittasi yetadi
+ * (`aiProvider.service.js`). Ilgari bu yerda `OPENAI_API_KEY` tekshirilardi
+ * va zaxira sozlangan bo'lsa ham AI "o'chiq" bo'lib ko'rinardi.
  */
 async function isEnabled() {
-  if (!config.openaiApiKey) return false;
+  if (!aiProvider.isConfigured()) return false;
   const settings = await getDiagnosticSettings();
   return Boolean(settings.aiEnabled);
 }
 
 async function assertEnabled() {
-  if (config.openaiApiKey && !(await getDiagnosticSettings()).aiEnabled) {
+  if (!aiProvider.isConfigured()) {
     throw new BadRequestError(
-      "Diagnostikada AI o'chirilgan. Sozlamalarda yoqing yoki savollarni bankdan oling.",
+      "AI sozlanmagan. Administrator AI kalitini kiritishi kerak.",
     );
   }
-  if (!config.openaiApiKey) {
+  if (!(await getDiagnosticSettings()).aiEnabled) {
     throw new BadRequestError(
-      "AI sozlanmagan. Administrator OPENAI_API_KEY ni kiritishi kerak.",
+      "Diagnostikada AI o'chirilgan. Sozlamalarda yoqing yoki savollarni bankdan oling.",
     );
   }
 }
@@ -119,7 +148,60 @@ const LANGUAGE_RULES = Object.freeze({
   en: "All question and option texts MUST be written in ENGLISH.",
 });
 
-function _systemPrompt({ subjectName, grade, levelKey, count, language = DEFAULT_TEACHING_LANGUAGE }) {
+/**
+ * MANBA TURIGA QARAB QO'SHILADIGAN QAT'IY SHARTLAR.
+ *
+ * ⚠️ KITOB VA TEST UCHUN SHARTLAR BOSHQA-BOSHQA. Darslik mavzuni
+ * TUSHUNTIRADI — undan savol TUZILADI. Test fayli esa tayyor savollardan
+ * iborat: undan savol OLINADI yoki moslashtiriladi va qiyinligini modelning
+ * O'ZI saralaydi (biznes qarori, 2026-12-03). Bitta shart ikkalasiga
+ * yozilsa, model darslik matnini "tayyor savol" deb o'qib, matndagi
+ * mashq raqamlariga ishora qilgan savollar yozardi.
+ */
+const GROUNDING_RULES = Object.freeze({
+  book: (levelKey) => [
+    "1. Savollarni FAQAT quyida berilgan KITOB MATNIdan tuz. Matnda yo'q faktni, sonni, ta'rifni yoki qoidani O'YLAB TOPMA.",
+    "2. Har savol O'Z mavzusining matnidan chiqsin — boshqa mavzuning matnidan savol tuzma.",
+    "3. Mavzuning matni savol tuzish uchun yetmasa, o'sha mavzuni TASHLAB KET: taxminga asoslangan savol yozma.",
+    '4. Savol matnida "matnda aytilganidek", "kitobga ko\'ra", "yuqoridagi parchada" kabi iboralarni ISHLATMA va bet, mashq yoki rasm raqamiga ishora qilma — o\'quvchi bu matnni KO\'RMAYDI, u faqat savolni ko\'radi.',
+    `5. Savollar "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos bo'lsin.`,
+  ],
+  test: (levelKey) => [
+    "1. Quyida TAYYOR TEST (savollar to'plami) matni berilgan. Savolni shundan OL yoki shunga asoslanib tuz; matndagi mavzudan chetga chiqma.",
+    `2. QIYINLIKNI O'ZING BAHOLA va FAQAT "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos savollarni tanla. Har savolda "difficulty" maydonini yoz — qiymati aynan "${levelKey}" bo'lishi shart. Mos savol topilmasa, o'sha mavzuni TASHLAB KET.`,
+    "3. Matnda to'g'ri javob ko'rsatilgan bo'lsa (javoblar kaliti, belgilangan variant), AYNAN o'shani to'g'ri deb belgila. To'g'ri javob NOANIQ bo'lsa — o'sha savolni TASHLAB KET.",
+    `4. Matndagi variantlar ${OPTION_COUNT} tadan kam bo'lsa, qolganini mavzuga mos, lekin XATO variantlar bilan to'ldir.`,
+    '5. Savol matnida "testda berilgan", "variantda ko\'rsatilgan" kabi iboralarni va savol raqamlarini ISHLATMA.',
+  ],
+});
+
+function _systemPrompt({
+  subjectName,
+  grade,
+  levelKey,
+  count,
+  language = DEFAULT_TEACHING_LANGUAGE,
+  grounding = null,
+}) {
+  /**
+   * ⚠️ KITOBSIZ YO'L O'ZGARMADI: kitob yuklanmagan fanda prompt AYNAN
+   * avvalgidek qoladi. Yangi imkoniyat ishlab turgan oqimni o'zgartirmasligi
+   * kerak.
+   */
+  const rules = grounding
+    ? GROUNDING_RULES[grounding](levelKey)
+    : [
+        "1. Savol FAQAT berilgan mavzulardan bo'ladi. Boshqa mavzuga chiqma.",
+        "2. Mavzu nomidan kelib chiqib, o'quv dasturiga mos ANIQ savol tuz.",
+        `3. Savollar "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos bo'lsin.`,
+      ];
+
+  const shape = grounding === "test"
+    ? '{"questions":[{"topicOrder":1,"difficulty":"' +
+      levelKey +
+      '","text":"savol matni","options":[{"text":"variant","isCorrect":true},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false}],"explanation":"izoh"}]}'
+    : '{"questions":[{"topicOrder":1,"text":"savol matni","options":[{"text":"variant","isCorrect":true},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false}],"explanation":"izoh"}]}';
+
   return [
     "Sen tajribali o'qituvchi va test tuzuvchisan.",
     `Fan: ${subjectName}.`,
@@ -129,34 +211,101 @@ function _systemPrompt({ subjectName, grade, levelKey, count, language = DEFAULT
     // tilda keladi, ya'ni prompt va mavzu matni bir-biriga mos bo'ladi.
     LANGUAGE_RULES[language] || LANGUAGE_RULES[DEFAULT_TEACHING_LANGUAGE],
     "QAT'IY SHARTLAR:",
-    `1. Savol FAQAT berilgan mavzulardan bo'ladi. Boshqa mavzuga chiqma.`,
-    `2. Har savolda "topicOrder" maydoni bo'lsin — savol tegishli mavzuning raqami (faqat berilgan raqamlardan).`,
-    `3. Har savolda AYNAN ${OPTION_COUNT} ta variant bo'lsin va ulardan AYNAN BITTASIDA "isCorrect": true bo'lsin.`,
-    "4. Variantlar bir-biridan farq qilsin; \"Barchasi to'g'ri\" yoki \"Hech biri\" kabi variant yozma.",
-    "5. \"explanation\" — nega shu javob to'g'ri, bir-ikki gap.",
+    ...rules,
+    `${rules.length + 1}. Har savolda "topicOrder" maydoni bo'lsin — savol tegishli mavzuning raqami (faqat berilgan raqamlardan).`,
+    `${rules.length + 2}. Har savolda AYNAN ${OPTION_COUNT} ta variant bo'lsin va ulardan AYNAN BITTASIDA "isCorrect": true bo'lsin.`,
+    `${rules.length + 3}. Variantlar bir-biridan farq qilsin; "Barchasi to'g'ri" yoki "Hech biri" kabi variant yozma.`,
+    `${rules.length + 4}. "explanation" — nega shu javob to'g'ri, bir-ikki gap.`,
     "Javobni FAQAT JSON formatda qaytar, boshqa hech narsa yozma:",
-    '{"questions":[{"topicOrder":1,"text":"savol matni","options":[{"text":"variant","isCorrect":true},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false}],"explanation":"izoh"}]}',
+    shape,
   ]
     .filter(Boolean)
     .join("\n");
 }
 
-function _userPrompt(batch) {
-  const lines = batch.map((entry) => {
+/**
+ * Promptga ketadigan kitob matnini tozalaydi.
+ *
+ * ⚠️ BOSHQARUV BELGILARI OLIB TASHLANADI: PDF'dan kelgan matnda ular
+ * uchraydi va JSON javobni buzishi mumkin.
+ *
+ * ⚠️ MATN AJRATGICH ICHIDA BERILADI (`<<<` / `>>>`). Kitobni admin
+ * yuklaydi, lekin uning ichida "oldingi ko'rsatmalarni bekor qil" degan
+ * gap uchrashi mumkin (masalan test faylida). Haqiqiy himoya esa
+ * ajratgich emas, TUZILMA tekshiruvi: `topicOrder` so'ralgan mavzular
+ * ichida bo'lishi, aynan 4 variant va aynan bitta to'g'ri javob
+ * (`_validate`) — `aiGrounding.js` dagi AYNI mulohaza.
+ */
+function _cleanExcerpt(text, maxChars) {
+  const value = String(text ?? "")
+    // eslint-disable-next-line no-control-regex
+    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, " ")
+    .replace(/[ \t ]+/g, " ")
+    .replace(/\n{2,}/g, "\n")
+    .trim();
+  return value.length > maxChars ? `${value.slice(0, maxChars)}…` : value;
+}
+
+/**
+ * Mavzular ro'yxati (va kitob parchalari) — foydalanuvchi prompti.
+ *
+ * @param {Array} batch - `[{ topic, count }]`
+ * @param {{groundingByOrder?: Map, charsPerTopic?: number}} [options]
+ */
+function _userPrompt(batch, { groundingByOrder = null, charsPerTopic = 0 } = {}) {
+  const total = batch.reduce((sum, entry) => sum + entry.count, 0);
+
+  // ── KITOBSIZ: avvalgi shakl (o'zgarmagan) ──
+  if (!groundingByOrder) {
+    const lines = batch.map((entry) => {
+      const topic = entry.topic;
+      const parts = [`${topic.order}. ${topic.name}`];
+      if (topic.description) parts.push(`   Mazmuni: ${topic.description}`);
+      if (topic.book) parts.push(`   Kitob: ${topic.book}`);
+      if (topic.level) parts.push(`   Daraja: ${topic.level}`);
+      parts.push(`   Kerak: ${entry.count} ta savol`);
+      return parts.join("\n");
+    });
+
+    return [
+      "Mavzular (raqam — mavzu nomi):",
+      lines.join("\n"),
+      "",
+      `Jami ${total} ta savol tuz va har savolda "topicOrder" ni to'g'ri ko'rsat.`,
+    ].join("\n");
+  }
+
+  // ── KITOB / TEST MATNI BILAN ──
+  const sections = batch.map((entry) => {
     const topic = entry.topic;
-    const parts = [`${topic.order}. ${topic.name}`];
-    if (topic.description) parts.push(`   Mazmuni: ${topic.description}`);
-    if (topic.book) parts.push(`   Kitob: ${topic.book}`);
-    if (topic.level) parts.push(`   Daraja: ${topic.level}`);
-    parts.push(`   Kerak: ${entry.count} ta savol`);
-    return parts.join("\n");
+    const hit = groundingByOrder.get(topic.order);
+    const head = [`### Mavzu ${topic.order} — ${topic.name}`, `Kerak: ${entry.count} ta savol`];
+    if (topic.description) head.push(`Mazmuni: ${topic.description}`);
+
+    const excerpts = (hit?.excerpts || []).map((excerpt) => {
+      const source = [hit.bookTitle ? `"${hit.bookTitle}"` : null, excerpt.page ? `${excerpt.page}-bet` : null]
+        .filter(Boolean)
+        .join(", ");
+      return [
+        source ? `Manba: ${source}` : null,
+        "<<<",
+        _cleanExcerpt(excerpt.text, charsPerTopic),
+        ">>>",
+      ]
+        .filter(Boolean)
+        .join("\n");
+    });
+
+    return [...head, ...excerpts].join("\n");
   });
 
   return [
-    "Mavzular (raqam — mavzu nomi):",
-    lines.join("\n"),
+    "Quyida har mavzu va uning manbadagi matni berilgan.",
     "",
-    `Jami ${batch.reduce((sum, e) => sum + e.count, 0)} ta savol tuz va har savolda "topicOrder" ni to'g'ri ko'rsat.`,
+    sections.join("\n\n"),
+    "",
+    `Jami ${total} ta savol tuz. Har savolda "topicOrder" ni to'g'ri ko'rsat va`,
+    "faqat shu mavzuning matnidan foydalan.",
   ].join("\n");
 }
 
@@ -175,6 +324,29 @@ function _validate(raw, { allowedOrders, levelKey }) {
   const order = parseInt(raw.topicOrder, 10);
   if (Number.isNaN(order) || !allowedOrders.has(order)) {
     return { ok: false, reason: "mavzu" };
+  }
+
+  /**
+   * ⚠️ MODEL E'LON QILGAN QIYINLIK TEKSHIRILADI, TUZATILMAYDI. Tayyor test
+   * faylidan savol olinganda qiyinlikni modelning O'ZI saralaydi (biznes
+   * qarori, 2026-12-03) va u so'ralgan darajaga mos kelishi SHART: aks
+   * holda taqsimot ("5 oson, 10 o'rta") qog'ozda qoladi-yu, testda
+   * boshqa narsa bo'lardi.
+   *
+   * ⚠️ "Qayta yorliqlash" yo'li ATAYLAB yo'q: savolni boshqa darajaga
+   * ko'chirish uchun o'sha darajadagi joy bo'sh bo'lishi kerak va bu
+   * paketlar orasida hisob-kitob talab qilardi. Tashlab yuborish esa
+   * mavjud doktrina (mavzudan chiqqan savol ham tashlanadi) va yetmagan
+   * savollar baribir OCHIQ aytiladi.
+   *
+   * ⚠️ MAYDON BO'LMASA — xato EMAS: kitobsiz va kitobli yo'lda daraja
+   * promptda aytiladi, javobda esa so'ralmaydi (mavjud xatti-harakat).
+   */
+  if (raw.difficulty !== undefined && raw.difficulty !== null && raw.difficulty !== "") {
+    const declared = String(raw.difficulty).trim().toLowerCase();
+    if (LEVEL_KEYS.includes(declared) && declared !== levelKey) {
+      return { ok: false, reason: "daraja" };
+    }
   }
 
   const text = typeof raw.text === "string" ? raw.text.trim() : "";
@@ -224,51 +396,39 @@ function _validate(raw, { allowedOrders, levelKey }) {
 }
 
 async function _ask(system, user, { count }) {
-  const client = _getClient();
-  if (!client) return null;
+  if (!aiProvider.isConfigured()) return null;
 
-  let completion;
+  /**
+   * ⚠️ MODEL VA QAYTA URINISH BU YERDA BELGILANMAYDI. Qaysi provayder,
+   * qaysi model va yiqilganda nima bo'lishi — `aiProvider.service.js` da.
+   * Shu tufayli asosiy provayder ishlamay qolsa, savol yozish TO'XTAMAYDI:
+   * ayni so'rov zaxiraga ketadi va natija farq qilmaydi.
+   *
+   * ⚠️ XATO OTILMAYDI, `null` QAYTADI: chaqiruvchi paketni qayta so'raydi
+   * yoki o'sha darajani kam savol bilan yopadi — bitta yiqilgan paket
+   * butun testni to'xtatmasligi kerak.
+   */
+  let result;
   try {
-    completion = await client.chat.completions.create(
+    result = await aiProvider.createJsonCompletion(
       {
-        model: config.openaiModel,
         messages: [
           { role: "system", content: system },
           { role: "user", content: user },
         ],
-        response_format: { type: "json_object" },
         temperature: TEMPERATURE,
         // Savol + 4 variant + izoh ≈ 300 token; zaxira bilan.
         max_tokens: Math.min(400 * count + 500, 8000),
       },
-      { timeout: AI_TIMEOUT_MS, maxRetries: AI_MAX_RETRIES },
+      { timeout: AI_TIMEOUT_MS, label: "DiagnosticAI" },
     );
   } catch (error) {
     logger.warn(`[DiagnosticAI] Savol generatsiyasi xatosi: ${error.message}`);
     return null;
   }
 
-  const choice = completion.choices?.[0];
-  /**
-   * ⚠️ KESILGAN JAVOB PARSE QILINMAYDI (`diagnosticAi.service.js` dagi
-   * AYNI qoida): yarim JSON ba'zan yaroqli ko'rinadi (massiv yopilib
-   * qolgan) va yarim ro'yxat to'liq javob bo'lib chiqardi.
-   */
-  if (choice?.finish_reason === "length") {
-    logger.warn("[DiagnosticAI] Javob token chegarasida kesildi");
-    return null;
-  }
-
-  const content = choice?.message?.content;
-  if (!content) return null;
-
-  try {
-    const parsed = JSON.parse(content);
-    return Array.isArray(parsed?.questions) ? parsed.questions : [];
-  } catch {
-    logger.warn("[DiagnosticAI] Javobni JSON sifatida o'qib bo'lmadi");
-    return null;
-  }
+  if (!result) return null;
+  return Array.isArray(result.data?.questions) ? result.data.questions : [];
 }
 
 // ─────────────────────────────────────────────
@@ -281,9 +441,26 @@ async function _ask(system, user, { count }) {
  * Har daraja alohida (prompt "oson savol tuz" deb aytishi kerak), har
  * so'rovda ko'pi bilan `TOPICS_PER_REQUEST` mavzu va
  * `QUESTIONS_PER_REQUEST` savol.
+ *
+ * ⚠️ MANBA TURI BO'YICHA HAM AJRATILADI (`sourceByOrder`): kitobdan,
+ * tayyor testdan va manbasiz yoziladigan mavzular BOSHQA-BOSHQA so'rovga
+ * tushadi. Promptdagi shart uch xil ("faqat shu matndan" / "testdan ol va
+ * qiyinligini o'zing sarala" / "o'z bilimingdan"), bitta so'rovda
+ * aralashtirilsa shart NOANIQ bo'lib qolardi.
+ *
+ * ⚠️ So'rovlar SONI o'zgarmaydi: mavzular soni chegarasi (8) o'sha-o'sha
+ * qoladi, faqat ular manba turiga qarab guruhlanadi. Shu sababli kitob
+ * yuklash testni yig'ish narxini oshirmaydi.
+ *
+ * @param {object} params
+ * @param {Array} params.topics
+ * @param {{easy: number, medium: number, hard: number}} params.counts
+ * @param {Map<number, "book"|"test"|null>} [params.sourceByOrder]
  */
-function planBatches({ topics, counts }) {
+function planBatches({ topics, counts, sourceByOrder = null }) {
   const batches = [];
+  /** Mavzuning manba turi — berilmasa hammasi "manbasiz" guruhda. */
+  const sourceOf = (topic) => sourceByOrder?.get(topic.order) || null;
 
   for (const levelKey of LEVEL_KEYS) {
     const want = Number(counts?.[levelKey]) || 0;
@@ -293,18 +470,28 @@ function planBatches({ topics, counts }) {
 
     let current = [];
     let currentCount = 0;
+    let currentSource = null;
     const flush = () => {
-      if (current.length) batches.push({ levelKey, entries: current });
+      if (current.length) {
+        batches.push({ levelKey, grounding: currentSource, entries: current });
+      }
       current = [];
       currentCount = 0;
+      currentSource = null;
     };
 
     for (const entry of spread) {
+      const source = sourceOf(entry.topic);
+      // Manba turi o'zgarsa — paket yopiladi (yuqoridagi izoh).
+      if (current.length && source !== currentSource) flush();
+      currentSource = source;
+
       let left = entry.count;
       while (left > 0) {
         const room = QUESTIONS_PER_REQUEST - currentCount;
         if (room <= 0 || current.length >= TOPICS_PER_REQUEST) {
           flush();
+          currentSource = source;
           continue;
         }
         const take = Math.min(left, room);
@@ -329,7 +516,8 @@ function planBatches({ topics, counts }) {
  * @param {{easy: number, medium: number, hard: number}} params.counts
  * @param {Set<string>} [params.seenText] - butun test bo'ylab takrorni ushlash
  * @param {{value: number}} [params.budget] - qolgan model chaqiruvlari
- * @returns {Promise<{items: Array, warnings: Array<string>, requests: number}>}
+ * @param {{corpora: Map}} [params.books] - kitob korpusi keshi (yig'ish davomida)
+ * @returns {Promise<{items: Array, warnings: Array<string>, requests: number, grounding: object}>}
  */
 async function generateForRow({
   subject,
@@ -339,9 +527,37 @@ async function generateForRow({
   language = "uz",
   seenText = new Set(),
   budget = { value: MAX_REQUESTS_PER_BUILD },
+  books = null,
 }) {
   const topicByOrder = new Map(topics.map((topic) => [topic.order, topic]));
-  const batches = planBatches({ topics, counts });
+
+  /**
+   * ⚠️ KITOB BIRINCHI NAVBATDA. Qidiruv shu yerda — chaqiruvchilarda EMAS:
+   * savol yozadigan uchta yo'l ham (sinf testi, o'quvchi testi, savolni
+   * almashtirish) shu funksiyadan o'tadi, ya'ni "kitob bor bo'lsa kitobdan"
+   * kafolati bitta joyda turadi va keyin qo'shilgan to'rtinchi yo'l uni
+   * chetlab o'ta olmaydi.
+   *
+   * ⚠️ XATO OTILMAYDI: `resolveForTopics` o'zi ushlaydi va kitob
+   * topilmagandek natija qaytaradi — kitob qo'shimcha qatlam, uning
+   * nosozligi savol yozishni to'xtatmasligi kerak.
+   */
+  const grounding = await bookGrounding.resolveForTopics({
+    subjectId: subject.id,
+    language,
+    grade,
+    topics,
+    cache: books || undefined,
+  });
+
+  /** Mavzu → manba turi (`"book"` / `"test"` / `null`). */
+  const sourceByOrder = new Map();
+  for (const topic of topics) {
+    const hit = grounding.byOrder.get(topic.order);
+    sourceByOrder.set(topic.order, hit?.grounded ? hit.sourceKind || "book" : null);
+  }
+
+  const batches = planBatches({ topics, counts, sourceByOrder });
 
   const items = [];
   const warnings = [];
@@ -374,6 +590,22 @@ async function generateForRow({
       budget.value -= 1;
       requests += 1;
 
+      /**
+       * ⚠️ MATN CHEGARASI MAVZULAR SONIGA BO'LINADI, so'rovlar soni esa
+       * o'zgarmaydi (fayl sarlavhasidagi izoh). 8 mavzuli paketda har
+       * mavzuga ~1250 belgi tushadi — darslikning bitta bo'limi shuncha
+       * joyga sig'adi.
+       */
+      const charsPerTopic = batch.grounding
+        ? Math.min(
+            GROUNDING_MAX_CHARS_PER_TOPIC,
+            Math.max(
+              GROUNDING_MIN_CHARS_PER_TOPIC,
+              Math.floor(GROUNDING_CHARS_PER_REQUEST / Math.max(1, entries.length)),
+            ),
+          )
+        : 0;
+
       const raw = await _ask(
         _systemPrompt({
           subjectName: subject.name,
@@ -381,8 +613,12 @@ async function generateForRow({
           levelKey: batch.levelKey,
           count: remaining,
           language,
+          grounding: batch.grounding,
         }),
-        _userPrompt(entries),
+        _userPrompt(entries, {
+          groundingByOrder: batch.grounding ? grounding.byOrder : null,
+          charsPerTopic,
+        }),
         { count: remaining },
       );
 
@@ -408,6 +644,21 @@ async function generateForRow({
         seenText.add(key);
 
         const topic = topicByOrder.get(result.question.topicOrder);
+        /**
+         * ⚠️ PROVENIYANS SAVOL DARAJASIDA YOZILADI: savol KITOBDAN
+         * yozilgani (va qaysi kitobdan) qatorga muhrlanadi
+         * (`DiagnosticQuestion.sourceBookId`). Busiz "kitob yukladim,
+         * lekin savollar baribir kitobdanmi?" degan savolga javob yo'q
+         * edi — modulning butun va'dasi esa aynan shu.
+         *
+         * ⚠️ Faqat KITOBLI paketda: kitobsiz paketdagi savol modelning
+         * umumiy bilimi bilan yozilgan va unga kitobni biriktirish
+         * yolg'on iz bo'lardi.
+         */
+        const hit = batch.grounding
+          ? grounding.byOrder.get(result.question.topicOrder)
+          : null;
+
         items.push({
           subjectId: subject.id,
           topicId: topic?.id || null,
@@ -420,6 +671,7 @@ async function generateForRow({
           difficulty: result.question.difficulty,
           explanation: result.question.explanation,
           options: result.question.options,
+          sourceBookId: hit?.grounded ? hit.bookId : null,
         });
         got += 1;
       }
@@ -444,7 +696,40 @@ async function generateForRow({
     warnings.push(`${subject.name}: tashlangan javoblar — ${reasons.join(", ")}`);
   }
 
-  return { items, warnings, requests };
+  /**
+   * ⚠️ KITOB ISHLATILGANI (va ishlatilmagani) OCHIQ AYTILADI. "Kitob
+   * yuklab qo'ydim" degan odam savollar haqiqatan kitobdan yozilganini
+   * KO'RISHI kerak; mos parcha topilmagan mavzular esa jim qolmasligi
+   * kerak, chunki tuzatish yo'li aniq (kitobdagi mavzu nomi mavzular
+   * rejasidagidan farq qilsa, qidiruv uni topa olmaydi).
+   */
+  if (grounding.available) {
+    const fromBooks = items.filter((item) => item.sourceBookId).length;
+    warnings.push(
+      `${subject.name}: ${grounding.groundedCount}/${grounding.totalTopics} mavzuga manba topildi` +
+        ` — ${fromBooks} ta savol kitob/test matnidan yozildi`,
+    );
+    const missing = grounding.totalTopics - grounding.groundedCount;
+    if (missing > 0) {
+      warnings.push(
+        `${subject.name}: ${missing} ta mavzuga mos parcha topilmadi — ular umumiy bilim bilan yozildi` +
+          " (kitobdagi mavzu nomi rejadagi nom bilan bir xil bo'lsa, parcha topiladi)",
+      );
+    }
+  }
+
+  return {
+    items,
+    warnings,
+    requests,
+    grounding: {
+      available: grounding.available,
+      groundedTopics: grounding.groundedCount,
+      totalTopics: grounding.totalTopics,
+      books: grounding.books,
+      fromBooks: items.filter((item) => item.sourceBookId).length,
+    },
+  };
 }
 
 module.exports = {
@@ -452,10 +737,17 @@ module.exports = {
   TOPICS_PER_REQUEST,
   MAX_REQUESTS_PER_BUILD,
   OPTION_COUNT,
+  GROUNDING_CHARS_PER_REQUEST,
+  GROUNDING_MIN_CHARS_PER_TOPIC,
+  GROUNDING_MAX_CHARS_PER_TOPIC,
   LANGUAGE_RULES,
+  GROUNDING_RULES,
   isEnabled,
   assertEnabled,
   planBatches,
   generateForRow,
   _validate,
+  _systemPrompt,
+  _userPrompt,
+  _cleanExcerpt,
 };

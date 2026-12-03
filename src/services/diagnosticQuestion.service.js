@@ -340,6 +340,13 @@ const QUESTION_INCLUDE = {
   options: { orderBy: { position: "asc" } },
   subject: { select: { id: true, name: true } },
   topic: { select: { id: true, name: true } },
+  /**
+   * ⚠️ MANBA NOMI BILAN KELADI (`education.md` §16): "bu savol qaysi
+   * kitobdan yozilgan" degan savolga javob EKRANDA bo'lishi kerak —
+   * kitob yuklashning butun va'dasi shu va u tekshirib bo'lmaydigan
+   * bo'lsa, va'da ham bo'lmaydi.
+   */
+  sourceBook: { select: { id: true, title: true, kind: true } },
 };
 
 /**
@@ -395,6 +402,11 @@ async function listQuestions(query = {}, pagination) {
   }
   if (query.authorId) where.authorId = query.authorId;
   if (query.source && SOURCES.includes(query.source)) where.source = query.source;
+  // ⚠️ "Shu kitobdan yozilgan savollar" kesimi: manbani o'chirishdan
+  // oldin nimaga ta'sir qilishini ko'rish uchun ham kerak.
+  if (query.sourceBookId) where.sourceBookId = String(query.sourceBookId);
+  if (query.grounded === "true") where.sourceBookId = { not: null };
+  else if (query.grounded === "false") where.sourceBookId = null;
 
   const search = String(query.search || "").trim();
   if (search) {
@@ -1319,6 +1331,14 @@ async function createGeneratedQuestions(items, { authorId }) {
             acceptedAnswers: [],
             status: "review",
             source: "ai",
+            /**
+             * ⚠️ SAVOL QAYSI KITOBDAN yozilgani muhrlanadi (`education.md`
+             * §16). `null` — modelning umumiy bilimi bilan yozilgan.
+             * Busiz "kitob yuklab qo'ydim, lekin savollar kitobdanmi?"
+             * degan savolga javob bo'lmasdi — moduldan kutilgan natijani
+             * tekshirishning yagona yo'li shu ustun.
+             */
+            sourceBookId: item.sourceBookId || null,
             authorId,
             options: {
               create: (item.options || []).map((opt, index) => ({

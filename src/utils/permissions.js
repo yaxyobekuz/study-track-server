@@ -517,6 +517,15 @@ const PERMISSION_SECTIONS = [
       A.delete,
       { key: "questions", label: "Savollar bazasi" },
       { key: "moderate", label: "Savolni tasdiqlash" },
+      // KITOB VA TEST MANBALARI — `questions` DAN ALOHIDA (`education.md`
+      // §16). Sabab: yuklangan kitob AI yozadigan HAR BIR savolning
+      // manbasiga aylanadi, ya'ni bu bankni tahrirlashdan BOSHQA qaror —
+      // bitta fayl butun fanning savollarini o'zgartiradi
+      // (`payroll.generate` / `payroll.assign` bilan AYNI mulohaza).
+      // Ro'yxatni ko'rish `view` bilan (sarlavha va holat hech narsani
+      // ochib bermaydi), faylning O'ZI esa faqat shu kalit bilan beriladi:
+      // kitob — mualliflik huquqi bilan himoyalangan material.
+      { key: "books", label: "Kitob va test manbalari" },
       // ⚠️ TESTNI CHIQARISH — `create` DAN ALOHIDA (biznes qarori,
       // 2026-11-12): "filial egasi ko'rib chiqadi, tasdiqlasa keyin
       // chiqariladi". Test TUZISH huquqi uni CHIQARISH huquqiga

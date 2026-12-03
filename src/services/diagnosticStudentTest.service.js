@@ -74,6 +74,7 @@ const {
 const { languageLabel } = require("../helpers/teachingLanguage.helpers");
 const topicScopeService = require("./diagnosticTopicScope.service");
 const aiQuestionService = require("./diagnosticAiQuestion.service");
+const bookGrounding = require("./subjectBookGrounding.service");
 const questionService = require("./diagnosticQuestion.service");
 const testService = require("./diagnosticTest.service");
 
@@ -282,6 +283,7 @@ async function _collectForGroup({
   seenText,
   budget,
   generated,
+  books,
 }) {
   const byRow = new Map();
   const warnings = [];
@@ -302,6 +304,7 @@ async function _collectForGroup({
       language,
       seenText,
       budget,
+      books,
     });
     generated.requests += result.requests;
     warnings.push(...result.warnings);
@@ -428,6 +431,12 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
   const generated = { requested: 0, written: 0, duplicates: 0, failed: 0, requests: 0 };
   const budget = { value: aiQuestionService.MAX_REQUESTS_PER_BUILD };
   const seenText = new Set();
+  /**
+   * ⚠️ KITOB KORPUSI BIR MARTA O'QILADI (`seenText` va `budget` bilan AYNI
+   * naqsh): bu yerda qamrov guruhlari bo'ylab aylaniladi va har guruh uchun
+   * qaytadan o'qilsa, bir xil bo'laklar o'n marta bazadan kelardi.
+   */
+  const books = bookGrounding.createCache();
 
   // ── QAMROV GURUHLARI ──
   const groups = new Map();
@@ -449,6 +458,7 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
       seenText,
       budget,
       generated,
+      books,
     });
     picksBySignature.set(group.signature, byRow);
     warnings.push(...groupWarnings);
@@ -856,6 +866,7 @@ async function _replacementFor({
   budget,
   actorId,
   generated,
+  books,
 }) {
   if (row.source === "ai") {
     const counts = Object.fromEntries(LEVEL_KEYS.map((key) => [key, 0]));
@@ -871,6 +882,7 @@ async function _replacementFor({
       language,
       seenText,
       budget,
+      books,
     });
     generated.requests += result.requests;
 
@@ -1097,6 +1109,7 @@ async function regenerateQuestions({ testId, items = [], all = false, actorId, c
   const excludeIds = new Set(links.map((link) => link.questionId));
 
   const budget = { value: aiQuestionService.MAX_REQUESTS_PER_BUILD };
+  const books = bookGrounding.createCache();
   const generated = { requested: 0, written: 0, duplicates: 0, failed: 0, requests: 0 };
   const replaced = [];
   const skipped = [];
@@ -1151,6 +1164,7 @@ async function regenerateQuestions({ testId, items = [], all = false, actorId, c
       excludeIds,
       seenText,
       budget,
+      books,
       actorId,
       generated,
     });
