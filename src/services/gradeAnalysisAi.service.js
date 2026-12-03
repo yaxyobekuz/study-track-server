@@ -21,7 +21,7 @@
  * kalit esa `OPENAI_API_KEY` dan.
  */
 
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
 const { maskFacts, collectFactNumbers, ungroundedNumbers, textField } = require("../helpers/aiGrounding");
@@ -37,7 +37,6 @@ const TEMPERATURE = 0.3;
  * soatlab osib qo'yardi — kutgandan ko'ra qoidalar matnini yozgan afzal.
  */
 const REQUEST_TIMEOUT_MS = 45 * 1000;
-const MAX_RETRIES = 1;
 
 const LIMITS = Object.freeze({
   headline: 110,
@@ -63,17 +62,10 @@ const LIMITS = Object.freeze({
 const PRIORITIES = new Set(["high", "medium", "low"]);
 const HIGHLIGHT_TONES = new Set(["positive", "warning", "info"]);
 
-let _client = null;
 let _model = MODELS.primary;
 
-/** Kalit yo'q bo'lsa `null` — AI qo'shimcha qatlam, yo'qligi normal holat. */
-const _getClient = () => {
-  if (!config.openaiApiKey) return null;
-  if (!_client) _client = new OpenAI({ apiKey: config.openaiApiKey });
-  return _client;
-};
-
-const isEnabled = () => Boolean(config.openaiApiKey);
+/** Provayder yo'q bo'lsa `null` — AI qo'shimcha qatlam, yo'qligi normal holat. */
+const isEnabled = () => aiProvider.isConfigured();
 
 const _isModelMissing = (error) =>
   error?.status === 404 || error?.code === "model_not_found" || /model_not_found/.test(String(error?.message));
@@ -83,13 +75,20 @@ const _isModelMissing = (error) =>
  * @returns {Promise<{parsed: object, model: string}|null>}
  */
 async function _askJson({ system, user, maxTokens, label }) {
-  const client = _getClient();
-  if (!client) return null;
+  if (!aiProvider.isConfigured()) return null;
 
+  /**
+   * ⚠️ IKKI XIL ZAXIRA ARALASHMAYDI:
+   *   • MODEL zaxirasi (`gpt-4.1-mini` → `gpt-4o-mini`) — shu yerda, chunki
+   *     bu modul ataylab boshqa model so'raydi va u yo'q bo'lishi mumkin;
+   *   • PROVAYDER zaxirasi (OpenAI → zaxira xizmat) — `aiProvider` da,
+   *     chunki u butun tizimga umumiy.
+   * Ikkalasi bir joyga yig'ilsa, "model yo'q" xatosi boshqa provayderga
+   * o'sha mavjud bo'lmagan nom bilan ketardi.
+   */
   const call = (model) =>
-    client.chat.completions.create(
+    aiProvider.createChatCompletion(
       {
-        model,
         messages: [
           { role: "system", content: system },
           { role: "user", content: user },
@@ -98,7 +97,7 @@ async function _askJson({ system, user, maxTokens, label }) {
         temperature: TEMPERATURE,
         max_tokens: maxTokens,
       },
-      { timeout: REQUEST_TIMEOUT_MS, maxRetries: MAX_RETRIES },
+      { timeout: REQUEST_TIMEOUT_MS, primaryModel: model, label: `GradeAnalysisAI/${label}` },
     );
 
   let completion;

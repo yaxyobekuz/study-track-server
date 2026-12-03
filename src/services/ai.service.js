@@ -1,6 +1,6 @@
 // OpenAI orqali test savollarini generatsiya qilish servisi.
 // Matn prompti yoki rasmlar (Vision) asosida ishlaydi.
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
 const { BadRequestError } = require("../utils/errors");
@@ -11,18 +11,17 @@ const MAX_COUNT = config.aiMaxQuestionsPerRequest;
 // filtrlanadi. So'ralgan songa yetish uchun bir necha marta to'ldirib so'raymiz.
 const MAX_GEN_ATTEMPTS = 3;
 
-let _client = null;
-
-function _getClient() {
-  if (!config.openaiApiKey) {
+/**
+ * ⚠️ XATO OTADI, `null` QAYTARMAYDI (`diagnosticAi.service.js` dan farqli):
+ * u yerda AI qo'shimcha qatlam, bu yerda esa foydalanuvchi aynan
+ * "savol generatsiya qil" tugmasini bosgan va javobsiz qolmasligi kerak.
+ */
+function _assertConfigured() {
+  if (!aiProvider.isConfigured()) {
     throw new BadRequestError(
-      "AI sozlanmagan. Administrator OPENAI_API_KEY ni kiritishi kerak.",
+      "AI sozlanmagan. Administrator AI kalitini kiritishi kerak.",
     );
   }
-  if (!_client) {
-    _client = new OpenAI({ apiKey: config.openaiApiKey });
-  }
-  return _client;
 }
 
 function _clampCount(count) {
@@ -121,16 +120,19 @@ function _normalizeAndValidate(rawQuestions, requestedType) {
 }
 
 async function _requestQuestions(messages, type) {
-  const client = _getClient();
+  _assertConfigured();
 
-  let completion;
+  /**
+   * ⚠️ MODEL VA ZAXIRA BU YERDA TANLANMAYDI — `aiProvider.service.js` da.
+   * Asosiy provayder yiqilsa, ayni so'rov zaxiraga ketadi va foydalanuvchi
+   * buni sezmaydi: u faqat savollarini oladi.
+   */
+  let result;
   try {
-    completion = await client.chat.completions.create({
-      model: config.openaiModel,
-      messages,
-      response_format: { type: "json_object" },
-      temperature: 0.7,
-    });
+    result = await aiProvider.createJsonCompletion(
+      { messages, temperature: 0.7 },
+      { label: "QuestionGen" },
+    );
   } catch (error) {
     logger.error(`AI generatsiya xatosi: ${error.message}`);
     throw new BadRequestError(
@@ -138,16 +140,11 @@ async function _requestQuestions(messages, type) {
     );
   }
 
-  const content = completion.choices?.[0]?.message?.content || "";
-  let parsed;
-  try {
-    parsed = JSON.parse(content);
-  } catch {
-    logger.warn("AI javobini JSON sifatida o'qib bo'lmadi");
+  if (!result) {
     throw new BadRequestError("AI noto'g'ri formatda javob qaytardi.");
   }
 
-  return _normalizeAndValidate(parsed.questions, type);
+  return _normalizeAndValidate(result.data?.questions, type);
 }
 
 /**
@@ -226,7 +223,8 @@ async function generateFromImages({
   });
 }
 function isAiEnabled() {
-  return Boolean(config.openaiApiKey);
+  // ⚠️ Zaxira provayder ham yetadi — asosiysi bo'lmasa ham AI ishlaydi.
+  return aiProvider.isConfigured();
 }
 
 module.exports = {

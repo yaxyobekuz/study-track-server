@@ -26,7 +26,7 @@
  * `AcademicInsight` FILIAL schema'sida — platformada emas.
  */
 
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
 const prisma = require("../config/prisma");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
@@ -120,21 +120,13 @@ const MAX_RETRIES = 1;
 /** Tahlil — ijod emas: bir xil faktga imkon qadar bir xil matn. */
 const TEMPERATURE = 0.3;
 
-let _client = null;
-
 /**
- * OpenAI mijozi. Kalit yo'q bo'lsa `null` — XATO OTMAYDI.
+ * ⚠️ AI — QO'SHIMCHA QATLAM: provayder bo'lmasa `null` qaytadi va modul
+ * qoidalar matniga tushadi. `ai.service.js` esa xato otadi, chunki u
+ * yerda foydalanuvchi tugma bosib javob kutib turadi.
  *
- * ⚠️ `ai.service.js` dagi `_getClient` xato otadi va bu to'g'ri: u yerda
- * foydalanuvchi "savol generatsiya qil" deb bosgan, javobsiz qolmasligi
- * kerak. Bu yerda esa AI — QO'SHIMCHA qatlam, uning yo'qligi normal
- * ish rejimi, shuning uchun `null` qaytariladi.
+ * ⚠️ "Provayder bor" degani asosiy YOKI zaxira (`aiProvider.service.js`).
  */
-const _getClient = () => {
-  if (!config.openaiApiKey) return null;
-  if (!_client) _client = new OpenAI({ apiKey: config.openaiApiKey });
-  return _client;
-};
 
 // ─────────────────────────────────────────────
 // Hafta koordinatasi
@@ -434,14 +426,12 @@ const _validate = (raw, facts) => {
  *   kalit yo'q, chaqiruv yiqildi yoki javob validatsiyadan o'tmadi.
  */
 const _askModel = async (facts) => {
-  const client = _getClient();
-  if (!client) return null;
+  if (!aiProvider.isConfigured()) return null;
 
   let completion;
   try {
-    completion = await client.chat.completions.create(
+    completion = await aiProvider.createChatCompletion(
       {
-        model: config.openaiModel,
         messages: [
           { role: "system", content: _systemPrompt(_limits(facts)) },
           { role: "user", content: _userPrompt(facts) },
@@ -452,7 +442,7 @@ const _askModel = async (facts) => {
       },
       // ⚠️ SDK standarti (10 daq x 3 urinish) bu yerda YARAMAYDI —
       // izohga qarang: `REQUEST_TIMEOUT_MS`.
-      { timeout: REQUEST_TIMEOUT_MS, maxRetries: MAX_RETRIES },
+      { timeout: REQUEST_TIMEOUT_MS, label: "AcademicInsight" },
     );
   } catch (error) {
     logger.warn(`[AcademicInsight] Model chaqiruvi yiqildi: ${error.message}`);
@@ -486,7 +476,7 @@ const _askModel = async (facts) => {
     return null;
   }
 
-  return { ...validated, model: config.openaiModel };
+  return { ...validated, model: completion.model || config.openaiModel };
 };
 
 // ─────────────────────────────────────────────
@@ -530,7 +520,7 @@ const _shape = ({
   createdBy: createdBy || "",
   // Saqlangan snapshotmi yoki jonli hisoblanganmi
   isSaved: Boolean(generatedAt),
-  aiEnabled: Boolean(config.openaiApiKey),
+  aiEnabled: aiProvider.isConfigured(),
   // Qo'lda yangilash hozir mumkinmi va qachondan mumkin
   canRefresh: _cooldownUntil(generatedAt) == null,
   nextRefreshAt: _cooldownUntil(generatedAt),
