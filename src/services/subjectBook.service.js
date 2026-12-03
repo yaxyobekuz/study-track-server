@@ -674,6 +674,34 @@ async function uploadBook(payload, file, actorId) {
    ═══════════════════════════════════════════════════════════════ */
 
 /**
+ * SHU FANGA QAYSI MANBA TURLARI OCHIQ.
+ *
+ * ⚠️ QAROR SERVERDA, panelda EMAS: ro'yxat nusxasi panelda yuritilsa,
+ * eskirgan ekran reading/writing ni boshqa fanlarda ham ko'rsatib
+ * turardi (aynan shunday bo'lgan ham). Panel endi shu javobni
+ * chizadi, xolos.
+ *
+ * ⚠️ `subjectId` berilmasa HAMMA tur qaytadi: ro'yxat FILTRI uchun
+ * (registrda reading/writing kesimini ko'rish kerak) va yuklash oynasi
+ * fan tanlanmaguncha bo'sh ro'yxat ko'rsatmasligi uchun.
+ *
+ * @param {string} [subjectId]
+ * @returns {Promise<Array<{key: string, label: string}>>}
+ */
+async function listKindsForSubject(subjectId) {
+  const all = KINDS.map((key) => ({ key, label: KIND_LABELS[key] }));
+  if (!subjectId) return all;
+
+  const subject = await prisma.subject.findUnique({
+    where: { id: String(subjectId) },
+    select: { skillTests: true },
+  });
+  if (subject?.skillTests) return all;
+
+  return all.filter((kind) => !SKILL_KINDS.includes(kind.key));
+}
+
+/**
  * Kitoblar ro'yxati (sahifalangan).
  *
  * ⚠️ QIDIRUV VA FILTR SQL DARAJASIDA (`devices.md` §10 dagi AYNI qoida):
@@ -970,6 +998,7 @@ module.exports = {
   MAX_AUTO_ATTEMPTS,
   uploadBook,
   listBooks,
+  listKindsForSubject,
   getBook,
   updateBook,
   reprocessBook,
