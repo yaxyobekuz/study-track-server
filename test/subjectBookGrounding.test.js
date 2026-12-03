@@ -253,31 +253,45 @@ test("bitta mavzuga BITTA manba: ikki kitobning matni qo'shilmaydi", async () =>
    TARTIB: AVVAL KITOB, KEYIN TEST
    ═══════════════════════════════════════════════ */
 
-test("kitob ham, test ham mos kelsa — KITOB tanlanadi", async () => {
+test("bilim savoliga READING to'plami BERILMAYDI", async () => {
+  // ⚠️ Reading matnlari BOSHQA ishga yuklangan: bilim savollarida ular
+  // umuman qatnashmaydi (`KIND_PRIORITY.general` — faqat `book`).
   reset();
-  addBook("t1", { kind: "test", title: "2025 yil testi" });
-  addBook("b1", { kind: "book", title: "Darslik" });
-  // Testda mavzu nomi ZICHROQ uchraydi — ball bo'yicha u yutishi mumkin edi.
-  addSection("t1", 0, "Kasr sonlar", "Kasr sonlar savoli. Kasr sonlar javobi.");
-  addSection("b1", 0, "Kasr sonlar", "Kasr son ulushni bildiradi va maxraji bor.");
+  addBook("r1", { kind: "reading", title: "Reading to'plami" });
+  addSection("r1", 0, "Kasr sonlar", "Kasr sonlar haqida o'qish matni.");
 
-  const hit = (await resolve([{ order: 1, name: "Kasr sonlar" }])).byOrder.get(1);
+  const result = await resolve([{ order: 1, name: "Kasr sonlar" }]);
+  assert.equal(result.byOrder.get(1).grounded, false);
+});
+
+test("reading uchun avval READING to'plami, keyin kitob", async () => {
+  reset();
+  addBook("b1", { kind: "book", title: "Darslik" });
+  addBook("r1", { kind: "reading", title: "Reading to'plami" });
+  addSection("b1", 0, "Kasr sonlar", "Kasr son ulushni bildiradi va maxraji bor.");
+  addSection("r1", 0, "Kasr sonlar", "Kasr sonlar haqida o'qish uchun matn berilgan.");
+
+  const hit = (
+    await resolve([{ order: 1, name: "Kasr sonlar" }], { skill: "reading" })
+  ).byOrder.get(1);
+  assert.equal(hit.grounded, true);
+  assert.equal(hit.sourceKind, "reading");
+  assert.equal(hit.bookId, "r1");
+});
+
+test("reading: o'z to'plamida topilmasa KITOBdan olinadi", async () => {
+  reset();
+  addBook("b1", { kind: "book", title: "Darslik" });
+  addBook("r1", { kind: "reading", title: "Reading to'plami" });
+  addSection("r1", 0, "Butun sonlar", "Butun sonlar haqida o'qish matni.");
+  addSection("b1", 0, "Vektorlar ustida amallar", "Vektorlar ustida amallar bajariladi.");
+
+  const hit = (
+    await resolve([{ order: 4, name: "Vektorlar ustida amallar" }], { skill: "reading" })
+  ).byOrder.get(4);
   assert.equal(hit.grounded, true);
   assert.equal(hit.sourceKind, "book");
   assert.equal(hit.bookId, "b1");
-});
-
-test("kitobda topilmasa TESTdan olinadi (test ham manba)", async () => {
-  reset();
-  addBook("t1", { kind: "test", title: "2025 yil testi" });
-  addBook("b1", { kind: "book", title: "Darslik" });
-  addSection("b1", 0, "Butun sonlar", "Butun sonlar haqida ma'lumot.");
-  addSection("t1", 0, "Vektorlar ustida amallar", "Vektorlar ustida amallar bo'yicha savollar.");
-
-  const hit = (await resolve([{ order: 4, name: "Vektorlar ustida amallar" }])).byOrder.get(4);
-  assert.equal(hit.grounded, true);
-  assert.equal(hit.sourceKind, "test");
-  assert.equal(hit.bookId, "t1");
 });
 
 /* ═══════════════════════════════════════════════

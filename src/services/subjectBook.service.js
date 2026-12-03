@@ -138,29 +138,39 @@ const STATUS_LABELS = Object.freeze({
 /**
  * MANBA TURLARI.
  *
- * ⚠️ TUR SARALASH TARTIBINI BELGILAYDI, u esa KO'NIKMAGA bog'liq
- * (`subjectBookGrounding.service.js` → `KIND_PRIORITY`):
- *   • bilim savollari  → `book`, keyin `test`
- *   • reading          → `reading`, keyin `book`, keyin `test`
- *   • writing          → `writing`, keyin `book`, keyin `test`
+ * ⚠️ "DARSLIK" va "TEST" AJRATILMAYDI (biznes qarori, 2026-12-03): odam
+ * faylni shunchaki KITOB sifatida yuklaydi, ichida darslik matni
+ * bo'ladimi yoki tayyor savollar to'plamimi — buni MODEL o'zi ajratadi
+ * (prompt ikkala holatni ham qamraydi). Ilgari ikki tur bor edi va u
+ * foydalanuvchidan hech narsa bermaydigan qaror talab qilardi: xato
+ * tanlansa, "darslik" deb belgilangan test varag'idan savol tuzishga
+ * urinilardi.
  *
- * Darslik mavzuni TUSHUNTIRADI, test esa faqat savollardan iborat: ikkisi
- * teng ko'rilsa, matni qisqa test varag'i darslikning to'liq bo'limini
- * bosib ketishi mumkin edi. `reading` va `writing` esa aynan o'sha ish
- * uchun yuklangan material — o'z ko'nikmasida ular BIRINCHI turadi.
+ * ⚠️ `reading` va `writing` esa QOLADI, chunki ular BOSHQA ishga
+ * yuklanadi: o'qish matnlari va yozma ish topshiriqlari o'z ko'nikmasida
+ * BIRINCHI ishlatiladi (`subjectBookGrounding.service.js` →
+ * `KIND_PRIORITY`) va bilim savollarida umuman qatnashmaydi.
  *
- * ⚠️ RO'YXATDA YO'Q TUR O'SHA KO'NIKMAGA UMUMAN BERILMAYDI: reading
- * testiga `writing` to'plami berilsa, yozma ish topshiriqlaridan o'qish
- * savoli tuzilardi.
+ * ⚠️ Bu ikki tur FAQAT `Subject.skillTests` yoqilgan fanga (amalda —
+ * ingliz tiliga) yuklanadi: boshqa fanda ular ma'nosiz.
  */
-const KINDS = Object.freeze(["book", "test", "reading", "writing"]);
+const KINDS = Object.freeze(["book", "reading", "writing"]);
+
+/**
+ * Eski tur → yangisi. ⚠️ `test` 2026-12-03 da OLIB TASHLANDI (yuqoridagi
+ * izoh); eski mijoz yoki eski havola uni yuborsa, qator jim rad etilmasdan
+ * oddiy kitob bo'lib qabul qilinadi.
+ */
+const LEGACY_KINDS = Object.freeze({ test: "book" });
 
 const KIND_LABELS = Object.freeze({
-  book: "Kitob (darslik)",
-  test: "Test (savollar to'plami)",
+  book: "Kitob",
   reading: "Reading matnlari",
   writing: "Writing topshiriqlari",
 });
+
+/** Shu turlar faqat `Subject.skillTests` yoqilgan fanga yuklanadi. */
+const SKILL_KINDS = Object.freeze(["reading", "writing"]);
 
 /* ═══════════════════════════════════════════════════════════════
    YORDAMCHILAR
@@ -174,7 +184,8 @@ const KIND_LABELS = Object.freeze({
  */
 function _assertKind(value) {
   if (value === undefined || value === null || value === "") return "book";
-  const kind = String(value).trim().toLowerCase();
+  const raw = String(value).trim().toLowerCase();
+  const kind = LEGACY_KINDS[raw] || raw;
   if (!KINDS.includes(kind)) {
     throw new BadRequestError(`Noma'lum manba turi "${value}"`);
   }
@@ -537,13 +548,30 @@ async function uploadBook(payload, file, actorId) {
 
   const subject = await prisma.subject.findUnique({
     where: { id: subjectId },
-    select: { id: true, name: true, isActive: true },
+    // ⚠️ `skillTests` — reading/writing manbasi FAQAT shu belgisi yoqilgan
+    // fanga yuklanadi (`education.md` §17).
+    select: { id: true, name: true, isActive: true, skillTests: true },
   });
   if (!subject) throw new NotFoundError("Fan topilmadi");
 
   const language = _assertLanguage(payload?.language);
   const grade = _parseGrade(payload?.grade);
   const kind = _assertKind(payload?.kind);
+
+  /**
+   * ⚠️ READING/WRITING MANBASI FAQAT SHU FANGA (biznes qarori,
+   * 2026-12-03): "Dasturlash va AI" ga o'qish matnlari to'plamini yuklash
+   * ma'nosiz — undan hech qachon savol tuzilmaydi va fayl omborda o'lik
+   * yotardi. Darvoza SERVERDA: panelda tanlovni yashirish yetmaydi,
+   * eski oyna yoki qo'lda yuborilgan so'rov baribir o'tib ketardi.
+   */
+  if (SKILL_KINDS.includes(kind) && !subject.skillTests) {
+    throw new BadRequestError(
+      `"${subject.name}" uchun ${KIND_LABELS[kind]} yuklab bo'lmaydi:` +
+        " bu fanda Reading / Writing testlari yoqilmagan" +
+        " (Ta'lim → Fanlar sahifasida yoqiladi)",
+    );
+  }
   const { extension, format } = _resolveFormat(file.originalname);
   const title = _resolveTitle(payload?.title, file.originalname);
 
@@ -936,6 +964,8 @@ module.exports = {
   STATUS_LABELS,
   KINDS,
   KIND_LABELS,
+  SKILL_KINDS,
+  LEGACY_KINDS,
   STUCK_AFTER_MS,
   MAX_AUTO_ATTEMPTS,
   uploadBook,

@@ -310,9 +310,28 @@ test("writing: prompt to'g'ri javob va variant SO'RAMAYDI", () => {
 // ═══════════════════════════════════════════════
 
 test("manba tartibi: reading uchun avval `reading`, writing uchun `writing`", () => {
-  assert.deepEqual(grounding.KIND_PRIORITY.general, ["book", "test"]);
-  assert.deepEqual(grounding.KIND_PRIORITY.reading, ["reading", "book", "test"]);
-  assert.deepEqual(grounding.KIND_PRIORITY.writing, ["writing", "book", "test"]);
+  assert.deepEqual(grounding.KIND_PRIORITY.general, ["book"]);
+  assert.deepEqual(grounding.KIND_PRIORITY.reading, ["reading", "book"]);
+  assert.deepEqual(grounding.KIND_PRIORITY.writing, ["writing", "book"]);
+});
+
+test("manba turi: \"darslik\" va \"test\" AJRATILMAYDI", () => {
+  // ⚠️ Odam faylni shunchaki kitob sifatida yuklaydi; ichida tushuntirish
+  // matni bormi yoki tayyor savollarmi — buni MODEL o'zi ajratadi.
+  const bookService = require("../src/services/subjectBook.service");
+  assert.deepEqual(bookService.KINDS, ["book", "reading", "writing"]);
+  assert.equal(bookService._assertKind("test"), "book", "eski tur kitobga ko'chadi");
+
+  const prompt = ai._systemPrompt({
+    subjectName: "Ingliz tili",
+    grade: 7,
+    levelKey: "medium",
+    count: 5,
+    language: "en",
+    grounding: "book",
+  });
+  assert.match(prompt, /TAYYOR SAVOLLAR to'plami bo'lsa/);
+  assert.match(prompt, /QIYINLIKNI O'ZING BAHOLA/);
 });
 
 test("manba tartibi: boshqa ko'nikmaning materiali QATNASHMAYDI", () => {

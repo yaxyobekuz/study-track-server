@@ -1,0 +1,18 @@
+-- MANBA TURI: "DARSLIK" va "TEST" BIRLASHTIRILDI.
+--
+-- Biznes qarori (2026-12-03): odam faylni shunchaki KITOB sifatida
+-- yuklaydi, uning ichida darslik matni bormi yoki tayyor savollar
+-- to'plamimi — buni MODEL o'zi ajratadi (prompt ikkala holatni ham
+-- qamraydi). Ilgari ikki tur bor edi va u foydalanuvchidan hech narsa
+-- bermaydigan qaror talab qilardi: xato tanlansa, test varag'i "darslik"
+-- deb o'qilib, undan savol tuzib bo'lmasdi.
+--
+-- To'liq qoida: `.claude/rules/education.md` §16–§17.
+--
+-- ⚠️ `reading` va `writing` turlari QOLADI: ular BOSHQA ishga yuklanadi
+-- (o'qish matnlari va yozma ish topshiriqlari), o'z ko'nikmasida BIRINCHI
+-- ishlatiladi va bilim savollarida umuman qatnashmaydi.
+--
+-- ⚠️ Tur ustuni MATN (Prisma enum EMAS), shuning uchun bu oddiy `UPDATE`:
+-- sxemaga ham, boshqa filiallarga ham qo'shimcha o'zgarish kerak emas.
+UPDATE "subject_books" SET "kind" = 'book' WHERE "kind" = 'test';
