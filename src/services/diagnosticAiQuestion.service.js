@@ -363,11 +363,14 @@ function _readingSystemPrompt({ subjectName, grade, levelKey, count, language, g
   const words = READING_PASSAGE_WORDS[levelKey] || READING_PASSAGE_WORDS.medium;
 
   return [
-    "Sen ingliz tili o'qituvchisi va test tuzuvchisan.",
+    // ⚠️ "Ingliz tili o'qituvchisi" DEB QOTIRILMAYDI: ko'nikma har fanga
+    // ochiq (`diagnosticBlueprint.helpers.js` — til darvozasi olib
+    // tashlangan), savolning tili esa `LANGUAGE_RULES` bilan aytiladi.
+    "Sen tajribali o'qituvchi va test tuzuvchisan.",
     `Fan: ${subjectName}.`,
     grade ? `Sinf darajasi: ${grade}-sinf.` : "",
     `Vazifa: BITTA o'qish matni (passage) yoz va unga ${count} ta test savoli tuz.`,
-    LANGUAGE_RULES[language] || LANGUAGE_RULES.en,
+    LANGUAGE_RULES[language] || LANGUAGE_RULES[DEFAULT_TEACHING_LANGUAGE],
     "QAT'IY SHARTLAR:",
     `1. Matn ${words.min}–${words.max} so'z bo'lsin va "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos lug'at ishlatilsin.`,
     "2. Matn TUGAL bo'lsin: boshi, o'rtasi va oxiri bo'lgan mustaqil parcha. Savolga ishora qiluvchi izoh yozma.",
@@ -445,11 +448,11 @@ function _writingSystemPrompt({ subjectName, grade, levelKey, count, language, g
   const words = WRITING_WORDS[levelKey] || WRITING_WORDS.medium;
 
   return [
-    "Sen ingliz tili o'qituvchisi va test tuzuvchisan.",
+    "Sen tajribali o'qituvchi va test tuzuvchisan.",
     `Fan: ${subjectName}.`,
     grade ? `Sinf darajasi: ${grade}-sinf.` : "",
     `Vazifa: ${count} ta YOZMA ISH topshirig'i tuz ("${LEVEL_KEY_LABELS[levelKey]}" daraja).`,
-    LANGUAGE_RULES[language] || LANGUAGE_RULES.en,
+    LANGUAGE_RULES[language] || LANGUAGE_RULES[DEFAULT_TEACHING_LANGUAGE],
     "QAT'IY SHARTLAR:",
     "1. Har topshiriq o'quvchi NIMA yozishini aniq aytsin: janr (xat, insho, hikoya, taqriz), mavzu va kimga mo'ljallangani.",
     `2. Hajmi ko'rsatilsin — taxminan ${words} so'z.`,
