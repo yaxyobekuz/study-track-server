@@ -575,6 +575,11 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
     subjectId: row.subjectId,
     grade: row.grade,
     source: row.source,
+    // ⚠️ KO'NIKMA HAM MUHRLANADI: muhrlangan taqsimot qayta o'qilganda
+    // (savolni almashtirish, o'quvchini qayta tuzish) qator yana AYNI
+    // ko'nikma bilan tiklanishi kerak — aks holda reading qatori oddiy
+    // bilim savoliga aylanib qolardi.
+    skill: row.skill || "general",
     topicMode: row.topicMode,
     // ⚠️ SINF DARAJASIDAGI ORALIQ — SPRAVKA: haqiqiy chegara har
     // o'quvchining o'z qatorida (`DiagnosticTestStudent.scope`).
@@ -1408,6 +1413,265 @@ async function studentQuestionSet(testId, studentId) {
   };
 }
 
+/* ═══════════════════════════════════════════════════════════════
+   5. TUSHMAY QOLGAN O'QUVCHINI QAYTA TUZISH
+   ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * TESTGA TUSHMAGAN O'QUVCHILARGA SAVOLLARNI QAYTA YIG'ADI.
+ *
+ * ⚠️ NIMA UCHUN KERAK: "25 tadan 24 tasiga test tushdi" degan holat
+ * NORMAL (qamrov bo'sh qolgan bola chetda qoladi — fayl sarlavhasidagi
+ * izoh), lekin sababi yo'qolgandan keyin (mavzu biriktirildi, bankka
+ * savol qo'shildi, AI yoqildi) o'sha bolani testga qo'shishning yagona
+ * yo'li BUTUN testni qaytadan yaratish edi — qolgan 24 bolaning
+ * savollari ham almashib ketardi.
+ *
+ * ⚠️ FAQAT TUSHMAGANLARGA TEGADI (`status: "failed"`). Tayyor o'quvchining
+ * savollari QAYTA YOZILMAYDI: ular ko'rib chiqilgan bo'lishi mumkin va
+ * "bitta bolani qo'shdim, hammasiniki o'zgarib ketdi" degan holat
+ * bo'lmasligi kerak. Savolni ALMASHTIRISH uchun alohida yo'l bor
+ * (`regenerateQuestions`).
+ *
+ * ⚠️ TASDIQLANGAN VA URINISHI BOR TESTGA TEGILMAYDI — `regenerateQuestions`
+ * bilan AYNI shart: ikkalasida ham "tasdiqlangan narsa" bilan "o'quvchi
+ * ko'rgan narsa" ajralib ketardi.
+ *
+ * @param {object} params
+ * @param {string} params.testId
+ * @param {string[]} params.studentIds
+ * @param {string} params.actorId
+ * @param {boolean} [params.canUseAi]
+ * @returns {Promise<object>}
+ */
+async function retryStudents({ testId, studentIds = [], actorId, canUseAi = false }) {
+  const ids = [...new Set((studentIds || []).filter(Boolean))];
+  if (!ids.length) throw new BadRequestError("O'quvchi tanlanmagan");
+  if (ids.length > MAX_STUDENTS_PER_TEST) {
+    throw new BadRequestError(
+      `Bir vaqtda ${MAX_STUDENTS_PER_TEST} tadan ko'p o'quvchi qayta tuzilmaydi`,
+    );
+  }
+
+  const test = await prisma.diagnosticTest.findUnique({
+    where: { id: testId },
+    include: {
+      _count: { select: { attempts: true } },
+      classes: { select: { classId: true } },
+    },
+  });
+  if (!test) throw new NotFoundError("Test topilmadi");
+  if (!test.perStudent) {
+    throw new BadRequestError(
+      "Bu test butun sinfga bitta to'plam bilan tuzilgan — o'quvchini alohida qayta tuzib bo'lmaydi",
+    );
+  }
+  if (test.approvedAt) {
+    throw new ConflictError(
+      "Test allaqachon tasdiqlangan — avval tasdiqni bekor qiling",
+    );
+  }
+  if (test._count.attempts > 0) {
+    throw new ConflictError(
+      `Testda ${test._count.attempts} ta urinish bor — savollar o'zgartirilmaydi`,
+    );
+  }
+
+  const classId = test.classes[0]?.classId;
+  if (!classId) throw new BadRequestError("Testning sinfi topilmadi");
+
+  const rows = parseBlueprint(test.blueprint, { legacy: true });
+  if (!rows) {
+    throw new BadRequestError(
+      "Testning savollar taqsimoti yo'q — qayta tuzib bo'lmaydi (testni qaytadan yarating)",
+    );
+  }
+
+  /**
+   * ⚠️ FAQAT `failed` QATORLAR OLINADI va ro'yxatdan tashqarisi jim
+   * o'tkazib yuborilmaydi: eskirgan ekrandan kelgan id tayyor
+   * o'quvchining savollarini qayta yozib yuborardi.
+   */
+  const targets = await prisma.diagnosticTestStudent.findMany({
+    where: { testId, studentId: { in: ids }, status: "failed" },
+    select: { id: true, studentId: true },
+  });
+  if (!targets.length) {
+    throw new BadRequestError(
+      "Tanlangan o'quvchilar orasida qayta tuzish kerak bo'lgani yo'q",
+    );
+  }
+
+  const targetIds = targets.map((row) => row.studentId);
+
+  // ── QAMROV QAYTA HAL QILINADI ──
+  // ⚠️ YANGIDAN o'qiladi: sabab aynan shu oraliqda edi (mavzu biriktirildi,
+  // o'quvchining rejasi o'zgardi) va eski qamrov bilan natija o'zgarmasdi.
+  const resolved = await topicScopeService.resolveStudentScopes({
+    classId,
+    blueprint: rows,
+    studentIds: targetIds,
+    actorId,
+  });
+
+  const ready = resolved.students.filter((entry) => entry.status === "ready");
+  const stillFailed = resolved.students.filter((entry) => entry.status !== "ready");
+
+  const warnings = [];
+  const generated = { requested: 0, written: 0, duplicates: 0, failed: 0, requests: 0 };
+
+  if (ready.length) {
+    const aiRows = rows.filter((row) => row.source === "ai");
+    if (aiRows.length) {
+      if (!canUseAi) {
+        throw new ForbiddenError(
+          "AI bilan savol yozish uchun ruxsat yo'q (Diagnostika → AI tahlilini ishga tushirish)",
+        );
+      }
+      await aiQuestionService.assertEnabled();
+    }
+  }
+
+  const budget = { value: aiQuestionService.MAX_REQUESTS_PER_BUILD };
+  const books = bookGrounding.createCache();
+
+  /**
+   * ⚠️ TAKROR USHLAGICH TESTDAGI MAVJUD SAVOLLARDAN boshlanadi: qayta
+   * tuzilayotgan bolaga boshqa bolalardagi savolning AYNAN o'zi
+   * yozilmasligi kerak emas (bir xil savol bo'lishi normal), lekin AI
+   * yangi savolni bankda borini qaytarib yozmasligi kerak.
+   */
+  const seenText = new Set();
+  const picksBySignature = new Map();
+
+  // ── QAMROV GURUHLARI (buildStudentTest bilan AYNI qoida) ──
+  const groups = new Map();
+  for (const entry of ready) {
+    const signature = topicScopeService.scopeSignature(entry.scopes);
+    if (!groups.has(signature)) {
+      groups.set(signature, { signature, scopes: entry.scopes });
+    }
+  }
+
+  for (const group of groups.values()) {
+    const { byRow, warnings: groupWarnings } = await _collectForGroup({
+      rows,
+      scopes: group.scopes,
+      language: resolved.language,
+      actorId,
+      seenText,
+      budget,
+      generated,
+      books,
+    });
+    picksBySignature.set(group.signature, byRow);
+    warnings.push(...groupWarnings);
+  }
+
+  // ── YOZUV: HAR O'QUVCHI O'Z TRANZAKSIYASIDA ──
+  // ⚠️ Bittasi yiqilsa qolganlari baribir tushadi (`finance.md` §5 dagi
+  // "har qator alohida tranzaksiyada" qoidasi bilan AYNI mulohaza).
+  const fixed = [];
+  const failed = [];
+
+  for (const entry of ready) {
+    const byRow = picksBySignature.get(topicScopeService.scopeSignature(entry.scopes));
+    const picked = [];
+    const seenId = new Set();
+
+    for (let index = 0; index < rows.length; index += 1) {
+      for (const item of byRow?.get(index) || []) {
+        if (seenId.has(item.id)) continue;
+        seenId.add(item.id);
+        picked.push({ ...item, rowIndex: index });
+      }
+    }
+
+    if (!picked.length) {
+      failed.push({
+        studentId: entry.student.id,
+        reason: "Qamrov bo'yicha birorta savol topilmadi ham, yozilmadi ham",
+      });
+      continue;
+    }
+
+    try {
+      await prisma.$transaction(async (tx) => {
+        // Eski (bo'sh) bog'lanishlar qoldiqsiz almashadi.
+        await tx.diagnosticTestStudentQuestion.deleteMany({
+          where: { testId, studentId: entry.student.id },
+        });
+        await tx.diagnosticTestStudentQuestion.createMany({
+          data: picked.map((item, position) => ({
+            testId,
+            studentId: entry.student.id,
+            questionId: item.id,
+            position,
+            rowIndex: item.rowIndex,
+            difficulty: item.difficulty,
+          })),
+        });
+        await tx.diagnosticTestStudent.update({
+          where: { testId_studentId: { testId, studentId: entry.student.id } },
+          data: {
+            status: "ready",
+            reason: null,
+            questionCount: picked.length,
+            scope: entry.scopes
+              .filter((scope) => scope.topicMode)
+              .map((scope) => ({
+                index: scope.index,
+                subjectId: scope.subjectId,
+                topicFrom: scope.topicFrom,
+                topicTo: scope.topicTo,
+                currentTopicAtCreate: scope.currentTopicNumber,
+                clamped: Boolean(scope.clamped),
+              })),
+          },
+        });
+      });
+      fixed.push({ studentId: entry.student.id, questionCount: picked.length });
+    } catch (error) {
+      failed.push({ studentId: entry.student.id, reason: error.message });
+    }
+  }
+
+  for (const entry of stillFailed) {
+    failed.push({ studentId: entry.student.id, reason: entry.reason });
+  }
+
+  /**
+   * ⚠️ TESTNING UMUMIY SAVOL SONI QAYTA HISOBLANADI: u eng ko'p savol
+   * olgan o'quvchiga qarab turadi (`buildStudentTest` izohi) va yangi
+   * o'quvchi undan ko'p olgan bo'lsa, maydon kichik qolib ketardi.
+   */
+  const maxRow = await prisma.diagnosticTestStudent.aggregate({
+    where: { testId, status: "ready" },
+    _max: { questionCount: true },
+  });
+  const maxCount = maxRow._max.questionCount || test.questionCount;
+  if (maxCount !== test.questionCount) {
+    await prisma.diagnosticTest.update({
+      where: { id: testId },
+      data: { questionCount: maxCount },
+    });
+  }
+
+  logger.info(
+    `[DiagnosticStudentTest] "${test.title}" — qayta tuzish: ` +
+      `${fixed.length} ta o'quvchiga savol tushdi, ${failed.length} tasiga yo'q`,
+  );
+
+  return {
+    fixed: fixed.length,
+    failed: failed.length,
+    students: [...fixed.map((row) => ({ ...row, status: "ready" })),
+      ...failed.map((row) => ({ ...row, status: "failed" }))],
+    warnings,
+    generated,
+  };
+}
+
 module.exports = {
   MAX_STUDENTS_PER_TEST,
   MAX_REGENERATE,
@@ -1417,6 +1681,7 @@ module.exports = {
   buildStudentTest,
   getTestReview,
   regenerateQuestions,
+  retryStudents,
   approveTest,
   rejectTest,
   studentQuestionSet,

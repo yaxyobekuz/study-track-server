@@ -86,36 +86,25 @@ const TOC_PHRASE_LIMIT = 4;
 const TOC_PENALTY = 0.2;
 
 /**
- * KO'NIKMA → MANBA TURLARINING TARTIBI (biznes qarori, 2026-12-03).
- *
- * ⚠️ TARTIB MA'NOLI: ro'yxatdagi birinchi tur birinchi sinaladi va u
- * ishonch darvozasidan o'tsa, keyingilariga umuman qaralmaydi.
- *
- * ⚠️ READING UCHUN AVVAL `reading` MANBASI: o'qish matnlari to'plami aynan
- * shu ish uchun yuklangan va undagi parchalar tugal matn bo'ladi. Oddiy
- * kitob ikkinchi o'rinda — uning matni qoida va mashqlar bilan aralash.
- *
- * ⚠️ "DARSLIK" va "TEST" AJRATILMAYDI (2026-12-03): hammasi `book` va
- * matn ichida tushuntirish bormi yoki tayyor savollarmi — buni MODEL
- * o'zi ajratadi (`diagnosticAiQuestion.service.js` dagi prompt ikkala
- * holatni ham qamraydi).
- */
-const KIND_PRIORITY = Object.freeze({
-  general: ["book"],
-  reading: ["reading", "book"],
-  writing: ["writing", "book"],
-});
-
-/**
  * QO'SHIMCHA PARCHA ENG MOS PARCHANING YONIDAN olinadi.
  *
  * ⚠️ Nima uchun: darslikda bitta mavzuning matni KETMA-KET bo'laklarda
  * yotadi. Masofa cheklanmasa, kitobning boshqa yeridagi (mundarija, test
- * javoblari, ko'rsatkich) qatorlar ham "mos" bo'lib qo'shilardi va promptning
- * yarmi shovqin bilan to'lardi. Mundarija jazosi (`TOC_PENALTY`) buni faqat
- * mavzular KO'P bo'lganda ushlaydi; yaqinlik sharti esa har holatda ishlaydi.
+ * javoblari, ko'rsatkich) qatorlar ham "mos" bo'lib qo'shilardi va
+ * promptning yarmi shovqin bilan to'lardi. Mundarija jazosi
+ * (`TOC_PENALTY`) buni faqat mavzular KO'P bo'lganda ushlaydi; yaqinlik
+ * sharti esa har holatda ishlaydi.
  */
 const MAX_NEIGHBOR_DISTANCE = 4;
+
+/**
+ * ⚠️ MANBA TURI BO'YICHA SARALASH YO'Q (2026-12-03): yuklangan fayl
+ * doim KITOB (`subjectBook.service.js` → `KINDS`) va uning ichida
+ * tushuntirish matni bormi, tayyor savollarmi yoki o'qish matnimi —
+ * buni MODEL o'zi ajratadi. Ilgari ko'nikma bo'yicha ikki bosqichli
+ * tartib bor edi va u foydalanuvchidan har faylga tur tanlashni talab
+ * qilardi: xato tanlansa, fayl o'sha ko'nikmada umuman ishlatilmasdi.
+ */
 
 /* ═══════════════════════════════════════════════════════════════
    KORPUS
@@ -437,27 +426,10 @@ async function resolveForTopics({
    * ketardi. Bosqichlar ayni ISHONCH DARVOZASIDAN o'tadi, ya'ni test
    * yumshoqroq shart bilan tanlanmaydi.
    */
-  const order = KIND_PRIORITY[skill] || KIND_PRIORITY.general;
-  const kindIds = new Map(order.map((kind) => [kind, new Set()]));
-  for (const book of usable.books) {
-    // ⚠️ RO'YXATDA YO'Q TUR TASHLANADI: masalan reading testiga `writing`
-    // manbasi berilsa, yozma ish topshiriqlaridan o'qish savoli tuzilardi.
-    const bucket = kindIds.get(book.kind || "book");
-    if (bucket) bucket.add(book.id);
-  }
-
-  const passes = [];
-  for (const kind of order) {
-    const ids = kindIds.get(kind);
-    if (!ids.size) continue;
-    const narrowed = ids.size === usable.books.length ? usable : _narrow(usable, ids);
-    if (!narrowed.index || !narrowed.index.total) continue;
-    passes.push({
-      kind,
-      corpus: narrowed,
-      tocHits: _countTopicPhrases(narrowed.index, queries),
-    });
-  }
+  // ⚠️ BITTA BOSQICH: hamma kitob bitta korpus (yuqoridagi izoh).
+  const passes = [
+    { kind: "book", corpus: usable, tocHits: _countTopicPhrases(usable.index, queries) },
+  ];
 
   const byOrder = new Map();
   let groundedCount = 0;
@@ -526,7 +498,7 @@ module.exports = {
   MAX_CHARS_PER_TOPIC,
   TOC_PHRASE_LIMIT,
   TOC_PENALTY,
-  KIND_PRIORITY,
+  MAX_NEIGHBOR_DISTANCE,
   MAX_NEIGHBOR_DISTANCE,
   createCache,
   getCorpus,

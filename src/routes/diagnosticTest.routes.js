@@ -22,6 +22,7 @@ const {
   buildStudentTest,
   getTestReview,
   regenerateTestQuestions,
+  retryTestStudents,
   approveTest,
   rejectTest,
   approveTestQuestions,
@@ -155,6 +156,23 @@ router.post(
   authorizePermission(PERMISSIONS.DIAGNOSTICS_CREATE),
   diagnosticAnalysisLimiter,
   regenerateTestQuestions,
+);
+
+/**
+ * TESTGA TUSHMAGAN O'QUVCHILARNI QAYTA TUZISH.
+ *
+ * ⚠️ RUXSAT — `diagnostics.create` (savolni almashtirish bilan AYNI):
+ * amal yangi savol yozdirishi mumkin, ya'ni u test TUZISH qarori.
+ *
+ * ⚠️ CHEKLOV (`diagnosticAnalysisLimiter`) ham AYNI: har chaqiruv pullik
+ * model so'roviga olib borishi mumkin.
+ */
+router.post(
+  "/:id/students/retry",
+  validateObjectId("id"),
+  authorizePermission(PERMISSIONS.DIAGNOSTICS_CREATE),
+  diagnosticAnalysisLimiter,
+  retryTestStudents,
 );
 
 /**

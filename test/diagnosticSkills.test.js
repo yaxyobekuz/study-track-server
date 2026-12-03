@@ -25,7 +25,6 @@ const assert = require("node:assert/strict");
  */
 
 const ai = require("../src/services/diagnosticAiQuestion.service");
-const grounding = require("../src/services/subjectBookGrounding.service");
 const {
   parseBlueprint,
   MAX_WRITING_TASKS,
@@ -71,7 +70,7 @@ test("taqsimot: writing qatorida topshiriqlar soni CHEKLANGAN", () => {
           skill: "writing",
         },
       ]),
-    /writing qatorida/,
+    /writing uchun/,
   );
 
   const ok = parseBlueprint([
@@ -306,21 +305,21 @@ test("writing: prompt to'g'ri javob va variant SO'RAMAYDI", () => {
 });
 
 // ═══════════════════════════════════════════════
-// MANBA TARTIBI KO'NIKMA BO'YICHA
+// MANBA TURI
 // ═══════════════════════════════════════════════
 
-test("manba tartibi: reading uchun avval `reading`, writing uchun `writing`", () => {
-  assert.deepEqual(grounding.KIND_PRIORITY.general, ["book"]);
-  assert.deepEqual(grounding.KIND_PRIORITY.reading, ["reading", "book"]);
-  assert.deepEqual(grounding.KIND_PRIORITY.writing, ["writing", "book"]);
-});
-
-test("manba turi: \"darslik\" va \"test\" AJRATILMAYDI", () => {
-  // ⚠️ Odam faylni shunchaki kitob sifatida yuklaydi; ichida tushuntirish
-  // matni bormi yoki tayyor savollarmi — buni MODEL o'zi ajratadi.
+test("manba turi: fayl shunchaki KITOB — AI ichidagisini o'zi ajratadi", () => {
+  /**
+   * ⚠️ "Darslik / test / reading / writing" ajratish OLIB TASHLANDI:
+   * har bir tur foydalanuvchidan hech narsa bermaydigan qaror talab
+   * qilardi va xato tanlansa, fayl o'sha ko'nikmada umuman
+   * ishlatilmay qolardi.
+   */
   const bookService = require("../src/services/subjectBook.service");
-  assert.deepEqual(bookService.KINDS, ["book", "reading", "writing"]);
-  assert.equal(bookService._assertKind("test"), "book", "eski tur kitobga ko'chadi");
+  assert.deepEqual(bookService.KINDS, ["book"]);
+  for (const legacy of ["test", "reading", "writing"]) {
+    assert.equal(bookService._assertKind(legacy), "book", legacy);
+  }
 
   const prompt = ai._systemPrompt({
     subjectName: "Ingliz tili",
@@ -332,14 +331,6 @@ test("manba turi: \"darslik\" va \"test\" AJRATILMAYDI", () => {
   });
   assert.match(prompt, /TAYYOR SAVOLLAR to'plami bo'lsa/);
   assert.match(prompt, /QIYINLIKNI O'ZING BAHOLA/);
-});
-
-test("manba tartibi: boshqa ko'nikmaning materiali QATNASHMAYDI", () => {
-  // ⚠️ Reading testiga `writing` to'plami berilsa, yozma ish
-  // topshiriqlaridan o'qish savoli tuzilardi.
-  assert.ok(!grounding.KIND_PRIORITY.reading.includes("writing"));
-  assert.ok(!grounding.KIND_PRIORITY.writing.includes("reading"));
-  assert.ok(!grounding.KIND_PRIORITY.general.includes("reading"));
 });
 
 // ═══════════════════════════════════════════════
@@ -413,4 +404,56 @@ test("prompt: ko'nikma promptlari INGLIZ TILIGA qotirilmagan", () => {
     grounding: null,
   });
   assert.match(ru, /РУССКОМ/);
+});
+
+// ═══════════════════════════════════════════════
+// KO'NIKMA — TANLOV EMAS, SON
+// ═══════════════════════════════════════════════
+
+test("qator: reading/writing SONI kiritiladi, qator uchga YOYILADI", () => {
+  /**
+   * ⚠️ Avvalgi "ko'nikma" tanlagichi bitta fanga bilim savoli ham,
+   * reading ham kerak bo'lganda ikki-uch qator qo'shishga majbur
+   * qilardi. Endi bitta qatorda beshta son turadi va u ichkarida
+   * yoyiladi — quyi oqim (qamrov, generatsiya, bank) avvalgidek
+   * HAR QATOR BITTA KO'NIKMA qoidasiga tayanadi.
+   */
+  const rows = parseBlueprint([
+    {
+      subjectId: SUBJECT,
+      topicMode: "current",
+      easy: 5,
+      medium: 10,
+      hard: 5,
+      reading: 4,
+      writing: 1,
+    },
+  ]);
+
+  assert.deepEqual(
+    rows.map((row) => row.skill),
+    ["general", "reading", "writing"],
+  );
+  assert.equal(rows[0].easy + rows[0].medium + rows[0].hard, 20);
+  assert.equal(rows[1].medium, 4, "reading soni o'z qatoriga tushadi");
+  assert.equal(rows[2].medium, 1);
+});
+
+test("qator: faqat reading so'ralsa bilim qatori YOZILMAYDI", () => {
+  const rows = parseBlueprint([
+    { subjectId: SUBJECT, topicMode: "current", reading: 3 },
+  ]);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].skill, "reading");
+});
+
+test("qator: eski shakl (`skill`) ham qabul qilinadi", () => {
+  // Saqlangan taqsimot va eski mijoz butun qatorni bitta ko'nikma deb
+  // yuboradi — u yoyilmaydi.
+  const rows = parseBlueprint([
+    { subjectId: SUBJECT, topicMode: "current", medium: 5, skill: "reading" },
+  ]);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].skill, "reading");
+  assert.equal(rows[0].medium, 5);
 });
