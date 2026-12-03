@@ -92,17 +92,18 @@ const TOC_PENALTY = 0.2;
  * ishonch darvozasidan o'tsa, keyingilariga umuman qaralmaydi.
  *
  * ⚠️ READING UCHUN AVVAL `reading` MANBASI: o'qish matnlari to'plami aynan
- * shu ish uchun yuklangan va undagi parchalar tugal matn bo'ladi. Darslik
- * ikkinchi o'rinda (uning matni ko'pincha qoida va mashqlar bilan
- * aralash), tayyor test esa uchinchi.
+ * shu ish uchun yuklangan va undagi parchalar tugal matn bo'ladi. Oddiy
+ * kitob ikkinchi o'rinda — uning matni qoida va mashqlar bilan aralash.
  *
- * ⚠️ WRITING UCHUN `test` HAM QOLADI: yozma ish topshiriqlari ko'pincha
- * aynan test to'plamlarida bo'ladi (IELTS Task 2 kabi).
+ * ⚠️ "DARSLIK" va "TEST" AJRATILMAYDI (2026-12-03): hammasi `book` va
+ * matn ichida tushuntirish bormi yoki tayyor savollarmi — buni MODEL
+ * o'zi ajratadi (`diagnosticAiQuestion.service.js` dagi prompt ikkala
+ * holatni ham qamraydi).
  */
 const KIND_PRIORITY = Object.freeze({
-  general: ["book", "test"],
-  reading: ["reading", "book", "test"],
-  writing: ["writing", "book", "test"],
+  general: ["book"],
+  reading: ["reading", "book"],
+  writing: ["writing", "book"],
 });
 
 /**

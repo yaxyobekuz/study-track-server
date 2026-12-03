@@ -183,14 +183,18 @@ const LANGUAGE_RULES = Object.freeze({
 });
 
 /**
- * MANBA TURIGA QARAB QO'SHILADIGAN QAT'IY SHARTLAR.
+ * MANBAGA QO'SHILADIGAN QAT'IY SHARTLAR.
  *
- * ⚠️ KITOB VA TEST UCHUN SHARTLAR BOSHQA-BOSHQA. Darslik mavzuni
- * TUSHUNTIRADI — undan savol TUZILADI. Test fayli esa tayyor savollardan
- * iborat: undan savol OLINADI yoki moslashtiriladi va qiyinligini modelning
- * O'ZI saralaydi (biznes qarori, 2026-12-03). Bitta shart ikkalasiga
- * yozilsa, model darslik matnini "tayyor savol" deb o'qib, matndagi
- * mashq raqamlariga ishora qilgan savollar yozardi.
+ * ⚠️ "DARSLIK" va "TEST" UCHUN ALOHIDA SHART YOZILMAYDI (biznes qarori,
+ * 2026-12-03): odam faylni shunchaki KITOB sifatida yuklaydi va uning
+ * ichida tushuntirish matni bormi yoki tayyor savollar to'plamimi —
+ * buni MODEL o'zi ajratadi. Ilgari ikki tur bor edi va u
+ * foydalanuvchidan hech narsa bermaydigan qaror talab qilardi: xato
+ * tanlansa, test varag'i "darslik" deb o'qilib, savol tuzib bo'lmasdi.
+ *
+ * ⚠️ IKKALA HOLAT HAM BITTA RO'YXATDA qamralgan: matn tushuntirish bo'lsa
+ * savol TUZILADI, tayyor savol bo'lsa OLINADI/moslashtiriladi va
+ * qiyinligini modelning O'ZI baholaydi.
  */
 const GROUNDING_RULES = Object.freeze({
   book: (levelKey) => [
@@ -198,15 +202,16 @@ const GROUNDING_RULES = Object.freeze({
     "2. Har savol O'Z mavzusining matnidan chiqsin — boshqa mavzuning matnidan savol tuzma.",
     "3. Mavzuning matni savol tuzish uchun yetmasa, o'sha mavzuni TASHLAB KET: taxminga asoslangan savol yozma.",
     '4. Savol matnida "matnda aytilganidek", "kitobga ko\'ra", "yuqoridagi parchada" kabi iboralarni ISHLATMA va bet, mashq yoki rasm raqamiga ishora qilma — o\'quvchi bu matnni KO\'RMAYDI, u faqat savolni ko\'radi.',
-    `5. Savollar "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos bo'lsin.`,
+    `5. Agar matn TAYYOR SAVOLLAR to'plami bo'lsa (test varag'i, mashqlar, javoblar kaliti) — savolni o'shandan OL yoki moslashtir. Matnda to'g'ri javob ko'rsatilgan bo'lsa, AYNAN o'shani to'g'ri deb belgila; javob NOANIQ bo'lsa, o'sha savolni tashlab ket.`,
+    `6. QIYINLIKNI O'ZING BAHOLA: faqat "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos savollarni ol yoki tuz. Har savolda "difficulty" maydonini yoz — qiymati aynan "${levelKey}" bo'lishi shart.`,
   ],
-  test: (levelKey) => [
-    "1. Quyida TAYYOR TEST (savollar to'plami) matni berilgan. Savolni shundan OL yoki shunga asoslanib tuz; matndagi mavzudan chetga chiqma.",
-    `2. QIYINLIKNI O'ZING BAHOLA va FAQAT "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos savollarni tanla. Har savolda "difficulty" maydonini yoz — qiymati aynan "${levelKey}" bo'lishi shart. Mos savol topilmasa, o'sha mavzuni TASHLAB KET.`,
-    "3. Matnda to'g'ri javob ko'rsatilgan bo'lsa (javoblar kaliti, belgilangan variant), AYNAN o'shani to'g'ri deb belgila. To'g'ri javob NOANIQ bo'lsa — o'sha savolni TASHLAB KET.",
-    `4. Matndagi variantlar ${OPTION_COUNT} tadan kam bo'lsa, qolganini mavzuga mos, lekin XATO variantlar bilan to'ldir.`,
-    '5. Savol matnida "testda berilgan", "variantda ko\'rsatilgan" kabi iboralarni va savol raqamlarini ISHLATMA.',
-  ],
+  /**
+   * ⚠️ ESKI KALIT, SAQLANGAN: `test` turi olib tashlangan, lekin eski
+   * qatorlar (`subject_books.kind = 'test'`) migratsiyada `book` ga
+   * ko'chiriladi. Kalit faqat zaxira sifatida turadi va `book` bilan
+   * AYNI — ikki xil shart ikki xil savol berardi.
+   */
+  test: (levelKey) => GROUNDING_RULES.book(levelKey),
 });
 
 function _systemPrompt({
@@ -223,14 +228,21 @@ function _systemPrompt({
    * kerak.
    */
   const rules = grounding
-    ? GROUNDING_RULES[grounding](levelKey)
+    ? (GROUNDING_RULES[grounding] || GROUNDING_RULES.book)(levelKey)
     : [
         "1. Savol FAQAT berilgan mavzulardan bo'ladi. Boshqa mavzuga chiqma.",
         "2. Mavzu nomidan kelib chiqib, o'quv dasturiga mos ANIQ savol tuz.",
         `3. Savollar "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos bo'lsin.`,
       ];
 
-  const shape = grounding === "test"
+  /**
+   * ⚠️ MANBA BOR BO'LSA `difficulty` HAM SO'RALADI: matn tayyor savollar
+   * to'plami bo'lishi mumkin va qiyinlikni model O'ZI saralaydi
+   * (`GROUNDING_RULES` izohi). Manbasiz yo'lda u so'ralmaydi — daraja
+   * promptda aytilgan va javobda qo'shimcha maydon faqat tashlanish
+   * sababini ko'paytirardi.
+   */
+  const shape = grounding
     ? '{"questions":[{"topicOrder":1,"difficulty":"' +
       levelKey +
       '","text":"savol matni","options":[{"text":"variant","isCorrect":true},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false}],"explanation":"izoh"}]}'
