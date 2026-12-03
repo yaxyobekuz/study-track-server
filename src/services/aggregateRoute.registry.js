@@ -269,6 +269,22 @@ const RULES = [
   { pattern: "* /subjects/:id", locate: { model: "subject", param: "id" } },
   { pattern: "* /subjects/:id/*", locate: { model: "subject", param: "id" } },
   { pattern: "* /topics/:id", locate: { model: "topic", param: "id" } },
+  // KITOB VA TEST MANBALARI (`education.md` §16). ⚠️ Manba HAR FILIALDA
+  // O'ZINIKI: darslik filialning o'z katalogidagi fanga bog'langan va
+  // mavzular rejasi ham filialda. Yuklash/o'chirish AYNAN BITTA filialda
+  // bajarilishi kerak — `X-Branch-Id` yoki yo'ldagi id bo'yicha.
+  //
+  // ⚠️ `/download` yo'li qo'lda e'lon qilinmaydi: `isDownloadPath` uni
+  // o'z-o'zidan `unsupported` qiladi ("filialni tanlang") — ikkilik faylni
+  // birlashtirib bo'lmaydi va jim ravishda bitta filialning faylini berish
+  // eng yomon variant bo'lardi.
+  { pattern: "* /diagnostic-books/:id", locate: { model: "subjectBook", param: "id" } },
+  { pattern: "* /diagnostic-books/:id/*", locate: { model: "subjectBook", param: "id" } },
+  {
+    pattern: "GET /diagnostic-books",
+    mode: "list",
+    sort: [{ field: "createdAt", dir: "desc" }],
+  },
   { pattern: "* /invoices/:id", locate: { model: "monthlyInvoice", param: "id" } },
   { pattern: "* /invoices/:id/*", locate: { model: "monthlyInvoice", param: "id" } },
   { pattern: "* /payments/:id", locate: { model: "payment", param: "id" } },

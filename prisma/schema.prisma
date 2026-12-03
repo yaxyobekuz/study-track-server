@@ -868,6 +868,7 @@ model Subject {
   clubs               Club[]
   diagnosticQuestions DiagnosticQuestion[]
   certificateTracks   CertificateTrack[]
+  books               SubjectBook[]
 
   @@map("subjects")
 }
@@ -902,6 +903,147 @@ model Topic {
   @@index([subjectId, language, order])
   @@index([subjectId])
   @@map("topics")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// FANNING KITOBI — AI SAVOL YOZGANDA BIRINCHI MANBA
+// ═════════════════════════════════════════════════════════════════════
+//
+// To'liq qoida: `.claude/rules/education.md` §16. Eng muhimi shu yerda ham
+// takrorlanadi, chunki sxemani o'qigan odam qoidalar faylini ochmasligi
+// mumkin:
+//
+//   ⚠️ KITOB BOR BO'LSA — SAVOL KITOBDAN. AI diagnostika savolini
+//      yozganda avval shu fan + til (+ sinf) uchun yuklangan kitobdan
+//      mavzuga tegishli parcha izlanadi va PROMPTGA AYNAN O'SHA MATN
+//      beriladi. Kitob yo'q bo'lsa (yoki mavzuga mos parcha topilmasa) —
+//      avvalgidek modelning umumiy bilimi ishlatiladi. Qaror BITTA
+//      joyda: `subjectBookGrounding.service.js`.
+//
+//   ⚠️ `Topic.book` BILAN CHALKASHMASIN: u — mavzular faylidagi "Kitob"
+//      ustuni, ya'ni KITOB NOMI (yorliq). Bu yerda esa kitobning O'ZI
+//      (fayl va undan ajratilgan matn) yotadi.
+//
+//   ⚠️ MATN BO'LAKLARGA (`SubjectBookChunk`) AJRATIB SAQLANADI, faylning
+//      o'zi esa MAXFIY omborda qoladi (`uploadPrivateBuffer`): kitob —
+//      mualliflik huquqi bilan himoyalangan material, ochiq havola
+//      berilmaydi.
+//
+//   ⚠️ MAVZU ↔ BO'LAK BOG'LANISHI SAQLANMAYDI, HAR SAFAR HISOBLANADI.
+//      Mavzular fayli qayta yuklanganda `topics` qatorlari o'chirilib
+//      qayta yoziladi (`topic.service.js`), ya'ni na `topicId`, na
+//      `order` barqaror. Saqlangan bog'lanish jimgina boshqa mavzuga
+//      ko'chib ketardi va kitobdan "boshqa mavzuning" matni ketardi.
+
+enum SubjectBookFormat {
+  pdf
+  docx
+  xlsx
+}
+
+// Yuklangan kitobning holati. ⚠️ `ready` BO'LMAGAN kitob savol yozishda
+// UMUMAN ishlatilmaydi: yarim o'qilgan kitob mavzuga tasodifiy parcha
+// berardi.
+enum SubjectBookStatus {
+  pending // fayl yuklandi, matn hali ajratilmagan
+  processing // alohida ish oqimida o'qilmoqda
+  ready // matn ajratildi, bo'laklar yozildi
+  failed // o'qib bo'lmadi (sababi `failReason` da)
+}
+
+model SubjectBook {
+  id        String           @id @db.Char(24)
+  subjectId String           @map("subject_id") @db.Char(24)
+  // Qaysi tildagi guruhlar uchun — `Topic.language` bilan AYNI o'lcham:
+  // bitta fanda uch til uchun uch mustaqil reja bor va kitoblari ham boshqa.
+  language  TeachingLanguage @default(uz)
+  // Sinf darajasi (1–11) yoki NULL — "hamma sinf uchun". ⚠️ Majburiy EMAS:
+  // bitta kitob bir necha sinfga xizmat qilishi odatiy hol.
+  grade     Int?
+
+  title String
+
+  /// MANBANING TURI: `book` (darslik, qo'llanma — mavzuni TUSHUNTIRADI)
+  /// yoki `test` (tayyor savollar to'plami, o'tgan yillar testi).
+  ///
+  /// ⚠️ Prisma enum EMAS, MATN (`tasks.kind` bilan AYNI qaror): enum har
+  /// filial schema'sida o'ziniki bo'lardi va yangi tur qo'shish (masalan
+  /// "metodika") har bir filialga alohida migratsiya talab qilardi.
+  ///
+  /// ⚠️ TUR SARALASH TARTIBINI BELGILAYDI: kitob BIRINCHI o'rinda
+  /// ishlatiladi (u mavzuni tushuntiradi), test esa mavzuga kitobdan
+  /// parcha topilmaganda. Batafsil — `subjectBookGrounding.service.js`.
+  kind  String @default("book") @db.VarChar(16)
+
+  // ── FAYL ────────────────────────────────────
+  // ⚠️ `url` YO'Q va bu ataylab: obyekt `private` ACL bilan yuklanadi va
+  // faqat ruxsat tekshiruvidan o'tgan endpoint orqali beriladi.
+  fileKey    String            @map("file_key")
+  fileName   String            @map("file_name")
+  fileFormat SubjectBookFormat @map("file_format")
+  mimeType   String            @map("mime_type")
+  sizeBytes  Int               @map("size_bytes")
+  // Fayl mazmunining SHA-256 xeshi — AYNI faylni ikki marta yuklash
+  // oldindan ushlanadi ("bu kitob allaqachon yuklangan").
+  fileHash   String            @map("file_hash") @db.VarChar(64)
+
+  // ── O'QISH NATIJASI ─────────────────────────
+  status      SubjectBookStatus @default(pending)
+  pageCount   Int?              @map("page_count")
+  charCount   Int               @default(0) @map("char_count")
+  chunkCount  Int               @default(0) @map("chunk_count")
+  // Fayl chegaradan oshib, matni KESILGANI. Panel buni ochiq aytadi:
+  // "kitobning bir qismi o'qilmadi" degan holat jim qolmasligi kerak.
+  truncated   Boolean           @default(false)
+  failReason  String?           @map("fail_reason")
+  // O'qish urinishlari. ⚠️ Server o'qish o'rtasida qayta ishga tushsa
+  // qator `processing` holatida qotib qolardi; tiklash passi uni shu
+  // sanoqchi bilan CHEKLI marta qayta navbatga qo'yadi (buzuq fayl
+  // cheksiz aylanmasin).
+  attempts    Int               @default(0)
+  processedAt DateTime?         @map("processed_at")
+
+  // Arxivlangan kitob savol yozishda ishlatilmaydi, lekin o'chirilmaydi:
+  // undan yozilgan savollar unga ishora qiladi.
+  isActive Boolean @default(true) @map("is_active")
+
+  uploadedBy String   @map("uploaded_by") @db.Char(24)
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  subject   Subject              @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  chunks    SubjectBookChunk[]
+  questions DiagnosticQuestion[]
+
+  // AI savol yozishda o'qiladigan kesim: "shu fan + til uchun tayyor kitoblar".
+  @@index([subjectId, language, status, isActive])
+  // Takror yuklashni ushlash (xesh bo'yicha qidiruv).
+  @@index([subjectId, fileHash])
+  @@map("subject_books")
+}
+
+// Kitob matnining bitta bo'lagi (~1200 belgi, abzas chegarasida kesilgan).
+//
+// ⚠️ BUTUN MATN BITTA USTUNGA YOZILMAYDI: mavzuga mos joyni topish uchun
+// matn baribir bo'laklarga ajratilishi kerak, ajratish esa o'qish
+// paytida BIR MARTA bajariladi — har savol yozishda qaytadan emas.
+model SubjectBookChunk {
+  id      String  @id @db.Char(24)
+  bookId  String  @map("book_id") @db.Char(24)
+  index   Int
+  // PDF'da bet raqami, Excel'da varaq tartibi, Word'da NULL.
+  page    Int?
+  // Bo'lak tegishli sarlavha (Word'dagi "Heading" uslubi, Excel varag'i
+  // nomi yoki matnning o'zidan tanilgan sarlavha) — mavzuni topishdagi
+  // ENG KUCHLI signal.
+  heading String?
+  text    String
+
+  book SubjectBook @relation(fields: [bookId], references: [id], onDelete: Cascade)
+
+  @@unique([bookId, index])
+  @@index([bookId, index])
+  @@map("subject_book_chunks")
 }
 
 model Schedule {
@@ -6734,6 +6876,16 @@ model DiagnosticQuestion {
   // ajrata olmasdi.
   source String @default("manual") @db.VarChar(16)
 
+  // AI savolni QAYSI KITOBDAN yozgani (`subject_books`). NULL — kitobsiz
+  // yozilgan (modelning umumiy bilimi), `import`/`manual` savollarda ham NULL.
+  //
+  // ⚠️ BU HAM PROVENIYANS, DARVOZA EMAS (`source` bilan AYNI mulohaza).
+  // Kerakligi boshqa: "kitob yuklab qo'ydim, lekin savollar baribir
+  // kitobdan emasmi?" degan savolga javob EKRANDA bo'lishi kerak —
+  // modulning butun va'dasi aynan shu va u tekshirib bo'lmaydigan
+  // bo'lsa, va'da ham bo'lmaydi.
+  sourceBookId String? @map("source_book_id") @db.Char(24)
+
   // ── STATISTIKA ─────────────────────────────
   // Bank sifatining o'lchovi: ko'p ishlatilgan-u hech kim to'g'ri javob
   // bermaydigan savol — savolning o'zida muammo borligini bildiradi.
@@ -6747,6 +6899,7 @@ model DiagnosticQuestion {
 
   subject          Subject                         @relation(fields: [subjectId], references: [id], onDelete: Cascade)
   topic            Topic?                          @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  sourceBook       SubjectBook?                    @relation(fields: [sourceBookId], references: [id], onDelete: SetNull)
   options          DiagnosticQuestionOption[]
   testLinks        DiagnosticTestQuestion[]
   studentTestLinks DiagnosticTestStudentQuestion[]
@@ -8285,7 +8438,6 @@ model FaceSettings {
 
   @@map("face_settings")
 }
-
 
 // ═════════════════════════════════════════════════════════════════════
 // OTA-ONADAN BOLAGA KUNLIK XABAR — ertalab va kechqurun bittadan

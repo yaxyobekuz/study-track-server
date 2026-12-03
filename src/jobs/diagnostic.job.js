@@ -3,6 +3,7 @@ const { branchCron } = require("../helpers/branchIterator");
 const attemptService = require("../services/diagnosticAttempt.service");
 const aiService = require("../services/diagnosticAi.service");
 const testService = require("../services/diagnosticTest.service");
+const bookService = require("../services/subjectBook.service");
 const logger = require("../utils/logger");
 
 /**
@@ -119,8 +120,50 @@ function startDiagnosticScheduleCron() {
   );
 }
 
+/**
+ * KITOB O'QISHDA OSILIB QOLGAN QATORLARNI TIKLAYDI.
+ *
+ * ⚠️ NIMA UCHUN KERAK: kitob matni FONDA, alohida ish oqimida o'qiladi
+ * (`subjectBook.service.js`). Server o'qish o'rtasida qayta ishga tushsa
+ * (deploy, qulash) qator `processing` holatida ABADIY qolib ketardi: panel
+ * "o'qilmoqda" deb turar, AI esa kitobni hech qachon ko'rmasdi va admin
+ * nega savollar kitobdan yozilmayotganini bilmasdi.
+ *
+ * ⚠️ URINISH CHEKLI (`MAX_AUTO_ATTEMPTS`): o'qilmaydigan fayl har qayta
+ * ishga tushishda prosessorni bekorga yeb turardi. Chegaradan keyin qator
+ * `failed` bo'ladi va panelda "Qayta o'qish" tugmasi ko'rinadi.
+ *
+ * ⚠️ Har 10 daqiqada: bu ZAXIRA yo'l — odatda o'qish yuklashdan keyin
+ * darhol tugaydi va bu yerda hech narsa topilmaydi (`startDiagnosticInsightCron`
+ * bilan AYNI mulohaza).
+ */
+function startSubjectBookRecoveryCron() {
+  cron.schedule(
+    "*/10 * * * *",
+    branchCron("[KitobManba]", async (branch) => {
+      try {
+        const result = await bookService.recoverStuck({ limit: 5 });
+        if (result.requeued > 0 || result.failed > 0) {
+          logger.info(
+            `[KitobManba] ${branch.name}: ${result.found} ta osilgan qator — ` +
+              `${result.requeued} tasi qayta o'qishga, ${result.failed} tasi "o'qilmadi"`,
+          );
+        }
+      } catch (error) {
+        logger.error(`[KitobManba] ${branch.name} xatosi: ${error.message}`);
+      }
+    }),
+    { scheduled: true, timezone: "Asia/Tashkent" },
+  );
+
+  logger.info(
+    "Kitob manbalarini tiklash cron ishga tushdi: har 10 daqiqada (Asia/Tashkent)",
+  );
+}
+
 module.exports = {
   startDiagnosticExpiryCron,
   startDiagnosticScheduleCron,
   startDiagnosticInsightCron,
+  startSubjectBookRecoveryCron,
 };

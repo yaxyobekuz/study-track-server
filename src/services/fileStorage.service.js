@@ -352,9 +352,96 @@ const headObject = async (key) => {
   }
 };
 
+/**
+ * MAXFIY FAYLNI DISKDAN OQIM BILAN yuklaydi (buferga olmasdan).
+ *
+ * ⚠️ NIMA UCHUN ALOHIDA FUNKSIYA: `uploadPrivateBuffer` butun faylni
+ * xotiraga oladi va 300 MB lik darslik uchun bu asosiy jarayonda 300 MB
+ * degani (`subjectBook.service.js` — diagnostika manbasi). Oqim bilan
+ * yuborilganda xotirada faqat ichki bufer (bir necha MB) turadi.
+ *
+ * ⚠️ `ContentLength` MAJBURIY: S3 oqim bilan kelgan tananing uzunligini
+ * bilmasa, uni O'ZI buferga oladi — ya'ni tejamkorlik yo'qolardi.
+ *
+ * @param {object} params
+ * @param {string} params.key
+ * @param {string} params.filePath - diskdagi vaqtinchalik fayl
+ * @param {string} params.contentType
+ * @param {number} params.size - fayl hajmi (bayt)
+ * @returns {Promise<{key: string, size: number}>}
+ */
+const uploadPrivateFile = async ({ key, filePath, contentType, size }) => {
+  if (isLocalStorage) {
+    const target = path.resolve(LOCAL_PRIVATE_DIR, key);
+    if (!target.startsWith(path.resolve(LOCAL_PRIVATE_DIR))) {
+      throw new Error("Fayl kaliti papkadan tashqariga ishora qiladi");
+    }
+    await fs.promises.mkdir(path.dirname(target), { recursive: true });
+    // ⚠️ `rename` EMAS, `copyFile`: vaqtinchalik papka boshqa disk
+    // bo'lishi mumkin (`EXDEV` xatosi), manbani esa chaqiruvchi o'zi tozalaydi.
+    await fs.promises.copyFile(filePath, target);
+    return { key, size };
+  }
+
+  await spacesClient.send(
+    new PutObjectCommand({
+      Bucket: config.doBucketName,
+      Key: key,
+      Body: fs.createReadStream(filePath),
+      ContentLength: size,
+      ContentType: contentType,
+      ACL: "private",
+    }),
+  );
+
+  return { key, size };
+};
+
+/**
+ * Obyektni DISKKA oqim bilan yuklab oladi (buferga olmasdan).
+ *
+ * ⚠️ `getObjectBuffer` BILAN AYNI ISHNI QILMAYDI: u butun faylni xotiraga
+ * oladi. Katta manba faylini QAYTA o'qishda bu asosiy jarayonda yuzlab
+ * megabayt degani edi.
+ *
+ * @param {string} key
+ * @param {string} filePath
+ * @returns {Promise<{size: number}>}
+ */
+const downloadToFile = async (key, filePath) => {
+  await fs.promises.mkdir(path.dirname(filePath), { recursive: true });
+
+  if (isLocalStorage) {
+    const source = path.resolve(LOCAL_PRIVATE_DIR, key);
+    if (!source.startsWith(path.resolve(LOCAL_PRIVATE_DIR))) {
+      throw new Error("Fayl kaliti papkadan tashqariga ishora qiladi");
+    }
+    await fs.promises.copyFile(source, filePath);
+    const stat = await fs.promises.stat(filePath);
+    return { size: stat.size };
+  }
+
+  const response = await spacesClient.send(
+    new GetObjectCommand({ Bucket: config.doBucketName, Key: key }),
+  );
+
+  await new Promise((resolve, reject) => {
+    const target = fs.createWriteStream(filePath);
+    response.Body.once("error", reject);
+    target.once("error", reject);
+    target.once("finish", resolve);
+    response.Body.pipe(target);
+  });
+
+  const stat = await fs.promises.stat(filePath);
+  return { size: stat.size };
+};
+
 module.exports = {
   uploadBuffer,
   uploadPrivateBuffer,
+  uploadPrivateFile,
+  downloadToFile,
   getObjectBuffer,
   getObjectRange,
   deleteObject,

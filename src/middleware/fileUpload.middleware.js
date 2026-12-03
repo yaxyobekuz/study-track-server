@@ -1,4 +1,6 @@
 const multer = require("multer");
+const crypto = require("crypto");
+const fsp = require("fs/promises");
 const { config } = require("../config/env.config");
 const { getBranch, runWithBranch } = require("../config/branchContext");
 
@@ -46,6 +48,27 @@ const FILE_MIME_TYPES = {
   // yo'q edi. `audio` kengaytirilmaydi (yuqoridagi sabab) — ro'yxat
   // `socialMedia.helpers.js` dagi `voice` qoidasi bilan AYNI.
   socialAudio: ["audio/m4a", "audio/mp4", "audio/x-m4a", "audio/aac", "audio/ogg"],
+  // ⚠️ ALOHIDA TOIFA, `document` GA QO'SHILMAGAN (`spreadsheet` bilan AYNI
+  // sabab): diagnostika manbasi (darslik, test) — 300 MB gacha bo'lishi
+  // mumkin va u FAQAT bitta endpointda qabul qilinadi. `document`
+  // kengaytirilsa, topshiriq, xabar va premium yuklashlari ham jimgina
+  // yangi turlarni qabul qilib ketardi.
+  // ⚠️ `application/zip` va `application/octet-stream` ATAYLAB kiritilgan:
+  // Office o'rnatilmagan mashinada brauzer .docx uchun `application/zip`,
+  // .xlsx uchun esa `application/octet-stream` yuboradi. Bu bo'shashish
+  // XAVFSIZ, chunki haqiqiy darvoza — KENGAYTMA tekshiruvi
+  // (`subjectBook.service.js` → `_resolveFormat`), faylni ochib bo'lmasa esa
+  // o'qish baribir "o'qilmadi" sababi bilan tugaydi.
+  bookSource: [
+    "application/pdf",
+    "application/msword",
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "application/vnd.ms-excel",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "application/zip",
+    "application/x-zip-compressed",
+    "application/octet-stream",
+  ],
   voice: [
     "audio/webm",
     "video/webm",
@@ -66,6 +89,7 @@ const CATEGORY_LABELS = {
   video: "video (MP4, WEBM, MOV)",
   audio: "audio (MP3, WAV, OGG)",
   document: "hujjat (PDF, DOC, XLS, TXT)",
+  bookSource: "kitob yoki test fayli (PDF, DOCX, XLSX)",
   json: "JSON fayl",
   spreadsheet: "jadval (XLSX, XLS, CSV)",
   voice: "ovozli xabar (WEBM, OGG, MP3, M4A, WAV)",
@@ -246,19 +270,94 @@ const createFieldsUpload = ({
  * ⚠️ Javob EXPRESS'dan chiqadi, ya'ni CORS sarlavhalari bilan — brauzer
  * haqiqiy sababni o'qiy oladi. Proksi rad etsa esa javobda CORS
  * sarlavhalari bo'lmaydi va brauzer buni "CORS xatosi" deb ko'rsatadi.
+ *
+ * ⚠️ `minMb` — MARSHRUTNING O'Z chegarasi (`createDiskFileUpload`). Global
+ * sozlama (`MAX_UPLOAD_REQUEST_MB`) butun tizimga tegishli va uni 300 MB
+ * ga ko'tarish HAR BIR yuklash yo'liga shuncha ruxsat berardi; bu yerda
+ * esa faqat o'sha marshrut uchun ko'tariladi. Parametrsiz chaqiruv
+ * avvalgidek ishlaydi.
  */
-const assertRequestSize = (req, res, next) => {
-  const limitBytes = Math.max(1, config.maxUploadRequestMb) * 1024 * 1024;
+const createRequestSizeGuard = (minMb = 0) => (req, res, next) => {
+  const limitMb = Math.max(1, config.maxUploadRequestMb, minMb);
+  const limitBytes = limitMb * 1024 * 1024;
   const length = Number(req.headers["content-length"] || 0);
 
   if (length > limitBytes) {
     return res.status(413).json({
       success: false,
-      message: `So'rov juda katta (${(length / 1024 / 1024).toFixed(1)} MB). Bir martada ko'pi bilan ${config.maxUploadRequestMb} MB yuborish mumkin.`,
+      message: `So'rov juda katta (${(length / 1024 / 1024).toFixed(1)} MB). Bir martada ko'pi bilan ${limitMb} MB yuborish mumkin.`,
     });
   }
 
   return next();
+};
+
+/** Mavjud fabrikalar uchun — global chegara bilan (xatti-harakat o'zgarmaydi). */
+const assertRequestSize = createRequestSizeGuard();
+
+/**
+ * KATTA FAYLNI DISKKA yuklaydigan fabrika (xotiraga OLMAYDI).
+ *
+ * ⚠️ NIMA UCHUN DISK: `createSingleFileUpload` `memoryStorage` ishlatadi
+ * va 300 MB lik darslik asosiy jarayonda 300 MB xotira degani — ustiga
+ * omborga yuborish va o'qish oqimiga uzatish qo'shilsa, bitta yuklash
+ * serverni (hamma filialni) xotirasiz qoldirishi mumkin edi. Diskda esa
+ * fayl o'z joyida turadi va omborga OQIM bilan ketadi
+ * (`fileStorage.uploadPrivateFile`).
+ *
+ * ⚠️ VAQTINCHALIK FAYLNI CHAQIRUVCHI TOZALAYDI (`finally`): bu yerda
+ * tozalash javob yuborilgandan keyin bo'lardi, servis esa o'sha faylni
+ * hali o'qiyotgan bo'lishi mumkin.
+ *
+ * @param {object} options
+ * @param {string} [options.fieldName="file"]
+ * @param {string[]} [options.categories]
+ * @param {number} options.maxFileSizeMb - shu marshrutning chegarasi
+ * @param {string} options.tmpDir - vaqtinchalik papka (absolyut yo'l)
+ */
+const createDiskFileUpload = ({
+  fieldName = "file",
+  categories = ["bookSource"],
+  maxFileSizeMb,
+  tmpDir,
+}) => {
+  const limitMb = Math.max(1, maxFileSizeMb || config.maxUploadFileSizeMb);
+  const allowedMimeTypes = getAllowedMimeTypes(categories);
+
+  const upload = multer({
+    storage: multer.diskStorage({
+      destination: (req, file, cb) => {
+        fsp
+          .mkdir(tmpDir, { recursive: true })
+          .then(() => cb(null, tmpDir))
+          .catch(cb);
+      },
+      // ⚠️ Fayl nomi FOYDALANUVCHIDAN olinmaydi: `originalname` ichida
+      // "../" bo'lishi mumkin va u papkadan chiqib ketardi. Asl nom
+      // qatorda alohida saqlanadi.
+      filename: (req, file, cb) =>
+        cb(null, `${Date.now()}-${crypto.randomBytes(8).toString("hex")}.part`),
+    }),
+    limits: { fileSize: limitMb * 1024 * 1024, files: 1, fields: 30, parts: 31 },
+    fileFilter: (req, file, cb) => {
+      if (!allowedMimeTypes.includes(file.mimetype)) {
+        return cb(new Error(unsupportedTypeMessage(categories)), false);
+      }
+      cb(null, true);
+    },
+  });
+
+  // Chegara xato xabarida ham to'g'ri ko'rinishi uchun so'rovga yoziladi.
+  const markLimit = (req, res, next) => {
+    req.uploadLimitMb = limitMb;
+    next();
+  };
+
+  return [
+    markLimit,
+    createRequestSizeGuard(limitMb + 5),
+    withBranchContext(upload.single(fieldName)),
+  ];
 };
 
 /**
@@ -269,7 +368,10 @@ const handleFileUploadError = (err, req, res, next) => {
     if (err.code === "LIMIT_FILE_SIZE") {
       return res.status(400).json({
         success: false,
-        message: `Fayl juda katta. Maksimal hajm ${config.maxUploadFileSizeMb}MB.`,
+        // ⚠️ Marshrutning O'Z chegarasi (`createDiskFileUpload` yozib
+        // qo'yadi), bo'lmasa global sozlama: aks holda 300 MB ruxsat
+        // etilgan joyda ham "maksimal 30 MB" deb yolg'on gapirardi.
+        message: `Fayl juda katta. Maksimal hajm ${req.uploadLimitMb || config.maxUploadFileSizeMb}MB.`,
       });
     }
 
@@ -297,5 +399,6 @@ module.exports = {
   createSingleFileUpload,
   createMultiFileUpload,
   createFieldsUpload,
+  createDiskFileUpload,
   handleFileUploadError,
 };
