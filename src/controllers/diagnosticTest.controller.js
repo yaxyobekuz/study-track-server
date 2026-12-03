@@ -128,6 +128,39 @@ const getTestReview = asyncHandler(async (req, res) => {
  * ⚠️ UCHALA REJIM BITTA YO'LDAN: `items` bitta element bo'lsa "bitta
  * savol", bir nechta bo'lsa "tanlanganlar", `all: true` bo'lsa hammasi.
  */
+/**
+ * TESTGA TUSHMAGAN O'QUVCHILARNI QAYTA TUZADI.
+ *
+ * ⚠️ FAQAT `failed` o'quvchilarga tegadi: tayyor o'quvchining savollari
+ * qayta yozilmaydi — ular ko'rib chiqilgan bo'lishi mumkin
+ * (`diagnosticStudentTest.service.js` izohi).
+ *
+ * @route POST /api/diagnostic-tests/:id/students/retry
+ * @access `diagnostics.create` (+ AI qatori bo'lsa `diagnostics.ai`)
+ */
+const retryTestStudents = asyncHandler(async (req, res) => {
+  const canUseAi =
+    hasRole(req.user, ROLES.OWNER) ||
+    hasPermission(req.user.permissions || [], PERMISSIONS.DIAGNOSTICS_AI);
+
+  const data = await studentTestService.retryStudents({
+    testId: req.params.id,
+    studentIds: req.body.studentIds || [],
+    actorId: req.user.id,
+    canUseAi,
+  });
+
+  res.json({
+    success: true,
+    message:
+      data.fixed > 0
+        ? `${data.fixed} ta o'quvchiga savollar tushdi` +
+          (data.failed ? `, ${data.failed} tasiga baribir tushmadi` : "")
+        : "Savollar baribir topilmadi — mavzu qamrovini kengaytiring yoki bankka savol qo'shing",
+    data,
+  });
+});
+
 const regenerateTestQuestions = asyncHandler(async (req, res) => {
   const canUseAi =
     hasRole(req.user, ROLES.OWNER) ||
@@ -208,6 +241,7 @@ module.exports = {
   buildStudentTest,
   getTestReview,
   regenerateTestQuestions,
+  retryTestStudents,
   approveTest,
   rejectTest,
   approveTestQuestions,

@@ -136,41 +136,33 @@ const STATUS_LABELS = Object.freeze({
 });
 
 /**
- * MANBA TURLARI.
+ * MANBA TURI — BITTA: KITOB.
  *
- * ⚠️ "DARSLIK" va "TEST" AJRATILMAYDI (biznes qarori, 2026-12-03): odam
- * faylni shunchaki KITOB sifatida yuklaydi, ichida darslik matni
- * bo'ladimi yoki tayyor savollar to'plamimi — buni MODEL o'zi ajratadi
- * (prompt ikkala holatni ham qamraydi). Ilgari ikki tur bor edi va u
- * foydalanuvchidan hech narsa bermaydigan qaror talab qilardi: xato
- * tanlansa, "darslik" deb belgilangan test varag'idan savol tuzishga
- * urinilardi.
+ * ⚠️ "Darslik / test / reading / writing" AJRATILMAYDI (biznes qarori,
+ * 2026-12-03). Odam faylni shunchaki KITOB sifatida yuklaydi; ichida
+ * tushuntirish matni bormi, tayyor savollar to'plamimi, o'qish matnlarimi
+ * yoki yozma ish topshiriqlarimi — buni MODEL o'zi ajratadi va kerakli
+ * joyini oladi. Har bir tur foydalanuvchidan hech narsa bermaydigan
+ * qaror talab qilardi: xato tanlansa, fayl o'sha ko'nikmada umuman
+ * ishlatilmay qolardi.
  *
- * ⚠️ `reading` va `writing` esa QOLADI, chunki ular BOSHQA ishga
- * yuklanadi: o'qish matnlari va yozma ish topshiriqlari o'z ko'nikmasida
- * BIRINCHI ishlatiladi (`subjectBookGrounding.service.js` →
- * `KIND_PRIORITY`) va bilim savollarida umuman qatnashmaydi.
- *
- * ⚠️ Bu ikki tur FAQAT `Subject.skillTests` yoqilgan fanga (amalda —
- * ingliz tiliga) yuklanadi: boshqa fanda ular ma'nosiz.
+ * ⚠️ USTUN SAQLANADI (`subject_books.kind`), lekin qiymat doim `book`:
+ * uni o'chirish mavjud qatorlarga va migratsiya tarixiga tegishni talab
+ * qilardi, foyda esa yo'q.
  */
-const KINDS = Object.freeze(["book", "reading", "writing"]);
+const KINDS = Object.freeze(["book"]);
 
 /**
- * Eski tur → yangisi. ⚠️ `test` 2026-12-03 da OLIB TASHLANDI (yuqoridagi
- * izoh); eski mijoz yoki eski havola uni yuborsa, qator jim rad etilmasdan
- * oddiy kitob bo'lib qabul qilinadi.
+ * Eski turlar → `book`. ⚠️ Eski mijoz yoki eski havola ularni yuborsa,
+ * qator jim rad etilmasdan oddiy kitob bo'lib qabul qilinadi.
  */
-const LEGACY_KINDS = Object.freeze({ test: "book" });
-
-const KIND_LABELS = Object.freeze({
-  book: "Kitob",
-  reading: "Reading matnlari",
-  writing: "Writing topshiriqlari",
+const LEGACY_KINDS = Object.freeze({
+  test: "book",
+  reading: "book",
+  writing: "book",
 });
 
-/** Shu turlar faqat `Subject.skillTests` yoqilgan fanga yuklanadi. */
-const SKILL_KINDS = Object.freeze(["reading", "writing"]);
+const KIND_LABELS = Object.freeze({ book: "Kitob" });
 
 /* ═══════════════════════════════════════════════════════════════
    YORDAMCHILAR
@@ -558,20 +550,6 @@ async function uploadBook(payload, file, actorId) {
   const grade = _parseGrade(payload?.grade);
   const kind = _assertKind(payload?.kind);
 
-  /**
-   * ⚠️ READING/WRITING MANBASI FAQAT SHU FANGA (biznes qarori,
-   * 2026-12-03): "Dasturlash va AI" ga o'qish matnlari to'plamini yuklash
-   * ma'nosiz — undan hech qachon savol tuzilmaydi va fayl omborda o'lik
-   * yotardi. Darvoza SERVERDA: panelda tanlovni yashirish yetmaydi,
-   * eski oyna yoki qo'lda yuborilgan so'rov baribir o'tib ketardi.
-   */
-  if (SKILL_KINDS.includes(kind) && !subject.skillTests) {
-    throw new BadRequestError(
-      `"${subject.name}" uchun ${KIND_LABELS[kind]} yuklab bo'lmaydi:` +
-        " bu fanda Reading / Writing testlari yoqilmagan" +
-        " (Ta'lim → Fanlar sahifasida yoqiladi)",
-    );
-  }
   const { extension, format } = _resolveFormat(file.originalname);
   const title = _resolveTitle(payload?.title, file.originalname);
 
@@ -674,31 +652,16 @@ async function uploadBook(payload, file, actorId) {
    ═══════════════════════════════════════════════════════════════ */
 
 /**
- * SHU FANGA QAYSI MANBA TURLARI OCHIQ.
+ * MANBA TURLARI RO'YXATI.
  *
- * ⚠️ QAROR SERVERDA, panelda EMAS: ro'yxat nusxasi panelda yuritilsa,
- * eskirgan ekran reading/writing ni boshqa fanlarda ham ko'rsatib
- * turardi (aynan shunday bo'lgan ham). Panel endi shu javobni
- * chizadi, xolos.
+ * ⚠️ BITTA TUR QOLDI (`KINDS` izohi), lekin yo'l saqlanadi: panel
+ * ro'yxatni SERVERDAN oladi va kelajakda tur qo'shilsa, eskirgan ekran
+ * ham to'g'ri ro'yxatni ko'rsatadi. `subjectId` endi ta'sir qilmaydi.
  *
- * ⚠️ `subjectId` berilmasa HAMMA tur qaytadi: ro'yxat FILTRI uchun
- * (registrda reading/writing kesimini ko'rish kerak) va yuklash oynasi
- * fan tanlanmaguncha bo'sh ro'yxat ko'rsatmasligi uchun.
- *
- * @param {string} [subjectId]
  * @returns {Promise<Array<{key: string, label: string}>>}
  */
-async function listKindsForSubject(subjectId) {
-  const all = KINDS.map((key) => ({ key, label: KIND_LABELS[key] }));
-  if (!subjectId) return all;
-
-  const subject = await prisma.subject.findUnique({
-    where: { id: String(subjectId) },
-    select: { skillTests: true },
-  });
-  if (subject?.skillTests) return all;
-
-  return all.filter((kind) => !SKILL_KINDS.includes(kind.key));
+async function listKindsForSubject() {
+  return KINDS.map((key) => ({ key, label: KIND_LABELS[key] }));
 }
 
 /**
@@ -992,7 +955,6 @@ module.exports = {
   STATUS_LABELS,
   KINDS,
   KIND_LABELS,
-  SKILL_KINDS,
   LEGACY_KINDS,
   STUCK_AFTER_MS,
   MAX_AUTO_ATTEMPTS,

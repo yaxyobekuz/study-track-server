@@ -259,50 +259,24 @@ test("bitta mavzuga BITTA manba: ikki kitobning matni qo'shilmaydi", async () =>
    TARTIB: AVVAL KITOB, KEYIN TEST
    ═══════════════════════════════════════════════ */
 
-test("bilim savoliga READING to'plami BERILMAYDI", async () => {
-  // ⚠️ Reading matnlari BOSHQA ishga yuklangan: bilim savollarida ular
-  // umuman qatnashmaydi (`KIND_PRIORITY.general` — faqat `book`).
+test("manba turi SARALASHGA ta'sir qilmaydi — hammasi bitta korpus", async () => {
+  /**
+   * ⚠️ 2026-12-03: tur bo'yicha ikki bosqichli tartib OLIB TASHLANDI.
+   * Fayl doim kitob bo'lib yuklanadi va ichidagisini model o'zi ajratadi;
+   * eski qatorlarda qolgan tur esa natijaga ta'sir qilmasligi kerak.
+   */
   reset();
-  addBook("r1", { kind: "reading", title: "Reading to'plami" });
-  addSection("r1", 0, "Kasr sonlar", "Kasr sonlar haqida o'qish matni.");
-
-  const result = await resolve([{ order: 1, name: "Kasr sonlar" }]);
-  assert.equal(result.byOrder.get(1).grounded, false);
-});
-
-test("reading uchun avval READING to'plami, keyin kitob", async () => {
-  reset();
-  addBook("b1", { kind: "book", title: "Darslik" });
-  addBook("r1", { kind: "reading", title: "Reading to'plami" });
+  addBook("b1", { kind: "reading", title: "Eski turdagi qator" });
   addSection("b1", 0, "Kasr sonlar", "Kasr son ulushni bildiradi va maxraji bor.");
-  addSection("r1", 0, "Kasr sonlar", "Kasr sonlar haqida o'qish uchun matn berilgan.");
 
-  const hit = (
-    await resolve([{ order: 1, name: "Kasr sonlar" }], { skill: "reading" })
-  ).byOrder.get(1);
-  assert.equal(hit.grounded, true);
-  assert.equal(hit.sourceKind, "reading");
-  assert.equal(hit.bookId, "r1");
+  for (const skill of ["general", "reading", "writing"]) {
+    const hit = (
+      await resolve([{ order: 1, name: "Kasr sonlar" }], { skill })
+    ).byOrder.get(1);
+    assert.equal(hit.grounded, true, `${skill}: parcha topilishi kerak`);
+    assert.equal(hit.bookId, "b1");
+  }
 });
-
-test("reading: o'z to'plamida topilmasa KITOBdan olinadi", async () => {
-  reset();
-  addBook("b1", { kind: "book", title: "Darslik" });
-  addBook("r1", { kind: "reading", title: "Reading to'plami" });
-  addSection("r1", 0, "Butun sonlar", "Butun sonlar haqida o'qish matni.");
-  addSection("b1", 0, "Vektorlar ustida amallar", "Vektorlar ustida amallar bajariladi.");
-
-  const hit = (
-    await resolve([{ order: 4, name: "Vektorlar ustida amallar" }], { skill: "reading" })
-  ).byOrder.get(4);
-  assert.equal(hit.grounded, true);
-  assert.equal(hit.sourceKind, "book");
-  assert.equal(hit.bookId, "b1");
-});
-
-/* ═══════════════════════════════════════════════
-   MANBANI TANLASH SHARTLARI
-   ═══════════════════════════════════════════════ */
 
 test("`ready` bo'lmagan va ARXIVLANGAN manba o'qilmaydi", async () => {
   reset();
@@ -380,40 +354,17 @@ const OTHER = "o".repeat(24);
 subjects.set(ENGLISH, { skillTests: true });
 subjects.set(OTHER, { skillTests: false });
 
-test("turlar: belgisi yoqilgan fanda reading/writing ochiq", async () => {
+test("turlar: ro'yxatda FAQAT kitob qoladi", async () => {
+  // ⚠️ "Darslik / test / reading / writing" ajratish olib tashlandi:
+  // har bir tur foydalanuvchidan hech narsa bermaydigan qaror talab
+  // qilardi va xato tanlansa fayl o'sha ko'nikmada ishlatilmay qolardi.
   const kinds = await bookService.listKindsForSubject(ENGLISH);
-  assert.deepEqual(
-    kinds.map((kind) => kind.key),
-    ["book", "reading", "writing"],
-  );
+  assert.deepEqual(kinds.map((kind) => kind.key), ["book"]);
+  assert.deepEqual(bookService.KINDS, ["book"]);
 });
 
-test("turlar: boshqa fanda FAQAT kitob qoladi", async () => {
-  const kinds = await bookService.listKindsForSubject(OTHER);
-  assert.deepEqual(
-    kinds.map((kind) => kind.key),
-    ["book"],
-  );
-});
-
-test("turlar: fan tanlanmaganda hammasi qaytadi (ro'yxat filtri uchun)", async () => {
-  const kinds = await bookService.listKindsForSubject();
-  assert.deepEqual(
-    kinds.map((kind) => kind.key),
-    ["book", "reading", "writing"],
-  );
-});
-
-test("yuklash: belgisi yo'q fanga reading manbasi RAD ETILADI", async () => {
-  // ⚠️ Darvoza SERVERDA: panelda tanlovni yashirish yetmaydi — eskirgan
-  // oyna yoki qo'lda yuborilgan so'rov baribir o'tib ketardi.
-  await assert.rejects(
-    () =>
-      bookService.uploadBook(
-        { subjectId: OTHER, language: "uz", kind: "reading" },
-        { path: "/tmp/x", size: 10, originalname: "a.pdf", mimetype: "application/pdf" },
-        "a".repeat(24),
-      ),
-    /Reading \/ Writing testlari yoqilmagan/,
-  );
+test("turlar: eski tur yuborilsa kitobga ko'chadi, rad etilmaydi", () => {
+  for (const legacy of ["test", "reading", "writing"]) {
+    assert.equal(bookService._assertKind(legacy), "book", legacy);
+  }
 });

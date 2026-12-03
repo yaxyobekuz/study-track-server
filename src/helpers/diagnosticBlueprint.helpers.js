@@ -52,19 +52,16 @@ const TOPIC_MODE_LABELS = {
  * `reading` — matn beriladi, savollar o'sha matndan;
  * `writing` — yozma topshiriq (insho), avtomat baholanmaydi.
  *
- * ⚠️ TIL BO'YICHA CHEKLOV YO'Q va u QAYTA KIRITILMAYDI (2026-12-03 da
- * olib tashlandi). Dastlab `reading`/`writing` faqat `en` tilidagi
- * guruhlarga ochilgan edi va bu AMALDA XATO bo'lib chiqdi: ingliz tili
- * O'ZBEK guruhlariga ham fan sifatida o'qitiladi, ya'ni `Class.language`
- * ("guruh qaysi tilda o'qiydi") "bu fan til fanimi" degan savolga javob
- * BERMAYDI. Natijada "Ingliz tili" tanlangan qatorda ko'nikma tanlovi
- * umuman ko'rinmasdi.
+ * ⚠️ KO'NIKMA QATORDA TANLANMAYDI — SONI KIRITILADI (biznes qarori,
+ * 2026-12-03). Admin bitta qatorda "5 oson, 10 o'rta, 5 qiyin, 4 reading,
+ * 1 writing" deb yozadi; qator ichkarida UCHTA qatorga yoyiladi
+ * (`parseBlueprint`). Sabab: avvalgi "ko'nikma" tanlagichi bitta fanga
+ * bilim savoli ham, reading ham kerak bo'lganda ikki-uch qator qo'shishga
+ * majbur qilardi va taqsimotni o'qish qiyinlashardi.
  *
- * ⚠️ FAN NOMIDAN ("Ingliz tili", "English") ham ANIQLANMAYDI — §10
- * dagi "moslash taxmin qilmaydi" doktrinasi: nom bir harf bilan farq
- * qilsa yoki maktab uni boshqacha atasa, tanlov jimgina yo'qolardi.
- * Shuning uchun qaror ODAMGA qoldiriladi: ko'nikma har qatorda ochiq
- * turadi va uni admin ongli tanlaydi.
+ * ⚠️ FAN NOMIDAN ANIQLANMAYDI — ustunlar faqat `Subject.skillTests`
+ * yoqilgan fanda ko'rsatiladi (amalda — ingliz tili); §10 dagi "moslash
+ * taxmin qilmaydi" doktrinasi.
  *
  * ⚠️ `type` BILAN CHALKASHMASIN: `type` — savolning SHAKLI (bitta variant,
  * insho), `skill` — NIMA O'LCHANAYOTGANI. Reading savoli ham `single`
@@ -86,6 +83,16 @@ const SKILL_LABELS = {
  * qilardi va ballga ham umuman ta'sir qilmasdi.
  */
 const MAX_WRITING_TASKS = 4;
+
+/**
+ * READING VA WRITING QAYSI DARAJADA YOZILADI.
+ *
+ * ⚠️ Ular uchun alohida oson/o'rta/qiyin ustuni QO'SHILMAYDI: bitta
+ * qatorda beshta son o'rniga to'qqiztasi bo'lib, jadval o'qib bo'lmas
+ * holga kelardi. O'rta daraja — matn uzunligi va topshiriq hajmining
+ * sinfga mos o'rtachasi (`READING_PASSAGE_WORDS`, `WRITING_WORDS`).
+ */
+const SKILL_LEVEL = "medium";
 
 /** Odam o'ylaydigan uch daraja va ularning bankdagi qiyinliklari. */
 const LEVEL_KEYS = ["easy", "medium", "hard"];
@@ -189,16 +196,18 @@ function parseBlueprint(raw, { legacy = false } = {}) {
     }
 
     /**
-     * ⚠️ KO'NIKMA — SUKUT BO'YICHA `general`: berilmagan qator avvalgidek
-     * bilim savoli bo'lib qoladi, ya'ni mavjud oynalar va eski yo'l
-     * (`legacy`) o'zgarishsiz ishlaydi.
+     * ⚠️ KO'NIKMA QATORDA TANLANMAYDI — SONI KIRITILADI: oson/o'rta/qiyin
+     * yonida `reading` va `writing` ustunlari turadi. Qator keyin uchta
+     * ichki qatorga yoyiladi (pastda), ya'ni butun quyi oqim (qamrov,
+     * generatsiya, bank tanlovi) avvalgidek KO'NIKMA bo'yicha ishlaydi va
+     * hech narsa o'zgarmaydi.
      *
-     * ⚠️ TIL SHARTI BU YERDA TEKSHIRILMAYDI (sinf tili bazadan keladi) —
-     * u `diagnosticTest.service.js` da, qamrov hal qilingandan keyin.
+     * ⚠️ ESKI SHAKL (`row.skill`) HAM QABUL QILINADI: eski mijoz yoki
+     * saqlangan taqsimot butun qatorni bitta ko'nikma deb yuboradi.
      */
-    const skill = row.skill ? String(row.skill) : "general";
-    if (!SKILLS.includes(skill)) {
-      throw new BadRequestError(`${nth}: noma'lum ko'nikma "${skill}"`);
+    const legacySkill = row.skill ? String(row.skill) : null;
+    if (legacySkill && !SKILLS.includes(legacySkill)) {
+      throw new BadRequestError(`${nth}: noma'lum ko'nikma "${legacySkill}"`);
     }
 
     const counts = {
@@ -206,19 +215,33 @@ function parseBlueprint(raw, { legacy = false } = {}) {
       medium: _count(row.medium, nth),
       hard: _count(row.hard, nth),
     };
-    const total = rowTotal(counts);
+    const skillCounts = {
+      reading: _count(row.reading, nth),
+      writing: _count(row.writing, nth),
+    };
+
+    const total = rowTotal(counts) + skillCounts.reading + skillCounts.writing;
     if (total <= 0) {
       throw new BadRequestError(`${nth}: hech bo'lmasa bitta darajada savol soni kiritilsin`);
     }
     // ⚠️ Yozma ish — vaqt oladigan va avtomat baholanmaydigan topshiriq
     // (yuqoridagi `MAX_WRITING_TASKS` izohi).
-    if (skill === "writing" && total > MAX_WRITING_TASKS) {
+    const writingTotal =
+      legacySkill === "writing" ? rowTotal(counts) : skillCounts.writing;
+    if (writingTotal > MAX_WRITING_TASKS) {
       throw new BadRequestError(
-        `${nth}: writing qatorida ${MAX_WRITING_TASKS} tadan ko'p topshiriq bo'lmaydi`,
+        `${nth}: writing uchun ${MAX_WRITING_TASKS} tadan ko'p topshiriq bo'lmaydi`,
       );
     }
 
-    const parsed = { subjectId, grade, source, skill, ...counts };
+    const parsed = {
+      subjectId,
+      grade,
+      source,
+      skill: legacySkill || "general",
+      ...counts,
+      ...skillCounts,
+    };
 
     // ── MAVZU QAMROVI ────────────────────────
     const rawMode = row.topicMode ? String(row.topicMode) : null;
@@ -269,7 +292,43 @@ function parseBlueprint(raw, { legacy = false } = {}) {
     );
   }
 
-  return rows;
+  /**
+   * QATORNI KO'NIKMALAR BO'YICHA YOYADI.
+   *
+   * ⚠️ IKKINCHI MANTIQ YOZILMAYDI: quyi oqim (mavzu qamrovi, AI
+   * generatsiyasi, bank tanlovi, muhrlangan taqsimot) avvalgidek HAR
+   * QATOR BITTA KO'NIKMA degan qoidaga tayanadi. Qator shu yerda
+   * yoyilgani uchun ularning birortasi ham o'zgarmaydi.
+   *
+   * ⚠️ READING/WRITING `SKILL_LEVEL` darajasida yoziladi: ular uchun
+   * alohida uchta ustun qo'shish jadvalni o'qib bo'lmas holga keltirardi
+   * (`SKILL_LEVEL` izohi).
+   */
+  const expanded = [];
+  for (const row of rows) {
+    const { reading, writing, ...base } = row;
+
+    // Eski shakl: butun qator bitta ko'nikma — yoyilmaydi.
+    if (base.skill !== "general") {
+      expanded.push(base);
+      continue;
+    }
+
+    if (rowTotal(base) > 0) expanded.push({ ...base, skill: "general" });
+    for (const [skill, count] of [["reading", reading], ["writing", writing]]) {
+      if (!count) continue;
+      expanded.push({
+        ...base,
+        skill,
+        easy: 0,
+        medium: 0,
+        hard: 0,
+        [SKILL_LEVEL]: count,
+      });
+    }
+  }
+
+  return expanded;
 }
 
 /**
@@ -339,6 +398,7 @@ module.exports = {
   SKILLS,
   SKILL_LABELS,
   MAX_WRITING_TASKS,
+  SKILL_LEVEL,
   TOPIC_MODES,
   TOPIC_MODE_LABELS,
   LEVEL_KEYS,
