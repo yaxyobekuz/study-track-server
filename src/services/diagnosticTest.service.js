@@ -25,7 +25,6 @@ const {
   SOURCE_LABELS,
   TOPIC_MODE_LABELS,
   SKILL_LABELS,
-  SKILL_LANGUAGES,
   parseBlueprint,
   rowTotal,
   levelCounts,
@@ -542,36 +541,6 @@ function _normalizeText(value) {
  * tasdiqlab bo'lmaydi (`diagnosticTopicScope.service.js`). Yetmay
  * qolgani ogohlantirishda ko'rinadi.
  */
-/**
- * KO'NIKMA SHU TILDA OCHIQMI.
- *
- * ⚠️ READING VA WRITING FAQAT INGLIZ TILIDA (biznes qarori, 2026-12-03).
- * Sinfning tili `Class.language` dan keladi, ya'ni tekshiruv mavzu qamrovi
- * HAL QILINGANDAN keyin bo'ladi — taqsimotni o'qiyotganda til hali
- * noma'lum (`diagnosticBlueprint.helpers.js` izohi).
- *
- * ⚠️ XATO AYTILADI, JIM `general` GA TUSHIRILMAYDI: "reading tanladim,
- * lekin oddiy savollar keldi" degan holat eng yomon variant — odam buni
- * faqat testni ochganda bilardi.
- *
- * @returns {string[]} xato xabarlari (bo'sh — hammasi joyida)
- */
-function assertSkillLanguage(rows, language) {
-  const errors = [];
-
-  rows.forEach((row, index) => {
-    const skill = row.skill || "general";
-    const allowed = SKILL_LANGUAGES[skill];
-    if (!allowed || allowed.includes(language)) return;
-    errors.push(
-      `${index + 1}-qator: "${SKILL_LABELS[skill]}" faqat ingliz tilidagi guruhlar uchun,` +
-        " bu sinfning tili boshqa",
-    );
-  });
-
-  return errors;
-}
-
 function _rowFilter(row, scope, language) {
   const skill = row.skill || "general";
 
@@ -805,15 +774,6 @@ async function planTest({ classId, blueprint, actorId }) {
   const aiEnabled = await aiQuestionService.isEnabled();
   const warnings = [];
 
-  /**
-   * ⚠️ KO'NIKMA XATOSI OLDINDAN KO'RISHDA CHIQADI, yozuvda emas: odam
-   * "Testni yaratish" tugmasini bosib, keyin xato olishi kerak emas —
-   * tugma shu bayroqqa qarab o'chadi (`canBuild`).
-   */
-  for (const message of assertSkillLanguage(rows, language)) {
-    errors.push({ message });
-  }
-
   const plan = [];
   for (let index = 0; index < rows.length; index += 1) {
     const row = rows[index];
@@ -929,14 +889,6 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
       `Mavzu qamrovi to'g'ri kelmadi:\n${errors.map((e) => `• ${e.message}`).join("\n")}`,
       { errors },
     );
-  }
-
-  // ⚠️ KO'NIKMA TILGA BOG'LIQ (yuqoridagi `assertSkillLanguage` izohi).
-  const skillErrors = assertSkillLanguage(rows, language);
-  if (skillErrors.length) {
-    throw new BadRequestError(skillErrors.join("\n"), {
-      errors: skillErrors.map((message) => ({ message })),
-    });
   }
 
   const aiRows = rows.filter((row) => row.source === "ai");
@@ -1599,8 +1551,6 @@ module.exports = {
   approveTestQuestions,
   countBankForRow,
   selectByBlueprint,
-  // Til darvozasi — test bilan qamrab olinadi (`diagnosticSkills.test.js`).
-  assertSkillLanguage,
   listTests,
   getTestById,
   createTest,

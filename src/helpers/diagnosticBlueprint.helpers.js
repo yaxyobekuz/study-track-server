@@ -52,12 +52,19 @@ const TOPIC_MODE_LABELS = {
  * `reading` — matn beriladi, savollar o'sha matndan;
  * `writing` — yozma topshiriq (insho), avtomat baholanmaydi.
  *
- * ⚠️ `reading` va `writing` FAQAT INGLIZ TILIDA (`en`) ochiladi. Sinfning
- * tili `Class.language` dan keladi, ya'ni tekshiruv bu yerda emas, mavzu
- * qamrovi hal qilingandan KEYIN bo'ladi (`diagnosticTest.service.js`).
- * Sabab: boshqa tillar uchun bu ko'nikmalar hali kelishilmagan va ularni
- * jim ravishda ochib qo'yish "ona tilidan insho" degan testni bir
- * bosishda yaratib berardi.
+ * ⚠️ TIL BO'YICHA CHEKLOV YO'Q va u QAYTA KIRITILMAYDI (2026-12-03 da
+ * olib tashlandi). Dastlab `reading`/`writing` faqat `en` tilidagi
+ * guruhlarga ochilgan edi va bu AMALDA XATO bo'lib chiqdi: ingliz tili
+ * O'ZBEK guruhlariga ham fan sifatida o'qitiladi, ya'ni `Class.language`
+ * ("guruh qaysi tilda o'qiydi") "bu fan til fanimi" degan savolga javob
+ * BERMAYDI. Natijada "Ingliz tili" tanlangan qatorda ko'nikma tanlovi
+ * umuman ko'rinmasdi.
+ *
+ * ⚠️ FAN NOMIDAN ("Ingliz tili", "English") ham ANIQLANMAYDI — §10
+ * dagi "moslash taxmin qilmaydi" doktrinasi: nom bir harf bilan farq
+ * qilsa yoki maktab uni boshqacha atasa, tanlov jimgina yo'qolardi.
+ * Shuning uchun qaror ODAMGA qoldiriladi: ko'nikma har qatorda ochiq
+ * turadi va uni admin ongli tanlaydi.
  *
  * ⚠️ `type` BILAN CHALKASHMASIN: `type` — savolning SHAKLI (bitta variant,
  * insho), `skill` — NIMA O'LCHANAYOTGANI. Reading savoli ham `single`
@@ -70,9 +77,6 @@ const SKILL_LABELS = {
   reading: "Reading (o'qib tushunish)",
   writing: "Writing (yozma ish)",
 };
-
-/** Shu ko'nikmalar FAQAT quyidagi tillarda ochiladi. */
-const SKILL_LANGUAGES = { reading: ["en"], writing: ["en"] };
 
 /**
  * WRITING QATORIDA ENG KO'P TOPSHIRIQ.
@@ -334,7 +338,6 @@ module.exports = {
   SOURCE_LABELS,
   SKILLS,
   SKILL_LABELS,
-  SKILL_LANGUAGES,
   MAX_WRITING_TASKS,
   TOPIC_MODES,
   TOPIC_MODE_LABELS,
