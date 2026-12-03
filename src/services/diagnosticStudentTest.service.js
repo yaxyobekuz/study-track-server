@@ -302,6 +302,8 @@ async function _collectForGroup({
       topics: scope.topics,
       counts: levelCounts(row),
       language,
+      // KO'NIKMA — reading/writing boshqa prompt va boshqa javob shakli
+      skill: row.skill || "general",
       seenText,
       budget,
       books,
@@ -880,6 +882,7 @@ async function _replacementFor({
       topics: scope.topics,
       counts,
       language,
+      skill: row.skill || "general",
       seenText,
       budget,
       books,

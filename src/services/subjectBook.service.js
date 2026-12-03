@@ -138,16 +138,28 @@ const STATUS_LABELS = Object.freeze({
 /**
  * MANBA TURLARI.
  *
- * ⚠️ `book` BIRINCHI O'RINDA ISHLATILADI (`subjectBookGrounding.service.js`):
- * darslik mavzuni TUSHUNTIRADI, test esa faqat savollardan iborat. Ikkisi
+ * ⚠️ TUR SARALASH TARTIBINI BELGILAYDI, u esa KO'NIKMAGA bog'liq
+ * (`subjectBookGrounding.service.js` → `KIND_PRIORITY`):
+ *   • bilim savollari  → `book`, keyin `test`
+ *   • reading          → `reading`, keyin `book`, keyin `test`
+ *   • writing          → `writing`, keyin `book`, keyin `test`
+ *
+ * Darslik mavzuni TUSHUNTIRADI, test esa faqat savollardan iborat: ikkisi
  * teng ko'rilsa, matni qisqa test varag'i darslikning to'liq bo'limini
- * bosib ketishi mumkin edi.
+ * bosib ketishi mumkin edi. `reading` va `writing` esa aynan o'sha ish
+ * uchun yuklangan material — o'z ko'nikmasida ular BIRINCHI turadi.
+ *
+ * ⚠️ RO'YXATDA YO'Q TUR O'SHA KO'NIKMAGA UMUMAN BERILMAYDI: reading
+ * testiga `writing` to'plami berilsa, yozma ish topshiriqlaridan o'qish
+ * savoli tuzilardi.
  */
-const KINDS = Object.freeze(["book", "test"]);
+const KINDS = Object.freeze(["book", "test", "reading", "writing"]);
 
 const KIND_LABELS = Object.freeze({
   book: "Kitob (darslik)",
   test: "Test (savollar to'plami)",
+  reading: "Reading matnlari",
+  writing: "Writing topshiriqlari",
 });
 
 /* ═══════════════════════════════════════════════════════════════

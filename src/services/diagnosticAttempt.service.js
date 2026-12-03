@@ -143,6 +143,11 @@ const QUESTION_SELECT = {
   topic: { select: { id: true, name: true } },
   subject: { select: { id: true, name: true } },
   options: { orderBy: { position: "asc" } },
+  // KO'NIKMA va READING MATNI (`education.md` §17) — matnsiz reading
+  // savolini o'quvchiga ko'rsatib bo'lmaydi.
+  skill: true,
+  passageId: true,
+  passage: { select: { id: true, title: true, text: true } },
 };
 
 /**
@@ -314,6 +319,16 @@ function _snapshotData(question, position, { shuffleOptions }) {
     explanation: question.explanation,
     solution: question.solution,
     acceptedAnswers: question.acceptedAnswers || [],
+    /**
+     * ⚠️ READING MATNI SURATGA KO'CHIRILADI, ishora bilan OLINMAYDI:
+     * matn keyin tahrirlansa yoki o'chirilsa (`passageId` → NULL),
+     * o'quvchining o'tgan urinishi matnsiz qolib, natija sahifasidagi
+     * savol ma'nosiz bo'lardi (`questionId` ham shu sababdan FK emas).
+     */
+    skill: question.skill || "general",
+    passageId: question.passageId || null,
+    passageTitle: question.passage?.title || null,
+    passageText: question.passage?.text || null,
     position,
     options: {
       create: options.map((opt, index) => ({
@@ -343,6 +358,17 @@ function _publicQuestion(row) {
     subjectId: row.subjectId,
     subjectName: row.subjectName,
     estimatedTime: row.estimatedTime,
+    /**
+     * ⚠️ MATN HAR SAVOL BILAN KELADI, lekin `passageId` ham beriladi:
+     * mijoz bir xil `passageId` li savollarni GURUHLAB, matnni ekranda
+     * BIR MARTA ko'rsatadi. Matnni faqat birinchi savolga qo'shish
+     * tartib aralashganda (`shuffleOptions`, adaptiv rejim) uni
+     * umuman ko'rinmas qilib qo'yardi.
+     */
+    skill: row.skill || "general",
+    passageId: row.passageId || null,
+    passageTitle: row.passageTitle || null,
+    passageText: row.passageText || null,
     position: row.position,
     options: (row.options || [])
       .slice()

@@ -86,6 +86,26 @@ const TOC_PHRASE_LIMIT = 4;
 const TOC_PENALTY = 0.2;
 
 /**
+ * KO'NIKMA → MANBA TURLARINING TARTIBI (biznes qarori, 2026-12-03).
+ *
+ * ⚠️ TARTIB MA'NOLI: ro'yxatdagi birinchi tur birinchi sinaladi va u
+ * ishonch darvozasidan o'tsa, keyingilariga umuman qaralmaydi.
+ *
+ * ⚠️ READING UCHUN AVVAL `reading` MANBASI: o'qish matnlari to'plami aynan
+ * shu ish uchun yuklangan va undagi parchalar tugal matn bo'ladi. Darslik
+ * ikkinchi o'rinda (uning matni ko'pincha qoida va mashqlar bilan
+ * aralash), tayyor test esa uchinchi.
+ *
+ * ⚠️ WRITING UCHUN `test` HAM QOLADI: yozma ish topshiriqlari ko'pincha
+ * aynan test to'plamlarida bo'ladi (IELTS Task 2 kabi).
+ */
+const KIND_PRIORITY = Object.freeze({
+  general: ["book", "test"],
+  reading: ["reading", "book", "test"],
+  writing: ["writing", "book", "test"],
+});
+
+/**
  * QO'SHIMCHA PARCHA ENG MOS PARCHANING YONIDAN olinadi.
  *
  * ⚠️ Nima uchun: darslikda bitta mavzuning matni KETMA-KET bo'laklarda
@@ -364,7 +384,14 @@ function _pickForTopic({ corpus, query, tocHits }) {
  * @param {{corpora: Map}} [params.cache]
  * @returns {Promise<{available: boolean, books: Array, byOrder: Map<number, object>, groundedCount: number, totalTopics: number}>}
  */
-async function resolveForTopics({ subjectId, language, grade = null, topics, cache }) {
+async function resolveForTopics({
+  subjectId,
+  language,
+  grade = null,
+  topics,
+  cache,
+  skill = "general",
+}) {
   const list = Array.isArray(topics) ? topics : [];
   const empty = {
     available: false,
@@ -409,14 +436,18 @@ async function resolveForTopics({ subjectId, language, grade = null, topics, cac
    * ketardi. Bosqichlar ayni ISHONCH DARVOZASIDAN o'tadi, ya'ni test
    * yumshoqroq shart bilan tanlanmaydi.
    */
-  const kindIds = { book: new Set(), test: new Set() };
+  const order = KIND_PRIORITY[skill] || KIND_PRIORITY.general;
+  const kindIds = new Map(order.map((kind) => [kind, new Set()]));
   for (const book of usable.books) {
-    (book.kind === "test" ? kindIds.test : kindIds.book).add(book.id);
+    // ⚠️ RO'YXATDA YO'Q TUR TASHLANADI: masalan reading testiga `writing`
+    // manbasi berilsa, yozma ish topshiriqlaridan o'qish savoli tuzilardi.
+    const bucket = kindIds.get(book.kind || "book");
+    if (bucket) bucket.add(book.id);
   }
 
   const passes = [];
-  for (const kind of ["book", "test"]) {
-    const ids = kindIds[kind];
+  for (const kind of order) {
+    const ids = kindIds.get(kind);
     if (!ids.size) continue;
     const narrowed = ids.size === usable.books.length ? usable : _narrow(usable, ids);
     if (!narrowed.index || !narrowed.index.total) continue;
@@ -494,6 +525,7 @@ module.exports = {
   MAX_CHARS_PER_TOPIC,
   TOC_PHRASE_LIMIT,
   TOC_PENALTY,
+  KIND_PRIORITY,
   MAX_NEIGHBOR_DISTANCE,
   createCache,
   getCorpus,

@@ -24,6 +24,8 @@ const {
   LEVEL_KEY_LABELS,
   SOURCE_LABELS,
   TOPIC_MODE_LABELS,
+  SKILL_LABELS,
+  SKILL_LANGUAGES,
   parseBlueprint,
   rowTotal,
   levelCounts,
@@ -540,12 +542,52 @@ function _normalizeText(value) {
  * tasdiqlab bo'lmaydi (`diagnosticTopicScope.service.js`). Yetmay
  * qolgani ogohlantirishda ko'rinadi.
  */
+/**
+ * KO'NIKMA SHU TILDA OCHIQMI.
+ *
+ * ⚠️ READING VA WRITING FAQAT INGLIZ TILIDA (biznes qarori, 2026-12-03).
+ * Sinfning tili `Class.language` dan keladi, ya'ni tekshiruv mavzu qamrovi
+ * HAL QILINGANDAN keyin bo'ladi — taqsimotni o'qiyotganda til hali
+ * noma'lum (`diagnosticBlueprint.helpers.js` izohi).
+ *
+ * ⚠️ XATO AYTILADI, JIM `general` GA TUSHIRILMAYDI: "reading tanladim,
+ * lekin oddiy savollar keldi" degan holat eng yomon variant — odam buni
+ * faqat testni ochganda bilardi.
+ *
+ * @returns {string[]} xato xabarlari (bo'sh — hammasi joyida)
+ */
+function assertSkillLanguage(rows, language) {
+  const errors = [];
+
+  rows.forEach((row, index) => {
+    const skill = row.skill || "general";
+    const allowed = SKILL_LANGUAGES[skill];
+    if (!allowed || allowed.includes(language)) return;
+    errors.push(
+      `${index + 1}-qator: "${SKILL_LABELS[skill]}" faqat ingliz tilidagi guruhlar uchun,` +
+        " bu sinfning tili boshqa",
+    );
+  });
+
+  return errors;
+}
+
 function _rowFilter(row, scope, language) {
+  const skill = row.skill || "general";
+
   return {
     status: "approved",
-    // Insho avtomat baholanmaydi — biriktirilgan testga tasodifan
-    // tushib qolsa, ball maxrajini jimgina kichraytirardi.
-    type: { not: "essay" },
+    // ⚠️ KO'NIKMA QAT'IY: bilim qatoriga reading savoli tushsa, o'quvchi
+    // matnsiz "matnga ko'ra..." degan savolni ko'rardi; reading qatoriga
+    // bilim savoli tushsa esa taqsimot yolg'on bo'lardi.
+    skill,
+    // ⚠️ WRITING — YAGONA insho qatori. Qolgan hamma qatorda insho
+    // chiqarib tashlanadi: u avtomat baholanmaydi va biriktirilgan testga
+    // tasodifan tushib qolsa, ball maxrajini jimgina kichraytirardi.
+    ...(skill === "writing" ? { type: "essay" } : { type: { not: "essay" } }),
+    // ⚠️ MATNSIZ READING SAVOLI OLINMAYDI: matn o'chirilgan bo'lsa
+    // (`passageId` → NULL) savolni o'quvchiga ko'rsatib bo'lmaydi.
+    ...(skill === "reading" ? { passageId: { not: null } } : {}),
     subjectId: row.subjectId,
     ...(row.grade ? { grade: row.grade } : {}),
     ...(language ? { language } : {}),
@@ -763,6 +805,15 @@ async function planTest({ classId, blueprint, actorId }) {
   const aiEnabled = await aiQuestionService.isEnabled();
   const warnings = [];
 
+  /**
+   * ⚠️ KO'NIKMA XATOSI OLDINDAN KO'RISHDA CHIQADI, yozuvda emas: odam
+   * "Testni yaratish" tugmasini bosib, keyin xato olishi kerak emas —
+   * tugma shu bayroqqa qarab o'chadi (`canBuild`).
+   */
+  for (const message of assertSkillLanguage(rows, language)) {
+    errors.push({ message });
+  }
+
   const plan = [];
   for (let index = 0; index < rows.length; index += 1) {
     const row = rows[index];
@@ -777,6 +828,8 @@ async function planTest({ classId, blueprint, actorId }) {
       grade: row.grade,
       source: row.source,
       sourceLabel: SOURCE_LABELS[row.source],
+      skill: row.skill || "general",
+      skillLabel: SKILL_LABELS[row.skill || "general"],
       topicMode: row.topicMode,
       topicModeLabel: row.topicMode ? TOPIC_MODE_LABELS[row.topicMode] : null,
       topicFrom: scope.topicFrom,
@@ -878,6 +931,14 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
     );
   }
 
+  // ⚠️ KO'NIKMA TILGA BOG'LIQ (yuqoridagi `assertSkillLanguage` izohi).
+  const skillErrors = assertSkillLanguage(rows, language);
+  if (skillErrors.length) {
+    throw new BadRequestError(skillErrors.join("\n"), {
+      errors: skillErrors.map((message) => ({ message })),
+    });
+  }
+
   const aiRows = rows.filter((row) => row.source === "ai");
   if (aiRows.length) {
     /**
@@ -927,6 +988,8 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
       counts: levelCounts(row),
       // ⚠️ SINFNING TILI: prompt ham, savol qatori ham shu tilda bo'ladi
       language,
+      // KO'NIKMA — reading/writing boshqa prompt va boshqa javob shakli
+      skill: row.skill || "general",
       seenText,
       budget,
       books,
@@ -996,6 +1059,10 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
     subjectId: row.subjectId,
     grade: row.grade,
     source: row.source,
+    // KO'NIKMA ham MUHRLANADI: "nima so'ralgani" yozuvi to'liq bo'lishi
+    // kerak, aks holda qayta ko'rishda reading testi bilim testidan
+    // farqlanmasdi.
+    skill: row.skill || "general",
     topicMode: row.topicMode,
     topicFrom: scopes[index].topicFrom,
     topicTo: scopes[index].topicTo,
@@ -1532,6 +1599,8 @@ module.exports = {
   approveTestQuestions,
   countBankForRow,
   selectByBlueprint,
+  // Til darvozasi — test bilan qamrab olinadi (`diagnosticSkills.test.js`).
+  assertSkillLanguage,
   listTests,
   getTestById,
   createTest,

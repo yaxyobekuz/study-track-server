@@ -65,6 +65,7 @@ const { normalizeText, shuffle } = require("../helpers/diagnostic.helpers");
 const {
   LEVEL_KEYS,
   LEVEL_KEY_LABELS,
+  SKILL_LABELS,
   spreadTopics,
 } = require("../helpers/diagnosticBlueprint.helpers");
 const {
@@ -108,6 +109,39 @@ const GROUNDING_CHARS_PER_REQUEST = 10000;
 /** Bitta mavzuga beriladigan matnning eng kam va eng ko'p uzunligi. */
 const GROUNDING_MIN_CHARS_PER_TOPIC = 700;
 const GROUNDING_MAX_CHARS_PER_TOPIC = 3200;
+
+/* ═══════════════════════════════════════════════════════════════
+   READING VA WRITING CHEGARALARI
+   ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * BITTA READING MATNIGA NECHTA SAVOL.
+ *
+ * ⚠️ Matn bir marta yoziladi va unga bir nechta savol beriladi: har
+ * savolga alohida matn yozilsa, 10 savolli reading testi o'quvchidan 10
+ * ta matn o'qishni talab qilardi (bu bir soatlik ish) va model
+ * chaqiruvlari soni ham o'n barobar bo'lardi.
+ */
+const READING_QUESTIONS_PER_PASSAGE = { min: 3, max: 5 };
+
+/** Matnning uzunligi (so'z) — darajaga qarab. */
+const READING_PASSAGE_WORDS = {
+  easy: { min: 90, max: 160 },
+  medium: { min: 140, max: 240 },
+  hard: { min: 200, max: 320 },
+};
+
+/** Matn uzunligining qat'iy chegarasi (belgi) — javob kesilmasin. */
+const PASSAGE_TEXT_MIN = 200;
+const PASSAGE_TEXT_MAX = 6000;
+const PASSAGE_TITLE_MAX = 200;
+
+/** Writing topshirig'ining matn chegaralari. */
+const WRITING_PROMPT_MIN = 20;
+const WRITING_PROMPT_MAX = 1200;
+
+/** Writing topshirig'ida so'ralgan so'zlar soni — darajaga qarab. */
+const WRITING_WORDS = { easy: 60, medium: 120, hard: 200 };
 
 /**
  * ⚠️ IKKI BAYROQ: provayder (kalit) va sozlama
@@ -309,6 +343,169 @@ function _userPrompt(batch, { groundingByOrder = null, charsPerTopic = 0 } = {})
   ].join("\n");
 }
 
+/* ═══════════════════════════════════════════════════════════════
+   READING — MATN + UNGA SAVOLLAR
+   ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * READING PROMPTI.
+ *
+ * ⚠️ MATN VA SAVOLLAR BITTA SO'ROVDA so'raladi: ikki qadamga bo'linsa
+ * (avval matn, keyin savollar) model ikkinchi chaqiruvda o'z matnini
+ * boshqacha "eslab", matnda yo'q tafsilot haqida savol berardi — reading
+ * testining butun mohiyati esa savolga javob AYNAN matnda bo'lishida.
+ *
+ * ⚠️ MATN BERILGAN MANBADAN (kitob) OLINADI, agar parcha bo'lsa: shunda
+ * o'quvchi o'z darsligidagi uslub va lug'at bilan ishlaydi. Manba bo'lmasa
+ * model o'zi yozadi — mavzu nomiga mos, lekin darslikka bog'liq emas.
+ */
+function _readingSystemPrompt({ subjectName, grade, levelKey, count, language, grounding }) {
+  const words = READING_PASSAGE_WORDS[levelKey] || READING_PASSAGE_WORDS.medium;
+
+  return [
+    "Sen ingliz tili o'qituvchisi va test tuzuvchisan.",
+    `Fan: ${subjectName}.`,
+    grade ? `Sinf darajasi: ${grade}-sinf.` : "",
+    `Vazifa: BITTA o'qish matni (passage) yoz va unga ${count} ta test savoli tuz.`,
+    LANGUAGE_RULES[language] || LANGUAGE_RULES.en,
+    "QAT'IY SHARTLAR:",
+    `1. Matn ${words.min}–${words.max} so'z bo'lsin va "${LEVEL_KEY_LABELS[levelKey]}" darajaga mos lug'at ishlatilsin.`,
+    "2. Matn TUGAL bo'lsin: boshi, o'rtasi va oxiri bo'lgan mustaqil parcha. Savolga ishora qiluvchi izoh yozma.",
+    grounding
+      ? "3. Matnni QUYIDAGI MANBA MATNI asosida yoz: undagi faktlar, atamalar va mavzudan chetga chiqma."
+      : "3. Matn mavzu nomiga mos bo'lsin va o'quv dasturidan chetga chiqmasin.",
+    `4. HAR SAVOLNING JAVOBI AYNAN MATNDA bo'lishi shart — matnni o'qimasdan javob berib bo'lmasin va umumiy bilim bilan ham topib bo'lmasin.`,
+    `5. Har savolda AYNAN ${OPTION_COUNT} ta variant va AYNAN BITTASIDA "isCorrect": true bo'lsin.`,
+    '6. Savol matnida "matnda aytilganidek", "parchaga ko\'ra" kabi iboralar bo\'lishi MUMKIN — bu reading testi va o\'quvchi matnni ko\'rib turadi.',
+    '7. "explanation" — javob matnning qaysi joyidan kelib chiqqani, bir-ikki gap.',
+    "Javobni FAQAT JSON formatda qaytar, boshqa hech narsa yozma:",
+    '{"passage":{"title":"matn sarlavhasi","text":"matnning o\'zi"},"questions":[{"topicOrder":1,"text":"savol","options":[{"text":"variant","isCorrect":true},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false},{"text":"variant","isCorrect":false}],"explanation":"izoh"}]}',
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+/**
+ * MODELNING READING JAVOBINI TEKSHIRADI.
+ *
+ * ⚠️ MATN YO'Q BO'LSA SAVOLLAR HAM TASHLANADI: matnsiz reading savoli
+ * o'quvchiga ko'rsatib bo'lmaydigan savol — u ekranda "nima haqida?" deb
+ * turardi. Shu sababli natija AJRALMAS: yo matn + savollar, yo hech narsa.
+ *
+ * @returns {{ok: true, passage: object, questions: Array}|{ok: false, reason: string}}
+ */
+function _validateReading(raw, { allowedOrders, levelKey }) {
+  if (!raw || typeof raw !== "object") return { ok: false, reason: "shakl" };
+
+  const title = typeof raw.passage?.title === "string" ? raw.passage.title.trim() : "";
+  const text = typeof raw.passage?.text === "string" ? raw.passage.text.trim() : "";
+
+  if (text.length < PASSAGE_TEXT_MIN || text.length > PASSAGE_TEXT_MAX) {
+    return { ok: false, reason: "matn uzunligi" };
+  }
+
+  const candidates = Array.isArray(raw.questions) ? raw.questions : [];
+  if (!candidates.length) return { ok: false, reason: "matnga savol yo'q" };
+
+  const questions = [];
+  for (const candidate of candidates) {
+    // ⚠️ BITTALIK TEKSHIRUV QAYTA ISHLATILADI: variantlar soni, javob
+    // kaliti va takroriy variant qoidalari reading savolida ham AYNI.
+    // Ikkinchi nusxa yozilsa, biriga qo'shilgan shart ikkinchisida tushib
+    // qolardi.
+    const result = _validate(candidate, { allowedOrders, levelKey });
+    if (result.ok) questions.push(result.question);
+  }
+  if (!questions.length) return { ok: false, reason: "matnga yaroqli savol yo'q" };
+
+  return {
+    ok: true,
+    passage: {
+      title: (title || "Reading").slice(0, PASSAGE_TITLE_MAX),
+      text,
+      wordCount: text.split(/\s+/).filter(Boolean).length,
+    },
+    questions,
+  };
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   WRITING — YOZMA TOPSHIRIQ
+   ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * WRITING PROMPTI.
+ *
+ * ⚠️ TOPSHIRIQ `essay` TURIDA SAQLANADI va u avtomat BAHOLANMAYDI
+ * (`diagnosticAttempt.service.js`): ball maxrajiga kirmaydi, AI esa
+ * o'quvchining javobiga izoh yozadi. Shuning uchun promptda to'g'ri javob
+ * ham, variantlar ham so'ralmaydi — ular bu yerda ma'nosiz.
+ */
+function _writingSystemPrompt({ subjectName, grade, levelKey, count, language, grounding }) {
+  const words = WRITING_WORDS[levelKey] || WRITING_WORDS.medium;
+
+  return [
+    "Sen ingliz tili o'qituvchisi va test tuzuvchisan.",
+    `Fan: ${subjectName}.`,
+    grade ? `Sinf darajasi: ${grade}-sinf.` : "",
+    `Vazifa: ${count} ta YOZMA ISH topshirig'i tuz ("${LEVEL_KEY_LABELS[levelKey]}" daraja).`,
+    LANGUAGE_RULES[language] || LANGUAGE_RULES.en,
+    "QAT'IY SHARTLAR:",
+    "1. Har topshiriq o'quvchi NIMA yozishini aniq aytsin: janr (xat, insho, hikoya, taqriz), mavzu va kimga mo'ljallangani.",
+    `2. Hajmi ko'rsatilsin — taxminan ${words} so'z.`,
+    grounding
+      ? "3. Topshiriq mavzusi QUYIDAGI MANBA MATNIdagi mavzu va lug'at bilan bog'liq bo'lsin."
+      : "3. Topshiriq mavzusi mavzu nomiga va o'quvchining yoshiga mos bo'lsin.",
+    '4. "guidance" — nimalarga e\'tibor berish kerakligi (2-4 banddan iborat qisqa ro\'yxat, bitta satrda).',
+    "5. Variant yozma va to'g'ri javob ko'rsatma: bu yozma ish, test emas.",
+    "6. Topshiriqlar bir-birini takrorlamasin — har biri boshqa janr yoki boshqa qarashni so'rasin.",
+    "Javobni FAQAT JSON formatda qaytar, boshqa hech narsa yozma:",
+    '{"tasks":[{"topicOrder":1,"text":"topshiriq matni (hajmi bilan)","guidance":"nimalarga e\'tibor berish kerak"}]}',
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+/**
+ * MODELNING WRITING JAVOBINI TEKSHIRADI.
+ *
+ * @returns {{ok: true, question: object}|{ok: false, reason: string}}
+ */
+function _validateWriting(raw, { allowedOrders, levelKey }) {
+  if (!raw || typeof raw !== "object") return { ok: false, reason: "shakl" };
+
+  const order = parseInt(raw.topicOrder, 10);
+  if (Number.isNaN(order) || !allowedOrders.has(order)) {
+    return { ok: false, reason: "mavzu" };
+  }
+
+  const text = typeof raw.text === "string" ? raw.text.trim() : "";
+  if (text.length < WRITING_PROMPT_MIN || text.length > WRITING_PROMPT_MAX) {
+    return { ok: false, reason: "topshiriq matni" };
+  }
+
+  const guidance =
+    typeof raw.guidance === "string" && raw.guidance.trim()
+      ? raw.guidance.trim().slice(0, 2000)
+      : null;
+
+  return {
+    ok: true,
+    question: {
+      topicOrder: order,
+      text,
+      // ⚠️ `essay` — avtomat baholanmaydigan yagona tur: ball maxrajiga
+      // kirmaydi va AI faqat izoh yozadi (mavjud oqim o'zgarmaydi).
+      type: "essay",
+      difficulty: levelKey,
+      explanation: guidance,
+      // Variant YO'Q: insho savolida ular ma'nosiz va bo'sh variant
+      // o'quvchi ekranida "tanlov" bo'lib ko'rinardi.
+      options: [],
+    },
+  };
+}
+
 // ─────────────────────────────────────────────
 // JAVOBNI TEKSHIRISH
 // ─────────────────────────────────────────────
@@ -395,7 +592,45 @@ function _validate(raw, { allowedOrders, levelKey }) {
   };
 }
 
-async function _ask(system, user, { count }) {
+/**
+ * KITOB ISHLATILGANI (va ishlatilmagani) HAQIDAGI HISOBOT.
+ *
+ * ⚠️ OCHIQ AYTILADI: "kitob yuklab qo'ydim" degan odam savollar haqiqatan
+ * kitobdan yozilganini KO'RISHI kerak; mos parcha topilmagan mavzular esa
+ * jim qolmasligi kerak, chunki tuzatish yo'li aniq (kitobdagi mavzu nomi
+ * mavzular rejasidagidan farq qilsa, qidiruv uni topa olmaydi).
+ *
+ * ⚠️ BITTA JOYDA: uchta yo'l (bilim, reading, writing) AYNI hisobotni
+ * qaytaradi — nusxa bo'lsa, biriga qo'shilgan ogohlantirish qolganlarida
+ * tushib qolardi.
+ */
+function _groundingReport(grounding, items, warnings, subject) {
+  const fromBooks = items.filter((item) => item.sourceBookId).length;
+
+  if (grounding.available) {
+    warnings.push(
+      `${subject.name}: ${grounding.groundedCount}/${grounding.totalTopics} mavzuga manba topildi` +
+        ` — ${fromBooks} ta savol kitob/test matnidan yozildi`,
+    );
+    const missing = grounding.totalTopics - grounding.groundedCount;
+    if (missing > 0) {
+      warnings.push(
+        `${subject.name}: ${missing} ta mavzuga mos parcha topilmadi — ular umumiy bilim bilan yozildi` +
+          " (kitobdagi mavzu nomi rejadagi nom bilan bir xil bo'lsa, parcha topiladi)",
+      );
+    }
+  }
+
+  return {
+    available: grounding.available,
+    groundedTopics: grounding.groundedCount,
+    totalTopics: grounding.totalTopics,
+    books: grounding.books,
+    fromBooks,
+  };
+}
+
+async function _ask(system, user, { count, extraTokens = 0, raw = false }) {
   if (!aiProvider.isConfigured()) return null;
 
   /**
@@ -418,7 +653,11 @@ async function _ask(system, user, { count }) {
         ],
         temperature: TEMPERATURE,
         // Savol + 4 variant + izoh ≈ 300 token; zaxira bilan.
-        max_tokens: Math.min(400 * count + 500, 8000),
+        // ⚠️ `extraTokens` — reading uchun: javobda savollardan tashqari
+        // MATNNING O'ZI ham bor (320 so'zgacha ≈ 500 token) va chegara
+        // oshirilmasa javob matnning o'rtasida kesilib, butun paket
+        // yo'qolardi.
+        max_tokens: Math.min(400 * count + 500 + extraTokens, 8000),
       },
       { timeout: AI_TIMEOUT_MS, label: "DiagnosticAI" },
     );
@@ -428,6 +667,9 @@ async function _ask(system, user, { count }) {
   }
 
   if (!result) return null;
+  // ⚠️ `raw` — reading javobi `{ passage, questions }` shaklida keladi va
+  // uni butunligicha tekshirish kerak (matnsiz savollar tashlanadi).
+  if (raw) return result.data || null;
   return Array.isArray(result.data?.questions) ? result.data.questions : [];
 }
 
@@ -507,6 +749,341 @@ function planBatches({ topics, counts, sourceByOrder = null }) {
 }
 
 /**
+ * READING PAKETLARI — har paketda BITTA matn va unga 3–5 savol.
+ *
+ * ⚠️ HAR PAKETGA O'Z MAVZUSI: bitta matnga ikki mavzuning savolini
+ * qo'shish "savol javobi matnda bo'lsin" qoidasini buzardi — ikkinchi
+ * mavzu matnda yo'q.
+ *
+ * ⚠️ SAVOLLAR TENG TAQSIMLANADI: 8 savol so'ralsa 5+3 emas, 4+4 bo'ladi.
+ * Keskin farq o'quvchiga "biri uzun, biri qisqa" matn berardi, holbuki
+ * ikkalasi ham bir xil darajadagi reading topshirig'i.
+ *
+ * @param {object} params
+ * @param {Array} params.topics
+ * @param {{easy: number, medium: number, hard: number}} params.counts
+ * @param {Map<number, string|null>} [params.sourceByOrder]
+ * @returns {Array<{levelKey: string, grounding: string|null, topic: object, count: number}>}
+ */
+function planReadingBatches({ topics, counts, sourceByOrder = null }) {
+  const batches = [];
+
+  for (const levelKey of LEVEL_KEYS) {
+    const want = Number(counts?.[levelKey]) || 0;
+    if (want <= 0) continue;
+
+    const passages = Math.max(1, Math.ceil(want / READING_QUESTIONS_PER_PASSAGE.max));
+    const perPassage = Math.floor(want / passages);
+    let leftover = want % passages;
+
+    // Mavzular oraliq bo'ylab teng tanlanadi (bank tanlovi bilan AYNI
+    // yordamchi — ikkinchi taqsimot mantig'i yozilmaydi).
+    const spread = spreadTopics(topics, passages);
+
+    spread.forEach((entry, index) => {
+      const count = perPassage + (leftover > 0 ? 1 : 0);
+      if (leftover > 0) leftover -= 1;
+      if (count <= 0) return;
+      batches.push({
+        levelKey,
+        grounding: sourceByOrder?.get(entry.topic.order) || null,
+        topic: entry.topic,
+        count,
+        index,
+      });
+    });
+  }
+
+  return batches;
+}
+
+/**
+ * WRITING PAKETLARI — har darajada BITTA so'rov.
+ *
+ * ⚠️ Topshiriqlar soni baribir kichik (`MAX_WRITING_TASKS` — 4), ya'ni
+ * ularni bo'lish ortiqcha model chaqiruvi degani. Bitta so'rovda
+ * so'ralganda model topshiriqlarni BIR-BIRIDAN FARQLI qilib yozadi
+ * (prompt shuni talab qiladi) — alohida so'rovlarda esa u oldingisini
+ * ko'rmay, deyarli bir xil ikki topshiriq berardi.
+ */
+function planWritingBatches({ topics, counts, sourceByOrder = null }) {
+  const batches = [];
+
+  for (const levelKey of LEVEL_KEYS) {
+    const want = Number(counts?.[levelKey]) || 0;
+    if (want <= 0) continue;
+
+    const spread = spreadTopics(topics, want);
+    // Manba turi bo'yicha ajratish (umumiy yo'ldagi AYNI qoida: shart
+    // ikki xil bo'lgani uchun bitta so'rovda aralashtirilmaydi).
+    const byGrounding = new Map();
+    for (const entry of spread) {
+      const key = sourceByOrder?.get(entry.topic.order) || "";
+      if (!byGrounding.has(key)) byGrounding.set(key, []);
+      byGrounding.get(key).push(entry);
+    }
+
+    for (const [key, entries] of byGrounding) {
+      batches.push({ levelKey, grounding: key || null, entries });
+    }
+  }
+
+  return batches;
+}
+
+/**
+ * READING — har matn uchun bitta model chaqiruvi.
+ *
+ * ⚠️ MATN VA SAVOLLAR AJRALMAS: javobda matn bo'lmasa savollar ham
+ * tashlanadi (`_validateReading`). Matnsiz reading savoli o'quvchi
+ * ekranida "nima haqida?" bo'lib turardi.
+ *
+ * ⚠️ MATN BAZAGA SHU YERDA YOZILMAYDI: u `passageKey` bilan belgilanadi va
+ * `diagnosticQuestion.service.js` savollar bilan BITTA o'tishda yozadi —
+ * aks holda model javobi yaroqsiz chiqqanda bazada yetim matn qolardi.
+ *
+ * @returns {Promise<{items: Array, warnings: Array<string>, requests: number}>}
+ */
+async function _generateReading({
+  subject,
+  grade,
+  topics,
+  counts,
+  language,
+  seenText,
+  budget,
+  grounding,
+  sourceByOrder,
+}) {
+  const batches = planReadingBatches({ topics, counts, sourceByOrder });
+  const items = [];
+  const warnings = [];
+  const dropped = {};
+  let requests = 0;
+
+  for (const batch of batches) {
+    if (budget.value <= 0) {
+      warnings.push(
+        `${subject.name}: AI chaqiruvlari chegarasiga yetildi — qolgan reading matnlari yozilmadi`,
+      );
+      break;
+    }
+
+    const topic = batch.topic;
+    const hit = batch.grounding ? grounding.byOrder.get(topic.order) : null;
+    const allowedOrders = new Set([topic.order]);
+
+    budget.value -= 1;
+    requests += 1;
+
+    const raw = await _ask(
+      _readingSystemPrompt({
+        subjectName: subject.name,
+        grade,
+        levelKey: batch.levelKey,
+        count: batch.count,
+        language,
+        grounding: batch.grounding,
+      }),
+      _userPrompt([{ topic, count: batch.count }], {
+        groundingByOrder: batch.grounding ? grounding.byOrder : null,
+        charsPerTopic: GROUNDING_MAX_CHARS_PER_TOPIC,
+      }),
+      // ⚠️ Matn ham javobda keladi — token chegarasi oshiriladi.
+      { count: batch.count, extraTokens: 1200, raw: true },
+    );
+
+    if (!raw) continue;
+
+    const result = _validateReading(raw, { allowedOrders, levelKey: batch.levelKey });
+    if (!result.ok) {
+      dropped[result.reason] = (dropped[result.reason] || 0) + 1;
+      continue;
+    }
+
+    /**
+     * ⚠️ MATNNING O'ZI HAM TAKRORGA TEKSHIRILADI: model bir xil mavzuga
+     * ikki marta deyarli bir xil matn yozishi odatiy hol va o'quvchi
+     * bitta testda o'sha matnni ikki marta o'qib chiqardi.
+     */
+    const passageKey = normalizeText(result.passage.text).slice(0, 200);
+    if (!passageKey || seenText.has(passageKey)) {
+      dropped["takror matn"] = (dropped["takror matn"] || 0) + 1;
+      continue;
+    }
+    seenText.add(passageKey);
+
+    const ref = `p${batch.levelKey}-${batch.index}-${items.length}`;
+    let written = 0;
+
+    for (const question of result.questions) {
+      const key = normalizeText(question.text);
+      if (!key || seenText.has(key)) {
+        dropped.takror = (dropped.takror || 0) + 1;
+        continue;
+      }
+      seenText.add(key);
+
+      items.push({
+        subjectId: subject.id,
+        topicId: topic.id || null,
+        topicOrder: topic.order,
+        topicName: topic.name || null,
+        grade: grade ?? null,
+        language,
+        skill: "reading",
+        text: question.text,
+        type: question.type,
+        difficulty: question.difficulty,
+        explanation: question.explanation,
+        options: question.options,
+        sourceBookId: hit?.grounded ? hit.bookId : null,
+        // Matn bir marta yoziladi, savollar unga shu kalit bilan bog'lanadi.
+        passageKey: ref,
+        passage: { ...result.passage, sourceBookId: hit?.grounded ? hit.bookId : null },
+      });
+      written += 1;
+    }
+
+    if (written < batch.count) {
+      warnings.push(
+        `${subject.name} · ${LEVEL_KEY_LABELS[batch.levelKey]} reading: ` +
+          `${batch.count} ta so'raldi, ${written} ta savol yozildi`,
+      );
+    }
+  }
+
+  const reasons = Object.entries(dropped)
+    .filter(([, n]) => n > 0)
+    .map(([reason, n]) => `${reason}: ${n}`);
+  if (reasons.length) {
+    warnings.push(`${subject.name} · reading: tashlangan javoblar — ${reasons.join(", ")}`);
+  }
+
+  return { items, warnings, requests };
+}
+
+/**
+ * WRITING — har darajada bitta model chaqiruvi, natijada `essay` savollar.
+ *
+ * ⚠️ TO'G'RI JAVOB YO'Q va bu xato EMAS: insho avtomat baholanmaydi, ball
+ * maxrajiga kirmaydi va AI faqat izoh yozadi (`diagnosticAttempt`
+ * doktrinasi). Shu sababli bu yo'lda variant tekshiruvi ham yo'q.
+ */
+async function _generateWriting({
+  subject,
+  grade,
+  topics,
+  counts,
+  language,
+  seenText,
+  budget,
+  grounding,
+  sourceByOrder,
+}) {
+  const batches = planWritingBatches({ topics, counts, sourceByOrder });
+  const items = [];
+  const warnings = [];
+  const dropped = {};
+  let requests = 0;
+
+  for (const batch of batches) {
+    if (budget.value <= 0) {
+      warnings.push(
+        `${subject.name}: AI chaqiruvlari chegarasiga yetildi — qolgan topshiriqlar yozilmadi`,
+      );
+      break;
+    }
+
+    const want = batch.entries.reduce((sum, entry) => sum + entry.count, 0);
+    const allowedOrders = new Set(batch.entries.map((entry) => entry.topic.order));
+
+    budget.value -= 1;
+    requests += 1;
+
+    const raw = await _ask(
+      _writingSystemPrompt({
+        subjectName: subject.name,
+        grade,
+        levelKey: batch.levelKey,
+        count: want,
+        language,
+        grounding: batch.grounding,
+      }),
+      _userPrompt(batch.entries, {
+        groundingByOrder: batch.grounding ? grounding.byOrder : null,
+        charsPerTopic: GROUNDING_MAX_CHARS_PER_TOPIC,
+      }),
+      { count: want, raw: true },
+    );
+
+    const tasks = Array.isArray(raw?.tasks) ? raw.tasks : null;
+    if (!tasks) continue;
+
+    let written = 0;
+    for (const candidate of tasks) {
+      if (written >= want) break;
+
+      const result = _validateWriting(candidate, {
+        allowedOrders,
+        levelKey: batch.levelKey,
+      });
+      if (!result.ok) {
+        dropped[result.reason] = (dropped[result.reason] || 0) + 1;
+        continue;
+      }
+
+      const key = normalizeText(result.question.text);
+      if (!key || seenText.has(key)) {
+        dropped.takror = (dropped.takror || 0) + 1;
+        continue;
+      }
+      seenText.add(key);
+
+      const topic = batch.entries.find(
+        (entry) => entry.topic.order === result.question.topicOrder,
+      )?.topic;
+      const hit = batch.grounding
+        ? grounding.byOrder.get(result.question.topicOrder)
+        : null;
+
+      items.push({
+        subjectId: subject.id,
+        topicId: topic?.id || null,
+        topicOrder: result.question.topicOrder,
+        topicName: topic?.name || null,
+        grade: grade ?? null,
+        language,
+        skill: "writing",
+        text: result.question.text,
+        type: result.question.type,
+        difficulty: result.question.difficulty,
+        explanation: result.question.explanation,
+        options: [],
+        sourceBookId: hit?.grounded ? hit.bookId : null,
+      });
+      written += 1;
+    }
+
+    if (written < want) {
+      warnings.push(
+        `${subject.name} · ${LEVEL_KEY_LABELS[batch.levelKey]} writing: ` +
+          `${want} ta so'raldi, ${written} ta topshiriq yozildi`,
+      );
+    }
+  }
+
+  const reasons = Object.entries(dropped)
+    .filter(([, n]) => n > 0)
+    .map(([reason, n]) => `${reason}: ${n}`);
+  if (reasons.length) {
+    warnings.push(`${subject.name} · writing: tashlangan javoblar — ${reasons.join(", ")}`);
+  }
+
+  return { items, warnings, requests };
+}
+
+/**
  * BITTA TAQSIMOT QATORI UCHUN SAVOLLAR YOZADI.
  *
  * @param {object} params
@@ -525,6 +1102,7 @@ async function generateForRow({
   topics,
   counts,
   language = "uz",
+  skill = "general",
   seenText = new Set(),
   budget = { value: MAX_REQUESTS_PER_BUILD },
   books = null,
@@ -548,6 +1126,9 @@ async function generateForRow({
     grade,
     topics,
     cache: books || undefined,
+    // ⚠️ KO'NIKMA MANBA TARTIBINI o'zgartiradi: reading uchun avval
+    // "reading" to'plami, writing uchun "writing" (`KIND_PRIORITY`).
+    skill,
   });
 
   /** Mavzu → manba turi (`"book"` / `"test"` / `null`). */
@@ -555,6 +1136,45 @@ async function generateForRow({
   for (const topic of topics) {
     const hit = grounding.byOrder.get(topic.order);
     sourceByOrder.set(topic.order, hit?.grounded ? hit.sourceKind || "book" : null);
+  }
+
+  /**
+   * ⚠️ READING VA WRITING ALOHIDA YO'LDAN KETADI: ularning javob shakli
+   * boshqa (`{ passage, questions }` va `{ tasks }`), savol turi boshqa
+   * (`essay`) va paketlash qoidasi boshqa (bitta matnga 3–5 savol).
+   * Ularni umumiy tsiklga tiqishtirish har bir bosqichda `if (skill)`
+   * shoxlanishi degani edi — qoidalar bir-biriga chalkashib ketardi.
+   */
+  if (skill === "reading" || skill === "writing") {
+    const special =
+      skill === "reading"
+        ? await _generateReading({
+            subject,
+            grade,
+            topics,
+            counts,
+            language,
+            seenText,
+            budget,
+            grounding,
+            sourceByOrder,
+          })
+        : await _generateWriting({
+            subject,
+            grade,
+            topics,
+            counts,
+            language,
+            seenText,
+            budget,
+            grounding,
+            sourceByOrder,
+          });
+
+    return {
+      ...special,
+      grounding: _groundingReport(grounding, special.items, special.warnings, subject),
+    };
   }
 
   const batches = planBatches({ topics, counts, sourceByOrder });
@@ -696,39 +1316,11 @@ async function generateForRow({
     warnings.push(`${subject.name}: tashlangan javoblar — ${reasons.join(", ")}`);
   }
 
-  /**
-   * ⚠️ KITOB ISHLATILGANI (va ishlatilmagani) OCHIQ AYTILADI. "Kitob
-   * yuklab qo'ydim" degan odam savollar haqiqatan kitobdan yozilganini
-   * KO'RISHI kerak; mos parcha topilmagan mavzular esa jim qolmasligi
-   * kerak, chunki tuzatish yo'li aniq (kitobdagi mavzu nomi mavzular
-   * rejasidagidan farq qilsa, qidiruv uni topa olmaydi).
-   */
-  if (grounding.available) {
-    const fromBooks = items.filter((item) => item.sourceBookId).length;
-    warnings.push(
-      `${subject.name}: ${grounding.groundedCount}/${grounding.totalTopics} mavzuga manba topildi` +
-        ` — ${fromBooks} ta savol kitob/test matnidan yozildi`,
-    );
-    const missing = grounding.totalTopics - grounding.groundedCount;
-    if (missing > 0) {
-      warnings.push(
-        `${subject.name}: ${missing} ta mavzuga mos parcha topilmadi — ular umumiy bilim bilan yozildi` +
-          " (kitobdagi mavzu nomi rejadagi nom bilan bir xil bo'lsa, parcha topiladi)",
-      );
-    }
-  }
-
   return {
     items,
     warnings,
     requests,
-    grounding: {
-      available: grounding.available,
-      groundedTopics: grounding.groundedCount,
-      totalTopics: grounding.totalTopics,
-      books: grounding.books,
-      fromBooks: items.filter((item) => item.sourceBookId).length,
-    },
+    grounding: _groundingReport(grounding, items, warnings, subject),
   };
 }
 
@@ -745,9 +1337,15 @@ module.exports = {
   isEnabled,
   assertEnabled,
   planBatches,
+  planReadingBatches,
+  planWritingBatches,
   generateForRow,
   _validate,
+  _validateReading,
+  _validateWriting,
   _systemPrompt,
+  _readingSystemPrompt,
+  _writingSystemPrompt,
   _userPrompt,
   _cleanExcerpt,
 };
