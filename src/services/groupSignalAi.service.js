@@ -28,7 +28,7 @@
  * uzoqlashtirardi.
  */
 
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
 
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
@@ -44,7 +44,6 @@ const MODEL = "gpt-5.4-nano";
 
 /** Bitta chaqiruvning eng uzun umri va qayta urinishlar soni. */
 const AI_TIMEOUT_MS = 60000;
-const AI_MAX_RETRIES = 1;
 
 /**
  * Bitta so'rovga ketadigan eng ko'p xabar.
@@ -76,20 +75,13 @@ const SIGNAL_KINDS = new Set(["complaint", "suggestion", "question"]);
 /** Jiddiylik darajalari. */
 const SEVERITIES = new Set(["low", "normal", "high"]);
 
-let _client = null;
-
 /**
- * ⚠️ Kalit bo'lmasa `null` — xato EMAS. Bu fon ishi va AI'siz tizim
+ * ⚠️ Provayder bo'lmasa `false` — xato EMAS. Bu fon ishi va AI'siz tizim
  * o'z ishini davom ettiraveradi (guruh kuzatuvi shunchaki ishlamaydi).
+ *
+ * ⚠️ Asosiy yoki ZAXIRA — bittasi yetadi (`aiProvider.service.js`).
  */
-function _getClient() {
-  if (!config.openaiApiKey) return null;
-  if (!_client) _client = new OpenAI({ apiKey: config.openaiApiKey });
-  return _client;
-}
-
-/** AI yoqilganmi — job shuni tekshirib, bo'sh aylanmaydi. */
-const isEnabled = () => Boolean(config.openaiApiKey);
+const isEnabled = () => aiProvider.isConfigured();
 
 /**
  * TIZIM PROMPTI.
@@ -230,17 +222,18 @@ function _normalizeSignal(raw, byMessageId) {
  * @returns {Promise<{signals: object[], model: string}|null>} nosozlikda `null`
  */
 async function analyze(messages) {
-  const client = _getClient();
-  if (!client || !messages?.length) return null;
+  if (!aiProvider.isConfigured() || !messages?.length) return null;
 
   const batch = messages.slice(0, MAX_MESSAGES_PER_CALL);
   const byMessageId = new Map(batch.map((m) => [m.messageId, m]));
 
   let completion;
   try {
-    completion = await client.chat.completions.create(
+    // ⚠️ Asosiy provayderda AYNAN `MODEL` so'raladi (bu modul uni ataylab
+    // tanlagan); zaxirada esa o'sha xizmatning o'z modeli ishlaydi —
+    // `aiProvider.service.js`.
+    completion = await aiProvider.createChatCompletion(
       {
-        model: MODEL,
         messages: [
           { role: "system", content: SYSTEM_PROMPT },
           { role: "user", content: _buildUserText(batch) },
@@ -250,7 +243,7 @@ async function analyze(messages) {
         // qilmaydi va so'rov 400 bilan rad etilardi.
         max_completion_tokens: MAX_OUTPUT_TOKENS,
       },
-      { timeout: AI_TIMEOUT_MS, maxRetries: AI_MAX_RETRIES },
+      { timeout: AI_TIMEOUT_MS, primaryModel: MODEL, label: "GroupSignal" },
     );
   } catch (error) {
     logger.warn(`[GroupSignal] AI chaqiruvi muvaffaqiyatsiz: ${error.message}`);

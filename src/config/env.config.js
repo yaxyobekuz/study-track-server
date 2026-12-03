@@ -179,8 +179,31 @@ const config = {
   // AI (OpenAI) - savol generatsiyasi uchun (ixtiyoriy)
   openaiApiKey: process.env.OPENAI_API_KEY,
   openaiModel: process.env.OPENAI_MODEL || "gpt-4o-mini",
+  // Asosiy provayderning manzili. Bo'sh bo'lsa SDK o'z sukutini oladi
+  // (api.openai.com) — mahalliy proksi orqali ishlashi uchun ochib qo'yilgan.
+  openaiBaseUrl: process.env.OPENAI_BASE_URL || "",
   aiMaxQuestionsPerRequest:
     parseInt(process.env.AI_MAX_QUESTIONS_PER_REQUEST, 10) || 20,
+
+  // ── AI ZAXIRA PROVAYDERI ────────────────────────────────
+  // Asosiy provayder javob bermasa (tarmoq, limit, kalit muddati, 5xx),
+  // AYNI so'rov shu manzilga yuboriladi. Foydalanuvchi buni BILMAYDI:
+  // javob shakli bir xil, hech qanday "zaxiraga o'tdik" xabari yo'q.
+  // Mantig'i — `services/aiProvider.service.js`.
+  //
+  // ⚠️ KALIT SUKUT BO'YICHA YOZILMAYDI: manzil va model nomi sir emas,
+  // kalit esa faqat `.env` dan keladi. Kalit bo'lmasa zaxira o'chiq va
+  // tizim avvalgidek faqat asosiy provayder bilan ishlaydi.
+  aiFallbackBaseUrl:
+    process.env.AI_FALLBACK_BASE_URL || "https://api.vircity.uz/v1",
+  aiFallbackApiKey: process.env.AI_FALLBACK_API_KEY || "",
+  aiFallbackModel: process.env.AI_FALLBACK_MODEL || "qwen3.5:122b",
+  // ⚠️ Zaxira TEZ bo'lishi kerak: u allaqachon birinchi urinish
+  // yiqilgandan keyin chaqirilyapti va foydalanuvchi kutib turibdi.
+  aiFallbackTimeoutMs:
+    parseInt(process.env.AI_FALLBACK_TIMEOUT_MS, 10) || 45000,
+  aiPrimaryTimeoutMs:
+    parseInt(process.env.AI_PRIMARY_TIMEOUT_MS, 10) || 60000,
 
   // Firebase Cloud Messaging — mobil ilovaga push (ixtiyoriy).
   // Service account JSON'ining base64 ko'rinishi: fayl diskda turmaydi va

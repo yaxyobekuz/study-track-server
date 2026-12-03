@@ -19,7 +19,7 @@
  * bilan bir xil doktrina).
  */
 
-const OpenAI = require("openai");
+const aiProvider = require("./aiProvider.service");
 const prisma = require("../config/prisma");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
@@ -43,60 +43,37 @@ const AI_TIMEOUT_MS = 45000;
 const AI_MAX_RETRIES = 1;
 const TEMPERATURE = 0.4;
 
-let _client = null;
-
-/**
- * ⚠️ `null` QAYTARADI, XATO OTMAYDI (`academicInsight.service.js` bilan
- * bir xil siyosat): AI bu modulda qo'shimcha qatlam va uning yo'qligi
- * normal ish rejimi. `ai.service.js` dagi `_getClient` esa xato otadi —
- * u yerda foydalanuvchi "savol generatsiya qil" tugmasini bosgan va
- * javobsiz qolmasligi kerak.
- */
-function _getClient() {
-  if (!config.openaiApiKey) return null;
-  if (!_client) _client = new OpenAI({ apiKey: config.openaiApiKey });
-  return _client;
-}
-
 /**
  * Modeldan JSON so'raydi. Har qanday nosozlikda `null` — chaqiruvchi
  * heuristikaga tushadi.
  */
 async function _askJson(system, user, { maxTokens = 1200 } = {}) {
-  const client = _getClient();
-  if (!client) return null;
+  /**
+   * ⚠️ `null` QAYTARADI, XATO OTMAYDI (`academicInsight.service.js` bilan
+   * bir xil siyosat): AI bu modulda qo'shimcha qatlam va uning yo'qligi
+   * normal ish rejimi — chaqiruvchi heuristikaga tushadi.
+   *
+   * ⚠️ QAYSI PROVAYDER JAVOB BERGANI BU YERDA BILINMAYDI. Asosiysi
+   * yiqilsa, `aiProvider` ayni so'rovni zaxiraga yuboradi va biz baribir
+   * `{data, model}` olamiz.
+   */
+  if (!aiProvider.isConfigured()) return null;
 
   const settings = await getDiagnosticSettings();
   if (!settings.aiEnabled) return null;
 
   try {
-    const completion = await client.chat.completions.create(
+    return await aiProvider.createJsonCompletion(
       {
-        model: config.openaiModel,
         messages: [
           { role: "system", content: system },
           { role: "user", content: user },
         ],
-        response_format: { type: "json_object" },
         temperature: TEMPERATURE,
         max_tokens: maxTokens,
       },
-      { timeout: AI_TIMEOUT_MS, maxRetries: AI_MAX_RETRIES },
+      { timeout: AI_TIMEOUT_MS, label: "DiagnosticAI" },
     );
-
-    const choice = completion.choices?.[0];
-    // ⚠️ Kesilgan javob PARSE QILINMAYDI. Yarim JSON ba'zan yaroqli
-    // ko'rinadi (massiv yopilib qolgan) va yarim ro'yxat to'liq javob
-    // bo'lib chiqardi.
-    if (choice?.finish_reason === "length") {
-      logger.warn("Diagnostika AI javobi token chegarasida kesildi");
-      return null;
-    }
-
-    const content = choice?.message?.content;
-    if (!content) return null;
-
-    return { data: JSON.parse(content), model: config.openaiModel };
   } catch (error) {
     logger.warn(`Diagnostika AI chaqiruvi muvaffaqiyatsiz: ${error.message}`);
     return null;
@@ -885,9 +862,12 @@ async function essayCoach(text) {
 async function getAiStatus() {
   const settings = await getDiagnosticSettings();
   return {
-    configured: Boolean(config.openaiApiKey),
-    enabled: settings.aiEnabled && Boolean(config.openaiApiKey),
-    model: config.openaiApiKey ? config.openaiModel : null,
+    // ⚠️ Zaxira provayder ham "sozlangan" hisoblanadi: panel "AI yo'q"
+    // deb turgan paytda aslida savol yozilayotgan bo'lsa, admin sozlamani
+    // bekordan-bekor tuzatib yurardi.
+    configured: aiProvider.isConfigured(),
+    enabled: settings.aiEnabled && aiProvider.isConfigured(),
+    model: aiProvider.isConfigured() ? config.openaiModel : null,
   };
 }
 
