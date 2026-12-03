@@ -61,17 +61,22 @@ const listBooks = asyncHandler(async (req, res) => {
  * ⚠️ YORLIQLAR SERVERDAN: panelda nusxa yuritilsa, yangi tur qo'shilganda
  * ikkisi bir-biridan uzoqlashardi (`dates.md` dagi "yagona manba" mulohazasi).
  *
+ * ⚠️ `subjectId` BERILSA TURLAR SHU FANGA KESILADI (`education.md` §17):
+ * reading/writing faqat "Reading / Writing testlari" yoqilgan fanga
+ * (amalda — ingliz tiliga) yuklanadi. Qaror SERVERDA bo'lgani uchun
+ * panelda ikkinchi nusxa yuritilmaydi va eskirgan ekran ham ortiqcha
+ * tanlovni ko'rsata olmaydi.
+ *
  * @route GET /api/diagnostic-books/meta
  * @access `diagnostics.view`
  */
 const getMeta = asyncHandler(async (req, res) => {
+  const kinds = await bookService.listKindsForSubject(req.query.subjectId);
+
   res.json({
     success: true,
     data: {
-      kinds: bookService.KINDS.map((key) => ({
-        key,
-        label: bookService.KIND_LABELS[key],
-      })),
+      kinds,
       languages: TEACHING_LANGUAGES.map((key) => ({
         key,
         label: TEACHING_LANGUAGE_LABELS[key],

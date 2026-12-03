@@ -36,7 +36,13 @@ const SUBJECT = "s".repeat(24);
 /** Bazadagi manbalar va bo'laklar — har test o'zi to'ldiradi. */
 const db = { books: [], chunks: [] };
 
+/** Fanning "Reading / Writing testlari" belgisi — test o'zi qo'yadi. */
+const subjects = new Map();
+
 fakeModule("../src/config/prisma", {
+  subject: {
+    findUnique: async ({ where }) => subjects.get(where.id) || null,
+  },
   subjectBook: {
     findMany: async ({ where, select }) => {
       const rows = db.books.filter((book) => {
@@ -356,4 +362,58 @@ test("bazadan o'qish yiqilsa savol yozish TO'XTAMAYDI", async () => {
 
   assert.equal(result.available, false, "xato o'rniga 'kitob yo'q' natijasi");
   assert.equal(result.groundedCount, 0);
+});
+
+// ═══════════════════════════════════════════════
+// QAYSI MANBA TURLARI OCHIQ
+// ═══════════════════════════════════════════════
+
+/**
+ * ⚠️ RO'YXAT SERVERDA KESILADI, panelda EMAS. Panelda nusxa yuritilganda
+ * eskirgan ekran reading/writing ni boshqa fanlarda ham ko'rsatib turardi
+ * — aynan shunday bo'lgan ham.
+ */
+const bookService = require("../src/services/subjectBook.service");
+
+const ENGLISH = "e".repeat(24);
+const OTHER = "o".repeat(24);
+subjects.set(ENGLISH, { skillTests: true });
+subjects.set(OTHER, { skillTests: false });
+
+test("turlar: belgisi yoqilgan fanda reading/writing ochiq", async () => {
+  const kinds = await bookService.listKindsForSubject(ENGLISH);
+  assert.deepEqual(
+    kinds.map((kind) => kind.key),
+    ["book", "reading", "writing"],
+  );
+});
+
+test("turlar: boshqa fanda FAQAT kitob qoladi", async () => {
+  const kinds = await bookService.listKindsForSubject(OTHER);
+  assert.deepEqual(
+    kinds.map((kind) => kind.key),
+    ["book"],
+  );
+});
+
+test("turlar: fan tanlanmaganda hammasi qaytadi (ro'yxat filtri uchun)", async () => {
+  const kinds = await bookService.listKindsForSubject();
+  assert.deepEqual(
+    kinds.map((kind) => kind.key),
+    ["book", "reading", "writing"],
+  );
+});
+
+test("yuklash: belgisi yo'q fanga reading manbasi RAD ETILADI", async () => {
+  // ⚠️ Darvoza SERVERDA: panelda tanlovni yashirish yetmaydi — eskirgan
+  // oyna yoki qo'lda yuborilgan so'rov baribir o'tib ketardi.
+  await assert.rejects(
+    () =>
+      bookService.uploadBook(
+        { subjectId: OTHER, language: "uz", kind: "reading" },
+        { path: "/tmp/x", size: 10, originalname: "a.pdf", mimetype: "application/pdf" },
+        "a".repeat(24),
+      ),
+    /Reading \/ Writing testlari yoqilmagan/,
+  );
 });
