@@ -35,6 +35,7 @@ const {
   needsOptions,
   normalizeText,
 } = require("../helpers/diagnostic.helpers");
+const { SKILLS } = require("../helpers/diagnosticBlueprint.helpers");
 
 const QUESTION_TYPES = [...AUTO_GRADED_TYPES, "essay"];
 const STATUSES = ["draft", "review", "approved", "archived"];
@@ -347,6 +348,11 @@ const QUESTION_INCLUDE = {
    * bo'lsa, va'da ham bo'lmaydi.
    */
   sourceBook: { select: { id: true, title: true, kind: true } },
+  /**
+   * ⚠️ READING MATNI SAVOL BILAN BIRGA KELADI: moderator savolni matnsiz
+   * ko'rib, "javobi yo'q" deb rad etardi — javob aynan matnda.
+   */
+  passage: { select: { id: true, title: true, text: true, wordCount: true } },
 };
 
 /**
@@ -402,6 +408,8 @@ async function listQuestions(query = {}, pagination) {
   }
   if (query.authorId) where.authorId = query.authorId;
   if (query.source && SOURCES.includes(query.source)) where.source = query.source;
+  // KO'NIKMA kesimi — "reading savollari", "writing topshiriqlari".
+  if (query.skill && SKILLS.includes(query.skill)) where.skill = query.skill;
   // ⚠️ "Shu kitobdan yozilgan savollar" kesimi: manbani o'chirishdan
   // oldin nimaga ta'sir qilishini ko'rish uchun ham kerak.
   if (query.sourceBookId) where.sourceBookId = String(query.sourceBookId);
@@ -1305,6 +1313,45 @@ async function createGeneratedQuestions(items, { authorId }) {
   let duplicates = 0;
   let counter = await _nextCodeCounter();
 
+  /**
+   * READING MATNLARI — HAR KALIT UCHUN BIR MARTA YOZILADI.
+   *
+   * ⚠️ MATN SAVOLGA NUSXALANMAYDI (`DiagnosticPassage`): bitta matnga
+   * 3–5 savol bog'lanadi va o'quvchi ekranida u BIR MARTA chiqadi. Har
+   * savolga nusxalansa, o'sha matn testda besh marta ko'rinardi.
+   *
+   * ⚠️ MATN SAVOLLARDAN OLDIN YOZILADI, lekin FAQAT kerak bo'lsa: model
+   * javobi yaroqsiz chiqqan paket bu yergacha yetib kelmaydi
+   * (`diagnosticAiQuestion.service.js` tekshiruvdan o'tkazadi), ya'ni
+   * bazada yetim matn qolmaydi.
+   */
+  const passageIdByKey = new Map();
+  for (const item of list) {
+    if (!item.passageKey || !item.passage?.text) continue;
+    if (passageIdByKey.has(item.passageKey)) continue;
+    try {
+      const passage = await prisma.diagnosticPassage.create({
+        data: {
+          subjectId: item.subjectId,
+          language: item.language || "en",
+          grade: item.grade ?? null,
+          title: item.passage.title,
+          text: item.passage.text,
+          wordCount: item.passage.wordCount || 0,
+          sourceBookId: item.passage.sourceBookId || null,
+          authorId,
+        },
+        select: { id: true },
+      });
+      passageIdByKey.set(item.passageKey, passage.id);
+    } catch (error) {
+      // ⚠️ MATN YOZILMASA SAVOLLARI HAM YOZILMAYDI (pastda): matnsiz
+      // reading savolini o'quvchiga ko'rsatib bo'lmaydi.
+      errors.push(`Reading matni saqlanmadi: ${_saveErrorMessage(error)}`);
+      passageIdByKey.set(item.passageKey, null);
+    }
+  }
+
   for (const item of list) {
     const key = `${item.subjectId}::${normalizeText(item.text)}`;
     if (seen.has(key)) {
@@ -1312,6 +1359,12 @@ async function createGeneratedQuestions(items, { authorId }) {
       continue;
     }
     seen.add(key);
+
+    // ⚠️ MATNSIZ READING SAVOLI YOZILMAYDI: u o'quvchi ekranida "nima
+    // haqida?" bo'lib turardi (matn yozilmagan bo'lsa sabab yuqorida
+    // `errors` ga tushgan).
+    const passageId = item.passageKey ? passageIdByKey.get(item.passageKey) : null;
+    if (item.passageKey && !passageId) continue;
 
     let saved = false;
     for (let attempt = 0; attempt < 3 && !saved; attempt += 1) {
@@ -1339,6 +1392,9 @@ async function createGeneratedQuestions(items, { authorId }) {
              * tekshirishning yagona yo'li shu ustun.
              */
             sourceBookId: item.sourceBookId || null,
+            // KO'NIKMA — `general` / `reading` / `writing` (`education.md` §17).
+            skill: item.skill || "general",
+            passageId: passageId || null,
             authorId,
             options: {
               create: (item.options || []).map((opt, index) => ({

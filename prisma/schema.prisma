@@ -869,6 +869,7 @@ model Subject {
   diagnosticQuestions DiagnosticQuestion[]
   certificateTracks   CertificateTrack[]
   books               SubjectBook[]
+  diagnosticPassages  DiagnosticPassage[]
 
   @@map("subjects")
 }
@@ -973,7 +974,7 @@ model SubjectBook {
   /// ⚠️ TUR SARALASH TARTIBINI BELGILAYDI: kitob BIRINCHI o'rinda
   /// ishlatiladi (u mavzuni tushuntiradi), test esa mavzuga kitobdan
   /// parcha topilmaganda. Batafsil — `subjectBookGrounding.service.js`.
-  kind  String @default("book") @db.VarChar(16)
+  kind String @default("book") @db.VarChar(16)
 
   // ── FAYL ────────────────────────────────────
   // ⚠️ `url` YO'Q va bu ataylab: obyekt `private` ACL bilan yuklanadi va
@@ -1014,6 +1015,7 @@ model SubjectBook {
   subject   Subject              @relation(fields: [subjectId], references: [id], onDelete: Cascade)
   chunks    SubjectBookChunk[]
   questions DiagnosticQuestion[]
+  passages  DiagnosticPassage[]
 
   // AI savol yozishda o'qiladigan kesim: "shu fan + til uchun tayyor kitoblar".
   @@index([subjectId, language, status, isActive])
@@ -6840,6 +6842,23 @@ model DiagnosticQuestion {
   // Sinf darajasi (1–11). Mavzu bo'lmagan savol ham sinf bo'yicha filtrlanadi.
   grade     Int?
 
+  /// KO'NIKMA — savol NIMANI o'lchaydi (biznes qarori, 2026-12-03):
+  /// `general` (sukut — bilim savoli), `reading` (o'qib tushunish) yoki
+  /// `writing` (yozma topshiriq).
+  ///
+  /// ⚠️ Prisma enum EMAS, MATN (`subject_books.kind` bilan AYNI qaror):
+  /// yangi ko'nikma (`listening`) qo'shilsa har filial schema'siga
+  /// alohida migratsiya kerak bo'lardi.
+  ///
+  /// ⚠️ `type` BILAN CHALKASHMASIN: `type` — savolning SHAKLI (bitta
+  /// variant, insho, bo'sh joy), `skill` esa NIMA O'LCHANAYOTGANI. Reading
+  /// savoli ham `single` shaklida bo'ladi, farqi — u matnga bog'langan.
+  skill String @default("general") @db.VarChar(16)
+
+  /// Reading savolining MATNI (`DiagnosticPassage`). Faqat `skill:
+  /// "reading"` da to'ladi; bitta matnga bir nechta savol bog'lanadi.
+  passageId String? @map("passage_id") @db.Char(24)
+
   text       String
   type       DiagnosticQuestionType @default(single)
   difficulty DiagnosticLevel        @default(medium)
@@ -6900,6 +6919,7 @@ model DiagnosticQuestion {
   subject          Subject                         @relation(fields: [subjectId], references: [id], onDelete: Cascade)
   topic            Topic?                          @relation(fields: [topicId], references: [id], onDelete: SetNull)
   sourceBook       SubjectBook?                    @relation(fields: [sourceBookId], references: [id], onDelete: SetNull)
+  passage          DiagnosticPassage?              @relation(fields: [passageId], references: [id], onDelete: SetNull)
   options          DiagnosticQuestionOption[]
   testLinks        DiagnosticTestQuestion[]
   studentTestLinks DiagnosticTestStudentQuestion[]
@@ -6911,7 +6931,51 @@ model DiagnosticQuestion {
   @@index([status, usageCount])
   // Moderatsiya navbati: "AI yozgan, hali tasdiqlanmagan savollar".
   @@index([source, status])
+  // Ko'nikma kesimi: "shu fanda nechta reading savoli bor".
+  @@index([subjectId, skill, status])
+  @@index([passageId])
   @@map("diagnostic_questions")
+}
+
+/// READING MATNI — bitta matn, bir nechta savol.
+///
+/// ⚠️ MATN SAVOLGA NUSXALANMAYDI, ALOHIDA QATOR BO'LADI. Har savolga
+/// nusxalansa, o'quvchi ekranida bir xil matn besh marta ko'rinardi va
+/// uning qaysi biri "haqiqiy" ekani noma'lum bo'lardi; bitta joyda
+/// turganda esa savollar matnni BIRGA ulashadi va ekranda u bir marta
+/// chiqadi.
+///
+/// ⚠️ ALOHIDA MODERATSIYA HOLATI YO'Q: matn o'z savollari bilan birga
+/// ko'rib chiqiladi. Hamma savoli rad etilgan matn testga hech qachon
+/// tushmaydi (testga faqat `approved` savol tushadi), ya'ni ikkinchi
+/// darvoza hech narsani himoya qilmasdi.
+model DiagnosticPassage {
+  id        String @id @db.Char(24)
+  subjectId String @map("subject_id") @db.Char(24)
+  language  String @default("en") @db.VarChar(4)
+  grade     Int?
+
+  title     String
+  text      String
+  /// So'zlar soni — o'qish vaqtini baholash va matn uzunligini
+  /// ro'yxatda ko'rsatish uchun (hisoblab yoziladi, kiritilmaydi).
+  wordCount Int    @default(0) @map("word_count")
+
+  /// Matn QAYSI MANBADAN olingani (`subject_books`) — savoldagi
+  /// `sourceBookId` bilan AYNI mulohaza: va'dani tekshirish mumkin
+  /// bo'lishi kerak. `null` — model o'zi yozgan.
+  sourceBookId String? @map("source_book_id") @db.Char(24)
+
+  authorId  String   @map("author_id") @db.Char(24)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  subject    Subject              @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  sourceBook SubjectBook?         @relation(fields: [sourceBookId], references: [id], onDelete: SetNull)
+  questions  DiagnosticQuestion[]
+
+  @@index([subjectId, language])
+  @@map("diagnostic_passages")
 }
 
 model DiagnosticQuestionOption {
@@ -7241,6 +7305,16 @@ model DiagnosticAttemptQuestion {
   explanation     String?
   solution        String?
   acceptedAnswers String[] @map("accepted_answers")
+
+  // ── KO'NIKMA VA READING MATNI (SURAT) ──────
+  // ⚠️ MATN HAM MUHRLANADI, ishora bilan OLINMAYDI: bank keyin
+  // tahrirlansa yoki matn o'chirilsa, o'quvchining o'tgan urinishi
+  // savolsiz-matnsiz qolib, natija sahifasi ma'nosiz bo'lardi
+  // (`questionId` ham shu sababdan FK emas).
+  skill        String  @default("general") @db.VarChar(16)
+  passageId    String? @map("passage_id") @db.Char(24)
+  passageTitle String? @map("passage_title")
+  passageText  String? @map("passage_text")
 
   position Int
 

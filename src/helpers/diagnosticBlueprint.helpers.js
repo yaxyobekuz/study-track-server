@@ -45,6 +45,44 @@ const TOPIC_MODE_LABELS = {
   range: "Mavzular oralig'i",
 };
 
+/**
+ * KO'NIKMA — qator NIMANI o'lchaydi (biznes qarori, 2026-12-03).
+ *
+ * `general` — bilim savoli (sukut, avvalgi xatti-harakat);
+ * `reading` — matn beriladi, savollar o'sha matndan;
+ * `writing` — yozma topshiriq (insho), avtomat baholanmaydi.
+ *
+ * ⚠️ `reading` va `writing` FAQAT INGLIZ TILIDA (`en`) ochiladi. Sinfning
+ * tili `Class.language` dan keladi, ya'ni tekshiruv bu yerda emas, mavzu
+ * qamrovi hal qilingandan KEYIN bo'ladi (`diagnosticTest.service.js`).
+ * Sabab: boshqa tillar uchun bu ko'nikmalar hali kelishilmagan va ularni
+ * jim ravishda ochib qo'yish "ona tilidan insho" degan testni bir
+ * bosishda yaratib berardi.
+ *
+ * ⚠️ `type` BILAN CHALKASHMASIN: `type` — savolning SHAKLI (bitta variant,
+ * insho), `skill` — NIMA O'LCHANAYOTGANI. Reading savoli ham `single`
+ * shaklida bo'ladi, farqi — u matnga bog'langan.
+ */
+const SKILLS = ["general", "reading", "writing"];
+
+const SKILL_LABELS = {
+  general: "Bilim savollari",
+  reading: "Reading (o'qib tushunish)",
+  writing: "Writing (yozma ish)",
+};
+
+/** Shu ko'nikmalar FAQAT quyidagi tillarda ochiladi. */
+const SKILL_LANGUAGES = { reading: ["en"], writing: ["en"] };
+
+/**
+ * WRITING QATORIDA ENG KO'P TOPSHIRIQ.
+ *
+ * ⚠️ Insho avtomat baholanmaydi va har biri o'quvchidan 15–20 daqiqa
+ * oladi: "20 ta insho" degan taqsimot testni topshirib bo'lmaydigan
+ * qilardi va ballga ham umuman ta'sir qilmasdi.
+ */
+const MAX_WRITING_TASKS = 4;
+
 /** Odam o'ylaydigan uch daraja va ularning bankdagi qiyinliklari. */
 const LEVEL_KEYS = ["easy", "medium", "hard"];
 
@@ -146,6 +184,19 @@ function parseBlueprint(raw, { legacy = false } = {}) {
       throw new BadRequestError(`${nth}: noma'lum savol manbasi "${source}"`);
     }
 
+    /**
+     * ⚠️ KO'NIKMA — SUKUT BO'YICHA `general`: berilmagan qator avvalgidek
+     * bilim savoli bo'lib qoladi, ya'ni mavjud oynalar va eski yo'l
+     * (`legacy`) o'zgarishsiz ishlaydi.
+     *
+     * ⚠️ TIL SHARTI BU YERDA TEKSHIRILMAYDI (sinf tili bazadan keladi) —
+     * u `diagnosticTest.service.js` da, qamrov hal qilingandan keyin.
+     */
+    const skill = row.skill ? String(row.skill) : "general";
+    if (!SKILLS.includes(skill)) {
+      throw new BadRequestError(`${nth}: noma'lum ko'nikma "${skill}"`);
+    }
+
     const counts = {
       easy: _count(row.easy, nth),
       medium: _count(row.medium, nth),
@@ -155,8 +206,15 @@ function parseBlueprint(raw, { legacy = false } = {}) {
     if (total <= 0) {
       throw new BadRequestError(`${nth}: hech bo'lmasa bitta darajada savol soni kiritilsin`);
     }
+    // ⚠️ Yozma ish — vaqt oladigan va avtomat baholanmaydigan topshiriq
+    // (yuqoridagi `MAX_WRITING_TASKS` izohi).
+    if (skill === "writing" && total > MAX_WRITING_TASKS) {
+      throw new BadRequestError(
+        `${nth}: writing qatorida ${MAX_WRITING_TASKS} tadan ko'p topshiriq bo'lmaydi`,
+      );
+    }
 
-    const parsed = { subjectId, grade, source, ...counts };
+    const parsed = { subjectId, grade, source, skill, ...counts };
 
     // ── MAVZU QAMROVI ────────────────────────
     const rawMode = row.topicMode ? String(row.topicMode) : null;
@@ -274,6 +332,10 @@ function spreadTopics(topics, count) {
 module.exports = {
   BLUEPRINT_SOURCES,
   SOURCE_LABELS,
+  SKILLS,
+  SKILL_LABELS,
+  SKILL_LANGUAGES,
+  MAX_WRITING_TASKS,
   TOPIC_MODES,
   TOPIC_MODE_LABELS,
   LEVEL_KEYS,
