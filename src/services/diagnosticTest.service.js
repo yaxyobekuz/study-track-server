@@ -541,6 +541,42 @@ function _normalizeText(value) {
  * tasdiqlab bo'lmaydi (`diagnosticTopicScope.service.js`). Yetmay
  * qolgani ogohlantirishda ko'rinadi.
  */
+/**
+ * KO'NIKMA SHU FANGA OCHIQMI.
+ *
+ * ⚠️ READING VA WRITING FAQAT INGLIZ TILIGA (biznes qarori, 2026-12-03):
+ * "Dasturlash va AI", "Matematika" va boshqa fanlar uchun o'qib tushunish
+ * matni va yozma ish topshirig'i o'quv rejasida yo'q, ya'ni tanlov u yerda
+ * ma'nosiz bo'lib, ekranni chalkashtirardi.
+ *
+ * ⚠️ BELGI FANNING O'ZIDA (`Subject.skillTests`), fan NOMIDAN
+ * aniqlanmaydi (§10 "moslash taxmin qilmaydi") va `Class.language` dan
+ * ham olinmaydi: u guruh qaysi tilda o'qishini bildiradi, ingliz tili esa
+ * o'zbek guruhlariga ham o'qitiladi — bu farq bir marta chalkashtirilgan
+ * edi.
+ *
+ * ⚠️ XATO AYTILADI, jim `general` ga TUSHIRILMAYDI: "reading tanladim,
+ * oddiy savollar keldi" degan holatni odam faqat testni ochganda bilardi.
+ *
+ * @returns {string[]} xato xabarlari (bo'sh — hammasi joyida)
+ */
+function assertSkillSubjects(rows, scopes) {
+  const errors = [];
+
+  rows.forEach((row, index) => {
+    const skill = row.skill || "general";
+    if (skill === "general") return;
+    if (scopes[index]?.subjectSkillTests) return;
+    errors.push(
+      `${index + 1}-qator: "${SKILL_LABELS[skill]}" bu fanga ochilmagan.` +
+        ` "${scopes[index]?.subjectName || "Fan"}" uchun Ta'lim → Fanlar sahifasida` +
+        ' "Reading / Writing testlari" yoqilishi kerak (odatda faqat ingliz tilida)',
+    );
+  });
+
+  return errors;
+}
+
 function _rowFilter(row, scope, language) {
   const skill = row.skill || "general";
 
@@ -774,6 +810,15 @@ async function planTest({ classId, blueprint, actorId }) {
   const aiEnabled = await aiQuestionService.isEnabled();
   const warnings = [];
 
+  /**
+   * ⚠️ XATO OLDINDAN KO'RISHDA CHIQADI, yozuvda emas: odam "Testni
+   * yaratish" tugmasini bosib, keyin xato olishi kerak emas — tugma shu
+   * bayroqqa qarab o'chadi (`canBuild`).
+   */
+  for (const message of assertSkillSubjects(rows, scopes)) {
+    errors.push({ message });
+  }
+
   const plan = [];
   for (let index = 0; index < rows.length; index += 1) {
     const row = rows[index];
@@ -785,6 +830,9 @@ async function planTest({ classId, blueprint, actorId }) {
       index,
       subjectId: row.subjectId,
       subjectName: scope.subjectName,
+      // ⚠️ Panel KO'NIKMA USTUNINI shu bayroqqa qarab ko'rsatadi —
+      // fan nomidan taxmin qilmaydi (`education.md` §17).
+      subjectSkillTests: Boolean(scope.subjectSkillTests),
       grade: row.grade,
       source: row.source,
       sourceLabel: SOURCE_LABELS[row.source],
@@ -889,6 +937,14 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
       `Mavzu qamrovi to'g'ri kelmadi:\n${errors.map((e) => `• ${e.message}`).join("\n")}`,
       { errors },
     );
+  }
+
+  // ⚠️ KO'NIKMA FANGA BOG'LIQ (yuqoridagi `assertSkillSubjects` izohi).
+  const skillErrors = assertSkillSubjects(rows, scopes);
+  if (skillErrors.length) {
+    throw new BadRequestError(skillErrors.join("\n"), {
+      errors: skillErrors.map((message) => ({ message })),
+    });
   }
 
   const aiRows = rows.filter((row) => row.source === "ai");
@@ -1551,6 +1607,8 @@ module.exports = {
   approveTestQuestions,
   countBankForRow,
   selectByBlueprint,
+  // Fan darvozasi — test bilan qamrab olinadi (`diagnosticSkills.test.js`).
+  assertSkillSubjects,
   listTests,
   getTestById,
   createTest,

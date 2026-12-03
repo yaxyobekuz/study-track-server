@@ -73,7 +73,9 @@ async function resolveScopes({ classId, blueprint, actorId, ensure = true }) {
   const subjectIds = [...new Set(rows.map((row) => row.subjectId))];
   const subjects = await prisma.subject.findMany({
     where: { id: { in: subjectIds } },
-    select: { id: true, name: true },
+    // ⚠️ `skillTests` ham olinadi: reading/writing FAQAT shu belgisi
+    // yoqilgan fanga ochiladi (`education.md` §17).
+    select: { id: true, name: true, skillTests: true },
   });
   const subjectById = new Map(subjects.map((s) => [s.id, s]));
 
@@ -114,6 +116,7 @@ async function resolveScopes({ classId, blueprint, actorId, ensure = true }) {
       index,
       subjectId: row.subjectId,
       subjectName: subject.name,
+      subjectSkillTests: Boolean(subject.skillTests),
       grade: row.grade,
       source: row.source,
       language,
