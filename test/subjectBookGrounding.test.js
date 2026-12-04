@@ -209,6 +209,39 @@ test("MUNDARIJA bo'lagi mavzuni \"topdi\" deb hisoblanmaydi", async () => {
   );
 });
 
+test("MUNDARIJA bet havolalaridan ham taniladi — mavzu BITTA bo'lsa ham (skaner Headway)", async () => {
+  reset();
+  addBook("b1");
+  // Haqiqiy holat (2026-12-04): OCR qilingan Headway mundarijasi. Mavzu
+  // nomi bu yerda bir necha marta takrorlanadi va so'rovda mavzu bitta —
+  // ya'ni "ro'yxatdagi nomlar soni" belgisi hech qachon ishlamaydi.
+  const tocText =
+    "Unit Grammar Vocabulary 5 Things I like! Present Simple positive I/you/we/they p42 " +
+    "Sports, food and drinks p42 Present Simple negative p43 Languages and nationalities p46 " +
+    "Present Simple questions p43 Adjective noun p47 6 Every day Present Simple he/she p54 The time p52";
+  db.chunks.push({ id: "toc", bookId: "b1", index: 0, page: 4, heading: null, text: tocText });
+  db.chunks.push({
+    id: "lesson",
+    bookId: "b1",
+    index: 30,
+    page: 54,
+    heading: null,
+    text:
+      "Felipe is a shop assistant at a big supermarket. Listen to Felipe talking about his " +
+      "working day. He gets up at six o'clock and he has breakfast at home. Grammar spot: the " +
+      "Present Simple with he and she ends in -s. He works, he lives, he goes. Practise the " +
+      "sentences with a partner and write about the working day of your friend.",
+  });
+
+  const { countPageRefs } = require("../src/helpers/bookText.helpers");
+  assert.ok(countPageRefs(tocText) >= grounding.TOC_PAGE_REFS, "mundarija belgisi bor");
+
+  const result = await resolve([{ order: 1, name: "Present Simple" }]);
+  const hit = result.byOrder.get(1);
+  assert.equal(hit.grounded, true);
+  assert.equal(hit.excerpts[0].page, 54, "dars beti, mundarija emas");
+});
+
 /* ═══════════════════════════════════════════════
    PARCHALARNI TANLASH
    ═══════════════════════════════════════════════ */
