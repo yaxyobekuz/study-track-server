@@ -100,6 +100,77 @@ function tokenize(value, { keepStopwords = false } = {}) {
     .filter((token) => token.length >= 2 && (keepStopwords || !STOPWORDS.has(token)));
 }
 
+/** Sarlavha deb tanilishi uchun qatorning eng katta uzunligi. */
+const HEADING_MAX_CHARS = 90;
+
+/**
+ * "12.", "12-mavzu", "§12", "1.2.3", "Bob 4", "Unit 7" ko'rinishidagi boshlanish.
+ *
+ * ⚠️ Faqat shu naqsh va KATTA SHRIFT sarlavha deb qabul qilinadi. Qolgan
+ * qisqa qatorlarni sarlavha deb olish (rasm izohi, jadval katagi, bet
+ * kolontituli) mavzuni topishdagi eng kuchli signalni shovqinga aylantirardi.
+ *
+ * ⚠️ KALIT SO'ZLAR BITTA JOYDA (`HEADING_WORDS`): PDF matn qatlami ham,
+ * skaner qilingan betni tanish (OCR) ham shu ro'yxatni ishlatadi — ikki
+ * nusxa bo'lsa, bir xil kitob ikki yo'lda ikki xil bo'laklanardi.
+ *
+ * ⚠️ `\b` EMAS, `(?!\p{L})`: JS'da `\b` hatto `u` bayrog'i bilan ham faqat
+ * ASCII harflarni "so'z" deb biladi, ya'ni "Глава 3" HECH QACHON mos
+ * kelmasdi — rus darsligida bob sarlavhalari jimgina tanilmay qolgan edi
+ * (2026-12-04 da topildi).
+ */
+const HEADING_WORDS = "bob|mavzu|dars|unit|lesson|chapter|глава|тема|урок";
+const HEADING_PREFIX = new RegExp(
+  `^(?:§\\s*\\d+|\\d+(?:[.\\-)]\\d+)*\\s*[.\\-)]?\\s|\\d+\\s*-\\s*\\p{L}+|(?:${HEADING_WORDS})(?!\\p{L}))`,
+  "iu",
+);
+
+/**
+ * QATTIQROQ SARLAVHA NAQSHI — faqat kalit so'z VA RAQAM: "Unit 4",
+ * "Lesson 2", "3-bob", "12-mavzu", "§5", "Глава 3", "Unit4" (OCR bo'shliqni
+ * yutib yuboradi).
+ *
+ * ⚠️ SKANER QILINGAN BET UCHUN (`bookOcr.helpers.js`): u yerda shrift
+ * o'lchami yo'q, qator balandligi esa ishonchsiz (o'lchangan — oddiy
+ * qatorlar 1.3–3× baland chiqdi), shuning uchun sarlavhaning YAGONA
+ * belgisi shu. Raqamsiz kalit ("Bob and Sue") va mashq raqami
+ * ("4 Listen and complete") sarlavha EMAS.
+ */
+const HEADING_KEYWORD = new RegExp(
+  `^(?:§\\s*\\d+|\\d+\\s*-\\s*(?:${HEADING_WORDS})(?!\\p{L})|(?:${HEADING_WORDS})\\s*(?:\\d+|[IVX]+(?!\\p{L})))`,
+  "iu",
+);
+
+/**
+ * BET HAVOLALARI — mundarija va ko'rsatkichning TUZILMAVIY belgisi.
+ *
+ * "p8", "pp. 12", "стр. 5", "12-bet", "14-sahifa" va nuqtali qator
+ * ("Kasr sonlar ......... 23"). Oddiy matnda ular bir-ikkita uchraydi
+ * ("Grammar reference p14"), mundarijada esa har qatorda.
+ *
+ * ⚠️ ODDIY RAQAMLAR SANALMAYDI: matematika kitobining mazmunli beti raqamga
+ * to'la — uni "mundarija" deb jazolash eng kerakli parchani o'chirardi.
+ *
+ * ⚠️ `\b` EMAS (`HEADING_PREFIX` dagi AYNI sabab): kirillcha "стр" uchun
+ * `\b` ishlamaydi.
+ */
+const PAGE_REF_PATTERNS = [
+  /(?<![\p{L}\p{N}])(?:p|pp|pg|bet|sah|стр)\.?\s?\d{1,3}(?!\p{N})/giu,
+  /(?<!\p{N})\d{1,3}\s?-\s?(?:bet|sahifa)(?!\p{L})/giu,
+  /(?:\.{3,}|…+|·{3,}|_{3,})\s*\d{1,3}(?!\p{N})/gu,
+];
+
+/** Matndagi bet havolalari soni. */
+function countPageRefs(value) {
+  const text = String(value ?? "");
+  let hits = 0;
+  for (const pattern of PAGE_REF_PATTERNS) {
+    const found = text.match(pattern);
+    if (found) hits += found.length;
+  }
+  return hits;
+}
+
 /** Matndagi harflar soni — "mazmunli matn" o'lchovi. */
 function letterCount(value) {
   const hits = String(value ?? "").match(/\p{L}/gu);
@@ -309,6 +380,8 @@ function indexChunk(chunk) {
     normalizedText: normalizeForMatch(`${chunk?.heading || ""} ${chunk?.text || ""}`),
     normalizedHeading: normalizeForMatch(chunk?.heading || ""),
     letters: letterCount(chunk?.text),
+    // Normallashtirishdan OLDIN: nuqtali qator va "p8" shakli unda yo'qoladi.
+    pageRefs: countPageRefs(chunk?.text),
   };
 }
 
@@ -456,9 +529,13 @@ module.exports = {
   DESC_WEIGHT,
   HEADING_MULTIPLIER,
   PHRASE_BONUS,
+  HEADING_MAX_CHARS,
+  HEADING_PREFIX,
+  HEADING_KEYWORD,
   normalizeForMatch,
   tokenize,
   letterCount,
+  countPageRefs,
   splitLongParagraph,
   splitIntoPieces,
   buildChunks,

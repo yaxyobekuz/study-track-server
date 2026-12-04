@@ -854,10 +854,10 @@ model ClassLeader {
 }
 
 model Subject {
-  id          String   @id @db.Char(24)
-  name        String   @unique
+  id          String  @id @db.Char(24)
+  name        String  @unique
   description String?
-  isActive    Boolean  @default(true) @map("is_active")
+  isActive    Boolean @default(true) @map("is_active")
 
   /// READING VA WRITING TESTLARI shu fanga tuziladimi
   /// (`.claude/rules/education.md` §17).
@@ -877,11 +877,11 @@ model Subject {
   /// o'qishini bildiradi (o'zbek guruhi, rus guruhi), bu esa FANNING
   /// o'ziga tegishli. Ingliz tili o'zbek guruhiga ham o'qitiladi — aynan
   /// shu farq bir marta chalkashtirilgan edi.
-  skillTests  Boolean  @default(false) @map("skill_tests")
+  skillTests Boolean @default(false) @map("skill_tests")
 
-  createdBy   String   @map("created_by") @db.Char(24)
-  createdAt   DateTime @default(now()) @map("created_at")
-  updatedAt   DateTime @updatedAt @map("updated_at")
+  createdBy String   @map("created_by") @db.Char(24)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
 
   topics              Topic[]
   teachers            UserSubject[]
@@ -1024,6 +1024,21 @@ model SubjectBook {
   // cheksiz aylanmasin).
   attempts    Int               @default(0)
   processedAt DateTime?         @map("processed_at")
+
+  // ── SKANER QILINGAN BETLAR (OCR) ────────────
+  // Matn qatlami yo'q betlar rasmga chizilib tanishga beriladi
+  // (`bookOcr.helpers.js`). O'qish paytida JONLI holat ("45 / 147 bet" —
+  // har yozuv `updatedAt` ni yangilaydi, tiklash passi ishlayotgan kitobni
+  // qayta navbatga qo'ymasin), keyin NATIJA FAKTI: tanilgan matnda xato
+  // bo'lishi mumkin va bu jim qolmasligi kerak.
+  ocrPages      Int     @default(0) @map("ocr_pages")
+  // Tanishga beriladigan betlar soni; NULL — kitobda bunday bet yo'q.
+  ocrTotal      Int?    @map("ocr_total")
+  // Tanlangan model (`eng`, `uzb`, `rus`, `uzb_cyrl`) — KITOB MATNINING
+  // o'lchangan tili. ⚠️ `language` bilan chalkashmasin: u GURUH tili.
+  ocrLanguage   String? @map("ocr_language") @db.VarChar(16)
+  // Saqlangan so'zlarning o'rtacha ishonchi (0–100).
+  ocrConfidence Int?    @map("ocr_confidence")
 
   // Arxivlangan kitob savol yozishda ishlatilmaydi, lekin o'chirilmaydi:
   // undan yozilgan savollar unga ishora qiladi.
