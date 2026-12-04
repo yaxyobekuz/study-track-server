@@ -38,7 +38,9 @@ function readInWorker(filePath, format) {
     const worker = new Worker(WORKER, {
       workerData: { filePath, format, limits: LIMITS },
     });
-    worker.once("message", (message) => {
+    worker.on("message", (message) => {
+      // Oraliq "tirikman" xabarlari natija emas (worker sarlavhasi).
+      if (message?.type === "progress") return;
       worker.terminate().catch(() => {});
       if (message?.ok) return resolve(message.result);
       const error = new Error(message?.message || "o'qilmadi");

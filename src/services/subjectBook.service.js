@@ -49,6 +49,7 @@ const {
 } = require("../helpers/teachingLanguage.helpers");
 const { isGrade, formatGrade, GRADE_NONE } = require("../helpers/grade.helpers");
 const { MAX_CHUNKS_LOADED } = require("./subjectBookGrounding.service");
+const ocrHelpers = require("../helpers/bookOcr.helpers");
 
 /* ═══════════════════════════════════════════════════════════════
    CHEGARALAR
@@ -78,8 +79,23 @@ const MAX_FILE_MB = 300;
  */
 const TMP_DIR = path.join(os.tmpdir(), "mbsi-subject-books");
 
-/** O'qish uchun eng uzun vaqt va eng ko'p xotira. */
-const WORKER_TIMEOUT_MS = 300000;
+/**
+ * O'QISH OQIMINING VAQT CHEGARALARI — IKKITA.
+ *
+ * ⚠️ QAT'IY "5 DAQIQA" EMAS: skaner qilingan 150 betlik darslikni tanish
+ * (OCR) 6–10 daqiqa oladi va u qat'iy chegaraga urilib, ishlab turgan
+ * holida o'ldirilardi. Endi oqim har soniyada "tirikman" xabarini yuboradi:
+ *   - JIMLIK (`WORKER_STALL_MS`) — shuncha vaqt bitta ham xabar kelmasa,
+ *     oqim QOTIB QOLGAN. Bitta betni chizish va tanish bir necha soniya.
+ *   - UMUMIY (`WORKER_TOTAL_MS`) — har qanday holatda ham yuqori chegara.
+ *     Oqimning o'zi tanishni ertaroq to'xtatadi (`ocrBudgetMs`) va bor
+ *     matnni qaytaradi — bu chegara faqat sug'urta.
+ */
+const WORKER_STALL_MS = 4 * 60 * 1000;
+const WORKER_TOTAL_MS = 70 * 60 * 1000;
+
+/** Oraliq holat bazaga shundan tez-tez yozilmaydi. */
+const PROGRESS_WRITE_MS = 10 * 1000;
 
 /**
  * Oqimning V8 uyumi chegarasi.
@@ -102,6 +118,9 @@ const LIMITS = Object.freeze({
   maxPages: 1200,
   maxChars: 1800000,
   maxChunks: MAX_CHUNKS_LOADED,
+  // Skaner qilingan betlar: bet ~2.5 soniya (`bookOcr.helpers.js`).
+  maxOcrPages: ocrHelpers.DEFAULT_MAX_OCR_PAGES,
+  ocrBudgetMs: ocrHelpers.DEFAULT_OCR_BUDGET_MS,
 });
 
 /** `processing` da shundan uzoq turgan qator osilib qolgan hisoblanadi. */
@@ -287,6 +306,14 @@ function _shape(book, uploaders) {
     truncated: book.truncated,
     failReason: book.failReason,
     attempts: book.attempts,
+    // Skaner qilingan betlar: o'qish paytida — jonli holat, keyin — natija.
+    ocrPages: book.ocrPages ?? 0,
+    ocrTotal: book.ocrTotal ?? null,
+    ocrLanguage: book.ocrLanguage ?? null,
+    ocrLanguageLabel: book.ocrLanguage
+      ? ocrHelpers.OCR_LANGUAGE_LABELS[book.ocrLanguage] || book.ocrLanguage
+      : null,
+    ocrConfidence: book.ocrConfidence ?? null,
     isActive: book.isActive,
     processedAt: book.processedAt,
     createdAt: book.createdAt,
@@ -315,7 +342,7 @@ const BOOK_INCLUDE = Object.freeze({
  * boshqa parser va boshqa chegaralar. Umumiylashtirish ikkisining
  * chegaralarini bir-biriga bog'lab qo'yardi.
  */
-function _readInWorker(filePath, format) {
+function _readInWorker(filePath, format, { onProgress } = {}) {
   return new Promise((resolve, reject) => {
     let settled = false;
     const worker = new Worker(BOOK_WORKER, {
@@ -329,24 +356,45 @@ function _readInWorker(filePath, format) {
     const finish = (settle, value) => {
       if (settled) return;
       settled = true;
-      clearTimeout(timer);
+      clearTimeout(stallTimer);
+      clearTimeout(totalTimer);
       worker.terminate().catch(() => {});
       settle(value);
     };
 
-    const timer = setTimeout(
+    const stalled = () =>
+      finish(
+        reject,
+        new BadRequestError(
+          `Faylni o'qish to'xtab qoldi — ${Math.round(WORKER_STALL_MS / 60000)} daqiqa davomida` +
+            " bitta ham bet o'qilmadi. \"Qayta o'qish\" tugmasini bosing",
+        ),
+      );
+    let stallTimer = setTimeout(stalled, WORKER_STALL_MS);
+    const totalTimer = setTimeout(
       () =>
         finish(
           reject,
           new BadRequestError(
-            `Faylni o'qish ${Math.round(WORKER_TIMEOUT_MS / 60000)} daqiqadan oshdi — kitob juda katta.` +
+            `Faylni o'qish ${Math.round(WORKER_TOTAL_MS / 60000)} daqiqadan oshdi — kitob juda katta.` +
               " Uni bo'limlarga bo'lib yuklang",
           ),
         ),
-      WORKER_TIMEOUT_MS,
+      WORKER_TOTAL_MS,
     );
 
-    worker.once("message", (message) => {
+    worker.on("message", (message) => {
+      if (message?.type === "progress") {
+        clearTimeout(stallTimer);
+        stallTimer = setTimeout(stalled, WORKER_STALL_MS);
+        // ⚠️ Kuzatuvchining xatosi o'qishni to'xtatmaydi.
+        try {
+          onProgress?.(message);
+        } catch {
+          /* jim */
+        }
+        return;
+      }
       if (message?.ok) return finish(resolve, message.result);
       return finish(
         reject,
@@ -370,6 +418,74 @@ function _readInWorker(filePath, format) {
 
     worker.once("exit", () => finish(reject, new BadRequestError("Faylni o'qib bo'lmadi")));
   });
+}
+
+/**
+ * O'QISH HOLATINI BAZAGA YOZADI — siyraklashtirib (`PROGRESS_WRITE_MS`).
+ *
+ * ⚠️ IKKI ISH BIR YOZUVDA:
+ *   1. Panel "Rasmdan o'qilmoqda: 45 / 147 bet" ni ko'rsatadi — ro'yxat
+ *      `processing` qatorni o'zi qayta so'raydi.
+ *   2. Har yozuv `updatedAt` ni yangilaydi va bu "TIRIKMAN" belgisi:
+ *      tiklash passi (`recoverStuck`) `processing` da uzoq turgan qatorni
+ *      osilgan deb QAYTA navbatga qo'yadi. Belgisiz 10 daqiqalik tanish
+ *      ishlab turgan holida ikkinchi marta boshlanardi.
+ *
+ * ⚠️ CAS (`status: "processing"`): oraliqda kitob o'chirilgan yoki holati
+ * o'zgargan bo'lsa yozuv hech narsaga tegmaydi. Xatosi o'qishni
+ * to'xtatmaydi — bu faqat ko'rsatkich.
+ */
+function _progressWriter(bookId) {
+  let lastWrite = 0;
+  let chain = Promise.resolve();
+
+  return {
+    push(message) {
+      const now = Date.now();
+      if (now - lastWrite < PROGRESS_WRITE_MS) return;
+      lastWrite = now;
+
+      const data =
+        message.phase === "text"
+          ? { pageCount: message.total ?? null }
+          : {
+              ocrTotal: message.total ?? null,
+              ocrPages: message.done ?? 0,
+              ...(message.language ? { ocrLanguage: message.language } : {}),
+            };
+
+      chain = chain
+        .then(() =>
+          prisma.subjectBook.updateMany({
+            where: { id: bookId, status: "processing" },
+            data,
+          }),
+        )
+        .catch((error) =>
+          logger.warn(`[SubjectBook] ${bookId}: holatni yozib bo'lmadi — ${error.message}`),
+        );
+    },
+    /** Navbatdagi yozuv tugashini kutadi — oxirgi natija undan KEYIN yozilsin. */
+    close: () => chain,
+  };
+}
+
+/**
+ * MATN TOPILMAGANI SABABI — har biri boshqa harakat talab qiladi.
+ *
+ * @param {{total?: number, pages?: number, unavailable?: string|null} | null} ocr
+ */
+function _emptyReason(ocr) {
+  if (ocr?.unavailable) {
+    return `Kitob skaner qilingan (betlari rasm), lekin rasmdan o'qib bo'lmadi: ${ocr.unavailable}`;
+  }
+  if (ocr?.total) {
+    return (
+      `Kitob skaner qilingan: ${ocr.pages} bet rasmdan o'qildi, lekin ishonchli matn tanilmadi —` +
+      " rasm sifati juda past bo'lishi mumkin. Aniqroq skaner qilingan yoki matnli nusxasini yuklang"
+    );
+  }
+  return "Faylda o'qiladigan matn topilmadi";
 }
 
 /**
@@ -397,7 +513,16 @@ function _readInWorker(filePath, format) {
 async function processBook(bookId, { localPath } = {}) {
   const claimed = await prisma.subjectBook.updateMany({
     where: { id: bookId, status: { in: ["pending", "failed"] } },
-    data: { status: "processing", failReason: null, attempts: { increment: 1 } },
+    data: {
+      status: "processing",
+      failReason: null,
+      attempts: { increment: 1 },
+      // Oldingi urinishning tanish natijasi yangi o'qishga aralashmasin.
+      ocrPages: 0,
+      ocrTotal: null,
+      ocrLanguage: null,
+      ocrConfidence: null,
+    },
   });
   if (claimed.count !== 1) {
     // Qator boshqa jarayon qo'lida — bizga berilgan vaqtinchalik fayl
@@ -433,18 +558,22 @@ async function processBook(bookId, { localPath } = {}) {
     const stat = await fsp.stat(filePath);
     if (!stat.size) throw new BadRequestError("Fayl bo'sh yoki omborda topilmadi");
 
-    const result = await _readInWorker(filePath, book.fileFormat);
+    const progress = _progressWriter(bookId);
+    let result;
+    try {
+      result = await _readInWorker(filePath, book.fileFormat, { onProgress: progress.push });
+    } finally {
+      await progress.close();
+    }
 
     if (!result.chunks.length) {
       /**
-       * ⚠️ BO'SH NATIJA — XATO HOLAT, "tayyor" EMAS. Odatda bu skanerdan
-       * o'tkazilgan PDF (matn qatlami yo'q, faqat rasm): u `ready` deb
-       * belgilansa, mavzu hech qachon topilmasdi va admin nega kitob
-       * ishlamayotganini bilmasdi.
+       * ⚠️ BO'SH NATIJA — XATO HOLAT, "tayyor" EMAS: `ready` deb belgilansa,
+       * mavzu hech qachon topilmasdi va admin nega kitob ishlamayotganini
+       * bilmasdi. Sabab ANIQ aytiladi — har biri boshqa harakat talab
+       * qiladi (modulni o'rnatish / sifatliroq nusxa / boshqa fayl).
        */
-      throw new BadRequestError(
-        "Faylda o'qiladigan matn topilmadi. Agar bu skaner qilingan (rasmli) PDF bo'lsa, matnli nusxasini yuklang",
-      );
+      throw new BadRequestError(_emptyReason(result.ocr));
     }
 
     await prisma.$transaction(
@@ -472,6 +601,10 @@ async function processBook(bookId, { localPath } = {}) {
             truncated: Boolean(result.truncated),
             failReason: null,
             processedAt: new Date(),
+            ocrPages: result.ocr?.pages ?? 0,
+            ocrTotal: result.ocr?.total ?? null,
+            ocrLanguage: result.ocr?.language ?? null,
+            ocrConfidence: result.ocr?.confidence ?? null,
           },
         });
       },
@@ -482,6 +615,9 @@ async function processBook(bookId, { localPath } = {}) {
 
     logger.info(
       `[SubjectBook] ${bookId}: ${result.chunks.length} bo'lak, ${result.charCount} belgi` +
+        (result.ocr?.pages
+          ? `, ${result.ocr.pages} bet rasmdan (${result.ocr.language}, ${result.ocr.confidence}%)`
+          : "") +
         (result.truncated ? " (matn kesildi)" : ""),
     );
     return { status: "ready" };
@@ -500,20 +636,50 @@ async function processBook(bookId, { localPath } = {}) {
 }
 
 /**
- * O'qishni FONDA boshlaydi (natija kutilmaydi).
+ * O'QISH NAVBATI — jarayonda bir vaqtda BITTA kitob.
+ *
+ * ⚠️ NIMA UCHUN NAVBAT. Skaner qilingan kitobni tanish prosessorni
+ * daqiqalab band qiladi. Ilgari har yuklash darhol o'z oqimini ochardi:
+ * uch kitob birga yuklansa, uch tanish birga ishlab, API (hamma filial)
+ * sekinlashardi. Navbatda turgan kitob `pending` bo'lib ko'rinadi — bu
+ * to'g'ri holat.
+ *
+ * ⚠️ BITTA KITOB NAVBATDA IKKI MARTA TURMAYDI (`queuedBooks`): tiklash passi
+ * navbatdagi `pending` kitobni ham ko'radi. Boshqa jarayonda (cluster)
+ * navbatga qo'yilgani esa `processBook` dagi CAS egallash bilan ushlanadi.
+ */
+let processingChain = Promise.resolve();
+const queuedBooks = new Set();
+
+/**
+ * O'qishni FONDA navbatga qo'yadi (natija kutilmaydi).
  *
  * ⚠️ FILIAL KONTEKSTI QO'LDA USHLANADI: fon ishi so'rov tugagandan keyin
  * davom etadi va `runWithBranch` siz birinchi so'rov "Filial konteksti
  * yo'q" bilan yiqilardi (root `CLAUDE.md` — detached ish qoidasi).
+ *
+ * @returns {boolean} - navbatga qo'yildimi (allaqachon navbatda bo'lsa `false`)
  */
 function enqueueProcessing(bookId, options = {}) {
+  if (queuedBooks.has(bookId)) {
+    // Vaqtinchalik fayl diskda qolib ketmasin.
+    if (options.localPath) fsp.rm(options.localPath, { force: true }).catch(() => {});
+    return false;
+  }
+  queuedBooks.add(bookId);
+
   const branch = getBranch();
   const run = () =>
-    processBook(bookId, options).catch((error) =>
-      logger.error(`[SubjectBook] ${bookId} fon ishlovi xatosi: ${error.message}`),
-    );
-  if (branch) runWithBranch(branch, run);
-  else run();
+    processBook(bookId, options)
+      .catch((error) =>
+        logger.error(`[SubjectBook] ${bookId} fon ishlovi xatosi: ${error.message}`),
+      )
+      .finally(() => queuedBooks.delete(bookId));
+
+  processingChain = processingChain.then(() =>
+    branch ? runWithBranch(branch, run) : run(),
+  );
+  return true;
 }
 
 /* ═══════════════════════════════════════════════════════════════
@@ -927,8 +1093,16 @@ async function downloadBook(bookId) {
 async function recoverStuck({ limit = 20 } = {}) {
   const threshold = new Date(Date.now() - STUCK_AFTER_MS);
   const stuck = await prisma.subjectBook.findMany({
-    where: { status: "processing", updatedAt: { lt: threshold } },
-    select: { id: true, attempts: true },
+    /**
+     * ⚠️ `pending` HAM: navbat xotirada, ya'ni server navbatdagi kitob
+     * o'qilishidan OLDIN qayta ishga tushsa, qator abadiy `pending`
+     * qolardi — hech kim uni qayta navbatga qo'ymasdi.
+     *
+     * ⚠️ ISHLAYOTGAN KITOB BU YERGA TUSHMAYDI: o'qish har ~10 soniyada
+     * holatini yozadi (`_progressWriter`) va `updatedAt` yangilanadi.
+     */
+    where: { status: { in: ["processing", "pending"] }, updatedAt: { lt: threshold } },
+    select: { id: true, status: true, attempts: true },
     orderBy: { updatedAt: "asc" },
     take: limit,
   });
@@ -938,6 +1112,11 @@ async function recoverStuck({ limit = 20 } = {}) {
   let failed = 0;
 
   for (const book of stuck) {
+    if (book.status === "pending") {
+      if (enqueueProcessing(book.id)) requeued += 1;
+      continue;
+    }
+
     if (book.attempts >= MAX_AUTO_ATTEMPTS) {
       const marked = await prisma.subjectBook.updateMany({
         where: { id: book.id, status: "processing" },
@@ -957,9 +1136,10 @@ async function recoverStuck({ limit = 20 } = {}) {
       data: { status: "pending" },
     });
     if (released.count !== 1) continue;
-    requeued += 1;
-    // Ketma-ket: bir vaqtda bir nechta kitobni o'qish xotirani yeb qo'yardi.
-    await processBook(book.id);
+    // Navbat orqali: bir vaqtda bir nechta kitobni o'qish prosessor va
+    // xotirani yeb qo'yardi. Cron uni KUTMAYDI — 10 daqiqalik tanish keyingi
+    // cron bilan ustma-ust tushmasin.
+    if (enqueueProcessing(book.id)) requeued += 1;
   }
 
   return { found: stuck.length, requeued, failed };

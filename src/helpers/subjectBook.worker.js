@@ -2,8 +2,12 @@
  * KITOB FAYLINI O'QISH — ALOHIDA ISH OQIMIDA (worker thread).
  *
  * Kirish (`workerData`): `{ filePath: string, format: "pdf"|"docx"|"xlsx", limits }`
- * Chiqish (xabar): `{ ok: true, result }` yoki `{ ok: false, message, statusCode }`
- * Natija — oddiy JSON: `{ chunks, charCount, truncated, pageCount }`.
+ * Oraliq xabar: `{ type: "progress", phase: "text"|"detect"|"ocr", done, total, language? }`
+ * Oxirgi xabar: `{ ok: true, result }` yoki `{ ok: false, message, statusCode }`
+ * Natija — oddiy JSON: `{ chunks, charCount, truncated, pageCount, ocr }`.
+ *
+ * ⚠️ ORALIQ XABARLAR BOR: tinglovchi `type: "progress"` ni o'tkazib
+ * yuborishi va faqat `ok` maydoni bor xabarni natija deb olishi kerak.
  *
  * ⚠️ FAYL DISKDAN O'QILADI, BUFER UZATILMAYDI. `workerData` tuzilma
  * nusxalash (structured clone) bilan ketadi, ya'ni 300 MB lik darslik
@@ -30,36 +34,38 @@
 
 const { parentPort, workerData } = require("worker_threads");
 const fs = require("fs");
+const os = require("os");
 const path = require("path");
 const XLSX = require("xlsx");
-const { buildChunks } = require("./bookText.helpers");
-
-/** Sarlavha deb tanilishi uchun qatorning eng katta uzunligi. */
-const HEADING_MAX_CHARS = 90;
-
-/**
- * "12.", "12-mavzu", "§12", "1.2.3", "Bob 4", "Unit 7" ko'rinishidagi boshlanish.
- *
- * ⚠️ Faqat shu naqsh va KATTA SHRIFT sarlavha deb qabul qilinadi. Qolgan
- * qisqa qatorlarni sarlavha deb olish (rasm izohi, jadval katagi, bet
- * kolontituli) mavzuni topishdagi eng kuchli signalni shovqinga aylantirardi.
- */
-const HEADING_PREFIX =
-  /^(?:§\s*\d+|\d+(?:[.\-)]\d+)*\s*[.\-)]?\s|\d+\s*-\s*\p{L}+|(?:bob|mavzu|dars|unit|lesson|chapter|глава|тема|урок)\b)/iu;
+const {
+  buildChunks,
+  letterCount,
+  HEADING_MAX_CHARS,
+  HEADING_PREFIX,
+} = require("./bookText.helpers");
+const ocr = require("./bookOcr.helpers");
 
 /* ═══════════════════════════════════════════════════════════════
    PDF
    ═══════════════════════════════════════════════════════════════ */
 
 /**
- * PDF betlarini matn bloklariga aylantiradi.
+ * PDF betlarini matn bloklariga aylantiradi — IKKI BOSQICHDA.
  *
- * Sarlavha ikki belgidan taniladi: qator shrifti betning ASOSIY shriftidan
- * kattaroq, YOKI qator raqam/"bob" bilan boshlanadi. Shrift ma'lumoti
- * bo'lmasa (ba'zi PDF'larda `height` nolga teng) faqat ikkinchi belgi
- * ishlatiladi — taxmin qilinmaydi.
+ *   1. MATN QATLAMI — har betdan. Sarlavha ikki belgidan taniladi: qator
+ *      shrifti betning ASOSIY shriftidan kattaroq, YOKI qator raqam/"bob"
+ *      bilan boshlanadi. Shrift ma'lumoti bo'lmasa (ba'zi PDF'larda
+ *      `height` nolga teng) faqat ikkinchi belgi ishlatiladi.
+ *   2. TANISH (OCR) — matn qatlamida deyarli harf YO'Q betlar rasmga
+ *      chiziladi va tanishga beriladi (`recognizePages`). Skaner qilingan
+ *      kitobda bu — hamma bet.
+ *
+ * ⚠️ BET TARTIBI SAQLANADI: ikkala bosqich natijasi bet raqami bo'yicha
+ * birlashadi, ya'ni aralash kitobda (matnli bob + skaner qilingan ilova)
+ * bo'laklar kitobdagi tartibda turadi — qo'shimcha parcha "yondoshdan"
+ * olinadi (`MAX_NEIGHBOR_DISTANCE`) va tartib buzilsa u boshqa joyni olardi.
  */
-async function readPdf(filePath, limits) {
+async function readPdf(filePath, limits, progress) {
   // ⚠️ `legacy` qurilishi ATAYLAB: asosiy qurilish brauzerning zamonaviy
   // API'lariga (`DOMMatrix`, `structuredClone`) tayanadi va Node'da
   // ba'zi hujjatlarda yiqiladi. Legacy qurilish aynan shu muhit uchun.
@@ -90,9 +96,11 @@ async function readPdf(filePath, limits) {
     );
   }
 
-  const blocks = [];
+  /** Bet raqami → `{ blocks, letters }` (1-betdan, ketma-ket). */
+  const pages = [];
   let chars = 0;
   let truncated = false;
+  let ocrSummary = null;
   const pageCount = doc.numPages;
   const maxPages = Math.min(pageCount, limits.maxPages);
 
@@ -103,6 +111,7 @@ async function readPdf(filePath, limits) {
         break;
       }
 
+      const blocks = [];
       const page = await doc.getPage(pageNumber);
       let content;
       try {
@@ -164,13 +173,284 @@ async function readPdf(filePath, limits) {
         text += `\n${value}`;
       }
       flush();
+
+      pages.push({
+        page: pageNumber,
+        blocks,
+        letters: blocks.reduce((sum, block) => sum + letterCount(block.text), 0),
+      });
+      progress.report({ phase: "text", done: pageNumber, total: maxPages });
+    }
+
+    // ── 2-bosqich: matn qatlami yo'q betlar ──
+    const candidates = pages
+      .filter((entry) => entry.letters < ocr.OCR_MIN_PAGE_LETTERS)
+      .map((entry) => entry.page);
+
+    if (candidates.length) {
+      const recognized = await recognizePages(doc, candidates, limits, progress);
+      ocrSummary = recognized.summary;
+      if (recognized.summary.truncated) truncated = true;
+
+      for (const [pageNumber, result] of recognized.byPage) {
+        const entry = pages[pageNumber - 1];
+        // Tanish faqat KO'PROQ matn bersa olinadi: matn qatlamida biroz harf
+        // bor betda (bob sarlavhasi) natija ikki marta yozilmasin.
+        if (entry && result.letters > entry.letters) entry.blocks = result.blocks;
+      }
     }
   } finally {
     await doc.destroy().catch(() => {});
   }
 
   if (maxPages < pageCount) truncated = true;
-  return { blocks, pageCount, truncated };
+  return {
+    blocks: pages.flatMap((entry) => entry.blocks),
+    pageCount,
+    truncated,
+    ocr: ocrSummary,
+  };
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SKANER QILINGAN BETLAR (OCR)
+   ═══════════════════════════════════════════════════════════════ */
+
+/**
+ * Tanish kutubxonasini yuklaydi.
+ *
+ * ⚠️ YO'Q BO'LSA KITOB YIQILMAYDI, SABAB AYTILADI: serverda `npm install`
+ * qilinmagan bo'lsa matnli kitoblar avvalgidek o'qiladi, skaner qilingani
+ * esa "tanish moduli o'rnatilmagan" degan aniq sabab bilan qaytadi —
+ * "matn topilmadi" degan noto'g'ri sabab bilan emas.
+ */
+function loadTesseract() {
+  try {
+    return { tesseract: require("tesseract.js") };
+  } catch {
+    return {
+      error: "rasmdan matn tanish moduli serverda o'rnatilmagan (tesseract.js)",
+    };
+  }
+}
+
+/**
+ * Bitta til modeli bilan tanish oqimini ochadi.
+ *
+ * ⚠️ MODEL NPM PAKETIDAN, TARMOQDAN EMAS: sukut bo'yicha tesseract.js
+ * modelni CDN'dan yuklaydi va ishchi papkaga keshlaydi. Serverda bu har
+ * qayta ishga tushishda tarmoqqa bog'liqlik va `cwd` ga yozilgan fayl
+ * bo'lardi (`cacheMethod: "none"`).
+ *
+ * ⚠️ `debug_file` → `/dev/null`: model rasm ustidagi har bir "tanib
+ * bo'lmadi" holatini stderr'ga yozadi va 150 betlik kitob server logini
+ * yuzlab "Line cannot be recognized!!" qatori bilan to'ldirardi.
+ */
+async function openRecognizer(tesseract, language) {
+  const langPath = path.join(
+    path.dirname(require.resolve(`@tesseract.js-data/${language}/package.json`)),
+    "4.0.0_best_int",
+  );
+  const worker = await tesseract.createWorker(language, tesseract.OEM.LSTM_ONLY, {
+    langPath,
+    gzip: true,
+    cacheMethod: "none",
+  });
+  await worker.setParameters({ debug_file: "/dev/null" });
+  return worker;
+}
+
+/**
+ * Betni rasmga (PNG) chizadi.
+ *
+ * ⚠️ OQ FON MAJBURIY: sukut bo'yicha kanva shaffof, vektor matnli betda
+ * esa model shaffof fonni QORA deb oladi — qora fonda qora harf tanilmaydi.
+ */
+async function renderPage(doc, pageNumber) {
+  const page = await doc.getPage(pageNumber);
+  try {
+    const base = page.getViewport({ scale: 1 });
+    const viewport = page.getViewport({ scale: ocr.renderScale(base.width, base.height) });
+    const factory = doc.canvasFactory;
+    const target = factory.create(Math.ceil(viewport.width), Math.ceil(viewport.height));
+    try {
+      await page.render({
+        canvasContext: target.context,
+        canvas: target.canvas,
+        viewport,
+        background: "#ffffff",
+      }).promise;
+      return target.canvas.toBuffer("image/png");
+    } finally {
+      factory.destroy(target);
+    }
+  } finally {
+    page.cleanup();
+  }
+}
+
+/**
+ * MATN QATLAMI YO'Q BETLARNI TANIYDI.
+ *
+ *   1. Til — namuna betlarda HAR model sinab ko'riladi va eng yuqori
+ *      ishonch bergani olinadi (`pickLanguage`). Namuna natijalari keyin
+ *      qayta tanilmaydi.
+ *   2. Qolgan betlar — o'sha model bilan, `ocrConcurrency` ta oqimda.
+ *      Chizish (shu oqimda) va tanish (model oqimlarida) USTMA-UST ketadi,
+ *      lekin navbatdagi rasmlar soni cheklangan — 300 betlik kitob
+ *      rasmlari xotirada to'planib qolmasin.
+ *
+ * ⚠️ BITTA BET YIQILSA KITOB YIQILMAYDI: buzuq rasm (noma'lum siqish)
+ * tashlab ketiladi va sanaladi (`failedPages`). Faqat kutubxona yoki
+ * kanva umuman ishlamasa — sabab qaytadi.
+ *
+ * @returns {Promise<{byPage: Map<number, {blocks, letters, weighted}>, summary: object}>}
+ */
+async function recognizePages(doc, candidates, limits, progress) {
+  const maxOcrPages = limits.maxOcrPages ?? ocr.DEFAULT_MAX_OCR_PAGES;
+  const deadline = Date.now() + (limits.ocrBudgetMs ?? ocr.DEFAULT_OCR_BUDGET_MS);
+  const toRead = candidates.slice(0, maxOcrPages);
+  const byPage = new Map();
+  const summary = {
+    total: candidates.length,
+    pages: 0,
+    failedPages: 0,
+    language: null,
+    confidence: null,
+    truncated: toRead.length < candidates.length,
+    unavailable: null,
+  };
+
+  const loaded = loadTesseract();
+  if (loaded.error) {
+    summary.unavailable = loaded.error;
+    return { byPage, summary };
+  }
+  const { tesseract } = loaded;
+
+  let done = 0;
+  const report = (force) =>
+    progress.report(
+      { phase: "ocr", done, total: toRead.length, language: summary.language },
+      force,
+    );
+
+  // ── 1. Til: namuna betlar ──
+  const samples = new Map();
+  let renderError = null;
+  for (const pageNumber of ocr.pickSamplePages(toRead)) {
+    try {
+      samples.set(pageNumber, await renderPage(doc, pageNumber));
+    } catch (error) {
+      renderError = error;
+    }
+  }
+  if (!samples.size) {
+    // Odatda — kanva moduli yo'q (`@napi-rs/canvas`): sabab ochiq aytiladi.
+    summary.unavailable = `betni rasmga chizib bo'lmadi (${renderError?.message || "noma'lum sabab"})`;
+    return { byPage, summary };
+  }
+
+  report(true);
+
+  /** Model → (bet → tanish natijasi): namuna qayta tanilmasin. */
+  const sampleResults = {};
+  const readSamples = async (language) => {
+    if (sampleResults[language]) return sampleResults[language];
+    const results = new Map();
+    const recognizer = await openRecognizer(tesseract, language);
+    try {
+      for (const [pageNumber, png] of samples) {
+        const { data } = await recognizer.recognize(png, {}, { blocks: true });
+        results.set(pageNumber, data);
+        progress.report({ phase: "detect", done: 0, total: toRead.length }, true);
+      }
+    } finally {
+      await recognizer.terminate().catch(() => {});
+    }
+    sampleResults[language] = results;
+    return results;
+  };
+
+  // 1-bosqich: yozuv — har yozuvning sinovchi modeli bilan.
+  const scriptScores = {};
+  for (const [script, [probe]] of Object.entries(ocr.OCR_SCRIPTS)) {
+    const score = { letters: 0, weighted: 0 };
+    for (const data of (await readSamples(probe)).values()) {
+      const part = ocr.scoreRecognition(data);
+      score.letters += part.letters;
+      score.weighted += part.weighted;
+    }
+    scriptScores[script] = score;
+  }
+  // Namunada matn umuman bo'lmasa (rasm betlari) — lotin.
+  const script = ocr.pickScript(scriptScores) || "latin";
+
+  // 2-bosqich: yozuv ichida til — sinovchi o'qigan matndagi yordamchi so'zlar.
+  const probeText = [...sampleResults[ocr.OCR_SCRIPTS[script][0]].values()]
+    .map((data) => ocr.recognitionText(data))
+    .join(" ");
+  const chosen = ocr.pickLanguageInScript(script, probeText);
+  await readSamples(chosen);
+  summary.language = chosen;
+
+  let letters = 0;
+  let weighted = 0;
+  const accept = (pageNumber, data) => {
+    const result = ocr.recognitionToBlocks(data, { page: pageNumber });
+    byPage.set(pageNumber, result);
+    letters += result.letters;
+    weighted += result.weighted;
+    done += 1;
+    report(false);
+  };
+  for (const [pageNumber, data] of sampleResults[chosen]) accept(pageNumber, data);
+
+  // ── 2. Qolgan betlar ──
+  const concurrency = ocr.ocrConcurrency(os.availableParallelism?.() ?? os.cpus().length);
+  const scheduler = tesseract.createScheduler();
+  try {
+    for (let i = 0; i < concurrency; i += 1) {
+      scheduler.addWorker(await openRecognizer(tesseract, chosen));
+    }
+
+    const inflight = new Set();
+    for (const pageNumber of toRead) {
+      if (byPage.has(pageNumber)) continue;
+      if (Date.now() > deadline) {
+        summary.truncated = true;
+        break;
+      }
+
+      let png;
+      try {
+        png = await renderPage(doc, pageNumber);
+      } catch {
+        summary.failedPages += 1;
+        done += 1;
+        continue;
+      }
+
+      const job = scheduler
+        .addJob("recognize", png, {}, { blocks: true })
+        .then(({ data }) => accept(pageNumber, data))
+        .catch(() => {
+          summary.failedPages += 1;
+          done += 1;
+        })
+        .finally(() => inflight.delete(job));
+      inflight.add(job);
+      if (inflight.size >= concurrency * 2) await Promise.race(inflight);
+    }
+    await Promise.all(inflight);
+  } finally {
+    await scheduler.terminate().catch(() => {});
+  }
+
+  summary.pages = byPage.size;
+  summary.confidence = letters ? Math.round(weighted / letters) : null;
+  report(true);
+  return { byPage, summary };
 }
 
 /** Massivdagi eng ko'p uchraydigan qiymat (bo'sh bo'lsa 0). */
@@ -453,6 +733,33 @@ function assertSignature(filePath, format) {
 
 const READERS = { pdf: readPdf, docx: readDocx, xlsx: readXlsx };
 
+/** Oraliq xabarlar orasidagi eng qisqa vaqt. */
+const PROGRESS_EVERY_MS = 1000;
+
+/**
+ * ORALIQ XABAR — "TIRIKMAN" VA "QAYERDAMAN".
+ *
+ * ⚠️ NIMA UCHUN KERAK. Skaner qilingan 150 betlik kitobni tanish 6–10
+ * daqiqa oladi. Asosiy jarayon esa oqimni QOTIB QOLGAN deb hisoblashi
+ * uchun faqat jimlikka qaraydi (`WORKER_STALL_MS`) va qatorni tiklash
+ * passi `processing` da uzoq turgan qatorni qayta navbatga qo'yadi —
+ * xabarlarsiz ishlayotgan kitob ikkinchi marta o'qila boshlardi.
+ *
+ * ⚠️ SIYRAKLASHTIRILADI: 1200 betlik matnli PDF har betda xabar yuborsa,
+ * asosiy jarayon har biri uchun bazaga yozardi.
+ */
+function createProgress() {
+  let last = 0;
+  return {
+    report(payload, force = false) {
+      const now = Date.now();
+      if (!force && now - last < PROGRESS_EVERY_MS) return;
+      last = now;
+      parentPort.postMessage({ type: "progress", ...payload });
+    },
+  };
+}
+
 (async () => {
   try {
     const { filePath, format, limits } = workerData;
@@ -466,7 +773,7 @@ const READERS = { pdf: readPdf, docx: readDocx, xlsx: readXlsx };
       return;
     }
 
-    const read = await reader(filePath, limits);
+    const read = await reader(filePath, limits, createProgress());
     const built = buildChunks(read.blocks, {
       maxChunks: limits.maxChunks,
       maxChars: limits.maxChars,
@@ -479,6 +786,7 @@ const READERS = { pdf: readPdf, docx: readDocx, xlsx: readXlsx };
         charCount: built.charCount,
         pageCount: read.pageCount,
         truncated: Boolean(read.truncated || built.truncated),
+        ocr: read.ocr || null,
       },
     });
   } catch (error) {
