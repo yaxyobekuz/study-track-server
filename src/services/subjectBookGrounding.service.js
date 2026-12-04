@@ -78,11 +78,20 @@ const MAX_CHARS_PER_TOPIC = 3200;
  * ⚠️ Nima uchun kerak: darslikning mundarija beti HAR BIR mavzu nomini o'z
  * ichiga oladi, ya'ni leksik qidiruvda u deyarli har mavzu uchun eng yuqori
  * ball oladi — lekin undan savol tuzib bo'lmaydi (faqat sarlavhalar va bet
- * raqamlari). Jazo tuzilmaga (nuqtalar, bet raqami) qaramaydi, faqat
- * "ro'yxatdagi nomlar soni" ni sanaydi: bu naqsh mundarija qanday
- * formatlanganiga bog'liq emas.
+ * raqamlari).
+ *
+ * IKKI MUSTAQIL BELGI, birortasi yetadi:
+ *   1. RO'YXATDAGI NOMLAR SONI (`TOC_PHRASE_LIMIT`) — mundarija qanday
+ *      formatlanganiga bog'liq emas, lekin faqat mavzular KO'P bo'lganda
+ *      ishlaydi (3 ta mavzuli testda hech qachon).
+ *   2. BET HAVOLALARI (`TOC_PAGE_REFS`, `countPageRefs`) — mavzular soniga
+ *      bog'liq emas. ⚠️ 2026-12-04 da qo'shildi: skaner qilingan Headway'da
+ *      "Present Simple" mavzusi dars betiga emas, mundarijaga ("Present
+ *      Simple positive p42 … negative p43") tushgan edi — 15 ta mavzuli
+ *      so'rovda mundarija bo'lagida 4 tadan kam nom bor edi.
  */
 const TOC_PHRASE_LIMIT = 4;
+const TOC_PAGE_REFS = 5;
 const TOC_PENALTY = 0.2;
 
 /**
@@ -239,7 +248,9 @@ function _pickForTopic({ corpus, query, tocHits }) {
     const result = scoreChunk(entry, query, index);
     if (result.score <= 0) return;
     // Mundarija beti — ro'yxat, mazmun emas.
-    const penalty = tocHits[position] >= TOC_PHRASE_LIMIT ? TOC_PENALTY : 1;
+    const tocLike =
+      tocHits[position] >= TOC_PHRASE_LIMIT || (entry.pageRefs || 0) >= TOC_PAGE_REFS;
+    const penalty = tocLike ? TOC_PENALTY : 1;
     scored.push({ entry, ...result, score: result.score * penalty });
   });
 
@@ -497,8 +508,8 @@ module.exports = {
   MAX_CHUNKS_PER_TOPIC,
   MAX_CHARS_PER_TOPIC,
   TOC_PHRASE_LIMIT,
+  TOC_PAGE_REFS,
   TOC_PENALTY,
-  MAX_NEIGHBOR_DISTANCE,
   MAX_NEIGHBOR_DISTANCE,
   createCache,
   getCorpus,
