@@ -632,6 +632,66 @@ function needsOptions(type) {
   return OPTION_TYPES.includes(type);
 }
 
+// ─────────────────────────────
+// "SAVOL TOPILMADI" — SABABI BILAN
+// ─────────────────────────────
+
+/** Xabarga qo'shiladigan sabablar soni — qolgani `details.warnings` da. */
+const NO_QUESTIONS_REASON_LIMIT = 3;
+
+/**
+ * "BIRORTA SAVOL TOPILMADI HAM, YOZILMADI HAM" — NEGA EKANI BILAN.
+ *
+ * ⚠️ SABAB XABARNING O'ZIGA QO'SHILADI, faqat `details` ga emas. Server
+ * sababni allaqachon hisoblaydi (`warnings`: "AI 0 ta yaroqli savol
+ * yozdi", "tashlangan javoblar — mavzu: 24", "bankda allaqachon bor
+ * edi"), lekin u xatoning QO'SHIMCHASIDA ketardi va paneldagi `onError`
+ * faqat `message` ni ko'rsatardi — admin ekranda "mavzu oralig'ini
+ * kengaytiring" degan maslahatni olar, haqiqiy sabab (masalan AI
+ * provayderi javob bermagani) esa faqat server logida qolardi. Shu
+ * sababli tuzatish ham noto'g'ri tomonga ketardi.
+ *
+ * ⚠️ HAMMASI EMAS, BIRINCHI UCHTASI: 12 fan qatorli testda ro'yxat
+ * xabarga sig'masdi. To'lig'i `details.warnings` da keladi.
+ *
+ * ⚠️ IKKITA NUSXA YOZILMAYDI: sinf testi ham, har o'quvchiga
+ * moslangan test ham AYNI xabarni beradi — ikki ekranda ikki xil sabab
+ * turmasin (moduldagi "yagona hisob" doktrinasi bilan AYNI mulohaza).
+ *
+ * @param {{requested?: number, written?: number, duplicates?: number,
+ *   failed?: number, requests?: number}} [generated] — AI sanoqchilari
+ * @param {string[]} [warnings] — yig'ish davomida to'plangan sabablar
+ * @returns {string}
+ */
+function noQuestionsMessage(generated = {}, warnings = []) {
+  const parts = ["Birorta savol topilmadi ham, yozilmadi ham."];
+
+  const requested = Number(generated?.requested) || 0;
+  const written = Number(generated?.written) || 0;
+  const duplicates = Number(generated?.duplicates) || 0;
+  const requests = Number(generated?.requests) || 0;
+
+  // AI qatori umuman bo'lmasa (faqat bank) sanoqchilar bo'sh bo'ladi —
+  // u holda bu jumla ma'nosiz, yozilmaydi.
+  if (requested > 0) {
+    const extra = [];
+    if (requests > 0) extra.push(`${requests} ta chaqiruv`);
+    if (duplicates > 0) extra.push(`${duplicates} tasi takror`);
+    parts.push(
+      `AI ${requested} ta savol so'radi, ${written} tasi yozildi` +
+        (extra.length ? ` (${extra.join(", ")}).` : "."),
+    );
+  }
+
+  const reasons = (Array.isArray(warnings) ? warnings : [])
+    .filter((item) => typeof item === "string" && item.trim())
+    .slice(0, NO_QUESTIONS_REASON_LIMIT);
+  if (reasons.length) parts.push(`Sabab: ${reasons.join("; ")}.`);
+
+  parts.push("Mavzu oralig'ini kengaytiring yoki savollar sonini kamaytiring.");
+  return parts.join(" ");
+}
+
 module.exports = {
   LEVELS,
   LEVEL_LABELS,
@@ -673,4 +733,5 @@ module.exports = {
   weekStartKey,
   isAutoGraded,
   needsOptions,
+  noQuestionsMessage,
 };

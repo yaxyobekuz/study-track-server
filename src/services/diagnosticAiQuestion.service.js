@@ -645,8 +645,15 @@ function _groundingReport(grounding, items, warnings, subject) {
   };
 }
 
-async function _ask(system, user, { count, extraTokens = 0, raw = false }) {
-  if (!aiProvider.isConfigured()) return null;
+async function _ask(system, user, { count, extraTokens = 0, raw = false, failures = null }) {
+  if (!aiProvider.isConfigured()) {
+    // ⚠️ SABAB YOZIB QO'YILADI: `assertEnabled` bu holatni oldindan
+    // ushlaydi, lekin savolni ALMASHTIRISH yo'li undan o'tmaydi — u
+    // yerda chaqiruv jim `null` qaytarib, "savol topilmadi" bo'lib
+    // ko'rinardi.
+    failures?.push("AI kaliti sozlanmagan");
+    return null;
+  }
 
   /**
    * ⚠️ MODEL VA QAYTA URINISH BU YERDA BELGILANMAYDI. Qaysi provayder,
@@ -678,6 +685,14 @@ async function _ask(system, user, { count, extraTokens = 0, raw = false }) {
     );
   } catch (error) {
     logger.warn(`[DiagnosticAI] Savol generatsiyasi xatosi: ${error.message}`);
+    /**
+     * ⚠️ XATO MATNI CHAQIRUVCHIGA QAYTADI. Ilgari u FAQAT logda
+     * qolardi: provayder yiqilganda (kalit, kvota, tarmoq) admin ekranda
+     * "mavzu oralig'ini kengaytiring" degan maslahatni olar, holbuki
+     * mavzu oralig'ining hech qanday aloqasi yo'q edi — tuzatish shu
+     * sababli noto'g'ri tomonga ketardi.
+     */
+    failures?.push(String(error?.message || "AI javob bermadi"));
     return null;
   }
 
@@ -687,6 +702,28 @@ async function _ask(system, user, { count, extraTokens = 0, raw = false }) {
   if (raw) return result.data || null;
   return Array.isArray(result.data?.questions) ? result.data.questions : [];
 }
+
+/**
+ * PROVAYDER XATOLARINI BITTA OGOHLANTIRISHGA YIG'ADI.
+ *
+ * ⚠️ AYNI XATO TAKRORLANMAYDI: bitta qatorda 6 tagacha chaqiruv
+ * bo'ladi va provayder yiqilganda hammasi AYNI matnni qaytaradi —
+ * ro'yxatga oltita bir xil qator yozilsa, qolgan haqiqiy sabablar
+ * (mavzu, variant, javob kaliti) xabardan siqib chiqarilardi.
+ *
+ * @param {string} subjectName
+ * @param {string[]} failures
+ * @returns {string|null}
+ */
+function _providerWarning(subjectName, failures) {
+  const list = [...new Set((failures || []).filter(Boolean))];
+  if (!list.length) return null;
+  return (
+    `${subjectName}: AI provayderi javob bermadi — ${list.slice(0, 2).join("; ")}` +
+    (list.length > 2 ? ` (+${list.length - 2} ta boshqa xato)` : "")
+  );
+}
+
 
 // ─────────────────────────────────────────────
 // PAKETLAR
@@ -874,7 +911,21 @@ async function _generateReading({
   const items = [];
   const warnings = [];
   const dropped = {};
+  /** Provayder xatolari — `_providerWarning` izohiga qarang. */
+  const failures = [];
   let requests = 0;
+
+  /**
+   * ⚠️ BO'SH PAKET JIM QOLMAYDI. Qamrovda birorta mavzu bo'lmasa
+   * `planBatches` bo'sh ro'yxat qaytaradi va funksiya hech narsa
+   * yozmasdan, HECH QANDAY sabab aytmasdan tugardi — yuqorida esa u
+   * "birorta savol topilmadi" bo'lib ko'rinardi.
+   */
+  if (!batches.length) {
+    warnings.push(
+      `${subject.name}: qamrovda mavzu topilmadi — savol yozib bo'lmadi`,
+    );
+  }
 
   for (const batch of batches) {
     if (budget.value <= 0) {
@@ -905,7 +956,7 @@ async function _generateReading({
         charsPerTopic: GROUNDING_MAX_CHARS_PER_TOPIC,
       }),
       // ⚠️ Matn ham javobda keladi — token chegarasi oshiriladi.
-      { count: batch.count, extraTokens: 1200, raw: true },
+      { count: batch.count, extraTokens: 1200, raw: true, failures },
     );
 
     if (!raw) continue;
@@ -968,6 +1019,15 @@ async function _generateReading({
     }
   }
 
+  /**
+   * ⚠️ PROVAYDER XATOSI HAM OGOHLANTIRISH: u "savol yozilmadi" degan
+   * natijaning eng ko'p uchraydigan sababi va tuzatish yo'li butunlay
+   * boshqa (kalit / kvota / tarmoq), ya'ni "mavzu oralig'ini
+   * kengaytiring" degan maslahat bilan aralashib ketmasligi kerak.
+   */
+  const providerWarning = _providerWarning(subject.name, failures);
+  if (providerWarning) warnings.push(providerWarning);
+
   const reasons = Object.entries(dropped)
     .filter(([, n]) => n > 0)
     .map(([reason, n]) => `${reason}: ${n}`);
@@ -1000,7 +1060,21 @@ async function _generateWriting({
   const items = [];
   const warnings = [];
   const dropped = {};
+  /** Provayder xatolari — `_providerWarning` izohiga qarang. */
+  const failures = [];
   let requests = 0;
+
+  /**
+   * ⚠️ BO'SH PAKET JIM QOLMAYDI. Qamrovda birorta mavzu bo'lmasa
+   * `planBatches` bo'sh ro'yxat qaytaradi va funksiya hech narsa
+   * yozmasdan, HECH QANDAY sabab aytmasdan tugardi — yuqorida esa u
+   * "birorta savol topilmadi" bo'lib ko'rinardi.
+   */
+  if (!batches.length) {
+    warnings.push(
+      `${subject.name}: qamrovda mavzu topilmadi — savol yozib bo'lmadi`,
+    );
+  }
 
   for (const batch of batches) {
     if (budget.value <= 0) {
@@ -1029,7 +1103,7 @@ async function _generateWriting({
         groundingByOrder: batch.grounding ? grounding.byOrder : null,
         charsPerTopic: GROUNDING_MAX_CHARS_PER_TOPIC,
       }),
-      { count: want, raw: true },
+      { count: want, raw: true, failures },
     );
 
     const tasks = Array.isArray(raw?.tasks) ? raw.tasks : null;
@@ -1087,6 +1161,15 @@ async function _generateWriting({
       );
     }
   }
+
+  /**
+   * ⚠️ PROVAYDER XATOSI HAM OGOHLANTIRISH: u "savol yozilmadi" degan
+   * natijaning eng ko'p uchraydigan sababi va tuzatish yo'li butunlay
+   * boshqa (kalit / kvota / tarmoq), ya'ni "mavzu oralig'ini
+   * kengaytiring" degan maslahat bilan aralashib ketmasligi kerak.
+   */
+  const providerWarning = _providerWarning(subject.name, failures);
+  if (providerWarning) warnings.push(providerWarning);
 
   const reasons = Object.entries(dropped)
     .filter(([, n]) => n > 0)
@@ -1198,6 +1281,20 @@ async function generateForRow({
   const warnings = [];
   let requests = 0;
   const dropped = {};
+  /** Provayder xatolari — `_providerWarning` izohiga qarang. */
+  const failures = [];
+
+  /**
+   * ⚠️ BO'SH PAKET JIM QOLMAYDI. Qamrovda birorta mavzu bo'lmasa
+   * `planBatches` bo'sh ro'yxat qaytaradi va funksiya hech narsa
+   * yozmasdan, HECH QANDAY sabab aytmasdan tugardi — yuqorida esa u
+   * "birorta savol topilmadi" bo'lib ko'rinardi.
+   */
+  if (!batches.length) {
+    warnings.push(
+      `${subject.name}: qamrovda mavzu topilmadi — savol yozib bo'lmadi`,
+    );
+  }
 
   for (const batch of batches) {
     const want = batch.entries.reduce((sum, e) => sum + e.count, 0);
@@ -1254,7 +1351,7 @@ async function generateForRow({
           groundingByOrder: batch.grounding ? grounding.byOrder : null,
           charsPerTopic,
         }),
-        { count: remaining },
+        { count: remaining, failures },
       );
 
       if (raw === null) continue;
@@ -1324,6 +1421,15 @@ async function generateForRow({
    * ⚠️ NIMA UCHUN TASHLANGANI AYTILADI. "18 tadan 12 tasi yozildi" degan
    * xabar sababsiz bo'lsa, admin promptni ham, mavzuni ham tuzatolmasdi.
    */
+  /**
+   * ⚠️ PROVAYDER XATOSI HAM OGOHLANTIRISH: u "savol yozilmadi" degan
+   * natijaning eng ko'p uchraydigan sababi va tuzatish yo'li butunlay
+   * boshqa (kalit / kvota / tarmoq), ya'ni "mavzu oralig'ini
+   * kengaytiring" degan maslahat bilan aralashib ketmasligi kerak.
+   */
+  const providerWarning = _providerWarning(subject.name, failures);
+  if (providerWarning) warnings.push(providerWarning);
+
   const reasons = Object.entries(dropped)
     .filter(([, n]) => n > 0)
     .map(([reason, n]) => `${reason}: ${n}`);
@@ -1356,6 +1462,7 @@ module.exports = {
   planWritingBatches,
   generateForRow,
   _validate,
+  _providerWarning,
   _validateReading,
   _validateWriting,
   _systemPrompt,

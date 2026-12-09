@@ -17,7 +17,11 @@ const {
   NotFoundError,
   ForbiddenError,
 } = require("../utils/errors");
-const { LEVELS, LEVEL_LABELS } = require("../helpers/diagnostic.helpers");
+const {
+  LEVELS,
+  LEVEL_LABELS,
+  noQuestionsMessage,
+} = require("../helpers/diagnostic.helpers");
 const {
   LEVEL_KEYS,
   LEVEL_POOLS,
@@ -1050,10 +1054,13 @@ async function buildTest(data, actorId, { canUseAi = false } = {}) {
   }
 
   if (!questionIds.length) {
-    throw new BadRequestError(
-      "Birorta savol topilmadi ham, yozilmadi ham. Mavzu oralig'ini kengaytiring yoki savollar sonini kamaytiring.",
-      { warnings },
-    );
+    // ⚠️ SABAB XABARNING O'ZIDA — har o'quvchiga moslangan test bilan
+    // AYNI (`diagnosticStudentTest.service.js`): ikki ekran bir xil
+    // holatda bir xil sababni ko'rsatishi kerak.
+    throw new BadRequestError(noQuestionsMessage(generated, warnings), {
+      warnings,
+      generated,
+    });
   }
 
   /**
