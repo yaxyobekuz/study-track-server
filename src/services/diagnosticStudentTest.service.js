@@ -60,7 +60,7 @@ const {
   ForbiddenError,
   ConflictError,
 } = require("../utils/errors");
-const { LEVEL_LABELS } = require("../helpers/diagnostic.helpers");
+const { LEVEL_LABELS, noQuestionsMessage } = require("../helpers/diagnostic.helpers");
 const {
   LEVEL_KEYS,
   LEVEL_POOLS,
@@ -135,6 +135,19 @@ async function planStudentTest({ classId, blueprint, studentIds = null, actorId 
 
   const aiEnabled = await aiQuestionService.isEnabled();
   const want = rows.reduce((sum, row) => sum + rowTotal(row), 0);
+
+  /**
+   * ⚠️ KO'NIKMA FANGA OCHIQMI — SINF YO'LIDAGI `planTest` BILAN AYNI:
+   * xato OLDINDAN KO'RISHDA chiqadi, yozuvda emas. Odam "Testni yaratish"
+   * tugmasini bosib, keyin xato olishi kerak emas — tugma `canBuild`
+   * bayrog'iga qarab o'chadi.
+   */
+  const scopeErrors = [
+    ...resolved.errors,
+    ...testService
+      .assertSkillSubjects(rows, resolved.baseScopes)
+      .map((message) => ({ message })),
+  ];
 
   // ── QAMROV GURUHLARI: bir xil qamrov BIR MARTA hisoblanadi ──
   const groups = new Map();
@@ -233,7 +246,7 @@ async function planStudentTest({ classId, blueprint, studentIds = null, actorId 
     languageLabel: resolved.languageLabel,
     perStudent: true,
     aiEnabled,
-    errors: resolved.errors,
+    errors: scopeErrors,
     students,
     /**
      * ⚠️ QAMROV GURUHLARI OCHIQ KO'RSATILADI: admin "25 bolaga 25 xil
@@ -260,7 +273,7 @@ async function planStudentTest({ classId, blueprint, studentIds = null, actorId 
     warnings,
     /** Panelda "Testni yaratish" tugmasi shu bayroqqa qarab yoqiladi. */
     canBuild:
-      resolved.errors.length === 0 &&
+      scopeErrors.length === 0 &&
       ready.length > 0 &&
       (aiNeeded === 0 || aiEnabled),
   };
@@ -318,6 +331,18 @@ async function _collectForGroup({
     generated.duplicates += saved.duplicates;
     generated.failed += saved.failed;
     warnings.push(...saved.errors);
+    /**
+     * ⚠️ TAKROR — OGOHLANTIRISH (sinf yo'li bilan AYNI, `buildTest`).
+     * Bu yerda u faqat sanoqchiga tushardi va hech qayerda ko'rinmasdi:
+     * AI yozgan savollarning hammasi bankda allaqachon bo'lsa, natija
+     * "birorta savol topilmadi" bo'lib chiqar, sababi esa — oraliq ham,
+     * provayder ham emas, aynan TAKROR — jim qolardi.
+     */
+    if (saved.duplicates > 0) {
+      warnings.push(
+        `${scope.subjectName}: ${saved.duplicates} ta savol bankda allaqachon bor edi — qayta yozilmadi`,
+      );
+    }
 
     byRow.set(index, saved.created);
   }
@@ -399,6 +424,21 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
       `Mavzu qamrovi to'g'ri kelmadi:\n${resolved.errors.map((e) => `• ${e.message}`).join("\n")}`,
       { errors: resolved.errors },
     );
+  }
+
+  /**
+   * ⚠️ KO'NIKMA FANGA OCHIQMI — SINF YO'LI BILAN AYNI
+   * (`testService.assertSkillSubjects`, `education.md` §17). Bu tekshiruv
+   * shu yo'lda TUSHIB QOLGAN edi: `Subject.skillTests` o'chiq fanga
+   * reading/writing so'ralsa, sinf testi aniq xato berar, har o'quvchiga
+   * moslangan test esa o'sha qatorni jimgina AI ga yuborar va bankdan
+   * hech narsa topilmay, "birorta savol topilmadi" bilan tugardi —
+   * ya'ni §17 dagi "xato AYTILADI, jim `general` ga TUSHIRILMAYDI"
+   * qoidasi aynan shu yerda buzilardi.
+   */
+  const skillErrors = testService.assertSkillSubjects(rows, resolved.baseScopes);
+  if (skillErrors.length) {
+    throw new BadRequestError(skillErrors.join("\n"), { errors: skillErrors });
   }
 
   if (resolved.students.length > MAX_STUDENTS_PER_TEST) {
@@ -558,11 +598,17 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
 
   const readyRows = studentRows.filter((row) => row.status === "ready");
   if (readyRows.length === 0) {
-    throw new BadRequestError(
-      "Birorta savol topilmadi ham, yozilmadi ham. Mavzu oralig'ini kengaytiring " +
-        "yoki savollar sonini kamaytiring.",
-      { warnings },
-    );
+    /**
+     * ⚠️ SABAB XABARNING O'ZIDA (`noQuestionsMessage`): ilgari u faqat
+     * `details.warnings` da ketardi va panel uni ko'rsatmasdi — ekranda
+     * "mavzu oralig'ini kengaytiring" turar, haqiqiy sabab (AI provayderi
+     * javob bermagani, takror, tashlangan javoblar) esa faqat server
+     * logida qolardi.
+     */
+    throw new BadRequestError(noQuestionsMessage(generated, warnings), {
+      warnings,
+      generated,
+    });
   }
 
   // ⚠️ SAVOLLAR SONI — ENG KO'PINI OLGAN O'QUVCHIGA QARAB. O'quvchilarning
