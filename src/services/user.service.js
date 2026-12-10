@@ -152,7 +152,7 @@ async function syncDirectory(id) {
     currentRole: user.role,
   });
 
-  // «Barcha xodimlar» / «Rahbarlar» guruhlari: katalog o'zgardi (yaratish,
+  // «MBSI School xodimlari» / «Rahbarlar» guruhlari: katalog o'zgardi (yaratish,
   // arxivlash, faolsizlantirish, rol). Fon ishi — kutilmaydi, xatosi
   // asosiy amalni yiqitmaydi. ⚠️ `require` FUNKSIYA ICHIDA: aylanma
   // bog'lanish (networkChat → user model) modul yuklanishida yiqilmasin.

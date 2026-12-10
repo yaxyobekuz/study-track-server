@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * «BARCHA XODIMLAR» VA «RAHBARLAR» GURUHLARINI BIRINCHI MARTA YARATADI.
+ * «MBSI SCHOOL XODIMLARI» VA «RAHBARLAR» GURUHLARINI YARATADI/TO'G'RILAYDI.
  *
  *     npm run chat:bootstrap-staff-group      # ikkala guruh
  *     npm run chat:bootstrap-leaders-group    # ayni skript (hujjatdagi nom)
@@ -11,6 +11,10 @@
  * ⚠️ IDEMPOTENT: sinxron farqni hisoblaydi, ikki marta ishga tushirish hech
  * narsani o'zgartirmaydi. Keyin bu ish o'z-o'zidan bo'ladi — hodisadan
  * keyin (`networkChat.requestSync`) va kechki pass (03:45).
+ *
+ * ⚠️ GURUH NOMI HAM SHU PASSDA TO'G'RILANADI: nom o'zgarganda («Barcha
+ * xodimlar» → «MBSI School xodimlari») migratsiya emas, shu skript (yoki
+ * kechki pass) ishga tushiriladi.
  */
 
 require("dotenv").config();
@@ -23,10 +27,10 @@ async function main() {
   const result = await networkChatService.syncAll();
   console.log("\n💬 UMUMIY GURUHLAR");
   console.log(
-    `  Barcha xodimlar: +${result.staff.added} / -${result.staff.removed} / rol ${result.staff.roleChanged}`,
+    `  ${networkChatService.GROUPS.staff.title}: +${result.staff.added} / -${result.staff.removed} / rol ${result.staff.roleChanged}`,
   );
   console.log(
-    `  Rahbarlar:       +${result.leaders.added} / -${result.leaders.removed} / rol ${result.leaders.roleChanged}`,
+    `  ${networkChatService.GROUPS.leaders.title}: +${result.leaders.added} / -${result.leaders.removed} / rol ${result.leaders.roleChanged}`,
   );
   if (!result.complete) console.log("  ⚠️ Birorta filial o'qilmadi — hech kim chiqarilmadi");
 }

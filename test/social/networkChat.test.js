@@ -6,7 +6,8 @@ const assert = require("node:assert/strict");
  *
  * Yangi xodim qo'shiladi, arxivlangan chiqadi, rol olingan rahbar chiqadi,
  * sinf rahbari kirmaydi, sinxron ikki marta ishlasa hech narsa o'zgarmaydi;
- * filial o'qilmasa «Rahbarlar» dan hech kim chiqarilmaydi.
+ * filial o'qilmasa «Rahbarlar» dan hech kim chiqarilmaydi; eski nomli guruh
+ * esa sinxronda QAYTA NOMLANADI.
  */
 
 function fakeModule(request, exports) {
@@ -60,9 +61,17 @@ const platform = {
       db.conversations.push(row);
       return row;
     },
+    update: async ({ where, data }) => {
+      const row = db.conversations.find((c) => c.id === where.id);
+      Object.assign(row, data);
+      return row;
+    },
   },
   conversationMember: {
-    findMany: async ({ where }) => db.members.filter((m) => matchMember(m, where)),
+    findMany: async ({ where }) =>
+      db.members.filter(
+        (m) => matchMember(m, where) && (where.leftAt === undefined || !m.leftAt),
+      ),
     createMany: async ({ data }) => {
       for (const row of data) db.members.push({ ...row, leftAt: null });
       return { count: data.length };
@@ -138,6 +147,18 @@ test("arxivlangan chiqadi, rol olingan rahbar chiqadi, qaytarilsa o'sha qator ti
   await networkChat.syncAll();
   assert.deepEqual(activeIds("leaders"), ["dir:member", "own:admin"]);
   assert.equal(db.members.filter((m) => m.userId === "dir" && m.conversationId === "conv-leaders").length, 1);
+});
+
+test("guruh nomi `GROUPS` dan keladi va eski nomli guruh qayta nomlanadi", async () => {
+  await networkChat.syncAll();
+  const staff = db.conversations.find((c) => c.type === "staff");
+  assert.equal(staff.title, "MBSI School xodimlari");
+
+  // Nom bazada eski bo'lsa (guruh ilgari ochilgan) — sinxron to'g'rilaydi.
+  staff.title = "Barcha xodimlar";
+  await networkChat.syncAll();
+  assert.equal(db.conversations.find((c) => c.type === "staff").title, "MBSI School xodimlari");
+  assert.equal(db.conversations.filter((c) => c.type === "staff").length, 1, "ikkinchi guruh ochilmaydi");
 });
 
 test("filial o'qilmasa «Rahbarlar» dan hech kim chiqarilmaydi", async () => {
