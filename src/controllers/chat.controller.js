@@ -156,6 +156,20 @@ const deleteMessage = asyncHandler(async (req, res) => {
   res.json({ success: true, data });
 });
 
+/**
+ * Bir nechta xabarni BITTA so'rovda o'chirish (ilovadagi "belgilash
+ * rejimi"). Qisman bajarilish normal: `{ deleted, failed }`.
+ */
+const deleteMessages = asyncHandler(async (req, res) => {
+  const data = await chatService.deleteMessages({
+    actor: req.user,
+    conversationId: req.params.id,
+    ids: req.body?.ids,
+    isStaff: isStaffOf(req),
+  });
+  res.json({ success: true, data });
+});
+
 const markRead = asyncHandler(async (req, res) => {
   const data = await chatService.markRead({
     actor: req.user,
@@ -231,6 +245,7 @@ module.exports = {
   sendMessage,
   editMessage,
   deleteMessage,
+  deleteMessages,
   markRead,
   listReaders,
   sync,

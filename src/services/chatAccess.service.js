@@ -41,6 +41,10 @@ const CODES = Object.freeze({
   LEADERS_GROUP_IMMUTABLE: "LEADERS_GROUP_IMMUTABLE",
   NIGHT_QUIET: "NIGHT_QUIET",
   CHAT_DELETE_DIRECT_ONLY: "CHAT_DELETE_DIRECT_ONLY",
+  /* Ommaviy o'chirishdagi QATOR SABABLARI (`details.failed[].code`). */
+  NOT_FOUND: "NOT_FOUND",
+  FORBIDDEN: "FORBIDDEN",
+  DELETE_WINDOW_EXPIRED: "DELETE_WINDOW_EXPIRED",
 });
 
 /** Avtomatik a'zolikli umumiy guruhlar — butun tarmoqda bittadan. */

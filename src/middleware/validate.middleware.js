@@ -139,8 +139,43 @@ const validateEmail = (fieldName = "email") => {
   };
 };
 
+/**
+ * Tanadagi ID RO'YXATINI tekshiradi (ommaviy amallar uchun).
+ *
+ * ⚠️ TAKRORLANGANLARI OLIB TASHLANADI va `req.body` ga QAYTA YOZILADI:
+ * service bir xil id'ni ikki marta hisoblamasligi kerak.
+ * ⚠️ Chegara XOM ro'yxatga qo'llanadi (takrorlaridan oldin): 101 ta id
+ * yuborilgan bo'lsa, ularning 50 tasi takror bo'lsa ham so'rov rad
+ * etiladi — mijoz nima yuborganini bilib turishi kerak.
+ *
+ * @param {string} fieldName - tanadagi maydon nomi (masalan `ids`)
+ * @param {{max?: number}} [options]
+ * @returns {Function} Express middleware
+ */
+const validateIdArray = (fieldName = "ids", { max = 100 } = {}) => {
+  return (req, res, next) => {
+    const raw = req.body?.[fieldName];
+
+    if (!Array.isArray(raw) || raw.length === 0) {
+      throw new ValidationError(`${fieldName}: bo'sh bo'lmagan ro'yxat kerak`);
+    }
+    if (raw.length > max) {
+      throw new ValidationError(`${fieldName}: ko'pi bilan ${max} ta`);
+    }
+
+    const unique = [...new Set(raw.map((value) => String(value)))];
+    for (const id of unique) {
+      if (!isValidId(id)) throw new ValidationError(`Noto'g'ri ${fieldName} formati`);
+    }
+
+    req.body[fieldName] = unique;
+    next();
+  };
+};
+
 module.exports = {
   validateObjectId,
+  validateIdArray,
   validateRequired,
   validateGrade,
   validateDate,
