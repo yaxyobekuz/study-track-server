@@ -10,15 +10,43 @@
  * kuniga 3 ta qo'ysa, bu kuniga 180 bildirishnoma — hamma ilovani
  * o'chirib qo'yardi. Lentadagi halqa yetarli.
  *
- * ⚠️ LAYK PUSH'I PAKETLANADI (`storyLikeDigest.job.js`, 10 daqiqada bir):
- * har laykka alohida xabar yuborilsa, mashhur istoriya egasining telefoni
- * uzluksiz jiringlardi.
+ * ⚠️ LAYK VA IZOH PUSH'I HAM YUBORILMAYDI (biznes qarori, 2026-12-10) —
+ * pastdagi `STORY_PUSH_ENABLED` ga qarang.
  */
 
 const { PREVIEW_MAX } = require("./socialMedia.helpers");
 
 /** Push `data.type` qiymatlari — ilova shunga qarab ekran tanlaydi. */
 const PUSH_TYPES = Object.freeze({ CHAT: "chat", STORY: "story", REPORT: "report" });
+
+/**
+ * ISTORIYA PUSH'LARI — ANDROID KANALI.
+ *
+ * ⚠️ `channelId` BERILMASA xabar ilovaning SUKUT kanaliga tushadi va u
+ * yerda topshiriq bildirishnomalari bilan aralashib qoladi: foydalanuvchi
+ * telefon sozlamasidan istoriya xabarini o'chirsa, topshiriqlar ham
+ * o'chib ketardi. Shuning uchun istoriya push'i O'Z kanalida.
+ */
+const SOCIAL_PUSH_CHANNEL = "social";
+
+/**
+ * ⚠️ ISTORIYAGA LAYK VA IZOH UCHUN PUSH YUBORILMAYDI (biznes qarori,
+ * 2026-12-10). Sabab: ilova OCHIQ turganda bu bildirishnomalarni o'zi
+ * yashirardi, lekin ilova YOPIQ bo'lsa notification blokini telefon
+ * ko'rsatadi va ilova uni to'xtata olmaydi — ya'ni foydalanuvchi
+ * boshqarib bo'lmaydigan xabar olardi.
+ *
+ * ⚠️ QAYTA OCHISH — BITTA SATR: shu qiymatni `true` qilish yetadi.
+ * Xabarlar allaqachon `channelId: "social"` bilan yig'iladi, ya'ni
+ * yoqilgandan keyin foydalanuvchi faqat SHU turdagi bildirishnomani
+ * telefon sozlamasidan o'chira oladi. Shu sababli yo'llar ham,
+ * xabar quruvchilar ham o'chirilmadi — qaror "hozircha".
+ *
+ * Darvoza IKKI chaqiruvchida: `story.service.addComment` (izoh) va
+ * `socialSweep.job.runLikeDigest` (layk paketi). Uchinchi chaqiruvchi
+ * qo'shilsa, u ham shu bayroqdan o'tsin.
+ */
+const STORY_PUSH_ENABLED = false;
 
 /** Bildirishnomadagi matn uzunligi. */
 const BODY_MAX = 100;
@@ -149,6 +177,7 @@ function storyCommentPush({ storyId, authorName, text }) {
     title: "Istoriyangizga izoh",
     body: `${authorName}: ${messagePreview({ type: "text", text }, BODY_MAX)}`,
     data: { type: PUSH_TYPES.STORY, event: "comment", storyId },
+    channelId: SOCIAL_PUSH_CHANNEL,
     tag: `story:${storyId}`,
     threadId: `story:${storyId}`,
   };
@@ -169,6 +198,7 @@ function storyLikePush({ storyId, firstName, othersCount }) {
     title: "Yangi layk",
     body,
     data: { type: PUSH_TYPES.STORY, event: "like", storyId },
+    channelId: SOCIAL_PUSH_CHANNEL,
     tag: `story:${storyId}`,
     threadId: `story:${storyId}`,
   };
@@ -187,6 +217,8 @@ function reportPush({ targetType, targetId }) {
 
 module.exports = {
   PUSH_TYPES,
+  SOCIAL_PUSH_CHANNEL,
+  STORY_PUSH_ENABLED,
   BODY_MAX,
   MEDIA_LABELS,
   QUIET_FROM_HOUR,

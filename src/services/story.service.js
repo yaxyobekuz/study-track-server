@@ -49,7 +49,7 @@ const {
   STORY_COMMENT_MAX,
   cleanText,
 } = require("../helpers/socialMedia.helpers");
-const { storyCommentPush } = require("../helpers/socialPush.helpers");
+const { storyCommentPush, STORY_PUSH_ENABLED } = require("../helpers/socialPush.helpers");
 const { containsProfanity } = require("../helpers/profanity.helpers");
 
 /** Lentadagi umr — 24 soat. */
@@ -267,6 +267,41 @@ async function staffAudience(exceptId = null) {
     select: { id: true },
   });
   return rows.map((r) => r.id).filter((id) => id !== String(exceptId || ""));
+}
+
+/**
+ * LAYK VA IZOH SONI — ISTORIYANI KO'RIB TURGAN HAMMAGA (biznes qarori,
+ * 2026-12-10): `story:stats { storyId, likesCount, commentsCount }`.
+ *
+ * Ilgari `story:liked` / `story:unliked` / `story:commented` FAQAT
+ * muallifga ketardi, ya'ni boshqaning istoriyasini ko'rib turgan odam
+ * yangi sonni bilmasdi — ilova shu sababli istoriya ochiq turganda har
+ * 4 soniyada `GET /social/stories/:id` so'rab turardi. Bitta hodisa shu
+ * so'rashni butunlay yopadi.
+ *
+ * ⚠️ SONLAR `visibleCounts` QOIDASIGA BO'YSUNADI:
+ * - FAQAT XODIMGA (`staffAudience`, `storyAudience` EMAS): o'quvchi va
+ *   ota-onaga HECH QANDAY son ko'rsatilmaydi, ya'ni ularga raqam yuborish
+ *   qoidani buzardi va ekranda hech narsani ham o'zgartirmasdi;
+ * - KO'RISHLAR SONI YO'Q: u faqat muallif va moderatorga ko'rinadi,
+ *   muallif esa uni avvalgidek `story:viewed` dan oladi;
+ * - LENTADAN CHIQQAN istoriyada sonlar faqat MUALLIFGA ko'rinadi, shu
+ *   sababli hodisa ham faqat unga ketadi (moderator o'sha sonlarni ekran
+ *   ochilganda oladi).
+ *
+ * ⚠️ Muallifga atalgan ESKI hodisalar (`story:liked` va boshqalar) JOYIDA
+ * QOLDI: ularda "kim bosdi" bor, bu hodisada esa faqat yig'ma son.
+ *
+ * @param {object|null} story - tranzaksiya qaytargan YANGI qator.
+ */
+async function emitStats(story) {
+  if (!story || story.deletedAt) return;
+  const targets = isActive(story) ? await staffAudience() : [story.authorId];
+  emitter.emitToUsers(targets, "story:stats", {
+    storyId: story.id,
+    likesCount: story.likesCount,
+    commentsCount: story.commentsCount,
+  });
 }
 
 /* ───────────────────── O'QUVCHI / OTA-ONA QAMROVI ───────────────────── */
@@ -643,28 +678,36 @@ async function like({ viewer, id }) {
   await assertCanSee(story, viewer);
   const userId = String(viewer.id);
 
-  const added = await platformPrisma.$transaction(async (tx) => {
+  const fresh = await platformPrisma.$transaction(async (tx) => {
     const { count } = await tx.storyLike.createMany({
       data: [{ storyId: story.id, userId, userKind: viewer.kind }],
       skipDuplicates: true,
     });
-    if (count === 1) {
-      await tx.story.update({ where: { id: story.id }, data: { likesCount: { increment: 1 } } });
-    }
-    return count;
+    if (count !== 1) return null;
+    // ⚠️ YANGI SONLAR TRANZAKSIYANING O'ZIDAN olinadi: keyin qayta
+    // o'qilsa, oraliqdagi boshqa layk hisobga tushib, hodisa bilan
+    // javobdagi son bir-biriga mos kelmay qolardi.
+    return tx.story.update({
+      where: { id: story.id },
+      data: { likesCount: { increment: 1 } },
+    });
   });
 
-  if (added === 1 && !(viewer.kind === "staff" && story.authorId === userId)) {
-    emitter.emitToUser(story.authorId, "story:liked", {
-      storyId: story.id,
-      userId,
-      userKind: viewer.kind,
-    });
-    // ⚠️ PUSH BU YERDA YUBORILMAYDI — `storyLikeDigest` 10 daqiqada bir
-    // paket qilib yuboradi ("Ali va yana 4 kishi").
+  if (fresh) {
+    if (!(viewer.kind === "staff" && story.authorId === userId)) {
+      emitter.emitToUser(story.authorId, "story:liked", {
+        storyId: story.id,
+        userId,
+        userKind: viewer.kind,
+      });
+      // ⚠️ PUSH YUBORILMAYDI (`STORY_PUSH_ENABLED`, biznes qarori
+      // 2026-12-10). Yoqilsa — `storyLikeDigest` 10 daqiqada bir paket
+      // qilib yuboradi ("Ali va yana 4 kishi").
+    }
+    await emitStats(fresh);
   }
 
-  return likeResult(story.id, viewer, true);
+  return likeResult(story.id, viewer, true, fresh);
 }
 
 /** Laykni olish — idempotent. */
@@ -673,29 +716,36 @@ async function unlike({ viewer, id }) {
   await assertCanSee(story, viewer);
   const userId = String(viewer.id);
 
-  const removed = await platformPrisma.$transaction(async (tx) => {
+  const fresh = await platformPrisma.$transaction(async (tx) => {
     const { count } = await tx.storyLike.deleteMany({
       where: { storyId: story.id, userId, userKind: viewer.kind },
     });
-    if (count === 1) {
-      await tx.story.update({ where: { id: story.id }, data: { likesCount: { decrement: 1 } } });
-    }
-    return count;
+    if (count !== 1) return null;
+    return tx.story.update({
+      where: { id: story.id },
+      data: { likesCount: { decrement: 1 } },
+    });
   });
 
-  if (removed === 1) {
+  if (fresh) {
     emitter.emitToUser(story.authorId, "story:unliked", {
       storyId: story.id,
       userId,
       userKind: viewer.kind,
     });
+    await emitStats(fresh);
   }
-  return likeResult(story.id, viewer, false);
+  return likeResult(story.id, viewer, false, fresh);
 }
 
-/** `{ liked, likesCount? }` — son LENTADAGI qoida bo'yicha. */
-async function likeResult(storyId, viewer, liked) {
-  const fresh = await platformPrisma.story.findUnique({ where: { id: storyId } });
+/**
+ * `{ liked, likesCount? }` — son LENTADAGI qoida bo'yicha.
+ *
+ * @param {object|null} [updated] - tranzaksiya qaytargan qator; bo'lmasa
+ *   (amal idempotent takror bo'lsa) qator qayta o'qiladi.
+ */
+async function likeResult(storyId, viewer, liked, updated = null) {
+  const fresh = updated || (await platformPrisma.story.findUnique({ where: { id: storyId } }));
   const counts = visibleCounts(fresh, viewer);
   return { liked, ...(counts.likesCount != null ? { likesCount: counts.likesCount } : {}) };
 }
@@ -728,12 +778,15 @@ async function addComment({ viewer, id, text }) {
   const clean = cleanText(text, STORY_COMMENT_MAX);
   if (!clean) throw new BadRequestError("Izoh matni bo'sh");
 
-  const comment = await platformPrisma.$transaction(async (tx) => {
+  const { comment, fresh } = await platformPrisma.$transaction(async (tx) => {
     const row = await tx.storyComment.create({
       data: { storyId: story.id, authorId: String(viewer.id), text: clean },
     });
-    await tx.story.update({ where: { id: story.id }, data: { commentsCount: { increment: 1 } } });
-    return row;
+    const updated = await tx.story.update({
+      where: { id: story.id },
+      data: { commentsCount: { increment: 1 } },
+    });
+    return { comment: row, fresh: updated };
   });
 
   const author = await socialAccess.loadUserCard(viewer.id);
@@ -743,11 +796,23 @@ async function addComment({ viewer, id, text }) {
       storyId: story.id,
       comment: presentComment(comment, author),
     });
-    pushService.sendToUsers(
-      [story.authorId],
-      storyCommentPush({ storyId: story.id, authorName: author?.fullName || "Xodim", text: clean }),
-    );
+    // ⚠️ PUSH YUBORILMAYDI (`STORY_PUSH_ENABLED`, biznes qarori
+    // 2026-12-10): ilova yopiq bo'lsa bildirishnomani telefon ko'rsatadi
+    // va ilova uni to'xtata olmaydi. Yoqilsa — bitta satr, xabar esa
+    // `channelId: "social"` bilan ketadi.
+    if (STORY_PUSH_ENABLED) {
+      pushService.sendToUsers(
+        [story.authorId],
+        storyCommentPush({
+          storyId: story.id,
+          authorName: author?.fullName || "Xodim",
+          text: clean,
+        }),
+      );
+    }
   }
+
+  await emitStats(fresh);
 
   return presentComment(comment, author);
 }
@@ -786,13 +851,18 @@ async function deleteComment({ viewer, id, commentId }) {
     throw new ForbiddenError("Izohni faqat uni yozgan odam o'chiradi");
   }
 
-  await platformPrisma.$transaction(async (tx) => {
+  const fresh = await platformPrisma.$transaction(async (tx) => {
     await tx.storyComment.update({
       where: { id: comment.id },
       data: { deletedAt: new Date(), deletedBy: String(viewer.id) },
     });
-    await tx.story.update({ where: { id: story.id }, data: { commentsCount: { decrement: 1 } } });
+    return tx.story.update({
+      where: { id: story.id },
+      data: { commentsCount: { decrement: 1 } },
+    });
   });
+
+  await emitStats(fresh);
 
   return { id: comment.id, deleted: true };
 }
@@ -1123,6 +1193,7 @@ module.exports = {
   listComments,
   purgeDeleted,
   staffAudience,
+  emitStats,
   authorsWorkingIn,
   assertCanSee,
 };

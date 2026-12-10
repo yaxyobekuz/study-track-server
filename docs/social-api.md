@@ -519,12 +519,35 @@ to'sadi).
 | `story:deleted` | `{ storyId }` |
 | `story:viewed` / `story:liked` / `story:unliked` | `{ storyId, viewerId|userId }` — muallifga |
 | `story:commented` | `{ storyId, comment }` — muallifga |
+| `story:stats` | `{ storyId, likesCount, commentsCount }` — istoriyani ko'rib turgan HAMMA XODIMGA (pastga qarang) |
 
 ⚠️ `typing` **saqlanmaydi**: `ttlSec` — "shu vaqtdan keyin o'zi o'chir"
 degan maslahat, server taymer yuritmaydi.
 
 ⚠️ `conversation:updated` **ma'lumot olib kelmaydi**, faqat signal: ilova
 `GET /chat/conversations` yoki `/sync` bilan yangilaydi.
+
+### `story:stats` — layk va izoh soni jonli (2026-12-10)
+
+```json
+{ "storyId": "…", "likesCount": 12, "commentsCount": 3 }
+```
+
+Layk qo'yilganda, olinganda, izoh yozilganda va o'chirilganda yuboriladi.
+Sonlar MUTLAQ qiymat (delta emas) — kelgan sonni shunchaki o'rniga qo'ying.
+
+- ⚠️ **Istoriya ochiq turganda `GET /social/stories/:id` ni SO'RAB TURISH
+  KERAK EMAS** — hodisa shu uchun qo'shildi.
+- ⚠️ **Qamrov — XODIMLAR**, `story:new` dan farqli: o'quvchi va ota-onaga
+  hech qanday son ko'rsatilmaydi (§3 `visibleCounts`), ya'ni ularga raqam
+  yuborish ekranda hech narsani o'zgartirmasdi.
+- ⚠️ **Lentadan chiqqan** (24 soati o'tgan) istoriyada sonlar faqat
+  muallifga ko'rinadi — hodisa ham faqat unga ketadi.
+- ⚠️ **KO'RISHLAR SONI BU HODISADA YO'Q**: u faqat muallif va
+  moderatorga ko'rinadi, muallif esa uni avvalgidek `story:viewed` dan
+  oladi.
+- Muallifga atalgan `story:liked` / `story:unliked` / `story:commented`
+  O'ZGARMADI (ularda "kim bosdi" bor) — `story:stats` ularga qo'shimcha.
 
 ---
 
@@ -537,8 +560,8 @@ degan maslahat, server taymer yuritmaydi.
 |---|---|---|---|
 | Yangi xabar | ovozsiz qilmagan, **socket'da onlayn bo'lmagan** a'zolar | `{ type: "chat", event: "message", conversationId, messageId, seq }` | Android `tag` = `conversationId`, iOS `thread-id` = `conversationId` |
 | Boshqa qurilmada o'qildi | o'sha odamning boshqa telefonlari | `{ type: "chat", event: "read", conversationId, seq }` + **silent** | telefondagi bildirishnoma o'zi yo'qoladi |
-| Istoriyaga izoh | muallif | `{ type: "story", event: "comment", storyId }` | har izohga |
-| Istoriyaga layk | muallif | `{ type: "story", event: "like", storyId }` | **10 daqiqada bir paket** ("Ali va yana 4 kishi") |
+| ~~Istoriyaga izoh~~ | — | `{ type: "story", event: "comment", storyId }` | **O'CHIRILGAN** (2026-12-10, pastga qarang) |
+| ~~Istoriyaga layk~~ | — | `{ type: "story", event: "like", storyId }` | **O'CHIRILGAN** (2026-12-10, pastga qarang) |
 | Istoriya o'chirildi (moderator) | muallif | `{ type: "story", event: "removed", storyId }` | |
 | Profil rasmi olib tashlandi | egasi | `{ type: "story", event: "avatar_removed" }` | |
 | Shikoyat | moderatorlar | `{ type: "report", event: "new", targetType, targetId }` | |
@@ -546,6 +569,22 @@ degan maslahat, server taymer yuritmaydi.
 ⚠️ **Yangi istoriya uchun push YO'Q** (ongli qaror: 60 xodim × 3 = kuniga
 180 bildirishnoma bo'lardi). Lentadagi halqa `story:new` socket hodisasi
 bilan yonadi.
+
+⚠️ **ISTORIYAGA LAYK VA IZOH UCHUN HAM PUSH YUBORILMAYDI** (biznes
+qarori, 2026-12-10). Sabab: ilova OCHIQ turganda bu bildirishnomalarni
+o'zi yashirardi, lekin ilova YOPIQ bo'lsa notification blokini telefon
+ko'rsatadi va ilova uni to'xtata olmaydi. Muallif yangi layk va izohni
+`story:stats` (va `story:liked` / `story:commented`) hodisasidan biladi.
+
+- Kerak bo'lsa qayta ochiladi: `STORY_PUSH_ENABLED`
+  (`helpers/socialPush.helpers.js`) — bitta satr.
+- O'sha paytda xabarlar **`channelId: "social"`** bilan ketadi, ya'ni
+  foydalanuvchi telefon sozlamasidan FAQAT istoriya bildirishnomasini
+  o'chira oladi; topshiriqlar o'z kanalida qoladi. Ilovada shu nomli
+  kanal yaratilishi kerak.
+- ⚠️ Moderator amallari (`event: "removed"`, `avatar_removed`) **o'z
+  joyida qoldi** va hali `channelId` SIZ ketadi — ular kamdan-kam va
+  muhim. Kerak bo'lsa ularni ham `social` kanaliga ko'chiramiz, ayting.
 
 ⚠️ **Ochiq suhbatga push kelsa bildirishnoma KO'RSATILMAYDI** — xabar
 allaqachon ekranda.
