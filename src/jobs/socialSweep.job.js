@@ -10,7 +10,7 @@
  *   04:30  storyMediaPurge      — o'chirilganiga 30 kun bo'lgan istoriyalar
  *                                 va to'lov kuzatuvining cheklari
  *   har soat  socialUploadCleanup — yetim (biriktirilmagan) fayllar
- *   har 10 daq storyLikeDigest   — layk push'lari PAKETI
+ *   har 10 daq storyLikeDigest   — layk push'lari PAKETI (HOZIRCHA O'CHIQ)
  *
  * ⚠️ HECH BIRI JARAYONNI YIQITMAYDI (`CLAUDE.md` qoidasi): har biri o'z
  * `try/catch` ida va faqat log yozadi.
@@ -25,7 +25,7 @@ const mediaService = require("../services/mediaUpload.service");
 const socialAccess = require("../services/socialAccess.service");
 const pushService = require("../services/push.service");
 const logger = require("../utils/logger");
-const { storyLikePush } = require("../helpers/socialPush.helpers");
+const { storyLikePush, STORY_PUSH_ENABLED } = require("../helpers/socialPush.helpers");
 
 /**
  * LAYK PAKETI — oxirgi 10 daqiqadagi layklar.
@@ -40,6 +40,10 @@ const { storyLikePush } = require("../helpers/socialPush.helpers");
 const DIGEST_WINDOW_MS = 10 * 60 * 1000;
 
 async function runLikeDigest() {
+  // ⚠️ O'CHIRILGAN (`STORY_PUSH_ENABLED`, `socialPush.helpers.js`): bazaga
+  // ham borilmaydi, cron esa umuman belgilanmaydi. Yoqilsa — bitta satr.
+  if (!STORY_PUSH_ENABLED) return { stories: 0, sent: 0, disabled: true };
+
   const since = new Date(Date.now() - DIGEST_WINDOW_MS);
 
   const likes = await platformPrisma.storyLike.findMany({
@@ -152,6 +156,11 @@ function startSocialUploadCleanupCron() {
 
 /** Layk push paketi (har 10 daqiqa). */
 function startStoryLikeDigestCron() {
+  if (!STORY_PUSH_ENABLED) {
+    logger.info("Layk bildirishnomasi O'CHIRILGAN — paket cron job belgilanmadi");
+    return;
+  }
+
   cron.schedule(
     "*/10 * * * *",
     async () => {
