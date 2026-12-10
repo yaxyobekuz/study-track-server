@@ -53,10 +53,13 @@ tushib qolardi.
 | `SLOW_MODE` | 429 | sekin rejim (`details.waitSec`) |
 | `RATE_LIMITED` | 429 | daqiqadagi xabar chegarasi (`details.limit`) |
 | `CLASS_GROUP_IMMUTABLE` | 403 | sinf guruhidan chiqib bo'lmaydi / a'zolik avtomatik |
-| `STAFF_GROUP_IMMUTABLE` | 403 | «Barcha xodimlar» — a'zolik avtomatik, chiqib bo'lmaydi |
+| `STAFF_GROUP_IMMUTABLE` | 403 | «MBSI School xodimlari» — a'zolik avtomatik, chiqib bo'lmaydi |
 | `LEADERS_GROUP_IMMUTABLE` | 403 | «Rahbarlar» — a'zolik avtomatik, chiqib bo'lmaydi |
 | `NIGHT_QUIET` | 403 | o'quvchi 22:00–07:00 (Toshkent) sinf guruhiga yoza olmaydi, `details.until` — ertalabki 07:00 |
 | `CHAT_DELETE_DIRECT_ONLY` | 403 | faqat shaxsiy (1:1) chatni o'chirish mumkin |
+| `NOT_FOUND` | — | ommaviy o'chirishda: xabar yo'q yoki BOSHQA suhbatda (`details.failed[]`) |
+| `FORBIDDEN` | — | ommaviy o'chirishda: begona xabar (`details.failed[]`) |
+| `DELETE_WINDOW_EXPIRED` | — | ommaviy o'chirishda: muddat tugagan (`details.failed[]`) |
 | `FEED_VIDEO_TOO_LONG` | 400 | lenta videosi 10 daqiqadan uzun (`details.durationMs`) |
 | `FEED_VIDEO_UNREADABLE` | 400 | video davomiyligini fayldan o'qib bo'lmadi (MP4/MOV emas) |
 
@@ -355,7 +358,28 @@ POST /api/chat/conversations/:id/read      { seq }
 GET  /api/chat/messages/:id/readers
 PATCH  /api/chat/messages/:id              { text }        → faqat muallif, 48 soat, faqat matn
 DELETE /api/chat/messages/:id
+POST /api/chat/conversations/:id/messages/delete  { ids }  → OMMAVIY (≤ 100)
 ```
+
+**OMMAVIY O'CHIRISH** (2026-12-10) — ilovadagi "belgilash rejimi":
+`POST /api/chat/conversations/:id/messages/delete` → `{ "ids": ["<messageId>", …] }`.
+
+```json
+{ "success": true,
+  "data": { "conversationId": "…", "deleted": ["id1", "id2"],
+            "failed": [{ "id": "id3", "code": "DELETE_WINDOW_EXPIRED" }] } }
+```
+
+- **POST, `DELETE` EMAS**: tanali `DELETE` ni ba'zi proxy va klientlar tashlab yuboradi.
+- **Bitta so'rov — bitta suhbat**: `ids` ichidagi boshqa suhbatning xabari `NOT_FOUND` bo'ladi (borligini oshkor qilmaydi). `ids`: bo'sh bo'lmasin, **≤ 100**, har biri 24-hex; takrorlari olib tashlanadi, aks holda 400.
+- **Huquq bittalik yo'l bilan AYNI** (bitta funksiya — `canDeleteMessage`): moderator (`chat.moderate`) va guruh admin/owner'i — istalganini; qolgan hamma — faqat o'z xabarini va muddat ichida (xodim **48 soat**, o'quvchi **10 daqiqa**).
+- **QISMAN BAJARILADI**: ruxsat berilgani o'chadi, qolgani `failed` da sababi bilan qaytadi — bitta xabarning muddati o'tgani butun tanlovni rad etmaydi.
+- **IDEMPOTENT**: allaqachon o'chirilgan xabar xato emas, `deleted` ga qo'shiladi (so'rov qayta yuborilsa 403 chiqmaydi).
+- **Bitta ham o'chmasa**: hammasi topilmagan bo'lsa **404**, aks holda **403**; ikkalasida ham `details.failed` ichida o'sha ro'yxat turadi. Kodlar barqaror: ilova matnni o'zi chiqaradi.
+- **Alohida, qattiqroq chegara**: daqiqada 20 so'rov (bitta so'rov 100 xabarga tegadi).
+- Real vaqt: xonaga **BITTA** `chat:messages_deleted` `{ conversationId, ids, deletedBy }` (+ eski ilovalar uchun bitta `conversation:updated`). `message:updated` har xabarga YUBORILMAYDI.
+- O'chirilganlar ichida oxirgi xabar bo'lsa, suhbat kartasidagi matn (`lastPreview`) qolgan eng yangi xabardan qayta hisoblanadi; `lastMessageAt` TEGILMAYDI (ro'yxat tartibi o'zgarmasin).
+- `DELETE /api/chat/messages/:id` o'zgarmadi.
 
 Yuborish:
 ```json
@@ -639,9 +663,10 @@ xato bo'lsa eskisiga qaytadi.
 - **Bo'sh shaxsiy chat** (hech kim yozmagan) ro'yxatda ham, `sync` da ham **yo'q**. Chat ochilganda suhbatdoshga `conversation:updated` YUBORILMAYDI — u suhbatni birinchi xabar bilan oladi.
 - Suhbat obyektida `hidden` maydoni (`true` — ro'yxatda ko'rsatilmaydi; asosan `POST /chat/direct` javobida).
 - **Tungi taqiq**: o'quvchi 22:00–07:00 sinf guruhiga yoza olmaydi (403 `NIGHT_QUIET`, `details.until`). O'qish mumkin. Kiritish paneli o'rnida: «Soat 07:00 dan keyin yoza olasiz».
-- Yangi suhbat turlari: `staff` («Barcha xodimlar») va `leaders` («Rahbarlar»). Ikkalasi avtomatik, qo'lda a'zo qo'shib/chiqarib bo'lmaydi, chiqib bo'lmaydi (faqat ovozsiz). Ilovada ro'yxat tepasida pinlab ko'rsatiladi (`type` bo'yicha). O'quvchiga ko'rinmaydi.
+- Yangi suhbat turlari: `staff` («MBSI School xodimlari» — 2026-12-09 dan, ilgari «Barcha xodimlar») va `leaders` («Rahbarlar»). Ikkalasi avtomatik, qo'lda a'zo qo'shib/chiqarib bo'lmaydi, chiqib bo'lmaydi (faqat ovozsiz). Ilovada ro'yxat tepasida pinlab ko'rsatiladi (`type` bo'yicha). O'quvchiga ko'rinmaydi.
   - E'lon rejimi (`onlyStaffPost: true`) bu guruhlarda — **faqat adminlar** yozadi (ta'sischi va `chat.moderate` egalari).
   - `GET /chat/conversations/:id/members?q=&cursor=&limit=` — bu guruhlarda qidiruv va kursor (`pagination.nextCursor`).
+  - ⚠️ **NOM SERVERDAN KELADI** (`conversation.title`) — ilova guruh nomini o'zi yozmasin: push sarlavhasi ham o'sha maydondan olinadi, ya'ni nom o'zgarsa ikkisi ajralib ketardi. Nomni server kechki pass (03:45) va `npm run chat:bootstrap-staff-group` bilan o'zi to'g'rilaydi; o'zgarganda a'zolarga `conversation:updated` keladi.
 
 ### 10.5 Ta'lim videolari lentasi — `/api/feed`
 
@@ -676,15 +701,35 @@ O'z video fayli oqimi: `POST /social/uploads { purpose: "feed", kind: "video", m
 | `GET /tuition/classes` | tyutor — o'z sinflari; rahbar/ta'sischi — filialdagi hammasi | `[{ id, name }]` |
 | `GET /tuition/classes/:classId/students` | o'z sinfi / filial | `{ class, items: [row] }` — eng so'nggi o'zgarish tepada |
 | `POST /tuition/calls` | tyutor | `{ clientId, studentId, outcome?: "reached"|"not_reached", plannedDate?: "YYYY-MM-DD", note? }` — kamida bittasi; sana bugun yoki keyin; idempotent (`clientId`) |
-| `PUT /tuition/students/:studentId/state` | `paid` — tyutor/rahbar/ta'sischi; `left` — faqat tyutor | `{ state: "paid", receiptUploadId }` yoki `{ state: "left" }` |
+| `PUT /tuition/students/:studentId/state` | `paid` — tyutor/rahbar/ta'sischi; `left` — faqat tyutor; `unpaid` — tyutor/rahbar/ta'sischi | `{ state: "paid", receiptUploadId }`, `{ state: "left" }` yoki `{ state: "unpaid", reason? }` |
+| `DELETE /tuition/students/:studentId/promise` | tyutor (o'z sinfi) / rahbar / ta'sischi | va'da sanasini o'chiradi; `{ reason? }` |
+| `PATCH /tuition/students/:studentId/note` | tyutor (o'z sinfi) / rahbar / ta'sischi | `{ note, reason? }` — bo'sh qator yoki `null` izohni O'CHIRADI |
+| `GET /tuition/students/:studentId/calls` | o'z sinfi / filial | `{ items: [call], events: [event] }` — tahrirlash oynasi `callId` ni shundan oladi |
+| `PATCH /tuition/calls/:callId` | yozuv muallifi (tyutor) / rahbar / ta'sischi | `{ outcome?, plannedDate?, note?, reason? }` — faqat yuborilgan maydon o'zgaradi |
+| `DELETE /tuition/calls/:callId` | yozuv muallifi (tyutor) / rahbar / ta'sischi | yozuvni o'chiradi (yumshoq); `{ reason? }` |
 | `GET /tuition/students/:studentId/receipts` | rahbar/ta'sischi — hammasi; tyutor — o'zi yuklagani | `[{ id, media: { url… }, uploadedBy, createdAt }]` (havola vaqtinchalik) |
+| `DELETE /tuition/receipts/:receiptId` | tyutor — faqat O'ZI yuklaganini; rahbar/ta'sischi — istalganini | `{ reason? }` → `{ deleted, receiptsLeft, shouldReviewState, status }` |
 | `GET /tuition/reports/daily?date=YYYY-MM-DD&branchId=` | ta'sischi (barcha / bitta filial), rahbar (o'z filiali) | `{ totals, byTutor, paid, payingToday, left }` |
 
 `row`: `{ student: { id, fullName }, class, parent: { name, phone }, payment: { month, amount, paidAmount, debt } | null, status: { state, plannedDate, plannedDateLabel, paidAt, lastOutcome, lastNote, lastCallAt, updatedBy, updatedAt, version }, receipt }`. `parent.name` hozircha `null` (o'quvchi kartasida ota-ona ismi saqlanmaydi).
 
 Chek: `POST /social/uploads { purpose: "tuition_receipt", kind: "image", … }` → PUT → `complete` → `PUT …/state { state: "paid", receiptUploadId }`.
 
-Real vaqt: socket `tuition:status` — `{ studentId, classId, branchId, state, plannedDate, paidAt, leftAt, lastOutcome, lastCallAt, receiptMediaId, updatedBy, version }`. Telefon hodisada YO'Q. **`version` eski bo'lsa e'tiborsiz qoldiring**; qayta ulanganda ro'yxatni REST bilan qayta o'qing.
+`call`: `{ id, clientId, studentId, classId, tutorId, tutor, outcome, plannedDate, plannedDateLabel, note, createdAt, createdAtLabel, editedAt, deletedAt, canEdit }`.
+`event` (tuzatishlar jurnali): `{ id, action, summary, reason, actor, createdAt, createdAtLabel }`; `action` — `state.revert` | `promise.clear` | `note.update` | `note.clear` | `receipt.delete` | `call.update` | `call.delete`.
+
+**XATO BELGINI TUZATISH** (2026-12-09). Javob shakli o'zgarmagan: `{ status, changed }`.
+
+- **Belgini olib tashlash** — `PUT …/state { state: "unpaid", reason? }`: `paid` / `promised` / `left` → `unpaid`, `paidAt` / `leftAt` / `plannedDate` tozalanadi, `version` oshadi. `changed: false` — allaqachon toza (idempotent).
+- ⚠️ `left` ni QO'YISH faqat tyutorda qoldi, QAYTARISH esa rahbar va ta'sischida ham bor: guruhi olib qo'yilgan tyutorning xato belgisini kimdir tuzatishi kerak.
+- ⚠️ **CHEK BELGI BILAN BIRGA O'CHMAYDI** va aksincha: «rasm xato» bilan «to'lov bo'lmagan» — boshqa qaror. Oxirgi chek o'chirilganda holat AVTOMAT qaytmaydi, javobda `receiptsLeft: 0` va `shouldReviewState: true` keladi — ilova «Belgini olib tashlash» ni ochiq taklif qiladi.
+- ⚠️ **ESKI QIYMAT TIKLANMAYDI**: qo'ng'iroq yozuvi tahrirlanganda/o'chirilganda holatdagi qiymat (va'da sanasi, izoh, natija) AYNAN shu yozuvdan kelgan bo'lsa ergashadi, boshqasidan kelgan bo'lsa tegilmaydi; oldingi yozuvdan qayta hisoblanmaydi.
+- ⚠️ `PATCH /tuition/calls/:callId { plannedDate: null }` — va'dani bekor qilishning ikkinchi yo'li (`DELETE …/promise` bilan AYNI natija), agar kartadagi sana shu yozuvdan kelgan bo'lsa.
+- ⚠️ O'chirilgan yozuv `clientId` ni EGALLAB turadi: ayni `clientId` bilan qayta yuborilgan `POST /calls` uni TIKLAMAYDI (javobda `deletedAt`) — yangi yozuv uchun yangi `clientId` kerak.
+- Holat oraliqda boshqa odam tomonidan o'zgarsa — **409** («Holat oraliqda o'zgardi»): ro'yxatni qayta o'qing.
+- Kunlik hisobot qaytarilgan belgini HISOBGA OLADI: «To'ladi» / «Chiqib ketdi» `paidAt` / `leftAt` dan o'qiladi (ular tozalanadi), bekor qilingan va'da `payingToday` dan chiqadi, o'chirilgan qo'ng'iroq esa sanoqqa kirmaydi.
+
+Real vaqt: socket `tuition:status` — `{ studentId, classId, branchId, state, plannedDate, paidAt, leftAt, lastOutcome, lastNote, lastCallAt, receiptMediaId, receiptDeletedId, updatedBy, version }` (har tuzatishdan keyin ham yuboriladi). Telefon hodisada YO'Q. **`version` eski bo'lsa e'tiborsiz qoldiring**; qayta ulanganda ro'yxatni REST bilan qayta o'qing.
 
 ### 10.8 Profil rasmi — tayyor avatar kodlari
 
@@ -697,3 +742,4 @@ Real vaqt: socket `tuition:status` — `{ studentId, classId, branchId, state, p
 | `story:viewed`, `story:liked`, `story:unliked` | endi `viewerKind` / `userKind` ham (`staff`|`student`|`parent`) |
 | `story:new`, `story:deleted` | `everyone` istoriyada muallif filiallaridagi o'quvchilarga ham |
 | `tuition:status` | §10.7 |
+| `chat:messages_deleted` | `{ conversationId, ids, deletedBy }` — ommaviy o'chirish (§4.3), xonaga BITTA |

@@ -797,6 +797,19 @@ const paths = {
       responses: { 200: ok({ type: "object" }) },
     },
   },
+  "/chat/conversations/{id}/messages/delete": {
+    post: {
+      tags: ["Chat"],
+      summary: "OMMAVIY o'chirish (≤ 100, bitta suhbat; qisman bajariladi)",
+      parameters: [idParam("id")],
+      requestBody: jsonBody({ ids: { type: "array", items: { type: "string" } } }, ["ids"]),
+      responses: {
+        200: ok({ type: "object" }, "{ conversationId, deleted[], failed[{ id, code }] }"),
+        403: responses.Forbidden,
+        404: responses.NotFound,
+      },
+    },
+  },
   "/chat/messages/{id}": {
     patch: {
       tags: ["Chat"],
@@ -952,13 +965,64 @@ Object.assign(paths, {
   "/tuition/students/{studentId}/state": {
     put: {
       tags: ["To'lov kuzatuvi"],
-      summary: "paid (chek bilan) yoki left (faqat tyutor)",
+      summary: "paid (chek bilan), left (faqat tyutor) yoki unpaid (belgini olib tashlash)",
       parameters: [idParam("studentId")],
-      requestBody: jsonBody({ state: { type: "string", enum: ["paid", "left"] }, receiptUploadId: str }, ["state"]),
+      requestBody: jsonBody({ state: { type: "string", enum: ["paid", "left", "unpaid"] }, receiptUploadId: str, reason: str }, ["state"]),
       responses: { 200: ok(obj), 400: responses.BadRequest || { description: "Chek majburiy" } },
     },
   },
+  "/tuition/students/{studentId}/promise": {
+    delete: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Va'da sanasini o'chirish (promised → unpaid)",
+      parameters: [idParam("studentId")],
+      requestBody: jsonBody({ reason: str }),
+      responses: { 200: ok(obj), 403: responses.Forbidden },
+    },
+  },
+  "/tuition/students/{studentId}/note": {
+    patch: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Izohni tahrirlash (bo'sh qiymat — o'chirish)",
+      parameters: [idParam("studentId")],
+      requestBody: jsonBody({ note: str, reason: str }, ["note"]),
+      responses: { 200: ok(obj), 403: responses.Forbidden },
+    },
+  },
+  "/tuition/students/{studentId}/calls": {
+    get: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Qo'ng'iroq tarixi va tuzatishlar jurnali ({ items, events })",
+      parameters: [idParam("studentId")],
+      responses: { 200: ok(obj), 403: responses.Forbidden },
+    },
+  },
+  "/tuition/calls/{callId}": {
+    patch: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Qo'ng'iroq yozuvini tahrirlash (faqat yuborilgan maydon)",
+      parameters: [idParam("callId")],
+      requestBody: jsonBody({ outcome: { type: "string", enum: ["reached", "not_reached"] }, plannedDate: { type: "string", example: "2026-12-16" }, note: str, reason: str }),
+      responses: { 200: ok(obj), 403: responses.Forbidden, 404: responses.NotFound },
+    },
+    delete: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Qo'ng'iroq yozuvini o'chirish (yumshoq, hisobotdan chiqadi)",
+      parameters: [idParam("callId")],
+      requestBody: jsonBody({ reason: str }),
+      responses: { 200: ok(obj), 403: responses.Forbidden, 404: responses.NotFound },
+    },
+  },
   "/tuition/students/{studentId}/receipts": { get: { tags: ["To'lov kuzatuvi"], summary: "Cheklar (vaqtinchalik havola)", parameters: [idParam("studentId")], responses: { 200: ok({ type: "array", items: obj }) } } },
+  "/tuition/receipts/{receiptId}": {
+    delete: {
+      tags: ["To'lov kuzatuvi"],
+      summary: "Chekni o'chirish (tyutor — o'zi yuklaganini); belgi avtomat qaytmaydi",
+      parameters: [idParam("receiptId")],
+      requestBody: jsonBody({ reason: str }),
+      responses: { 200: ok(obj, "{ deleted, receiptsLeft, shouldReviewState, status }"), 403: responses.Forbidden, 404: responses.NotFound },
+    },
+  },
   "/tuition/reports/daily": { get: { tags: ["To'lov kuzatuvi"], summary: "Kunlik hisobot (ta'sischi / filial rahbari)", parameters: [queryParam("date", "YYYY-MM-DD"), queryParam("branchId", "faqat ta'sischi")], responses: { 200: ok(obj) } } },
 });
 
