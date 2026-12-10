@@ -71,6 +71,20 @@ function assertTutor(actor, classId) {
   }
 }
 
+/**
+ * Tyutor YOKI rahbar/ta'sischi — TUZATISHLAR uchun (belgini qaytarish,
+ * va'da sanasini va izohni o'chirish).
+ *
+ * ⚠️ Qaysi O'QUVCHIGA tegishi `resolveStudent` da tekshiriladi (tyutor —
+ * faqat o'z sinfi), bu yerda esa "umuman shu bo'limning odamimi" sharti:
+ * tyutorligi ham, rahbarligi ham yo'q xodim 403 oladi.
+ */
+function assertTutorOrManager(actor) {
+  if (!actor.isTutor && !actor.isManager) {
+    throw new ForbiddenError("Bu amal tyutor, filial rahbari yoki ta'sischi uchun");
+  }
+}
+
 /** Faqat rahbar yoki ta'sischi (kunlik hisobot). */
 function assertManager(actor) {
   if (!actor.isManager) throw new ForbiddenError("Bu bo'lim filial rahbari va ta'sischi uchun");
@@ -94,6 +108,7 @@ module.exports = {
   resolveActor,
   assertClass,
   assertTutor,
+  assertTutorOrManager,
   assertManager,
   assertCanUploadReceipt,
 };

@@ -65,6 +65,69 @@ const setState = asyncHandler(async (req, res) => {
   res.json({ success: true, data });
 });
 
+/** Va'da sanasini o'chirish — holat `promised` bo'lsa `unpaid` ga tushadi. */
+const clearPromise = asyncHandler(async (req, res) => {
+  const data = await tuitionService.clearPromise({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    studentId: req.params.studentId,
+    body: req.body,
+  });
+  res.json({ success: true, data });
+});
+
+/** Izohni tahrirlash yoki o'chirish (bo'sh qiymat — o'chirish). */
+const setNote = asyncHandler(async (req, res) => {
+  const data = await tuitionService.setNote({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    studentId: req.params.studentId,
+    body: req.body,
+  });
+  res.json({ success: true, data });
+});
+
+/** Qo'ng'iroq tarixi va tuzatishlar jurnali. */
+const calls = asyncHandler(async (req, res) => {
+  const data = await tuitionService.listCalls({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    studentId: req.params.studentId,
+  });
+  res.json({ success: true, data });
+});
+
+const editCall = asyncHandler(async (req, res) => {
+  const data = await tuitionService.editCall({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    callId: req.params.callId,
+    body: req.body,
+  });
+  res.json({ success: true, data });
+});
+
+const deleteCall = asyncHandler(async (req, res) => {
+  const data = await tuitionService.deleteCall({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    callId: req.params.callId,
+    body: req.body,
+  });
+  res.json({ success: true, data });
+});
+
+/** Xato yuklangan chekni o'chirish (yumshoq). */
+const deleteReceipt = asyncHandler(async (req, res) => {
+  const data = await tuitionService.deleteReceipt({
+    actor: await actorOf(req),
+    branchId: branchOf(req),
+    receiptId: req.params.receiptId,
+    body: req.body,
+  });
+  res.json({ success: true, data });
+});
+
 const receipts = asyncHandler(async (req, res) => {
   const data = await tuitionService.listReceipts({
     actor: await actorOf(req),
@@ -84,4 +147,19 @@ const dailyReport = asyncHandler(async (req, res) => {
   res.json({ success: true, data });
 });
 
-module.exports = { me, classes, students, home, recordCall, setState, receipts, dailyReport };
+module.exports = {
+  me,
+  classes,
+  students,
+  home,
+  recordCall,
+  calls,
+  editCall,
+  deleteCall,
+  setState,
+  clearPromise,
+  setNote,
+  receipts,
+  deleteReceipt,
+  dailyReport,
+};
