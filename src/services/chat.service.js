@@ -62,6 +62,14 @@ const MAX_GROUP_MEMBERS = 200;
 const EDIT_WINDOW_MS = 48 * 3600 * 1000;
 /** O'quvchi o'z xabarini shu muddat ichida o'chiradi. */
 const STUDENT_DELETE_WINDOW_MS = 10 * 60 * 1000;
+/**
+ * Bitta so'rovda o'chiriladigan xabarlar chegarasi.
+ *
+ * ⚠️ IKKI QAVAT: route'dagi `validateIdArray` XOM ro'yxatni (takrorlari
+ * bilan) tekshiradi, service esa O'ZI ham tekshiradi — socketdan yoki
+ * boshqa yo'ldan chaqirilsa chegara tushib qolmasin.
+ */
+const BULK_DELETE_MAX = 100;
 /** Ro'yxat sahifasi. */
 const PAGE = 50;
 const PAGE_MAX = 100;
@@ -920,15 +928,52 @@ async function editMessage({ actor, messageId, text }) {
 }
 
 /**
- * O'CHIRISH.
+ * O'CHIRISH HUQUQI — BITTA JOYDA (biznes qarori, 2026-12-10).
+ *
+ * ⚠️ BITTALIK VA OMMAVIY YO'L AYNI SHU FUNKSIYANI chaqiradi. Ikki nusxa
+ * bo'lsa, vaqt o'tib qoidalar bir-biridan farq qilib qolardi: biriga
+ * qo'shilgan shart (yangi rol, boshqa muddat) ikkinchisida tushib qolar
+ * va "ilovada o'chdi, boshqa ekranda o'chmadi" holati paydo bo'lardi.
+ *
+ * ⚠️ MUDDAT ROLGA QARAB BOSHQA: o'quvchi 10 daqiqa, xodim 48 soat,
+ * guruh admini va moderator — HAR DOIM.
+ *
+ * @param {object} message
+ * @param {{actor: object, member: object|null, isStaff: boolean, now?: number}} ctx
+ * @returns {{allowed: boolean, by?: string, code?: string, reason?: string}}
+ */
+function canDeleteMessage(message, { actor, member, isStaff, now = Date.now() }) {
+  if (socialAccess.isChatModerator(actor)) return { allowed: true, by: "moderator" };
+  if (member?.role === "admin" || member?.role === "owner") return { allowed: true, by: "admin" };
+
+  if (message.senderId !== String(actor.id)) {
+    return {
+      allowed: false,
+      code: chatAccess.CODES.FORBIDDEN,
+      reason: "Bu xabarni o'chirish huquqi sizda yo'q",
+    };
+  }
+
+  const window = isStaff ? EDIT_WINDOW_MS : STUDENT_DELETE_WINDOW_MS;
+  if (now - message.createdAt.getTime() > window) {
+    return {
+      allowed: false,
+      code: chatAccess.CODES.DELETE_WINDOW_EXPIRED,
+      reason: `O'chirish muddati tugagan (${isStaff ? "48 soat" : "10 daqiqa"})`,
+    };
+  }
+  return { allowed: true, by: "author" };
+}
+
+/**
+ * O'CHIRISH — bitta xabar.
  *
  * ⚠️ SOFT DELETE (`deletedAt`): qator bazada QOLADI va `chat.moderate`
  * ruxsatli rahbar uni ko'ra oladi — haqorat yoki bezorilik bo'yicha
  * shikoyatni tekshirish uchun. Butunlay o'chirilsa, shikoyat kelganda
  * ko'rsatadigan narsa qolmasdi.
  *
- * ⚠️ MUDDAT ROLGA QARAB BOSHQA: o'quvchi 10 daqiqa, xodim 48 soat,
- * guruh admini va moderator — HAR DOIM.
+ * ⚠️ Huquq qoidasi `canDeleteMessage` da — bu yerda QAYTA YOZILMAYDI.
  */
 async function deleteMessage({ actor, messageId, isStaff }) {
   const message = await platformPrisma.message.findUnique({ where: { id: String(messageId) } });
@@ -939,31 +984,143 @@ async function deleteMessage({ actor, messageId, isStaff }) {
     allowModerator: true,
   });
 
-  const me = String(actor.id);
-  const isMine = message.senderId === me;
-  const window = isStaff ? EDIT_WINDOW_MS : STUDENT_DELETE_WINDOW_MS;
-  const inWindow = Date.now() - message.createdAt.getTime() <= window;
-
-  const isAdmin = member?.role === "admin" || member?.role === "owner";
-  const allowed =
-    socialAccess.isChatModerator(actor) || isAdmin || (isMine && inWindow);
-
-  if (!allowed) {
-    throw new ForbiddenError(
-      isMine
-        ? `O'chirish muddati tugagan (${isStaff ? "48 soat" : "10 daqiqa"})`
-        : "Bu xabarni o'chirish huquqi sizda yo'q",
-    );
-  }
+  const verdict = canDeleteMessage(message, { actor, member, isStaff });
+  if (!verdict.allowed) throw new ForbiddenError(verdict.reason);
 
   const updated = await platformPrisma.message.update({
     where: { id: message.id },
-    data: { deletedAt: new Date(), deletedBy: me },
+    data: { deletedAt: new Date(), deletedBy: String(actor.id) },
   });
 
   const [presented] = await presentMessages([updated], {});
   await notifyMessageUpdated(conversation.id, presented);
   return presented;
+}
+
+/**
+ * OMMAVIY O'CHIRISH — bitta so'rovda bitta suhbatning xabarlari
+ * (biznes qarori, 2026-12-10; ilovadagi "belgilash rejimi").
+ *
+ * ⚠️ BITTA SUHBAT CHEGARASI ATAYLAB: `assertMember` bir marta chaqiriladi,
+ * real vaqt hodisasi BITTA xonaga ketadi va "20 ta xabardan 9 tasi o'chdi"
+ * degan yarim holat 20 ta alohida so'rovdan emas, BITTA javobdan ko'rinadi.
+ * Boshqa suhbatning id'si "topilmadi" hisoblanadi — xabar borligini oshkor
+ * qilmaydi.
+ *
+ * ⚠️ QISMAN BAJARILADI: ruxsat berilgani o'chadi, qolgani sababi bilan
+ * `failed` da qaytadi. Bitta xabarning muddati o'tgani uchun butun
+ * tanlovni rad etish foydalanuvchini qo'lda bittalab o'chirishga majbur
+ * qilardi.
+ *
+ * ⚠️ IDEMPOTENT: allaqachon o'chirilgan xabar XATO emas, `deleted` ga
+ * qo'shiladi — tarmoq uzilib so'rov qayta yuborilsa 403 chiqmasligi kerak.
+ *
+ * ⚠️ BITTA HAM O'CHMASA: hammasi topilmagan bo'lsa 404, aks holda 403 —
+ * ikkalasida ham `details.failed` ichida qator sabablari turadi.
+ */
+async function deleteMessages({ actor, conversationId, ids, isStaff }) {
+  const { conversation, member } = await chatAccess.assertMember(conversationId, actor, {
+    allowModerator: true,
+  });
+
+  const unique = [...new Set((Array.isArray(ids) ? ids : []).map(String))];
+  if (unique.length === 0) throw new BadRequestError("`ids` bo'sh");
+  if (unique.length > BULK_DELETE_MAX) {
+    throw new BadRequestError(`Bir so'rovda ko'pi bilan ${BULK_DELETE_MAX} ta xabar`);
+  }
+
+  // ⚠️ BITTA `findMany`: id bo'yicha ham, SUHBAT bo'yicha ham filtrlanadi.
+  const rows = await platformPrisma.message.findMany({
+    where: { id: { in: unique }, conversationId: conversation.id },
+  });
+  const byId = new Map(rows.map((row) => [row.id, row]));
+
+  const deleted = [];
+  const failed = [];
+  const targets = [];
+  const now = Date.now();
+  let moderatorUse = 0;
+
+  for (const id of unique) {
+    const message = byId.get(id);
+    if (!message) {
+      failed.push({ id, code: chatAccess.CODES.NOT_FOUND });
+      continue;
+    }
+    if (message.deletedAt) {
+      deleted.push(id); // idempotent
+      continue;
+    }
+    const verdict = canDeleteMessage(message, { actor, member, isStaff, now });
+    if (!verdict.allowed) {
+      failed.push({ id, code: verdict.code });
+      continue;
+    }
+    if (verdict.by !== "author") moderatorUse += 1;
+    targets.push(message);
+  }
+
+  if (targets.length === 0 && deleted.length === 0) {
+    const allMissing = failed.every((row) => row.code === chatAccess.CODES.NOT_FOUND);
+    const error = allMissing
+      ? new NotFoundError("Xabar topilmadi")
+      : new ForbiddenError("Birorta xabar o'chirilmadi");
+    error.details = { failed };
+    throw error;
+  }
+
+  if (targets.length) {
+    const at = new Date();
+    await platformPrisma.$transaction(async (tx) => {
+      // ⚠️ `deletedAt: null` shartda: oraliqda boshqa odam o'chirgan bo'lsa
+      // o'chirgan odam va vaqti ustidan YOZILMAYDI.
+      await tx.message.updateMany({
+        where: {
+          id: { in: targets.map((m) => m.id) },
+          conversationId: conversation.id,
+          deletedAt: null,
+        },
+        data: { deletedAt: at, deletedBy: String(actor.id) },
+      });
+      await refreshPreviewInTx(tx, conversation);
+    });
+    deleted.push(...targets.map((m) => m.id));
+  }
+
+  logger.info(
+    `[chat] ommaviy o'chirish: aktyor=${actor.id} suhbat=${conversation.id} ` +
+      `o'chdi=${deleted.length} rad=${failed.length} ` +
+      `begona=${moderatorUse} moderator=${socialAccess.isChatModerator(actor)}`,
+  );
+
+  await notifyMessagesDeleted(conversation.id, deleted, String(actor.id));
+  return { conversationId: conversation.id, deleted, failed };
+}
+
+/**
+ * SUHBAT KARTASIDAGI OXIRGI XABAR MATNI — o'chirishdan keyin.
+ *
+ * ⚠️ QAYSI XABAR O'CHIRILGANI TEKSHIRILMAYDI: qolgan ENG YANGI xabardan
+ * qayta hisoblanadi. "O'chirilgani oxirgisi edimi" degan taqqoslash yana
+ * bitta haqiqat manbai bo'lardi; qayta hisoblash esa o'zini O'ZI
+ * to'g'rilaydi (hammasi o'chirilgan bo'lsa — bo'sh).
+ *
+ * ⚠️ `lastMessageAt` TEGILMAYDI: u suhbatlar ro'yxatining TARTIBI. Xabar
+ * o'chirish suhbatni ro'yxat tubiga tushirib yuborishi kerak emas.
+ */
+async function refreshPreviewInTx(tx, conversation) {
+  const [last] = await tx.message.findMany({
+    where: { conversationId: conversation.id, deletedAt: null },
+    orderBy: { seq: "desc" },
+    take: 1,
+    select: { type: true, text: true },
+  });
+  const preview = last ? messagePreview(last, PREVIEW_MAX) : null;
+  if ((conversation.lastPreview || null) === (preview || null)) return;
+  await tx.conversation.update({
+    where: { id: conversation.id },
+    data: { lastPreview: preview },
+  });
 }
 
 /**
@@ -1178,6 +1335,28 @@ async function notifyMessageUpdated(conversationId, message) {
 }
 
 /**
+ * OMMAVIY O'CHIRISH HODISASI — xonaga BITTA (`chat:messages_deleted`).
+ *
+ * ⚠️ XABAR SONIGA QARAB N TA HODISA YUBORILMAYDI: 20 ta xabar tanlansa
+ * 20 ta `message:updated` ketardi va ilova ro'yxatni 20 marta qayta
+ * chizardi — endpointning butun mohiyati esa shuni yo'qotish.
+ *
+ * ⚠️ USTIGA BITTA `conversation:updated` HAM KETADI (eski ilovalar
+ * uchun): ular yangi hodisa nomini bilmaydi, lekin suhbatni qayta
+ * o'qish signalini biladi. Bu N emas, BITTA qo'shimcha hodisa.
+ */
+async function notifyMessagesDeleted(conversationId, ids, deletedBy) {
+  if (ids.length === 0) return;
+  const members = await platformPrisma.conversationMember.findMany({
+    where: { conversationId, leftAt: null },
+    select: { userId: true },
+  });
+  const userIds = members.map((m) => m.userId);
+  emitter.emitToUsers(userIds, "chat:messages_deleted", { conversationId, ids, deletedBy });
+  emitter.emitToUsers(userIds, "conversation:updated", { conversationId });
+}
+
+/**
  * Xabarlarni javob shakliga keltiradi.
  *
  * ⚠️ O'CHIRILGAN XABARNING MATNI BERILMAYDI (moderatordan tashqari):
@@ -1247,6 +1426,9 @@ module.exports = {
   sendMessage,
   editMessage,
   deleteMessage,
+  deleteMessages,
+  canDeleteMessage,
+  BULK_DELETE_MAX,
   markRead,
   listReaders,
   addSystemMessage,
