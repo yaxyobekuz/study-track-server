@@ -1,5 +1,5 @@
 /**
- * UMUMIY GURUHLAR — «Barcha xodimlar» va «Rahbarlar».
+ * UMUMIY GURUHLAR — «MBSI School xodimlari» va «Rahbarlar».
  *
  * Qoida bitta jumlada:
  *
@@ -39,7 +39,7 @@ const emitter = require("../realtime/emitter");
 
 /** Guruhlarning sozlamasi — tur → nom. */
 const GROUPS = Object.freeze({
-  staff: { title: "Barcha xodimlar" },
+  staff: { title: "MBSI School xodimlari" },
   leaders: { title: "Rahbarlar" },
 });
 
@@ -56,24 +56,71 @@ const MODERATE_KEYS = [PERMISSIONS.CHAT_MODERATE, PERMISSIONS.CHAT_MODERATE.spli
 /* ════════════════════════ GURUHNI TOPISH ════════════════════════ */
 
 /**
- * Guruhni topadi yoki ochadi.
+ * Guruhni topadi yoki ochadi va NOMINI `GROUPS` ga tenglashtiradi.
  *
  * ⚠️ ADVISORY LOCK: `type` bo'yicha yagona indeks yo'q (class/direct
  * qatorlari ham shu jadvalda), ya'ni ikki parallel sinxron ikkita
- * «Barcha xodimlar» ochib qo'yardi.
+ * «MBSI School xodimlari» ochib qo'yardi.
+ *
+ * ⚠️ NOM HAM "KERAKLI HOLAT → FARQ → TUZATISH" bilan boradi (sinf guruhi
+ * qayta nomlanishi bilan AYNI, `classChat.service.js`): guruhlar
+ * allaqachon ochilgan, ya'ni `GROUPS` dagi nomni o'zgartirish faqat
+ * YANGILARIGA ta'sir qilardi va push bildirishnomasi (sarlavha
+ * `conversation.title` dan olinadi) eski nom bilan ketaverardi. Endi
+ * nomni o'zgartirish BITTA SATR: kechki pass (03:45), hodisadan keyingi
+ * sinxron va `npm run chat:bootstrap-staff-group` uni o'zi to'g'rilaydi,
+ * migratsiya KERAK EMAS.
  */
 async function ensureConversation(type) {
-  return platformPrisma.$transaction(async (tx) => {
+  const { conversation, renamed } = await platformPrisma.$transaction(async (tx) => {
     await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`chat:network:${type}`}))`;
     const existing = await tx.conversation.findFirst({
       where: { type },
       orderBy: { createdAt: "asc" },
     });
-    if (existing) return existing;
-    return tx.conversation.create({
-      data: { type, title: GROUPS[type].title, createdBy: SYSTEM_ID },
+    if (!existing) {
+      const created = await tx.conversation.create({
+        data: { type, title: GROUPS[type].title, createdBy: SYSTEM_ID },
+      });
+      return { conversation: created, renamed: false };
+    }
+    if (existing.title === GROUPS[type].title) return { conversation: existing, renamed: false };
+    // Eski nom YOZISHDAN OLDIN olinadi — log va hodisa uchun.
+    const previous = existing.title;
+    const updated = await tx.conversation.update({
+      where: { id: existing.id },
+      data: { title: GROUPS[type].title },
     });
+    return { conversation: updated, renamed: previous };
   });
+
+  if (renamed) {
+    logger.info(`[networkChat] guruh qayta nomlandi: «${renamed}» → «${conversation.title}»`);
+    await notifyRenamed(conversation.id);
+  }
+  return conversation;
+}
+
+/**
+ * Nom o'zgardi — ochiq ilovalar ro'yxatni qayta o'qisin.
+ *
+ * ⚠️ XATOSI YUTILADI: nom bazaga yozilgan, push ham undan oladi — real
+ * vaqt faqat tezlatgich (`social.md` §7).
+ */
+async function notifyRenamed(conversationId) {
+  try {
+    const members = await platformPrisma.conversationMember.findMany({
+      where: { conversationId, leftAt: null },
+      select: { userId: true },
+    });
+    emitter.emitToUsers(
+      members.map((m) => m.userId),
+      "conversation:updated",
+      { conversationId },
+    );
+  } catch (error) {
+    logger.warn(`[networkChat] qayta nomlash hodisasi yuborilmadi: ${error.message}`);
+  }
 }
 
 /* ════════════════════════ KERAKLI HOLAT ════════════════════════ */
@@ -188,7 +235,7 @@ async function reconcile(type, desired, { allowRemove, allowDemote = true }) {
     return { conversationId: conversation.id, added: 0, removed: 0, roleChanged: 0 };
   }
 
-  // ⚠️ `createMany` + `skipDuplicates`: «Barcha xodimlar» da yuzlab qator
+  // ⚠️ `createMany` + `skipDuplicates`: xodimlar guruhida yuzlab qator
   // bitta so'rovda yoziladi; parallel sinxron ikkinchi qator yozolmaydi
   // (kompozit PK).
   await platformPrisma.$transaction([
@@ -245,7 +292,7 @@ async function reconcile(type, desired, { allowRemove, allowDemote = true }) {
 /**
  * IKKALA GURUHNI SINXRONLAYDI — kechki pass, hodisa va skript shuni chaqiradi.
  *
- * ⚠️ Filial o'qilmasa (`complete = false`): «Barcha xodimlar» a'zoligi
+ * ⚠️ Filial o'qilmasa (`complete = false`): xodimlar guruhi a'zoligi
  * katalogdan (to'liq), lekin ADMIN rolini tushirish to'xtatiladi;
  * «Rahbarlar» dan hech kim chiqarilmaydi.
  *

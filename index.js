@@ -345,7 +345,7 @@ const bootstrap = async () => {
     // Sinf guruhlari: hodisa o'tkazib yuborilgan bo'lsa ham ertalabgacha
     // to'g'rilanadi (03:30, har filialda)
     startClassChatSyncCron();
-    // «Barcha xodimlar» va «Rahbarlar» guruhlari (03:45, platforma)
+    // «MBSI School xodimlari» va «Rahbarlar» guruhlari (03:45, platforma)
     startNetworkChatSyncCron();
     // Ota-onaga «Farzandingizga xabar yozing» eslatmasi (07:00, 19:00)
     startParentMessageReminderCron();
