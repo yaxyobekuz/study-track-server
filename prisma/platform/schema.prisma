@@ -1812,6 +1812,13 @@ model TuitionCall {
   /// O'sha paytdagi raqam (snapshot) — keyin o'zgarsa ham eski yozuv o'zgarmaydi.
   parentPhone String?     @map("parent_phone") @db.VarChar(20)
   createdAt   DateTime    @default(now()) @map("created_at")
+  /// Tahrirlangan bo'lsa — kim va qachon (eski qiymat `TuitionEvent.meta` da).
+  editedAt    DateTime?   @map("edited_at")
+  editedBy    String?     @map("edited_by") @db.Char(24)
+  /// ⚠️ O'CHIRISH YUMSHOQ: hisobot (`dailyReport`) va ro'yxat buni
+  /// filtrlaydi, qator esa tarix uchun qoladi.
+  deletedAt   DateTime?   @map("deleted_at")
+  deletedBy   String?     @map("deleted_by") @db.Char(24)
 
   @@unique([tutorId, clientId])
   @@index([studentId, createdAt(sort: Desc)])
@@ -1855,10 +1862,46 @@ model TuitionReceipt {
   mediaId    String   @unique @map("media_id") @db.Char(24)
   uploadedBy String   @map("uploaded_by") @db.Char(24)
   createdAt  DateTime @default(now()) @map("created_at")
+  /// ⚠️ O'CHIRISH YUMSHOQ (`Story` doktrinasi): qator darhol ko'rinmaydi,
+  /// fayl esa 30 kundan keyin tozalanadi — shikoyatni tekshirish oynasi.
+  deletedAt  DateTime? @map("deleted_at")
+  deletedBy  String?   @map("deleted_by") @db.Char(24)
 
   @@index([studentId, createdAt(sort: Desc)])
   @@index([branchId, createdAt])
+  @@index([deletedAt])
   @@map("tuition_receipt")
+}
+
+/// TUZATISHLAR JURNALI — "kim belgini qaytardi, qachon va nega".
+///
+/// ⚠️ ALOHIDA JADVAL va bu ataylab (`DeviceAudit` doktrinasi):
+/// `TuitionStatus` faqat OXIRGI holatni biladi (`updatedBy` keyingi
+/// o'zgarishda ustidan yoziladi), ya'ni "nega bu o'quvchi avval «to'ladi»
+/// deb belgilangan edi" degan savolga javob ma'lumotning o'zidan tiklanmas
+/// edi. Append-only: bu yerga YOZILADI, tahrirlanmaydi.
+///
+/// ⚠️ AMAL KALITI MATN (`VarChar`), enum EMAS: yangi tuzatish turi
+/// (masalan "chek almashtirildi") migratsiya talab qilmasin. Ro'yxat —
+/// `tuitionEvent.service.js` dagi `ACTIONS`.
+model TuitionEvent {
+  id        String   @id @db.Char(24)
+  branchId  String   @map("branch_id") @db.Char(24)
+  classId   String?  @map("class_id") @db.Char(24)
+  studentId String   @map("student_id") @db.Char(24)
+  actorId   String   @map("actor_id") @db.Char(24)
+  action    String   @db.VarChar(40)
+  /// Inson o'qiydigan qisqa izoh ("To'ladi → to'lamagan").
+  summary   String   @db.VarChar(300)
+  /// Aktyor yozgan sabab — IXTIYORIY (mobil shartnoma: `reason?`).
+  reason    String?  @db.VarChar(300)
+  /// Eski qiymat va tafsilotlar (tiklash uchun emas, tushuntirish uchun).
+  meta      Json?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([studentId, createdAt(sort: Desc)])
+  @@index([branchId, createdAt])
+  @@map("tuition_event")
 }
 
 // ═════════════════════════════════════════════════════════════════════

@@ -6,6 +6,11 @@
  * ta'sischi — hammasi) `tuitionAccess.service.js` da.
  *
  * ⚠️ BU MOLIYA EMAS: endpointlar hisob-faktura, to'lov va kassaga yozmaydi.
+ *
+ * ⚠️ TUZATISH YO'LLARI AYNI DARVOZADAN O'TADI: belgini qaytarish
+ * (`PUT …/state { state: "unpaid" }`), va'da sanasini o'chirish, izohni
+ * tahrirlash, chekni va qo'ng'iroq yozuvini o'chirish — ularga alohida,
+ * yumshoqroq shart YO'Q (tugma orqali huquq oshirib olinmasin).
  */
 
 const express = require("express");
@@ -43,7 +48,31 @@ router.put(
   writeLimiter,
   controller.setState,
 );
+
+/* ─── TUZATISHLAR (xato belgi, sana, izoh, chek, yozuv) ─── */
+router.delete(
+  "/students/:studentId/promise",
+  validateObjectId("studentId"),
+  writeLimiter,
+  controller.clearPromise,
+);
+router.patch(
+  "/students/:studentId/note",
+  validateObjectId("studentId"),
+  writeLimiter,
+  controller.setNote,
+);
+router.get("/students/:studentId/calls", validateObjectId("studentId"), controller.calls);
+router.patch("/calls/:callId", validateObjectId("callId"), writeLimiter, controller.editCall);
+router.delete("/calls/:callId", validateObjectId("callId"), writeLimiter, controller.deleteCall);
+
 router.get("/students/:studentId/receipts", validateObjectId("studentId"), controller.receipts);
+router.delete(
+  "/receipts/:receiptId",
+  validateObjectId("receiptId"),
+  writeLimiter,
+  controller.deleteReceipt,
+);
 router.get("/reports/daily", controller.dailyReport);
 
 module.exports = router;

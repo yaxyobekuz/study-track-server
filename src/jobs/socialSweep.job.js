@@ -8,6 +8,7 @@
  * ma'lumotidan o'qiydi — u alohida faylda (`classChatSync.job.js`).
  *
  *   04:30  storyMediaPurge      — o'chirilganiga 30 kun bo'lgan istoriyalar
+ *                                 va to'lov kuzatuvining cheklari
  *   har soat  socialUploadCleanup — yetim (biriktirilmagan) fayllar
  *   har 10 daq storyLikeDigest   — layk push'lari PAKETI
  *
@@ -19,6 +20,7 @@ const cron = require("node-cron");
 
 const platformPrisma = require("../config/platformPrisma");
 const storyService = require("../services/story.service");
+const tuitionService = require("../services/tuition.service");
 const mediaService = require("../services/mediaUpload.service");
 const socialAccess = require("../services/socialAccess.service");
 const pushService = require("../services/push.service");
@@ -87,7 +89,18 @@ async function runLikeDigest() {
 
 /* ─────────────────────────── CRON LAR ─────────────────────────── */
 
-/** O'chirilganiga 30 kun bo'lgan istoriyalarni butunlay o'chiradi (04:30). */
+/**
+ * O'chirilganiga 30 kun bo'lgan istoriyalarni va to'lov kuzatuvining
+ * cheklarini butunlay o'chiradi (04:30).
+ *
+ * ⚠️ IKKALASI AYNI PASSDA va bu ataylab: shart bir xil (`deletedAt` +
+ * 30 kun), ikkalasi ham `media_upload` faylini tozalaydi. Ikkinchi cron
+ * yozilsa, biri kechasi faylni o'chirib, ikkinchisi o'sha faylga ishora
+ * qilgan qatorni tozalashga urinardi.
+ *
+ * ⚠️ CHEK PASSI ISTORIYA PASSINI YIQITMAYDI (va aksincha): har biri o'z
+ * `try` ida.
+ */
 function startStoryMediaPurgeCron() {
   cron.schedule(
     "30 4 * * *",
@@ -100,11 +113,21 @@ function startStoryMediaPurgeCron() {
       } catch (error) {
         logger.error(`[StoryPurge] cron xatosi: ${error.message}`);
       }
+      try {
+        const result = await tuitionService.purgeDeletedReceipts();
+        if (result.purged > 0) {
+          logger.info(`[TuitionPurge] ${result.purged} ta o'chirilgan chek tozalandi`);
+        }
+      } catch (error) {
+        logger.error(`[TuitionPurge] cron xatosi: ${error.message}`);
+      }
     },
     { scheduled: true, timezone: "Asia/Tashkent" },
   );
 
-  logger.info("Istoriya media tozalash cron job belgilandi: Har kuni 04:30 (Asia/Tashkent)");
+  logger.info(
+    "Istoriya va chek media tozalash cron job belgilandi: Har kuni 04:30 (Asia/Tashkent)",
+  );
 }
 
 /** 24 soatdan eski, biriktirilmagan yuklashlarni o'chiradi (har soat). */
