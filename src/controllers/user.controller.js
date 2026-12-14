@@ -404,6 +404,13 @@ const exportUsersToExcel = asyncHandler(async (req, res) => {
     // bir xil qiymat turgan ustun bo'lib qolardi (varaq nomi buni aytadi).
     const mixedArchive = archived === "all";
     const onlyArchived = archived === "true";
+    // Arxiv izohi ustuni — FAQAT arxivlangan o'quvchi tushadigan eksportda
+    // (aralash yoki faqat arxiv). "Faqat joriy" faylda izoh har doim bo'sh
+    // bo'lardi, shu sababli ustun chizilmaydi (`status` bilan AYNI mantiq).
+    const showArchiveNote = mixedArchive || onlyArchived;
+    const archiveNoteColumn = showArchiveNote
+      ? [{ header: "Arxiv izohi", key: "archiveNote", width: 32 }]
+      : [];
 
     const studentColumns = [
       { header: "F.I.O", key: "fullName", width: 28 },
@@ -416,6 +423,9 @@ const exportUsersToExcel = asyncHandler(async (req, res) => {
       ...(mixedArchive
         ? [{ header: "Holat", key: "status", width: 14 }]
         : []),
+      // Arxiv izohi holat ustunidan keyin — "nega arxivlangani" holatning
+      // davomi bo'lib o'qiladi
+      ...archiveNoteColumn,
       { header: "Telefon", key: "phone", width: 18 },
       { header: "Ota-ona telefoni", key: "parentPhone", width: 18 },
       { header: "Tarif", key: "tariff", width: 20 },
@@ -444,6 +454,7 @@ const exportUsersToExcel = asyncHandler(async (req, res) => {
         ...(mixedArchive
           ? [{ header: "Holat", key: "status", width: 14 }]
           : []),
+        ...archiveNoteColumn,
         { header: "Telefon", key: "phone", width: 18 },
         { header: "Ota-ona telefoni", key: "parentPhone", width: 18 },
         { header: "Tarif", key: "tariff", width: 20 },

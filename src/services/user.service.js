@@ -2049,6 +2049,10 @@ async function getStudentsFinanceExport({
       // Ikkalasi bitta faylda bo'lganda qatorni ajratadigan YAGONA ustun —
       // arxivlangan o'quvchi sinfsiz turadi va boshqa belgisi yo'q
       status: user.isArchived ? "Arxivlangan" : "Joriy",
+      // Arxivlashda yozilgan izoh (nega arxivlangani). Faqat arxivlanganda
+      // to'ldiriladi — joriy o'quvchida har doim bo'sh. Ustun kontrollerda
+      // faqat arxiv tushadigan eksportda chiziladi.
+      archiveNote: user.isArchived ? user.archiveNote || "" : "",
       password: user.plainPassword || "N/A",
       className:
         user.classes && user.classes.length > 0
