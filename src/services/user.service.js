@@ -45,6 +45,8 @@ const {
   gradeFromClassName,
 } = require("../helpers/grade.helpers");
 const { normalizePhone, formatPhoneUz } = require("../helpers/phone.helpers");
+// Tug'ilgan sana — format, kelajak sana va tabrik qoidalari BITTA joyda
+const { parseBirthDate } = require("../helpers/birthday.helpers");
 const {
   getScheduleWorkTimes,
   getScheduleWorkTime,
@@ -264,6 +266,9 @@ const IDENTITY_FIELDS = [
   "gender",
   "phone",
   "parentPhone",
+  // Tug'ilgan sana — odamga tegishli: xodim qaysi filialda ochilmasin,
+  // tabrik AYNI kunda chiqishi kerak
+  "birthDate",
   "isActive",
   "isArchived",
 ];
@@ -1026,6 +1031,7 @@ async function createUser(data, actorId, actor = null) {
     lastName,
     role,
     gender,
+    birthDate,
     phone,
     parentPhone,
     classes: userClasses,
@@ -1076,6 +1082,10 @@ async function createUser(data, actorId, actor = null) {
   }
   const normalizedPhone = canSetPhone ? normalizePhone(phone) : null;
   const normalizedParentPhone = canSetPhone ? normalizePhone(parentPhone) : null;
+
+  // Tug'ilgan sana — CLAIM dan OLDIN tekshiriladi (kelajak sana, mavjud
+  // bo'lmagan kun): aks holda platformada band qilingan username qolib ketardi
+  const parsedBirthDate = parseBirthDate(birthDate) ?? null;
 
   const roleExists = await platformPrisma.role.findUnique({
     where: { value: role },
@@ -1173,6 +1183,7 @@ async function createUser(data, actorId, actor = null) {
           lastName,
           role,
           gender: gender || null,
+          birthDate: parsedBirthDate,
           phone: normalizedPhone,
           parentPhone: normalizedParentPhone,
           createdBy: actorId ?? null,
@@ -1273,6 +1284,7 @@ async function updateUser(id, data, options = {}) {
     firstName,
     lastName,
     gender,
+    birthDate,
     classes: userClasses,
     classChangeReason,
     actualGrade,
@@ -1308,6 +1320,8 @@ async function updateUser(id, data, options = {}) {
   if (lastName) update.lastName = lastName;
   if (isActive !== undefined) update.isActive = isActive;
   if (gender !== undefined) update.gender = gender || null;
+  // `undefined` — tegilmaydi, `null`/"" — o'chirildi (`parseBirthDate`)
+  if (birthDate !== undefined) update.birthDate = parseBirthDate(birthDate);
 
   // ASL SINF — faqat o'quvchida va sinf a'zoligidan MUSTAQIL: ikkalasi bir
   // so'rovda kelsa ham bir-biriga ta'sir qilmaydi. Sabab talab qilinmaydi va
@@ -2297,6 +2311,7 @@ async function attachToBranch(userId, { branchId, role, actorId = null }) {
         firstName: true,
         lastName: true,
         gender: true,
+        birthDate: true,
         phone: true,
         parentPhone: true,
         isActive: true,
@@ -2331,6 +2346,7 @@ async function attachToBranch(userId, { branchId, role, actorId = null }) {
         firstName: source.firstName,
         lastName: source.lastName,
         gender: source.gender,
+        birthDate: source.birthDate,
         phone: source.phone,
         parentPhone: source.parentPhone,
         role: nextRole,
@@ -2349,6 +2365,7 @@ async function attachToBranch(userId, { branchId, role, actorId = null }) {
         plainPassword: source.plainPassword,
         firstName: source.firstName,
         lastName: source.lastName,
+        birthDate: source.birthDate,
         phone: source.phone,
         parentPhone: source.parentPhone,
         isActive: source.isActive,

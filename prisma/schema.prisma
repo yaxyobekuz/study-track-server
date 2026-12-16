@@ -568,6 +568,17 @@ model User {
   // ⚠️ A'ZOLIKKA ERGASHMAYDI: guruh ko'chirilsa tegilmaydi, aks holda
   // "boshqa guruhga o'tqazildi" fakti darhol yo'qolardi.
   actualGrade      Int?           @map("actual_grade")
+  // TUG'ILGAN SANA — o'quvchi ham, xodim ham. Ixtiyoriy: eski qatorlarda
+  // bo'sh turadi va profildan to'ldiriladi.
+  //
+  // ⚠️ `@db.Date` (kalendar KUNI, instant emas): tug'ilgan kun taymzonaga
+  // bog'liq emas va instant bo'lib saqlansa UTC−5 hostda bir kunga siljib,
+  // tabrik kechagi kunga tushardi. O'qish — faqat `getUTC*`.
+  //
+  // Identifikatsiya maydoni — odamga tegishli, ya'ni barcha filiallardagi
+  // qatorlariga tarqaladi (`IDENTITY_FIELDS`, user.service.js). Tabrik
+  // qoidalari — `helpers/birthday.helpers.js`.
+  birthDate        DateTime?      @map("birth_date") @db.Date
   // Kim qo'shgan. ⚠️ Bu AUDIT maydoni emas, RUXSAT maydoni: o'qituvchi
   // faqat o'zi qo'shgan o'quvchini tahrirlay va o'chira oladi
   // (`assertCanManage`, user.service.js). Eski qatorlarda `null` —
@@ -8612,4 +8623,33 @@ model ParentalSchedule {
 
   @@unique([studentId, kind])
   @@map("parental_schedules")
+}
+
+// ═════════════════════════════════════════════════════════════════════
+// TUG'ILGAN KUN TABRIGI — "bu yil tabriklandimi"
+// ═════════════════════════════════════════════════════════════════════
+//
+// Bot orqali tabrik YILIGA BIR MARTA ketadi va buni INDEKS kafolatlaydi
+// (`@@unique([userId, year])`): kunlik pass avval qatorni "egallaydi",
+// faqat egallagan bo'lsa yuboradi. Shu tufayli server qayta ishga tushsa
+// (startup tiklash passi) yoki pass ikki marta ishlasa ham ota-ona ikkita
+// tabrik olmaydi (`changelogNotification` dagi `lastDailySentDate` bilan
+// AYNI mulohaza).
+//
+// ⚠️ Qator odamning UY filialida yoziladi: xodim bir nechta filialda
+// AYNI `id` bilan turadi va har filial o'zi tabriklasa, bitta odam
+// filiallar soniga teng tabrik olardi (`birthday.service.js`).
+//
+// `sentCount` — nechta Telegram chatga yetib bordi (0 — bog'langan bot
+// hisobi yo'q edi). Bu TUSHUNTIRISH: "nega tabrik kelmadi" degan savolga
+// javob.
+model BirthdayGreeting {
+  id        String   @id @db.Char(24)
+  userId    String   @map("user_id") @db.Char(24)
+  year      Int
+  sentCount Int      @default(0) @map("sent_count")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@unique([userId, year])
+  @@map("birthday_greetings")
 }
