@@ -167,6 +167,11 @@ const RULES = [
   { pattern: "* /tuition/*", mode: "anchor" },
   { pattern: "* /parental-vault", mode: "anchor" },
   { pattern: "* /parental-vault/*", mode: "anchor" },
+  // Tug'ilgan kun tabrigi — odamning O'ZINIKI (identifikatsiya maydoni,
+  // barcha filiallarda AYNI): fan-out "bugun tug'ilgan kunim" degan
+  // bayroqni sanoqchi deb qo'shib, `greeting` matnini filiallar soniga
+  // qarab birlashtirishga urinardi.
+  { pattern: "* /birthdays/*", mode: "anchor" },
 
   /* ── Platforma kataloglari: barcha filiallarda AYNI ─────────────────── */
   // ⚠️ Ularni fan-out qilish ro'yxatni filial soniga ko'paytirardi, yozuvni

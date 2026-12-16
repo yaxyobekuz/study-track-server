@@ -69,6 +69,7 @@ const {
 } = require("./src/jobs/diagnostic.job");
 const { startSeasonStatusCron } = require("./src/jobs/seasonStatus.job");
 const { startPremiumExpiryCron } = require("./src/jobs/premiumExpiry.job");
+const { startBirthdayGreetingCron } = require("./src/jobs/birthdayGreeting.job");
 const { startInvoiceGenerationCron } = require("./src/jobs/invoiceGeneration.job");
 const { runPayrollLegacyCleanup } = require("./src/jobs/payrollLegacyCleanup.job");
 const { startFinanceReconcileCron } = require("./src/jobs/financeReconcile.job");
@@ -349,6 +350,8 @@ const bootstrap = async () => {
     startNetworkChatSyncCron();
     // Ota-onaga «Farzandingizga xabar yozing» eslatmasi (07:00, 19:00)
     startParentMessageReminderCron();
+    // Tug'ilgan kun tabrigi bot orqali (08:00, zaxira 14:00; startup tiklash)
+    startBirthdayGreetingCron();
   } else {
     logger.info(`[Cron] nusxa ${config.appInstance}: cron joblar faqat 0-nusxada ishlaydi`);
   }
