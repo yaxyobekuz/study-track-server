@@ -39,6 +39,7 @@ const {
   LEVEL_LABELS,
   AUTO_GRADED_TYPES,
   needsOptions,
+  isSequenceType,
   normalizeText,
 } = require("../helpers/diagnostic.helpers");
 const { SKILLS } = require("../helpers/diagnosticBlueprint.helpers");
@@ -71,6 +72,8 @@ const TYPE_LABELS = {
   gap: "Bo'sh joyni to'ldirish",
   short: "Qisqa javob",
   essay: "Insho",
+  match: "Moslashtirish",
+  order: "Tartiblash",
 };
 
 /**
@@ -133,8 +136,14 @@ function _normalizeOptions(type, rawOptions) {
       image: opt?.image ?? null,
       isCorrect: Boolean(opt?.isCorrect),
       position: Number.isInteger(opt?.position) ? opt.position : index,
+      matchText:
+        type === "match" && typeof opt?.matchText === "string"
+          ? opt.matchText.trim()
+          : null,
     }))
     .filter((opt) => opt.text || opt.image);
+
+  if (isSequenceType(type)) return _normalizeSequence(type, cleaned);
 
   if (cleaned.length < 2) {
     throw new BadRequestError(
@@ -166,6 +175,46 @@ function _normalizeOptions(type, rawOptions) {
   return cleaned
     .sort((a, b) => a.position - b.position)
     .map((opt, index) => ({ ...opt, position: index }));
+}
+
+/**
+ * Moslashtirish / tartiblash variantlari.
+ *
+ * ⚠️ "TO'G'RI VARIANT" TUSHUNCHASI YO'Q: javob — tartib (`order`) yoki
+ * juftlar (`match`). `isCorrect` hamma qatorda `false` — aks holda
+ * "to'g'ri variantlar" ni sanaydigan joylar (statistika, eksport) bu
+ * savollarni bitta javobli deb o'qirdi.
+ *
+ * ⚠️ RASM QABUL QILINMAYDI: o'ng tomon (`matchText`) va tartib elementi
+ * faqat matn — rasmli juftni o'quvchi interfeysi ko'rsata olmaydi.
+ */
+function _normalizeSequence(type, cleaned) {
+  const label = TYPE_LABELS[type];
+  const items = cleaned.filter((opt) => opt.text);
+  if (items.length < 2) {
+    throw new BadRequestError(`"${label}" savolida kamida 2 ta element bo'lishi kerak`);
+  }
+  if (items.length > 6) {
+    throw new BadRequestError(`"${label}" savolida 6 tadan ko'p element bo'lmasligi kerak`);
+  }
+  if (type === "match" && items.some((opt) => !opt.matchText)) {
+    throw new BadRequestError("Har bir juftning ikkala tomoni ham to'ldirilishi kerak");
+  }
+
+  // Takroriy element — o'quvchi ikkita bir xil kartani qaysi biri qayerga
+  // ketishini bilolmaydi. O'ng tomon alohida tekshiriladi.
+  for (const field of type === "match" ? ["text", "matchText"] : ["text"]) {
+    const seen = new Set();
+    for (const opt of items) {
+      const key = normalizeText(opt[field]);
+      if (seen.has(key)) throw new BadRequestError(`Takroriy element: "${opt[field]}"`);
+      seen.add(key);
+    }
+  }
+
+  return items
+    .sort((a, b) => a.position - b.position)
+    .map((opt, index) => ({ ...opt, image: null, isCorrect: false, position: index }));
 }
 
 /** `short` turi uchun qabul qilinadigan javoblar. */
@@ -375,7 +424,8 @@ function _shape(question, { withAnswers = true } = {}) {
     text: opt.text,
     image: opt.image,
     position: opt.position,
-    ...(withAnswers ? { isCorrect: opt.isCorrect } : {}),
+    // `match` juftining o'ng tomoni — o'zi kalit, shuning uchun `withAnswers` ortida.
+    ...(withAnswers ? { isCorrect: opt.isCorrect, matchText: opt.matchText ?? null } : {}),
   }));
 
   const shaped = { ...question, options };
@@ -677,6 +727,7 @@ async function createQuestion(data, files, authorId) {
     image: optionImages[index] || opt.image || null,
     isCorrect: opt.isCorrect,
     position: index,
+    matchText: opt.matchText ?? null,
   }));
 
   // Kod to'qnashuvi faqat parallel yozuvda bo'ladi — bir marta qayta uriniladi.
@@ -773,12 +824,14 @@ async function updateQuestion(id, data, files) {
               image: o.image,
               isCorrect: o.isCorrect,
               position: o.position,
+              matchText: o.matchText,
             })),
       ).map((opt, index) => ({
         text: opt.text || null,
         image: optionImages[index] || opt.image || null,
         isCorrect: opt.isCorrect,
         position: index,
+        matchText: opt.matchText ?? null,
       }))
     : null;
 
@@ -858,7 +911,11 @@ function _assertApprovable(question) {
         "Tasdiqlash uchun kamida 2 ta variant bo'lishi kerak",
       );
     }
-    if (!options.some((o) => o.isCorrect)) {
+    // Moslashtirish/tartiblashda javob — juftlar va tartib, belgi emas.
+    if (question.type === "match" && options.some((o) => !o.matchText)) {
+      throw new BadRequestError("Tasdiqlash uchun har bir juftning ikkala tomoni bo'lishi kerak");
+    }
+    if (!isSequenceType(question.type) && !options.some((o) => o.isCorrect)) {
       throw new BadRequestError(
         "Tasdiqlash uchun to'g'ri variant belgilangan bo'lishi kerak",
       );
@@ -1295,11 +1352,17 @@ async function getQuestionsForExport(query = {}) {
     type: TYPE_LABELS[q.type] || q.type,
     difficulty: LEVEL_LABELS[q.difficulty] || q.difficulty,
     options: (q.options || []).map((o) => o.text).filter(Boolean).join(" | "),
-    correct: (q.options || [])
-      .filter((o) => o.isCorrect)
-      .map((o) => o.text)
-      .filter(Boolean)
-      .join(" | "),
+    // Moslashtirish/tartiblashda "to'g'ri variant" yo'q — javob o'zi yoziladi.
+    correct:
+      q.type === "order"
+        ? (q.options || []).map((o) => o.text).filter(Boolean).join(" → ")
+        : q.type === "match"
+          ? (q.options || []).map((o) => `${o.text} — ${o.matchText}`).join("; ")
+          : (q.options || [])
+              .filter((o) => o.isCorrect)
+              .map((o) => o.text)
+              .filter(Boolean)
+              .join(" | "),
     points: q.points,
     status: STATUS_LABELS[q.status] || q.status,
     usageCount: q.usageCount,

@@ -47,6 +47,11 @@ const {
   shuffle,
   isAutoGraded,
   resolveLevelTiers,
+  isSequenceType,
+  sealSequenceOptions,
+  isSequenceCorrect,
+  sequenceAnswerText,
+  sequenceCorrectText,
 } = require("../helpers/diagnostic.helpers");
 const { getDiagnosticSettings } = require("./settings.service");
 const diagnosticTestService = require("./diagnosticTest.service");
@@ -302,7 +307,18 @@ async function _pickAdaptiveQuestion({ subjectId, topicId, grade, theta, servedI
  * chunki savol keyin tahrirlansa, o'tgan natija qayta hisoblanmasligi kerak.
  */
 function _snapshotData(question, position, { shuffleOptions }) {
-  const options = shuffleOptions ? shuffle(question.options) : question.options;
+  // Moslashtirish/tartiblash o'z qoidasi bilan muhrlanadi (`sealSequenceOptions`).
+  const optionRows = isSequenceType(question.type)
+    ? sealSequenceOptions(question.type, question.options, { shuffleOptions })
+    : (shuffleOptions ? shuffle(question.options) : question.options).map(
+        (opt, index) => ({
+          optionId: opt.id,
+          text: opt.text,
+          image: opt.image,
+          isCorrect: opt.isCorrect,
+          position: index,
+        }),
+      );
 
   return {
     questionId: question.id,
@@ -330,15 +346,7 @@ function _snapshotData(question, position, { shuffleOptions }) {
     passageTitle: question.passage?.title || null,
     passageText: question.passage?.text || null,
     position,
-    options: {
-      create: options.map((opt, index) => ({
-        optionId: opt.id,
-        text: opt.text,
-        image: opt.image,
-        isCorrect: opt.isCorrect,
-        position: index,
-      })),
-    },
+    options: { create: optionRows },
   };
 }
 
@@ -378,6 +386,8 @@ function _publicQuestion(row) {
         text: opt.text,
         image: opt.image,
         position: opt.position,
+        // `match`: qatorda ko'rsatiladigan o'ng element (o'z jufti EMAS).
+        ...(row.type === "match" ? { matchText: opt.matchText } : {}),
       })),
   };
 }
@@ -790,7 +800,15 @@ async function getActiveAttempt(studentId, attemptId) {
  * @param {object} payload - { selectedOptionIds, textAnswer, timeSpentSec, changeCount, confidence, flagged }
  */
 function _evaluateAnswer(snapshotQuestion, payload = {}) {
-  const selected = [...new Set((payload.selectedOptionIds || []).filter(Boolean))];
+  const sequence = isSequenceType(snapshotQuestion.type);
+  // ⚠️ MOSLASHTIRISH/TARTIBLASHDA TARTIB — JAVOBNING O'ZI. Takroriy id va
+  // bo'sh joy olib tashlansa, `match` javobidagi elementlar chap tomonga
+  // nisbatan siljib, boshqa juftlarga tegishli bo'lib qolardi.
+  const selected = sequence
+    ? (Array.isArray(payload.selectedOptionIds) ? payload.selectedOptionIds : [])
+        .slice(0, (snapshotQuestion.options || []).length)
+        .map((id) => (typeof id === "string" ? id : ""))
+    : [...new Set((payload.selectedOptionIds || []).filter(Boolean))];
   const textAnswer =
     typeof payload.textAnswer === "string" ? payload.textAnswer.trim() : null;
 
@@ -798,13 +816,13 @@ function _evaluateAnswer(snapshotQuestion, payload = {}) {
   const validIds = new Set(options.map((o) => o.id));
   // ⚠️ BEGONA VARIANT ID JIMGINA TASHLANMAYDI, RAD ETILADI: u yoki mijoz
   // xatosi, yoki natijani buzishga urinish.
-  const unknown = selected.filter((id) => !validIds.has(id));
+  const unknown = selected.filter((id) => id && !validIds.has(id));
   if (unknown.length) {
     throw new BadRequestError("Javobda noma'lum variant tanlangan");
   }
 
   const isOption = options.length > 0;
-  const hasAnswer = isOption ? selected.length > 0 : Boolean(textAnswer);
+  const hasAnswer = isOption ? selected.some(Boolean) : Boolean(textAnswer);
   const autoGraded = isAutoGraded(snapshotQuestion.type);
 
   let isCorrect = null;
@@ -821,6 +839,11 @@ function _evaluateAnswer(snapshotQuestion, payload = {}) {
     isCorrect = false;
     // ⚠️ Tashlab ketilgan savolga sabab QO'YILMAYDI: "bilim yetishmasligi"
     // deb belgilash taxmin bo'lardi, "shoshilish" esa yolg'on.
+  } else if (sequence) {
+    // Bitta element bir nechta joyga qo'yilgan bo'lsa ham to'liq emas.
+    const complete = selected.every(Boolean) && new Set(selected).size === selected.length;
+    isCorrect = complete && isSequenceCorrect(snapshotQuestion.type, options, selected);
+    pointsEarned = isCorrect ? snapshotQuestion.points : 0;
   } else if (isOption) {
     const correctIds = options.filter((o) => o.isCorrect).map((o) => o.id);
     isCorrect = sameOptionSet(selected, correctIds);
@@ -1440,12 +1463,14 @@ async function getResult(attemptId, { staff = false } = {}) {
 
   const questions = attempt.questions.map((row) => {
     const answer = row.answer;
+    const sequence = isSequenceType(row.type);
     const options = row.options.map((opt) => ({
       id: opt.id,
       text: opt.text,
       image: opt.image,
       position: opt.position,
       selected: (answer?.selectedOptionIds || []).includes(opt.id),
+      ...(row.type === "match" ? { matchText: opt.matchText } : {}),
       ...(showAnswers ? { isCorrect: opt.isCorrect } : {}),
     }));
 
@@ -1465,6 +1490,15 @@ async function getResult(attemptId, { staff = false } = {}) {
       subjectName: row.subjectName,
       estimatedTime: row.estimatedTime,
       options,
+      // ⚠️ MOSLASHTIRISH/TARTIBLASH JAVOBI MATN BILAN: panellar va Excel
+      // hisobot uni tartiblangan id lardan O'ZI yig'masligi uchun — formula
+      // bitta joyda (`sequenceAnswerText`).
+      ...(sequence
+        ? {
+            answerText: sequenceAnswerText(row.type, row.options, answer?.selectedOptionIds || []),
+            ...(showAnswers ? { correctText: sequenceCorrectText(row.type, row.options) } : {}),
+          }
+        : {}),
       ...(showAnswers
         ? { explanation: row.explanation, solution: row.solution }
         : {}),

@@ -33,6 +33,9 @@ const {
   diagnosisTone,
   gradeLabel,
   formatDuration,
+  isSequenceType,
+  sequenceAnswerText,
+  sequenceCorrectText,
 } = require("../helpers/diagnostic.helpers");
 const { getDiagnosticSettings } = require("./settings.service");
 
@@ -701,14 +704,22 @@ async function explainAnswer(attemptId, attemptQuestionId, { staff = false } = {
   const answer = question.answer;
 
   const label = (id) => question.options.find((o) => o.id === id)?.text || "—";
-  const correctText = question.options
-    .filter((o) => o.isCorrect)
-    .map((o) => o.text)
-    .filter(Boolean)
-    .join(", ");
+  // ⚠️ MOSLASHTIRISH/TARTIBLASHDA "TO'G'RI VARIANT" YO'Q — javob tartib va
+  // juftlardan yig'iladi. Aks holda model "to'g'ri javob: (bo'sh)" deb
+  // izohlardi.
+  const sequence = isSequenceType(question.type);
+  const correctText = sequence
+    ? sequenceCorrectText(question.type, question.options)
+    : question.options
+        .filter((o) => o.isCorrect)
+        .map((o) => o.text)
+        .filter(Boolean)
+        .join(", ");
   const yourText = answer?.textAnswer
     ? answer.textAnswer
-    : (answer?.selectedOptionIds || []).map(label).join(", ") || "javob berilmagan";
+    : (sequence
+        ? sequenceAnswerText(question.type, question.options, answer?.selectedOptionIds || [])
+        : (answer?.selectedOptionIds || []).map(label).join(", ")) || "javob berilmagan";
 
   const isCorrect = answer?.isCorrect === true;
 
