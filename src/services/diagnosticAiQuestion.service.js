@@ -262,6 +262,11 @@ function _systemPrompt({
     `${rules.length + 2}. Har savolda AYNAN ${OPTION_COUNT} ta variant bo'lsin va ulardan AYNAN BITTASIDA "isCorrect": true bo'lsin.`,
     `${rules.length + 3}. Variantlar bir-biridan farq qilsin; "Barchasi to'g'ri" yoki "Hech biri" kabi variant yozma.`,
     `${rules.length + 4}. "explanation" — nega shu javob to'g'ri, bir-ikki gap.`,
+    // ⚠️ FORMULA ODDIY YOZUVDA, LaTeX EMAS. Panellar "3/4" ni kasr, "x^2" ni
+    // daraja qilib chizadi (`MathText`). LaTeX buyrug'i esa JSON ichida
+    // buziladi: modelning "\frac" yozuvi `JSON.parse` da "\f" (sahifa
+    // belgisi) + "rac" bo'lib qoladi va savol buzuq matn bilan bankka tushadi.
+    `${rules.length + 5}. Matematik ifodani oddiy yozuvda yoz: kasr — 3/4, daraja — x^2 yoki 2^(n+1), ildiz — √x. LaTeX buyruqlari (\\frac, \\sqrt) va $ belgisini ishlatma.`,
     "Javobni FAQAT JSON formatda qaytar, boshqa hech narsa yozma:",
     shape,
   ]
