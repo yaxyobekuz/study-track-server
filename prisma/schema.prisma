@@ -6816,6 +6816,8 @@ enum DiagnosticQuestionType {
   gap // bo'sh joyni to'ldirish (variantli)
   short // qisqa matnli javob (avtomat solishtiriladi)
   essay // insho — avtomat baholanmaydi, AI izohlaydi
+  match // juftlarni moslashtirish (chap ↔ o'ng, `matchText`)
+  order // to'g'ri tartibga qo'yish (to'g'ri tartib — `position`)
 }
 
 // Qiyinlik — mavjud `Difficulty` (easy/medium/hard) dan ALOHIDA va 4 pog'onali.
@@ -7032,6 +7034,8 @@ model DiagnosticQuestionOption {
   image      Json?
   isCorrect  Boolean @default(false) @map("is_correct")
   position   Int
+  // `match` turida juftning O'NG tomoni (`text` — chap). Boshqa turlarda NULL.
+  matchText  String? @map("match_text")
 
   question DiagnosticQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
 
@@ -7384,6 +7388,13 @@ model DiagnosticAttemptOption {
   // boshqariladi (mavjud `TestSessionQuestionOption` bilan bir xil qoida).
   isCorrect         Boolean @default(false) @map("is_correct")
   position          Int
+  // `match`: shu qatorda ko'rsatiladigan O'NG element. ⚠️ U qatorning O'Z
+  // jufti EMAS — o'ng tomonlar muhrlashda aralashtirib tarqatiladi, aks
+  // holda qator id si juftni oshkor qilardi.
+  matchText         String? @map("match_text")
+  // ⚠️ MIJOZGA CHIQMAYDI (`isCorrect` kabi). `order`: elementning to'g'ri
+  // tartibdagi o'rni. `match`: chap element jufti turgan qatorning `position` i.
+  correctPosition   Int?    @map("correct_position")
 
   attemptQuestion DiagnosticAttemptQuestion @relation(fields: [attemptQuestionId], references: [id], onDelete: Cascade)
 

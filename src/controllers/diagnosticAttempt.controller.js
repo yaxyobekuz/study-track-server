@@ -319,7 +319,9 @@ const exportResult = asyncHandler(async (req, res) => {
   ExcelService.addRows(
     questionSheet,
     questions.map((q) => {
+      // Moslashtirish/tartiblash javobi natijada tayyor matn bo'lib keladi.
       const given =
+        q.answerText ||
         q.answer?.textAnswer ||
         optionText(q, q.answer?.selectedOptionIds || []) ||
         "(bo'sh)";
@@ -332,10 +334,12 @@ const exportResult = asyncHandler(async (req, res) => {
       };
       if (result.showAnswers) {
         row.correct =
+          q.correctText ||
           optionText(
             q,
             q.options.filter((o) => o.isCorrect).map((o) => o.id),
-          ) || "—";
+          ) ||
+          "—";
         row.status = q.answer?.isSkipped
           ? "Bo'sh"
           : q.answer?.isCorrect

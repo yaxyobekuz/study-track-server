@@ -707,7 +707,7 @@ const REVIEW_QUESTION_SELECT = {
   topic: { select: { id: true, order: true, name: true } },
   options: {
     orderBy: { position: "asc" },
-    select: { id: true, text: true, isCorrect: true, position: true },
+    select: { id: true, text: true, isCorrect: true, position: true, matchText: true },
   },
 };
 
@@ -731,10 +731,13 @@ function _publicReviewQuestion(question, link) {
     topic: question.topic
       ? { id: question.topic.id, order: question.topic.order, name: question.topic.name }
       : null,
+    // Tasdiqlovchi kalitni ko'radi: `match` — juftning o'ng tomoni,
+    // `order` — to'g'ri tartib (variantlar `position` bo'yicha keladi).
     options: (question.options || []).map((option) => ({
       id: option.id,
       text: option.text,
       isCorrect: option.isCorrect,
+      ...(question.type === "match" ? { matchText: option.matchText } : {}),
     })),
     position: link?.position ?? null,
     rowIndex: link?.rowIndex ?? null,

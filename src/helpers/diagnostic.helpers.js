@@ -448,7 +448,7 @@ function shuffle(list) {
  * Savol turlari: qaysilari AVTOMAT baholanadi.
  * `essay` — baholanmaydi (AI faqat izohlaydi), qolgani baholanadi.
  */
-const AUTO_GRADED_TYPES = ["single", "multiple", "truefalse", "gap", "short"];
+const AUTO_GRADED_TYPES = ["single", "multiple", "truefalse", "gap", "short", "match", "order"];
 
 function isAutoGraded(type) {
   return AUTO_GRADED_TYPES.includes(type);
@@ -626,10 +626,155 @@ function roadmapCurve(roadmap, currentScore) {
 }
 
 /** Variant talab qiladigan turlar — validatsiyada ishlatiladi. */
-const OPTION_TYPES = ["single", "multiple", "truefalse", "gap"];
+const OPTION_TYPES = ["single", "multiple", "truefalse", "gap", "match", "order"];
 
 function needsOptions(type) {
   return OPTION_TYPES.includes(type);
+}
+
+// ─────────────────────────────────────────────
+// MOSLASHTIRISH (`match`) VA TARTIBLASH (`order`)
+// ─────────────────────────────────────────────
+//
+// Ikkala turda ham JAVOB — `selectedOptionIds` ning TARTIBI:
+//   - `order`: o'quvchi joylashtirgan ketma-ketlik (birinchidan oxirgigacha);
+//   - `match`: i-chi element — i-chi CHAP element (muhrdagi `position` = i)
+//     uchun tanlangan o'ng element turgan QATOR id si; tanlanmagani "".
+// To'g'ri javob muhrdagi `correctPosition` da va u mijozga chiqmaydi.
+
+const SEQUENCE_TYPES = ["match", "order"];
+
+function isSequenceType(type) {
+  return SEQUENCE_TYPES.includes(type);
+}
+
+/**
+ * Aralashtirilgan tartib — iloji bo'lsa ASLIDAN FARQLI.
+ *
+ * ⚠️ Ikki elementli tartiblash savolida oddiy aralashtirish 50% hollarda
+ * to'g'ri javobni o'zi ko'rsatib qo'yardi: o'quvchi hech narsa qilmay
+ * "topshirsa" ham to'g'ri bo'lardi.
+ */
+function _derange(items) {
+  if (items.length < 2) return items.slice();
+  for (let attempt = 0; attempt < 10; attempt += 1) {
+    const out = shuffle(items);
+    if (out.some((item, i) => item !== items[i])) return out;
+  }
+  return [...items.slice(1), items[0]];
+}
+
+/**
+ * Bank variantlaridan urinish muhrining variantlarini yasaydi.
+ *
+ * `order`: ko'rsatish tartibi aralashtiriladi (HAR DOIM — aks holda savol
+ * o'z javobini ko'rsatardi), `correctPosition` — bankdagi o'rni.
+ *
+ * `match`: chap elementlar `shuffleOptions` bo'yicha joylashadi, o'ng
+ * elementlar esa qatorlarga ARALASHTIRIB tarqatiladi. ⚠️ O'ng element o'z
+ * juftining qatorida qolsa, mijoz qator id sidan juftni bilib olardi —
+ * javob kaliti tarmoq so'rovida ochiq turardi.
+ *
+ * @param {"match"|"order"} type
+ * @param {Array<{id, text, image, position, matchText}>} bankOptions - `position` bo'yicha
+ * @param {{shuffleOptions: boolean}} options
+ */
+function sealSequenceOptions(type, bankOptions, { shuffleOptions }) {
+  const sorted = bankOptions.slice().sort((a, b) => a.position - b.position);
+
+  if (type === "order") {
+    return _derange(sorted).map((opt, index) => ({
+      optionId: opt.id,
+      text: opt.text,
+      image: opt.image,
+      isCorrect: false,
+      position: index,
+      matchText: null,
+      correctPosition: sorted.indexOf(opt),
+    }));
+  }
+
+  const lefts = shuffleOptions ? shuffle(sorted) : sorted;
+  // carrier[k] — k-qatorda ko'rsatiladigan o'ng element qaysi chapniki.
+  // ⚠️ ODDIY aralashtirish, `_derange` EMAS: "o'z qatorida hech qachon
+  // qolmaydi" qoidasi ham ma'lumot beradi — ikki juftli savolda javob
+  // doim "qarama-qarshi qator" bo'lib qolardi.
+  const carrier = shuffle(lefts.map((_, i) => i));
+  const rowOf = new Map(carrier.map((leftIndex, row) => [leftIndex, row]));
+
+  return lefts.map((opt, index) => ({
+    optionId: opt.id,
+    text: opt.text,
+    image: opt.image,
+    isCorrect: false,
+    position: index,
+    matchText: lefts[carrier[index]].matchText,
+    correctPosition: rowOf.get(index),
+  }));
+}
+
+/**
+ * Javobni tekshiradi (hammasi yoki hech narsa — `multiple` bilan AYNI
+ * qoida: qisman ball yo'q).
+ *
+ * @param {"match"|"order"} type
+ * @param {Array<{id, position, correctPosition}>} options - muhr variantlari
+ * @param {string[]} selected - TARTIBLI javob
+ */
+function isSequenceCorrect(type, options, selected = []) {
+  if (selected.length !== options.length) return false;
+  const rows = options.slice().sort((a, b) => a.position - b.position);
+
+  if (type === "order") {
+    const expected = options
+      .slice()
+      .sort((a, b) => a.correctPosition - b.correctPosition)
+      .map((o) => o.id);
+    return expected.every((id, i) => selected[i] === id);
+  }
+
+  const positionById = new Map(options.map((o) => [o.id, o.position]));
+  return rows.every((left, i) => positionById.get(selected[i]) === left.correctPosition);
+}
+
+/**
+ * Javob MATNI — natija sahifasi, Excel hisobot va AI izohi uchun bitta
+ * manba. `order`: "A → B → C", `match`: "chap — o'ng; …".
+ */
+function sequenceAnswerText(type, options, selected = []) {
+  const byId = new Map(options.map((o) => [o.id, o]));
+  if (type === "order") {
+    return selected
+      .map((id) => byId.get(id)?.text)
+      .filter(Boolean)
+      .join(" → ");
+  }
+  const rows = options.slice().sort((a, b) => a.position - b.position);
+  return rows
+    .map((left, i) => {
+      const right = byId.get(selected[i])?.matchText;
+      return right ? `${left.text} — ${right}` : null;
+    })
+    .filter(Boolean)
+    .join("; ");
+}
+
+/** To'g'ri javob matni (muhrdagi `correctPosition` dan). */
+function sequenceCorrectText(type, options) {
+  if (type === "order") {
+    return options
+      .slice()
+      .sort((a, b) => a.correctPosition - b.correctPosition)
+      .map((o) => o.text)
+      .filter(Boolean)
+      .join(" → ");
+  }
+  const byPosition = new Map(options.map((o) => [o.position, o]));
+  return options
+    .slice()
+    .sort((a, b) => a.position - b.position)
+    .map((left) => `${left.text} — ${byPosition.get(left.correctPosition)?.matchText ?? "?"}`)
+    .join("; ");
 }
 
 // ─────────────────────────────
@@ -733,5 +878,11 @@ module.exports = {
   weekStartKey,
   isAutoGraded,
   needsOptions,
+  SEQUENCE_TYPES,
+  isSequenceType,
+  sealSequenceOptions,
+  isSequenceCorrect,
+  sequenceAnswerText,
+  sequenceCorrectText,
   noQuestionsMessage,
 };
