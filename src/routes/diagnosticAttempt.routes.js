@@ -27,6 +27,8 @@ const {
   submitAttempt,
   getMyAttempts,
   getMyDashboard,
+  getMyDailyPlan,
+  startDailyPlanItem,
   getResult,
   exportResult,
   getInsights,
@@ -63,6 +65,13 @@ router.get("/me", getMyAttempts);
 // ⚠️ `/me/dashboard` `/me` DAN KEYIN, LEKIN `/:id` DAN OLDIN — aks holda
 // "me" id deb o'qilardi.
 router.get("/me/dashboard", getMyDashboard);
+// Kunlik reja — `/me/...` shaxsiy yo'l (umumiy rejimda ham uy filialida).
+router.get("/me/daily", getMyDailyPlan);
+router.post(
+  "/me/daily/items/:itemId/start",
+  validateObjectId("itemId"),
+  startDailyPlanItem,
+);
 router.post("/start", startAttempt);
 
 router.get("/:id/active", validateObjectId("id"), getActiveAttempt);

@@ -427,8 +427,14 @@ async function _studentSnapshot(studentId) {
  * Ikki yo'l bor va ikkalasi ham shu yerdan o'tadi:
  *   1. BIRIKTIRILGAN TEST (`testId`) — qoida testdan olinadi;
  *   2. MUSTAQIL MASHQ (`subjectId` + `level`) — o'quvchi o'zi boshlaydi.
+ *
+ * @param {object} [internal] - SERVER ICHIDAN keladigan parametrlar.
+ *   `questionIds` — aniq savollar ro'yxati (kunlik rejaning takrorlash
+ *   bandi). ⚠️ So'rov tanasidan (`input`) HECH QACHON olinmaydi: aks holda
+ *   o'quvchi istalgan savolni (masalan boshqa sinf testidagisini) "mashq"
+ *   qilib, javobini natija sahifasida ko'rib olardi.
  */
-async function startAttempt(studentId, input = {}) {
+async function startAttempt(studentId, input = {}, internal = {}) {
   const settings = await getDiagnosticSettings();
   const { snapshot } = await _studentSnapshot(studentId);
 
@@ -600,6 +606,21 @@ async function startAttempt(studentId, input = {}) {
   const topicIds = focusWeak
     ? await diagnosticStudentService.weakTopicIds(studentId, { subjectId })
     : null;
+
+  if (!assigned && mode !== "adaptive" && Array.isArray(internal.questionIds)) {
+    const rows = await prisma.diagnosticQuestion.findMany({
+      where: {
+        id: { in: internal.questionIds },
+        status: "approved",
+        type: { not: "essay" },
+      },
+      select: QUESTION_SELECT,
+    });
+    if (!rows.length) {
+      throw new BadRequestError("Takrorlash uchun savol qolmadi");
+    }
+    questions = rows;
+  }
 
   // ⚠️ Per-student testda bankka TUSHMAYDI: yuqoridagi shoxda ro'yxat
   // bo'sh bo'lsa xato otilgan, ya'ni bu yerga faqat umumiy test yoki
@@ -1272,8 +1293,34 @@ async function _finalizeAttempt(attemptId, { expired = false, timeSpentSec } = {
   }
 
   await _updateBankStats(rows);
+  await _afterFinalize(attempt, rows);
 
   return prisma.diagnosticAttempt.findUnique({ where: { id: attemptId } });
+}
+
+/**
+ * Yakunlangandan keyingi ishlar: takrorlash navbati va kunlik reja bandi.
+ *
+ * ⚠️ NATIJANI BLOKLAMAYDI (`_updateBankStats` bilan AYNI qoida): o'quvchi
+ * testni topshirdi — navbat yoki reja yozilmagani topshirishni bekor
+ * qilishga arzimaydi.
+ *
+ * ⚠️ `require` FUNKSIYA ICHIDA: reja servisi urinish boshlash uchun shu
+ * modulga tayanadi — yuqorida chaqirilsa aylanma bog'liqlik bo'lardi.
+ */
+async function _afterFinalize(attempt, rows) {
+  try {
+    const reviewService = require("./diagnosticReview.service");
+    await reviewService.recordAttempt(attempt, rows);
+  } catch (error) {
+    logger.error(`Diagnostika takrorlash navbati yangilanmadi: ${error.message}`);
+  }
+  try {
+    const dailyPlanService = require("./diagnosticDailyPlan.service");
+    await dailyPlanService.onAttemptFinished(attempt.id);
+  } catch (error) {
+    logger.error(`Diagnostika kunlik rejasi yangilanmadi: ${error.message}`);
+  }
 }
 
 /**

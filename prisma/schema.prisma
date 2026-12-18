@@ -8653,3 +8653,71 @@ model BirthdayGreeting {
   @@unique([userId, year])
   @@map("birthday_greetings")
 }
+
+// ─────────────────────────────────────────────
+// DIAGNOSTIKA — TAKRORLASH NAVBATI VA KUNLIK REJA
+// ─────────────────────────────────────────────
+//
+// Xato javob berilgan savol takrorlash navbatiga tushadi va oraliq
+// takrorlash (spaced repetition) bilan qaytadi: 1 → 3 → 7 → 16 → 35 kun.
+// Oxirgi oraliqda ham to'g'ri topilsa — o'zlashtirilgan, navbatdan chiqadi.
+//
+// ⚠️ `User` bilan Prisma aloqasi YO'Q (faqat `student_id` va indeks): aloqa
+// `User` modeliga teskari maydon qo'shishni talab qilardi, u model esa
+// 179 modelli sxemaning eng ko'p tegiladigan joyi.
+model DiagnosticReviewItem {
+  id           String   @id @db.Char(24)
+  studentId    String   @map("student_id") @db.Char(24)
+  // Bank savoli — FK EMAS: savol arxivlansa ham navbat qatori qoladi va
+  // kunlik reja uni o'zi chetlab o'tadi (`status: approved` sharti).
+  questionId   String   @map("question_id") @db.Char(24)
+  subjectId    String?  @map("subject_id") @db.Char(24)
+  topicId      String?  @map("topic_id") @db.Char(24)
+  dueAt        DateTime @map("due_at")
+  intervalDays Int      @default(1) @map("interval_days")
+  reps         Int      @default(0)
+  lapses       Int      @default(0)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@unique([studentId, questionId])
+  @@index([studentId, dueAt])
+  @@map("diagnostic_review_items")
+}
+
+model DiagnosticDailyPlan {
+  id        String   @id @db.Char(24)
+  studentId String   @map("student_id") @db.Char(24)
+  // Toshkent kalendar kuni (`@db.Date`).
+  date      DateTime @db.Date
+  // "active" | "done"
+  status    String   @default("active") @db.VarChar(12)
+  createdAt DateTime @default(now()) @map("created_at")
+
+  items DiagnosticDailyPlanItem[]
+
+  @@unique([studentId, date])
+  @@map("diagnostic_daily_plans")
+}
+
+model DiagnosticDailyPlanItem {
+  id            String  @id @db.Char(24)
+  planId        String  @map("plan_id") @db.Char(24)
+  // "review" — xatolar ustida ishlash, "weak_topic" — zaif mavzu mashqi.
+  kind          String  @db.VarChar(16)
+  subjectId     String? @map("subject_id") @db.Char(24)
+  topicId       String? @map("topic_id") @db.Char(24)
+  title         String
+  reason        String?
+  questionCount Int     @default(8) @map("question_count")
+  // "pending" | "done"
+  status        String  @default("pending") @db.VarChar(12)
+  // Band ochgan mashq urinishi — topshirilganda band bajarilgan bo'ladi.
+  attemptId     String? @unique @map("attempt_id") @db.Char(24)
+  position      Int     @default(0)
+
+  plan DiagnosticDailyPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@index([planId])
+  @@map("diagnostic_daily_plan_items")
+}

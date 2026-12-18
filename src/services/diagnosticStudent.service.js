@@ -419,9 +419,38 @@ async function weakTopicIds(studentId, { subjectId = null } = {}) {
     .map((t) => t.topicId);
 }
 
+/**
+ * Zaif mavzular — TAFSILOTI bilan (kunlik reja "nega bu mavzu?" degan
+ * savolga raqam bilan javob berishi uchun). Tartib va mezon
+ * `weakTopicIds` bilan AYNI.
+ *
+ * ⚠️ KAMIDA 2 TA JAVOB: bitta xato javob bilan mavzu "zaif" deb
+ * belgilansa, reja tasodifga qarab har kuni boshqa mavzuni berardi.
+ */
+async function weakTopics(studentId) {
+  const settings = await getDiagnosticSettings();
+  const { answers } = await _load(studentId);
+  const { topics } = _aggregate(answers);
+
+  return [...topics.values()]
+    .filter((t) => t.topicId && t.answered >= 2)
+    .map((t) => ({
+      topicId: t.topicId,
+      topic: t.topic,
+      subjectId: t.subjectId,
+      subject: t.subject,
+      correct: t.correct,
+      answered: t.answered,
+      score: scoreOf(t),
+    }))
+    .filter((t) => t.score != null && t.score < settings.goodScore)
+    .sort((a, b) => a.score - b.score);
+}
+
 module.exports = {
   DONE_STATUSES,
   ATTEMPT_WINDOW,
   getDashboard,
   weakTopicIds,
+  weakTopics,
 };
