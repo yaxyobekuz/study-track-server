@@ -13,6 +13,12 @@
 // Fayl o'qish YAGONA nuqtada: kengaytma tekshiruvi, CSV kodlashi va sarlavha
 // normallashtirish `sheetReader.helpers.js` da (sertifikat importi bilan AYNI).
 const { readSheet } = require("../helpers/sheetReader.helpers");
+// PDF / Word / TXT tayyor test — jadval qatorlariga aylantirib, AYNI yo'ldan.
+const {
+  cleanImportedText,
+  isQuestionDocument,
+  readQuestionDocument,
+} = require("../helpers/questionDocument.helpers");
 const prisma = require("../config/prisma");
 const {
   TEACHING_LANGUAGES,
@@ -937,12 +943,16 @@ async function deleteQuestion(id) {
 
 const IMPORT_LEVEL_ALIASES = {
   oson: "easy",
+  yengil: "easy",
   easy: "easy",
   "o'rta": "medium",
   orta: "medium",
   "o‘rta": "medium",
+  "o'rtacha": "medium",
+  ortacha: "medium",
   medium: "medium",
   qiyin: "hard",
+  "og'ir": "hard",
   hard: "hard",
   murakkab: "expert",
   expert: "expert",
@@ -950,10 +960,13 @@ const IMPORT_LEVEL_ALIASES = {
 
 
 /**
- * Excel/CSV dan ommaviy import.
+ * Excel/CSV yoki PDF/DOCX/TXT hujjatdan ommaviy import.
  *
  * Kutilgan ustunlar: `savol`, `variant_a…variant_f`, `togri_javob` (harf yoki
  * harflar: "b" yoki "a,c"), `qiyinlik`, `mavzu`, `izoh`, `ball`, `sinf`.
+ * Hujjat `questionDocument.helpers.js` da AYNI qatorlarga aylantiriladi va
+ * hisobotdagi raqam qator emas, savolning hujjatdagi raqami bo'ladi
+ * (`lineUnit: "savol"`).
  *
  * ⚠️ HAR QATOR ALOHIDA TEKSHIRILADI va xatolari YIG'ILADI. "Birinchi xatoda
  * to'xtash" 300 qatorli faylni foydasiz qilardi: foydalanuvchi xatolarni
@@ -964,7 +977,8 @@ async function importQuestions(file, { subjectId, authorId, language = "uz" }) {
   if (!subjectId) throw new BadRequestError("Fan tanlanishi shart");
   await _assertSubjectAndTopic(subjectId, null);
 
-  const { rows } = readSheet(file);
+  const fromDocument = isQuestionDocument(file);
+  const rows = fromDocument ? await readQuestionDocument(file) : readSheet(file).rows;
   if (!Array.isArray(rows) || rows.length === 0) {
     throw new BadRequestError("Faylda ma'lumot topilmadi");
   }
@@ -989,7 +1003,7 @@ async function importQuestions(file, { subjectId, authorId, language = "uz" }) {
   const warnings = [];
 
   rows.forEach((row, index) => {
-    const line = index + 2; // 1-qator — sarlavha
+    const line = row.__line ?? index + 2; // jadvalda 1-qator — sarlavha
     try {
       const item = _prepareImportRow(row, { subjectId, topicByName, language });
       item.line = line;
@@ -1075,6 +1089,7 @@ async function importQuestions(file, { subjectId, authorId, language = "uz" }) {
   }
 
   return {
+    lineUnit: fromDocument ? "savol" : "qator",
     total: rows.length,
     created,
     duplicates,
@@ -1127,21 +1142,46 @@ function _prepareImportRow(row, { subjectId, topicByName, language }) {
   // Sarlavhalar `readSheet` da allaqachon normallashtirilgan
   // (kichik harf, `_` bilan), shuning uchun bu yerda faqat bir nechta
   // sinonim nom sinab ko'riladi.
+  //
+  // ⚠️ IZOHLI SARLAVHA HAM TANILADI: "Daraja (taxminiy)" → `daraja_(taxminiy)`.
+  // Aniq kalit topilmasa, `<kalit>_` bilan boshlanadigan ustun olinadi
+  // (faqat so'z kalitlar uchun — "a" harfi boshqa ustunni ilib ketmasin).
+  // Ilgari bunday ustun JIMGINA e'tiborsiz qolardi va hamma savol `medium`
+  // bo'lib yozilardi.
+  const columns = Object.keys(row);
   const pick = (...keys) => {
     for (const key of keys) {
       const value = row[key];
       if (value != null && String(value).trim() !== "") return String(value).trim();
     }
+    for (const key of keys) {
+      if (key.length < 4) continue;
+      const column = columns.find((c) => c.startsWith(`${key}_`));
+      const value = column ? row[column] : null;
+      if (value != null && String(value).trim() !== "") return String(value).trim();
+    }
     return "";
   };
+  const warnings = [];
 
-  const text = pick("savol", "question", "text", "savol_matni");
+  // ⚠️ RAQAM VA YOPISHGAN BO'LIM SARLAVHASI TOZALANADI. PDF'dan o'tkazilgan
+  // fayllarda savol "12. Qaysi…" bo'lib keladi, keyingi bo'lim sarlavhasi
+  // esa oxirgi variantga qo'shilib qoladi ("… II. MA'NODOSH SO'ZLAR — 4 TA
+  // SAVOL") — o'quvchi uni variant matni sifatida ko'rardi.
+  const text = cleanImportedText(pick("savol", "question", "text", "savol_matni"), {
+    stripNumber: true,
+  }).text;
   if (!text) throw new BadRequestError("Savol matni bo'sh");
 
   const options = [];
   for (const letter of LETTERS) {
-    const value = pick(`variant_${letter}`, `variant${letter}`, letter);
-    if (value) options.push({ letter, text: value });
+    const cleaned = cleanImportedText(pick(`variant_${letter}`, `variant${letter}`, letter));
+    if (cleaned.strippedSection) {
+      warnings.push(
+        `${letter.toUpperCase()} variant oxiridagi bo'lim sarlavhasi olib tashlandi — tekshirib ko'ring`,
+      );
+    }
+    if (cleaned.text) options.push({ letter, text: cleaned.text });
   }
   if (options.length < 2) {
     throw new BadRequestError("Kamida 2 ta variant bo'lishi kerak");
@@ -1197,7 +1237,6 @@ function _prepareImportRow(row, { subjectId, topicByName, language }) {
   // bo'lishi mumkin), shuning uchun uni to'siq qilish o'rinsiz edi.
   const topicName = pick("mavzu", "topic");
   const topicId = topicName ? topicByName.get(normalizeText(topicName)) || null : null;
-  const warnings = [];
   if (topicName && !topicId) {
     warnings.push(`"${topicName}" mavzusi bu fanda topilmadi — savol mavzusiz saqlandi`);
   }

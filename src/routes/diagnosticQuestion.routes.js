@@ -55,7 +55,7 @@ const uploadQuestionImages = createFieldsUpload({
 
 const uploadImportFile = createSingleFileUpload({
   fieldName: "file",
-  categories: ["spreadsheet"],
+  categories: ["questionImport"],
 });
 
 router.use(protect);
