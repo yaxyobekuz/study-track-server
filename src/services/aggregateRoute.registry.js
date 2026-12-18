@@ -98,6 +98,10 @@ const RULES = [
   { pattern: "* /parental/*", mode: "anchor" },
   // AI yordamchi: SSE oqimi (ikkilik emas, lekin oqim) va yozadigan amallar.
   { pattern: "* /ai-assistant/*", mode: "anchor" },
+  // AI xarajati — `platform` jadvali, filiallar kesimi javobning O'ZIDA.
+  // Fan-out bo'lsa har filial AYNI hisobotni qaytarib, jami N barobar chiqardi.
+  { pattern: "* /ai-usage", mode: "anchor" },
+  { pattern: "* /ai-usage/*", mode: "anchor" },
   // O'qituvchining O'Z darsiga davomati: shaxsiy ekran, huquq shu filialning
   // dars jadvalidan keladi. Yo'lda "my" bo'lagi yo'q, shuning uchun
   // `isPersonalPath` uni ushlamaydi va qoida ATAYLAB yozilgan.

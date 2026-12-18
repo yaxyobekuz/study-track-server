@@ -26,6 +26,7 @@
 
 const prisma = require("../../config/prisma");
 const logger = require("../../utils/logger");
+const { recordAiUsage } = require("../aiUsage.service");
 const { ConflictError, TooManyRequestsError } = require("../../utils/errors");
 const { MODELS, LIMITS } = require("./assistant.constants");
 const {
@@ -656,7 +657,17 @@ async function streamRound(
           emitted = true;
           lastItemId = itemId;
         },
-        onUsage: (usage) => addUsage(turn, usage),
+        onUsage: (usage) => {
+          addUsage(turn, usage);
+          // Yordamchi provayder qatlamidan o'tmaydi — xarajat jurnaliga shu yerdan.
+          recordAiUsage({
+            feature: "AIAssistant",
+            provider: "primary",
+            model,
+            promptTokens: usage.input_tokens,
+            completionTokens: usage.output_tokens,
+          });
+        },
       });
       const { items, toolCalls } = finalizeRound(state, round);
       if (state.terminal === "incomplete") {

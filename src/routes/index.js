@@ -93,6 +93,7 @@ const changelogSettingsRoutes = require("./changelogSettings.routes");
 const activityRoutes = require("./activity.routes");
 const securityRoutes = require("./security.routes");
 const aiAssistantRoutes = require("./aiAssistant.routes");
+const aiUsageRoutes = require("./aiUsage.routes");
 const pushRoutes = require("./push.routes");
 const deviceRoutes = require("./device.routes");
 const parentalRoutes = require("./parental.routes");
@@ -226,6 +227,8 @@ router.use("/security", securityRoutes);
 // AI YORDAMCHI — faqat asosiy tizim egasi: jonli ma'lumot tahlili va
 // o'zgarishlarni TAKLIF qilish (bajarish faqat ega tasdiqlagandan keyin).
 router.use("/ai-assistant", aiAssistantRoutes);
+// AI XARAJATI — barcha AI so'rovlari jurnali va taxminiy narxi (faqat ega).
+router.use("/ai-usage", aiUsageRoutes);
 // MOBIL PUSH — FCM qurilma tokenlari (topshiriq bildirishnomalari)
 router.use("/push", pushRoutes);
 // QURILMA NAZORATI — o'quvchi telefonidagi ilovalar va ekran vaqti.

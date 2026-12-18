@@ -1922,3 +1922,44 @@ model ParentalVaultViewer {
 
   @@map("parental_vault_viewer")
 }
+
+// ─────────────────────────────────────────────
+// AI XARAJATI JURNALI
+// ─────────────────────────────────────────────
+//
+// Modelga ketgan HAR BIR so'rov — bitta qator (zaxira provayderga o'tish
+// ham alohida qator: yiqilgan urinish ham vaqt va ba'zan pul oladi).
+//
+// ⚠️ PLATFORMADA, FILIALDA EMAS: xarajat egasining bitta hisobi — filial
+// bo'yicha kesim `branch_id` bilan olinadi. Filial jadvalida bo'lsa,
+// "bu oy AI qancha turdi" degan savolga har filial schema'sini aylanib
+// chiqib javob berish kerak bo'lardi.
+//
+// ⚠️ NARX SAQLANMAYDI, TOKEN SAQLANADI. Narx o'qishda hisoblanadi
+// (`aiUsage.service.js`): provayder narxi o'zgarsa yoki noto'g'ri
+// kiritilgan bo'lsa, tuzatish butun tarixga darhol tushadi.
+model AiUsageLog {
+  id String @id @db.Char(24)
+
+  // Qaysi bo'lim so'radi: "DiagnosticAI", "GroupSignal", "AIAssistant"...
+  feature  String  @db.VarChar(60)
+  // "primary" | "fallback"
+  provider String  @db.VarChar(20)
+  model    String? @db.VarChar(80)
+
+  promptTokens     Int @default(0) @map("prompt_tokens")
+  completionTokens Int @default(0) @map("completion_tokens")
+
+  ok         Boolean @default(true)
+  errorCode  String? @map("error_code") @db.VarChar(60)
+  durationMs Int?    @map("duration_ms")
+
+  // So'rov qaysi filial kontekstida bo'lgani (kontekstsiz bo'lsa NULL).
+  branchId String? @map("branch_id") @db.Char(24)
+
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([createdAt])
+  @@index([branchId, createdAt])
+  @@map("ai_usage_logs")
+}
