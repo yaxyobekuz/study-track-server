@@ -62,6 +62,23 @@ const DEFAULT_TIMEOUT_MS =
  */
 const SDK_MAX_RETRIES = 0;
 
+/**
+ * Fikrlovchi (reasoning) modellar: gpt-5.x va undan keyingilar, o-seriya.
+ * `gpt-5-chat-*` — oddiy chat modeli, unga tegilmaydi.
+ */
+const REASONING_MODEL_RE = /^(gpt-[5-9]|o[1-9])(?!.*chat)/i;
+
+/**
+ * Fikrlash tokenlari uchun qo'shimcha joy.
+ *
+ * ⚠️ `max_completion_tokens` ichiga FIKRLASH HAM KIRADI. Servis "javob
+ * 1400 token" deb chegaralagan bo'lsa va model 1000 tokenni o'ylashga
+ * sarflasa, ko'rinadigan javob kesilib qolardi (`finish_reason: length`)
+ * — va servislar kesilgan javobni to'g'ri ravishda rad etadi, ya'ni AI
+ * jimgina "ishlamay" qolardi.
+ */
+const REASONING_HEADROOM_TOKENS = 3000;
+
 let _providers = null;
 /** Provayder holati: `{ failures, openUntil }`. */
 const _state = new Map();
@@ -352,6 +369,8 @@ async function createChatCompletion(params, options = {}) {
       delete body.max_completion_tokens;
     }
 
+    if (provider.key === "primary") _adaptForReasoningModel(body);
+
     // Provayder JSON rejimini tushunmasligi aniqlangan bo'lsa — qo'ymaymiz.
     if (jsonMode && !provider.supportsJsonMode) {
       delete body.response_format;
@@ -443,6 +462,36 @@ async function createJsonCompletion(params, options = {}) {
   }
 }
 
+/**
+ * So'rovni fikrlovchi modelga moslaydi (joyida o'zgartiradi).
+ *
+ * ⚠️ NIMA UCHUN SHU YERDA. 5.x modellari `temperature` ni ham, klassik
+ * `max_tokens` ni ham 400 bilan RAD ETADI, 400 esa zaxiraga o'tkazmaydi —
+ * ya'ni `OPENAI_MODEL` almashtirilishi bilan diagnostika, baholar tahlili
+ * va boshqa servislar butunlay to'xtardi. Har servisni alohida tuzatish
+ * o'rniga darvoza bitta: chaqiruvchilar avvalgidek yozaveradi.
+ *
+ * `reasoning_effort` — `AI_REASONING_EFFORT` (sukut "low"): diagnostika
+ * matnlari chuqur mulohaza talab qilmaydi, fikrlash esa pullik chiquvchi
+ * token. Chaqiruvchi o'zi bergan bo'lsa — tegilmaydi.
+ */
+function _adaptForReasoningModel(body) {
+  if (!REASONING_MODEL_RE.test(String(body.model || ""))) return body;
+
+  delete body.temperature;
+  delete body.top_p;
+
+  if (body.max_completion_tokens == null && body.max_tokens != null) {
+    body.max_completion_tokens = body.max_tokens + REASONING_HEADROOM_TOKENS;
+  }
+  delete body.max_tokens;
+
+  if (body.reasoning_effort == null && config.aiReasoningEffort) {
+    body.reasoning_effort = config.aiReasoningEffort;
+  }
+  return body;
+}
+
 /** Kamida bitta provayder sozlanganmi. */
 function isConfigured() {
   return _getProviders().length > 0;
@@ -467,6 +516,7 @@ module.exports = {
   getStatus,
   // sinov uchun
   _reset,
+  _adaptForReasoningModel,
   _extractJson,
   _stripThinking,
   _isFailoverWorthy,

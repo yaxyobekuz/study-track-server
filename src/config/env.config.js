@@ -205,6 +205,11 @@ const config = {
   aiPrimaryTimeoutMs:
     parseInt(process.env.AI_PRIMARY_TIMEOUT_MS, 10) || 60000,
 
+  // Fikrlovchi modellar (gpt-5.x) uchun mulohaza darajasi: minimal | low |
+  // medium | high. Sukut "low" — fikrlash pullik chiquvchi token, diagnostika
+  // matnlari esa chuqur mulohaza talab qilmaydi. Bo'sh qatorda yuborilmaydi.
+  aiReasoningEffort: process.env.AI_REASONING_EFFORT ?? "low",
+
   // Firebase Cloud Messaging — mobil ilovaga push (ixtiyoriy).
   // Service account JSON'ining base64 ko'rinishi: fayl diskda turmaydi va
   // ko'p qatorli `private_key` .env ni buzmaydi. Bo'sh bo'lsa push o'chiq,
