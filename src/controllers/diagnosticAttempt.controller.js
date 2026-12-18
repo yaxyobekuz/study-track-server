@@ -3,6 +3,7 @@ const attemptService = require("../services/diagnosticAttempt.service");
 const aiService = require("../services/diagnosticAi.service");
 const analyticsService = require("../services/diagnosticAnalytics.service");
 const studentService = require("../services/diagnosticStudent.service");
+const dailyPlanService = require("../services/diagnosticDailyPlan.service");
 const asyncHandler = require("../middleware/async.middleware");
 const { ForbiddenError } = require("../utils/errors");
 const { hasPermission, hasRole } = require("../utils/permissions");
@@ -99,6 +100,18 @@ const getMyAttempts = asyncHandler(async (req, res) => {
  * holatni yig'ish "o'quvchi boshqa o'quvchining id sini yozib yuborsa
  * nima bo'ladi" degan savolni doimiy ochiq qoldirardi.
  */
+// ── KUNLIK REJA ("Bugungi reja") ──
+const getMyDailyPlan = asyncHandler(async (req, res) => {
+  const data = await dailyPlanService.getToday(req.user.id);
+  res.json({ success: true, data });
+});
+
+// Bandni boshlash — mashq urinishini qaytaradi (`startAttempt` shakli).
+const startDailyPlanItem = asyncHandler(async (req, res) => {
+  const data = await dailyPlanService.startItem(req.user.id, req.params.itemId);
+  res.status(201).json({ success: true, data });
+});
+
 const getMyDashboard = asyncHandler(async (req, res) => {
   const data = await studentService.getDashboard(req.user.id);
   res.json({ success: true, data });
@@ -356,6 +369,8 @@ const exportResult = asyncHandler(async (req, res) => {
 });
 
 module.exports = {
+  getMyDailyPlan,
+  startDailyPlanItem,
   startAttempt,
   getActiveAttempt,
   saveAnswer,
