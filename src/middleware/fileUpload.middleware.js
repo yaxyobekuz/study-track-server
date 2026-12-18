@@ -69,6 +69,23 @@ const FILE_MIME_TYPES = {
     "application/x-zip-compressed",
     "application/octet-stream",
   ],
+  // ⚠️ ALOHIDA TOIFA (`spreadsheet` bilan AYNI sabab): diagnostika savollari
+  // importi jadvaldan tashqari PDF/Word/TXT tayyor testni ham oladi, lekin
+  // FAQAT shu endpointda. `spreadsheet` kengaytirilsa, sertifikat importi
+  // ham jimgina PDF qabul qilib ketardi. Haqiqiy darvoza — kengaytma
+  // (`readSheet` / `readQuestionDocument`).
+  questionImport: [
+    "application/vnd.ms-excel",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "text/csv",
+    "application/csv",
+    "text/plain",
+    "application/pdf",
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "application/zip",
+    "application/x-zip-compressed",
+    "application/octet-stream",
+  ],
   voice: [
     "audio/webm",
     "video/webm",
@@ -92,6 +109,7 @@ const CATEGORY_LABELS = {
   bookSource: "kitob yoki test fayli (PDF, DOCX, XLSX)",
   json: "JSON fayl",
   spreadsheet: "jadval (XLSX, XLS, CSV)",
+  questionImport: "jadval yoki test hujjati (XLSX, XLS, CSV, PDF, DOCX, TXT)",
   voice: "ovozli xabar (WEBM, OGG, MP3, M4A, WAV)",
   socialAudio: "ovozli xabar (M4A, AAC, OGG)",
 };
