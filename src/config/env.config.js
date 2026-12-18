@@ -210,6 +210,21 @@ const config = {
   // matnlari esa chuqur mulohaza talab qilmaydi. Bo'sh qatorda yuborilmaydi.
   aiReasoningEffort: process.env.AI_REASONING_EFFORT ?? "low",
 
+  // AI xarajati hisobotidagi narxlar (`services/aiUsage.service.js`):
+  // JSON, model prefiksi → 1 mln token uchun USD [kirish, chiqish], masalan
+  // {"gpt-4o-mini":[0.15,0.6]}. Sukut narxlarni to'ldiradi/almashtiradi.
+  // ⚠️ Buzuq JSON serverni YIQITMAYDI — sukut narxlar qoladi.
+  aiPrices: (() => {
+    if (!process.env.AI_PRICES) return {};
+    try {
+      const parsed = JSON.parse(process.env.AI_PRICES);
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch {
+      console.warn("[env] AI_PRICES — JSON emas, sukut narxlar ishlatiladi");
+      return {};
+    }
+  })(),
+
   // Firebase Cloud Messaging — mobil ilovaga push (ixtiyoriy).
   // Service account JSON'ining base64 ko'rinishi: fayl diskda turmaydi va
   // ko'p qatorli `private_key` .env ni buzmaydi. Bo'sh bo'lsa push o'chiq,

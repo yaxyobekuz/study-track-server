@@ -43,6 +43,8 @@
 const OpenAI = require("openai");
 const { config } = require("../config/env.config");
 const logger = require("../utils/logger");
+// ⚠️ Jurnal fonda yoziladi va xatoni yutadi — chaqiruvni hech qachon yiqitmaydi.
+const { recordAiUsage } = require("./aiUsage.service");
 
 /** Ketma-ket shuncha uzilishdan keyin provayder chetlab o'tiladi. */
 const BREAKER_THRESHOLD =
@@ -377,6 +379,7 @@ async function createChatCompletion(params, options = {}) {
     }
 
     for (let attempt = 0; attempt < 2; attempt += 1) {
+      const startedAt = Date.now();
       try {
         const completion = await _client(provider).chat.completions.create(body, {
           timeout: options.timeout || provider.timeoutMs,
@@ -385,6 +388,14 @@ async function createChatCompletion(params, options = {}) {
         });
 
         _noteSuccess(provider);
+        recordAiUsage({
+          feature: label,
+          provider: provider.key,
+          model: completion?.model || model,
+          promptTokens: completion?.usage?.prompt_tokens,
+          completionTokens: completion?.usage?.completion_tokens,
+          durationMs: Date.now() - startedAt,
+        });
         const normalized = _normalizeCompletion(completion, { jsonMode });
         // ⚠️ Faqat LOG va diagnostika uchun. Foydalanuvchiga ketmaydi.
         Object.defineProperty(normalized, "_provider", {
@@ -407,6 +418,16 @@ async function createChatCompletion(params, options = {}) {
         }
 
         lastError = error;
+        // ⚠️ Yiqilgan urinish ham yoziladi: zaxiraga o'tishlar soni va
+        // asosiy provayderning ishonchliligi aynan shu qatorlardan ko'rinadi.
+        recordAiUsage({
+          feature: label,
+          provider: provider.key,
+          model,
+          ok: false,
+          errorCode: String(error?.status || error?.code || error?.name || "error"),
+          durationMs: Date.now() - startedAt,
+        });
 
         if (!_isFailoverWorthy(error)) {
           // So'rovning o'z xatosi: zaxira ham AYNI javobni berardi.
