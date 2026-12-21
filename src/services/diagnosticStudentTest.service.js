@@ -962,7 +962,8 @@ async function _replacementFor({
       status: "approved",
       type: { not: "essay" },
       subjectId: row.subjectId,
-      ...(row.grade ? { grade: row.grade } : {}),
+      // Sinfsiz (mavzu orqali bog'langan) savol ham mos — `_rowFilter` bilan bir xil.
+      ...(row.grade ? { OR: [{ grade: row.grade }, { grade: null }] } : {}),
       ...(language ? { language } : {}),
       ...(scope.topicIds ? { topicId: { in: scope.topicIds } } : {}),
       difficulty: { in: LEVEL_POOLS[LEVEL_KEY_BY_DIFFICULTY.get(difficulty) || "medium"] },

@@ -98,7 +98,10 @@ const SKILL_LEVEL = "medium";
 const LEVEL_KEYS = ["easy", "medium", "hard"];
 
 const LEVEL_POOLS = {
-  easy: ["easy"],
+  // ⚠️ "OSON" SO'RALSA O'RTA HAM BERILADI: bank ataylab faqat o'rta/qiyin
+  // savollardan tuzilgan (2026-12-21, maktab qarori) — oson ustuni bo'sh
+  // qolib, test "savol yetmadi" deb ogohlantirmasin.
+  easy: ["easy", "medium"],
   medium: ["medium"],
   hard: ["hard", "expert"],
 };

@@ -598,7 +598,11 @@ function _rowFilter(row, scope, language) {
     // (`passageId` → NULL) savolni o'quvchiga ko'rsatib bo'lmaydi.
     ...(skill === "reading" ? { passageId: { not: null } } : {}),
     subjectId: row.subjectId,
-    ...(row.grade ? { grade: row.grade } : {}),
+    // ⚠️ SINFSIZ SAVOL HAM MOS: mavzular rejasidan import qilingan bank
+    // (`import:question-bank`) sinfga bo'linmagan — savol mavzu orqali
+    // bog'langan, sinf chegarasini esa `scope.topicIds` beradi. Qat'iy
+    // `grade` filtri bunday bankdan bitta ham savol topmasdi.
+    ...(row.grade ? { OR: [{ grade: row.grade }, { grade: null }] } : {}),
     ...(language ? { language } : {}),
     ...(scope?.topicIds ? { topicId: { in: scope.topicIds } } : {}),
   };
