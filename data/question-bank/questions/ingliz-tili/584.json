@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 584,
+  "topicName": "Grammatika: Reported speech – statements; Reported speech – questions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'I am tired,' said Kate. Choose the correct reported sentence.",
+      "options": [
+        "Kate said that I am tired.",
+        "Kate said that she was tired.",
+        "Kate said that she is being tired.",
+        "Kate told that she was tired."
+      ],
+      "answer": 1,
+      "explanation": "Present simple → past simple, I → she; 'told' dan keyin odam kerak (told me).",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'We visited the gallery yesterday,' they said. Choose the correct reported sentence.",
+      "options": [
+        "They said they visited the gallery tomorrow.",
+        "They said they have visited the gallery yesterday.",
+        "They said they would visit the gallery the day before.",
+        "They said they had visited the gallery the day before."
+      ],
+      "answer": 3,
+      "explanation": "Past simple → past perfect, yesterday → the day before.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Where do you live?' she asked me. Choose the correct reported question.",
+      "options": [
+        "She asked me where I lived.",
+        "She asked me where did I live.",
+        "She asked me where do I live.",
+        "She asked me where I did live."
+      ],
+      "answer": 0,
+      "explanation": "Ko'chirma so'roq gapda tartib darak gapdagidek (I lived), do/did ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Are you coming to the concert?' Tom asked. Choose the correct reported question.",
+      "options": [
+        "Tom asked was I coming to the concert.",
+        "Tom asked that I was coming to the concert.",
+        "Tom asked if I was coming to the concert.",
+        "Tom asked if was I coming to the concert."
+      ],
+      "answer": 2,
+      "explanation": "Ha/yo'q savollar if/whether bilan, darak tartibida va zamon siljishi bilan uzatiladi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The director ___ the actors that the show would start late.",
+      "options": [
+        "said",
+        "spoke",
+        "talked",
+        "told"
+      ],
+      "answer": 3,
+      "explanation": "'Tell' dan keyin odam keladi (told the actors); 'say' dan keyin bevosita odam kelmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'I will call you tomorrow,' he said to me. Choose the correct reported sentence.",
+      "options": [
+        "He told me he would call you the next day.",
+        "He told me he would call me the next day.",
+        "He said me he would call me the next day.",
+        "He told me he would called me the next day."
+      ],
+      "answer": 1,
+      "explanation": "will → would, you → me, tomorrow → the next day; 'said me' noto'g'ri.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Can you play the guitar?' the teacher asked Ali. Choose the correct reported question.",
+      "options": [
+        "The teacher asked Ali if he could play the guitar.",
+        "The teacher asked Ali whether could he play the guitar.",
+        "The teacher asked Ali if he can played the guitar.",
+        "The teacher asked Ali that he could play the guitar."
+      ],
+      "answer": 0,
+      "explanation": "can → could, if + darak tartibi; 'that' so'roqni uzatmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reported sentence is INCORRECT?",
+      "options": [
+        "He said he had been working all day.",
+        "They asked us whether we liked the exhibition.",
+        "She asked me what time does the film start.",
+        "Maria said she couldn't come to the gig."
+      ],
+      "answer": 2,
+      "explanation": "Ko'chirma so'roqda 'does' va inversiya bo'lmaydi: what time the film started.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'I have never seen such a beautiful painting,' my mother said. Choose the correct reported sentence.",
+      "options": [
+        "My mother said she has never saw such a beautiful painting.",
+        "My mother said she had never seen such a beautiful painting.",
+        "My mother said she had never see such a beautiful painting.",
+        "My mother said she was never seeing such a beautiful painting."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect → past perfect: had never seen; 'has never saw', 'had never see' va 'was never seeing' noto'g'ri.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Who painted this picture?' the visitor asked the guide. Choose the correct reported question.",
+      "options": [
+        "The visitor asked the guide who did paint this picture.",
+        "The visitor asked the guide who had he painted that picture.",
+        "The visitor asked the guide that who painted that picture.",
+        "The visitor asked the guide who had painted that picture."
+      ],
+      "answer": 3,
+      "explanation": "Ega haqidagi savolda tartib o'zgarmaydi; past simple → past perfect, this → that.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

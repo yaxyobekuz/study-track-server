@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 403,
+  "topicName": "Grammatika: Comparatives and superlatives; less … than, (not) as … as.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "This documentary is ___ than the one we watched yesterday.",
+      "options": [
+        "more interesting",
+        "interestinger",
+        "most interesting",
+        "more interestinger"
+      ],
+      "answer": 0,
+      "explanation": "Uzun sifatlarda qiyosiy daraja more + sifat + than bilan yasaladi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's the ___ programme on TV at the moment. Everyone watches it.",
+      "options": [
+        "more popular",
+        "most popular",
+        "popularest",
+        "most popularest"
+      ],
+      "answer": 1,
+      "explanation": "Uzun sifatning orttirma darajasi the most + sifat.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My sister's cold is ___ than mine — she has to stay in bed.",
+      "options": [
+        "badder",
+        "worst",
+        "worse",
+        "more bad"
+      ],
+      "answer": 2,
+      "explanation": "bad — worse — worst; than bilan qiyosiy daraja worse.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Football matches on TV are not ___ exciting ___ watching them in the stadium.",
+      "options": [
+        "so / than",
+        "more / as",
+        "as / than",
+        "as / as"
+      ],
+      "answer": 3,
+      "explanation": "Tenglik/tengsizlik (not) as + sifat + as bilan ifodalanadi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Chat shows cost less money to make. Chat shows are ___ expensive to make than drama series.",
+      "options": [
+        "least",
+        "less",
+        "fewer",
+        "lesser"
+      ],
+      "answer": 1,
+      "explanation": "less + sifat + than — 'kamroq' ma'nosidagi qiyos.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "That was the ___ film I've ever seen — I left after twenty minutes.",
+      "options": [
+        "worse",
+        "baddest",
+        "worst",
+        "most bad"
+      ],
+      "answer": 2,
+      "explanation": "the ... I've ever seen — orttirma daraja; bad ning orttirmasi worst.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the same meaning as: 'The news is less entertaining than the sitcom.'?",
+      "options": [
+        "The sitcom isn't as entertaining as the news.",
+        "The news is as entertaining as the sitcom.",
+        "The sitcom is less entertaining than the news.",
+        "The news isn't as entertaining as the sitcom."
+      ],
+      "answer": 3,
+      "explanation": "less ... than = not as ... as; taqqoslanayotgan narsalar o'rni o'zgarmaydi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "This episode is more exciting as the last one.",
+        "This episode is more exciting than the last one.",
+        "This is the most exciting episode of the series.",
+        "This episode isn't as exciting as the last one."
+      ],
+      "answer": 0,
+      "explanation": "Comparative dan keyin than ishlatiladi, as emas: more exciting than.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My brother is more tall than me, but I'm the fastest runner in the family.",
+        "My brother is taller than me, but I'm the most fast runner in the family.",
+        "My brother is taller than me, but I'm the fastest runner in the family.",
+        "My brother is taller as me, but I'm the fastest runner in the family."
+      ],
+      "answer": 2,
+      "explanation": "Qisqa sifatlar -er/-est oladi (taller, fastest); qiyosda than ishlatiladi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kate watches 12 hours of TV a week, Sam watches 8 and Ben watches 8. Which statement is TRUE?",
+      "options": [
+        "Ben watches more TV than Kate.",
+        "Sam watches as much TV as Ben.",
+        "Sam watches the most TV of the three.",
+        "Kate watches less TV than Sam."
+      ],
+      "answer": 1,
+      "explanation": "Sam va Ben teng (8 soat), shuning uchun as much ... as to'g'ri.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

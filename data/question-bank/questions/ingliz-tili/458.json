@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 458,
+  "topicName": "Grammatika: Reported speech – statements.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Yesterday Sam said, \"I'm tired.\" → Yesterday Sam said that he ___ tired.",
+      "options": [
+        "am",
+        "were",
+        "was",
+        "had"
+      ],
+      "answer": 2,
+      "explanation": "Ko'chirma gapda present simple bir zamon orqaga suriladi: am → was; 'he' bilan was.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We visited the museum,\" they said. → They said they ___ the museum.",
+      "options": [
+        "had visited",
+        "have visited",
+        "visit",
+        "were visiting"
+      ],
+      "answer": 0,
+      "explanation": "Past simple ko'chirma gapda past perfect ga o'tadi: visited → had visited.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I will call you tomorrow,\" she told me. → She told me she ___ me the next day.",
+      "options": [
+        "will call",
+        "is calling",
+        "calls",
+        "would call"
+      ],
+      "answer": 3,
+      "explanation": "will → would; tomorrow → the next day.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ali ___ me that the film was boring.",
+      "options": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "answer": 1,
+      "explanation": "Kimga aytilgani (me) ko'rsatilsa 'tell somebody' ishlatiladi; 'said me' noto'g'ri.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I can swim really well,\" said Lola. → Lola said she ___ swim really well.",
+      "options": [
+        "can",
+        "could",
+        "may",
+        "should"
+      ],
+      "answer": 1,
+      "explanation": "can ko'chirma gapda could ga aylanadi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last week Omar said, \"I'm leaving today.\" → Last week Omar said he was leaving ___.",
+      "options": [
+        "today",
+        "the day before",
+        "tomorrow",
+        "that day"
+      ],
+      "answer": 3,
+      "explanation": "Vaqt ifodasi o'zgaradi: today → that day.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Last year Kate said, \"I'm writing a novel at the moment.\" Choose the correct reported statement.",
+      "options": [
+        "Kate said she was writing a novel at that moment.",
+        "Kate said she is writing a novel at the moment.",
+        "Kate told she was writing a novel at that moment.",
+        "Kate said me she was writing a novel then."
+      ],
+      "answer": 0,
+      "explanation": "Present continuous → past continuous, 'at the moment' → 'at that moment'; hozirgi zamonda qoldirish bu yerda mos emas (gap bir yil oldin aytilgan); 'told' dan keyin kishi kerak, 'said me' xato.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We have finished the book,\" the students told the teacher. Choose the correct reported statement.",
+      "options": [
+        "The students told the teacher they would finish the book.",
+        "The students said the teacher they had finished the book.",
+        "The students told the teacher they had finished the book.",
+        "The students told to the teacher they finished the book."
+      ],
+      "answer": 2,
+      "explanation": "Present perfect → past perfect; 'tell somebody' (to siz), 'said the teacher' noto'g'ri.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which part of this sentence is wrong? \"My brother said me that he had lost his phone the day before.\"",
+      "options": [
+        "had lost",
+        "his phone",
+        "the day before",
+        "said me"
+      ],
+      "answer": 3,
+      "explanation": "'say' to'g'ridan-to'g'ri kishi olmaydi: 'told me' yoki 'said (to me)' bo'lishi kerak; qolgan qismlar to'g'ri.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two days ago in Rome Dan said, \"I must leave here now.\" (Now we are in London.) → Dan said he ___ leave ___ then.",
+      "options": [
+        "had to / there",
+        "must / here",
+        "has to / here",
+        "had to / here"
+      ],
+      "answer": 0,
+      "explanation": "Joy o'zgargan (Rome → boshqa joy), shuning uchun here → there; must → had to, now → then. 'here' qoladigan variantlar mos emas.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

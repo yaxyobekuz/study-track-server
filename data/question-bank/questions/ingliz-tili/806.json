@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 806,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Biology and scientific research; Causes, reasons and results; Compound nouns and adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The infection didn't respond to treatment because the bacteria had become ______ to the drug that doctors normally use.\"",
+      "options": [
+        "resistant",
+        "prevalent",
+        "modified",
+        "contracted"
+      ],
+      "answer": 0,
+      "explanation": "\"Resistant to\" — biror narsa ta'sir qilmaydigan; bakteriyalar dori-darmonga chidamli bo'lib qolgan.",
+      "source": "Gateway B2+ SB p.44"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Short-sightedness is becoming increasingly ______ among teenagers who spend hours looking at screens.\"",
+      "options": [
+        "resistant",
+        "transmitted",
+        "prevalent",
+        "genetic"
+      ],
+      "answer": 2,
+      "explanation": "\"Prevalent\" — muayyan guruh yoki joyda juda keng tarqalgan; transmitted/genetic bu gap tuzilishiga va ma'nosiga mos emas.",
+      "source": "Gateway B2+ SB p.44"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the verb 'contract' INCORRECTLY?",
+      "options": [
+        "He contracted pneumonia while travelling abroad.",
+        "Mosquitoes contract the disease to humans when they bite.",
+        "Thousands of people contract malaria every year.",
+        "She was worried that she might contract the virus."
+      ],
+      "answer": 1,
+      "explanation": "\"Contract a disease\" — kasallikni yuqtirib olish; kasallikni boshqaga yuqtirish esa \"transmit\": Mosquitoes transmit the disease to humans.",
+      "source": "Gateway B2+ SB p.44"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The new law ______ a wave of protests across the country.\"",
+      "options": [
+        "stemmed from",
+        "was due to",
+        "owing to",
+        "sparked off"
+      ],
+      "answer": 3,
+      "explanation": "\"Spark off\" — biror voqeani (to'satdan) keltirib chiqarmoq: qonun norozilikni keltirib chiqardi. Stem from va due to sababni ko'rsatadi, yo'nalishi teskari.",
+      "source": "Gateway B2+ SB p.138–139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The flight was cancelled ______ the bad weather.\"\nWhich option CANNOT be used to complete the sentence?",
+      "options": [
+        "due to",
+        "owing to",
+        "because",
+        "as a result of"
+      ],
+      "answer": 2,
+      "explanation": "\"Because\" dan keyin ot kelsa \"of\" kerak (because of the bad weather); due to, owing to, as a result of to'g'ridan ot bilan ishlatiladi.",
+      "source": "Gateway B2+ SB p.138"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Doctors believe that many of her health problems ______ stress at work.\"",
+      "options": [
+        "give rise to",
+        "stem from",
+        "bring about",
+        "lead to"
+      ],
+      "answer": 1,
+      "explanation": "Natija (health problems) sababdan kelib chiqadi — \"stem from\". Give rise to, bring about, lead to esa sababdan natijaga yo'naladi.",
+      "source": "Gateway B2+ SB p.138–139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Scientists announced a major ______ in cancer research after years of experiments.\"",
+      "options": [
+        "crackdown",
+        "outbreak",
+        "outset",
+        "breakthrough"
+      ],
+      "answer": 3,
+      "explanation": "\"Breakthrough\" — muhim kashfiyot, yutuq.",
+      "source": "Gateway B2+ SB p.47"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair of words that best completes the sentence.\n\"A sudden ______ of measles in the city prompted a government ______ on large public gatherings.\"",
+      "options": [
+        "outbreak / crackdown",
+        "outset / cutback",
+        "outcome / feedback",
+        "breakthrough / outlook"
+      ],
+      "answer": 0,
+      "explanation": "Outbreak — kasallikning to'satdan tarqalishi; crackdown — hukumatning biror faoliyatni to'xtatish uchun qattiq choralari.",
+      "source": "Gateway B2+ SB p.47"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The decision to close the factory had serious ______ for the whole town.\"",
+      "options": [
+        "repercussions",
+        "breakthroughs",
+        "outsets",
+        "species"
+      ],
+      "answer": 0,
+      "explanation": "\"Repercussions\" — biror harakatning (odatda salbiy) oqibatlari.",
+      "source": "Gateway B2+ SB p.138"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair of words that best completes the sentence.\n\"Scientists used ______ to create ______ crops that need less water.\"",
+      "options": [
+        "genetically modified / genetic engineering",
+        "genetic engineering / genetically modified",
+        "genetic engineered / genetically modify",
+        "genetically engineering / genetic modified"
+      ],
+      "answer": 1,
+      "explanation": "Birinchi bo'sh joyga ot kerak — genetic engineering; ikkinchisiga sifat — genetically modified (crops).",
+      "source": "Gateway B2+ SB p.44, p.47"
+    }
+  ]
+}

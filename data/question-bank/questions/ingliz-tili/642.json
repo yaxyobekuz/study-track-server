@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 642,
+  "topicName": "Grammatika: Past perfect simple and past perfect continuous.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "By the time we reached the cinema, the film ____.",
+      "options": [
+        "already started",
+        "was already starting",
+        "had already started",
+        "has already started"
+      ],
+      "answer": 2,
+      "explanation": "Kinoga yetib kelishimizdan (o'tgan zamondagi nuqta) oldin tugallangan harakat — past perfect simple.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She was exhausted when I saw her because she ____ in the garden all morning.",
+      "options": [
+        "had been working",
+        "has been working",
+        "was worked",
+        "had being worked"
+      ],
+      "answer": 0,
+      "explanation": "O'tgandagi holatning sababi bo'lgan davomli harakat — past perfect continuous (had been + -ing).",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence shows that the guests left BEFORE Tom arrived?",
+      "options": [
+        "When Tom arrived, the guests had left.",
+        "When Tom arrived, the guests left.",
+        "When Tom arrived, the guests were leaving.",
+        "When Tom arrived, the guests were left."
+      ],
+      "answer": 0,
+      "explanation": "'Had left' Tom kelishidan oldin sodir bo'lganini bildiradi; 'left' — kelgandan keyin, 'were leaving' — ayni paytda.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The streets were flooded. It ____ for hours, and it still hadn't stopped.",
+      "options": [
+        "was rained",
+        "had been raining",
+        "has been raining",
+        "had been rain"
+      ],
+      "answer": 1,
+      "explanation": "O'tgandagi nuqtagacha davom etgan (hali tugamagan) harakat — past perfect continuous.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "We knew each other since ten years before we started the company.",
+        "We have known each other for ten years before we started the company.",
+        "We had been knowing each other for ten years before we started the company.",
+        "We had known each other for ten years before we started the company."
+      ],
+      "answer": 3,
+      "explanation": "'Know' — holat fe'li, continuous shaklda ishlatilmaydi; o'tgandagi nuqtagacha bo'lgan holat — had known.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ____ for the bus for forty minutes when a friend stopped and offered me a lift.",
+      "options": [
+        "have been waiting",
+        "had been waited",
+        "had been waiting",
+        "was waiting since"
+      ],
+      "answer": 2,
+      "explanation": "Boshqa o'tgan voqeagacha davom etgan harakat davomiyligi (for forty minutes) — had been waiting.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "How many interviews ____ before she finally got the job?",
+      "options": [
+        "did she attended",
+        "had she attended",
+        "had she been attended",
+        "she had attended"
+      ],
+      "answer": 1,
+      "explanation": "Sanoq/miqdor (how many) tugallangan harakatlarni bildiradi — past perfect simple; savolda inversiya: had she attended.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ali's clothes were covered in paint when I saw him. Which sentence explains this, focusing on the activity rather than a finished result?",
+      "options": [
+        "He has been painting the fence.",
+        "He was painted the fence.",
+        "He had been painted the fence.",
+        "He had been painting the fence."
+      ],
+      "answer": 3,
+      "explanation": "Ko'rinib turgan natija (bo'yoq izlari) va jarayonga urg'u — past perfect continuous; boshqalari zamon yoki majhul nisbat xatosi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After she ____ university, she ____ a year working abroad.",
+      "options": [
+        "had been finishing / spent",
+        "had finished / spent",
+        "has finished / spent",
+        "finished / had spent"
+      ],
+      "answer": 1,
+      "explanation": "Avval o'qishni tugatgan (had finished), keyin chet elda yil o'tkazgan (spent); teskari tartib mantiqni buzadi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It was the first time I ____ a famous actor in person.",
+      "options": [
+        "had seen",
+        "had been seeing",
+        "would see",
+        "have seen"
+      ],
+      "answer": 0,
+      "explanation": "'It was the first time...' dan keyin past perfect simple ishlatiladi; 'see' bu ma'noda continuous olmaydi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

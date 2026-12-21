@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 574,
+  "topicName": "Physical well-being: Looking after your heart.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Your resting heart rate is measured most accurately ___.",
+      "options": [
+        "straight after running up the stairs",
+        "immediately after drinking strong coffee",
+        "in the morning, before getting up",
+        "in the middle of a football match"
+      ],
+      "answer": 2,
+      "explanation": "Tinch holatdagi yurak urishi (resting heart rate) organizm to'liq dam olganda — ertalab, o'rindan turmasdan o'lchanadi; qolgan holatlarda puls oshgan bo'ladi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which habit is LEAST likely to help keep your heart healthy?",
+      "options": [
+        "Replacing breakfast with sugary energy drinks",
+        "Walking or cycling to school most days",
+        "Eating more fruit, vegetables and whole grains",
+        "Getting eight or nine hours of sleep a night"
+      ],
+      "answer": 0,
+      "explanation": "Shakarli energetik ichimliklar yurakka foyda bermaydi; harakat, to'g'ri ovqatlanish va yetarli uyqu yurakni asraydi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Regular exercise makes the heart muscle stronger, so it can pump more blood with each ___.",
+      "options": [
+        "breath",
+        "step",
+        "vein",
+        "beat"
+      ],
+      "answer": 3,
+      "explanation": "Yurak har bir urishda (beat) qon haydaydi; breath — nafas, step — qadam, vein — vena.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To check your pulse quickly, you can count the beats for 15 seconds and then ___.",
+      "options": [
+        "divide the number by four",
+        "multiply the number by four",
+        "add sixty to the number",
+        "multiply the number by fifteen"
+      ],
+      "answer": 1,
+      "explanation": "15 soniya × 4 = 60 soniya, ya'ni bir daqiqadagi urishlar soni hosil bo'ladi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these is the best example of aerobic exercise for your heart?",
+      "options": [
+        "Swimming at a steady pace for 30 minutes",
+        "Lifting a very heavy weight just once",
+        "Sprinting 20 metres as fast as possible",
+        "Holding a gentle stretch for ten seconds"
+      ],
+      "answer": 0,
+      "explanation": "Aerob mashq — uzoq vaqt bir maromda davom etadigan faollik (suzish, yugurish); qisqa kuchli harakatlar aerob emas.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom is 16. Using the common formula '220 minus your age', what is his estimated maximum heart rate?",
+      "options": [
+        "236 beats per minute",
+        "196 beats per minute",
+        "204 beats per minute",
+        "184 beats per minute"
+      ],
+      "answer": 2,
+      "explanation": "220 − 16 = 204 urish/daqiqa.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sara's resting heart rate fell from 78 to 66 beats per minute after three months of regular running. What does this most likely show?",
+      "options": [
+        "Her heart has become weaker and is beating too slowly.",
+        "Her heart has become more efficient at pumping blood.",
+        "She is now exercising too little to get any benefit.",
+        "Her blood pressure must now be dangerously low."
+      ],
+      "answer": 1,
+      "explanation": "Muntazam mashqdan so'ng tinch holatdagi puls pasayishi yurak har urishda ko'proq qon haydayotganini, ya'ni samaradorlik oshganini bildiradi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice contains a factual MISTAKE about heart health?",
+      "options": [
+        "Too much salt can raise your blood pressure.",
+        "Long periods of stress can affect your heart.",
+        "Teenagers should be active for an hour a day.",
+        "Smoking harms only your lungs."
+      ],
+      "answer": 3,
+      "explanation": "Chekish yurak va qon tomirlariga ham jiddiy zarar yetkazadi; qolgan maslahatlar to'g'ri (WHO o'smirlarga kuniga 60 daqiqa faollikni tavsiya qiladi).",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Doctors warn that a diet high in saturated fat can raise the level of ___ in your blood, which may block your arteries.",
+      "options": [
+        "cholesterol",
+        "oxygen",
+        "vitamin C",
+        "fibre"
+      ],
+      "answer": 0,
+      "explanation": "To'yingan yog'lar qondagi xolesterinni oshiradi, u arteriyalarda to'planib, ularni toraytiradi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence best explains why warming up before exercise is good for your heart?",
+      "options": [
+        "It keeps your heart rate at its resting level throughout the activity.",
+        "It stops your heart from beating faster during the exercise.",
+        "It raises your heart rate gradually, not suddenly.",
+        "It lowers your heart rate so that you can run much faster."
+      ],
+      "answer": 2,
+      "explanation": "Badan qizdirish pulsni asta-sekin oshiradi va yurakni keskin yuklamadan saqlaydi; mashq paytida puls baribir ko'tariladi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

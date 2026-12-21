@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 63,
+  "topicName": "Starter unit (SB p6): Lug'at — The classroom; Colours; Cardinal and ordinal numbers; Days and months; Telling the time. Gapirish — The alphabet; Classroom expressions; Telling the time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "It's 3.45. Which is correct?",
+      "options": [
+        "It's quarter past four.",
+        "It's quarter to four.",
+        "It's quarter to three.",
+        "It's half past three."
+      ],
+      "answer": 1,
+      "explanation": "3.45 — to'rtga chorak qoldi: quarter to four.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which ordinal number is spelled correctly?",
+      "options": [
+        "twelveth",
+        "twelth",
+        "twelfth",
+        "twelvth"
+      ],
+      "answer": 2,
+      "explanation": "twelve → twelfth (ve → f).",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The month after April is ___ and the month before April is ___.",
+      "options": [
+        "March / May",
+        "June / March",
+        "May / February",
+        "May / March"
+      ],
+      "answer": 3,
+      "explanation": "Tartib: March → April → May.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In class you don't know a word. What do you ask the teacher?",
+      "options": [
+        "What does 'board' mean?",
+        "What means 'board'?",
+        "What is meaning 'board'?",
+        "How do you mean 'board'?"
+      ],
+      "answer": 0,
+      "explanation": "Sinf iborasi: What does ... mean?",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which number is three hundred and sixty-five?",
+      "options": [
+        "356",
+        "3065",
+        "305",
+        "365"
+      ],
+      "answer": 3,
+      "explanation": "three hundred = 300, sixty-five = 65 → 365.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Today is Friday. What day is the day after tomorrow?",
+      "options": [
+        "Sunday",
+        "Saturday",
+        "Thursday",
+        "Monday"
+      ],
+      "answer": 0,
+      "explanation": "Friday → tomorrow Saturday → the day after tomorrow Sunday.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teacher: How do you spell your surname?\nStudent: ___",
+      "options": [
+        "It's Karimov.",
+        "I spell it very well.",
+        "K-A-R-I-M-O-V.",
+        "I spell it every day."
+      ],
+      "answer": 2,
+      "explanation": "How do you spell...? — harfma-harf aytish so'raladi; It's Karimov — faqat ismni aytish.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It's twenty-five past eleven. Which time is it?",
+      "options": [
+        "10.35",
+        "11.25",
+        "11.35",
+        "12.25"
+      ],
+      "answer": 1,
+      "explanation": "past — soatdan o'tgan: 11 + 25 daqiqa = 11.25; 11.35 esa twenty-five to twelve.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My birthday is on the twenty-first of March.",
+        "My birthday is in the twenty-first of March.",
+        "My birthday is on the twenty-one of March.",
+        "My birthday is at the twenty-first March."
+      ],
+      "answer": 0,
+      "explanation": "Sanada on predlogi va tartib son (twenty-first) ishlatiladi.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about the classroom is correct?",
+      "options": [
+        "There's a red rubbers and two blue pencil.",
+        "There's a rubber red and two pencils blue.",
+        "There's a red rubber and two blue pencils.",
+        "There's a red rubber and two blues pencils."
+      ],
+      "answer": 2,
+      "explanation": "Sifat otdan oldin keladi va ko'plik olmaydi: two blue pencils.",
+      "source": "Gateway 2nd ed. A1+ SB p6 (Starter unit)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 39,
+  "topicName": "Dam olish kunlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: I went to a rock concert on Saturday.\nB: ___ Was it good?",
+      "options": [
+        "Really?",
+        "Sorry?",
+        "Pardon?",
+        "Excuse me."
+      ],
+      "answer": 0,
+      "explanation": "Qiziqish bildirish uchun Really? ishlatiladi; Sorry?/Pardon? — eshitmay qolganda.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On Sunday we ___ a picnic in the park.",
+      "options": [
+        "did",
+        "went",
+        "had",
+        "made"
+      ],
+      "answer": 2,
+      "explanation": "Birikma: have a picnic → o'tgan zamonda had a picnic.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Survey question: '___ you go out on Friday evening?'\nAnswer: 'Yes, I did. I went to a restaurant.'",
+      "options": [
+        "Do",
+        "Did",
+        "Were",
+        "Are"
+      ],
+      "answer": 1,
+      "explanation": "Javob 'Yes, I did' — demak savol Past Simple: Did you go out...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: I stayed in bed all Sunday.\nB: ___ Were you ill?",
+      "options": [
+        "Great!",
+        "Well done!",
+        "Have fun!",
+        "Oh!"
+      ],
+      "answer": 3,
+      "explanation": "Oh! — hayrat yoki xavotir bildiradi; kasal bo'lganini so'rashga mos.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last Saturday evening I ___ a DVD at home with friends.",
+      "options": [
+        "listened",
+        "looked at",
+        "watched",
+        "read"
+      ],
+      "answer": 2,
+      "explanation": "Film/DVD bilan watch ishlatiladi: watched a DVD.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did you have a good weekend?\nB: ___",
+      "options": [
+        "Yes, I had.",
+        "Yes, I did, thanks.",
+        "Yes, I have.",
+        "Yes, I was."
+      ],
+      "answer": 1,
+      "explanation": "Did bilan savolga qisqa javob did bilan beriladi: Yes, I did.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I met a famous footballer in the supermarket yesterday!\nB: ___",
+      "options": [
+        "Really? Who was it?",
+        "Really? Who did it?",
+        "Oh! Who were you?",
+        "Really? Who it was?"
+      ],
+      "answer": 0,
+      "explanation": "Really? bilan qiziqish bildirib, to'g'ri savol beriladi: Who was it? (Who it was? — so'z tartibi xato).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which survey question is grammatically correct?",
+      "options": [
+        "Did you went out last Saturday?",
+        "Where you go last weekend?",
+        "Did you see your friends on Sunday?",
+        "What did you did on Sunday?"
+      ],
+      "answer": 2,
+      "explanation": "Did + ega + asosiy fe'l: Did you see...? Qolganlarida did yo'q yoki fe'l o'tgan shaklda.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Last weekend Sam didn't go out. He stayed at home, cooked dinner for his family and read a book.'\nWhich is true?",
+      "options": [
+        "Sam went to a restaurant.",
+        "Sam spent the weekend at home.",
+        "Sam's family cooked dinner.",
+        "Sam watched a film with friends."
+      ],
+      "answer": 1,
+      "explanation": "Matnda Sam uyda qolgani aytilgan; kechki ovqatni oilasi emas, Samning o'zi pishirgan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What did you do last weekend?\nB: Nothing special. I ___ my grandparents and ___ the washing.",
+      "options": [
+        "visited / made",
+        "visit / did",
+        "visited / do",
+        "visited / did"
+      ],
+      "answer": 3,
+      "explanation": "Ikkala fe'l o'tgan zamonda; birikma do the washing → did the washing.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

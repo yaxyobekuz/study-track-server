@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 563,
+  "topicName": "Acting for SAT: Desmos Speed Hacks & Hard Reading Passages Pacing",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The graphs of y = x^2 − 4x + 1 and y = 2x − 7 intersect at two points in the xy-plane. What is the sum of the x-coordinates of the two points?",
+      "options": [
+        "8",
+        "6",
+        "−6",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "x^2 − 4x + 1 = 2x − 7 → x^2 − 6x + 8 = 0, x = 2 va 4; yig'indi 6 (Desmosda ikki grafik kesishmasi).",
+      "source": "Acting for SAT: Desmos strategy (College Panda Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many real solutions does the equation x^3 − 3x = 1 have?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "f(x) = x^3 − 3x − 1: f(−1) = 1 > 0, f(1) = −3 < 0, shuning uchun grafik x o'qini 3 marta kesadi.",
+      "source": "Acting for SAT: Desmos strategy (College Panda Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the minimum value of the function f(x) = 2x^2 − 12x + 23?",
+      "options": [
+        "5",
+        "3",
+        "23",
+        "−13"
+      ],
+      "answer": 0,
+      "explanation": "Uch x = 12/4 = 3 da: f(3) = 18 − 36 + 23 = 5 (Desmosda parabola uchi).",
+      "source": "Acting for SAT: Desmos strategy (College Panda Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Economists have often assumed that consumers weigh costs and benefits before making a purchase. Behavioral researchers, however, have documented many cases in which choices shift merely because of how options are framed: a yogurt labeled \"90 percent fat-free\" outsells one labeled \"10 percent fat,\" even though the two products are identical. Such findings do not show that consumers are irrational in every respect, but they do suggest that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "consumers generally ignore the fat content listed on the labels of the foods they buy.",
+        "labels describing the fat content of foods have no measurable effect on their sales.",
+        "models of consumer choice may need to account for the influence of how options are presented.",
+        "economists have entirely stopped assuming that consumers weigh costs against benefits."
+      ],
+      "answer": 2,
+      "explanation": "Bir xil mahsulot faqat taqdimot tufayli ko'proq sotiladi — demak iste'molchi tanlovi modellari taqdimot ta'sirini hisobga olishi kerak.",
+      "source": "Erica Meltzer Verbal, Hard Reading Passages"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The committee's report was notable less for its conclusions, which largely echoed earlier studies, than for its methods: by drawing on records from more than 40,000 households, it ______ the field's long reliance on small, self-selected samples.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "conformed to",
+        "depended on",
+        "departed from",
+        "originated"
+      ],
+      "answer": 2,
+      "explanation": "40 000 xonadon — kichik tanlovlarga tayanishdan voz kechish; hisobot aynan usuli bilan ajralib turgan, \"departed from\".",
+      "source": "Erica Meltzer Verbal, Hard Reading Passages"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Coral bleaching occurs when stressed corals expel the algae living in their tissues, losing both their color and a major source of food. Bleached corals are not necessarily dead; ______ they can recover if water temperatures return to normal quickly. Prolonged stress, however, often proves fatal.\n\nWhich choice most logically completes the text?",
+      "options": [
+        "indeed,",
+        "however,",
+        "by contrast,",
+        "similarly,"
+      ],
+      "answer": 0,
+      "explanation": "Bo'shliqdan keyingi qism \"o'lik emas\" fikrini kuchaytiradi (tiklanishi mumkin), shuning uchun \"indeed\"; zidlik keyingi gapda.",
+      "source": "Erica Meltzer Verbal, Hard Reading Passages"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the xy-plane, the line y = kx, where k is a positive constant, intersects the parabola y = x^2 + 3 at exactly one point. What is the value of k?",
+      "options": [
+        "√3",
+        "12",
+        "3√2",
+        "2√3"
+      ],
+      "answer": 3,
+      "explanation": "x^2 − kx + 3 = 0 bitta yechimga ega: k^2 − 12 = 0, k = 2√3 (Desmosda k slayder bilan tekshiriladi).",
+      "source": "Acting for SAT: Desmos strategy (College Panda Math)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the sum of all solutions to the equation |x − 3| = 0.5x + 1?",
+      "options": [
+        "8",
+        "28/3",
+        "20/3",
+        "32/3"
+      ],
+      "answer": 1,
+      "explanation": "x ≥ 3: x − 3 = 0.5x + 1, x = 8; x < 3: 3 − x = 0.5x + 1, x = 4/3; yig'indi 28/3.",
+      "source": "Acting for SAT: Desmos strategy (College Panda Math)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Nineteenth-century naturalists frequently classified animals according to visible traits, grouping together species that looked alike. Genetic analyses have since revealed that some of these groupings combine unrelated lineages whose resemblance arose independently, while other species that look quite different turn out to be close relatives. These findings suggest that the older classifications ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "sometimes reflected similarities in appearance rather than shared ancestry.",
+        "were based mainly on genetic evidence that was later found to be flawed.",
+        "grouped together only those species that were in fact closely related.",
+        "have been entirely replaced by classifications based on animal behavior."
+      ],
+      "answer": 0,
+      "explanation": "Eski guruhlar tashqi o'xshashlikka asoslangan, genetika esa ba'zilari qarindosh emasligini ko'rsatdi — o'xshashlik umumiy ajdodni anglatmagan.",
+      "source": "Erica Meltzer Verbal, Hard Reading Passages"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Many readers assume that the poet wrote her celebrated sea poems while living on the coast. Her letters show, however, that she composed most of them in a landlocked city, relying on memories of childhood summers by the shore. This detail has led some critics to read the poems less as descriptions of the sea than as meditations on memory.\n\nWhich choice best describes the function of the second sentence in the text as a whole?",
+      "options": [
+        "It offers an example that supports the assumption described in the previous sentence.",
+        "It presents evidence that undermines an assumption described in the previous sentence.",
+        "It introduces a critical interpretation that the final sentence goes on to reject.",
+        "It describes the poet's childhood summers in more detail than the rest of the text."
+      ],
+      "answer": 1,
+      "explanation": "\"however\" bilan maktublar dalil sifatida keltiriladi va o'quvchilarning \"sohilda yozgan\" degan taxminini rad etadi.",
+      "source": "Erica Meltzer Verbal, Hard Reading Passages"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 638,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Work conditions and responsibilities; Working life; Phrasal verbs connected with work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Nurses often have to work ___, so some weeks they start at 10 pm.'",
+      "options": [
+        "shifts",
+        "flexitime",
+        "full-time",
+        "perks"
+      ],
+      "answer": 0,
+      "explanation": "'Work shifts' — har xil vaqt oralig'ida (kechasi ham) navbatma-navbat ishlash.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Apart from her salary, she gets several ___, such as a company car and free gym membership.'",
+      "options": [
+        "wages",
+        "staff",
+        "perks",
+        "overtime"
+      ],
+      "answer": 2,
+      "explanation": "Ish haqidan tashqari imtiyozlar — perks.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'As head chef, she is ___ a kitchen team of twelve people.'",
+      "options": [
+        "in charge for",
+        "on charge of",
+        "in charge with",
+        "in charge of"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma — 'be in charge of' (biror narsaga mas'ul/boshliq bo'lmoq).",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'When the factory closed, 200 workers were made ___.'",
+      "options": [
+        "unemployment",
+        "redundant",
+        "retired",
+        "resigned"
+      ],
+      "answer": 1,
+      "explanation": "'Be made redundant' — korxona yopilishi/qisqarish sababli ishdan bo'shatilmoq.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'The company is ___ thirty new employees to cope with the extra orders.'",
+      "options": [
+        "taking over",
+        "taking on",
+        "turning down",
+        "laying off"
+      ],
+      "answer": 1,
+      "explanation": "'Take on' — ishga olmoq; buyurtmalar ko'paygani uchun yangi xodim olinmoqda.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'She ___ the job offer because the salary was too low.'",
+      "options": [
+        "took on",
+        "set up",
+        "carried on",
+        "turned down"
+      ],
+      "answer": 3,
+      "explanation": "'Turn down' — taklifni rad etmoq.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the vocabulary correctly?",
+      "options": [
+        "He was sacked because his boss promoted him.",
+        "She resigned because her boss had already fired her.",
+        "After thirty years with the company, he retired at 65.",
+        "They applied the job at the bank last week."
+      ],
+      "answer": 2,
+      "explanation": "'Retire' — keksalik sababli ishni tugatish; boshqalarida mantiqiy ziddiyat yoki 'apply for' xatosi bor.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'Factory workers are usually paid weekly ___, while managers receive an annual ___.'",
+      "options": [
+        "wages / salary",
+        "salary / wages",
+        "perks / overtime",
+        "overtime / perks"
+      ],
+      "answer": 0,
+      "explanation": "Wages — odatda haftalik (soatbay) to'lov, salary — yillik belgilangan maosh.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'A bigger firm ___ our company last year, and since then many employees have been ___.'",
+      "options": [
+        "took on / laid off",
+        "took over / set up",
+        "laid off / taken over",
+        "took over / laid off"
+      ],
+      "answer": 3,
+      "explanation": "'Take over' — kompaniyani sotib olib boshqaruvni egallash; 'lay off' — xodimlarni ishdan bo'shatish.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which definition is correct?",
+      "options": [
+        "to be made redundant = to lose your job for bad behaviour",
+        "to be promoted = to be given a more important position",
+        "to resign = to be forced by your employer to leave",
+        "to work flexitime = to work only at night"
+      ],
+      "answer": 1,
+      "explanation": "Promote — lavozimni oshirish; yomon xulq uchun bo'shatish 'sacked/fired', resign — o'z xohishi bilan ketish.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

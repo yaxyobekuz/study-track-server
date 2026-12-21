@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 297,
+  "topicName": "Gapirish: Making suggestions and plans; Outdoor activities and survival; The natural world where you live. | Exam success: Pair activities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct suggestion: \"____ go to the lake on Saturday?\"",
+      "options": [
+        "Let's to",
+        "How about we to",
+        "Shall we to",
+        "Why don't we"
+      ],
+      "answer": 3,
+      "explanation": "Why don't we + fe'lning asosiy shakli (to'siz) — taklif bildiradi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"How about ____ a tent and camping in the forest?\"",
+      "options": [
+        "taking",
+        "take",
+        "to take",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "How about dan keyin fe'l -ing shaklida keladi: How about taking...?",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Let's climb the mountain tomorrow.\"\nWhich is a polite way to disagree?",
+      "options": [
+        "Yes, good idea, but no.",
+        "I'm not sure. It might be very windy.",
+        "I don't agree you.",
+        "I not sure, it's windy."
+      ],
+      "answer": 1,
+      "explanation": "Muloyim e'tiroz: I'm not sure + sabab; boshqalarida mantiq yoki grammatika xatosi bor.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are lost in a forest and it's getting dark. Which suggestion is the most sensible?",
+      "options": [
+        "Let's split up and run different ways.",
+        "Why don't we drink from that dirty pond?",
+        "Let's stay together and make a shelter.",
+        "How about climbing the rocks in the dark?"
+      ],
+      "answer": 2,
+      "explanation": "Omon qolish qoidasi: birga qolish va boshpana qurish; qolganlari xavfli.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"What shall we do this afternoon?\"\nB: \"____\"",
+      "options": [
+        "Let's go for a walk by the river.",
+        "Yes, I shall.",
+        "We did a walk.",
+        "I'm agree with it."
+      ],
+      "answer": 0,
+      "explanation": "'What shall we do?' savoliga taklif bilan javob beriladi: Let's + fe'l.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Shall we take some sandwiches?\"\nB: \"____\"",
+      "options": [
+        "Yes, we shall to take.",
+        "Yes, let's to take them.",
+        "No, we shan't to.",
+        "Yes, that's a good idea."
+      ],
+      "answer": 3,
+      "explanation": "Taklifga rozilik: Yes, that's a good idea; boshqalarida ortiqcha 'to' bor.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success: In a pair speaking activity, what should you do?",
+      "options": [
+        "Talk for as long as possible without stopping.",
+        "Answer every question only with yes or no.",
+        "Ask your partner's opinion and react to it.",
+        "Wait for the examiner to give you each word."
+      ],
+      "answer": 2,
+      "explanation": "Juftlikdagi topshiriqda sherik bilan muloqot qilish — fikrini so'rash va javob qaytarish muhim.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a pair task, your partner says: \"I think we should take a map.\" Which reply keeps the discussion going best?",
+      "options": [
+        "Yes.",
+        "Good idea. And what about a torch?",
+        "A map. OK. Next question, please.",
+        "I don't know. You decide everything."
+      ],
+      "answer": 1,
+      "explanation": "Rozilik bildirib, yangi g'oya qo'shish suhbatni davom ettiradi; qisqa javoblar muloqotni to'xtatadi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is best for reaching a final decision at the end of a pair task?",
+      "options": [
+        "Can you repeat the question, please?",
+        "So, shall we choose the compass, then?",
+        "What's the English word for it?",
+        "Let me start by talking about this."
+      ],
+      "answer": 1,
+      "explanation": "'So, shall we choose ..., then?' — umumiy qarorga kelishni taklif qiladi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which suggestion is grammatically incorrect?",
+      "options": [
+        "How about going fishing?",
+        "Let's go fishing.",
+        "Shall we go fishing?",
+        "Why don't we going fishing?"
+      ],
+      "answer": 3,
+      "explanation": "Why don't we dan keyin -ing emas, asosiy shakl keladi: Why don't we go fishing?",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

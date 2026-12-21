@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 202,
+  "topicName": "FINAL TEST 2 (45 savol, 150 daqiqa)",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda barcha so'zlar to'g'ri yozilgan?",
+      "options": [
+        "kecha-yu kunduz, ota-ona, asta-sekin",
+        "kechayu-kunduz, ota-ona, asta-sekin",
+        "kecha-yu kunduz, ota ona, asta-sekin",
+        "kecha-yu kunduz, ota-ona, astasekin"
+      ],
+      "answer": 0,
+      "explanation": "-yu yuklamasi chiziqcha bilan yoziladi (kecha-yu kunduz); juft so'zlar ota-ona, asta-sekin ham chiziqcha bilan yoziladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda unli tovush tushishi hodisasi bor?",
+      "options": [
+        "bolasi",
+        "kitobi",
+        "burni",
+        "uyi"
+      ],
+      "answer": 2,
+      "explanation": "burun + i → burni: ikkinchi bo'g'indagi u unlisi tushib qolgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlik antonimlardan iborat?",
+      "options": [
+        "katta — ulkan",
+        "keng — tor",
+        "o't (olov) — o't (maysa)",
+        "asr — asir"
+      ],
+      "answer": 1,
+      "explanation": "Keng va tor — zid ma'noli so'zlar; qolganlari sinonim, omonim va paronim.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olmosh aniqlovchi vazifasida kelgan?",
+      "options": [
+        "Bu menga juda yoqdi.",
+        "U kecha kutubxonaga bordi.",
+        "Men buni oldindan bilardim.",
+        "Bu kitobni ukam olib keldi."
+      ],
+      "answer": 3,
+      "explanation": "\"Bu kitobni\" birikmasida \"bu\" otni aniqlab keladi; boshqa gaplarda olmosh ega yoki to'ldiruvchi vazifasida.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ertalab dalaga chiqdik\" gapidagi \"ertalab\" so'zi holning qaysi turi?",
+      "options": [
+        "o'rin holi",
+        "payt holi",
+        "sabab holi",
+        "maqsad holi"
+      ],
+      "answer": 1,
+      "explanation": "\"Qachon?\" so'rog'iga javob beradi — payt holi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda undalma to'g'ri ajratilgan?",
+      "options": [
+        "Sen, do'stim, hamisha yonimdasan.",
+        "Sen do'stim, hamisha yonimdasan.",
+        "Sen, do'stim hamisha yonimdasan.",
+        "Sen do'stim hamisha, yonimdasan."
+      ],
+      "answer": 0,
+      "explanation": "Gap o'rtasidagi undalma ikki tomondan vergul bilan ajratiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"Ko'pchilik qahva uyquni qochiradi, deb o'ylaydi. Biroq tadqiqotlar uning ta'siri organizmga qarab farq qilishini ko'rsatadi: ba'zilar ikki finjondan so'ng ham bemalol uxlaydi, boshqalar esa bir qultumdan keyin ham bezovtalanadi.\" Muallifning asosiy fikri qaysi?",
+      "options": [
+        "Qahva umuman uyquni qochirmaydi.",
+        "Ikki finjondan ortiq qahva zararli.",
+        "Qahvaning uyquga ta'siri hamma uchun bir xil emas.",
+        "Qahva ichish tavsiya etilmaydi."
+      ],
+      "answer": 2,
+      "explanation": "Matn \"biroq\"dan keyin ta'sir organizmga qarab farq qilishini ta'kidlaydi; qolgan variantlar matnda yo'q umumlashtirish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ufq\" trilogiyasining muallifi kim?",
+      "options": [
+        "Pirimqul Qodirov",
+        "Oybek",
+        "Abdulla Qahhor",
+        "Said Ahmad"
+      ],
+      "answer": 3,
+      "explanation": "\"Ufq\" — Said Ahmad trilogiyasi; Pirimqul Qodirov — \"Yulduzli tunlar\" muallifi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi asar va muallif juftligi noto'g'ri berilgan?",
+      "options": [
+        "\"Sabot ul-ojizin\" — So'fi Olloyor",
+        "\"Tanobchilar\" — Muqimiy",
+        "\"Hikmatlar\" — Ahmad Yassaviy",
+        "\"Mehrobdan chayon\" — Cho'lpon"
+      ],
+      "answer": 3,
+      "explanation": "\"Mehrobdan chayon\" — Abdulla Qodiriy romani; qolgan juftliklar to'g'ri.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse gapidagi bo'sh joyga mos bog'lovchi vositani qo'ying: \"Kitob o'qish so'z boyligini oshiradi; ___, nutqni ravon qiladi.\"",
+      "options": [
+        "aksincha",
+        "shuningdek",
+        "biroq",
+        "xulosa qilib"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi qism birinchisiga qo'shimcha foyda qo'shadi — qo'shish ma'nosidagi \"shuningdek\" mos.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

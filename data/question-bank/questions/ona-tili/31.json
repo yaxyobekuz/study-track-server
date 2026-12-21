@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 31,
+  "topicName": "Egalik qo'shimchalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda barcha so'zlar I shaxs ko'plikdagi egalik qo'shimchasini olgan?",
+      "options": [
+        "uyimiz, bog'imiz, maktabimiz",
+        "uyim, bog'imiz, maktabimiz",
+        "uyingiz, bog'ingiz, maktabingiz",
+        "uylari, bog'imiz, maktabimiz"
+      ],
+      "answer": 0,
+      "explanation": "I shaxs ko'plik egalik qo'shimchasi -(i)miz: uyimiz, bog'imiz, maktabimiz.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zga egalik qo'shimchasi qo'shilganda oxirgi undosh o'zgaradi?",
+      "options": [
+        "kitob",
+        "yurak",
+        "gul",
+        "qalam"
+      ],
+      "answer": 1,
+      "explanation": "Ko'p bo'g'inli so'z oxiridagi k egalik qo'shimchasidan oldin g ga aylanadi: yurak – yuragim.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "III shaxs egalik qo'shimchasi to'g'ri qo'shilgan qatorni toping.",
+      "options": [
+        "onai, ukasi, kitobi",
+        "onasi, ukai, kitobsi",
+        "onasi, ukasi, kitobi",
+        "onasi, ukasi, kitobsi"
+      ],
+      "answer": 2,
+      "explanation": "Unli bilan tugagan so'zga -si (onasi, ukasi), undosh bilan tugagan so'zga -i (kitobi) qo'shiladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unli bilan tugagan otga I shaxs birlik egalik qo'shimchasining qaysi shakli qo'shiladi?",
+      "options": [
+        "-im (bolaim)",
+        "-ing (bolaing)",
+        "-si (bolasi)",
+        "-m (bolam)"
+      ],
+      "answer": 3,
+      "explanation": "Unli bilan tugagan so'zga I shaxs birlikda -m qo'shiladi: bola – bolam; -im undosh bilan tugagan so'zga qo'shiladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bizning qishlog'imiz' birikmasidagi egalik qo'shimchasi qaysi shaxs va sonni bildiradi?",
+      "options": [
+        "I shaxs ko'plik",
+        "II shaxs ko'plik",
+        "III shaxs birlik",
+        "I shaxs birlik"
+      ],
+      "answer": 0,
+      "explanation": "-imiz — I shaxs ko'plik egalik qo'shimchasi; u qo'shilganda qishloq so'zidagi q g' ga aylangan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z egalik qo'shimchasi bilan noto'g'ri yozilgan?",
+      "options": [
+        "o'rtog'im",
+        "qishloqi",
+        "tilagim",
+        "yuragimiz"
+      ],
+      "answer": 1,
+      "explanation": "Ko'p bo'g'inli so'z oxiridagi q egalik qo'shimchasi oldidan g' ga aylanadi: qishlog'i deb yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Egalik qo'shimchasi qo'shilganda o'zakdagi unli tushib qoladigan so'zlar qatorini toping.",
+      "options": [
+        "burun, qalam, o'g'il",
+        "kitob, og'iz, daftar",
+        "burun, og'iz, o'g'il",
+        "shahar, gul, ko'ngil"
+      ],
+      "answer": 2,
+      "explanation": "burun – burni, og'iz – og'zi, o'g'il – o'g'li: ikkinchi bo'g'indagi unli tushadi; qalam, kitob, daftar, gul o'zgarmaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Kitoblarimiz' so'zidagi qo'shimchalar tartibi va ma'nosi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "-larim – ko'plik, -iz – II shaxs egalik",
+        "-lar – egalik, -imiz – ko'plik qo'shimchasi",
+        "-lar – ko'plik, -imiz – II shaxs ko'plik egalik",
+        "-lar – ko'plik, -imiz – I shaxs ko'plik egalik"
+      ],
+      "answer": 3,
+      "explanation": "Avval ko'plik -lar, so'ng egalik -imiz (I shaxs ko'plik) qo'shilgan: kitob-lar-imiz.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda egalik qo'shimchasi shaxsga mos kelmagan?",
+      "options": [
+        "Sizning ukam – a'lochi.",
+        "Mening ukam – a'lochi.",
+        "Ularning ukasi – a'lochi.",
+        "Bizning ukamiz – a'lochi."
+      ],
+      "answer": 0,
+      "explanation": "'Sizning' II shaxs ko'plikni bildiradi, shuning uchun 'ukangiz' bo'lishi kerak; 'ukam' I shaxs birlik shakli.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlarga III shaxs egalik qo'shimchasi qo'shilganda tovush o'zgarishi ro'y beradi?",
+      "options": [
+        "o'rtoq, kitob, og'iz",
+        "o'rtoq, yurak, og'iz",
+        "yurak, ona, burun",
+        "tilak, qalam, singil"
+      ],
+      "answer": 1,
+      "explanation": "o'rtoq – o'rtog'i, yurak – yuragi (undosh o'zgaradi), og'iz – og'zi (unli tushadi); kitob, ona, qalam o'zgarishsiz qo'shimcha oladi.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

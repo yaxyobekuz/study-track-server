@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 132,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Shops; Shopping; Clothes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You buy medicine and shampoo at the ___.",
+      "options": [
+        "newsagent's",
+        "baker's",
+        "chemist's",
+        "butcher's"
+      ],
+      "answer": 2,
+      "explanation": "Dori va gigiena mahsulotlari chemist's (dorixona)da sotiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can buy newspapers and magazines at the ___.",
+      "options": [
+        "newsagent's",
+        "butcher's",
+        "greengrocer's",
+        "chemist's"
+      ],
+      "answer": 0,
+      "explanation": "Gazeta va jurnallar newsagent's da sotiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Can I ___ these jeans, please? Where are the changing rooms?\"",
+      "options": [
+        "wear on",
+        "try on",
+        "try in",
+        "put off"
+      ],
+      "answer": 1,
+      "explanation": "Kiyimni sotib olishdan oldin kiyib ko'rish — try on.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The T-shirt is £8. I give the shop assistant £10 and she gives me £2 ___.",
+      "options": [
+        "receipt",
+        "change",
+        "price",
+        "sale"
+      ],
+      "answer": 1,
+      "explanation": "Ortiqcha to'langan pulning qaytimi — change.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these do you wear on your feet?",
+      "options": [
+        "trainers",
+        "jumper",
+        "scarf",
+        "tracksuit"
+      ],
+      "answer": 0,
+      "explanation": "Trainers — sport poyabzali; qolganlari tanaga yoki bo'yinga kiyiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is NOT a type of shop?",
+      "options": [
+        "bakery",
+        "bookshop",
+        "receipt",
+        "department store"
+      ],
+      "answer": 2,
+      "explanation": "Receipt — chek (to'lov qog'ozi), do'kon turi emas.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It's the ___ this week — everything in the shop is 50% off!\"",
+      "options": [
+        "size",
+        "sale",
+        "customer",
+        "receipt"
+      ],
+      "answer": 1,
+      "explanation": "Narxlar tushirilgan davr — sale.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What ___ are you?\" — \"Medium, I think.\"",
+      "options": [
+        "cost",
+        "change",
+        "size",
+        "price"
+      ],
+      "answer": 2,
+      "explanation": "Kiyim o'lchami so'raladi — size; javob 'Medium'.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"How much does this jacket ___?\" — \"£45.\"",
+      "options": [
+        "spend",
+        "pay",
+        "buy",
+        "cost"
+      ],
+      "answer": 3,
+      "explanation": "Narxni so'rashda 'How much does it cost?' ishlatiladi; pay/spend egasi — odam.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I want to ___ money for a new phone, so I don't go shopping much.\"",
+      "options": [
+        "spend",
+        "sell",
+        "cost",
+        "save"
+      ],
+      "answer": 3,
+      "explanation": "Kelajak uchun pul yig'ish — save money.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

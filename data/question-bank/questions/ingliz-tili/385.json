@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 385,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 1–3): Family life, Who did it?, Universal language — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Unit 1. Choose the correct option: \"My brother usually ___ the dishes, but this week he ___ for his exams, so I'm doing them.\"",
+      "options": [
+        "is doing / is studying",
+        "does / is studying",
+        "does / studies",
+        "is doing / studies"
+      ],
+      "answer": 1,
+      "explanation": "'Usually' — odat, Present simple; 'this week' — vaqtinchalik holat, Present continuous.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unit 1. Choose the correct option: \"My mum is ___ engineer and she works in ___ centre of the city.\"",
+      "options": [
+        "a / the",
+        "the / a",
+        "an / a",
+        "an / the"
+      ],
+      "answer": 3,
+      "explanation": "Kasb unli tovush bilan boshlanadi — 'an engineer'; shahar markazi bitta — 'the centre'.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unit 1. Choose the correct word: \"Teenagers need more ___ to make their own decisions.\"",
+      "options": [
+        "independence",
+        "independently",
+        "independent",
+        "independ"
+      ],
+      "answer": 0,
+      "explanation": "Sifat 'independent' dan -ence qo'shimchasi bilan ot yasaladi: independence.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unit 2. Choose the correct option: \"While the detective ___ the room, he ___ a strange footprint.\"",
+      "options": [
+        "searches / noticed",
+        "was searching / was noticing",
+        "was searching / noticed",
+        "searched / was noticing"
+      ],
+      "answer": 2,
+      "explanation": "Davom etayotgan fon harakat — Past continuous, uni bo'lgan qisqa voqea — Past simple.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unit 2. A person who steals things from shops is a ___.",
+      "options": [
+        "vandal",
+        "burglar",
+        "pickpocket",
+        "shoplifter"
+      ],
+      "answer": 3,
+      "explanation": "Shoplifter — do'kondan o'g'irlaydigan; burglar uyga kirib, pickpocket cho'ntakdan o'g'irlaydi.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unit 2. Choose the correct phrasal verb: \"The police are trying to ___ who broke the shop window.\"",
+      "options": [
+        "find out",
+        "turn down",
+        "give up",
+        "look after"
+      ],
+      "answer": 0,
+      "explanation": "'Find out' — aniqlamoq, bilib olmoq (tergov ma'nosida).",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unit 3. Choose the correct option: \"There were only ___ people at the concert, so we got great seats.\"",
+      "options": [
+        "much",
+        "a few",
+        "any",
+        "a little"
+      ],
+      "answer": 1,
+      "explanation": "'People' sanaladigan ko'plik; 'only a few' — faqat bir necha kishi.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Units 2–3. Choose the correct option: \"The detective, ___ name was Holmes, solved the case in two days.\"",
+      "options": [
+        "which",
+        "that",
+        "whose",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "Egalik (detektivning ismi) — 'whose'; vergulli ergash gapda 'that' ishlatilmaydi.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unit 3. Which word has the WRONG negative prefix?",
+      "options": [
+        "unpolite",
+        "impossible",
+        "illegal",
+        "irregular"
+      ],
+      "answer": 0,
+      "explanation": "To'g'risi 'impolite'; 'p' bilan boshlanuvchi so'zlar ko'pincha im- oladi.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unit 1. Choose the correct option: \"I ___ what you mean, but I ___ with you.\"",
+      "options": [
+        "am understanding / am not agreeing",
+        "am understanding / don't agree",
+        "understand / am not agreeing",
+        "understand / don't agree"
+      ],
+      "answer": 3,
+      "explanation": "'Understand' va 'agree' holat fe'llari (state verbs) — odatda continuous shaklda ishlatilmaydi.",
+      "source": "Gateway B1, Units 1–3 review (mavzu nomi asosida)"
+    }
+  ]
+}

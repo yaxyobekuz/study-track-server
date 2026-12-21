@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 89,
+  "topicName": "Irratsional tenglamalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tenglamani yeching: √(2x + 3) = x",
+      "options": [
+        "1",
+        "3",
+        "−1",
+        "−1 va 3"
+      ],
+      "answer": 1,
+      "explanation": "Kvadratga ko'tarsak x^2 − 2x − 3 = 0, x = 3 yoki x = −1; x = −1 da o'ng tomon manfiy, u chet ildiz. Javob: 3.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglama ildizlari yig'indisini toping: √(x + 5) = x − 1",
+      "options": [
+        "3",
+        "−1",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "x + 5 = x^2 − 2x + 1 ⇒ x^2 − 3x − 4 = 0, x = 4 yoki x = −1. Shart x − 1 ≥ 0 bo'yicha faqat x = 4 qoladi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglamani yeching: √(3x − 2) = √(x + 4)",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "3x − 2 = x + 4 ⇒ x = 3; tekshirish: √7 = √7, ikkala ildiz ostidagi ifoda musbat.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglama ildizlari yig'indisini toping: ∛(x^3 − 7) = x − 1",
+      "options": [
+        "2",
+        "−1",
+        "3",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "Kubga ko'taramiz: x^3 − 7 = x^3 − 3x^2 + 3x − 1 ⇒ x^2 − x − 2 = 0, x = 2 yoki x = −1. Kub ildizda chet ildiz yo'q (∛(−8) = −2), ikkalasi ham mos; yig'indi 1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tenglamani yeching: √(x + 3) + √(x − 2) = 5",
+      "options": [
+        "7",
+        "6",
+        "2",
+        "11"
+      ],
+      "answer": 1,
+      "explanation": "√(x + 3) = 5 − √(x − 2) ni kvadratga ko'tarsak 10√(x − 2) = 20, √(x − 2) = 2, x = 6. Tekshirish: 3 + 2 = 5.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tenglama ildizlari yig'indisini toping: x^2 − 4x + 6 = 2√(x^2 − 4x + 9)",
+      "options": [
+        "0",
+        "4",
+        "8",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "t = √(x^2 − 4x + 9) ≥ 0 desak, t^2 − 3 = 2t, t = 3 (t = −1 mos emas). x^2 − 4x = 0 ⇒ x = 0 yoki x = 4, yig'indi 4.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglama ildizlari yig'indisini toping: (x + 2)·√(x − 1) = 0",
+      "options": [
+        "−1",
+        "−2",
+        "1",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Aniqlanish sohasi x ≥ 1. x + 2 = 0 dan x = −2 sohaga kirmaydi, √(x − 1) = 0 dan x = 1. Yig'indi 1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tenglamani yeching: √(x − 4) + √(2 − x) = 3",
+      "options": [
+        "x = 4",
+        "x = 2",
+        "x = 3",
+        "ildizi yo'q"
+      ],
+      "answer": 3,
+      "explanation": "x − 4 ≥ 0 va 2 − x ≥ 0 shartlari bir vaqtda bajarilmaydi (x ≥ 4 va x ≤ 2), aniqlanish sohasi bo'sh — tenglama ildizga ega emas.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tenglamani yeching: √(x + 4√(x − 4)) = 6",
+      "options": [
+        "20",
+        "32",
+        "16",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "x + 4√(x − 4) = (√(x − 4) + 2)^2, demak √(x − 4) + 2 = 6, √(x − 4) = 4, x = 20.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglama ildizlari ko'paytmasini toping: √(x^2 − 9) = 4",
+      "options": [
+        "25",
+        "−5",
+        "−25",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "x^2 − 9 = 16 ⇒ x^2 = 25, x = ±5; ikkalasi ham mos keladi, ko'paytma −25.",
+      "source": "IDC 2"
+    }
+  ]
+}

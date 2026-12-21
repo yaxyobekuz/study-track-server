@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 491,
+  "topicName": "Ch 10: Quadratics - Factoring, Vieta & Roots",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is a factor of 3x^2 − 19x − 14?",
+      "options": [
+        "x + 7",
+        "x − 7",
+        "3x − 2",
+        "x − 2"
+      ],
+      "answer": 1,
+      "explanation": "3x^2 − 19x − 14 = (3x + 2)(x − 7): ac = −42 = −21·2 usuli bilan.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If r and s are the solutions of 2x^2 − 8x + 3 = 0, what is the value of 1/r + 1/s?",
+      "options": [
+        "3/8",
+        "4/3",
+        "3/4",
+        "8/3"
+      ],
+      "answer": 3,
+      "explanation": "Viyet: r + s = 4, rs = 3/2; 1/r + 1/s = (r + s)/(rs) = 4 ÷ 3/2 = 8/3.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the product of the solutions of x^2 + 6x = 27?",
+      "options": [
+        "−27",
+        "27",
+        "−6",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "x^2 + 6x − 27 = (x + 9)(x − 3) = 0: x = −9, 3; ko'paytma −27.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If r and s are the roots of x^2 − 7x + 5 = 0, what is the value of r^2 + s^2?",
+      "options": [
+        "49",
+        "44",
+        "39",
+        "59"
+      ],
+      "answer": 2,
+      "explanation": "r^2 + s^2 = (r + s)^2 − 2rs = 49 − 10 = 39.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If a^2 − b^2 = 48 and a + b = 12, what is the value of a?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "(a − b)(a + b) = 48 → a − b = 4; a + b = 12 bilan qo'shsak 2a = 16, a = 8.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The length of a rectangle is 4 inches greater than its width, and its area is 96 square inches. What is the width of the rectangle, in inches?",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "w(w + 4) = 96 → w^2 + 4w − 96 = (w + 12)(w − 8) = 0; w = 8 (12 — bu uzunlik).",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If x = 3 is one solution of 3x^2 + kx − 36 = 0, what is the other solution?",
+      "options": [
+        "4",
+        "−12",
+        "−3",
+        "−4"
+      ],
+      "answer": 3,
+      "explanation": "Viyet: ildizlar ko'paytmasi −36/3 = −12, demak boshqa ildiz −12/3 = −4.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the sum of all solutions to (x − 2)^2 = 3(x − 2)?",
+      "options": [
+        "5",
+        "7",
+        "3",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "(x − 2)(x − 2 − 3) = 0 → x = 2 yoki 5; yig'indi 7. (x − 2) ga bo'lib yuborish x = 2 ni yo'qotadi.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which equation has solutions x = 2/3 and x = −5?",
+      "options": [
+        "3x^2 + 13x − 10 = 0",
+        "3x^2 − 13x − 10 = 0",
+        "3x^2 + 17x − 10 = 0",
+        "3x^2 − 13x + 10 = 0"
+      ],
+      "answer": 0,
+      "explanation": "(3x − 2)(x + 5) = 3x^2 + 15x − 2x − 10 = 3x^2 + 13x − 10.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The expression x^2 + bx + 20 can be written as (x + p)(x + q), where p and q are positive integers. How many different values of b are possible?",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "pq = 20: (1, 20), (2, 10), (4, 5) → b = p + q = 21, 12, 9 — uchta qiymat.",
+      "source": "College Panda Math, Ch 10"
+    }
+  ]
+}

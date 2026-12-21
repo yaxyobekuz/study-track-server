@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 169,
+  "topicName": "Said Ahmad va Pirimqul Qodirov",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Pirimqul Qodirovning «Yulduzli tunlar» romani kim haqida?",
+      "options": [
+        "Zahiriddin Muhammad Bobur",
+        "Nizomiddin Mir Alisher Navoiy",
+        "Amir Temur",
+        "Mirzo Ulug'bek"
+      ],
+      "answer": 0,
+      "explanation": "«Yulduzli tunlar» — Bobur hayoti va faoliyatiga bag'ishlangan tarixiy roman.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Yulduzli tunlar» romanining muallifi kim?",
+      "options": [
+        "Pirimqul Qodirov",
+        "Said Ahmad",
+        "Muso Toshmuhammad o'g'li Oybek",
+        "Abdulla Qodiriy"
+      ],
+      "answer": 0,
+      "explanation": "Romanni Pirimqul Qodirov yozgan; Oybek esa «Navoiy» romanining muallifi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Farmonbibi obrazi qaysi asarda yaratilgan?",
+      "options": [
+        "«Yulduzli tunlar»",
+        "«Kelinlar qo'zg'aloni»",
+        "«Ufq»",
+        "«Oltin devor»"
+      ],
+      "answer": 1,
+      "explanation": "Farmonbibi — Said Ahmadning «Kelinlar qo'zg'aloni» komediyasidagi qaynona obrazi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Said Ahmadning «Ufq» asari tuzilishiga ko'ra qanday asar?",
+      "options": [
+        "Bir pardali hajviy komediya",
+        "Lirik-falsafiy ruhdagi katta hajmli doston",
+        "Uch kitobdan iborat roman (trilogiya)",
+        "Avtobiografik memuar"
+      ],
+      "answer": 2,
+      "explanation": "«Ufq» — Said Ahmadning uch kitobdan iborat roman-trilogiyasi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Said Ahmadning «Ufq» trilogiyasi qaysi davr voqealari bilan bog'liq?",
+      "options": [
+        "Amir Temur davri",
+        "1916-yil qo'zg'oloni",
+        "Mustaqillik yillari",
+        "Ikkinchi jahon urushi va uning oqibatlari"
+      ],
+      "answer": 3,
+      "explanation": "«Ufq» trilogiyasi («Qirq besh kun», «Hijron kunlarida», «Ufq bo'sag'asida») urush yillari va uning og'ir oqibatlarini tasvirlaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Yulduzli tunlar» romanida Bobur qanday obraz sifatida tasvirlanadi?",
+      "options": [
+        "Faqat zolim va shafqatsiz podshoh",
+        "Saroydagi oddiy masxaraboz",
+        "Ham sarkarda-hukmdor, ham nozik qalbli shoir",
+        "Dunyodan voz kechgan tasavvuf shayxi"
+      ],
+      "answer": 2,
+      "explanation": "Romanda Bobur murakkab inson: davlat arbobi va sarkarda, ayni paytda iste'dodli shoir va olim.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tarixiy roman («Yulduzli tunlar») tarixiy xronikadan nimasi bilan farq qiladi?",
+      "options": [
+        "Faktlar badiiy to'qima va ruhiy tahlil bilan boyitiladi",
+        "Unda faqat sanalar, hukmdorlar va voqealar ketma-ket ro'yxati beriladi",
+        "Unda badiiy to'qima mutlaqo ishlatilmaydi",
+        "U faqat she'riy shaklda yoziladi"
+      ],
+      "answer": 0,
+      "explanation": "Tarixiy romanda haqiqiy voqealar badiiy talqin, to'qima obrazlar va qahramonlar ruhiyati tahlili bilan boyitiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlik to'g'ri?",
+      "options": [
+        "Pirimqul Qodirov — «Ufq»",
+        "Said Ahmad — «Yulduzli tunlar»",
+        "Pirimqul Qodirov — «Kelinlar qo'zg'aloni»",
+        "Said Ahmad — «Kelinlar qo'zg'aloni»"
+      ],
+      "answer": 3,
+      "explanation": "«Kelinlar qo'zg'aloni» va «Ufq» — Said Ahmad, «Yulduzli tunlar» — Pirimqul Qodirov asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Said Ahmad ijodiga xos xususiyatni belgilang.",
+      "options": [
+        "Faqat qadimgi davr tarixiy mavzularida yozish",
+        "Xalqona yumor va hazil bilan hayotiy xarakterlar yaratish",
+        "Asosan aruz vaznida g'azallar bitish",
+        "Faqat ilmiy-falsafiy risolalar yaratish"
+      ],
+      "answer": 1,
+      "explanation": "Said Ahmad asarlari (hikoyalar, «Kelinlar qo'zg'aloni») nozik yumor va hayotiy, xalqona xarakterlari bilan ajralib turadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yulduzli tunlar» romanida tasvirlangan voqealar ko'lamini toping.",
+      "options": [
+        "Amir Temurning harbiy yurishlari va Anqara jangidagi g'alabasi",
+        "Navoiyning Hirotdagi vazirlik yillari",
+        "Andijon taxtidan Hindistonda saltanat tuzishigacha",
+        "Qo'qon xonligining qulashi davri"
+      ],
+      "answer": 2,
+      "explanation": "Roman Boburning yosh chog'ida Andijon taxtiga o'tirishidan to Hindistonda Boburiylar saltanatini barpo etishigacha bo'lgan hayotini qamraydi.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 759,
+  "topicName": "Yozish: An article; A report.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which title would be the most effective for an ARTICLE in a school magazine about how teenagers get their news?",
+      "options": [
+        "Dear Editor, I Am Writing to Complain",
+        "A Report on News Consumption Among Students",
+        "Fake or Fact? How Teens Really Get Their News",
+        "Introduction: The Purpose of This Document"
+      ],
+      "answer": 2,
+      "explanation": "Maqola sarlavhasi qiziqarli va o'quvchini jalb qiluvchi bo'ladi; qolganlari hisobot, xat yoki rasmiy hujjat sarlavhasi.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which heading would you most likely find in the FINAL section of a report?",
+      "options": [
+        "Recommendations",
+        "Background to the survey",
+        "Aim of the report",
+        "Introduction"
+      ],
+      "answer": 0,
+      "explanation": "Hisobot odatda tavsiyalar (Recommendations) yoki xulosa bilan tugaydi; maqsad va kirish boshida, fon ma'lumot o'rtada keladi.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most appropriate opening for a REPORT?",
+      "options": [
+        "Have you ever wondered where your news really comes from?",
+        "Hi everyone, today I'm going to tell you all about the news!",
+        "In my humble opinion, printed newspapers are completely dead.",
+        "The aim of this report is to assess how students at our school use online news sources."
+      ],
+      "answer": 3,
+      "explanation": "Hisobot kirishida maqsad rasmiy, shaxssiz uslubda aytiladi; ritorik savol va norasmiy murojaat maqolaga xos.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most typical of an ARTICLE rather than a report?",
+      "options": [
+        "Imagine waking up one morning to find your face on every front page!",
+        "The majority of students surveyed stated that they rarely watch TV news.",
+        "It is recommended that the library subscribe to two daily newspapers.",
+        "This report outlines the findings of a recent questionnaire."
+      ],
+      "answer": 0,
+      "explanation": "O'quvchini tasavvur qilishga undovchi jonli gap maqolaga xos; qolganlari hisobotning rasmiy, shaxssiz uslubida.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the most suitable phrase for a report.\n\"______, it would be advisable to organise a workshop on recognising fake news.\"",
+      "options": [
+        "Believe it or not",
+        "Guess what happened next",
+        "To cut a long story short",
+        "In light of these findings"
+      ],
+      "answer": 3,
+      "explanation": "Hisobotdagi tavsiya natijalarga asoslanadi va rasmiy ibora bilan bog'lanadi: \"In light of these findings\".",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An article ends: \"So, next time you scroll past a shocking headline, ask yourself: who wrote this, and why?\" Which technique is the writer using?",
+      "options": [
+        "presenting survey results about news habits in an impersonal, objective way",
+        "addressing the reader directly to make them think",
+        "summarising the methods used to collect data",
+        "making a formal recommendation using the passive"
+      ],
+      "answer": 1,
+      "explanation": "Yozuvchi \"you\" orqali o'quvchiga bevosita murojaat qilib, savol bilan o'ylashga undaydi — maqola usuli.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student wrote this in a REPORT: \"I reckon loads of students don't really trust the news on telly.\" Which version is the most appropriate replacement?",
+      "options": [
+        "I reckon many pupils don't really trust the news on TV.",
+        "Many students appear to have little trust in television news.",
+        "Loads of students totally don't trust telly news!",
+        "Do you trust the news on TV? Many students don't!"
+      ],
+      "answer": 1,
+      "explanation": "Hisobotda norasmiy so'zlar (reckon, loads, telly) va ritorik savollar o'rniga shaxssiz, rasmiy ifoda kerak.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the most logical paragraph order for a report on the school's new news website?",
+      "options": [
+        "Recommendations → Introduction (purpose) → Problems identified → Current use of the website",
+        "Introduction (purpose) → Current use of the website → Problems identified → Recommendations",
+        "Current use of the website → Introduction (purpose) → Recommendations → Problems identified",
+        "Problems identified → Recommendations → Current use of the website → Introduction (purpose)"
+      ],
+      "answer": 1,
+      "explanation": "Hisobot maqsaddan boshlanadi, keyin holat va muammolar tahlil qilinadi, oxirida tavsiyalar beriladi.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which feature is appropriate in BOTH an article and a report?",
+      "options": [
+        "clear paragraphs, each with one main idea",
+        "headings such as 'Findings' and 'Recommendations'",
+        "slang and text-message abbreviations to sound friendly",
+        "rhetorical questions and a humorous, catchy title"
+      ],
+      "answer": 0,
+      "explanation": "Aniq paragraflar ikkala janrda ham kerak; sarlavhali bo'limlar hisobotga, ritorik savollar maqolaga xos, jargon esa hech biriga mos emas.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence best presents survey results in a REPORT?",
+      "options": [
+        "I found out that loads and loads of the people I asked get their news from social media!",
+        "You'd be amazed how many people get their news from social media.",
+        "It was found that over half of those questioned get their news from social media.",
+        "Over half of them get their news from social media, which is honestly totally crazy."
+      ],
+      "answer": 2,
+      "explanation": "Hisobotda natijalar shaxssiz majhul shaklda (It was found that...) va neytral lug'at bilan beriladi.",
+      "source": "Gateway B2 syllabus (Unit 10 Writing: article, report)"
+    }
+  ]
+}

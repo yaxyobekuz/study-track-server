@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 246,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Countries and nationalities; Words connected with tourism; Transport.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"They are from Peru. They speak Spanish, but they are ___, not Spanish.\"",
+      "options": [
+        "Peruish",
+        "Perian",
+        "Perusian",
+        "Peruvian"
+      ],
+      "answer": 3,
+      "explanation": "Peru → Peruvian; Spanish — Spain (Ispaniya) dan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"She is from Switzerland. She is ___.\"",
+      "options": [
+        "Swedish",
+        "Swiss",
+        "Switzish",
+        "Switzerlander"
+      ],
+      "answer": 1,
+      "explanation": "Switzerland → Swiss; Swedish — Sweden (Shvetsiya) dan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the nationality of people from the Netherlands?",
+      "options": [
+        "Danish",
+        "Netherlandish",
+        "Dutch",
+        "Hollandese"
+      ],
+      "answer": 2,
+      "explanation": "Netherlands → Dutch; Danish — Denmark (Daniya) dan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"We stayed in a cheap ___ and shared a room with other young travellers.\"",
+      "options": [
+        "harbour",
+        "airport",
+        "museum",
+        "hostel"
+      ],
+      "answer": 3,
+      "explanation": "Arzon, umumiy xonali turar joy — hostel.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You buy a small object, like a keyring, to remember your holiday. It's a ___.",
+      "options": [
+        "luggage",
+        "souvenir",
+        "guidebook",
+        "timetable"
+      ],
+      "answer": 1,
+      "explanation": "Safar xotirasi uchun olinadigan buyum — souvenir.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I usually travel ___ bus, but today I'm going ___ foot.\"",
+      "options": [
+        "on / by",
+        "by / by",
+        "by / on",
+        "in / with"
+      ],
+      "answer": 2,
+      "explanation": "Transport bilan by (by bus), piyoda — on foot.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"We love ___ — visiting famous places and monuments in new cities.\"",
+      "options": [
+        "camping",
+        "sunbathing",
+        "sailing",
+        "sightseeing"
+      ],
+      "answer": 3,
+      "explanation": "Mashhur joylar va obidalarni ko'rish — sightseeing.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is for a train that travels under the ground in a city?",
+      "options": [
+        "the underground",
+        "a tram",
+        "a ferry",
+        "a coach"
+      ],
+      "answer": 0,
+      "explanation": "Yer osti poyezdi — the underground (metro); tram ko'chada, ferry suvda yuradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Many Japan tourists visit France every year.",
+        "Many Japaneses tourists visit France every year.",
+        "Many Japanese tourists visit France every year.",
+        "Many Japanese tourists visit French every year."
+      ],
+      "answer": 2,
+      "explanation": "Sifat sifatida millat: Japanese (ko'plik -s olmaydi); mamlakat nomi France.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which country and nationality pair is WRONG?",
+      "options": [
+        "Greece – Greek",
+        "Wales – Walesian",
+        "Poland – Polish",
+        "Turkey – Turkish"
+      ],
+      "answer": 1,
+      "explanation": "Wales → Welsh; qolgan juftliklar to'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 4"
+    }
+  ]
+}

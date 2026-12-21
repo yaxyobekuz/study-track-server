@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 553,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Everyday inventions; Operating technology; Prepositional phrases with adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I put the dirty plates in the ___, and an hour later they are clean.",
+      "options": [
+        "dishwasher",
+        "microwave",
+        "washing machine",
+        "vacuum cleaner"
+      ],
+      "answer": 0,
+      "explanation": "Dishwasher — idish yuvish mashinasi; washing machine kiyim yuvadi.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Can you ___ the TV? I can't hear anything.",
+      "options": [
+        "turn down",
+        "turn up",
+        "switch off",
+        "log out"
+      ],
+      "answer": 1,
+      "explanation": "Turn up — ovozni balandlatish; turn down — pasaytirish.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My phone's battery is almost dead. I need to ___ it.",
+      "options": [
+        "install",
+        "press",
+        "charge",
+        "delete"
+      ],
+      "answer": 2,
+      "explanation": "Batareyani quvvatlash — charge.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before you can use the new app, you have to download it and ___ it.",
+      "options": [
+        "plug it in",
+        "recharge",
+        "turn it up",
+        "install"
+      ],
+      "answer": 3,
+      "explanation": "Ilovani yuklab olib, keyin o'rnatish kerak — install.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Grandma is very ___ of her old radio and won't throw it away.",
+      "options": [
+        "keen",
+        "fond",
+        "interested",
+        "good"
+      ],
+      "answer": 1,
+      "explanation": "Fond of — yaxshi ko'rmoq; keen on, interested in, good at boshqa predlog oladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother is really good ___ fixing computers.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "answer": 0,
+      "explanation": "Good at + -ing — biror ishni yaxshi qilish.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She's responsible of the school's website.",
+        "She's interested on robotics and AI.",
+        "He's afraid from new technology.",
+        "She's responsible for the school's website."
+      ],
+      "answer": 3,
+      "explanation": "Responsible for, interested in, afraid of — to'g'ri birikmalar.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which preposition completes BOTH sentences? 'This phone is similar ___ mine.' / 'Is the cable connected ___ the printer?'",
+      "options": [
+        "with",
+        "at",
+        "to",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "Similar to va connected to — ikkalasi ham to predlogi bilan.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I'm not familiar ___ this software, so could you show me how it works?",
+      "options": [
+        "with",
+        "to",
+        "of",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Be familiar with + narsa: 'familiar with this software'. 'Familiar to' faqat boshqa tuzilmada ishlatiladi (This software is familiar to me).",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which adjective + preposition combination is WRONG?",
+      "options": [
+        "fed up with",
+        "capable in",
+        "aware of",
+        "famous for"
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri shakl — capable of; qolganlari to'g'ri birikmalar.",
+      "source": "Gateway 2nd ed. B1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 129,
+  "topicName": "Ilmiy matn mashqlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Fotosintez — yashil o'simliklar quyosh nuri energiyasi yordamida karbonat angidrid va suvdan organik modda hosil qilish jarayoni. Bu jarayon barglardagi xloroplastlarda kechadi va natijada atmosferaga kislorod ajraladi.\" Qaysi ma'lumot matnda BERILMAGAN?",
+      "options": [
+        "Jarayon hujayraning qaysi qismida kechishi",
+        "Jarayon uchun zarur boshlang'ich moddalar",
+        "Fotosintez tezligiga haroratning ta'siri",
+        "Jarayon natijasida ajraladigan gaz"
+      ],
+      "answer": 2,
+      "explanation": "Matnda xloroplast, karbonat angidrid va suv, kislorod tilga olingan, harorat haqida esa ma'lumot yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Osmos — erituvchining (suvning) yarim o'tkazgich parda orqali konsentratsiyasi past eritmadan konsentratsiyasi yuqori eritmaga o'tishi. Erigan modda esa bu pardadan o'tmaydi.\" Matnga ko'ra kuchli tuzli suvga solingan yangi bodring nega burishib qoladi?",
+      "options": [
+        "Bodring hujayralaridagi suv tuz konsentratsiyasi yuqori bo'lgan tashqi eritmaga chiqadi",
+        "Tashqaridagi tuzli suv bodring hujayralariga kirib, ularni ichidan siqib qo'yadi",
+        "Tuz parda orqali bodring ichiga o'tib, hujayralardagi suvni parchalab yuboradi",
+        "Suv konsentratsiyasi yuqori eritmadan past eritmaga, ya'ni bodring ichiga o'tadi"
+      ],
+      "answer": 0,
+      "explanation": "Ta'rifga ko'ra suv konsentratsiyasi past joydan (bodring ichi) yuqori joyga (tuzli suv) o'tadi, tuz esa pardadan o'tmaydi — bodring suv yo'qotib burishadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"Tovush havoda sekundiga taxminan 340 metr, suvda esa qariyb 1500 metr tezlikda tarqaladi. Vakuumda tovush umuman tarqalmaydi, chunki tebranishni uzatuvchi zarrachalar yo'q.\" Matndan qaysi xulosa kelib chiqadi?",
+      "options": [
+        "Tovush suvda havodagiga qaraganda sekinroq tarqaladi",
+        "Tovush tezligi u tarqalayotgan muhitga bog'liq emas",
+        "Vakuumda tovush boshqa muhitlarga qaraganda tez tarqaladi",
+        "Havosiz koinot fazosida portlash ovozi eshitilmaydi"
+      ],
+      "answer": 3,
+      "explanation": "Koinot fazosi vakuumga yaqin, zarrachalar yo'q, demak tovush tarqalmaydi; qolgan fikrlar matndagi raqam va dalillarga zid.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Metallar qizdirilganda kengayadi. Shu sababli temir yo'l relslari orasida kichik oraliq qoldiriladi.\" Matnga ko'ra oraliq nima uchun qoldiriladi?",
+      "options": [
+        "Eskirgan relslarni tez almashtirish uchun",
+        "Issiqda kengaygan relslar qiyshayib qolmasligi uchun",
+        "Sovuqda relslar kengayib ketgani uchun",
+        "Poyezd shovqinini kamaytirish uchun"
+      ],
+      "answer": 1,
+      "explanation": "Sabab — metallning qizdirilganda kengayishi; oraliq relslar kengayganda bir-biriga tirab, qiyshayishining oldini oladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ta'rif: \"Mimikriya — ba'zi hayvonlarning dushmandan himoyalanish uchun boshqa, xavfli yoki yoqimsiz turga tashqi ko'rinishdan o'xshab ketishi.\" Qaysi misol aynan shu ta'rifga mos keladi?",
+      "options": [
+        "Zaharsiz pashshaning ariga o'xshab sariq-qora yo'l-yo'l bo'lishi",
+        "Oq ayiqning qor bilan bir xil oq rangda bo'lishi",
+        "Tipratikanning xavf tug'ilganda tikanlarini hurpaytirishi",
+        "Qushlarning qishda issiq o'lkalarga uchib ketishi"
+      ],
+      "answer": 0,
+      "explanation": "Ta'rifda asosiy belgi — boshqa xavfli turga o'xshash; pashsha chaquvchi ariga o'xshaydi. Oq ayiq boshqa turga emas, muhit rangiga o'xshaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Quyosh issiqligida dengiz va ko'llar yuzasidan suv bug'lanadi. Yuqoriga ko'tarilgan bug' sovib, mayda tomchilarga aylanadi va bulut hosil qiladi. Tomchilar yiriklashgach, yomg'ir yoki qor bo'lib yerga tushadi. So'ng suv daryolar orqali yana dengizga quyiladi.\" Jarayonning to'g'ri tartibi qaysi?",
+      "options": [
+        "Bulut hosil bo'lishi → bug'lanish → yog'in → daryo oqimi",
+        "Bug'lanish → yog'in → bulut hosil bo'lishi → daryo oqimi",
+        "Bug'lanish → bulut hosil bo'lishi → yog'in → daryo oqimi",
+        "Yog'in → daryo oqimi → bulut hosil bo'lishi → bug'lanish"
+      ],
+      "answer": 2,
+      "explanation": "Matndagi izchillik: avval bug'lanish, so'ng bug'ning sovib bulutga aylanishi, keyin yog'in va nihoyat daryolar orqali qaytish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"Tadqiqotda qatnashgan 200 o'quvchidan kuniga 8 soatdan ko'p uxlaganlarning o'zlashtirishi o'rtacha 12 foiz yuqori bo'lgan. Biroq tadqiqotchilar bu farq faqat uyquga bog'liq ekanini isbotlash uchun qo'shimcha izlanish zarurligini ta'kidlashadi.\" Matn mazmuniga qaysi fikr mos?",
+      "options": [
+        "Ko'p uxlash o'zlashtirishni 12 foizga oshirishi to'liq isbotlangan",
+        "Uyqu va o'zlashtirish o'rtasida bog'liqlik kuzatilgan, ammo sababiyat hali isbotlanmagan",
+        "Uyqu davomiyligining o'zlashtirishga hech qanday aloqasi topilmagan",
+        "Tadqiqot barcha o'quvchilarga 8 soat uyqu yetmasligini ko'rsatgan"
+      ],
+      "answer": 1,
+      "explanation": "Matnda bog'liqlik qayd etilgan, lekin \"biroq\" bilan boshlangan gap buni sabab deb hali isbotlanmaganini bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Yerning suv qobig'i — gidrosfera okeanlar, dengizlar, daryolar, ko'llar, muzliklar va yer osti suvlarini o'z ichiga oladi.\" Matnga ko'ra qaysi biri gidrosferaga KIRMAYDI?",
+      "options": [
+        "Tog'lardagi muzliklar",
+        "Yer osti suvlari",
+        "Chuchuk suvli ko'llar",
+        "Atmosferadagi azot"
+      ],
+      "answer": 3,
+      "explanation": "Gidrosfera — suv qobig'i; ro'yxatda muzlik, yer osti suvi, ko'llar bor, azot esa havo tarkibidagi gaz.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"1) Yurak — qon aylanish tizimining markaziy a'zosi. 2) U to'rt kameradan iborat. 3) Voy, bu mitti a'zo naqadar mehnatkash-a! 4) Kattalarda yurak daqiqasiga o'rtacha 60–80 marta qisqaradi.\" Qaysi gap ilmiy uslub me'yorini buzgan?",
+      "options": [
+        "3-gap",
+        "1-gap",
+        "2-gap",
+        "4-gap"
+      ],
+      "answer": 0,
+      "explanation": "3-gapdagi undov, \"voy\" so'zi va hissiy baho ilmiy uslubga xos emas; qolganlari aniq ta'rif va faktlar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Vulqonlar faol, uyqudagi va so'ngan turlarga bo'linadi. Faol vulqonlar muntazam otilib turadi; uyqudagilari uzoq vaqt otilmagan, lekin kelajakda otilishi mumkin; so'nganlarining qayta otilish ehtimoli yo'q deb hisoblanadi.\" Yuz yildan beri otilmagan, ammo ostida magma harakati qayd etilayotgan vulqon matnga ko'ra qaysi turga kiradi?",
+      "options": [
+        "Faol vulqon",
+        "Uyqudagi vulqon",
+        "So'ngan vulqon",
+        "Matn asosida aniqlab bo'lmaydi"
+      ],
+      "answer": 1,
+      "explanation": "U uzoq vaqt otilmagan, lekin magma harakati otilish ehtimoli borligini ko'rsatadi — bu uyqudagi vulqon belgisi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

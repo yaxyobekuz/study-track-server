@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 97,
+  "topicName": "Qo'shma gap tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap qo'shma gap?",
+      "options": [
+        "Quyosh chiqdi va atrof yorishdi.",
+        "Bolalar kulishdi va o'ynashdi.",
+        "Biz kitob va daftar sotib oldik.",
+        "Erta tongda quyosh chiqdi."
+      ],
+      "answer": 0,
+      "explanation": "Gapda ikkita mustaqil ega-kesim markazi bor: \"quyosh chiqdi\" va \"atrof yorishdi\".",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qo'shma gapni oddiy gapdan farqlovchi asosiy belgi qaysi?",
+      "options": [
+        "Albatta bog'lovchi ishtirok etadi",
+        "Uyushiq bo'laklar qatnashadi",
+        "Kamida ikkita predikativ qism (ega-kesim markazi) bo'ladi",
+        "Faqat vergul bilan ajratiladi"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shma gap ikki va undan ortiq predikativ qismdan tuziladi; bog'lovchi bo'lmasligi ham mumkin.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Anvar keldi va o'tirdi.\" hamda \"Anvar keldi va Salim o'tirdi.\" gaplari haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Ikkalasi ham qo'shma gap",
+        "Birinchisi uyushiq kesimli oddiy gap, ikkinchisi qo'shma gap",
+        "Birinchisi qo'shma, ikkinchisi oddiy gap",
+        "Ikkalasi ham uyushiq kesimli oddiy gap"
+      ],
+      "answer": 1,
+      "explanation": "\"Anvar keldi va o'tirdi\" gapida bitta egaga ikki kesim bog'langan; \"Anvar keldi va Salim o'tirdi\" gapida har qismning o'z egasi va kesimi bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qo'shma gaplar qismlarining bog'lanish vositasiga ko'ra qaysi turlarga bo'linadi?",
+      "options": [
+        "Yig'iq, yoyiq va atov qo'shma gap",
+        "Darak, so'roq va buyruq qo'shma gap",
+        "Egali, egasiz va shaxssiz qo'shma gap",
+        "Bog'langan, ergashgan, bog'lovchisiz"
+      ],
+      "answer": 3,
+      "explanation": "Qo'shma gaplar qismlarning bog'lanishiga ko'ra bog'langan, ergashgan va bog'lovchisiz turlarga bo'linadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qo'shma gap uchta qismdan iborat?",
+      "options": [
+        "Qish keldi va hamma yoq oppoq bo'ldi.",
+        "Qish keldi, qor yog'di va hamma yoq oppoq bo'ldi.",
+        "Qor yog'di, bolalar chana uchishdi.",
+        "Bolalar qor o'ynadi, chana uchdi va xursand bo'lib kulishdi."
+      ],
+      "answer": 1,
+      "explanation": "\"Qish keldi\", \"qor yog'di\", \"hamma yoq oppoq bo'ldi\" — uchta predikativ qism; \"Bolalar qor o'ynadi, chana uchdi va ... kulishdi\" esa bitta egaga uchta kesim bog'langan oddiy gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qo'ng'iroq chalindi, o'quvchilar sinfga kirishdi.\" qo'shma gapining qismlari qanday bog'langan?",
+      "options": [
+        "Faqat ohang yordamida",
+        "Biriktiruv bog'lovchisi yordamida",
+        "Ergashtiruvchi bog'lovchi yordamida",
+        "Nisbiy so'zlar yordamida"
+      ],
+      "answer": 0,
+      "explanation": "Qismlar orasida bog'lovchi yo'q, ular ohang (yozuvda vergul) orqali birikkan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap qo'shma gap EMAS?",
+      "options": [
+        "Ota ishga ketdi, ona uyda qolib ovqat pishirdi.",
+        "Kun isidi, muzlar eriy boshladi.",
+        "Biz bog'ga bordik, gul terdik va dam oldik.",
+        "Shamol turdi va daraxtlar chayqaldi."
+      ],
+      "answer": 2,
+      "explanation": "\"biz\" egasiga uchta kesim bog'langan — uyushiq kesimli oddiy gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qo'shma gap tarkibidagi har bir qism uchun qaysi belgi majburiy?",
+      "options": [
+        "Alohida ifodalangan egaga ega bo'lishi",
+        "Faqat bitta so'zdan iborat bo'lishi",
+        "Undalma bilan boshlanishi",
+        "O'z kesimiga ega bo'lishi"
+      ],
+      "answer": 3,
+      "explanation": "Har qism o'z kesimiga ega bo'ladi; ega esa tushib qolishi mumkin (\"Kech bo'ldi, uyga qaytdik\").",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Kech bo'ldi, uyga qaytdik.\" gapi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Oddiy gap, chunki bitta ega bor",
+        "Qo'shma gap; ikkinchi qismida ega ifodalanmagan",
+        "Uyushiq kesimli oddiy gap",
+        "Qo'shma gap emas, chunki qismlar orasida bog'lovchi yo'q"
+      ],
+      "answer": 1,
+      "explanation": "\"Kech bo'ldi\" va \"(biz) uyga qaytdik\" — ikki predikativ qism; ikkinchisining egasi kesimdagi -k dan anglashiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bosh gap\" va \"ergash gap\" tushunchalari qaysi gap qismlariga nisbatan qo'llanadi?",
+      "options": [
+        "Bog'langan qo'shma gap qismlariga",
+        "Uyushiq bo'lakli oddiy gapga",
+        "Ergashgan qo'shma gap qismlariga",
+        "Atov gaplarga"
+      ],
+      "answer": 2,
+      "explanation": "Ergashgan qo'shma gapda bir qism ikkinchisiga tobe bo'ladi: hokim qism — bosh gap, tobe qism — ergash gap.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

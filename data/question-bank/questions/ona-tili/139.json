@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 139,
+  "topicName": "Xulosa yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Esse tezisi: «Ona tilini bilish — milliy o'zlikni anglashning asosi.» Qaysi xulosa gapi tezisni so'zma-so'z takrorlamay, uni boyitib qayta ifodalagan?",
+      "options": [
+        "Xulosa qilib aytganda, ona tilini bilish — milliy o'zlikni anglashning asosidir.",
+        "Demak, ona tilini egallagan inson xalqi tarixi va qadriyatlarini chuqurroq his etadi.",
+        "Xulosa qilib aytganda, chet tillarini o'rganish ham bugun juda muhim ahamiyatga ega.",
+        "Xullas, bu mavzu haqida yana ko'p va uzoq gapirish mumkin, lekin hozircha shu bilan cheklanaman."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri variant tezisni yangi so'zlar bilan, mazmunini kengaytirib qayta ifodalaydi; boshqalari so'zma-so'z takror, yangi mavzu yoki bo'sh gap.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse xulosasida qaysi narsaga yo'l qo'yib bo'lmaydi?",
+      "options": [
+        "Asosiy qismdagi fikrlarni qisqa va lo'nda qilib umumlashtirib berishga",
+        "Tezisni boshqa so'zlar bilan qayta ifodalab, yakunlashga",
+        "Asosiy qismda tilga olinmagan yangi dalilni birinchi marta keltirishga",
+        "Mavzuga mos amaliy taklif yoki istak bildirishga"
+      ],
+      "answer": 2,
+      "explanation": "Xulosa yakunlovchi qism: unda yangi dalil keltirilsa, u asoslanmay qoladi va esse mantig'i buziladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse «Suvni tejash» mavzusida. Qaysi xulosa gapi aniq va amalga oshiriladigan taklif beradi?",
+      "options": [
+        "Suvni tejash kerak, chunki suv juda muhim va u hamma uchun zarur.",
+        "Hukumat bu muammoni tezda hal qilishi lozim, bizning qo'limizdan hech narsa kelmaydi.",
+        "Suv muammosi bugun butun dunyoni qamrab olgan global masaladir.",
+        "Har birimiz tish yuvayotganda jo'mrakni yopib qo'ysak, bir oilaning o'zi kuniga ko'p litr suvni tejaydi."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri variantda har kim bajara oladigan aniq harakat va uning natijasi ko'rsatilgan; qolganlari umumiy gap yoki mas'uliyatdan qochish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Xulosa hajmi bo'yicha qaysi fikr to'g'ri?",
+      "options": [
+        "Xulosa asosiy qismdan qisqaroq, odatda bir paragrafdan iborat bo'ladi",
+        "Xulosa esse umumiy hajmining yarmidan ko'pini egallashi kerak",
+        "Xulosa bitta so'z yoki qisqa iboradan iborat bo'lsa ham yetarli",
+        "Xulosa kirish qismidan albatta ikki-uch baravar uzunroq bo'lishi shart"
+      ],
+      "answer": 0,
+      "explanation": "Xulosa ixcham bo'ladi: asosiy fikrlarni umumlashtirish va yakunlash uchun odatda bir paragraf kifoya.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse kirishi ritorik savol bilan boshlangan: «Baxt nima — boylikmi yoki xotirjamlikmi?» Xulosaning eng mos boshlanishi qaysi?",
+      "options": [
+        "Ushbu savolga javob berish juda qiyin, shuning uchun uni har kim o'zi hal qilsin.",
+        "Baxt haqida ko'plab shoirlar va yozuvchilar asarlar yozib qoldirgan.",
+        "Demak, baxt boylikda emas, balki vijdon xotirjamligi va yaqinlar mehrida ekan.",
+        "Boylik haqida keyingi esseda batafsilroq to'xtalib o'taman."
+      ],
+      "answer": 2,
+      "explanation": "Kirishdagi savolga xulosada aniq javob berilishi esseni yaxlit qiladi; boshqa variantlar savolni javobsiz qoldiradi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi xulosaning asosiy kamchiligini aniqlang: «Xulosa qilib aytganda, men bu mavzuda to'liq ishonch bilan gapira olmayman, balki noto'g'ri fikrdadirman.»",
+      "options": [
+        "Xulosa «xulosa qilib aytganda» iborasi bilan boshlangani xato hisoblanadi",
+        "Xulosa haddan tashqari ko'p dalil va misollar bilan to'ldirib yuborilgan",
+        "Xulosada iqtibos keltirilmagani uning eng asosiy va jiddiy kamchiligidir",
+        "Muallif o'z pozitsiyasiga ishonchsizlik bildirib, esse ta'sirini susaytirgan"
+      ],
+      "answer": 3,
+      "explanation": "Xulosa muallif pozitsiyasini qat'iy yakunlashi kerak; o'z fikriga shubha bildirish butun esse dalillarini kuchsizlantiradi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kirish: «Bolaligimda buvim har kuni kechqurun menga ertak o'qib berardi.» Qaysi xulosa «doira usuli»da — kirishdagi obrazga qaytish orqali yozilgan?",
+      "options": [
+        "Bugun singlimga ertak o'qib berar ekanman, buvim yoqqan kitob mehri chirog'i so'nmaganini his qilaman.",
+        "Xulosa qilib aytganda, kitob o'qish har bir inson uchun juda foydali mashg'ulotdir.",
+        "Kitob o'qishning foydalari haqida yana ko'plab dalillar keltirish mumkin edi.",
+        "Afsuski, hozirgi yoshlar kitobdan ko'ra telefonni afzal ko'rmoqda."
+      ],
+      "answer": 0,
+      "explanation": "Doira usulida xulosa kirishdagi voqea yoki obrazga (buvi va ertak) qaytib, uni yangi ma'no bilan yakunlaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Xulosa gaplarining eng mantiqiy tartibini belgilang.\n1) Shunday ekan, har bir maktabda kitobxonlik klublari tashkil etilsa, maqsadga muvofiq bo'lardi.\n2) Xulosa qilib aytganda, kitob — yoshlar tafakkurini shakllantiruvchi eng ishonchli vosita.\n3) Zero, kitob o'qigan xalq hech qachon yo'lini yo'qotmaydi.\n4) Yuqoridagi misollar kitob so'z boyligini oshirib, mustaqil fikrlashga o'rgatishini ko'rsatdi.",
+      "options": [
+        "1-3-2-4",
+        "2-4-1-3",
+        "3-1-4-2",
+        "4-1-3-2"
+      ],
+      "answer": 1,
+      "explanation": "Avval tezis qayta ifodalanadi (2), so'ng asosiy qism umumlashtiriladi (4), keyin taklif beriladi (1) va ta'sirli yakuniy fikr bilan tugaydi (3).",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muammo: o'smirlarning kompyuter o'yinlariga haddan tashqari berilishi. Muammoli esse xulosasidagi qaysi taklif eng asosli va amaliy?",
+      "options": [
+        "Kompyuter o'yinlarini butunlay va abadiy taqiqlash kerak, chunki bundan boshqa har qanday chora mutlaqo foydasiz.",
+        "Bu muammo vaqt o'tishi bilan o'z-o'zidan hal bo'lib ketadi, shuning uchun xavotirga o'rin yo'q.",
+        "O'yinlar haqida yetarlicha gapirildi, endi boshqa muhimroq mavzuga o'tsak ham bo'ladi.",
+        "Ota-ona farzandi bilan kunlik o'yin vaqtini kelishib, bo'sh vaqtini sport bilan to'ldirishi mumkin."
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi taklif aniq, bajarsa bo'ladigan va muammoning sababiga qaratilgan bo'ladi; keskin taqiq yoki befarqlik yechim emas.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asosiy qismda oila tarbiyasi, maktab va kitobning shaxs kamolotidagi o'rni dalillangan. Qaysi gap umumlashtiruvchi xulosa gapi bo'la oladi?",
+      "options": [
+        "Bundan tashqari, sport ham shaxs kamolotida juda muhim ahamiyatga ega.",
+        "Ko'rinib turibdiki, oila, maktab va kitob birgalikda shaxs kamolotining uch ustunini tashkil etadi.",
+        "Masalan, qo'shnimizning qizi ko'p kitob o'qib, viloyat olimpiadasida g'olib bo'ldi.",
+        "Birinchidan, oila — inson tarbiyasining ilk va eng muhim maskanidir."
+      ],
+      "answer": 1,
+      "explanation": "Umumlashtiruvchi gap asosiy qismdagi barcha dalillarni birlashtiradi; qolganlari yangi dalil, yangi misol yoki asosiy qism boshlanishi.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

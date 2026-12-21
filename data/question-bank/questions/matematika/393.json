@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 393,
+  "topicName": "Planimetriya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakning katetlari 6 va 8 ga teng. Gipotenuzaga tushirilgan balandlikni toping.",
+      "options": [
+        "4",
+        "7",
+        "4,8",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Gipotenuza 10; h = ab/c = 48/10 = 4,8.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam ko'pburchakning ichki burchagi 150° ga teng. Uning nechta tomoni bor?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi burchak 180° − 150° = 30°; n = 360°/30° = 12.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli trapetsiyaning asoslari 14 va 6, yon tomoni 5 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "30"
+      ],
+      "answer": 3,
+      "explanation": "h = √(5^2 − ((14 − 6)/2)^2) = √(25 − 16) = 3; S = (14 + 6)/2 · 3 = 30.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylananing AB vatari 110° li markaziy burchakka tiraladi. Katta yoyda yotgan C nuqta uchun ∠ACB ni toping.",
+      "options": [
+        "70°",
+        "55°",
+        "110°",
+        "125°"
+      ],
+      "answer": 1,
+      "explanation": "Ichki chizilgan burchak o'zi tiralgan kichik yoyning yarmiga teng: 110°/2 = 55°.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 13, 14 va 15 ga teng uchburchakning yuzini toping.",
+      "options": [
+        "96",
+        "72",
+        "90",
+        "84"
+      ],
+      "answer": 3,
+      "explanation": "Geron formulasi: p = 21, S = √(21 · 8 · 7 · 6) = √7056 = 84.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning diagonallari 10 va 24 ga teng. Rombning perimetrini toping.",
+      "options": [
+        "48",
+        "52",
+        "60",
+        "68"
+      ],
+      "answer": 1,
+      "explanation": "Diagonallar teng ikkiga bo'linib, perpendikulyar: tomon √(5^2 + 12^2) = 13; P = 4 · 13 = 52.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 13, 14 va 15 bo'lgan uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "7",
+        "8",
+        "65/8",
+        "33/4"
+      ],
+      "answer": 2,
+      "explanation": "S = 84; R = abc/(4S) = 2730/336 = 65/8.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 5 va 8 ga, ular orasidagi burchak 60° ga teng. Uchinchi tomonni toping.",
+      "options": [
+        "7",
+        "6",
+        "√129",
+        "√89"
+      ],
+      "answer": 0,
+      "explanation": "Kosinuslar teoremasi: c^2 = 25 + 64 − 2 · 5 · 8 · 1/2 = 49, c = 7.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD trapetsiyaning (BC ∥ AD) diagonallari O nuqtada kesishadi. BOC va AOD uchburchaklar yuzlari mos ravishda 4 va 9 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "26",
+        "25",
+        "24",
+        "13"
+      ],
+      "answer": 1,
+      "explanation": "BC : AD = 2 : 3; AOB va COD uchburchaklar yuzlari √(4 · 9) = 6 dan. S = 4 + 9 + 6 + 6 = 25.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanadan tashqaridagi M nuqtadan aylanaga uzunligi 12 bo'lgan urinma va kesuvchi o'tkazilgan. Kesuvchining tashqi qismi 8 ga teng. Kesuvchining aylana ichidagi qismi (vatar) uzunligini toping.",
+      "options": [
+        "18",
+        "6",
+        "14",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Urinma va kesuvchi haqidagi teorema: 12^2 = 8 · MB → MB = 18; vatar 18 − 8 = 10.",
+      "source": "IDC_MS"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 89,
+  "topicName": "Egali va egasiz gaplar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega ham, kesim ham bor?",
+      "options": [
+        "Charaqlab turibdi.",
+        "Quyosh charaqlab turibdi.",
+        "Tong.",
+        "Bugun erta turish kerak edi."
+      ],
+      "answer": 1,
+      "explanation": "'Quyosh charaqlab turibdi' gapida ega (quyosh) ham, kesim (charaqlab turibdi) ham bor; qolganlarida faqat bitta bosh bo'lak ifodalangan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misolda atov gap qo'llangan?",
+      "options": [
+        "Qishloq. Sokin tong.",
+        "Qishloqqa tong otdi.",
+        "Qishloq hali uyquda.",
+        "Qishloqqa erta borish kerak."
+      ],
+      "answer": 0,
+      "explanation": "Atov gap bosh kelishikdagi ot bilan ifodalanib, narsa-hodisaning mavjudligini bildiradi: Qishloq. Sokin tong.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap shaxssiz gap hisoblanadi?",
+      "options": [
+        "Bu masalani biz tezda hal qildik.",
+        "Biz bu masalani tezda hal qilamiz.",
+        "Bu masalani tezda hal qilish kerak.",
+        "Masalani o'qituvchimiz tezda hal qildi."
+      ],
+      "answer": 2,
+      "explanation": "Harakat bajaruvchisini kesimdan ham, matndan ham aniqlab bo'lmaydi; kesim harakat nomi + kerak shaklida.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kecha kutubxonaga bordik' gapida harakat bajaruvchisi qanday aniqlanadi?",
+      "options": [
+        "gapdagi egadan",
+        "kutubxonaga so'zidan",
+        "kecha so'zidan",
+        "kesimdagi -k shaxs-son qo'shimchasidan"
+      ],
+      "answer": 3,
+      "explanation": "Gapda ega yo'q, lekin kesimdagi -k qo'shimchasi bajaruvchi 'biz' ekanini ko'rsatadi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Tun. Ko'chalar jimjit. Shamol.' matnida nechta atov gap bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "atov gap yo'q"
+      ],
+      "answer": 1,
+      "explanation": "'Tun.' va 'Shamol.' — bosh kelishikdagi ot bilan ifodalangan atov gaplar; 'Ko'chalar jimjit.' da ega (ko'chalar) va kesim (jimjit) bor.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap bir tarkibli gap emas?",
+      "options": [
+        "Qorli qish.",
+        "Ertaroq yo'lga chiqish kerak.",
+        "Erta tong.",
+        "Bolalar maktabga yo'l oldi."
+      ],
+      "answer": 3,
+      "explanation": "'Bolalar maktabga yo'l oldi' gapida ega (bolalar) va kesim (yo'l oldi) bor — ikki tarkibli; qolganlari atov va shaxssiz gaplar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat atov gaplar berilgan?",
+      "options": [
+        "Oltin kuz. Salqin tong.",
+        "Oltin kuz. Kuz keldi.",
+        "Salqin tong. Tong otdi.",
+        "Kuz — oltin fasl. Salqin tong."
+      ],
+      "answer": 0,
+      "explanation": "'Oltin kuz.' va 'Salqin tong.' — bosh kelishikdagi otli birikma bilan ifodalangan atov gaplar; 'Kuz keldi', 'Tong otdi', 'Kuz — oltin fasl' gaplarida ega va kesim bor.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda harakat bajaruvchisini kesim qo'shimchasidan aniqlab bo'lmaydi?",
+      "options": [
+        "Uyga bugun ertaroq boraman.",
+        "Uyga bugun ertaroq boringlar.",
+        "Uyga ertaroq borish lozim.",
+        "Uyga bugun ertaroq borasanmi?"
+      ],
+      "answer": 2,
+      "explanation": "Shaxssiz gapda kesim (borish lozim) shaxs-son qo'shimchasini olmaydi; boshqa gaplarda -man, -inglar, -san bajaruvchini ko'rsatadi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matnda nechta bir tarkibli gap bor? 'Bahor. Dalalarda traktorlar g'uvullaydi. Ekishni erta boshlash kerak. Hammamiz dalaga chiqdik.'",
+      "options": [
+        "2 ta",
+        "1 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 0,
+      "explanation": "Bahor (atov gap) va 'Ekishni erta boshlash kerak' (shaxssiz gap) — bir tarkibli; qolgan ikkitasida ega (traktorlar, hammamiz) va kesim bor.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Egali va egasiz gaplar haqidagi qaysi fikr noto'g'ri?",
+      "options": [
+        "Ikki tarkibli gapda ega ham, kesim ham bo'ladi",
+        "Shaxssiz gapda harakat bajaruvchisi ifodalanmaydi",
+        "Atov gap narsa-hodisaning mavjudligini bildiradi",
+        "Bir tarkibli gaplarning barchasida egani kesimdan tiklash mumkin"
+      ],
+      "answer": 3,
+      "explanation": "Shaxssiz va atov gaplarda egani kesimdan tiklab bo'lmaydi, shuning uchun bu fikr xato.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

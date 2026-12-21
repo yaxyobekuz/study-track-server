@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 616,
+  "topicName": "Tinglash: Shopping dialogues (video); Managing money.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Shop assistant: \"Can I help you?\" You want to look around on your own first. What do you say?",
+      "options": [
+        "Yes, I'm looking you.",
+        "No, you can't help.",
+        "I'm just looking, thanks.",
+        "I'd like to pay by card."
+      ],
+      "answer": 2,
+      "explanation": "Yordam kerak bo'lmasa, odob bilan 'I'm just looking, thanks' deyiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You like the shirt, but it's too big. What do you ask the assistant?",
+      "options": [
+        "Have you got this in a smaller size?",
+        "Can I have a receipt, please?",
+        "Does it come with a bag?",
+        "Is it in the sale this week?"
+      ],
+      "answer": 0,
+      "explanation": "Kichikroq o'lcham so'rash — Have you got this in a smaller size?",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Customer: \"I'd like to return these jeans. They're too long.\" Assistant: \"Have you got the receipt?\" Customer: \"Yes, here it is.\" Assistant: \"Would you like a refund or an exchange?\" Customer: \"An exchange, please — a shorter pair.\" Which statement is true?",
+      "options": [
+        "She gets her money back.",
+        "She has lost the receipt for the jeans.",
+        "The jeans are too short.",
+        "She gets a different pair of jeans."
+      ],
+      "answer": 3,
+      "explanation": "Mijoz pulni emas, almashtirishni (exchange) tanladi — boshqa jinsi oladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaker: \"I used to spend all my money in the first week. Now I divide it into three envelopes: bills, food and fun. When an envelope is empty, I stop spending on that thing.\" What is the speaker's method?",
+      "options": [
+        "Saving everything for the future.",
+        "Setting a limit for each type of spending.",
+        "Borrowing money when it runs out.",
+        "Spending only in the first week."
+      ],
+      "answer": 1,
+      "explanation": "Har xarajat turi uchun alohida konvert — har biriga chegara qo'yish usuli.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At the checkout, the assistant asks: \"How would you like to pay?\" What is the best reply?",
+      "options": [
+        "By card, please.",
+        "Yes, I'd like to.",
+        "In a big bag.",
+        "It's twenty pounds."
+      ],
+      "answer": 0,
+      "explanation": "To'lov usuli haqidagi savolga 'By card / In cash' deb javob beriladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Assistant: \"These trainers are on special offer — buy one pair, get the second pair half price.\" What does this mean?",
+      "options": [
+        "Both pairs are free today.",
+        "You pay half for one pair only.",
+        "The next pair costs 50% less.",
+        "The trainers cost double."
+      ],
+      "answer": 2,
+      "explanation": "half price — yarim narx; keyingi juft 50% arzon.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mark: \"I wanted the blue jacket, but it was £80 and I only had £50. The assistant said it might go into the sale next week, so I'll come back then.\" Which statement is true?",
+      "options": [
+        "He bought the jacket in the end.",
+        "He couldn't afford it that day.",
+        "The assistant promised a lower price next week.",
+        "He will never go back to the shop."
+      ],
+      "answer": 1,
+      "explanation": "£80 > £50 — pul yetmadi. Sotib olmagan, assistent faqat 'might' degan (va'da emas), Mark qaytib kelmoqchi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker: \"My bank sends me a text message every time I spend more than £30. At first I found it annoying, but now I think twice before I buy something.\" What can we conclude?",
+      "options": [
+        "She has closed her bank account.",
+        "The texts made her more careful.",
+        "She never spends more than £30.",
+        "She still finds the texts annoying."
+      ],
+      "answer": 1,
+      "explanation": "'think twice before I buy' — xabarlar uni ehtiyotkorroq qilgan; boshqa xulosalar matnda yo'q yoki zid.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your new phone doesn't turn on. You go back to the shop. What is the most appropriate thing to say?",
+      "options": [
+        "Your phones are rubbish. Give me another one now.",
+        "I want my money back, and I want it immediately.",
+        "I bought this yesterday, but it doesn't work. Could I exchange it?",
+        "This phone is broken. You broke it, didn't you?"
+      ],
+      "answer": 2,
+      "explanation": "Muammoni aniq va odobli bayon qilib, so'rov bilan murojaat qilish — eng mos usul.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Assistant: \"We don't give refunds on sale items, but you can exchange them within 14 days.\" A customer bought a sale shirt 10 days ago. What can she do?",
+      "options": [
+        "get a full refund",
+        "exchange it for another item",
+        "nothing, because it's too late",
+        "get a refund with a receipt"
+      ],
+      "answer": 1,
+      "explanation": "Sotuvdagi mollar uchun pul qaytarilmaydi, ammo 14 kun ichida almashtirish mumkin; 10 kun o'tgan.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

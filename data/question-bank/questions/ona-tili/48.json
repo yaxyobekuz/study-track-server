@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 48,
+  "topicName": "Takrorlash: Sifat, son, ravish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat nisbiy sifatlar berilgan?",
+      "options": [
+        "tog'li, kuzgi, ilmiy, yozgi",
+        "tog'li, qizil, ilmiy, kuzgi",
+        "shirin, kuzgi, yozgi, tog'li",
+        "ilmiy, katta, yozgi, kuzgi"
+      ],
+      "answer": 0,
+      "explanation": "Nisbiy sifatlar belgini boshqa predmetga nisbatan bildiradi (tog'-li, kuz-gi, ilm-iy, yoz-gi); qizil, shirin, katta — asliy sifatlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifatning qiyosiy darajasi qo'llangan?",
+      "options": [
+        "Bu eng qisqa yo'l.",
+        "Bu yo'l u yo'ldan qisqaroq.",
+        "Bu juda qisqa yo'l.",
+        "Bu qisqa yo'l."
+      ],
+      "answer": 1,
+      "explanation": "-roq qo'shimchasi bilan ikki predmet belgisi qiyoslangan — qiyosiy daraja.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -roq qo'shimchasi sifatga qo'shilgan?",
+      "options": [
+        "Iltimos, ozroq kutib turing.",
+        "Ertaroq kelsangiz yaxshi bo'lardi.",
+        "Ukam mendan bir yosh kattaroq.",
+        "Kitobni ko'proq o'qishga harakat qiling."
+      ],
+      "answer": 2,
+      "explanation": "'Kattaroq' — sifatning qiyosiy darajasi; ozroq, ertaroq, ko'proq — -roq olgan ravishlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Yettidan ikki', 'yettinchi', 'yettitadan', 'yettov' sonlarining turlari qaysi qatorda to'g'ri ketma-ketlikda berilgan?",
+      "options": [
+        "tartib, kasr, taqsim, jamlovchi",
+        "kasr, tartib, jamlovchi, taqsim",
+        "taqsim, tartib, kasr, jamlovchi",
+        "kasr, tartib, taqsim, jamlovchi"
+      ],
+      "answer": 3,
+      "explanation": "Yettidan ikki — kasr, yettinchi — tartib, yettitadan — taqsim, yettov — jamlovchi son.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda son ham, ravish ham bor, lekin sifat yo'q?",
+      "options": [
+        "Ertaga ikkinchi darsda uchrashamiz.",
+        "Ertaga yangi darsda uchrashamiz.",
+        "Ikkinchi yangi darsda uchrashamiz.",
+        "Ertaga ikkinchi yangi darsda uchrashamiz."
+      ],
+      "answer": 0,
+      "explanation": "A gapda ertaga (ravish) va ikkinchi (son) bor, sifat yo'q; boshqalarida 'yangi' sifati qatnashgan yoki ravish yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z holat ravishi EMAS?",
+      "options": [
+        "piyoda",
+        "bultur",
+        "asta-sekin",
+        "qahramonlarcha"
+      ],
+      "answer": 1,
+      "explanation": "Bultur — qachon? so'rog'iga javob beruvchi payt ravishi; qolganlari harakatning holatini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifat otlashgan?",
+      "options": [
+        "Katta daraxt salqin soya berdi.",
+        "U kattaroq olmani tanladi.",
+        "Kattalarning gapiga quloq sol.",
+        "Bu juda katta xona ekan."
+      ],
+      "answer": 2,
+      "explanation": "'Kattalarning' — sifat ot o'rnida kelib, ko'plik va kelishik qo'shimchasini olgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlar to'g'ri yozilgan?",
+      "options": [
+        "ikkovimiz, oltiinchi, to'rtala, bittadan",
+        "ikkovimiz, oltinchi, to'rtalla, bittadan",
+        "ikkovimiz, oltinchi, to'rtala, birtadan",
+        "ikkovimiz, oltinchi, to'rtala, bittadan"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri shakllar: oltinchi (olti + -nchi), to'rtala (to'rt + -ala), bittadan (bir + -tadan).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda sifatning orttirma darajasi to'g'ri hosil qilingan?",
+      "options": [
+        "qip-qizil",
+        "qim-qizil",
+        "qiz-qizil",
+        "qis-qizil"
+      ],
+      "answer": 0,
+      "explanation": "Orttirma darajada so'zning birinchi bo'g'ini p, m, s kabi tovush bilan takrorlanadi: qip-qizil (sap-sariq, op-oq kabi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Mardlarcha' so'zi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "mard otidan -lar va -cha bilan yasalgan ot",
+        "mard sifatidan -larcha bilan yasalgan holat ravishi",
+        "mard sifatidan -larcha bilan yasalgan sifat",
+        "mard sifatidan -larcha bilan yasalgan miqdor-daraja ravishi"
+      ],
+      "answer": 1,
+      "explanation": "-larcha ravish yasovchi qo'shimcha; 'mardlarcha (qanday?) kurashdi' — holat ravishi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

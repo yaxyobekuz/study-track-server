@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 8,
+  "topicName": "To be: so'roq va qisqa javoblar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Is she a teacher?\nB: Yes, ___.",
+      "options": [
+        "she's",
+        "she is",
+        "she isn't",
+        "it is"
+      ],
+      "answer": 1,
+      "explanation": "Ijobiy qisqa javobda qisqartma ishlatilmaydi: \"Yes, she is.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Are you from Spain?\nB: No, ___.",
+      "options": [
+        "I amn't",
+        "I'm",
+        "you aren't",
+        "I'm not"
+      ],
+      "answer": 3,
+      "explanation": "\"Are you...?\" ga inkor qisqa javob: \"No, I'm not.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Put the words in order: her / what's / address / ?",
+      "options": [
+        "What's her address?",
+        "Her what's address?",
+        "What's address her?",
+        "Address what's her?"
+      ],
+      "answer": 0,
+      "explanation": "So'roq so'zi + is + egalik olmoshi + ot: What's her address?",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ they students?\nB: Yes, they are.",
+      "options": [
+        "Is",
+        "Am",
+        "Are",
+        "Do"
+      ],
+      "answer": 2,
+      "explanation": "\"They\" bilan so'roq \"Are they...?\" shaklida bo'ladi.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What's his phone number?\nB: ___",
+      "options": [
+        "Yes, it is.",
+        "He's twenty-one.",
+        "His is phone.",
+        "It's 0207 946 0358."
+      ],
+      "answer": 3,
+      "explanation": "\"What's...?\" savoliga yes/no emas, ma'lumot bilan javob beriladi: It's + raqam.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is Tom married?\nB: No, ___.",
+      "options": [
+        "he isn't",
+        "he aren't",
+        "he not",
+        "isn't he"
+      ],
+      "answer": 0,
+      "explanation": "\"Is Tom...?\" ga inkor qisqa javob: \"No, he isn't.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Are you a doctor?\nB: ___",
+      "options": [
+        "Yes, I'm.",
+        "Yes, you are.",
+        "Yes, I am.",
+        "Yes, am I."
+      ],
+      "answer": 2,
+      "explanation": "Ijobiy qisqa javob qisqartirilmaydi: \"Yes, I am.\" — \"Yes, I'm\" xato.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___?\nB: She's from Italy.",
+      "options": [
+        "Where she is from",
+        "Where is she from",
+        "What's she from",
+        "Where are she from"
+      ],
+      "answer": 1,
+      "explanation": "So'roqda fe'l egadan oldin keladi: Where + is + she + from?",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Is your name John?\nB: ___ My name's Jack.",
+      "options": [
+        "No, it isn't.",
+        "No, I'm not.",
+        "Yes, it is.",
+        "No, he isn't."
+      ],
+      "answer": 0,
+      "explanation": "Savol ism (name = it) haqida va ism boshqa, shuning uchun \"No, it isn't.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___?\nB: It's 16 Bridge Street.",
+      "options": [
+        "Where are you from",
+        "What's your job",
+        "Is your address",
+        "What's your address"
+      ],
+      "answer": 3,
+      "explanation": "Javob — ko'cha manzili, demak savol \"What's your address?\"",
+      "source": "New Headway Beginner, Unit 3"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 352,
+  "topicName": "Tinglash: Family dinners (video); Teenagers' responsibilities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"In our house, we have a rule: no phones at the dinner table. At first my brother hated it, but now he says it's the only time we really talk.\"\nHow does her brother feel about the rule now?",
+      "options": [
+        "He still hates the rule.",
+        "He values the time for conversation.",
+        "He secretly uses his phone.",
+        "He eats dinner in his room."
+      ],
+      "answer": 1,
+      "explanation": "'Now he says it's the only time we really talk' — endi suhbat vaqtini qadrlaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"One survey found that teenagers who eat with their families at least three times a week tend to get better results at school.\"\nWhat did the survey find?",
+      "options": [
+        "Regular family meals were linked to better school results.",
+        "Teenagers should eat three meals a day to do well.",
+        "Most families eat together three times a week.",
+        "Teenagers prefer eating with friends to eating with family."
+      ],
+      "answer": 0,
+      "explanation": "So'rovnoma: oilaviy ovqatlanish muntazam bo'lsa, o'qish natijalari yaxshiroq bo'ladi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"My parents both work late, so we can't eat together during the week. Instead, we make Sunday lunch a big family event — everyone helps cook.\"\nWhen does the family eat together?",
+      "options": [
+        "every evening",
+        "never",
+        "on Sundays",
+        "on weekdays"
+      ],
+      "answer": 2,
+      "explanation": "Hafta ichida emas, yakshanba tushligida birga ovqatlanishadi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"I'm responsible for walking the dog twice a day. It's not always fun, especially when it's raining, but my parents say it's teaching me to be reliable.\"\nWhat do his parents think the job teaches him?",
+      "options": [
+        "how to cook",
+        "how to earn money",
+        "how to train animals",
+        "to be reliable"
+      ],
+      "answer": 3,
+      "explanation": "Ota-onasi bu vazifa ishonchli (reliable) bo'lishni o'rgatadi deydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"My grandma always says the dinner table is where the family catches up.\"\nWhat does 'catches up' mean here?",
+      "options": [
+        "runs faster than the others",
+        "cleans up after the meal",
+        "argues about problems",
+        "shares news with each other"
+      ],
+      "answer": 3,
+      "explanation": "'Catch up' — bir-birining yangiliklaridan xabardor bo'lish.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Some evenings, the conversation gets a bit heated — my dad and I don't agree about football at all!\"\nWhat does 'heated' mean?",
+      "options": [
+        "warm and tasty",
+        "angry and excited",
+        "slow and boring",
+        "quiet and calm"
+      ],
+      "answer": 1,
+      "explanation": "'Heated' (suhbat haqida) — qizg'in, jahl aralash bahs.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"People say teenagers today are lazy, but in my class most of us have part-time jobs or look after younger brothers and sisters. We just don't get any credit for it.\"\nWhat is the speaker's attitude?",
+      "options": [
+        "She feels teenagers' efforts are not recognised.",
+        "She agrees that most teenagers are lazy.",
+        "She wants teenagers to find more part-time jobs.",
+        "She is unhappy about looking after her siblings."
+      ],
+      "answer": 0,
+      "explanation": "'Don't get any credit' — qilgan mehnati tan olinmayotganidan norozi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"We eat together every evening at seven. My mum cooks, and my sister and I take turns clearing up.\"\nWhich statement do we NOT know from what the speaker says?",
+      "options": [
+        "The family has dinner at seven.",
+        "Her mother does the cooking.",
+        "Her father cooks at weekends.",
+        "The two sisters share the clearing up."
+      ],
+      "answer": 2,
+      "explanation": "Ota haqida hech narsa aytilmagan (Not Given); qolganlari matnda bor.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"I used to think chores were a punishment. But on a school trip I saw that some classmates couldn't even make a sandwich, and I realised my parents had done me a favour.\"\nWhat changed his opinion?",
+      "options": [
+        "Being punished by his parents for a mistake",
+        "Seeing classmates who lacked basic skills",
+        "Losing a sandwich-making competition",
+        "A long talk with his parents about chores"
+      ],
+      "answer": 1,
+      "explanation": "Sinfdoshlarining oddiy ishni ham bilmasligini ko'rib, uy ishlari foydali ekanini tushungan.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Honestly, it's not the food that matters. You could have beans on toast — what counts is sitting down together.\"\nWhat is the speaker's main point?",
+      "options": [
+        "Beans on toast is the best family dinner.",
+        "Good food is the most important part of dinner.",
+        "Families should eat in restaurants more often.",
+        "Being together matters more than the meal itself."
+      ],
+      "answer": 3,
+      "explanation": "'What counts is sitting down together' — asosiysi birga o'tirish, taom emas.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

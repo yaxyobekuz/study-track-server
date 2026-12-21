@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 227,
+  "topicName": "Gapirish: Speaking on the phone; Famous homes; Describing rooms.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "On the phone: 'Hello, can I speak to Nodira, please?' Nodira answered the phone herself. What does she say?",
+      "options": [
+        "I'm Nodira speaker.",
+        "Here is Nodira's phone.",
+        "Speaking.",
+        "Who's speaking?"
+      ],
+      "answer": 2,
+      "explanation": "Telefonda so'ralgan odam o'zi bo'lsa, 'Speaking.' deydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you say who you are when you phone a friend?",
+      "options": [
+        "Hi, it's Anvar here.",
+        "Hi, here is Anvar.",
+        "Hi, I am the Anvar.",
+        "Hi, Anvar is me."
+      ],
+      "answer": 0,
+      "explanation": "Telefonda o'zini tanishtirish: 'It's ... here' yoki 'This is ...'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The person the caller wants isn't at home. What do you say to the caller?",
+      "options": [
+        "Sorry, she's out. Can I leave a message?",
+        "Sorry, she's out. Can you take a message?",
+        "Sorry, she's out. Do I make a message?",
+        "Sorry, she's out. Can I take a message?"
+      ],
+      "answer": 3,
+      "explanation": "Telefonni ko'targan odam 'take a message' deydi; 'leave a message' - qo'ng'iroq qiluvchining iborasi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does 'Hold on, please' mean on the phone?",
+      "options": [
+        "Please speak a bit louder.",
+        "Please wait and don't hang up.",
+        "Please call back tomorrow.",
+        "Please hold the phone in two hands."
+      ],
+      "answer": 1,
+      "explanation": "'Hold on' - kuting, go'shakni qo'ymang.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes a room correctly?",
+      "options": [
+        "My bedroom is small but light, and there are a desk under the window.",
+        "My bedroom is small but light, and there's a desk under the window.",
+        "My bedroom small but light, and a desk under the window.",
+        "My bedroom is small but light, and there's a desk on the window."
+      ],
+      "answer": 1,
+      "explanation": "Birlikda 'there's', fe'l 'is' kerak; stol deraza 'ostida' - 'under the window'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are talking about a famous home. Which question asks your partner's opinion?",
+      "options": [
+        "Where is Buckingham Palace?",
+        "How many rooms has Buckingham Palace got?",
+        "Who lives in Buckingham Palace?",
+        "What do you think of Buckingham Palace?"
+      ],
+      "answer": 3,
+      "explanation": "'What do you think of...?' fikr so'raydi; qolganlari fakt so'raydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Caller: 'Can I speak to Mr Rahimov, please?' What is the most polite reply?",
+      "options": [
+        "Of course. Who's calling, please?",
+        "Yes. Who are you?",
+        "Of course. Who are you speaking?",
+        "Yes, you can speak him."
+      ],
+      "answer": 0,
+      "explanation": "Muloyim va to'g'ri ibora 'Who's calling, please?'; 'Who are you?' qo'pol eshitiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Talking about famous homes, which sentence gives an opinion AND a reason?",
+      "options": [
+        "I like this house very much.",
+        "Do you like this house too?",
+        "I like this house because it's got a huge garden.",
+        "This house is in Scotland."
+      ],
+      "answer": 2,
+      "explanation": "Faqat shu gapda fikr (I like) va sabab (because...) bor.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Picture: the sofa is between the bookshelf and the window; the lamp is on the table. Which description is correct?",
+      "options": [
+        "There's a sofa between the bookshelf and the window, and the lamp is on the table.",
+        "There's a sofa among the bookshelf and the window, and the lamp is in the table.",
+        "There are a sofa between the bookshelf and the window, and the lamp is on the table.",
+        "There's a sofa next the bookshelf and the window, and the lamp is on the table."
+      ],
+      "answer": 0,
+      "explanation": "Ikki narsa orasida - 'between'; birlikda 'there's'; 'next to' predlogsiz bo'lmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most natural way to END a phone call with a friend?",
+      "options": [
+        "Goodbye. Yours sincerely.",
+        "Speaking. Bye for now.",
+        "Hold on, please. Bye!",
+        "OK, see you tomorrow then. Bye!"
+      ],
+      "answer": 3,
+      "explanation": "Do'st bilan suhbat 'See you... Bye!' bilan tugaydi; 'Yours sincerely' - rasmiy xat yakuni.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

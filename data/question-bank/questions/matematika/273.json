@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 273,
+  "topicName": "Cheva, Menelay, Karno va Styuart teoremalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AB = 5, AC = 7, BC = 8. BC tomonda BD = 5 bo'ladigan D nuqta olingan. Styuart teoremasidan foydalanib AD ni toping.",
+      "options": [
+        "√19",
+        "5",
+        "6",
+        "4√2"
+      ],
+      "answer": 1,
+      "explanation": "AC^2·BD + AB^2·DC = BC(AD^2 + BD·DC): 49·5 + 25·3 = 8(AD^2 + 15), 320 = 8AD^2 + 120, AD = 5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tomonlari AB = 5, BC = 6, AC = 7. A uchidan tushirilgan medianani toping.",
+      "options": [
+        "√37",
+        "5",
+        "2√7",
+        "3√3"
+      ],
+      "answer": 2,
+      "explanation": "m_a^2 = (2b^2 + 2c^2 − a^2)/4 = (98 + 50 − 36)/4 = 28, m_a = 2√7.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AD, BE, CF chiziqlar (D ∈ BC, E ∈ CA, F ∈ AB) bir nuqtada kesishadi. AF : FB = 2 : 3, BD : DC = 3 : 4 bo'lsa, CE : EA ni toping.",
+      "options": [
+        "1 : 2",
+        "3 : 4",
+        "2 : 1",
+        "4 : 3"
+      ],
+      "answer": 2,
+      "explanation": "Cheva teoremasi: (AF/FB)(BD/DC)(CE/EA) = 1, (2/3)(3/4)·CE/EA = 1, CE/EA = 2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AD mediana, BE va CF kesmalar (E ∈ AC, F ∈ AB) AD bilan bir nuqtada kesishadi. AF : FB = 3 : 5 bo'lsa, AE : EC ni toping.",
+      "options": [
+        "5 : 3",
+        "3 : 5",
+        "3 : 8",
+        "1 : 1"
+      ],
+      "answer": 1,
+      "explanation": "Cheva: (AF/FB)·(BD/DC)·(CE/EA) = 1, BD = DC bo'lgani uchun CE/EA = 5/3, ya'ni AE : EC = 3 : 5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning BC tomonida BD : DC = 2 : 1 bo'ladigan D nuqta olingan, E — AD ning o'rtasi. BE to'g'ri chiziq AC ni F nuqtada kesadi. AF : FC ni toping.",
+      "options": [
+        "1 : 2",
+        "3 : 2",
+        "2 : 3",
+        "2 : 1"
+      ],
+      "answer": 2,
+      "explanation": "ADC uchburchak va BEF kesuvchi uchun Menelay: (AE/ED)(DB/BC)(CF/FA) = 1, 1·(2/3)·CF/FA = 1, CF/FA = 3/2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda D ∈ BC, BD : DC = 1 : 2, E — AC ning o'rtasi. AD va BE kesmalar P nuqtada kesishadi. AP : PD ni toping.",
+      "options": [
+        "3 : 1",
+        "2 : 1",
+        "3 : 2",
+        "4 : 1"
+      ],
+      "answer": 0,
+      "explanation": "ADC uchburchak va B, P, E kesuvchi uchun Menelay: (AP/PD)(DB/BC)(CE/EA) = 1, (AP/PD)·(1/3)·1 = 1, AP/PD = 3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 6, 8 va 10 bo'lgan uchburchakda tashqi chizilgan aylana markazidan tomonlargacha bo'lgan masofalar yig'indisini toping.",
+      "options": [
+        "9",
+        "5",
+        "12",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "Uchburchak to'g'ri burchakli: markaz gipotenuza o'rtasida, masofalar 0, 3 va 4; yig'indi 7 (Karno: R + r = 5 + 2).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 13, 14, 15 bo'lgan uchburchakda tashqi chizilgan aylana markazidan tomonlargacha bo'lgan masofalar yig'indisini toping.",
+      "options": [
+        "65/8",
+        "81/8",
+        "12",
+        "97/8"
+      ],
+      "answer": 3,
+      "explanation": "Uchburchak o'tkir burchakli, S = 84; R = abc/(4S) = 65/8, r = S/p = 4; Karno: R + r = 97/8.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda AB = 6, AC = 3, BC = 6. A burchak bissektrisasi AD ning uzunligini toping.",
+      "options": [
+        "√12",
+        "√10",
+        "3",
+        "2√2"
+      ],
+      "answer": 1,
+      "explanation": "BD : DC = 6 : 3, BD = 4, DC = 2; Styuart natijasi: AD^2 = AB·AC − BD·DC = 18 − 8 = 10.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri chiziq ABC uchburchakning AB tomonini F nuqtada (AF : FB = 3 : 2), AC tomonini E nuqtada (AE : EC = 3 : 1), BC ning C dan keyingi davomini D nuqtada kesadi. BC : CD ni toping.",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 2",
+        "3 : 2"
+      ],
+      "answer": 0,
+      "explanation": "Menelay: (AF/FB)(BD/DC)(CE/EA) = 1, (3/2)·(BD/DC)·(1/3) = 1, BD = 2DC, demak BC = CD.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

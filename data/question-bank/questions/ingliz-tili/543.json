@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 543,
+  "topicName": "Grammatika: Modal verbs of obligation, prohibition, advice and permission.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "It's a free museum, so you ___ pay to get in.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "shouldn't",
+        "can't"
+      ],
+      "answer": 1,
+      "explanation": "Don't have to — zarurat yo'q; mustn't esa taqiq bildiradi, bu yerda mantiqqa to'g'ri kelmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You ___ use your phone during the exam — it's against the rules.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "needn't",
+        "ought to"
+      ],
+      "answer": 0,
+      "explanation": "Qoidaga zid narsa — taqiq: mustn't.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You look exhausted. You ___ go to bed earlier.",
+      "options": [
+        "mustn't",
+        "are allowed to",
+        "don't need",
+        "should"
+      ],
+      "answer": 3,
+      "explanation": "Maslahat berish uchun should ishlatiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When I was at primary school, we ___ wear a uniform, but now we can wear what we like.",
+      "options": [
+        "must",
+        "mustn't",
+        "had to",
+        "have to"
+      ],
+      "answer": 2,
+      "explanation": "Must'ning o'tgan zamon shakli yo'q; o'tmishdagi majburiyat — had to.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Are students ___ to use calculators in the maths exam?",
+      "options": [
+        "allowed",
+        "let",
+        "can",
+        "must"
+      ],
+      "answer": 0,
+      "explanation": "Ruxsat so'rash: be allowed to + fe'l; let va can bu tuzilmaga mos emas.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You'd better ___ late again, or the teacher will call your parents.",
+      "options": [
+        "don't be",
+        "not be",
+        "not to be",
+        "to not be"
+      ],
+      "answer": 1,
+      "explanation": "Had better + not + fe'lning bosh shakli (to'siz): you'd better not be.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means 'It is not necessary to bring a dictionary'?",
+      "options": [
+        "You mustn't bring a dictionary.",
+        "You can't bring a dictionary.",
+        "You needn't bring a dictionary.",
+        "You shouldn't bring a dictionary."
+      ],
+      "answer": 2,
+      "explanation": "Needn't — zarurat yo'qligi; mustn't/can't taqiq, shouldn't maslahat bildiradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the grammatically correct sentence.",
+      "options": [
+        "We'll must finish the project by Monday.",
+        "We must to finish the project by Monday.",
+        "We musted finish the project by Monday.",
+        "We'll have to finish the project by Monday."
+      ],
+      "answer": 3,
+      "explanation": "Must'ning kelasi zamon shakli yo'q, shuning uchun will have to ishlatiladi; must'dan keyin to qo'yilmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a grammatical error?",
+      "options": [
+        "She doesn't have to cook tonight.",
+        "You ought to apologise to her.",
+        "They weren't allowed to leave early.",
+        "He musts study harder this term."
+      ],
+      "answer": 3,
+      "explanation": "Modal fe'l must uchinchi shaxsda -s olmaydi: He must study.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the most accurate difference between 'I must study tonight' and 'I have to study tonight'?",
+      "options": [
+        "'Must' often shows the speaker's own feeling; 'have to' often shows an outside rule.",
+        "'Must' is only used for the past; 'have to' only for the future.",
+        "The two sentences have opposite meanings in every situation.",
+        "'Have to' shows prohibition, while 'must' shows permission."
+      ],
+      "answer": 0,
+      "explanation": "Must — ko'pincha gapiruvchining ichki majburiyati; have to — tashqi qoida yoki sharoit majburiyati.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

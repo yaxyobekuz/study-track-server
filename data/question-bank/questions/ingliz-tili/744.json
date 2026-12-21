@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 744,
+  "topicName": "Gapirish: Mobile phones in class; Talking about the use of technology; Problems with technology.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a class discussion about banning mobile phones, which response is the most polite way to disagree?",
+      "options": [
+        "That's a totally stupid idea, honestly.",
+        "You're wrong and that's the end of it.",
+        "I see your point, but I'm not sure a total ban is fair.",
+        "Whatever. Phones are fine, full stop."
+      ],
+      "answer": 2,
+      "explanation": "Muloyim e'tiroz avval suhbatdoshning fikrini tan oladi (I see your point), so'ng 'but' bilan o'z fikrini yumshoq aytadi; qolganlari qo'pol.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence describing a problem: \"My laptop ___ crashing whenever I open more than three programs.\"",
+      "options": [
+        "keeps",
+        "stops",
+        "makes",
+        "lets"
+      ],
+      "answer": 0,
+      "explanation": "'keep + -ing' takrorlanuvchi muammoni bildiradi: noutbuk qayta-qayta ishdan chiqadi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"I can't get my phone ___ to the school Wi-Fi.\"",
+      "options": [
+        "connect",
+        "connects",
+        "for connecting",
+        "to connect"
+      ],
+      "answer": 3,
+      "explanation": "'get something to do' — biror narsani ishlashga majbur qilish/erishish: get my phone to connect.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You need help from the IT technician. Which request is the most appropriate?",
+      "options": [
+        "Look at my printer now, please.",
+        "Would you mind having a look at my printer?",
+        "You must fix my printer for me.",
+        "Do you mind to look at my printer?"
+      ],
+      "answer": 1,
+      "explanation": "'Would you mind + -ing' — muloyim iltimos; 'Do you mind to look' grammatik xato, qolganlari buyruq ohangida.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A friend says: \"My tablet has frozen.\" What does she mean?",
+      "options": [
+        "It has stopped responding to any commands.",
+        "Its battery has completely run out of power.",
+        "It got too cold to use outside.",
+        "It has deleted all her saved files."
+      ],
+      "answer": 0,
+      "explanation": "Texnikada 'freeze' — qurilma qotib qolib, hech qanday buyruqqa javob bermasligi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "During a group discussion, which phrase do you use to bring another person into the conversation?",
+      "options": [
+        "Let me finish my point first.",
+        "To sum up, phones are useful.",
+        "What's your view on this, Ana?",
+        "In my opinion, they distract us."
+      ],
+      "answer": 2,
+      "explanation": "Boshqa ishtirokchini suhbatga qo'shish uchun uning fikri so'raladi; qolganlari o'z fikrini aytish yoki xulosa qilish iboralari.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Phones can distract students in lessons. ___, they can be a useful tool for quick research.\"",
+      "options": [
+        "As a result of this",
+        "On the other hand",
+        "For example",
+        "In addition"
+      ],
+      "answer": 1,
+      "explanation": "Ikki qarama-qarshi fikrni bog'lash uchun 'On the other hand' ishlatiladi; qolganlari natija, misol yoki qo'shimcha bildiradi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the suggestion: \"Your computer isn't responding? Why don't you ___ it off and on again?\"",
+      "options": [
+        "switching",
+        "to switch",
+        "switched",
+        "switch"
+      ],
+      "answer": 3,
+      "explanation": "'Why don't you' dan keyin fe'lning bosh shakli (to'siz) keladi: Why don't you switch...",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your classmate says: \"Mobile phones should never be allowed in class.\" Which response shows PARTIAL agreement?",
+      "options": [
+        "I agree up to a point, but they help in emergencies.",
+        "Absolutely, I couldn't agree more with that.",
+        "I totally disagree with everything you said.",
+        "I really don't have an opinion on that."
+      ],
+      "answer": 0,
+      "explanation": "'I agree up to a point, but...' qisman rozilikni bildiradi; 'couldn't agree more' — to'liq rozilik.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"My phone's battery ___ after only two hours, so I have to charge it all the time.\"",
+      "options": [
+        "runs over",
+        "runs into",
+        "runs out",
+        "runs up"
+      ],
+      "answer": 2,
+      "explanation": "'run out' — tugab qolmoq (batareya quvvati tugaydi); qolgan phrasal verblar bu ma'noni bermaydi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

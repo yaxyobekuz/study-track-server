@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 795,
+  "topicName": "Grammatika: Verbs + ing form and infinitive.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"When the police questioned him, the suspect denied ______ the window.\"",
+      "options": [
+        "to break",
+        "break",
+        "breaking",
+        "to breaking"
+      ],
+      "answer": 2,
+      "explanation": "\"Deny\" fe'lidan keyin -ing shakli keladi: deny doing something.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Prices have gone up so much that we can't afford ______ a new car this year.\"",
+      "options": [
+        "buying",
+        "to buy",
+        "buy",
+        "to buying"
+      ],
+      "answer": 1,
+      "explanation": "\"Afford\" fe'lidan keyin to-infinitive ishlatiladi: can't afford to do.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"We'd been climbing for three hours, so halfway up the hill we stopped ______ a rest and enjoy the view.\"",
+      "options": [
+        "to have",
+        "having",
+        "having had",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "\"Stop to do\" — bir ishni to'xtatib, boshqa ishni qilish (maqsad): dam olish uchun to'xtadik. \"Stopped having a rest\" dam olishni to'xtatish degani — mantiqqa zid; \"and enjoy\" ham to-infinitiv bilan parallel.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"Stop worrying – I definitely remember ______ the oven off before we left the house.\"",
+      "options": [
+        "to turn",
+        "turn",
+        "to turning",
+        "turning"
+      ],
+      "answer": 3,
+      "explanation": "\"Remember doing\" — avval bajarilgan ishni keyin eslash (before we left — o'tmish). \"Remember to do\" esa bajarilishi kerak bo'lgan ishni eslab, keyin qilish.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The sauce tastes a bit boring. Try ______ a little lemon juice, just as an experiment, and see if you like the difference.\"",
+      "options": [
+        "to add",
+        "add",
+        "adding",
+        "to adding"
+      ],
+      "answer": 2,
+      "explanation": "\"Try doing\" — tajriba sifatida biror narsani sinab ko'rish; \"try to do\" esa qiyin ishni bajarishga harakat qilish.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb correctly completes the sentence?\n\"She ______ working at weekends to earn some extra money.\"",
+      "options": [
+        "considered",
+        "refused",
+        "hoped",
+        "agreed"
+      ],
+      "answer": 0,
+      "explanation": "Faqat \"consider\" dan keyin -ing keladi; refuse, hope, agree to-infinitive talab qiladi (refused to work, hoped to work, agreed to work).",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"Taking the early train will mean ______ up at half past five every morning.\"",
+      "options": [
+        "to get",
+        "getting",
+        "get",
+        "to getting"
+      ],
+      "answer": 1,
+      "explanation": "\"Mean doing\" — biror harakat boshqa harakatni o'z ichiga oladi/talab qiladi (erta poyezd = 5:30 da turish). \"Mean to do\" esa niyat qilish (I didn't mean to hurt you).",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "She managed to finish the project on time.",
+        "I don't feel like going out tonight.",
+        "He volunteered to help at the festival.",
+        "They risked to lose all their savings."
+      ],
+      "answer": 3,
+      "explanation": "\"Risk\" dan keyin -ing shakli keladi: risked losing. Manage va volunteer — to-infinitive, feel like — -ing bilan to'g'ri.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which pair do the two sentences have almost the SAME meaning?",
+      "options": [
+        "I began to learn Spanish. / I began learning Spanish.",
+        "I stopped to talk to Ann. / I stopped talking to Ann.",
+        "I forgot to call Dad. / I forgot calling Dad.",
+        "He went on to explain. / He went on explaining."
+      ],
+      "answer": 0,
+      "explanation": "\"Begin\" dan keyin -ing ham, to-infinitive ham ma'noni deyarli o'zgartirmaydi; stop, forget, go on bilan esa ma'no o'zgaradi.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"After winning the junior championship at fourteen, she went on ______ an Olympic gold medal ten years later.\"",
+      "options": [
+        "winning",
+        "to win",
+        "win",
+        "to winning"
+      ],
+      "answer": 1,
+      "explanation": "\"Go on to do\" — bir bosqichni tugatib, keyingisiga o'tish (junior chempionlikdan keyin olimpiya oltini). \"Went on winning\" esa bir harakatni uzluksiz davom ettirish — bitta medalga mos emas.",
+      "source": "Gateway B2+ SB p.42"
+    }
+  ]
+}

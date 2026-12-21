@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 543,
+  "topicName": "Erica Meltzer Reading: Ch 7 Cross-Text Connections (Dual Passages)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nMany nutrition guides recommend eating breakfast every day, pointing out that people who skip it tend to weigh more than people who eat it. Breakfast, these guides say, helps control appetite later in the day.\n\nText 2\nStudies linking breakfast to lower weight have mostly been observational. When researchers randomly assigned adults to eat or skip breakfast for sixteen weeks, the two groups showed no meaningful difference in weight change.\n\nBased on the texts, how would the author of Text 2 most likely respond to the guides discussed in Text 1?",
+      "options": [
+        "By agreeing that breakfast reduces appetite, but only for adults",
+        "By suggesting that people who skip breakfast tend to eat healthier lunches",
+        "By pointing out that controlled evidence does not show that eating breakfast affects weight",
+        "By arguing that eating breakfast every morning actually causes many people to gain weight over time"
+      ],
+      "answer": 2,
+      "explanation": "Text 2 tasodifiy tajribada farq topilmaganini aytadi — Text 1 dagi bog'liqlik sabab emasligi mumkin. \"Causes weight gain\" — Text 2 da yo'q.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nSome art historians describe the Impressionists as painters who rejected academic training entirely and simply recorded what they saw in a single moment.\n\nText 2\nLetters and sketchbooks show that many Impressionists studied in traditional academies and spent weeks reworking canvases in their studios, even when the finished paintings looked spontaneous.\n\nBased on the texts, how would the author of Text 2 most likely respond to the view described in Text 1?",
+      "options": [
+        "By suggesting that it overstates how completely the Impressionists broke with traditional methods",
+        "By agreeing that the Impressionists worked only outdoors and never revised their paintings",
+        "By arguing that academic training prevented the Impressionists from working spontaneously",
+        "By claiming that the Impressionists' letters and sketchbooks were written in order to mislead later historians"
+      ],
+      "answer": 0,
+      "explanation": "Text 2 akademik ta'lim va studiyadagi qayta ishlashni ko'rsatadi — Text 1 dagi \"entirely rejected\" fikri bo'rttirilgan.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nMonarch butterflies migrate thousands of miles to wintering sites in central Mexico. Remarkably, butterflies that have never made the trip still arrive at the same few forests each year.\n\nText 2\nExperiments suggest that monarchs navigate using a \"sun compass\" in the brain, which they adjust for the time of day by relying on internal clocks, some of which are located in their antennae.\n\nWhich choice best describes how Text 2 relates to Text 1?",
+      "options": [
+        "It challenges the claim in Text 1 that monarchs migrate to central Mexico.",
+        "It describes a different migration route and destination from the one presented in Text 1.",
+        "It argues that young monarchs learn their route by following older butterflies.",
+        "It offers a possible explanation for the navigational ability described in Text 1."
+      ],
+      "answer": 3,
+      "explanation": "Text 1 hodisani tasvirlaydi, Text 2 uning mexanizmini (quyosh kompasi) tushuntiradi. \"Learn from older butterflies\" Text 1 ga zid (ular yo'lni oldin bosmagan).",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nCity planners often argue that adding lanes to crowded highways reduces congestion by giving drivers more room.\n\nText 2\nResearch on \"induced demand\" shows that new highway lanes tend to attract additional drivers. Within a few years of an expansion, traffic often returns to its earlier levels.\n\nBased on the texts, how would the author of Text 2 most likely respond to the planners' argument in Text 1?",
+      "options": [
+        "New lanes permanently eliminate congestion in most large cities.",
+        "Any reduction in congestion from new lanes is likely to be only temporary.",
+        "Planners should add new lanes more quickly than they currently do.",
+        "Congestion is caused mainly by poorly timed traffic signals rather than by a lack of lanes."
+      ],
+      "answer": 1,
+      "explanation": "Text 2: yangi yo'laklar yangi haydovchilarni jalb qiladi va tirbandlik qaytadi — ya'ni foyda vaqtinchalik.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nSome linguists argue that young children acquire grammar mainly by imitating the sentences they hear from adults.\n\nText 2\nChildren often produce forms such as \"goed\" and \"mouses,\" which they are unlikely to have heard from adults. Such errors suggest that children actively form general rules and sometimes apply them too broadly.\n\nBased on the texts, how would the author of Text 2 most likely respond to the linguists in Text 1?",
+      "options": [
+        "Children's overgeneralized forms are difficult to explain if imitation is the main way they learn grammar.",
+        "Children learn irregular verbs before regular ones because they closely imitate the adults who speak to them every day.",
+        "Adults frequently use forms such as \"goed\" when they speak to young children.",
+        "Imitation fully explains why children say \"mouses\" instead of \"mice.\""
+      ],
+      "answer": 0,
+      "explanation": "\"Goed\" kabi shakllarni kattalardan eshitmagan — demak taqlid nazariyasi bu xatolarni tushuntira olmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text 1\nSupporters of a four-day workweek trial at several firms report that employees were less stressed and that productivity held steady.\n\nText 2\nCritics of the trial note that the participating firms volunteered and may have been unusually well suited to shorter weeks. Still, the critics acknowledge that employee stress did decline.\n\nBased on the texts, the authors of both texts would most likely agree that",
+      "options": [
+        "the trial's results apply to most other firms.",
+        "productivity fell at the participating firms.",
+        "employees in the trial reported reduced stress.",
+        "the firms were selected at random for the trial."
+      ],
+      "answer": 2,
+      "explanation": "Text 2 ham stress kamayganini tan oladi (\"acknowledge\") — bu ikkala muallifning umumiy fikri.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text 1\nPaleontologist Rosa Lindqvist argues that the small dinosaur known from a handful of fossils as species X was actually a juvenile of the much larger species Y, because X's skull shows features typical of young animals.\n\nText 2\nThin sections of X's limb bones reveal tightly packed growth lines near the outer surface, a pattern that forms only after an animal has stopped growing.\n\nBased on the texts, how would the author of Text 2 most likely respond to Lindqvist's argument?",
+      "options": [
+        "By agreeing that X was a juvenile but questioning whether it belonged to species Y",
+        "By arguing that evidence from bone tissue indicates that the X specimens were fully grown",
+        "By suggesting that the growth lines show X grew faster than species Y did",
+        "By claiming that bones cannot reveal any information about an animal's age"
+      ],
+      "answer": 1,
+      "explanation": "Zich o'sish chiziqlari o'sish to'xtaganini bildiradi — X katta yoshli, ya'ni Y ning bolasi emas. \"Bones cannot reveal age\" Text 2 ning o'z dalili bilan zid.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text 1\nAdvocates of rent control argue that capping rent increases keeps housing affordable for tenants.\n\nText 2\nA study of rent control in one large city found that covered tenants did benefit from stable rents. However, many landlords converted their units to condominiums, shrinking the rental supply and raising rents for tenants in uncovered units.\n\nBased on the texts, how would the author of Text 2 most likely respond to the advocates in Text 1?",
+      "options": [
+        "By rejecting the idea that rent control provides any benefit to tenants at all",
+        "By arguing that rent control increases the overall supply of rental housing",
+        "By agreeing that rent control makes housing more affordable for all renters",
+        "By acknowledging a benefit to some tenants while arguing that the policy may raise costs for other renters"
+      ],
+      "answer": 3,
+      "explanation": "Text 2 qisman rozi (himoyalangan ijarachilar foyda ko'rgan), lekin boshqalar uchun ijara oshganini aytadi — nozik, ikki tomonlama javob.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text 1\nResearchers filmed crows dropping walnuts onto busy roads and retrieving the cracked nuts after cars passed. The researchers concluded that the crows were deliberately using cars as nutcrackers.\n\nText 2\nOther observers have noted that crows also drop walnuts onto roads with no traffic and even onto soft grass, suggesting that dropping nuts may be a general habit rather than a plan involving cars.\n\nBased on the texts, the author of Text 2 would most likely say that the conclusion in Text 1 is",
+      "options": [
+        "premature, because the behavior also occurs in conditions where cars play no role",
+        "supported, because crows drop walnuts only in places where cars are present",
+        "irrelevant, because crows rarely eat walnuts in the wild",
+        "correct, but only for crows that live in large cities with heavy and constant traffic"
+      ],
+      "answer": 0,
+      "explanation": "Mashina yo'q joylarda ham yong'oq tashlanadi — demak \"mashinadan foydalanish\" xulosasi shoshilinch.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text 1\nMany educators claim that taking notes by hand improves memory more than typing does, because writing by hand forces students to summarize ideas rather than copy lectures word for word.\n\nText 2\nIn a replication study, students who typed their notes but were instructed to summarize in their own words remembered as much as students who wrote by hand.\n\nBased on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?",
+      "options": [
+        "By arguing that typing notes improves memory more than handwriting does",
+        "By claiming that summarizing information has no effect on what students remember",
+        "By suggesting that summarizing, rather than handwriting itself, may explain the memory benefit",
+        "By agreeing that handwriting is the only way students can learn to summarize"
+      ],
+      "answer": 2,
+      "explanation": "Yozib emas, terib, lekin xulosalab yozganlar ham bir xil eslagan — demak foyda xulosalashda, qo'lda yozishning o'zida emas.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    }
+  ]
+}

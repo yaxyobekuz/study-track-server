@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1048,
+  "topicName": "Format, vaqt boshqarish; skimming va scanning",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the difference between skimming and scanning?",
+      "options": [
+        "Skimming finds a specific detail; scanning gets the general idea.",
+        "Skimming gets the general idea; scanning finds a specific detail.",
+        "Both mean reading every word slowly.",
+        "Skimming is for listening; scanning is for reading."
+      ],
+      "answer": 1,
+      "explanation": "Skimming — umumiy g'oya uchun tez ko'z yugurtirish; scanning — aniq ma'lumot (son, nom) qidirish.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A question asks: \"In which year was the bridge opened?\" Which technique is most suitable?",
+      "options": [
+        "Scanning for a number",
+        "Skimming the first paragraph",
+        "Reading every sentence twice",
+        "Guessing from the title"
+      ],
+      "answer": 0,
+      "explanation": "Aniq yilni topish — matndan sonni qidirish (scanning).",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Reading section has 35 questions in 60 minutes. If you keep 10 minutes for checking, about how long can you spend per question?",
+      "options": [
+        "about 1.7 minutes",
+        "about 2 minutes",
+        "about 1.4 minutes",
+        "about 3 minutes"
+      ],
+      "answer": 2,
+      "explanation": "Qolgan 50 daqiqa / 35 savol ≈ 1,43 daqiqa.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When skimming a paragraph for its main idea, which parts should you read most carefully?",
+      "options": [
+        "Only the numbers and names",
+        "Only the longest sentence",
+        "Only the words in brackets",
+        "The first and last sentences"
+      ],
+      "answer": 3,
+      "explanation": "Asosiy g'oya odatda paragrafning birinchi (topic sentence) va oxirgi gaplarida bo'ladi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Scan the text: \"The festival runs from 3 to 7 June. Tickets cost £20 on the day or £15 if bought online before 1 June.\" How much is an online ticket bought on 25 May?",
+      "options": [
+        "£15",
+        "£20",
+        "£35",
+        "£5"
+      ],
+      "answer": 0,
+      "explanation": "25 may — 1 iyundan oldin, onlayn narx £15.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Skim the text: \"Cities are planting more trees. Trees cool streets in summer, reduce noise and clean the air. Some councils even pay residents to plant them.\" What is the text mainly about?",
+      "options": [
+        "How councils spend their money",
+        "Why cities are planting trees",
+        "Noise problems in modern cities",
+        "How to plant a tree correctly"
+      ],
+      "answer": 1,
+      "explanation": "Matn shaharlarda daraxt ekish va uning foydalari haqida.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student spends 25 minutes on the first of five reading parts. If the remaining parts take equal time, how long is left for each in a 60-minute test?",
+      "options": [
+        "7 minutes",
+        "8.75 minutes",
+        "12 minutes",
+        "15 minutes"
+      ],
+      "answer": 1,
+      "explanation": "60 − 25 = 35 daqiqa; 35/4 = 8,75 daqiqa — vaqt noto'g'ri taqsimlangani ko'rinadi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are scanning for the word 'reduce' but the text uses different words. Which sentence answers \"How did the company reduce costs?\"",
+      "options": [
+        "\"The company opened a new office in 2020.\"",
+        "\"Staff numbers grew steadily over the year.\"",
+        "\"By switching to solar power, the firm cut its bills.\"",
+        "\"Customers praised the friendly service.\""
+      ],
+      "answer": 2,
+      "explanation": "Scanning paytida sinonimlarni ham qidirish kerak: 'cut its bills' = reduce costs.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Scan the timetable: \"Bus 12: departs 8:15, 9:45, 11:15. Journey time: 40 minutes.\" You must arrive by 10:30. Which is the latest bus you can take?",
+      "options": [
+        "8:15",
+        "11:15",
+        "10:30",
+        "9:45"
+      ],
+      "answer": 3,
+      "explanation": "9:45 + 40 daqiqa = 10:25 (10:30 dan oldin); 11:15 kechikadi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student cannot answer a difficult question after 3 minutes. Given the 60-minute limit for 35 questions, what should they do?",
+      "options": [
+        "Mark a likely answer, move on, and return later if time allows",
+        "Keep working on it until the answer is certain",
+        "Leave the rest of the part unanswered",
+        "Start the whole section again from question 1"
+      ],
+      "answer": 0,
+      "explanation": "O'rtacha vaqt ~1,7 daqiqa; bitta savolga ortiqcha vaqt sarflash boshqalariga vaqt qoldirmaydi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 536,
+  "topicName": "Ch 18: Advanced Geometry & Polygons",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the measure of each interior angle of a regular octagon?",
+      "options": [
+        "120°",
+        "140°",
+        "135°",
+        "144°"
+      ],
+      "answer": 2,
+      "explanation": "Ichki burchaklar yig'indisi 180°·(8 − 2) = 1080°; 1080° / 8 = 135°.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Each exterior angle of a regular polygon measures 24°. How many sides does the polygon have?",
+      "options": [
+        "15",
+        "12",
+        "18",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi burchaklar yig'indisi 360°; 360° / 24° = 15.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The sum of the interior angles of a convex polygon is 1,980°. How many sides does the polygon have?",
+      "options": [
+        "11",
+        "12",
+        "15",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "180°(n − 2) = 1980° → n − 2 = 11 → n = 13.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Four of the interior angles of a pentagon measure 100°, 110°, 95°, and 120°. What is the measure of the fifth angle?",
+      "options": [
+        "65°",
+        "115°",
+        "125°",
+        "105°"
+      ],
+      "answer": 1,
+      "explanation": "Beshburchak yig'indisi 540°; 540° − 425° = 115°.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many diagonals does a decagon (a 10-sided polygon) have?",
+      "options": [
+        "70",
+        "45",
+        "40",
+        "35"
+      ],
+      "answer": 3,
+      "explanation": "n(n − 3)/2 = 10·7/2 = 35. 70 — har diagonal ikki marta sanalgan xato.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Each interior angle of a regular polygon measures 160°. How many sides does the polygon have?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Tashqi burchak 180° − 160° = 20°; 360° / 20° = 18.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A convex polygon has exactly three times as many diagonals as it has sides. How many sides does the polygon have?",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "n(n − 3)/2 = 3n → n − 3 = 6 → n = 9.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The interior angles of a hexagon are in the ratio 2 : 3 : 3 : 4 : 4 : 4. What is the measure of the largest angle?",
+      "options": [
+        "120°",
+        "160°",
+        "144°",
+        "96°"
+      ],
+      "answer": 2,
+      "explanation": "Yig'indi 720°, ulushlar 20 ta → 1 ulush 36°; eng katta 4·36° = 144°.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Each interior angle of a regular polygon is 5 times as large as each of its exterior angles. How many sides does the polygon have?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Ichki + tashqi = 180°, ya'ni 6x = 180°, x = 30°; n = 360° / 30° = 12.",
+      "source": "College Panda Math, Ch 18"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In regular hexagon ABCDEF, diagonal AC is drawn. What is the measure of angle BAC?",
+      "options": [
+        "60°",
+        "45°",
+        "20°",
+        "30°"
+      ],
+      "answer": 3,
+      "explanation": "Ichki burchak B = 120°; ABC teng yonli (AB = BC), shuning uchun BAC = (180° − 120°)/2 = 30°.",
+      "source": "College Panda Math, Ch 18"
+    }
+  ]
+}

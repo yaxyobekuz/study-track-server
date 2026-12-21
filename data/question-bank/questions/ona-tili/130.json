@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 130,
+  "topicName": "Publitsistik matn mashqlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Maqoladan parcha: \"Shahrimizda so'nggi yillarda velosipedchilar soni keskin oshdi. Biroq maxsus yo'laklar hamon yetishmaydi. Mutasaddilar bu masalaga qachon jiddiy e'tibor qaratadi?\" Muallifning asosiy maqsadi nima?",
+      "options": [
+        "Shahardagi velosipedchilar sonini aniq statistikada ko'rsatish",
+        "Velosiped haydash qoidalarini tushuntirib berish",
+        "O'quvchilarni velosiped sotib olishga undash",
+        "Velosiped yo'laklari yetishmasligiga e'tibor qaratish"
+      ],
+      "answer": 3,
+      "explanation": "Muallif muammoni ko'tarib, ritorik savol bilan mas'ullarni e'tibor berishga chaqirmoqda.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maqoladan parcha: \"Shahrimizdagi 40 ta maktabdan faqat 6 tasining sport zali talabga javob beradi. Bunday sharoitda bolalardan olimpiya chempionlari chiqishini kutish soddalik emasmi?\" Muallif fikrini qanday asoslagan?",
+      "options": [
+        "Mutaxassis so'zini iqtibos qilib, fikrini tasdiqlagan",
+        "Statistik faktga tayanib, ritorik savol bilan xulosaga undagan",
+        "Shaxsiy hayotidan voqea hikoya qilib, o'quvchini ta'sirlantirgan",
+        "Ilmiy ta'rif berib, sport atamalarini izohlab chiqqan"
+      ],
+      "answer": 1,
+      "explanation": "Muallif aniq raqam (40 tadan 6 tasi) keltirib, javobi ayon savol bilan o'quvchini xulosaga olib keladi; iqtibos, shaxsiy hikoya va ta'rif matnda yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Xabar: \"1) Kecha viloyat markazida yangi kutubxona ochildi. 2) Uning fondida 50 ming nusxa kitob bor. 3) Shubhasiz, bu shahrimizning eng go'zal binosidir. 4) Kutubxona har kuni 9:00 dan 20:00 gacha ishlaydi.\" Qaysi gap fakt emas, muallifning shaxsiy fikri?",
+      "options": [
+        "1-gap",
+        "2-gap",
+        "3-gap",
+        "4-gap"
+      ],
+      "answer": 2,
+      "explanation": "\"Eng go'zal\" — tekshirib bo'lmaydigan baho; qolgan gaplarda tekshiriladigan ma'lumot (sana, son, ish vaqti) bor.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maqola mazmuni: yosh fermer tomchilatib sug'orish usulini qo'llab, avvalgiga nisbatan 40 foiz kam suv sarflagan va hosilni saqlab qolgan. Maqolaga eng mos sarlavhani tanlang.",
+      "options": [
+        "Tomchi suvda katta tejam",
+        "Qishloq xo'jaligining qisqa tarixi",
+        "Suv tanqisligi butun dunyoda",
+        "Yoshlar sportga qiziqmoqda"
+      ],
+      "answer": 0,
+      "explanation": "Sarlavha maqolaning aniq mavzusini — tomchilatib sug'orish orqali suvni tejashni aks ettirishi kerak.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Maqolada daraxtlarni kesish tanqid qilinib, shunday gap keltirilgan: \"Ming yillik chinorni kesib tashlaganlar uni qayta o'stira oladimi?\" Bu savolning vazifasi nima?",
+      "options": [
+        "O'quvchidan aniq va batafsil javob kutish",
+        "O'quvchini o'ylashga undab, muallif pozitsiyasini kuchaytirish",
+        "Matnga ilmiy aniqlik va xolislik berish",
+        "Maqoladagi raqamlarni o'quvchiga tekshirtirish"
+      ],
+      "answer": 1,
+      "explanation": "Bu ritorik savol: javobi ayon (\"yo'q\"), u javob kutmaydi, balki ta'sirchanlikni oshirib, fikrni kuchaytiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parcha: \"Men hozir Navro'z sayilining qoq markazida turibman. Atrofda karnay-surnay sadosi, sumalak qozonlari yonida navbat kutayotgan ayollar... Mana, kurash davrasida birinchi bellashuv boshlanmoqda!\" Parcha qaysi publitsistik janrga xos?",
+      "options": [
+        "Intervyu",
+        "Taqriz",
+        "Feleton",
+        "Reportaj"
+      ],
+      "answer": 3,
+      "explanation": "Jurnalist voqea joyida turib, ko'rgan-eshitganini \"hozir\" ruhida jonli bayon qilmoqda — bu reportaj; intervyu savol-javob, taqriz asarga baho, feleton kinoyali tanqid.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Maqola muallifi yangi savdo markazi haqida faqat uning afzalliklarini yozib, mahalla aholisining shovqin va tirbandlik haqidagi shikoyatlarini umuman tilga olmagan. O'quvchi bu maqolaga qanday yondashishi to'g'ri?",
+      "options": [
+        "Matnda faqat faktlar borligi uchun u to'liq xolis hisoblanadi",
+        "Shikoyatlar yozilmagani ular mavjud emasligini isbotlaydi",
+        "Matn bir tomonlama, xulosani boshqa manbalar bilan solishtirish kerak",
+        "Afzalliklar ko'p sanalgani maqolani ilmiy matnga aylantiradi"
+      ],
+      "answer": 2,
+      "explanation": "Faqat bir tomon dalillari keltirilgan matn xolis emas; tanqidiy o'quvchi boshqa nuqtai nazarlarni ham izlaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maqoladan: \"So'rovnomada qatnashgan 1000 nafar yoshning 62 foizi bo'sh vaqtini telefon bilan o'tkazishini aytgan. Kitob o'qishni esa atigi 9 foizi tilga olgan.\" Kitob o'qishni tilga olganlar necha nafar?",
+      "options": [
+        "90 nafar",
+        "62 nafar",
+        "620 nafar",
+        "9 nafar"
+      ],
+      "answer": 0,
+      "explanation": "1000 ning 9 foizi: 1000 · 0,09 = 90 nafar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi xatboshi yangilik maqolasining birinchi xatboshisi (lid) sifatida eng mos?",
+      "options": [
+        "Ilm-fan azaldan insoniyat taraqqiyotining asosiy harakatlantiruvchi kuchi bo'lib kelgan.",
+        "Anjuman haqida yana ko'p gapirish mumkin, buni keyingi sonlarimizda davom ettiramiz.",
+        "Men bolaligimda olim bo'lishni orzu qilardim, bu orzu hamon yuragimda yashaydi.",
+        "Kecha Samarqandda xalqaro ilmiy anjuman ochildi, unda 30 davlatdan olimlar qatnashmoqda."
+      ],
+      "answer": 3,
+      "explanation": "Lid voqeaning eng muhim ma'lumotini — nima, qachon, qayerda, kim — darhol beradi; qolganlari umumiy mulohaza, yakun va shaxsiy xotira.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Maqoladan: \"Ajoyib! Yo'l ta'mirlandi-yu, ikki haftada yana chuqurlar paydo bo'ldi. Pudratchilarimizning \"mahorati\"ga tan bermay iloj yo'q.\" Muallifning munosabati qanday?",
+      "options": [
+        "Pudratchilar mahoratini chin dildan maqtamoqda",
+        "Ta'mirning tezligidan mamnunligini bildirmoqda",
+        "Ta'mir sifatsizligini kinoya bilan tanqid qilmoqda",
+        "Voqeaga mutlaqo betaraf qarab, faqat quruq xabar bermoqda"
+      ],
+      "answer": 2,
+      "explanation": "\"Ajoyib!\" va qo'shtirnoqdagi \"mahorati\" teskari ma'noda — kinoya; ikki haftada buzilgan yo'l sifatsiz ishni ko'rsatadi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

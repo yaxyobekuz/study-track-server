@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 33,
+  "topicName": "Qisqa ko'paytirish formulalari (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ko'phad shaklida yozing: (3x − 2y)^2",
+      "options": [
+        "9x^2 − 12xy − 4y^2",
+        "9x^2 − 6xy + 4y^2",
+        "9x^2 − 4y^2",
+        "9x^2 − 12xy + 4y^2"
+      ],
+      "answer": 3,
+      "explanation": "(a − b)^2 = a^2 − 2ab + b^2: (3x)^2 − 2·3x·2y + (2y)^2 = 9x^2 − 12xy + 4y^2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodani soddalashtiring: (2a + 5)(2a − 5) − (2a − 1)^2",
+      "options": [
+        "−26",
+        "−4a − 24",
+        "4a − 24",
+        "4a − 26"
+      ],
+      "answer": 3,
+      "explanation": "(2a + 5)(2a − 5) = 4a^2 − 25; (2a − 1)^2 = 4a^2 − 4a + 1; ayirma 4a − 26.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qisqa ko'paytirish formulasidan foydalanib hisoblang: 103 · 97",
+      "options": [
+        "9999",
+        "9991",
+        "10 009",
+        "9981"
+      ],
+      "answer": 1,
+      "explanation": "103 · 97 = (100 + 3)(100 − 3) = 100^2 − 3^2 = 10 000 − 9 = 9991.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x + 1/x = 5 bo'lsa, x^2 + 1/x^2 ning qiymatini toping.",
+      "options": [
+        "25",
+        "23",
+        "27",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "(x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25 ⇒ x^2 + 1/x^2 = 23.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a + b = 7 va ab = 10 bo'lsa, (a − b)^2 ning qiymatini toping.",
+      "options": [
+        "89",
+        "29",
+        "9",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "(a − b)^2 = (a + b)^2 − 4ab = 49 − 40 = 9.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x^2 − 6x + 14 ifodaning eng kichik qiymatini toping.",
+      "options": [
+        "5",
+        "14",
+        "3",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "x^2 − 6x + 14 = (x − 3)^2 + 5; (x − 3)^2 ≥ 0, shuning uchun eng kichik qiymat 5 (x = 3 da).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodani soddalashtiring: (x + 3)^2 − (x − 3)^2",
+      "options": [
+        "2x^2 + 18",
+        "6x",
+        "12x",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "(x^2 + 6x + 9) − (x^2 − 6x + 9) = 12x.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x − 2y + 1)^2 ko'phad shaklida yozilganda xy oldidagi koeffitsiyent nechaga teng?",
+      "options": [
+        "−4",
+        "−2",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "(x − 2y + 1)^2 = x^2 + 4y^2 + 1 − 4xy + 2x − 4y; xy oldida −4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tenglik ayniyat bo'lishi uchun yulduzchalar o'rniga qaysi birhadlarni qo'yish kerak: (3x + *)^2 = 9x^2 + 24xy + *",
+      "options": [
+        "8y va 64y^2",
+        "4y va 16y^2",
+        "4y va 8y^2",
+        "12y va 144y^2"
+      ],
+      "answer": 1,
+      "explanation": "2 · 3x · B = 24xy ⇒ B = 4y; oxirgi had B^2 = 16y^2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: (2 + 1)(2^2 + 1)(2^4 + 1)(2^8 + 1)",
+      "options": [
+        "2^15 − 1",
+        "2^16 + 1",
+        "2^16 − 1",
+        "2^32 − 1"
+      ],
+      "answer": 2,
+      "explanation": "Ifodani (2 − 1) = 1 ga ko'paytiramiz va (a − b)(a + b) = a^2 − b^2 ni ketma-ket qo'llaymiz: (2^2 − 1)(2^2 + 1)... = 2^16 − 1.",
+      "source": "IDC 1"
+    }
+  ]
+}

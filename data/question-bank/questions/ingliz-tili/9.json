@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 9,
+  "topicName": "Intervyu va Everyday English",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You want to ask a stranger a question in the street. What do you say first?",
+      "options": [
+        "Excuse me!",
+        "Thank you!",
+        "Goodbye!",
+        "I don't understand!"
+      ],
+      "answer": 0,
+      "explanation": "\"Excuse me!\" is the polite way to get a stranger's attention; the others do not start a question.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are late for the lesson. What do you say to the teacher?",
+      "options": [
+        "Excuse me, goodbye.",
+        "I don't understand you.",
+        "I'm sorry I'm late.",
+        "Fine, thanks."
+      ],
+      "answer": 2,
+      "explanation": "Kechikkanda uzr so'raladi: \"I'm sorry I'm late.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your teacher says a new word. You don't know what it means. What do you say?",
+      "options": [
+        "I'm sorry, I'm late.",
+        "I'm sorry, I don't understand.",
+        "Excuse me, goodbye.",
+        "Good morning, teacher."
+      ],
+      "answer": 1,
+      "explanation": "Tushunmaganda \"I don't understand\" deyiladi.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Interviewer: Where are you from?\nBand: ___",
+      "options": [
+        "We're Liverpool from.",
+        "We from Liverpool.",
+        "Our from Liverpool.",
+        "We're from Liverpool."
+      ],
+      "answer": 3,
+      "explanation": "Guruh o'zi haqida \"we\" + are: We're from Liverpool.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Interviewer: ___?\nSinger: I'm twenty-four.",
+      "options": [
+        "How old you are",
+        "How old are you",
+        "How are you",
+        "What are you"
+      ],
+      "answer": 1,
+      "explanation": "Yosh so'raladi: \"How old are you?\"; \"How are you?\" — ahvol so'rash.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Excuse me, are you Mr Brown?\nB: No, I'm not. I'm Mr White.\nA: ___",
+      "options": [
+        "Yes, I am.",
+        "Good morning, Mr Brown.",
+        "Oh, you're Mr Brown.",
+        "Oh, I'm sorry."
+      ],
+      "answer": 3,
+      "explanation": "Odamni adashtirib yuborganda uzr so'raladi: \"Oh, I'm sorry.\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A tourist speaks to you in French. You don't speak French. What is the best answer?",
+      "options": [
+        "Excuse me, I'm fine.",
+        "I'm sorry, I'm late.",
+        "I'm sorry, I don't understand.",
+        "Yes, I understand."
+      ],
+      "answer": 2,
+      "explanation": "Tilni bilmasangiz, muloyim tarzda \"I'm sorry, I don't understand\" deysiz.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: ___ names?\nBand: I'm Rick, and this is Jo.",
+      "options": [
+        "What are your",
+        "What is your",
+        "What your are",
+        "Who your"
+      ],
+      "answer": 0,
+      "explanation": "\"names\" ko'plikda, shuning uchun \"What are your names?\"",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the interview.\nInterviewer: Are you all from London?\nMia: No, we aren't. I'm from London, but Dan and Leo are from Manchester.\nWhich sentence is TRUE?",
+      "options": [
+        "All the band are from London.",
+        "Mia is from Manchester.",
+        "Two people in the band are from Manchester.",
+        "Dan is from London."
+      ],
+      "answer": 2,
+      "explanation": "Mia — Londondan, Dan va Leo (ikki kishi) — Manchesterdan.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: Is your music popular in Japan?\nBand: ___",
+      "options": [
+        "Yes, it is. It's very popular.",
+        "Yes, it's. It's very popular.",
+        "Yes, they are. They're popular.",
+        "Yes, we is. It's popular."
+      ],
+      "answer": 0,
+      "explanation": "\"Music\" = it; ijobiy qisqa javob qisqartirilmaydi: \"Yes, it is.\"",
+      "source": "New Headway Beginner, Unit 3"
+    }
+  ]
+}

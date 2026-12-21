@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 3,
+  "topicName": "Salomlashish va tanishish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Hi, I'm Tom. What's ___ name?\nB: My name's Lucy.",
+      "options": [
+        "my",
+        "you",
+        "your",
+        "I"
+      ],
+      "answer": 2,
+      "explanation": "Suhbatdoshning ismini so'rayapmiz, shuning uchun egalik olmoshi \"your\" kerak; \"you\" va \"I\" ot oldidan ishlatilmaydi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria, ___ is Peter. He's my friend.",
+      "options": [
+        "this",
+        "I",
+        "my",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "Boshqa odamni tanishtirganda \"This is ...\" deyiladi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hi! I ___ Kate and this ___ Sam.",
+      "options": [
+        "is / am",
+        "are / is",
+        "am / are",
+        "am / is"
+      ],
+      "answer": 3,
+      "explanation": "\"I\" bilan \"am\", \"this\" bilan \"is\" ishlatiladi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the short form of \"What is your name?\"",
+      "options": [
+        "Whats your name?",
+        "What's your name?",
+        "What're your name?",
+        "What'your name?"
+      ],
+      "answer": 1,
+      "explanation": "\"What is\" qisqargan shakli \"What's\" — apostrof \"i\" harfi o'rnida turadi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Hello, I'm Jack.\nB: ___",
+      "options": [
+        "Hi, Jack. You're Lily.",
+        "Hi, Jack. My Lily.",
+        "Hi, Jack. I'm Lily.",
+        "Hi, Jack. I Lily am."
+      ],
+      "answer": 2,
+      "explanation": "O'zini tanishtirish uchun \"I'm + ism\" ishlatiladi; boshqa variantlarda fe'l yoki tartib xato.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "You is my friend.",
+        "You are my friend.",
+        "You am my friend.",
+        "You're is my friend."
+      ],
+      "answer": 1,
+      "explanation": "\"You\" bilan faqat \"are\" ishlatiladi; \"You're\" ichida \"are\" bor, yana \"is\" qo'shilmaydi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which part of this sentence is wrong?\n\"Hello, I'm Rosa. This are my friend, Dan.\"",
+      "options": [
+        "This are",
+        "Hello",
+        "I'm",
+        "my friend"
+      ],
+      "answer": 0,
+      "explanation": "\"This\" birlikda, shuning uchun \"This is\" bo'lishi kerak.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What's your name?\nB: ___\nWhich answer is NOT correct?",
+      "options": [
+        "My name's Emma.",
+        "I'm Emma.",
+        "Emma.",
+        "Your name is Emma."
+      ],
+      "answer": 3,
+      "explanation": "B o'z ismini aytishi kerak, shuning uchun \"My name\" yoki \"I'm\"; \"Your name is Emma\" ma'no jihatdan noto'g'ri.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of sentences is correct?",
+      "options": [
+        "I'm Kim. I name is Kim.",
+        "I'm Kim. My name is Kim.",
+        "My Kim. I'm name Kim.",
+        "I am Kim. Me name is Kim."
+      ],
+      "answer": 1,
+      "explanation": "\"I'm\" = I am, ot oldidan egalik olmoshi \"my\" keladi; \"I name\", \"Me name\" xato.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hello. ___ Peter. And ___ is my friend, Ann.",
+      "options": [
+        "My / this",
+        "I'm / my",
+        "I'm / this",
+        "Am / this"
+      ],
+      "answer": 2,
+      "explanation": "O'zini \"I'm\" bilan tanishtiradi, do'stini esa \"this is\" bilan ko'rsatadi.",
+      "source": "New Headway Beginner, Unit 1"
+    }
+  ]
+}

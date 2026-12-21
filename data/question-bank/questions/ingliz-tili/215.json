@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 215,
+  "topicName": "Yozish: An informal email; A video message or informal email.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most suitable opening for an informal email to a friend?",
+      "options": [
+        "Dear Sir or Madam,",
+        "To whom it may concern,",
+        "Dear Mr Karimov,",
+        "Hi Jasur,"
+      ],
+      "answer": 3,
+      "explanation": "Do'stga norasmiy xat 'Hi + ism' bilan boshlanadi; qolganlari rasmiy murojaatlar.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best ending for an informal email to a friend?",
+      "options": [
+        "Yours faithfully, Madina",
+        "Write soon! Love, Madina",
+        "Yours sincerely, Ms Madina",
+        "Kind regards from the manager"
+      ],
+      "answer": 1,
+      "explanation": "'Write soon! Love,' - norasmiy yakun; 'Yours faithfully/sincerely' rasmiy xatlarda ishlatiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most natural start to a reply to a friend's email?",
+      "options": [
+        "I am writing to inform you about my school.",
+        "Please find attached my application form.",
+        "Thanks for your email. It's great to hear from you!",
+        "With reference to your letter of 5 May..."
+      ],
+      "answer": 2,
+      "explanation": "Do'stning xatiga javob minnatdorchilik bilan boshlanadi; qolganlari rasmiy uslub.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most typical of the style of an informal email?",
+      "options": [
+        "I'm in Year 8 now and I've got lots of new friends.",
+        "I am writing to request information regarding your school.",
+        "We would be grateful for a reply at your earliest convenience.",
+        "It is hereby confirmed that the student attends Year 8."
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy xatda qisqartmalar (I'm, I've) va oddiy so'zlar ishlatiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best word: 'I love my new school, ___ I don't like getting up so early.'",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "or"
+      ],
+      "answer": 0,
+      "explanation": "Ikki qarama-qarshi fikr 'but' bilan bog'lanadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence would most naturally come LAST, just before the signature?",
+      "options": [
+        "Thanks for your email! Your news is great.",
+        "My school is quite big and it has got a library.",
+        "Anyway, I have to go now. Tell me about your school!",
+        "In my free time I usually play basketball."
+      ],
+      "answer": 2,
+      "explanation": "Xat oxirida xayrlashuv va javob so'rash keladi; qolganlari boshlanish yoki asosiy qism gaplari.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are recording a VIDEO MESSAGE for a new e-pal. Which opening is most suitable?",
+      "options": [
+        "Dear Tom, I am writing this letter to tell you about me.",
+        "Hi Tom! It's me, Laylo, from Samarkand. Here's my video!",
+        "Yours faithfully, Laylo from Samarkand, Uzbekistan.",
+        "To the e-pal: this document describes my life."
+      ],
+      "answer": 1,
+      "explanation": "Video xabarda jonli, norasmiy salomlashuv mos; 'writing this letter' va 'document' video uchun to'g'ri kelmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in an informal email has a grammar mistake?",
+      "options": [
+        "We usually meet after school.",
+        "On Fridays I have basketball practice.",
+        "I never go to bed late on school days.",
+        "My best friend live near my house."
+      ],
+      "answer": 3,
+      "explanation": "Uchinchi shaxs birlikda 'lives' bo'lishi kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend asks in his email: 'What do you do at the weekend?' Which sentence answers his question best?",
+      "options": [
+        "I am fifteen and I live in Bukhara with my family.",
+        "On Saturdays I usually go to the park with my friends.",
+        "My school starts at eight o'clock every morning.",
+        "My favourite subject at school is English."
+      ],
+      "answer": 1,
+      "explanation": "Savol dam olish kunlari odatiy mashg'ulot haqida; faqat shu gap unga javob beradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your email: which sentence uses capital letters correctly?",
+      "options": [
+        "On mondays we play football in the park.",
+        "My friend Ali speaks russian very well.",
+        "On Mondays I have English and history.",
+        "Every evening i read a book in bed."
+      ],
+      "answer": 2,
+      "explanation": "Hafta kunlari, tillar va 'I' bosh harf bilan yoziladi (Mondays, Russian, I); 'history' kabi fanlar kichik harf bilan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

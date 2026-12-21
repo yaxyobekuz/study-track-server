@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 161,
+  "topicName": "Trigonometrik tengsizliklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "sin x > 1/2 tengsizlikni yeching.",
+      "options": [
+        "π/3 + 2πn < x < 2π/3 + 2πn",
+        "π/6 + 2πn < x < 5π/6 + 2πn",
+        "−π/6 + 2πn < x < π/6 + 2πn",
+        "π/6 + πn < x < 5π/6 + πn"
+      ],
+      "answer": 1,
+      "explanation": "Birlik aylanada sin x = 1/2 nuqtalari π/6 va 5π/6; ular orasidagi yoyda sinus 1/2 dan katta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "cos x ≤ −√2/2 tengsizlikni yeching.",
+      "options": [
+        "π/4 + 2πn ≤ x ≤ 7π/4 + 2πn",
+        "3π/4 + πn ≤ x ≤ 5π/4 + πn",
+        "3π/4 + 2πn ≤ x ≤ 5π/4 + 2πn",
+        "−3π/4 + 2πn ≤ x ≤ 3π/4 + 2πn"
+      ],
+      "answer": 2,
+      "explanation": "cos x = −√2/2 nuqtalari 3π/4 va 5π/4; chap yoyda kosinus −√2/2 dan kichik.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "tg x ≥ √3 tengsizlikni yeching.",
+      "options": [
+        "π/3 + πn ≤ x ≤ π/2 + πn",
+        "π/6 + πn ≤ x < π/2 + πn",
+        "π/3 + 2πn ≤ x < π/2 + 2πn",
+        "π/3 + πn ≤ x < π/2 + πn"
+      ],
+      "answer": 3,
+      "explanation": "tg x o'suvchi, davri π; tg(π/3) = √3, x = π/2 + πn da tangens aniqlanmagan.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ctg x < −1 tengsizlikni yeching.",
+      "options": [
+        "3π/4 + πn < x < π + πn",
+        "π/4 + πn < x < π/2 + πn",
+        "πn < x < 3π/4 + πn",
+        "3π/4 + 2πn < x < π + 2πn"
+      ],
+      "answer": 0,
+      "explanation": "ctg x kamayuvchi, davri π; ctg(3π/4) = −1, x → π da ctg x → −∞.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin x·cos x > 1/4 tengsizlikni yeching.",
+      "options": [
+        "π/6 + πn < x < 5π/6 + πn",
+        "π/12 + 2πn < x < 5π/12 + 2πn",
+        "π/12 + πn < x < 5π/12 + πn",
+        "π/24 + πn < x < 5π/24 + πn"
+      ],
+      "answer": 2,
+      "explanation": "sin x·cos x = sin 2x / 2, demak sin 2x > 1/2 → π/6 + 2πn < 2x < 5π/6 + 2πn.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "cos 2x ≥ 1/2 tengsizlikning [0; 2π] kesmadagi yechimlari tashkil qilgan oraliqlar uzunliklari yig'indisini toping.",
+      "options": [
+        "π/3",
+        "4π/3",
+        "π/2",
+        "2π/3"
+      ],
+      "answer": 3,
+      "explanation": "−π/3 + 2πn ≤ 2x ≤ π/3 + 2πn → −π/6 + πn ≤ x ≤ π/6 + πn: har π davrda uzunlik π/3, [0; 2π] da 2π/3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2sin^2 x − sin x − 1 < 0 tengsizlikni yeching.",
+      "options": [
+        "−π/6 + 2πn < x < 7π/6 + 2πn, x ≠ π/2 + 2πn",
+        "−π/6 + 2πn < x < 7π/6 + 2πn",
+        "π/6 + 2πn < x < 5π/6 + 2πn",
+        "7π/6 + 2πn < x < 11π/6 + 2πn"
+      ],
+      "answer": 0,
+      "explanation": "(2sin x + 1)(sin x − 1) < 0 → −1/2 < sin x < 1. sin x = 1 bo'lgan x = π/2 + 2πn nuqta chiqarib tashlanadi.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sin x + cos x > 1 tengsizlikni yeching.",
+      "options": [
+        "πn < x < π/2 + πn",
+        "2πn < x < π/2 + 2πn",
+        "π/4 + 2πn < x < 3π/4 + 2πn",
+        "−π/4 + 2πn < x < π/4 + 2πn"
+      ],
+      "answer": 1,
+      "explanation": "√2·sin(x + π/4) > 1 → π/4 + 2πn < x + π/4 < 3π/4 + 2πn → 2πn < x < π/2 + 2πn.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sin x > cos x tengsizlikni qanoatlantiruvchi [0; 2π] kesmadagi butun sonlar nechta?",
+      "options": [
+        "2",
+        "4",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "sin(x − π/4) > 0 → π/4 < x < 5π/4 ≈ 3,93 (bu kesmada). Butun sonlar: 1, 2, 3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "cos x > sin^2 x tengsizlikni yeching. (α = arccos((√5 − 1)/2))",
+      "options": [
+        "α + 2πn < x < 2π − α + 2πn",
+        "−α + πn < x < α + πn",
+        "−α + 2πn < x < α + 2πn",
+        "−α + 2πn ≤ x ≤ α + 2πn"
+      ],
+      "answer": 2,
+      "explanation": "sin^2 x = 1 − cos^2 x: cos^2 x + cos x − 1 > 0 → cos x > (√5 − 1)/2 (ikkinchi ildiz −1 dan kichik).",
+      "source": "IDC 3"
+    }
+  ]
+}

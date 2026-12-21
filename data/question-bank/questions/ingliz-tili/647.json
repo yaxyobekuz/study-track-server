@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 647,
+  "topicName": "Gapirish: Negotiating; Talking about dream jobs; Answering questions. | Exam success: Negotiating and collaborating.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a collaborative task, which phrase is used to make a suggestion?",
+      "options": [
+        "What do you mean by that, exactly?",
+        "How about we choose the second option?",
+        "I'm afraid I can't agree with you there.",
+        "So, to sum up, we've decided on this."
+      ],
+      "answer": 1,
+      "explanation": "'How about...?' — taklif; qolganlari rozi bo'lmaslik, aniqlashtirish va xulosa.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your partner says: 'I think the poster should be bright red.' Which response expresses partial agreement?",
+      "options": [
+        "I see what you mean, but it might be too bold.",
+        "Sorry, could you say that again?",
+        "Absolutely, that's exactly what I think.",
+        "No way, I honestly think that's a terrible idea."
+      ],
+      "answer": 0,
+      "explanation": "'I see what you mean, but...' — qisman rozilik; qolganlari to'liq rozilik, keskin rad va qayta so'rash.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The examiner asks a difficult question. Which phrase helps you gain time to think?",
+      "options": [
+        "Would you agree with me on that?",
+        "That's an interesting question. Let me think...",
+        "I'm sorry, I didn't quite catch that.",
+        "In conclusion, I'd say it really depends on the person."
+      ],
+      "answer": 1,
+      "explanation": "'Let me think...' — o'ylash uchun vaqt yutish; 'didn't catch that' — qayta so'rash.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence offers a compromise in a negotiation?",
+      "options": [
+        "You must work on Saturdays, and that's my final word on it.",
+        "Could you tell me more about the Saturdays?",
+        "I'd rather not discuss Saturdays right now.",
+        "If you work on Saturdays, you can leave early on Fridays."
+      ],
+      "answer": 3,
+      "explanation": "Kelishuv (compromise) — ikki tomon ham nimadir beradi: 'If you..., you can...'.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Talking about your dream job, which sentence is grammatically correct?",
+      "options": [
+        "If I can choose any job, I'd be a marine biologist.",
+        "If I could chose any job, I'd be a marine biologist.",
+        "If I could choose any job, I'd be a marine biologist.",
+        "If I would choose any job, I'd be a marine biologist."
+      ],
+      "answer": 2,
+      "explanation": "Tasavvuriy holat — second conditional: If + past simple (could choose), would + fe'l.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a collaborative task, you want to invite your partner's opinion. Which phrase do you use?",
+      "options": [
+        "So, we've agreed on this one.",
+        "Let's move on to the next one.",
+        "What's your view on this one?",
+        "I'm absolutely sure I'm right."
+      ],
+      "answer": 2,
+      "explanation": "Sherikning fikrini so'rash — 'What's your view...?'; qolganlari mavzuni almashtirish, qat'iy fikr va xulosa.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is used to reach a final decision at the end of a discussion?",
+      "options": [
+        "Why don't we look at each option first?",
+        "I'm not sure I follow you, I'm afraid.",
+        "What do you think about the first one?",
+        "So, shall we go for the cheaper option, then?"
+      ],
+      "answer": 3,
+      "explanation": "'So, shall we go for... then?' — yakuniy qarorga kelish; variantlarni ko'rib chiqish taklifi esa muhokama boshlanishi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is used to concede a point during a negotiation?",
+      "options": [
+        "Fair enough, you've got a point there.",
+        "Could you put that another way?",
+        "That's completely out of the question.",
+        "Let's get back to the main issue."
+      ],
+      "answer": 0,
+      "explanation": "Concede — sherikning dalilini tan olish: 'Fair enough, you've got a point'.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Partner: 'We can only afford one prize.' You: '____, but what if we asked a local business to sponsor a second one?'",
+      "options": [
+        "That's up to you",
+        "I take your point",
+        "I couldn't agree less",
+        "Let me finish first"
+      ],
+      "answer": 1,
+      "explanation": "'I take your point, but...' — fikrni tan olib, muqobil taklif kiritish; 'couldn't agree less' — mutlaqo rozi emaslik, 'but' bilan mantiqsiz.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You don't understand the examiner's question at all. Which response is appropriate?",
+      "options": [
+        "Sorry, could you rephrase the question?",
+        "Let me think about that for a moment.",
+        "That's a good point, I suppose.",
+        "To be honest, I'd rather not say."
+      ],
+      "answer": 0,
+      "explanation": "Savolni tushunmaganda uni boshqacha so'rashni iltimos qilinadi; 'Let me think' — tushunilgan savolga vaqt yutish.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 64,
+  "topicName": "Lug'at: Countries; Nationalities; The family.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which country - nationality pair is correct?",
+      "options": [
+        "Poland - Polish",
+        "Sweden - Swiss",
+        "Portugal - Portugalian",
+        "Wales - Walish"
+      ],
+      "answer": 0,
+      "explanation": "Polsha (Poland) fuqarosi - Polish. Swiss Shveytsariyaga tegishli, Portugal millati Portuguese.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yuki and Haruto are from Tokyo. They are ___.",
+      "options": [
+        "Japan",
+        "Chinese",
+        "Japanese",
+        "Japanish"
+      ],
+      "answer": 2,
+      "explanation": "Tokio Yaponiyada; millat so'zi - Japanese (Japan - davlat nomi).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My uncle and aunt have a daughter. She is my ___.",
+      "options": [
+        "niece",
+        "sister",
+        "cousin",
+        "granddaughter"
+      ],
+      "answer": 2,
+      "explanation": "Xolam/amakimning qizi - cousin (amakivachcha/xolavachcha).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My aunt and uncle have a son. He is my ___.",
+      "options": [
+        "nephew",
+        "brother",
+        "grandson",
+        "cousin"
+      ],
+      "answer": 3,
+      "explanation": "Xola/amaki farzandi - cousin (amakivachcha/xolavachcha).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which family word can be for a boy OR a girl?",
+      "options": [
+        "nephew",
+        "cousin",
+        "aunt",
+        "uncle"
+      ],
+      "answer": 1,
+      "explanation": "Cousin ham o'g'il, ham qiz uchun ishlatiladi; qolganlari faqat bitta jinsga tegishli.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Rome is an Italy city.",
+        "Berlin is a Germany city.",
+        "Madrid is a Spanish country.",
+        "Paris is a French city."
+      ],
+      "answer": 3,
+      "explanation": "Ot oldida sifat - millat so'zi (French) keladi; Madrid esa davlat emas, shahar.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My dad has one sister and no brothers. His sister has two children. My dad is their ___.",
+      "options": [
+        "uncle",
+        "cousin",
+        "grandfather",
+        "nephew"
+      ],
+      "answer": 0,
+      "explanation": "Dadamning singlisining bolalari uchun dadam - uncle (ota yoki onaning akasi/ukasi).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which country - nationality pair is WRONG?",
+      "options": [
+        "the UK - British",
+        "Spain - Spanish",
+        "Switzerland - Swedish",
+        "Mexico - Mexican"
+      ],
+      "answer": 2,
+      "explanation": "Shveytsariya millati - Swiss; Swedish - Shvetsiya (Sweden) millati. Qolgan juftliklar to'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ali has two sisters and no brothers. How many children have his parents got?",
+      "options": [
+        "three daughters and no sons",
+        "two daughters and no sons",
+        "one daughter and two sons",
+        "two daughters and one son"
+      ],
+      "answer": 3,
+      "explanation": "Alining o'zi - o'g'il (son), ikki opa-singlisi - daughters.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Carlos is from Buenos Aires. He speaks Spanish, but he isn't Spanish. He is ___.",
+      "options": [
+        "Argentina",
+        "Argentinian",
+        "Spain",
+        "Brazilian"
+      ],
+      "answer": 1,
+      "explanation": "Buenos-Ayres Argentinada; millat - Argentinian. Til (Spanish) millatni bildirmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

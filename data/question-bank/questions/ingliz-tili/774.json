@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 774,
+  "topicName": "Gapirish: Personal interviews; The importance of friends; Fraternities and sororities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Examiner: \"Who has had the greatest influence on your life?\"\nWhich is the best way to start if you need time to think?",
+      "options": [
+        "For instance, my uncle, because he taught me lots of things.",
+        "Hmm, let me think about that for a second.",
+        "That's a strange question.",
+        "I don't know."
+      ],
+      "answer": 1,
+      "explanation": "\"Let me think about that for a second\" — Speaking bank'dagi vaqt yutish (playing for time) iborasi.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression do we use to ADD AN EXAMPLE in a personal interview?",
+      "options": [
+        "As far as I'm concerned,",
+        "To my mind,",
+        "For instance,",
+        "Let me see,"
+      ],
+      "answer": 2,
+      "explanation": "\"For instance\" misol keltirish uchun; \"To my mind\" va \"As far as I'm concerned\" fikr bildirish, \"Let me see\" vaqt yutish.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which interview question mainly focuses on the PAST?",
+      "options": [
+        "What do you usually like to do with your friends at the weekend?",
+        "What do you do to relax?",
+        "How important is music in your life?",
+        "How did you get to know your best friend?"
+      ],
+      "answer": 3,
+      "explanation": "Faqat oxirgi savol o'tgan voqea haqida (Past Simple: did ... get to know); qolganlari hozirgi odat va fikr haqida.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"Do you prefer spending your holidays with your family or with friends?\"\nWhich answer creates the best impression?",
+      "options": [
+        "Well, to my mind, friends, because we share interests. For example, last summer we went hiking, which my parents would hate.",
+        "Friends. My family is boring.",
+        "I prefer friends. I prefer friends because they are friends.",
+        "Family, friends… I don't know, both, maybe."
+      ],
+      "answer": 0,
+      "explanation": "Yaxshi javob fikr bildiradi, sabab va aniq misol keltiradi hamda Speaking bank iboralarini ishlatadi.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which response is the LEAST appropriate in a personal interview with an examiner?",
+      "options": [
+        "That's an interesting question. Let me think…",
+        "Dunno. Next question?",
+        "I'm not sure, but I think I'd say my grandmother.",
+        "Personally, I'd say friendship is about trust."
+      ],
+      "answer": 1,
+      "explanation": "\"Dunno. Next question?\" juda norasmiy va qo'pol; imtihonchiga bitta ma'lumot ham bermaydi.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"What has been your best holiday so far?\"\nWhich is the best way to begin your answer?",
+      "options": [
+        "My best holiday so far will be our trip to Samarkand…",
+        "My best holiday so far is being our trip to Samarkand…",
+        "My best holiday so far has been our trip to Samarkand…",
+        "My best holiday so far had been our trip to Samarkand…"
+      ],
+      "answer": 2,
+      "explanation": "\"So far\" hozirgacha bo'lgan tajribani bildiradi, savoldagi kabi Present Perfect (has been) ishlatiladi.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"What do you think is important for a successful friendship?\"\nWhich answer both expresses an opinion AND supports it?",
+      "options": [
+        "Personally, I think trust matters most, because without it you can't share your problems.",
+        "I have three best friends and we meet every weekend.",
+        "Trust, honesty, loyalty, fun, kindness.",
+        "Hmm, let me think about that for a moment."
+      ],
+      "answer": 0,
+      "explanation": "Faqat birinchi javobda fikr (\"Personally, I think\") va uni asoslovchi sabab (\"because...\") bor.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the Speaking bank, \"As far as I'm concerned\" is used for…",
+      "options": [
+        "adding an example",
+        "asking for repetition",
+        "playing for time",
+        "expressing an opinion"
+      ],
+      "answer": 3,
+      "explanation": "\"As far as I'm concerned\" — \"menimcha\" ma'nosida fikr bildirish iborasi.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: \"I am studying English since six years.\" Which is the correct version?",
+      "options": [
+        "I am studying English for six years.",
+        "I was studying English since six years.",
+        "I have been studying English for six years.",
+        "I have studied English since six years."
+      ],
+      "answer": 2,
+      "explanation": "O'tmishda boshlanib hozir ham davom etayotgan harakat — Present Perfect Continuous; muddat bilan \"for\", \"since\" emas.",
+      "source": "Gateway B2+ SB p.13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You don't understand the examiner's question about fraternities and sororities. What is the most appropriate thing to say?",
+      "options": [
+        "Sorry, could you repeat the question, please?",
+        "What? I didn't get that.",
+        "I'll just answer a different question that I understand better.",
+        "Say it again."
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy suhbatda muloyim so'rov (Sorry, could you...please?) eng mos; boshqalari qo'pol yoki strategiyaga zid.",
+      "source": "Gateway B2+ SB p.12–13"
+    }
+  ]
+}

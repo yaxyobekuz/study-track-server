@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 235,
+  "topicName": "Trapetsiya yuzi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli trapetsiyaning asoslari 8 va 20 ga, yon tomoni 10 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "140",
+        "112",
+        "224",
+        "96"
+      ],
+      "answer": 1,
+      "explanation": "Proyeksiya (20 − 8)/2 = 6, balandlik √(100 − 36) = 8. S = (8 + 20)/2 · 8 = 112.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli trapetsiyaning asoslari 4 va 10 ga, o'tkir burchagi 45° ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "84",
+        "36",
+        "42",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "O'tkir burchak 45° bo'lgani uchun balandlik = 10 − 4 = 6. S = (4 + 10)/2 · 6 = 42.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli trapetsiyaning diagonallari o'zaro perpendikulyar va har biri 8 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "32",
+        "64",
+        "16",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "S = (1/2)·d₁·d₂·sin90° = (1/2)·8·8 = 32.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD trapetsiyaning (AD va BC asoslar) diagonallari O nuqtada kesishadi. BOC va AOD uchburchaklar yuzlari mos ravishda 4 va 9 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "13",
+        "19",
+        "26",
+        "25"
+      ],
+      "answer": 3,
+      "explanation": "S(AOB) = S(COD) = √(4·9) = 6, demak S = 4 + 9 + 6 + 6 = 25 (= (√4 + √9)²).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning yuzi 72 ga, balandligi 8 ga, asoslaridan biri 5 ga teng. Ikkinchi asosini toping.",
+      "options": [
+        "9",
+        "4",
+        "13",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "(a + b)/2 · 8 = 72 ⇒ a + b = 18, ikkinchi asos 18 − 5 = 13.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Trapetsiyaning asoslari 5 va 15 ga, yon tomonlari 6 va 8 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "60",
+        "48",
+        "96",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "C dan AB ga parallel o'tkazsak, tomonlari 6, 8, 10 bo'lgan to'g'ri burchakli uchburchak hosil bo'ladi: h = 6·8/10 = 4,8. S = (5 + 15)/2 · 4,8 = 48.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning diagonallari 10 va 14 ga, ular orasidagi burchak 30° ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "70",
+        "35√3",
+        "24",
+        "35"
+      ],
+      "answer": 3,
+      "explanation": "S = (1/2)·d₁·d₂·sinφ = (1/2)·10·14·(1/2) = 35.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD trapetsiyada (AD ∥ BC) M — AB yon tomonning o'rtasi. MCD uchburchak yuzi 21 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "42",
+        "21",
+        "63",
+        "31,5"
+      ],
+      "answer": 0,
+      "explanation": "S(MBC) + S(MAD) = (1/2)·(h/2)·(BC + AD) = S/2, shuning uchun S(MCD) = S/2 va S = 42.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli trapetsiyaning diagonali 13 ga, balandligi 5 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "65",
+        "60",
+        "30",
+        "78"
+      ],
+      "answer": 1,
+      "explanation": "Teng yonli trapetsiyada diagonalning katta asosdagi proyeksiyasi o'rta chiziqqa teng: √(169 − 25) = 12. S = 12 · 5 = 60.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning asoslari 6 va 10 ga teng. Diagonal uni ikki uchburchakka ajratadi; asosi 6 bo'lgan uchburchak yuzi 12 ga teng. Trapetsiya yuzini toping.",
+      "options": [
+        "20",
+        "40",
+        "32",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Balandlik umumiy: h = 2·12/6 = 4. S = (6 + 10)/2 · 4 = 32.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

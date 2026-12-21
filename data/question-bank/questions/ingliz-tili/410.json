@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 410,
+  "topicName": "Yozish: A review; A video message or email.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the most logical order of paragraphs in a review of a TV series?",
+      "options": [
+        "recommendation → good and bad points → basic information → what it is about",
+        "what it is about → recommendation → basic information → good and bad points",
+        "basic information → what it is about → good and bad points → recommendation",
+        "good and bad points → basic information → recommendation → what it is about"
+      ],
+      "answer": 2,
+      "explanation": "Taqriz: avval nomi va turi, so'ng mazmuni, keyin fikr (yaxshi/yomon tomonlari), oxirida tavsiya.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for the final paragraph of a film review?",
+      "options": [
+        "I'd definitely recommend it to anyone who enjoys science fiction.",
+        "The film is set on a spaceship in the year 3000.",
+        "It was first shown in cinemas in March.",
+        "The main character is a young engineer called Nora."
+      ],
+      "answer": 0,
+      "explanation": "Oxirgi xatboshi tavsiya beradi — \"I'd recommend it to...\".",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are describing the plot in a review. Which sentence should you NOT include because it spoils the film for readers?",
+      "options": [
+        "The story follows a detective in a small seaside town.",
+        "A series of strange crimes starts after a big storm.",
+        "The detective has to work with a new young partner.",
+        "In the last scene, we discover the detective was the killer."
+      ],
+      "answer": 3,
+      "explanation": "Yakunni (kim qotil ekanini) ochib berish o'quvchi uchun filmni buzadi — taqrizda yozilmaydi.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a review of a film. Which adjective best describes a film that makes you want to keep watching because you must find out what happens next?",
+      "options": [
+        "predictable",
+        "gripping",
+        "forgettable",
+        "repetitive"
+      ],
+      "answer": 1,
+      "explanation": "\"Gripping\" — qiziqarli, keyingi voqeani bilishga majbur qiladigan film; predictable (oldindan ma'lum), forgettable (esda qolmaydigan), repetitive (takrorlanuvchi) bunday ma'noga ega emas.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the review sentence: \"The plot was so ___ that I was completely ___ by the end.\"",
+      "options": [
+        "confused / confusing",
+        "confusing / confusing",
+        "confusing / confused",
+        "confused / confused"
+      ],
+      "answer": 2,
+      "explanation": "Syujet (narsa) — confusing, men (odam) — confused.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "___ the acting was excellent, the story was rather slow.",
+      "options": [
+        "Therefore",
+        "Although",
+        "So",
+        "Despite"
+      ],
+      "answer": 1,
+      "explanation": "Ikki qarama-qarshi fikr gap ichida \"Although + clause\" bilan bog'lanadi; \"Despite\" dan keyin to'liq gap kelmaydi.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are writing an email to a friend to recommend a new series. Which opening is the most appropriate?",
+      "options": [
+        "Dear Sir or Madam, I am writing to inform you about a series.",
+        "To whom it may concern, please find a recommendation below.",
+        "Yours faithfully, I recommend the following TV series.",
+        "Hi Sam, you have to watch this new series I've just found!"
+      ],
+      "answer": 3,
+      "explanation": "Do'stga e-mail norasmiy uslubda: \"Hi Sam...\"; qolganlari rasmiy xat iboralari.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What information belongs in the FIRST paragraph of a review of a TV series?",
+      "options": [
+        "the title, the type of programme and where it is on",
+        "a list of all the best moments from the final episode",
+        "your recommendation and who should watch it",
+        "a detailed description of how the story ends"
+      ],
+      "answer": 0,
+      "explanation": "Kirish xatboshisida asosiy ma'lumot: nomi, turi, qayerda/qachon ko'rsatiladi.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option: \"I enjoyed the film, but it is ___ long — almost four hours!\"",
+      "options": [
+        "too much",
+        "far too",
+        "enough",
+        "very much"
+      ],
+      "answer": 1,
+      "explanation": "Sifatdan oldin \"too\" kuchaytiruvchi \"far\" bilan keladi: far too long; \"too much long\" noto'g'ri.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence gives a balanced opinion in a review?",
+      "options": [
+        "Everything about this series is perfect and amazing.",
+        "This is the worst programme ever made in history.",
+        "The series has ten episodes and starts on Monday.",
+        "The acting is brilliant, but the ending is a bit disappointing."
+      ],
+      "answer": 3,
+      "explanation": "Muvozanatli fikr yaxshi va yomon tomonni birga ko'rsatadi.",
+      "source": "Gateway B1 Scope & Sequence, Unit 5"
+    }
+  ]
+}

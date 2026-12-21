@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 448,
+  "topicName": "Erica Meltzer Grammar: Ch 3 Pronoun Agreement & Ambiguity",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "After two years of losses, the software company announced that ______ quarterly profits had finally doubled.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "its",
+        "it's",
+        "they're",
+        "their"
+      ],
+      "answer": 0,
+      "explanation": "Antetsedent \"company\" — birlik, egalik olmoshi \"its\"; \"it's\" = it is.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Both bridges over the river were closed last spring because ______ supports had been damaged by severe flooding.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "they're",
+        "its",
+        "their",
+        "there"
+      ],
+      "answer": 2,
+      "explanation": "Antetsedent \"bridges\" — ko'plik, egalik olmoshi \"their\".",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Coral reefs cover less than one percent of the ocean floor, yet ______ support roughly a quarter of all known marine species.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it",
+        "they",
+        "one",
+        "this"
+      ],
+      "answer": 1,
+      "explanation": "Olmosh \"coral reefs\" (ko'plik) ga ishora qiladi, shuning uchun \"they\".",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Marie Curie, ______ pioneering research on radioactivity earned her two Nobel Prizes, was the first woman to teach at the University of Paris.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "which",
+        "that",
+        "who's",
+        "whose"
+      ],
+      "answer": 3,
+      "explanation": "Shaxsga tegishlilikni bildiruvchi nisbiy olmosh \"whose\"; \"who's\" = who is.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After the fair, the science teacher thanked Priya and ______ for organizing the volunteers who set up the exhibits.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "I",
+        "me",
+        "myself",
+        "mine"
+      ],
+      "answer": 1,
+      "explanation": "\"thanked\" fe'lining to'ldiruvchisi — obyekt kelishigi: \"thanked Priya and me\" (\"thanked me\" ni tekshiring). \"I\" — ega shakli, \"myself\" — qaytarma olmosh.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ancient Romans built roads so durable that some of ______ are still used by modern traffic.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "they",
+        "theirs",
+        "it",
+        "them"
+      ],
+      "answer": 3,
+      "explanation": "\"some of\" dan keyin obyekt kelishigidagi ko'plik olmosh kerak — \"roads\" ga ishora qiluvchi \"them\".",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After the astronaut spoke with the journalist for nearly two hours, ______ published a detailed account of the conversation.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the journalist",
+        "they",
+        "it",
+        "she"
+      ],
+      "answer": 0,
+      "explanation": "\"she\" astronavtga ham, jurnalistga ham ishora qilishi mumkin — noaniq. Otning o'zini qo'llash noaniqlikni yo'qotadi.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the 2019 report on rising sea levels, ______ argue that coastal cities must begin adapting their infrastructure immediately.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "they",
+        "it",
+        "the authors",
+        "one"
+      ],
+      "answer": 2,
+      "explanation": "Gapda \"they\" uchun antetsedent yo'q (\"report\" — narsa). Aniq ot \"the authors\" kerak.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Every one of the state's national parks has seen ______ annual visitor numbers rise sharply over the past decade.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "they're",
+        "it's",
+        "their",
+        "its"
+      ],
+      "answer": 3,
+      "explanation": "Ega \"every one\" — birlik (fe'l ham \"has\"), shuning uchun olmosh \"its\". \"parks\" oraliq iboraga aldanmang.",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Students who spend a semester studying abroad often find that ______ return home with a deeper understanding of their own culture.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "one",
+        "they",
+        "you",
+        "it"
+      ],
+      "answer": 1,
+      "explanation": "Antetsedent \"students\" — 3-shaxs ko'plik; olmosh ham 3-shaxs ko'plik \"they\" bo'lishi kerak (shaxs almashmasin).",
+      "source": "Erica Meltzer Verbal, Ch 3"
+    }
+  ]
+}

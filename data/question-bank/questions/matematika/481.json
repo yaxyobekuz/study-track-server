@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 481,
+  "topicName": "1-Chorak Panda Math & Meltzer Review",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If 3^(2x) = 81, what is the value of 9^(x + 1)?",
+      "options": [
+        "243",
+        "729",
+        "81",
+        "6561"
+      ],
+      "answer": 1,
+      "explanation": "3^(2x) = 3^4 → x = 2; 9^(2+1) = 9^3 = 729.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The price of a jacket is increased by 20% and then the new price is decreased by 25%. How does the final price compare with the original price?",
+      "options": [
+        "It is 5% lower",
+        "It is 5% higher",
+        "It is the same",
+        "It is 10% lower"
+      ],
+      "answer": 3,
+      "explanation": "1,20 · 0,75 = 0,90, ya'ni yakuniy narx dastlabkidan 10% past.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A car travels 150 miles in 2.5 hours. At the same constant rate, how many minutes will it take the car to travel 84 miles?",
+      "options": [
+        "84",
+        "72",
+        "96",
+        "105"
+      ],
+      "answer": 0,
+      "explanation": "Tezlik 150/2,5 = 60 mil/soat = 1 mil/daqiqa, demak 84 mil 84 daqiqa.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "For what value of k does the equation 3(2x − k) = 6x + 12 have infinitely many solutions?",
+      "options": [
+        "4",
+        "−12",
+        "−4",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "6x − 3k = 6x + 12 bo'lishi uchun −3k = 12, ya'ni k = −4 (ikki tomon aynan teng).",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2x + 3y = 12\n4x − y = 10\nIf (x, y) is the solution to the system above, what is the value of x + y?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "y = 4x − 10 ni qo'ysak: 14x − 30 = 12 → x = 3, y = 2; x + y = 5.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the greatest integer x that satisfies −3x + 7 > −8?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "−5"
+      ],
+      "answer": 2,
+      "explanation": "−3x > −15 → x < 5 (manfiyga bo'lganda belgi almashadi); eng katta butun son 4.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Line ℓ passes through the point (2, 5) and is perpendicular to the line y = (2/3)x + 1. What is the y-intercept of line ℓ?",
+      "options": [
+        "2",
+        "11/3",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Perpendikulyar burchak koeffitsiyenti −3/2; y − 5 = −3/2(x − 2) → y = −3/2·x + 8.",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The results of the survey, which was conducted across twelve countries, ______ that most respondents prefer working from home at least two days a week.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "suggests",
+        "suggest",
+        "has suggested",
+        "is suggesting"
+      ],
+      "answer": 1,
+      "explanation": "Ega — \"results\" (ko'plik), oraliq ergash gap e'tiborga olinmaydi; shuning uchun \"suggest\". (Meltzer Ch 1 takrori)",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The bridge was closed for repairs for most of the spring______ commuters had to take a ferry across the river.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "; as a result,",
+        ", as a result,",
+        "as a result",
+        ", as a result;"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap orasida o'tish so'zi bo'lsa, oldidan nuqtali vergul, keyin vergul qo'yiladi; faqat vergul comma splice beradi. (Meltzer Ch 5–7 takrori)",
+      "source": "College Panda Math, Ch 1-8 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The two companies agreed to merge, but neither ______ board was willing to give up control of the new firm.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "companies'",
+        "companys'",
+        "companies",
+        "company's"
+      ],
+      "answer": 3,
+      "explanation": "\"neither\" birlikdagi otni talab qiladi: neither company; egalik — company's. (Meltzer Ch 8 takrori)",
+      "source": "College Panda Math, Ch 1-8 Review"
+    }
+  ]
+}

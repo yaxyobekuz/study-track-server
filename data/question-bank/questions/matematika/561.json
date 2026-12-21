@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 561,
+  "topicName": "Ch 23: Trigonometry Identities & Graphs",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a right triangle, x and y are the measures, in degrees, of the two acute angles, and sin(x°) = cos(y°). If x = 2k + 10 and y = 3k − 5, what is the value of k?",
+      "options": [
+        "15",
+        "19",
+        "34",
+        "17"
+      ],
+      "answer": 3,
+      "explanation": "sin x = cos y bo'lsa x + y = 90: 5k + 5 = 90, k = 17 (15 — x = y deb olingan xato).",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If sin θ = 3/5 and π/2 < θ < π, what is the value of cos θ?",
+      "options": [
+        "4/5",
+        "−4/5",
+        "−3/4",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "cos^2 θ = 1 − 9/25 = 16/25; II chorakda kosinus manfiy, cos θ = −4/5.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If tan θ = 5/12 and θ is an acute angle, what is the value of sin θ + cos θ?",
+      "options": [
+        "7/13",
+        "17/12",
+        "17/13",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Gipotenuza √(25 + 144) = 13; sin θ = 5/13, cos θ = 12/13, yig'indi 17/13.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the maximum value of the function f(x) = 3 sin(2x) + 1?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "−2"
+      ],
+      "answer": 0,
+      "explanation": "sin(2x) ning eng katta qiymati 1: 3 · 1 + 1 = 4.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the period of the function g(x) = cos(πx/3)?",
+      "options": [
+        "6",
+        "3",
+        "2/3",
+        "6π"
+      ],
+      "answer": 0,
+      "explanation": "Davr T = 2π / (π/3) = 6.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "For all values of x where cos x ≠ 0, which expression is equivalent to (1 − sin^2 x) / cos x?",
+      "options": [
+        "sin x",
+        "1/cos x",
+        "cos x",
+        "tan x"
+      ],
+      "answer": 2,
+      "explanation": "1 − sin^2 x = cos^2 x, shuning uchun cos^2 x / cos x = cos x.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If cos θ = 0.28 and 0 < θ < π/2, what is the value of cos(π − θ) + sin(π/2 − θ)?",
+      "options": [
+        "0.56",
+        "0",
+        "−0.56",
+        "0.28"
+      ],
+      "answer": 1,
+      "explanation": "cos(π − θ) = −cos θ = −0.28 va sin(π/2 − θ) = cos θ = 0.28; yig'indi 0.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "How many solutions does the equation 2 sin x = 1 have on the interval 0 ≤ x < 4π?",
+      "options": [
+        "2",
+        "8",
+        "1",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "sin x = 1/2: har 2π davrda ikkita yechim (π/6 va 5π/6), ikki davrda 4 ta.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The function f is defined by f(x) = a cos(bx), where a and b are positive constants. The maximum value of f is 5, and the period of f is π. What is the value of f(π/6)?",
+      "options": [
+        "5√3/2",
+        "5",
+        "0",
+        "5/2"
+      ],
+      "answer": 3,
+      "explanation": "a = 5, b = 2π/π = 2; f(π/6) = 5 cos(π/3) = 5 · 1/2 = 5/2.",
+      "source": "College Panda Math, Ch 23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If sin x + cos x = 1.4, what is the value of sin x · cos x?",
+      "options": [
+        "0.96",
+        "0.48",
+        "0.98",
+        "0.20"
+      ],
+      "answer": 1,
+      "explanation": "(sin x + cos x)^2 = 1 + 2 sin x cos x: 1.96 = 1 + 2 sin x cos x, sin x cos x = 0.48.",
+      "source": "College Panda Math, Ch 23"
+    }
+  ]
+}

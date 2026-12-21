@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 354,
+  "topicName": "Gapirish: Asking for personal information; Family arguments; Family dinners. | Exam success: Information role-plays.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Information role-play: you need to find out the examiner's surname. Which question is best?",
+      "options": [
+        "Could you tell me your surname, please?",
+        "Can you say me your surname, please?",
+        "What surname do you have got, please?",
+        "Tell me the surname of you, please."
+      ],
+      "answer": 0,
+      "explanation": "'Could you tell me...?' — shaxsiy ma'lumot so'rashning muloyim va to'g'ri shakli; 'say me' va 'do you have got' xato.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question about someone's family is grammatically correct?",
+      "options": [
+        "How many brothers and sisters you have?",
+        "How many brothers and sisters have you got?",
+        "How many brothers and sisters do you have got?",
+        "How much brothers and sisters have you?"
+      ],
+      "answer": 1,
+      "explanation": "'Have you got...?' yoki 'Do you have...?' to'g'ri; 'do ... have got' aralash, 'how much' sanaladigan otga ishlatilmaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your dad says: \"You spend too much time on your phone at dinner.\" Which reply disagrees politely?",
+      "options": [
+        "That's rubbish, you are completely wrong.",
+        "Whatever. I don't really care what you say.",
+        "I see your point, but I only check it once.",
+        "No. Stop talking about my phone, please."
+      ],
+      "answer": 2,
+      "explanation": "'I see your point, but...' — oilaviy bahsda fikrni hurmat qilib, muloyim e'tiroz bildirish iborasi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: \"Where do you live?\" Which answer is best in an information role-play?",
+      "options": [
+        "Yes, I do. I live there with my family.",
+        "I'm living here since ten years ago.",
+        "At fifteen years old, with my parents.",
+        "In the city centre, near the main station."
+      ],
+      "answer": 3,
+      "explanation": "Savolga aniq javob berib, qo'shimcha ma'lumot qo'shish yaxshi strategiya; boshqa variantlarda savolga mos javob yoki grammatika xato.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't catch how to write a name. What do you say?",
+      "options": [
+        "How do you spell that, please?",
+        "Can you spell me it, please?",
+        "What is the spelling of it, letters?",
+        "How do you write it the letters?"
+      ],
+      "answer": 0,
+      "explanation": "'How do you spell that?' — harflab aytishni so'rashning standart iborasi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a discussion about family dinners, which expression ASKS for someone's opinion?",
+      "options": [
+        "In my view, it's important.",
+        "What do you think about it?",
+        "I totally agree with you.",
+        "I'm afraid I disagree."
+      ],
+      "answer": 1,
+      "explanation": "'What do you think about...?' fikr so'raydi; qolganlari o'z fikrini bildirish yoki rozilik/e'tiroz.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You want to ask politely when the family dinner starts. Which indirect question is correct?",
+      "options": [
+        "Could you tell me what time does the dinner start?",
+        "Could you tell me what time starts the dinner?",
+        "Could you tell me what time the dinner starts?",
+        "Could you tell me when does start the dinner?"
+      ],
+      "answer": 2,
+      "explanation": "Bilvosita savolda so'z tartibi darak gapdagidek bo'ladi (subject + verb), 'does' yordamchi fe'li tushib qoladi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mum: \"You never help with the washing-up!\" Which reply tries to solve the argument?",
+      "options": [
+        "You never do it either, so why should I do it at all?",
+        "Fine, then I'll never eat dinner at home again, OK?",
+        "The washing-up isn't my problem, sorry, Mum.",
+        "OK, how about I do it on weekdays and you do it at weekends?"
+      ],
+      "answer": 3,
+      "explanation": "Murosa taklif qilish ('How about...?') bahsni hal qiladi; qolganlari ayblash yoki rad etish.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an information role-play you want to ask a classmate how long she has lived in this city. Which question is correct?",
+      "options": [
+        "How long have you lived here?",
+        "How long do you live here?",
+        "How long you are living here?",
+        "How long since you live here?"
+      ],
+      "answer": 0,
+      "explanation": "Davom etayotgan/hozirgacha cho'zilgan holat uchun present perfect: 'How long have you lived here?'. Boshqa variantlarda zamon yoki so'z tartibi xato.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question asking for personal information is NOT correct?",
+      "options": [
+        "Who do you live with at home?",
+        "What time you usually get up?",
+        "What does your mum do?",
+        "How often do you see your cousins?"
+      ],
+      "answer": 1,
+      "explanation": "Present simple savolida 'do' yordamchi fe'li kerak: 'What time do you usually get up?'.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

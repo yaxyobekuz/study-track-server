@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 396,
+  "topicName": "Yozish: Notes and messages; Writing a quiz. | Exam success: Content and style.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which note is best to leave on the kitchen table for your brother?",
+      "options": [
+        "I am writing to inform you that I have left the house.",
+        "Gone to the chemist's. Back at 6. Pizza in fridge!",
+        "Dear Sir, I would like to tell you where I am now.",
+        "Yesterday I went to the chemist's and bought pills."
+      ],
+      "answer": 1,
+      "explanation": "Qisqa xatda (note) ortiqcha so'zlar tushib qoladi va norasmiy uslub ishlatiladi.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In notes we often leave out words. What is the full sentence for 'Can't come tonight — feeling ill.'?",
+      "options": [
+        "You can't come tonight because you're ill.",
+        "We couldn't come last night; we felt ill.",
+        "I can't come tonight because I'm feeling ill.",
+        "Can you come over tonight if you're feeling ill at all?"
+      ],
+      "answer": 2,
+      "explanation": "Notelarda ega (I) va yordamchi fe'l (am) tushirib qoldiriladi.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does 'Pls call me asap' mean?",
+      "options": [
+        "Please call me after lunch on Saturday",
+        "Please don't call me again today",
+        "Please call me as late as possible",
+        "Please call me as soon as possible"
+      ],
+      "answer": 3,
+      "explanation": "Pls — please, asap — as soon as possible.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a quiz about health. Which question is correctly written?",
+      "options": [
+        "How many bones are there in the human body?",
+        "How many bones there are in the human body?",
+        "How much bones are in the human body?",
+        "How many bones is there in the human body?"
+      ],
+      "answer": 0,
+      "explanation": "Sanaladigan ko'plikdagi ot bilan How many + are there...? tartibi to'g'ri.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a short message to your teacher because you missed a class. Which sentence has the right style?",
+      "options": [
+        "Sorry, missed class, doc's, whatever!",
+        "Hey! Wasn't there. Bored of the class lol.",
+        "I'm sorry I missed your class. I had a doctor's appointment.",
+        "I herewith formally inform you of my absence."
+      ],
+      "answer": 2,
+      "explanation": "O'qituvchiga yozishda muloyim, lekin haddan ortiq rasmiy bo'lmagan uslub kerak.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Task: write a note to your friend (1) saying you can't meet, (2) explaining why, (3) suggesting another day. Which note completes the task?",
+      "options": [
+        "Sorry, can't meet today. I've got a really bad cold, it's awful.",
+        "Can't meet today. How about Friday? See you then!",
+        "I've got a terrible cold and a headache today.",
+        "Sorry, can't meet today. Got a cold. How about Friday?"
+      ],
+      "answer": 3,
+      "explanation": "Faqat shu notada topshiriqning uchala bandi bor: rad etish, sabab va boshqa kun taklifi.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in a note to a close friend has the WRONG style?",
+      "options": [
+        "I would be most grateful if you could return my book.",
+        "Can you bring my book back tomorrow?",
+        "Don't forget my book!",
+        "Got my book? Need it for Monday."
+      ],
+      "answer": 0,
+      "explanation": "Yaqin do'stga yozilgan notada bunday juda rasmiy ibora mos kelmaydi.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The task asked you to explain why you can't come and suggest a time to meet. Why will this note get a low mark: 'Hi Tom, sorry I can't come to football. See you!'?",
+      "options": [
+        "It is written in a style that is too informal",
+        "It doesn't include all the information the task asks for",
+        "It uses too many difficult words and phrases",
+        "It is much longer than the task allows"
+      ],
+      "answer": 1,
+      "explanation": "Content and style: uslub to'g'ri, lekin sabab va uchrashuv vaqti yozilmagan.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are writing a quiz about the human body. Which question has only ONE correct answer?",
+      "options": [
+        "Which things are good for a healthy heart?",
+        "Name one sport that is good for you.",
+        "Which healthy foods do you like to eat?",
+        "How many chambers does the human heart have?"
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi quiz savoli bitta aniq javobga ega bo'lishi kerak: yurakda 4 ta kamera bor. Boshqa savollarda bir nechta javob mumkin.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which abbreviation is used appropriately?",
+      "options": [
+        "Dear Sir, tmrw we will meet, thx.",
+        "I'm writing re: ur application, Sir.",
+        "See you tmrw at 7 — don't be late!",
+        "Thx, Mrs Jones, for ur kind letter."
+      ],
+      "answer": 2,
+      "explanation": "Qisqartmalar (tmrw) faqat norasmiy xabarda o'rinli; rasmiy murojaat bilan aralashtirilmaydi.",
+      "source": "Gateway B1, Unit 4 Writing (mavzu nomi asosida)"
+    }
+  ]
+}

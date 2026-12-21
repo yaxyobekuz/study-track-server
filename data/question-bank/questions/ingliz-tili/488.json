@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 488,
+  "topicName": "Grammatika: Present simple and present continuous; Adverbs of frequency.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Water ___ at 100°C.'",
+      "options": [
+        "boils",
+        "is boiling",
+        "boil",
+        "boiling"
+      ],
+      "answer": 0,
+      "explanation": "Umumiy haqiqat — present simple, he/she/it + -s.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Be quiet! The baby ___.'",
+      "options": [
+        "sleeps",
+        "is sleeping",
+        "sleep",
+        "has slept"
+      ],
+      "answer": 1,
+      "explanation": "'Be quiet!' — hozir sodir bo'layotgan harakat: present continuous.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the adverb of frequency in the correct place?",
+      "options": [
+        "She always is late for class.",
+        "Always she is late for class.",
+        "She is always late for class.",
+        "She is late always for class."
+      ],
+      "answer": 2,
+      "explanation": "Chastota ravishi 'be' dan keyin, asosiy fe'ldan oldin turadi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'I usually walk to school, but this week I ___ the bus because my leg hurts.'",
+      "options": [
+        "take",
+        "takes",
+        "am take",
+        "am taking"
+      ],
+      "answer": 3,
+      "explanation": "'this week' — vaqtinchalik holat: present continuous.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'How often ___ to the cinema?'",
+      "options": [
+        "are you going",
+        "do you go",
+        "you go",
+        "go you"
+      ],
+      "answer": 1,
+      "explanation": "Odat haqida savol (How often) — present simple: do you go.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which adverb shows the LOWEST frequency?",
+      "options": [
+        "sometimes",
+        "often",
+        "hardly ever",
+        "normally"
+      ],
+      "answer": 2,
+      "explanation": "Tartib: usually > often > sometimes > hardly ever.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete (annoying habit): 'My sister ___ my clothes without asking! It's so annoying.'",
+      "options": [
+        "always is borrowing",
+        "is borrowing always",
+        "always borrowing",
+        "is always borrowing"
+      ],
+      "answer": 3,
+      "explanation": "Jahl chiqaradigan odat: be + always + V-ing; 'always' be dan keyin.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "These days more and more people are working from home.",
+        "These days more and more of the people is working from home.",
+        "These days more and more people are work from home.",
+        "These days more and more people working from home."
+      ],
+      "answer": 0,
+      "explanation": "O'zgarayotgan holat: are + V-ing; 'people' ko'plik.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: 'I don't often to go out on weekdays, but I'm going out tonight.'",
+      "options": [
+        "on weekdays",
+        "I'm going out",
+        "don't often to go",
+        "tonight"
+      ],
+      "answer": 2,
+      "explanation": "do + ravish + V1: 'don't often go' — 'to' ortiqcha.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "We go twice a week swimming.",
+        "We go swimming twice a week.",
+        "We are go swimming twice a week.",
+        "Twice a week we goes swimming."
+      ],
+      "answer": 1,
+      "explanation": "'twice a week' kabi iboralar odatda gap oxirida; odat — present simple.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 494,
+  "topicName": "Gapirish: Asking for and giving personal information; Talking about talents; Describing people.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which question is correct for asking a new classmate about their free time?",
+      "options": [
+        "What are you usually doing at weekend?",
+        "What you do usually at the weekend?",
+        "What do you doing at the weekend?",
+        "What do you usually do at the weekend?"
+      ],
+      "answer": 3,
+      "explanation": "Odatiy ish haqida present simple: 'What do you usually do...?' — so'z tartibi va yordamchi fe'l to'g'ri.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence correctly describes a talent?",
+      "options": [
+        "I'm really good at drawing portraits.",
+        "I'm really good in draw portraits.",
+        "I'm really good at draw portraits.",
+        "I'm really well at drawing portraits."
+      ],
+      "answer": 0,
+      "explanation": "'Be good at + -ing' qolipi: 'good at drawing'.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend asks: 'What does your cousin look like?' Which answer is appropriate?",
+      "options": [
+        "She likes reading and playing chess.",
+        "She's tall with long curly hair.",
+        "She's very kind and generous.",
+        "She's fine, thanks for asking."
+      ],
+      "answer": 1,
+      "explanation": "'What does he/she look like?' tashqi ko'rinish haqida so'raydi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend asks: 'What's your new neighbour like?' Which answer is appropriate?",
+      "options": [
+        "He's 1.80 m and has a beard.",
+        "He likes pizza and football.",
+        "He's friendly but a bit stubborn.",
+        "He's at home right now."
+      ],
+      "answer": 2,
+      "explanation": "'What is he like?' xarakter haqida so'raydi; 'likes' bilan adashtirmaslik kerak.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: 'Where do you live?' Which answer is best in a speaking exam?",
+      "options": [
+        "Tashkent.",
+        "In Tashkent, in a quiet area near my school. I like it.",
+        "In Tashkent, yes, yes, Tashkent.",
+        "I don't really want to answer that."
+      ],
+      "answer": 1,
+      "explanation": "Imtihonda javobni kengaytirish kerak: qo'shimcha tafsilot va fikr qo'shiladi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are describing a person in a photo and you are not sure of her age. Which sentence is correct?",
+      "options": [
+        "She looks like thirty.",
+        "She is looking about thirty.",
+        "She looks about thirty.",
+        "She looks as thirty."
+      ],
+      "answer": 2,
+      "explanation": "Taxminiy yosh: 'look + about + son'; 'look like' dan keyin ot keladi, 'look' bu ma'noda continuous emas.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which response shows modesty while still talking about a talent?",
+      "options": [
+        "I'm the best guitarist in the whole world.",
+        "I can't do anything well at all, really.",
+        "Guitar? I've never even heard of it.",
+        "I'm not bad at the guitar, but I still need to practise."
+      ],
+      "answer": 3,
+      "explanation": "'I'm not bad at...' — kamtarona, lekin qobiliyatni tan oluvchi ibora.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a formal interview, which question is the most appropriate?",
+      "options": [
+        "Could you tell me a little about your interests?",
+        "So, what's your thing, then?",
+        "Tell me what you like, quick.",
+        "What you like doing in free time?"
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy vaziyatda muloyim 'Could you tell me...?' qolipi ishlatiladi; qolganlari norasmiy yoki grammatik xato.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence with the correct order of adjectives.",
+      "options": [
+        "She's got blonde straight short hair.",
+        "She's got straight short blonde hair.",
+        "She's got short straight blonde hair.",
+        "She's got short blonde straight hair."
+      ],
+      "answer": 2,
+      "explanation": "Soch ta'rifida tartib: uzunlik – shakl – rang (short straight blonde).",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "During a speaking test you forget the word 'moustache'. What is the best strategy?",
+      "options": [
+        "Stop speaking and wait for the next question.",
+        "Say the word in your own language only.",
+        "Change the topic to something completely different.",
+        "Explain it: 'He's got some hair above his top lip.'"
+      ],
+      "answer": 3,
+      "explanation": "So'zni unutsangiz, uni tushuntirib berish (paraphrasing) — eng yaxshi muloqot strategiyasi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 666,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Personality adjectives; Noun suffixes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"He never changes his mind, even when he's clearly wrong. He's so ___.\"",
+      "options": [
+        "cautious",
+        "sensible",
+        "stubborn",
+        "modest"
+      ],
+      "answer": 2,
+      "explanation": "\"Stubborn\" — o'jar, fikridan qaytmaydigan.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"She always thinks carefully before taking any risks. She's very ___.\"",
+      "options": [
+        "moody",
+        "impulsive",
+        "bossy",
+        "cautious"
+      ],
+      "answer": 3,
+      "explanation": "\"Cautious\" — ehtiyotkor; \"impulsive\" esa o'ylamasdan harakat qiladigan.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My brother is very ___; he gets upset if anyone criticises him.\"",
+      "options": [
+        "senseless",
+        "sensitive",
+        "sensational",
+        "sensible"
+      ],
+      "answer": 1,
+      "explanation": "\"Sensitive\" — ta'sirchan, tez xafa bo'ladigan; \"sensible\" esa aqlli, oqilona degani (tipik chalkashlik).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Our manager is really ___ — she's always telling everyone what to do.\"",
+      "options": [
+        "thoughtful",
+        "easy-going",
+        "bossy",
+        "modest"
+      ],
+      "answer": 2,
+      "explanation": "\"Bossy\" — hammaga buyruq beradigan odam.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which adjective is the opposite of \"narrow-minded\"?",
+      "options": [
+        "self-centred",
+        "bad-tempered",
+        "open-minded",
+        "absent-minded"
+      ],
+      "answer": 2,
+      "explanation": "\"Narrow-minded\" (tor fikrli) ning zid ma'nolisi — \"open-minded\" (yangi g'oyalarga ochiq).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct noun: \"Money can't buy ___.\" (HAPPY)",
+      "options": [
+        "happity",
+        "happyhood",
+        "happiment",
+        "happiness"
+      ],
+      "answer": 3,
+      "explanation": "Sifatdan ot yasashda \"-ness\" qo'shimchasi: happy → happiness (y → i).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct noun: \"Their ___ started when they were at primary school.\" (FRIEND)",
+      "options": [
+        "friendship",
+        "friendhood",
+        "friendment",
+        "friendness"
+      ],
+      "answer": 0,
+      "explanation": "Munosabatni bildiruvchi ot \"-ship\" bilan yasaladi: friendship.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete with the correct noun: \"The students complained about the ___ of the long lecture.\" (BORE)",
+      "options": [
+        "boringness",
+        "boredom",
+        "borement",
+        "boreship"
+      ],
+      "answer": 1,
+      "explanation": "\"-dom\" qo'shimchasi holatni bildiradi: bore → boredom.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word describes someone who is willing to work hard and does every task carefully and well?",
+      "options": [
+        "conscientious",
+        "considerate",
+        "conscious",
+        "confident"
+      ],
+      "answer": 0,
+      "explanation": "\"Conscientious\" — vijdonli, mas'uliyatli; \"conscious\" — hushida, \"considerate\" — boshqalarni o'ylaydigan.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which adjective → noun pair is correct?",
+      "options": [
+        "mature → matureship",
+        "mature → maturement",
+        "mature → maturedom",
+        "mature → maturity"
+      ],
+      "answer": 3,
+      "explanation": "\"-ity\" qo'shimchasi: mature → maturity.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

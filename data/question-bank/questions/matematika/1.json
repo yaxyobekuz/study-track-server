@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 1,
+  "topicName": "Natural sonlar va ular ustida amallar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Raqamlari ko'paytmasi 12 ga teng bo'lgan uch xonali natural sonlar nechta?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "12 = 1·2·6 = 1·3·4 = 2·2·3: birinchi ikkisi 6 tadan, uchinchisi 3 ta tartibda — jami 6+6+3 = 15.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "1 dan 100 gacha bo'lgan barcha natural sonlarni ketma-ket yozib chiqishda 7 raqami necha marta yoziladi?",
+      "options": [
+        "19",
+        "10",
+        "11",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "Birlar xonasida 7: 10 marta (7, 17, ..., 97), o'nlar xonasida 7: 10 marta (70–79). Jami 20 (77 da ikki marta sanaladi).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kitob sahifalarini 1 dan boshlab raqamlashda jami 1392 ta raqam ishlatildi. Kitob necha betdan iborat?",
+      "options": [
+        "500",
+        "464",
+        "401",
+        "501"
+      ],
+      "answer": 0,
+      "explanation": "1–9: 9 ta, 10–99: 180 ta raqam. Qolgan 1392 − 189 = 1203 raqam uch xonali betlarga: 1203 : 3 = 401 bet. Jami 99 + 401 = 500.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodaning qiymatini toping: 37·64 + 37·36 − 3600 : 12",
+      "options": [
+        "3700",
+        "300",
+        "3400",
+        "3100"
+      ],
+      "answer": 2,
+      "explanation": "37·(64+36) = 3700; 3600 : 12 = 300; 3700 − 300 = 3400.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ketma-ket kelgan beshta natural sonning yig'indisi 235 ga teng. Shu sonlarning eng kattasi nechaga teng?",
+      "options": [
+        "47",
+        "51",
+        "45",
+        "49"
+      ],
+      "answer": 3,
+      "explanation": "O'rtadagi son 235 : 5 = 47, sonlar 45, 46, 47, 48, 49. Eng kattasi 49.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodaning qiymatini toping: (2 + 4 + 6 + ... + 200) − (1 + 3 + 5 + ... + 199)",
+      "options": [
+        "50",
+        "100",
+        "200",
+        "101"
+      ],
+      "answer": 1,
+      "explanation": "Har bir juftlik (2−1), (4−3), ..., (200−199) 1 ga teng, juftliklar soni 100 ta, demak javob 100.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Raqamlari turlicha bo'lgan eng katta besh xonali son bilan raqamlari turlicha bo'lgan eng kichik besh xonali son ayirmasini toping.",
+      "options": [
+        "88531",
+        "88765",
+        "89865",
+        "88641"
+      ],
+      "answer": 0,
+      "explanation": "Eng kattasi 98765, eng kichigi 10234 (birinchi raqam 0 bo'lolmaydi). 98765 − 10234 = 88531.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uch xonali sonning o'ng tomoniga 5 raqami yozilganda hosil bo'lgan son dastlabki sondan 2093 ga katta bo'ldi. Dastlabki sonni toping.",
+      "options": [
+        "209",
+        "233",
+        "232",
+        "418"
+      ],
+      "answer": 2,
+      "explanation": "Son x bo'lsa, yangi son 10x + 5. 10x + 5 − x = 2093 ⇒ 9x = 2088 ⇒ x = 232.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Barcha raqamlari juft bo'lgan uch xonali natural sonlar nechta?",
+      "options": [
+        "125",
+        "100",
+        "80",
+        "64"
+      ],
+      "answer": 1,
+      "explanation": "Yuzlar xonasi: 2, 4, 6, 8 (4 xil, 0 bo'lolmaydi), o'nlar va birlar: 0, 2, 4, 6, 8 (5 xildan). 4·5·5 = 100.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki xonali sonning raqamlari yig'indisi 11 ga teng. Raqamlarining o'rni almashtirilsa, son 45 ga kamayadi. Shu sonni toping.",
+      "options": [
+        "74",
+        "38",
+        "92",
+        "83"
+      ],
+      "answer": 3,
+      "explanation": "Son 10a + b: a + b = 11 va (10a + b) − (10b + a) = 9(a − b) = 45 ⇒ a − b = 5. Demak a = 8, b = 3, son 83.",
+      "source": "IDC 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 400,
+  "topicName": "Lug'at: Television; Adjectives describing TV programmes; Adjectives ending in -ing and -ed.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A programme that shows real people, often competing in a house or on an island, is a ___.",
+      "options": [
+        "documentary",
+        "soap opera",
+        "reality show",
+        "sitcom"
+      ],
+      "answer": 2,
+      "explanation": "Haqiqiy odamlar ishtirok etib, bellashadigan dastur — reality show.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a funny programme with the same characters in each episode, often in one home or workplace.",
+      "options": [
+        "chat show",
+        "documentary",
+        "game show",
+        "sitcom"
+      ],
+      "answer": 3,
+      "explanation": "Bir xil qahramonlar va kulgili vaziyatlar — sitcom (situation comedy).",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I watched a ___ about whales last night. A scientist explained their lives and I learnt so much!",
+      "options": [
+        "documentary",
+        "cartoon",
+        "soap opera",
+        "game show"
+      ],
+      "answer": 0,
+      "explanation": "Haqiqiy faktlar va olim izohi bilan ko'rsatiladigan dastur — documentary.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ending of the film was so ___ that I fell asleep.",
+      "options": [
+        "bored",
+        "boring",
+        "bore",
+        "boredom"
+      ],
+      "answer": 1,
+      "explanation": "-ing sifat narsaning xususiyatini (zerikarli) bildiradi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The presenter felt really ___ when he fell over on live TV.",
+      "options": [
+        "embarrassing",
+        "embarrass",
+        "embarrassment",
+        "embarrassed"
+      ],
+      "answer": 3,
+      "explanation": "-ed sifat odamning his-tuyg'usini bildiradi: u uyalib qoldi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This series is so ___. I can't stop watching it and I always need to see the next episode!",
+      "options": [
+        "addictive",
+        "informative",
+        "violent",
+        "educational"
+      ],
+      "answer": 0,
+      "explanation": "addictive — o'ziga qaram qiladigan, to'xtab bo'lmaydigan.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the adjectives correctly?",
+      "options": [
+        "The news was shocked, and everyone was shocking.",
+        "The news was shocking, and everyone was shocked.",
+        "The news was shocking, and everyone was shocking.",
+        "The news was shocked, and everyone was shocked."
+      ],
+      "answer": 1,
+      "explanation": "Yangilik — sabab (-ing), odamlar — his qiluvchi (-ed).",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A programme with a lot of fighting and blood is ___; a programme that gives you useful facts is ___.",
+      "options": [
+        "moving / violent",
+        "informative / spectacular",
+        "violent / informative",
+        "violent / moving"
+      ],
+      "answer": 2,
+      "explanation": "violent — zo'ravonlikka boy, informative — ma'lumot beradigan.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which description of a TV programme is WRONG?",
+      "options": [
+        "the weather forecast: tells you who won the match",
+        "a chat show: a host talks to famous guests",
+        "a game show: people answer questions to win prizes",
+        "a soap opera: follows the lives of the same characters"
+      ],
+      "answer": 0,
+      "explanation": "Ob-havo ma'lumoti sport natijalarini emas, ob-havoni aytadi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My little brother finds cartoons really ___, but I get ___ when I watch them.",
+      "options": [
+        "entertained / boring",
+        "entertaining / boring",
+        "entertained / bored",
+        "entertaining / bored"
+      ],
+      "answer": 3,
+      "explanation": "find + narsa + -ing sifat; odamning holati (I get) -ed sifat bilan.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

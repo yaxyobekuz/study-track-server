@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 345,
+  "topicName": "Lug'at: Ages and stages of life; The family; Noun suffixes -ment, -ion, -ence.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A child between about one and three years old, at the stage when he or she learns to walk, is a ____.",
+      "options": [
+        "teenager",
+        "toddler",
+        "pensioner",
+        "adult"
+      ],
+      "answer": 1,
+      "explanation": "1–3 yoshli, endi yurishni o'rganayotgan bola — toddler.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My mum got married again last year. Her new husband is my ____.",
+      "options": [
+        "father-in-law",
+        "half-brother",
+        "grandfather",
+        "stepfather"
+      ],
+      "answer": 3,
+      "explanation": "Onaning yangi eri — o'gay ota (stepfather); father-in-law — turmush o'rtog'ining otasi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My sister's son is my ____.",
+      "options": [
+        "nephew",
+        "niece",
+        "cousin",
+        "uncle"
+      ],
+      "answer": 0,
+      "explanation": "Opa/singilning o'g'li — nephew; qizi — niece.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Most teenagers want more ____ from their parents as they grow up.",
+      "options": [
+        "independent",
+        "independment",
+        "independence",
+        "independion"
+      ],
+      "answer": 2,
+      "explanation": "Ot kerak: independent (sifat) + -ence → independence.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We had a long ____ about where to go on holiday, and finally we made a ____.",
+      "options": [
+        "discuss / decide",
+        "discussment / decidence",
+        "discussion / decision",
+        "discussence / decision"
+      ],
+      "answer": 2,
+      "explanation": "discuss → discussion, decide → decision (-ion qo'shimchasi); ikkala bo'shliqqa ham ot kerak.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My grandad stopped working when he was 65. In other words, he ____.",
+      "options": [
+        "grew up",
+        "retired",
+        "got engaged",
+        "left school"
+      ],
+      "answer": 1,
+      "explanation": "Ishdan nafaqaga chiqish — retire.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which noun is spelled correctly?",
+      "options": [
+        "argument",
+        "arguement",
+        "argumence",
+        "argution"
+      ],
+      "answer": 0,
+      "explanation": "argue + -ment → argument: oxirgi 'e' tushib qoladi; 'arguement' — keng tarqalgan xato.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list shows the stages of life in the correct order?",
+      "options": [
+        "child → toddler → teenager → elderly → middle-aged",
+        "toddler → teenager → child → middle-aged → elderly",
+        "child → teenager → toddler → middle-aged → elderly",
+        "toddler → child → teenager → middle-aged → elderly"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri tartib: toddler (1–3), child, teenager, middle-aged, elderly.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a family word INCORRECTLY?",
+      "options": [
+        "My half-sister and I have the same mother but different fathers.",
+        "My cousin is my aunt's daughter.",
+        "My mother-in-law is my wife's mother.",
+        "My niece is my brother's son."
+      ],
+      "answer": 3,
+      "explanation": "Akaning o'g'li — nephew; niece — qiz jiyan.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which verb → noun pair is WRONG?",
+      "options": [
+        "achieve → achievement",
+        "exist → existion",
+        "celebrate → celebration",
+        "depend → dependence"
+      ],
+      "answer": 1,
+      "explanation": "exist → existence (-ence); qolgan juftliklar to'g'ri.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

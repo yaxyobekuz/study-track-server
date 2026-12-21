@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 79,
+  "topicName": "Ratsional tengsizliklar (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: x^2 − 5x + 4 < 0",
+      "options": [
+        "(1; 4)",
+        "(−∞; 1) ∪ (4; +∞)",
+        "(−4; −1)",
+        "[1; 4]"
+      ],
+      "answer": 0,
+      "explanation": "x^2 − 5x + 4 = (x − 1)(x − 4) < 0 ildizlar orasida: 1 < x < 4.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^2 − 2x − 15 ≤ 0 tengsizlikning butun yechimlari sonini toping.",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "(x − 5)(x + 3) ≤ 0 ⇒ [−3; 5]; butun sonlar −3, −2, ..., 5 — 9 ta.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: (x + 2)(x − 1)(x − 4) > 0",
+      "options": [
+        "(−∞; −2) ∪ (1; 4)",
+        "(−2; 4)",
+        "(−2; 1) ∪ (4; +∞)",
+        "(1; 4)"
+      ],
+      "answer": 2,
+      "explanation": "Intervallar usuli: ishoralar o'ngdan +, −, +, −. Musbat oraliqlar (−2; 1) va (4; +∞).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: −x^2 + 3x + 10 ≥ 0",
+      "options": [
+        "(−∞; −2] ∪ [5; +∞)",
+        "[−5; 2]",
+        "(−2; 5)",
+        "[−2; 5]"
+      ],
+      "answer": 3,
+      "explanation": "−1 ga ko'paytirib ishorani almashtiramiz: x^2 − 3x − 10 ≤ 0 ⇒ (x − 5)(x + 2) ≤ 0 ⇒ [−2; 5].",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: x^2 + 4x + 5 > 0",
+      "options": [
+        "∅",
+        "(−5; 1)",
+        "(−∞; +∞)",
+        "(−∞; −5) ∪ (1; +∞)"
+      ],
+      "answer": 2,
+      "explanation": "D = 16 − 20 < 0 va a > 0, shuning uchun x^2 + 4x + 5 = (x + 2)^2 + 1 > 0 har qanday x da.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^3 − 9x < 0 tengsizlikning eng katta butun yechimini toping.",
+      "options": [
+        "3",
+        "2",
+        "−4",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "x(x − 3)(x + 3) < 0 ⇒ (−∞; −3) ∪ (0; 3). Eng katta butun yechim 2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ning qanday qiymatlarida x^2 + ax + 9 > 0 tengsizlik barcha x larda bajariladi?",
+      "options": [
+        "[−6; 6]",
+        "(−3; 3)",
+        "(−∞; −6) ∪ (6; +∞)",
+        "(−6; 6)"
+      ],
+      "answer": 3,
+      "explanation": "Bosh koeffitsiyent musbat, demak D = a^2 − 36 < 0 bo'lishi kerak ⇒ −6 < a < 6. a = ±6 da x = ∓3 da ifoda 0 ga teng.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x^2 − 4)(x^2 − 9) ≤ 0 tengsizlikning butun yechimlari nechta?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "4 ≤ x^2 ≤ 9 ⇒ [−3; −2] ∪ [2; 3]; butun yechimlar −3, −2, 2, 3 — 4 ta.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: (x^2 − x − 6)(x^2 + x + 1) > 0",
+      "options": [
+        "(−∞; −2) ∪ (3; +∞)",
+        "(−2; 3)",
+        "(−∞; −3) ∪ (2; +∞)",
+        "(3; +∞)"
+      ],
+      "answer": 0,
+      "explanation": "x^2 + x + 1 > 0 har doim (D < 0), demak x^2 − x − 6 = (x − 3)(x + 2) > 0 ⇒ (−∞; −2) ∪ (3; +∞).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizliklar sistemasini yeching: x^2 − 7x + 10 < 0 va x^2 − 9 ≥ 0",
+      "options": [
+        "(2; 3]",
+        "(2; 5)",
+        "[3; 5)",
+        "[−3; 5)"
+      ],
+      "answer": 2,
+      "explanation": "Birinchisi (2; 5), ikkinchisi (−∞; −3] ∪ [3; +∞). Kesishmasi [3; 5).",
+      "source": "IDC 2"
+    }
+  ]
+}

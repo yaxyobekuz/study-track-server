@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 609,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Shops; Shopping; Collocations with money.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You can buy newspapers, magazines and sweets at the ___.",
+      "options": [
+        "stationer's",
+        "chemist's",
+        "newsagent's",
+        "greengrocer's"
+      ],
+      "answer": 2,
+      "explanation": "Gazeta-jurnal va shirinliklar newsagent's da sotiladi; stationer's — kanselyariya do'koni.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've got a terrible cough. I'll go to the ___ and get some medicine.",
+      "options": [
+        "chemist's",
+        "butcher's",
+        "jeweller's",
+        "florist's"
+      ],
+      "answer": 0,
+      "explanation": "Dori-darmon chemist's (dorixona) da sotiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The shoes were too small, so I took them back to the shop and asked for a ___.",
+      "options": [
+        "receipt",
+        "bargain",
+        "discount",
+        "refund"
+      ],
+      "answer": 3,
+      "explanation": "Pulni qaytarib olish — refund; receipt (chek) faqat ko'rsatiladi, so'ralmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before buying the jacket, she went into the changing room to ___ it ___.",
+      "options": [
+        "put / off",
+        "try / on",
+        "take / up",
+        "look / after"
+      ],
+      "answer": 1,
+      "explanation": "Kiyimni kiyib ko'rish — try something on.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother ___ me £20 last week, and I still haven't paid it back.",
+      "options": [
+        "borrowed",
+        "owed",
+        "lent",
+        "spent"
+      ],
+      "answer": 2,
+      "explanation": "lend somebody money — birovga qarz bermoq; borrow 'qarz olmoq' bo'lib, bu tuzilmaga mos emas.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Only buy what you really need. Don't ___ your money on things you'll never use.",
+      "options": [
+        "waste",
+        "earn",
+        "save",
+        "raise"
+      ],
+      "answer": 0,
+      "explanation": "waste money on something — pulni behuda sarflamoq.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which combination is NOT a natural collocation with 'money'?",
+      "options": [
+        "make money",
+        "do money",
+        "raise money",
+        "owe money"
+      ],
+      "answer": 1,
+      "explanation": "make/raise/owe money to'g'ri birikmalar; 'do money' ingliz tilida ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The TV went down from $500 to $250 in the sale. It was a real ___.",
+      "options": [
+        "loan",
+        "receipt",
+        "bargain",
+        "refund"
+      ],
+      "answer": 2,
+      "explanation": "Juda arzon xarid — a real bargain.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lucy spent much more than she earned, and now she ___ €3,000 to the bank.",
+      "options": [
+        "lends",
+        "borrows",
+        "earns",
+        "owes"
+      ],
+      "answer": 3,
+      "explanation": "owe money to somebody — kimgadir qarzdor bo'lmoq; lend/borrow bu tuzilmada ma'noga to'g'ri kelmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You need flowers for a birthday, fresh vegetables and some sausages. Which shops do you visit, in this order?",
+      "options": [
+        "florist's, greengrocer's, butcher's",
+        "greengrocer's, florist's, butcher's",
+        "florist's, butcher's, greengrocer's",
+        "baker's, greengrocer's, butcher's"
+      ],
+      "answer": 0,
+      "explanation": "Gullar — florist's, sabzavotlar — greengrocer's, kolbasa — butcher's.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

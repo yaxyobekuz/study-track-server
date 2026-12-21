@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 379,
+  "topicName": "Tinglash: Languages (video); Speaking in public.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Listen-style text: \"English has more non-native speakers than native speakers. More than 350 million people speak it as a first language, but over a billion use it as a second or foreign language.\" Which statement is TRUE according to the text?",
+      "options": [
+        "Most speakers of English live in the USA.",
+        "More people use English as a second language than as a first.",
+        "English is the easiest language in the world to learn.",
+        "About a billion people speak English as their first language."
+      ],
+      "answer": 1,
+      "explanation": "Matnga ko'ra ona tili sifatida 350 mln dan ortiq, ikkinchi til sifatida 1 mlrd dan ortiq — demak ikkinchi til sifatida ko'proq.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Mandarin Chinese has the most native speakers in the world. Spanish is second, and English is third.\" Which statement is NOT MENTIONED in the text?",
+      "options": [
+        "Mandarin is the hardest language to learn.",
+        "Mandarin has the most native speakers.",
+        "Spanish has more native speakers than English.",
+        "English is third for native speakers."
+      ],
+      "answer": 0,
+      "explanation": "Matnda tilning qiyinligi haqida hech narsa aytilmagan; qolgan uchtasi matndan kelib chiqadi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"The fear of public speaking is very common. Some surveys suggest it affects a large number of people. Many famous speakers say they still feel nervous, but they use the energy to make their talks more lively.\" Statement: \"Experienced speakers stop feeling nervous.\"",
+      "options": [
+        "True — they learn to use their energy well.",
+        "Not Mentioned — the text only gives survey results.",
+        "False — famous speakers say they still feel nervous.",
+        "True — most people get used to it."
+      ],
+      "answer": 2,
+      "explanation": "Matnda mashhur notiqlar hali ham hayajonlanishini aytishgan — bayonot matnga zid (False).",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Switzerland has four national languages: German, French, Italian and Romansh. Romansh is spoken by only a very small part of the population.\" Statement: \"Most Swiss people speak Romansh.\"",
+      "options": [
+        "True — it is one of the national languages.",
+        "True — Switzerland has four languages.",
+        "Not Mentioned — the text gives no numbers.",
+        "False — only a very small part speak it."
+      ],
+      "answer": 3,
+      "explanation": "Matnda Romansh faqat aholining juda kichik qismi tomonidan gapirilishi aytilgan — 'Most' noto'g'ri.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Our guest speaker, Ana, learned Portuguese in Brazil. She says the best way to improve your listening is to watch films with subtitles in the same language.\" Statement: \"Ana learned Portuguese in less than a year.\"",
+      "options": [
+        "True — she learned it quickly in Brazil.",
+        "False — she learned it by watching films.",
+        "True — films helped her to learn fast.",
+        "Not Mentioned — the text doesn't say how long it took."
+      ],
+      "answer": 3,
+      "explanation": "Matnda qancha vaqtda o'rgangani aytilmagan — Not Mentioned; 'filmlar' maslahati uning o'rganish usuli emas.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a talk about speaking in public, the speaker says: \"Don't worry if you make a mistake — just keep going.\" What does 'keep going' mean here?",
+      "options": [
+        "continue without stopping",
+        "start again from the beginning",
+        "leave the room quietly",
+        "speak more loudly"
+      ],
+      "answer": 0,
+      "explanation": "'Keep going' — to'xtamasdan davom etish.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Your mother tongue is the first language you learn as a baby. A bilingual person grows up speaking two languages.\" Lucas has always spoken French with his mum and English with his dad. According to the definitions, Lucas is…",
+      "options": [
+        "fluent only in French",
+        "bilingual",
+        "monolingual",
+        "a foreign-language learner"
+      ],
+      "answer": 1,
+      "explanation": "Bolalikdan ikki tilda gaplashib o'sgan odam — bilingual.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Before her talk, Mia felt sick with nerves. She practised in front of a mirror, but on the day she forgot her notes. Surprisingly, the talk went well because she knew the topic so well.\" Which statement is TRUE?",
+      "options": [
+        "The talk went badly because Mia forgot her notes.",
+        "Mia practised her talk in front of her family.",
+        "Mia's knowledge of the topic helped her without notes.",
+        "Mia gave her talk in a foreign language."
+      ],
+      "answer": 2,
+      "explanation": "Matnda nutq yaxshi o'tgani, chunki u mavzuni yaxshi bilgani aytilgan; oila va xorijiy til haqida ma'lumot yo'q.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Esperanto is spoken by a worldwide community of enthusiasts, but only a very small number of them learned it as their first language.\" Which statement is TRUE?",
+      "options": [
+        "Esperanto has millions of native speakers.",
+        "Nobody speaks Esperanto as a first language.",
+        "Most learned it as a second language.",
+        "Esperanto is taught in most schools."
+      ],
+      "answer": 2,
+      "explanation": "Ona tili sifatida juda oz kishi o'rgangan — demak ko'pchilik uni keyin o'rgangan; 'nobody' esa matnga zid.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"The speaker explained that she never uses slides because she wants people to look at her, not at a screen. However, she always brings a short list of key words.\" Statement: \"The speaker uses no notes at all.\"",
+      "options": [
+        "False — she brings a short list of key words.",
+        "True — she never uses slides.",
+        "True — she wants people to look at her.",
+        "Not Mentioned — the text only talks about slides."
+      ],
+      "answer": 0,
+      "explanation": "'However, she always brings a short list of key words' — demak qaydlardan foydalanadi, bayonot noto'g'ri.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 608,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Play on!, Smart art, Future leaders — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Lionel Messi, ___ was born in Rosario, has won the Ballon d'Or many times.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Non-defining relative clause (vergul bilan) da odam uchun who ishlatiladi; that bunday gapda ishlatilmaydi.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is the place where people go ice skating.",
+      "options": [
+        "rink",
+        "court",
+        "pitch",
+        "course"
+      ],
+      "answer": 0,
+      "explanation": "Muz ustida uchish joyi — rink; court tennis/basketbol, pitch futbol, course golf uchun.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She said, \"I am working on a new sculpture.\" → She said that she ___ on a new sculpture.",
+      "options": [
+        "is working",
+        "has been working",
+        "was working",
+        "will be working"
+      ],
+      "answer": 2,
+      "explanation": "Reported speech da present continuous bir zamon orqaga suriladi: am working → was working.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The audience felt ___ by the long, slow play, and many people left early.",
+      "options": [
+        "boring",
+        "bore",
+        "boredom",
+        "bored"
+      ],
+      "answer": 3,
+      "explanation": "-ed sifat odamning his-tuyg'usini bildiradi (tomoshabinlar zerikdi); -ing sifat sababni (zerikarli spektakl) bildiradi.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Her car isn't in the drive and all the lights are off. She ___ be out — I'm sure of it.",
+      "options": [
+        "must",
+        "can't",
+        "should",
+        "needn't"
+      ],
+      "answer": 0,
+      "explanation": "Dalillarga asoslangan ishonchli ijobiy xulosa — must; can't esa 'mumkin emas' degan salbiy xulosa.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A large picture painted directly on the wall of a building, such as a street-art work, is called a ___.",
+      "options": [
+        "portrait",
+        "sculpture",
+        "mural",
+        "gallery"
+      ],
+      "answer": 2,
+      "explanation": "Binoning devoriga bevosita chizilgan katta rasm — mural; portrait odam portreti, sculpture haykal, gallery san'at galereyasi.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If the referee ___ the foul, our team would have won the match.",
+      "options": [
+        "saw",
+        "would have seen",
+        "had seen",
+        "has seen"
+      ],
+      "answer": 2,
+      "explanation": "Third conditional: If + past perfect (had seen), would have + V3 — o'tmishdagi real bo'lmagan holat.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Where did you buy the tickets?\" he asked me. → He asked me where ___.",
+      "options": [
+        "did I buy the tickets",
+        "had I bought the tickets",
+        "I have bought the tickets",
+        "I had bought the tickets"
+      ],
+      "answer": 3,
+      "explanation": "Reported question da so'z tartibi darak gapdagidek (ega + fe'l) bo'ladi va past simple → past perfect ga o'tadi.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tom's face is bright red after the beach. He ___ in the sun all day without any sun cream.",
+      "options": [
+        "must have been",
+        "can't have been",
+        "must be",
+        "should have been"
+      ],
+      "answer": 0,
+      "explanation": "O'tmish haqidagi ishonchli xulosa — must have + V3; should have been tanbeh/maslahat ma'nosini beradi.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a sports phrasal verb correctly?",
+      "options": [
+        "He warmed down before the match to avoid injury.",
+        "Our team was knocked out of the cup in the semi-final.",
+        "She took up from the race after twenty minutes.",
+        "They were knocked off from the tournament early."
+      ],
+      "answer": 1,
+      "explanation": "knock out of — musobaqadan chiqarib yubormoq; warm down mashqdan KEYIN bajariladi, qolganlari noto'g'ri qurilgan.",
+      "source": "Gateway B1+, Units 7–9 (mavzu nomi asosida)"
+    }
+  ]
+}

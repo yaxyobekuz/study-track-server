@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 36,
+  "topicName": "Takrorlash: Ot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat atoqli otlar berilgan?",
+      "options": [
+        "Samarqand, Amudaryo, Navoiy",
+        "Samarqand, daryo, Navoiy",
+        "shahar, Amudaryo, shoir",
+        "Toshkent, poytaxt, Chirchiq"
+      ],
+      "answer": 0,
+      "explanation": "Samarqand, Amudaryo, Navoiy — yakka narsa va shaxs nomlari, atoqli otlar; daryo, shahar, shoir, poytaxt turdosh otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z juft ot?",
+      "options": [
+        "yillar-yillar",
+        "mehr-oqibat",
+        "kungaboqar",
+        "kitobxon"
+      ],
+      "answer": 1,
+      "explanation": "Mehr-oqibat — ma'nodosh ikki so'zdan tuzilgan juft ot; yillar-yillar takroriy, kungaboqar qo'shma, kitobxon yasama.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kutubxonachi' so'zining tuzilishi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "qo'shma ot: kutub + xonachi",
+        "juft ot: kutub + xonachi",
+        "yasama ot: kutubxona + -chi",
+        "tub ot, qismlarga ajralmaydi"
+      ],
+      "answer": 2,
+      "explanation": "Kutubxona otiga shaxs bildiruvchi -chi qo'shimchasi qo'shilgan — yasama ot.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi otga egalik qo'shimchasi qo'shilganda oxirgi undosh o'zgarmaydi?",
+      "options": [
+        "o'rtoq",
+        "yurak",
+        "tilak",
+        "yuk"
+      ],
+      "answer": 3,
+      "explanation": "Bir bo'g'inli yuk so'zi o'zgarmaydi (yuki); ko'p bo'g'inli o'rtoq, yurak, tilak — o'rtog'i, yuragi, tilagi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda mavhum ot jo'nalish kelishigida kelgan?",
+      "options": [
+        "U ilmga chanqoq edi.",
+        "U kitobga uzoq qaradi.",
+        "Ilmning foydasi katta.",
+        "Ustozidan ilm oldi."
+      ],
+      "answer": 0,
+      "explanation": "Ilm — mavhum ot, -ga jo'nalish kelishigi qo'shimchasini olgan; kitobga — aniq ot, boshqa gaplarda kelishik boshqa.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ishchilarimiz' so'zida nechta qo'shimcha bor?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "1 ta"
+      ],
+      "answer": 1,
+      "explanation": "ish + -chi (yasovchi) + -lar (ko'plik) + -imiz (egalik) — 3 ta qo'shimcha.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda tub, yasama, qo'shma, juft otlar shu tartibda berilgan?",
+      "options": [
+        "sinfdosh, qalam, ko'zoynak, el-yurt",
+        "qalam, ko'zoynak, sinfdosh, el-yurt",
+        "qalam, sinfdosh, ko'zoynak, el-yurt",
+        "qalam, sinfdosh, el-yurt, ko'zoynak"
+      ],
+      "answer": 2,
+      "explanation": "Qalam — tub, sinfdosh — yasama, ko'zoynak — qo'shma, el-yurt — juft ot.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda aniq ot kesim vazifasida kelgan?",
+      "options": [
+        "Uning orzusi – shifokorlik.",
+        "Kutubxonada kitob ko'p.",
+        "Kuch – birlikda.",
+        "Bu bino – kutubxona."
+      ],
+      "answer": 3,
+      "explanation": "Kutubxona — aniq ot, kesim; shifokorlik va birlik mavhum otlar, ikkinchi gapda kesim 'ko'p'.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Sizning o'g'ilingiz qishloqqa ketdi' gapidagi xato qanday tuzatiladi?",
+      "options": [
+        "o'g'ilingiz – o'g'lingiz bo'lishi kerak",
+        "qishloqqa – qishlog'ga bo'lishi kerak",
+        "Sizning – Sizni bo'lishi kerak",
+        "ketdi – ketdingiz bo'lishi kerak"
+      ],
+      "answer": 0,
+      "explanation": "O'g'il so'ziga egalik qo'shilganda ikkinchi bo'g'indagi unli tushadi: o'g'lingiz; qishloqqa to'g'ri yozilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi barcha otlar turdosh va mavhum?",
+      "options": [
+        "Navoiy ijodi – g'urur manbai.",
+        "Sabr va qanoat – boylik.",
+        "Kitob – bilim manbai.",
+        "Onamning mehri cheksiz."
+      ],
+      "answer": 1,
+      "explanation": "Sabr, qanoat, boylik — turdosh mavhum otlar; Navoiy atoqli, kitob va ona aniq otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 176,
+  "topicName": "Takrorlash: Zamonaviy adabiyot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat jadid adabiyoti vakillari berilgan?",
+      "options": [
+        "Mahmudxo'ja Behbudiy, Abdurauf Fitrat, Munavvar qori",
+        "Mahmudxo'ja Behbudiy, Alisher Navoiy, Fitrat",
+        "Fitrat, Ogahiy, Muqimiy",
+        "Bobur, Mashrab, Munavvar qori"
+      ],
+      "answer": 0,
+      "explanation": "Behbudiy, Fitrat, Munavvar qori — jadidchilik harakati namoyandalari; Navoiy, Bobur, Mashrab, Ogahiy, Muqimiy — mumtoz adabiyot vakillari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'zbek adabiyotidagi ilk roman deb e'tirof etiladigan asar va uning muallifi qaysi?",
+      "options": [
+        "«O'tkan kunlar» — Abdulla Qodiriy",
+        "«Mehrobdan chayon» — Abdulla Qodiriy",
+        "«Qutlug' qon» — Oybek",
+        "«Kecha va kunduz» — Cho'lpon"
+      ],
+      "answer": 0,
+      "explanation": "Abdulla Qodiriyning «O'tkan kunlar»i o'zbek adabiyotidagi birinchi roman hisoblanadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Zebi, Miryoqub, Akbarali mingboshi obrazlari qaysi asarda?",
+      "options": [
+        "«Qutlug' qon»",
+        "«O'tkan kunlar»",
+        "«Sarob»",
+        "«Kecha va kunduz»"
+      ],
+      "answer": 3,
+      "explanation": "Bu obrazlar Cho'lponning «Kecha va kunduz» romanida yaratilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yo'lchi va Gulnor obrazlari yaratilgan romanning muallifi yana qaysi asarni yozgan?",
+      "options": [
+        "«Yulduzli tunlar» romani",
+        "«Navoiy» romani",
+        "«Sarob» romani",
+        "«Ufq» trilogiyasi"
+      ],
+      "answer": 1,
+      "explanation": "Yo'lchi va Gulnor — Oybekning «Qutlug' qon» romani qahramonlari; Oybek «Navoiy» romanining ham muallifi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "G'afur G'ulomning «Shum bola» qissasidagi bosh qahramon kim?",
+      "options": [
+        "Anvar",
+        "Turobjon",
+        "Yo'lchi",
+        "Qoravoy"
+      ],
+      "answer": 3,
+      "explanation": "«Shum bola»ning bosh qahramoni — Qoravoy; Yo'lchi — «Qutlug' qon», Turobjon — «Anor», Anvar — «Mehrobdan chayon».",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Abdulla Qahhor hikoyalari va ularning qahramonlari to'g'ri juftlangan qatorni toping.",
+      "options": [
+        "«Bemor» — Unsin",
+        "«Dahshat» — Sotiboldi",
+        "«Anor» — Turobjon",
+        "«O'g'ri» — Saida"
+      ],
+      "answer": 2,
+      "explanation": "Turobjon — «Anor» qahramoni; Unsin — «Dahshat», Qobil bobo — «O'g'ri», Saida — «Sinchalak» qahramoni.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda asar va muallif to'g'ri moslashtirilgan?",
+      "options": [
+        "«Ufq» — Said Ahmad, «Yulduzli tunlar» — Oybek",
+        "«Ufq» — Pirimqul Qodirov, «Yulduzli tunlar» — Said Ahmad",
+        "«Ufq» — Abdulla Qahhor, «Yulduzli tunlar» — Pirimqul Qodirov",
+        "«Ufq» — Said Ahmad, «Yulduzli tunlar» — Pirimqul Qodirov"
+      ],
+      "answer": 3,
+      "explanation": "«Ufq» trilogiyasi — Said Ahmadniki, Bobur haqidagi «Yulduzli tunlar» romani — Pirimqul Qodirovniki.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Erkin Vohidovning «Ruhlar isyoni» dostoni kimning hayoti va ijodiga bag'ishlangan?",
+      "options": [
+        "Alisher Navoiy",
+        "Bengal shoiri Nazrul Islom",
+        "Zahiriddin Muhammad Bobur",
+        "Ibn Sino"
+      ],
+      "answer": 1,
+      "explanation": "«Ruhlar isyoni» dostoni bengal shoiri Nazrul Islom taqdiriga bag'ishlangan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi asar qissa janriga mansub?",
+      "options": [
+        "«O'g'ri»",
+        "«Shohi so'zana»",
+        "«Sinchalak»",
+        "«O'tkan kunlar»"
+      ],
+      "answer": 2,
+      "explanation": "«Sinchalak» — A. Qahhor qissasi; «O'tkan kunlar» — roman, «O'g'ri» — hikoya, «Shohi so'zana» — komediya.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi fikrlardan qaysi biri to'g'ri?",
+      "options": [
+        "G'afur G'ulom «Sinchalak» qissasini yozgan",
+        "Erkin Vohidov Dantening «Ilohiy komediya»sini tarjima qilgan",
+        "Abdulla Oripov «Sohibqiron» she'riy dramasini yozgan",
+        "Cho'lpon «Navoiy» romanini yozgan"
+      ],
+      "answer": 2,
+      "explanation": "«Sohibqiron» — Abdulla Oripovning she'riy dramasi; «Ilohiy komediya»ni Oripov, «Sinchalak»ni A. Qahhor, «Navoiy»ni Oybek yozgan.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

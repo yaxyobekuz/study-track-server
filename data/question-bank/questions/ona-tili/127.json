@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 127,
+  "topicName": "Mantiqiy bog'lanish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Gapdagi bo'sh joyga mantiqan mos bog'lovchi vositani tanlang: \"Yomg'ir kechasi bilan tinmadi, ___ ertalab ko'chalarni suv bosdi.\"",
+      "options": [
+        "shuning uchun",
+        "biroq",
+        "aksincha",
+        "avvalo"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi qism sabab (tinimsiz yomg'ir), ikkinchisi uning natijasi (suv bosishi) — sabab-natija \"shuning uchun\" bilan ifodalanadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ko'p mehnat qildi, ammo kutilgan natijaga erisha olmadi.\" Gap qismlari o'rtasida qanday mantiqiy munosabat bor?",
+      "options": [
+        "Sabab-natija",
+        "Ketma-ketlik",
+        "Qarama-qarshilik",
+        "Qiyoslash"
+      ],
+      "answer": 2,
+      "explanation": "\"Ammo\" kutilgan natija bilan haqiqiy natija o'rtasidagi ziddiyatni — qarama-qarshilikni bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Avval xamir qoriladi, so'ng u bir soat tindiriladi, oxirida tandirga yopiladi.\" Matn qaysi mantiqiy munosabat asosida qurilgan?",
+      "options": [
+        "Qarama-qarshilik",
+        "Ketma-ketlik",
+        "Qiyoslash",
+        "Sabab-natija"
+      ],
+      "answer": 1,
+      "explanation": "\"Avval\", \"so'ng\", \"oxirida\" so'zlari jarayon bosqichlarining ketma-ketligini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Buloqdan suv ichgan odam chanqog'ini qondirgani kabi, kitob o'qigan odam ham bilimga to'yinadi.\" Gapda qaysi munosabat ifodalangan?",
+      "options": [
+        "Sabab-natija",
+        "Qarama-qarshilik",
+        "Ketma-ketlik",
+        "Qiyoslash"
+      ],
+      "answer": 3,
+      "explanation": "\"Kabi\" yordamida kitob o'qish buloqdan suv ichishga o'xshatilmoqda — bu qiyoslash munosabati.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda avval natija, so'ngra uning sababi ifodalangan?",
+      "options": [
+        "Avtobus yo'lda buzilib qoldi, shuning uchun darsga kech qoldim.",
+        "Avtobus yo'lda buzilgani sababli darsga kech qoldim.",
+        "Bugun darsga kech qoldim, chunki avtobus yo'lda buzilib qoldi.",
+        "Avtobus yo'lda buzilib qoldi, natijada darsga kech qoldim."
+      ],
+      "answer": 2,
+      "explanation": "\"Chunki\" sababni natijadan keyin keltiradi; qolgan gaplarda sabab (avtobus buzilishi) avval keladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Gaplarni mantiqiy tartibda joylashtiring: 1) Natijada hosildorlik ikki barobar oshdi. 2) Fermer avval tuproq tarkibini tahlil qildirdi. 3) So'ng tavsiya etilgan o'g'itlarni me'yorida qo'lladi. 4) O'g'itlar ta'sirini kuchaytirish uchun esa tomchilatib sug'orishga o'tdi.",
+      "options": [
+        "2 – 3 – 4 – 1",
+        "2 – 4 – 3 – 1",
+        "3 – 2 – 4 – 1",
+        "2 – 3 – 1 – 4"
+      ],
+      "answer": 0,
+      "explanation": "\"Avval\" bilan boshlanuvchi 2-gap birinchi, 4-gap o'g'itlarga ishora qilgani uchun 3-gapdan keyin, \"Natijada\" bilan boshlanuvchi 1-gap oxirida keladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ko'pchilik shaxmatni oddiy o'yin deb biladi. Aslida esa u fikrlash va sabr-toqatni tarbiyalovchi vositadir.\" Ikkinchi gap birinchisiga nisbatan qanday vazifa bajaradi?",
+      "options": [
+        "Birinchi gapdagi holatning natijasini ko'rsatadi",
+        "Birinchi voqeadan keyingi bosqichni bayon qiladi",
+        "Ikki o'xshash narsani bir-biriga qiyoslaydi",
+        "Keng tarqalgan fikrga zid fikr bildiradi"
+      ],
+      "answer": 3,
+      "explanation": "\"Aslida esa\" birikmasi ommaviy fikrga qarama-qarshi qo'yilgan muallif fikrini kiritadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bog'lovchi vosita mantiqan noto'g'ri qo'llangan?",
+      "options": [
+        "U qattiq shamollagan edi, shuning uchun musobaqaga chiqmadi.",
+        "Imtihonga puxta tayyorlandi, biroq yuqori ball oldi.",
+        "Havo sovuq edi, lekin bolalar hovlida o'ynashdi.",
+        "Avval reja tuzib oldi, keyin ishga kirishdi."
+      ],
+      "answer": 1,
+      "explanation": "Puxta tayyorgarlik va yuqori ball o'rtasida ziddiyat yo'q, ular sabab-natija munosabatida; \"biroq\" o'rniga \"shuning uchun\" kerak.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ilgari xatlar manzilga haftalab yetib borardi. Bugun esa xabar bir soniyada dunyoning narigi chekkasiga yetadi. Shu bois odamlar orasidagi masofa go'yo qisqardi.\" Matnda qaysi munosabatlar ketma-ket kelgan?",
+      "options": [
+        "Ketma-ketlik, so'ng qiyoslash",
+        "Sabab-natija, so'ng qiyoslash",
+        "Qiyoslash, so'ng sabab-natija",
+        "Qiyoslash, so'ng ketma-ketlik"
+      ],
+      "answer": 2,
+      "explanation": "Dastlabki ikki gap o'tmish va bugunni \"esa\" orqali solishtiradi, uchinchi gap \"shu bois\" bilan shundan kelib chiqqan natijani bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh o'ringa mantiqan eng mos gapni tanlang: \"Shahar markazida yangi bog' barpo etildi. ___. Natijada atrofdagi ko'chalarda havo ancha tozalandi.\"",
+      "options": [
+        "Biroq bog'ga kiruvchilar soni kam bo'ldi",
+        "Bog' qurilishi uch yil oldin rejalashtirilgan edi",
+        "Avvaliga bog' o'rnida bozor bor edi",
+        "Bog'da mingdan ortiq daraxt va buta ekildi"
+      ],
+      "answer": 3,
+      "explanation": "\"Natijada\" havo tozalanishiga sabab bo'lgan holat kerak — bu ko'plab daraxt ekilgani.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

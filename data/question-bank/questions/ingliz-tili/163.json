@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 163,
+  "topicName": "Grammatika: Past simple – negative.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My dad ___ to work by bus yesterday. He went by car.",
+      "options": [
+        "didn't go",
+        "didn't went",
+        "not went",
+        "wasn't go"
+      ],
+      "answer": 0,
+      "explanation": "Inkor Past Simple: didn't + fe'lning asosiy shakli (go).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She didn't finished her homework last night.",
+        "She didn't finish her homework last night.",
+        "She not finished her homework last night.",
+        "She doesn't finished her homework last night."
+      ],
+      "answer": 1,
+      "explanation": "didn't dan keyin fe'l -ed olmaydi: didn't finish.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom ___ at the office on Monday. He was at home.",
+      "options": [
+        "didn't",
+        "weren't",
+        "wasn't",
+        "didn't be"
+      ],
+      "answer": 2,
+      "explanation": "to be fe'lining o'tgan zamon inkori he/she/it bilan wasn't; didn't ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The doctors ___ happy with the results last week.",
+      "options": [
+        "wasn't",
+        "didn't",
+        "didn't were",
+        "weren't"
+      ],
+      "answer": 3,
+      "explanation": "Ko'plikdagi ega (the doctors) bilan to be inkori weren't bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I called you three times, but you ___ the phone.",
+      "options": [
+        "don't answer",
+        "didn't answer",
+        "didn't answered",
+        "not answered"
+      ],
+      "answer": 1,
+      "explanation": "O'tgan voqea (called) — didn't + answer.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the negative form of: 'The waiter brought our food quickly.'",
+      "options": [
+        "The waiter didn't brought our food quickly.",
+        "The waiter doesn't bring our food quickly.",
+        "The waiter didn't bring our food quickly.",
+        "The waiter wasn't bring our food quickly."
+      ],
+      "answer": 2,
+      "explanation": "Noto'g'ri fe'l ham didn't dan keyin asosiy shaklga qaytadi: brought → didn't bring.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with a mistake.",
+      "options": [
+        "The nurse wasn't tired after work.",
+        "They didn't wear uniforms.",
+        "He didn't want to be a pilot.",
+        "We didn't had a break at noon."
+      ],
+      "answer": 3,
+      "explanation": "didn't dan keyin had emas, have bo'lishi kerak: We didn't have a break.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sam ___ a lot of money in his job, so he ___ a new car.",
+      "options": [
+        "didn't earn / didn't buy",
+        "didn't earned / didn't bought",
+        "wasn't earn / wasn't buy",
+        "didn't earn / not bought"
+      ],
+      "answer": 0,
+      "explanation": "Ikkala oddiy fe'l inkorda didn't + asosiy shakl: didn't earn, didn't buy.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There ___ any customers in the shop, and the manager ___ anything to do.",
+      "options": [
+        "wasn't / didn't have",
+        "weren't / didn't had",
+        "weren't / didn't have",
+        "weren't / wasn't have"
+      ],
+      "answer": 2,
+      "explanation": "any customers — ko'plik, shuning uchun There weren't; have esa didn't have.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means the same as 'Kate stayed at home all day'?",
+      "options": [
+        "Kate didn't stay at home all day.",
+        "Kate didn't go out all day.",
+        "Kate doesn't go out all day.",
+        "Kate didn't went out all day."
+      ],
+      "answer": 1,
+      "explanation": "Uyda qolgan = tashqariga chiqmagan; o'tgan zamon inkori: didn't go out.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 680,
+  "topicName": "Lug'at: Buying and selling; Money and banking; Phrasal verbs connected with money and shopping.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"If the shoes don't fit, keep the ____ so that you can get a refund.\"",
+      "options": [
+        "receipt",
+        "recipe",
+        "discount",
+        "bargain"
+      ],
+      "answer": 0,
+      "explanation": "Receipt — xarid cheki; pulni qaytarib olish (refund) uchun chek kerak bo'ladi. Recipe — taom retsepti.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"These headphones cost £300 and they aren't even good. They're completely ____.\"",
+      "options": [
+        "priceless",
+        "second-hand",
+        "overpriced",
+        "refundable"
+      ],
+      "answer": 2,
+      "explanation": "Overpriced — haqiqiy qiymatidan qimmat; priceless esa \"bebaho, juda qimmatli\" degan ijobiy ma'noni beradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I need some cash, so I'm going to ____ £200 from my savings account.\"",
+      "options": [
+        "deposit",
+        "withdraw",
+        "lend",
+        "owe"
+      ],
+      "answer": 1,
+      "explanation": "Withdraw money from an account — hisobdan pul yechmoq; deposit — hisobga pul qo'ymoq (into), from bilan emas.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The bank charges 5% ____ on the loan, so I'll pay back more than I borrowed.\"",
+      "options": [
+        "debt",
+        "change",
+        "cash",
+        "interest"
+      ],
+      "answer": 3,
+      "explanation": "Interest — qarz uchun to'lanadigan foiz; shuning uchun qaytariladigan summa olingan summadan ko'p bo'ladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I'm ____ for a new bike — I put aside £10 every week.\"",
+      "options": [
+        "paying back",
+        "saving up",
+        "splashing out",
+        "ripping off"
+      ],
+      "answer": 1,
+      "explanation": "Save up (for something) — biror narsa uchun pul yig'moq; har hafta pul ajratish shuni bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"They charged me £20 for a small sandwich. I was totally ____!\"",
+      "options": [
+        "paid off",
+        "taken back",
+        "sold out",
+        "ripped off"
+      ],
+      "answer": 3,
+      "explanation": "Be ripped off — haddan tashqari ko'p pul to'lashga majbur bo'lmoq (aldangan); pay off — qarzni to'liq uzmoq.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Before you buy a laptop, it's a good idea to ____ and compare prices in different shops.\"",
+      "options": [
+        "splash out",
+        "pay up",
+        "shop around",
+        "sell out"
+      ],
+      "answer": 2,
+      "explanation": "Shop around — eng yaxshi narxni topish uchun bir necha do'konni solishtirmoq.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I lent Tom £50 a month ago and he still hasn't ____ me ____.\"",
+      "options": [
+        "paid / back",
+        "taken / back",
+        "given / away",
+        "picked / up"
+      ],
+      "answer": 0,
+      "explanation": "Pay somebody back — qarzni qaytarmoq; take back — tovarni do'konga qaytarmoq, give away — tekinga bermoq.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"It was my birthday, so I decided to ____ on a really expensive meal.\"",
+      "options": [
+        "save up",
+        "pay off",
+        "shop around",
+        "splash out"
+      ],
+      "answer": 3,
+      "explanation": "Splash out (on something) — biror narsaga ko'p pul sarflamoq, odatda maxsus holatda.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I lent £100 from my brother last week.",
+        "My account is overdrawn, so I owe the bank money.",
+        "She paid the new jacket by cash.",
+        "Can you borrow me ten pounds until Friday?"
+      ],
+      "answer": 1,
+      "explanation": "Overdrawn hisob — bankdan qarzdorlik; boshqalarida xato: borrow from (lent emas), pay for + in cash, lend me (borrow emas).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

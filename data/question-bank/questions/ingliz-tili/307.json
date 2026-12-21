@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 307,
+  "topicName": "Social skills and citizenship: Helping a charity.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Our class is going to do a sponsored run. What does this mean?",
+      "options": [
+        "People give us money for every kilometre we run.",
+        "We pay money to a company to run in a race.",
+        "We run to the shops to buy food for the poor.",
+        "A famous runner gives us running lessons for free."
+      ],
+      "answer": 0,
+      "explanation": "Sponsored run — homiylar yugurilgan har kilometr uchun xayriyaga pul beradi.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mia works at an animal charity every Saturday, but she doesn't get any money for it. She is a ___.",
+      "options": [
+        "customer",
+        "volunteer",
+        "manager",
+        "shop assistant"
+      ],
+      "answer": 1,
+      "explanation": "Pul olmasdan ixtiyoriy ishlaydigan odam — volunteer (ko'ngilli).",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We're going to ___ money for the children's hospital by selling cakes at school.",
+      "options": [
+        "spend",
+        "lose",
+        "raise",
+        "borrow"
+      ],
+      "answer": 2,
+      "explanation": "Xayriya uchun pul yig'ish — raise money.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to help a charity that gives clothes to poor families?",
+      "options": [
+        "Buy new clothes for yourself at the market.",
+        "Throw your old clothes in the rubbish bin.",
+        "Wear the same clothes every day at school.",
+        "Give them the warm clothes that you don't wear now."
+      ],
+      "answer": 3,
+      "explanation": "Kiyimlar xayriyasiga kiymayotgan issiq kiyimlaringizni berish eng to'g'ri yordam.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'd like to ___ 10 pounds to your charity.\" Which word means 'give money to help'?",
+      "options": [
+        "charge",
+        "donate",
+        "earn",
+        "waste"
+      ],
+      "answer": 1,
+      "explanation": "Donate — xayriyaga pul yoki narsa hadya qilish.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your school wants to help homeless people in winter. Which idea is the most useful?",
+      "options": [
+        "Organise a big party only for the students.",
+        "Write a letter to complain about the weather.",
+        "Buy a new computer for the school library.",
+        "Collect blankets and hot food for a night shelter."
+      ],
+      "answer": 3,
+      "explanation": "Qishda uysizlarga eng foydali yordam — boshpana uchun adyol va issiq ovqat yig'ish.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "We're going to organise a concert to rise money for charity.",
+        "We're going to organise a concert for raising charity of money.",
+        "We're going to organise a concert to raise money for charity.",
+        "We're going to organise a concert to raise charity for money."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri birikma — raise money for charity; rise o'timsiz fe'l, ob'ekt olmaydi.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ali: \"Let's help the animal shelter.\" Zoe: \"Good idea! ___\"",
+      "options": [
+        "Why don't we walk the dogs there at weekends?",
+        "Why don't we buy a dog from a pet shop?",
+        "Why don't we stay at home this weekend?",
+        "Why don't they help us with our homework?"
+      ],
+      "answer": 0,
+      "explanation": "Hayvonlar boshpanasiga yordam — u yerdagi itlarni sayr qildirish; boshqa takliflar boshpanaga yordam bermaydi.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A charity needs money quickly after a big flood. Which plan is the most sensible?",
+      "options": [
+        "Plan a sponsored walk for next summer.",
+        "Ask people to donate online, because it is fast.",
+        "Make a poster and wait for next year.",
+        "Collect old books to sell in ten months."
+      ],
+      "answer": 1,
+      "explanation": "Pul tezda kerak bo'lganda onlayn xayriya eng tez yo'l; qolgan rejalar juda kech natija beradi.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which activity does NOT help to raise money for a charity?",
+      "options": [
+        "having a cake sale at school",
+        "doing a sponsored swim",
+        "spending your pocket money on a new phone",
+        "organising a school concert with paid tickets"
+      ],
+      "answer": 2,
+      "explanation": "Yangi telefonga pul sarflash xayriyaga pul yig'maydi; qolganlari pul yig'ish usullari.",
+      "source": "Gateway A2, Unit 8 — Social skills and citizenship: Helping a charity (mavzu nomi asosida)"
+    }
+  ]
+}

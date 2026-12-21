@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 77,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: School subjects; Everyday objects; Describing faces.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In ___ we study maps, countries, mountains and rivers.",
+      "options": [
+        "Geography",
+        "History",
+        "Biology",
+        "Chemistry"
+      ],
+      "answer": 0,
+      "explanation": "Xaritalar, davlatlar, daryolar - geografiya fani.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In ___ lessons we use computers and learn to make websites.",
+      "options": [
+        "PE",
+        "Art",
+        "ICT",
+        "Music"
+      ],
+      "answer": 2,
+      "explanation": "ICT - axborot texnologiyalari fani.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You use this to add big numbers quickly in a Maths lesson. It's a ___.",
+      "options": [
+        "comb",
+        "calculator",
+        "wallet",
+        "pencil case"
+      ],
+      "answer": 1,
+      "explanation": "Hisoblash uchun - calculator.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You put money and cards in your ___.",
+      "options": [
+        "watch",
+        "pencil case",
+        "hairbrush",
+        "wallet"
+      ],
+      "answer": 3,
+      "explanation": "Pul va kartalar hamyonda (wallet) saqlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My hair isn't straight. It's ___.",
+      "options": [
+        "blond",
+        "curly",
+        "long",
+        "fair"
+      ],
+      "answer": 1,
+      "explanation": "Straight (to'g'ri)ning qarama-qarshisi - curly (jingalak); blond/fair - rang, long - uzunlik.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A man with hair between his nose and his mouth has got a ___.",
+      "options": [
+        "beard",
+        "fringe",
+        "freckle",
+        "moustache"
+      ],
+      "answer": 3,
+      "explanation": "Burun va lab orasidagi soch - moustache (mo'ylov); beard - soqol.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is the odd one out?",
+      "options": [
+        "curly",
+        "blond",
+        "dark",
+        "fair"
+      ],
+      "answer": 0,
+      "explanation": "Blond, dark, fair - soch rangi; curly - soch shakli.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You read: \"He's got short dark hair, a beard and glasses.\" Which picture is correct?",
+      "options": [
+        "a man with long dark hair, a beard and glasses",
+        "a man with short dark hair, a moustache only and glasses",
+        "a man with short dark hair, a beard and glasses",
+        "a man with short blond hair, a beard and no glasses"
+      ],
+      "answer": 2,
+      "explanation": "Barcha belgilar mos kelishi kerak: short dark hair, beard, glasses.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which school subject is the odd one out?",
+      "options": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "History"
+      ],
+      "answer": 3,
+      "explanation": "Biology, Chemistry, Physics - tabiiy fanlar; History - tarix.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "She's got brown long straight hair.",
+        "She's got long straight brown hair.",
+        "She's got straight brown long hair.",
+        "She's got hair long straight brown."
+      ],
+      "answer": 1,
+      "explanation": "Sifatlar tartibi: uzunlik - shakl - rang + hair.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

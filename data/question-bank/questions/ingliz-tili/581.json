@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 581,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Art, theatre, music; Artists; Adjectives ending in -ing and -ed.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A person who writes plays for the theatre is a ___.",
+      "options": [
+        "player",
+        "playmaker",
+        "playwright",
+        "performer"
+      ],
+      "answer": 2,
+      "explanation": "Playwright — dramaturg, pyesa yozuvchi; player — o'yinchi, performer — ijrochi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ stood in front of the orchestra and directed the musicians with a small stick.",
+      "options": [
+        "composer",
+        "sculptor",
+        "choreographer",
+        "conductor"
+      ],
+      "answer": 3,
+      "explanation": "Orkestrni tayoqcha bilan boshqaruvchi — conductor (dirijyor); composer musiqa yozadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I found the exhibition so ___ that I nearly fell asleep.",
+      "options": [
+        "boring",
+        "bored",
+        "interesting",
+        "exciting"
+      ],
+      "answer": 0,
+      "explanation": "Narsaning xususiyati -ing bilan: boring exhibition; uxlab qolish zerikarli ekanini ko'rsatadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We were really ___ when the actor forgot his lines in the middle of the scene.",
+      "options": [
+        "embarrassing",
+        "embarrassed",
+        "relaxing",
+        "annoying"
+      ],
+      "answer": 1,
+      "explanation": "Odamning his-tuyg'usi -ed bilan ifodalanadi: we were embarrassed.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A painting of a person, especially of their face, is called a ___.",
+      "options": [
+        "landscape",
+        "portrait",
+        "still life",
+        "sculpture"
+      ],
+      "answer": 1,
+      "explanation": "Portrait — portret; landscape — manzara, still life — natyurmort, sculpture — haykal.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "During the ___, the audience went to the café, and then the second half of the concert began.",
+      "options": [
+        "rehearsal",
+        "curtain",
+        "interval",
+        "applause"
+      ],
+      "answer": 2,
+      "explanation": "Interval — tanaffus (antrakt) ikki qism orasida bo'ladi; rehearsal — repetitsiya.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the adjective CORRECTLY?",
+      "options": [
+        "I was very interesting in the history of the theatre.",
+        "The audience felt exciting when the band came on stage.",
+        "It was a tired journey, so we slept in the car.",
+        "The ending of the play was so moving that many people cried."
+      ],
+      "answer": 3,
+      "explanation": "Moving (ta'sirli) spektakl xususiyati; qolganlarida interested, excited, tiring bo'lishi kerak.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair that correctly completes: 'The sculptor's work was ___, and the visitors were completely ___.'",
+      "options": [
+        "astonishing / fascinated",
+        "astonished / fascinating",
+        "astonishing / fascinating",
+        "astonished / fascinated"
+      ],
+      "answer": 0,
+      "explanation": "Asar xususiyati -ing (astonishing), odamlar tuyg'usi -ed (fascinated).",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which person is NOT matched correctly with their work?",
+      "options": [
+        "sculptor — makes statues from stone or metal",
+        "composer — writes pieces of music",
+        "choreographer — writes the words of songs",
+        "novelist — writes long works of fiction"
+      ],
+      "answer": 2,
+      "explanation": "Choreographer raqs harakatlarini yaratadi; qo'shiq so'zlarini lyricist yozadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'The band's gig last night was absolutely ___ — everyone was dancing and singing along.'",
+      "options": [
+        "thrilling",
+        "thrilled",
+        "exhausted",
+        "disappointing"
+      ],
+      "answer": 0,
+      "explanation": "Konsertning xususiyati -ing bilan (thrilling); disappointing kontekstga zid, thrilled/exhausted odam tuyg'usi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

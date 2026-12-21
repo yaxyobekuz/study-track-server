@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 187,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Teamwork, Great job!, Mother nature — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "There ___ a lot of people at the match last Saturday.",
+      "options": [
+        "was",
+        "are",
+        "were",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "O'tgan zamon (last Saturday) va ko'plik (a lot of people) — there were.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yesterday our team ___ the football match 3–1!",
+      "options": [
+        "won",
+        "winned",
+        "win",
+        "wins"
+      ],
+      "answer": 0,
+      "explanation": "win — noto'g'ri fe'l: win – won – won.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"___ your brother go to university last year?\" \"No, he ___.\"",
+      "options": [
+        "Does / didn't",
+        "Was / wasn't",
+        "Did / did",
+        "Did / didn't"
+      ],
+      "answer": 3,
+      "explanation": "Past simple savoli Did bilan, inkor qisqa javob — No, he didn't.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ works in a hospital and looks after people who are ill.",
+      "options": [
+        "pilot",
+        "nurse",
+        "lawyer",
+        "mechanic"
+      ],
+      "answer": 1,
+      "explanation": "Kasalxonada bemorlarga qaraydigan kasb — nurse (hamshira).",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maya always helps other people and shares her things with them. She's very ___.",
+      "options": [
+        "generous",
+        "lazy",
+        "shy",
+        "rude"
+      ],
+      "answer": 0,
+      "explanation": "Boshqalarga yordam berib, narsalarini baham ko'radigan odam — generous (saxiy).",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The Nile is ___ river in Africa, and it is much ___ than the Thames.",
+      "options": [
+        "the longer / longest",
+        "the most long / more long",
+        "the longest / longer",
+        "longest / the longer"
+      ],
+      "answer": 2,
+      "explanation": "Uch va undan ko'p narsa ichida — the longest; ikki narsani solishtirish — longer than.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I ___ to Paris. I ___ there last year with my parents.\"",
+      "options": [
+        "went / have been",
+        "have been / went",
+        "have gone / went",
+        "have been / have gone"
+      ],
+      "answer": 1,
+      "explanation": "Tajriba — present perfect (have been); aniq vaqt (last year) — past simple (went). \"have gone\" hali o'sha yerda ekanini bildiradi.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Elephants use their long ___ to pick up food and drink water.",
+      "options": [
+        "tail",
+        "wing",
+        "neck",
+        "trunk"
+      ],
+      "answer": 3,
+      "explanation": "Filning xartumi — trunk; u bilan ovqat oladi va suv ichadi.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Usain Bolt was a famous ___. He ran 100 metres in 9.58 seconds.",
+      "options": [
+        "swimmer",
+        "cyclist",
+        "runner",
+        "climber"
+      ],
+      "answer": 2,
+      "explanation": "100 metrga yugurgan sportchi — runner.",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "My dad didn't become a doctor.",
+        "My dad didn't became a doctor.",
+        "My dad not became a doctor.",
+        "My dad doesn't became a doctor."
+      ],
+      "answer": 0,
+      "explanation": "Past simple inkori: didn't + fe'lning o'zak shakli (become).",
+      "source": "Gateway A1+ syllabus, Units 7–9 (Review)"
+    }
+  ]
+}

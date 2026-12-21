@@ -362,6 +362,14 @@ const bootstrap = async () => {
     logger.error("[PayrollCleanup] Startup tozalash xatosi:", err),
   );
 
+  // Tayyor savollar banki (`data/question-bank`) — faqat 0-nusxada, aks
+  // holda ikki nusxa bir vaqtda yozib, takror savol yaratardi. Bloklamaydi.
+  if (config.isPrimaryInstance) {
+    require("./src/services/questionBankSeed.service")
+      .runQuestionBankSeed()
+      .catch((err) => logger.error("[QuestionBank] Avtomatik yuklash xatosi:", err));
+  }
+
   // Navbatlar: modul yuklanganda filial konteksti yo'q, shuning uchun
   // "qotib qolgan" yozuvlarni tiklash va navbatni uyg'otish BOOTSTRAP'da,
   // filiallar bo'ylab bajariladi.

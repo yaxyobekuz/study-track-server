@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 618,
+  "topicName": "Gapirish: Clothes shop dialogue; Discussing supermarkets; Talking about wishes. | Exam success: Getting a good mark.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Assistant: \"How is the dress?\" It doesn't fit well. What is the best reply?",
+      "options": [
+        "It's a bit tight. Have you got it in a larger size?",
+        "It's a bit tight. Can I pay by card, please?",
+        "It fits perfectly. Have you got a smaller one?",
+        "It's very tight, so I'll take two of them."
+      ],
+      "answer": 0,
+      "explanation": "Kiyim tor bo'lsa, kattaroq o'lcham so'raladi; qolgan javoblar mantiqsiz.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which line would a SHOP ASSISTANT most likely say?",
+      "options": [
+        "Can I try this on?",
+        "How much is this?",
+        "What size are you?",
+        "Do you take cards?"
+      ],
+      "answer": 2,
+      "explanation": "O'lchamni sotuvchi so'raydi; qolganlari mijozning savollari.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: \"Do you prefer supermarkets or small local shops?\" Which answer would get the best mark?",
+      "options": [
+        "Supermarkets.",
+        "Local shops, because the staff know you, although supermarkets are cheaper.",
+        "I prefer. Shops are good.",
+        "Yes, I like supermarkets and shops."
+      ],
+      "answer": 1,
+      "explanation": "Yuqori ball uchun fikr + sabab + qarama-qarshi fikr bildiriladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: \"What would you change about your town?\" Which is the best start?",
+      "options": [
+        "I wish there are more places for young people.",
+        "If only there is more places for young people.",
+        "I wish there would had more places for young people.",
+        "I wish there were more places for young people."
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi holat haqida istak: wish + past (there were).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't understand the examiner's question. What should you say?",
+      "options": [
+        "What? I don't know what you're saying.",
+        "Sorry, could you repeat the question, please?",
+        "I'll just answer a different question.",
+        "Next question, please, I can't do this one."
+      ],
+      "answer": 1,
+      "explanation": "Imtihonda tushunmasangiz, odob bilan takrorlashni so'rash mumkin — ball kamaymaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your partner says: \"Supermarkets are bad for small businesses.\" You partly agree. What do you say?",
+      "options": [
+        "That's true to some extent, but they also create jobs.",
+        "I totally disagree with you — that's completely wrong, sorry.",
+        "Yes, I agree with you one hundred percent.",
+        "I don't know. Maybe. What do you think about it?"
+      ],
+      "answer": 0,
+      "explanation": "'true to some extent, but ...' — qisman rozilik bildiradi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"Do you like shopping for clothes?\" Which answer would get the best mark?",
+      "options": [
+        "Yes.",
+        "Yes, I like. Clothes is very good for me always.",
+        "Not really. Crowded shops stress me, so I usually buy clothes online.",
+        "I am liking shopping very much every time always."
+      ],
+      "answer": 2,
+      "explanation": "Grammatik to'g'ri, kengaytirilgan, sababli javob yuqori baholanadi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You need a few seconds to think about a difficult question. What is the best thing to do?",
+      "options": [
+        "Stay silent until you have a perfect answer.",
+        "Say the question again in your first language.",
+        "Say \"I don't know\" and wait for the examiner to move on.",
+        "Say: \"That's an interesting question. Let me think…\""
+      ],
+      "answer": 3,
+      "explanation": "Vaqt yutish uchun 'filler' iboralar ishlatiladi — sukut saqlash ball kamaytiradi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"Is there anything you regret buying?\" Which answer is grammatically correct?",
+      "options": [
+        "Yes, I wish I hadn't bought such an expensive phone last year.",
+        "Yes, I wish I didn't buy such an expensive phone last year.",
+        "Yes, if only I wouldn't buy such an expensive phone last year.",
+        "Yes, I wish I haven't bought such an expensive phone last year."
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi xariddan afsus: wish + past perfect (hadn't bought).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about supermarkets contains a grammar mistake?",
+      "options": [
+        "There are so many products that it's hard to choose.",
+        "It's such a convenient way to do the shopping.",
+        "Prices there are so low that people buy too much.",
+        "Everybody go to the supermarket on Saturdays."
+      ],
+      "answer": 3,
+      "explanation": "everybody birlik fe'l oladi: Everybody goes.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

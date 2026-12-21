@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 149,
+  "topicName": "Yarim burchak formulalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "cosα = 1/8 bo'lsa, sin²(α/2) ni toping.",
+      "options": [
+        "9/16",
+        "7/16",
+        "7/8",
+        "3/8"
+      ],
+      "answer": 1,
+      "explanation": "sin²(α/2) = (1 − cosα)/2 = (7/8)/2 = 7/16.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "tg22,5° ning qiymatini toping.",
+      "options": [
+        "√2 + 1",
+        "(√2 − 1)/2",
+        "√2 − 1",
+        "2 − √2"
+      ],
+      "answer": 2,
+      "explanation": "tg(α/2) = (1 − cosα)/sinα: (1 − √2/2)/(√2/2) = √2 − 1.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "cosα = −7/25 va π < α < 3π/2 bo'lsa, cos(α/2) ni toping.",
+      "options": [
+        "3/5",
+        "−4/5",
+        "4/5",
+        "−3/5"
+      ],
+      "answer": 3,
+      "explanation": "cos²(α/2) = (1 − 7/25)/2 = 9/25; π/2 < α/2 < 3π/4 bo'lgani uchun cos(α/2) = −3/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin15° ni yarim burchak formulasi orqali ifodalang.",
+      "options": [
+        "√(2 − √3)/2",
+        "√(2 + √3)/2",
+        "(2 − √3)/4",
+        "√(2 − √3)/4"
+      ],
+      "answer": 0,
+      "explanation": "sin15° = √((1 − cos30°)/2) = √((2 − √3)/4) = √(2 − √3)/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sinα = 3/5 va π/2 < α < π bo'lsa, tg(α/2) ni toping.",
+      "options": [
+        "1/3",
+        "−3",
+        "−1/3",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "cosα = −4/5; tg(α/2) = sinα/(1 + cosα) = (3/5)/(1/5) = 3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "tg(α/2) = 2 bo'lsa, sinα + cosα ni toping.",
+      "options": [
+        "7/5",
+        "1/5",
+        "−1/5",
+        "−7/5"
+      ],
+      "answer": 1,
+      "explanation": "sinα = 2t/(1 + t²) = 4/5, cosα = (1 − t²)/(1 + t²) = −3/5; yig'indi 1/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soddalashtiring: (1 − cosα)/sinα",
+      "options": [
+        "ctg(α/2)",
+        "tgα",
+        "tg(α/2)",
+        "sin(α/2)"
+      ],
+      "answer": 2,
+      "explanation": "1 − cosα = 2sin²(α/2), sinα = 2sin(α/2)·cos(α/2); nisbat tg(α/2).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "√((1 − cos80°)/2) ifoda nimaga teng?",
+      "options": [
+        "sin40°",
+        "cos40°",
+        "sin80°",
+        "sin20°"
+      ],
+      "answer": 0,
+      "explanation": "(1 − cos80°)/2 = sin²40° va sin40° > 0, demak ifoda sin40°.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Soddalashtiring: (1 + cosα + sinα)/(1 − cosα + sinα)",
+      "options": [
+        "tg(α/2)",
+        "ctg(α/2)",
+        "ctgα",
+        "tgα"
+      ],
+      "answer": 1,
+      "explanation": "Surat 2cos²(α/2) + 2sin(α/2)cos(α/2) = 2cos(α/2)(cos(α/2) + sin(α/2)), maxraj 2sin(α/2)(sin(α/2) + cos(α/2)); nisbat ctg(α/2).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "cosα = 0,6 va 3π/2 < α < 2π bo'lsa, sin(α/2) ni toping.",
+      "options": [
+        "−√5/5",
+        "2√5/5",
+        "√5/5",
+        "−2√5/5"
+      ],
+      "answer": 2,
+      "explanation": "sin²(α/2) = (1 − 0,6)/2 = 1/5; 3π/4 < α/2 < π (II chorak), demak sin(α/2) = √5/5.",
+      "source": "IDC 3"
+    }
+  ]
+}

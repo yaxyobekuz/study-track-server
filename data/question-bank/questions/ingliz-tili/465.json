@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 465,
+  "topicName": "Yozish: A story; Organising a book club.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which opening sentence creates a question or mystery in the reader's mind, instead of just announcing the topic?",
+      "options": [
+        "This story is about a box that I once opened.",
+        "I am going to write a story about a box now.",
+        "Boxes are usually made of cardboard or wood.",
+        "The moment I opened the box, I knew my life had changed."
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi hikoya boshlanishi o'quvchini darhol qiziqtiradi va sir yaratadi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I was walking home through the park. ___, a strange man jumped out in front of me.",
+      "options": [
+        "Finally",
+        "Suddenly",
+        "However",
+        "Because"
+      ],
+      "answer": 1,
+      "explanation": "Kutilmagan voqeani kiritish uchun 'Suddenly' ishlatiladi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ I got home, I called my best friend to tell her what had happened.",
+      "options": [
+        "Suddenly",
+        "In the end",
+        "As soon as",
+        "Although"
+      ],
+      "answer": 2,
+      "explanation": "'As soon as' — bir harakatdan darhol keyin ikkinchisi sodir bo'lganini bildiradi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When I arrived at the station, the train ___ already ___, so I had to wait an hour.",
+      "options": [
+        "had / left",
+        "was / leaving",
+        "has / left",
+        "did / leave"
+      ],
+      "answer": 0,
+      "explanation": "Oldinroq tugagan harakat — past perfect: had already left.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We searched for hours. ___, we found the key under the sofa.",
+      "options": [
+        "In the end",
+        "Into the end",
+        "By end",
+        "On the end"
+      ],
+      "answer": 0,
+      "explanation": "'In the end' — oxir-oqibat; 'At the end' dan keyin 'of ...' kerak.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence SHOWS that a character is nervous, rather than just telling the reader?",
+      "options": [
+        "Tom was very nervous about the whole test.",
+        "Tom felt nervous because it was a new school.",
+        "Tom's hands trembled as he knocked on the door.",
+        "Tom told everyone around him that he was nervous."
+      ],
+      "answer": 2,
+      "explanation": "'Show, don't tell': qo'llarning titrashi hissiyotni to'g'ridan-to'g'ri aytmasdan ko'rsatadi; qolganlari faqat 'nervous' deb aytadi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which paragraph plan is typical for a story?",
+      "options": [
+        "solve the problem → set the scene → develop the problem",
+        "set the scene → develop the problem → solve it and react",
+        "develop the problem → react → set the scene",
+        "react → solve the problem → develop the problem"
+      ],
+      "answer": 1,
+      "explanation": "Hikoya: kirish (joy, qahramon), muammo rivoji, yechim va qahramon munosabati.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are writing a notice to organise a school book club. Which information is ESSENTIAL?",
+      "options": [
+        "the date of birth of every author",
+        "the price of the school's printer",
+        "a list of every book in the library",
+        "when and where the meetings will take place"
+      ],
+      "answer": 3,
+      "explanation": "E'lon o'quvchilarga qachon va qayerda yig'ilishni aniq aytishi kerak.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best correction of: \"While I walked through the forest, I was hearing a loud noise.\"",
+      "options": [
+        "While I walked through the forest, I had heard a loud noise.",
+        "While I had walked through the forest, I was hearing a noise.",
+        "While I was walking through the forest, I heard a loud noise.",
+        "While I was walk through the forest, I hear a loud noise."
+      ],
+      "answer": 2,
+      "explanation": "Fon harakati — past continuous (was walking), qisqa voqea — past simple (heard).",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which line of direct speech in a story is punctuated correctly?",
+      "options": [
+        "\"Run! shouted my brother.\"",
+        "\"Run!\" shouted my brother.",
+        "\"Run!\" my brother, shouted.",
+        "Run, \"shouted my brother!\""
+      ],
+      "answer": 1,
+      "explanation": "Faqat aytilgan so'z qo'shtirnoq ichida, undov belgisi ham ichkarida; muallif so'zlari tashqarida.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

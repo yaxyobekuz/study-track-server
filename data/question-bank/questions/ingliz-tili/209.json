@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 209,
+  "topicName": "Grammatika: Adverbs of frequency; Present simple questions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "She always is late for school.",
+        "Always she is late for school.",
+        "She is always late for school.",
+        "She is late always for school."
+      ],
+      "answer": 2,
+      "explanation": "Chastota ravishi \"be\" fe'lidan KEYIN keladi: is always.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "We often play tennis after school.",
+        "We play often tennis after school.",
+        "We play tennis often after school.",
+        "We often plays tennis after school."
+      ],
+      "answer": 0,
+      "explanation": "Chastota ravishi asosiy fe'ldan OLDIN: often play; we bilan -s yo'q.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ your brother ___ in a band?\"",
+      "options": [
+        "Do / play",
+        "Does / play",
+        "Does / plays",
+        "Is / play"
+      ],
+      "answer": 1,
+      "explanation": "He/she (your brother) savoli: Does + ega + asosiy fe'l (play).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Do your parents speak English?\" B: \"___\"",
+      "options": [
+        "Yes, they speak.",
+        "Yes, they does.",
+        "Yes, they are.",
+        "Yes, they do."
+      ],
+      "answer": 3,
+      "explanation": "Do bilan savolga qisqa javob: Yes, they do.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kate never eats meat. Which sentence means the same?",
+      "options": [
+        "Kate doesn't usually eat meat.",
+        "Kate sometimes eats meat.",
+        "Kate doesn't ever eat meat.",
+        "Kate eats meat once a week."
+      ],
+      "answer": 2,
+      "explanation": "never = not ever (hech qachon); \"not usually\" ba'zan yeyishini bildiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"___ do you get to school?\" B: \"By bike.\"",
+      "options": [
+        "How",
+        "What",
+        "Where",
+        "When"
+      ],
+      "answer": 0,
+      "explanation": "Transport/usul haqida savol — How.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "What time the film starts?",
+        "What time does the film starts?",
+        "What time do the film start?",
+        "What time does the film start?"
+      ],
+      "answer": 3,
+      "explanation": "Savol: so'roq so'zi + does + ega + asosiy fe'l (start, -s siz).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Correct the mistake: 'Does she goes often to the cinema?'",
+      "options": [
+        "Does she go often to the cinema?",
+        "Does she often go to the cinema?",
+        "Does often she go to the cinema?",
+        "Do she often go to the cinema?"
+      ],
+      "answer": 1,
+      "explanation": "does + ega + chastota ravishi + asosiy fe'l: Does she often go...?",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"How often do you play computer games?\" B: \"___\"",
+      "options": [
+        "For two hours.",
+        "At eight o'clock.",
+        "Two or three times a week.",
+        "In my bedroom."
+      ],
+      "answer": 2,
+      "explanation": "How often — qanchalik tez-tez; javob chastota: two or three times a week.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct?",
+      "options": [
+        "My dad doesn't never drink coffee.",
+        "My dad never drinks coffee.",
+        "My dad doesn't often drink coffee.",
+        "Does your dad usually drink coffee?"
+      ],
+      "answer": 0,
+      "explanation": "never o'zi inkor ma'nosida — doesn't bilan birga ishlatilmaydi (ikki inkor).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

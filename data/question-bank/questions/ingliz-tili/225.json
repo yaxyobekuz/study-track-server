@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 225,
+  "topicName": "Tinglash: Everyday dialogues (video); Saving energy.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Everyday dialogue. A: 'Can you help me with the washing-up?' B: '___'",
+      "options": [
+        "Sure, no problem.",
+        "Yes, I can't.",
+        "You're welcome.",
+        "Never mind."
+      ],
+      "answer": 0,
+      "explanation": "Iltimosga rozilik 'Sure, no problem' bilan bildiriladi; 'You're welcome' - rahmatga javob.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'Thanks for helping me tidy the living room!' B: '___'",
+      "options": [
+        "Yes, please.",
+        "Same to you.",
+        "You're welcome.",
+        "I'm sorry."
+      ],
+      "answer": 2,
+      "explanation": "Minnatdorchilikka 'You're welcome' deb javob beriladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'Would you like a cup of tea?' B: '___'",
+      "options": [
+        "Yes, I like. That is lovely.",
+        "Yes, please. That would be lovely.",
+        "No, I wouldn't like, thanks you very much.",
+        "Yes, you would like a cup."
+      ],
+      "answer": 1,
+      "explanation": "Taklifni qabul qilish: 'Yes, please'; boshqa variantlarda grammatik xato bor.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen (script): 'In our house we turn off the heating at night and we only use the washing machine at weekends. My dad wants to buy solar panels next year.' Statement: 'The family has got solar panels.'",
+      "options": [
+        "True - the speaker talks about solar panels.",
+        "Not Mentioned - the speaker says nothing about them.",
+        "True - they use them only at weekends.",
+        "False - the dad only wants to buy them."
+      ],
+      "answer": 3,
+      "explanation": "Dadasi panellarni kelgusi yili sotib olmoqchi - demak hozir ular yo'q.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen (script): 'In our house we turn off the heating at night and we only use the washing machine at weekends. My dad wants to buy solar panels next year.' Statement: 'The family turns on the heating every morning.'",
+      "options": [
+        "True - they turn off the heating at night.",
+        "False - they never use the heating.",
+        "Not Mentioned - we only know about the night.",
+        "False - they only use the heating at weekends."
+      ],
+      "answer": 2,
+      "explanation": "Matnda faqat kechasi isitish o'chirilishi aytilgan; ertalab haqida ma'lumot yo'q.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an everyday dialogue someone says: 'Hang on a minute!' What does it mean?",
+      "options": [
+        "Hurry up, please.",
+        "Wait a short time.",
+        "Put your coat on the hook.",
+        "Phone me in a minute."
+      ],
+      "answer": 1,
+      "explanation": "'Hang on a minute' - bir daqiqa kuting.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen (script): Mum: 'Are you watching that TV?' Son: 'No, I'm reading.' Mum: 'Then switch it off, please - it's wasting electricity.' Why is Mum unhappy?",
+      "options": [
+        "Her son is watching TV instead of reading.",
+        "The TV is broken and uses too much power.",
+        "Her son doesn't want to read his book.",
+        "The TV is on but nobody is watching it."
+      ],
+      "answer": 3,
+      "explanation": "O'g'li kitob o'qiyapti, TV esa bekorga yonib turibdi - elektr isrof bo'lyapti.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen (script): 'My grandparents' house is always warm in winter, but they don't use much energy because the walls and the roof keep the heat in.' What is the speaker describing?",
+      "options": [
+        "a house that keeps the heat in well",
+        "a house with solar panels on the roof",
+        "a house that uses a lot of heating",
+        "a house with the windows open"
+      ],
+      "answer": 0,
+      "explanation": "Devor va tom issiqlikni ushlab qoladi - shuning uchun uy kam energiya bilan iliq.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen (script): 'I always unplug my phone charger when my phone is full. My sister doesn't - she says it isn't important, but chargers use a little electricity all the time.' What does the speaker think?",
+      "options": [
+        "Phone chargers don't use any electricity.",
+        "Her sister is right about phone chargers.",
+        "Phones need charging all night long.",
+        "Chargers left plugged in waste some energy."
+      ],
+      "answer": 3,
+      "explanation": "Spiker zaryadlovchi doim oz elektr sarflashini aytadi; singlisining fikriga qo'shilmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: 'Could you turn the lights off when you go out?' Which reply is polite and shows that B agrees?",
+      "options": [
+        "No problem, but I can't do it today, sorry.",
+        "Of course. Sorry, I always forget!",
+        "Yes, you could, thank you very much.",
+        "Never mind, it doesn't matter."
+      ],
+      "answer": 1,
+      "explanation": "'Of course' - rozilik va kechirim so'rash; boshqa javoblar rad etadi yoki savolga mos kelmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 194,
+  "topicName": "Art and culture: Learning through literature.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A person who writes poems is a ___.",
+      "options": [
+        "poem",
+        "poet",
+        "painter",
+        "poetry"
+      ],
+      "answer": 1,
+      "explanation": "She'r yozadigan odam — poet; poem — she'rning o'zi, poetry — she'riyat.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair of words rhymes?",
+      "options": [
+        "cat / cap",
+        "rain / rock",
+        "sun / star",
+        "tree / sea"
+      ],
+      "answer": 3,
+      "explanation": "Qofiya — so'z oxiridagi tovushlar bir xil: tree /iː/ – sea /iː/.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The people in a story are called the ___.",
+      "options": [
+        "characters",
+        "authors",
+        "readers",
+        "titles"
+      ],
+      "answer": 0,
+      "explanation": "Hikoyadagi qahramonlar — characters.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the poem with a word that rhymes AND makes sense:\n\"In winter, when the snow is white,\nI sit and read a book at ___.\"",
+      "options": [
+        "home",
+        "school",
+        "night",
+        "day"
+      ],
+      "answer": 2,
+      "explanation": "white bilan faqat night qofiyadosh va ma'noga mos.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Why can reading stories and poems help us in life?",
+      "options": [
+        "We never need to talk to other people.",
+        "We only learn how to spell new words.",
+        "We stop using our imagination.",
+        "We learn how other people think and feel."
+      ],
+      "answer": 3,
+      "explanation": "Adabiyot boshqalarning fikr va his-tuyg'ularini tushunishga o'rgatadi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A long story in a book, for example a 'Harry Potter' book, is a ___.",
+      "options": [
+        "poem",
+        "novel",
+        "poster",
+        "blog"
+      ],
+      "answer": 1,
+      "explanation": "Kitob shaklidagi uzun badiiy asar — novel (roman).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Ali looked at the empty chair next to him. His best friend moved to another city last week. Ali didn't want to play football today.\" How does Ali feel?",
+      "options": [
+        "sad",
+        "excited",
+        "proud",
+        "angry"
+      ],
+      "answer": 0,
+      "explanation": "Do'sti ketgani va o'ynashni istamagani uning qayg'uli ekanini ko'rsatadi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A poem is usually divided into lines and ___.",
+      "options": [
+        "chapters",
+        "characters",
+        "verses",
+        "headlines"
+      ],
+      "answer": 2,
+      "explanation": "She'r misralar (lines) va bandlar (verses)dan iborat; chapters — romanga xos.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"This is ___ book I've ever read — I couldn't stop reading it!\"",
+      "options": [
+        "the excitingest",
+        "the most exciting",
+        "more exciting",
+        "the more exciting"
+      ],
+      "answer": 1,
+      "explanation": "Uzun sifatning orttirma darajasi: the most + exciting (… I've ever read).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ of a book is the person who wrote it.",
+      "options": [
+        "character",
+        "reader",
+        "title",
+        "author"
+      ],
+      "answer": 3,
+      "explanation": "Kitobni yozgan odam — author (muallif).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Life skills (Art and culture): Learning through literature"
+    }
+  ]
+}

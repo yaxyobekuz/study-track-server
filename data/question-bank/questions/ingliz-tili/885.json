@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 885,
+  "topicName": "Yozish: A covering letter; Practising interviews. | Exam success: Transactional tasks.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the opening of a covering letter.\n\"I am writing ___ response to your advertisement in yesterday's Daily Herald.\"",
+      "options": [
+        "in",
+        "on",
+        "for",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "Turg'un ibora: \"I am writing in response to ...\".",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"I believe that I am well-___ for this position since I have two years' experience in retail.\"",
+      "options": [
+        "fitting",
+        "suited",
+        "matching",
+        "suitable"
+      ],
+      "answer": 1,
+      "explanation": "Writing bank iborasi: \"I believe that I am well-suited for ...\".",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which greeting and ending go together correctly in a formal covering letter?",
+      "options": [
+        "Dear Sir/Madam, … Yours sincerely,",
+        "Dear Ms Collins, … Yours faithfully,",
+        "Dear Sir/Madam, … Yours faithfully,",
+        "Dear Ms Collins, … Best wishes,"
+      ],
+      "answer": 2,
+      "explanation": "Ism noma'lum (Dear Sir/Madam) — \"Yours faithfully\"; ism ma'lum (Dear Ms Collins) — \"Yours sincerely\". \"Best wishes\" norasmiy.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which paragraph order is the most logical for a covering letter?",
+      "options": [
+        "personal qualities → reason for writing → enclosures → experience → background",
+        "enclosures → background → reason for writing → personal qualities → experience",
+        "experience → reason for writing → enclosures → personal qualities → background",
+        "reason for writing → background → relevant experience → personal qualities → interview and enclosures"
+      ],
+      "answer": 3,
+      "explanation": "Namuna xatda: nega yozayotganingiz va lavozim → o'zingiz haqingizda → tajriba/ko'nikmalar → shaxsiy fazilatlar → intervyu, CV va tavsiyachi.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I would be delighted to attend an interview at your most early convenience.",
+        "I would be delighted to attend an interview at your earliest convenience.",
+        "I would be delighting to attend an interview at your earliest convenience.",
+        "I would delight attending an interview at your earliest convenience."
+      ],
+      "answer": 1,
+      "explanation": "Turg'un ibora: \"I would be delighted to ... at your earliest convenience\".",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The notes on an advertisement say: \"speak French and Spanish\". Which sentence follows the Exam success advice on using notes best?",
+      "options": [
+        "I speak French and Spanish.",
+        "I can speak French and Spanish fluently, which would be useful when dealing with international guests.",
+        "Languages: French, Spanish.",
+        "I am not sure that languages are very important for this job."
+      ],
+      "answer": 1,
+      "explanation": "Exam success: eslatmalardagi ma'lumotni kengaytirib, real kontekst va tafsilot qo'shish kerak.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best formal version for a covering letter?\n\"I've got loads of experience with kids 'cause I've worked at a summer camp.\"",
+      "options": [
+        "I have considerable experience of working with children from a summer camp job.",
+        "I've got a lot of experience with kids, because I worked at a summer camp before.",
+        "I am having much experience with children because of working at a summer camp.",
+        "Loads of experience with children is what I have got from working at a summer camp."
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy uslub: qisqartmalarsiz, \"considerable experience of working with children\"; B — norasmiy (kids, I've got), C — grammatik xato, D — so'zlashuv (loads).",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Task notes: (1) say which post you want; (2) mention that you are learning to drive; (3) mention your supermarket experience; (4) give the name of a referee.\nExtract: \"I am writing to apply for the post of activities assistant advertised on your website. Last summer I worked at FreshMart supermarket, where I dealt with customers every day. Although I do not yet have a driving licence, I am currently taking lessons. I enclose my CV.\"\nWhich required piece of information is MISSING?",
+      "options": [
+        "the post being applied for",
+        "learning to drive",
+        "supermarket experience",
+        "the name of a referee"
+      ],
+      "answer": 3,
+      "explanation": "Tavsiyachi (referee) ismi ko'rsatilmagan; transactional topshiriqda har bir ma'lumot yo'qligi ball yo'qotishga olib keladi.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence would be INAPPROPRIATE in a covering letter?",
+      "options": [
+        "I consider myself to be reliable and well-organised.",
+        "I have a working knowledge of Italian.",
+        "I'm dead keen on working with kids, to be honest.",
+        "I was in charge of a team of five volunteers."
+      ],
+      "answer": 2,
+      "explanation": "Covering letter rasmiy bo'ladi; \"dead keen\", \"kids\", \"to be honest\" — norasmiy so'zlashuv uslubi.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a practice interview you are asked: \"Where do you see yourself in five years?\" Which answer is the most appropriate?",
+      "options": [
+        "Probably on a beach somewhere, far away from any office!",
+        "I've got no idea — I never think about the future.",
+        "In a senior marketing role, using the skills I'd develop in this position.",
+        "In your job, because I think I could do it better than you."
+      ],
+      "answer": 2,
+      "explanation": "Javob aniq uzoq muddatli maqsadni ko'rsatib, uni shu lavozim bilan bog'lashi kerak.",
+      "source": "Gateway B2+ SB p.114–115, p.118–119"
+    }
+  ]
+}

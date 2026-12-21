@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 441,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Friendships; Feelings; Noun suffixes -ness, -ship, -dom.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which word means \"a person you know slightly, but who is not a close friend\"?",
+      "options": [
+        "flatmate",
+        "teammate",
+        "acquaintance",
+        "partner"
+      ],
+      "answer": 2,
+      "explanation": "'Acquaintance' — tanish, lekin yaqin do'st emas.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Tom and I ___ last month over something silly, but we've made up now.\"",
+      "options": [
+        "fell out",
+        "got on",
+        "looked after",
+        "had in common"
+      ],
+      "answer": 0,
+      "explanation": "'Fall out (with)' — urishib qolmoq; 'made up' — yarashmoq, mazmun mos.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Lola had been worried for weeks, so she felt really ___ when she heard she had passed the exam.\"",
+      "options": [
+        "jealous",
+        "ashamed",
+        "furious",
+        "relieved"
+      ],
+      "answer": 3,
+      "explanation": "Xavotirdan keyin yaxshi xabar — 'relieved' (yengil tortgan).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I felt so ___ when I forgot my best friend's birthday. It was completely my fault.\"",
+      "options": [
+        "proud",
+        "guilty",
+        "grateful",
+        "relaxed"
+      ],
+      "answer": 1,
+      "explanation": "O'z aybini his qilish — 'guilty' (aybdor).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct noun: \"Thank you for your ___ — you helped me so much when I was ill.\"",
+      "options": [
+        "kindness",
+        "kindship",
+        "kinddom",
+        "kindment"
+      ],
+      "answer": 0,
+      "explanation": "'Kind' sifatidan -ness qo'shimchasi bilan 'kindness' yasaladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct noun: \"Teenagers often want more ___ to make their own decisions.\"",
+      "options": [
+        "freeness",
+        "freedom",
+        "freeship",
+        "freehood"
+      ],
+      "answer": 1,
+      "explanation": "'Free' + -dom = 'freedom' (erkinlik).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which noun is formed INCORRECTLY?",
+      "options": [
+        "boredom",
+        "membership",
+        "sadship",
+        "darkness"
+      ],
+      "answer": 2,
+      "explanation": "'Sad' dan ot -ness bilan yasaladi: 'sadness'; 'sadship' degan so'z yo'q.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"My friend spent the whole break chatting with the new girl and ignored me. I felt ___ — I wanted her attention for myself.\"",
+      "options": [
+        "embarrassed",
+        "ashamed",
+        "confused",
+        "jealous"
+      ],
+      "answer": 3,
+      "explanation": "Do'stning e'tiborini boshqaga berishidan norozilik — 'jealous' (rashk). 'Embarrassed/ashamed' — uyalish.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the friendship expression correctly and logically?",
+      "options": [
+        "We get on well with each other, so we argue all the time.",
+        "We have a lot in common: we both love chess and hate football.",
+        "I lost touch with Sam, so we chat online every single day.",
+        "She's my close friend, so I hardly know anything about her."
+      ],
+      "answer": 1,
+      "explanation": "'Have a lot in common' — umumiy jihatlar ko'p; boshqa gaplarda ibora ma'nosi davomiga zid.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair shows the correct nouns formed from \"wise\" and \"lonely\"?",
+      "options": [
+        "wiseness – lonelidom",
+        "wisdom – loneliship",
+        "wisdom – loneliness",
+        "wiseship – loneliness"
+      ],
+      "answer": 2,
+      "explanation": "'Wise' → 'wisdom' (-dom), 'lonely' → 'loneliness' (-ness, y → i).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

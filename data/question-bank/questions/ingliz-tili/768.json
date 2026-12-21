@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 768,
+  "topicName": "Grammatika: Past tenses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"I ______ for the bus for forty minutes when I finally realised it had been cancelled.\"",
+      "options": [
+        "am waiting",
+        "have been waiting",
+        "waited",
+        "had been waiting"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi boshqa harakatdan (realised) oldin davom etgan harakat davomiyligi — Past Perfect Continuous.",
+      "source": "Gateway B2+ SB p.8, p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"She looked exhausted when she got home because she ______ in the garden all afternoon.\"",
+      "options": [
+        "was about to work",
+        "has been working",
+        "had been working",
+        "is working"
+      ],
+      "answer": 2,
+      "explanation": "Charchoqning sababi — o'tmishdagi paytdan oldin uzoq davom etgan ish, shuning uchun Past Perfect Continuous.",
+      "source": "Gateway B2+ SB p.8, p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"We ______ leave for the cinema when the phone rang, so we missed the start of the film.\"",
+      "options": [
+        "had been about",
+        "were about to",
+        "would be about",
+        "are about to"
+      ],
+      "answer": 1,
+      "explanation": "Future in the past: \"was/were about to + infinitive\" — o'tmishda endi bajarilmoqchi bo'lgan harakat.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "By the time the police arrived, the thieves had escaped.",
+        "I've visited Paris twice, but I've never been to Rome.",
+        "I've been knocking over a glass of water, so the table is wet.",
+        "She's been revising since breakfast, so she's exhausted."
+      ],
+      "answer": 2,
+      "explanation": "Juda qisqa, bir lahzalik harakat (knock over) uchun continuous shakl ishlatilmaydi: \"I've knocked over a glass of water\" bo'lishi kerak.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Our neighbours ______ in this street since 2010, so they know everyone here.\"",
+      "options": [
+        "have lived",
+        "were living",
+        "had lived",
+        "lived"
+      ],
+      "answer": 0,
+      "explanation": "\"Since 2010\" va hozirgi natija (know everyone) — o'tmishda boshlanib hozirgacha davom etayotgan holat, Present Perfect.",
+      "source": "Gateway B2+ SB p.8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"My hands are covered in paint because I ______ the kitchen. I'll finish it tomorrow.\"",
+      "options": [
+        "painted",
+        "had painted",
+        "have painted",
+        "have been painting"
+      ],
+      "answer": 3,
+      "explanation": "Ish tugamagan (ertaga tugataman) va hozirgi natija bor — Present Perfect Continuous; \"have painted\" tugagan ishni bildiradi.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pair of verb forms.\n\"While the professor ______ the results, the fire alarm suddenly ______.\"",
+      "options": [
+        "explained / was going off",
+        "was explaining / went off",
+        "was explaining / was going off",
+        "had explained / went off"
+      ],
+      "answer": 1,
+      "explanation": "Davom etayotgan harakat (Past Continuous) to'satdan bir martalik harakat (Past Simple) bilan bo'linadi.",
+      "source": "Gateway B2+ SB p.8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence shows that a planned action did NOT happen?",
+      "options": [
+        "I had called you before I left last night.",
+        "I was calling you when my phone died last night.",
+        "I called you as soon as I got home last night.",
+        "I was going to call you last night, but my phone died."
+      ],
+      "answer": 3,
+      "explanation": "\"Was going to\" — o'tmishdagi reja; \"but my phone died\" reja amalga oshmaganini ko'rsatadi. Qolganlarida qo'ng'iroq boshlangan yoki bajarilgan.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the verb forms A–D is WRONG?\n\"Last summer I (A) had travelled to Spain with my cousins. We (B) had never been abroad before, so we (C) were feeling nervous when the plane (D) landed.\"",
+      "options": [
+        "A – had travelled",
+        "B – had never been",
+        "C – were feeling",
+        "D – landed"
+      ],
+      "answer": 0,
+      "explanation": "Aniq o'tmish vaqtidagi (last summer) bir martalik voqea Past Simple bilan: \"travelled\". B to'g'ri, chunki safardan oldingi tajriba.",
+      "source": "Gateway B2+ SB p.8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"He couldn't get into his flat because he ______ his keys at the office.\"",
+      "options": [
+        "has left",
+        "had left",
+        "had been leaving",
+        "was leaving"
+      ],
+      "answer": 1,
+      "explanation": "Kalitni qoldirish — boshqa o'tmish voqeasidan oldingi bir martalik harakat, Past Perfect Simple.",
+      "source": "Gateway B2+ SB p.16"
+    }
+  ]
+}

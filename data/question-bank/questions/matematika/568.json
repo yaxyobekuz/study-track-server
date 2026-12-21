@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 568,
+  "topicName": "Acting for SAT: Full Digital Adaptive Mock Test #3 & Error Log",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If 3(x − 4) = 2x + 5, what is the value of x − 4?",
+      "options": [
+        "13",
+        "17",
+        "9",
+        "21"
+      ],
+      "answer": 0,
+      "explanation": "3x − 12 = 2x + 5, x = 17; so'ralgan x − 4 = 13.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The price of a jacket was $80. The price was increased by 25%, and then the new price was decreased by 20%. What is the final price of the jacket, in dollars?",
+      "options": [
+        "84",
+        "76",
+        "80",
+        "85"
+      ],
+      "answer": 2,
+      "explanation": "80 · 1.25 = 100, 100 · 0.80 = 80 — foizlar ketma-ket ko'paytiriladi, qo'shilmaydi.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Engineers expected the new alloy to weaken as it was heated. ______ it grew stronger as the temperature rose above 800°C.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Similarly,",
+        "Surprisingly,",
+        "For example,",
+        "Therefore,"
+      ],
+      "answer": 1,
+      "explanation": "Kutilgan natija (zaiflashish) va haqiqiy natija (mustahkamlanish) zid, shuning uchun kutilmaganlikni bildiruvchi \"Surprisingly\".",
+      "source": "Acting for SAT: Mock Test #3 (Reading & Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "While researching a topic, a student has taken the following notes:\n• The Atacama Desert in northern Chile is one of the driest places on Earth.\n• Some weather stations there have recorded almost no rain for years.\n• Its dry, high-altitude air makes it a prime location for astronomical observatories.\n\nThe student wants to explain why the Atacama Desert attracts astronomers. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Some weather stations in Chile's Atacama Desert have recorded almost no rain for years.",
+        "The Atacama Desert in northern Chile is one of the very driest places on Earth.",
+        "Both astronomers and weather stations operate in the Atacama Desert of Chile.",
+        "Its dry, high-altitude air makes the Atacama Desert a prime location for observatories."
+      ],
+      "answer": 3,
+      "explanation": "Maqsad — astronomlar nega kelishini tushuntirish; buni faqat quruq, baland havo haqidagi gap izohlaydi.",
+      "source": "Acting for SAT: Mock Test #3 (Reading & Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A town's population was 2,000 in 2010, and the population doubles every 5 years. If this pattern continues, what will the population be in 2025?",
+      "options": [
+        "8,000",
+        "16,000",
+        "6,000",
+        "32,000"
+      ],
+      "answer": 1,
+      "explanation": "15 yil = 3 ta ikki baravarlanish: 2000 · 2^3 = 16 000.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Although the novelist's early stories were praised for their vivid settings, critics found her characters ______, lacking the depth and contradictions of real people.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "unpredictable",
+        "authentic",
+        "elaborate",
+        "one-dimensional"
+      ],
+      "answer": 3,
+      "explanation": "\"lacking the depth\" — chuqurligi yo'q, ya'ni bir tomonlama (one-dimensional) qahramonlar.",
+      "source": "Acting for SAT: Mock Test #3 (Reading & Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The graph of y = x^2 + bx + 16, where b is a positive constant, has exactly one x-intercept. What is the x-intercept of the graph?",
+      "options": [
+        "4",
+        "−8",
+        "−4",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Diskriminant b^2 − 64 = 0, b = 8; x^2 + 8x + 16 = (x + 4)^2, kesishish nuqtasi x = −4.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the system of equations below, k is a constant.\n3x + ky = 7\n6x + 10y = 5\nFor what value of k does the system have no solution?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Parallel chiziqlar: 3/6 = k/10, k = 5; 7/5 ≠ 1/2 bo'lgani uchun ustma-ust tushmaydi.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The festival, which began as a small gathering of local ______ now attracts performers from more than thirty countries.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "musicians,",
+        "musicians",
+        "musicians;",
+        "musicians—"
+      ],
+      "answer": 0,
+      "explanation": "Vergul bilan boshlangan qo'shimcha ergash gap (\"which began...\") vergul bilan yopiladi.",
+      "source": "Acting for SAT: Mock Test #3 (Reading & Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the xy-plane, line ℓ is perpendicular to the line 2x − 3y = 6 and passes through the point (4, 1). What is the y-intercept of line ℓ?",
+      "options": [
+        "−5",
+        "11/3",
+        "7",
+        "−5/3"
+      ],
+      "answer": 2,
+      "explanation": "Berilgan chiziq qiyaligi 2/3, perpendikulyari −3/2; y − 1 = −3/2(x − 4) → y = −3/2 x + 7.",
+      "source": "Acting for SAT: Mock Test #3 (Math)"
+    }
+  ]
+}

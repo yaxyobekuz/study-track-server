@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 847,
+  "topicName": "Review test (Units 4–6): Mad science, Big brother, Moving home — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the sentence that correctly describes this situation:\n\"I didn't have breakfast, so I'm hungry now.\"",
+      "options": [
+        "If I had breakfast, I wouldn't have been hungry now.",
+        "If I had had breakfast, I wouldn't be hungry now.",
+        "If I would have had breakfast, I wouldn't be hungry now.",
+        "If I had had breakfast, I wouldn't have been hungry now."
+      ],
+      "answer": 1,
+      "explanation": "Mixed conditional: o'tgan sabab (if + past perfect) va hozirgi natija (wouldn't + infinitive); \"now\" sababli third conditional mos emas.",
+      "source": "Gateway B2+ SB p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Take an umbrella ______ it rains later – the forecast isn't sure.\"",
+      "options": [
+        "unless",
+        "provided",
+        "in case",
+        "as long as"
+      ],
+      "answer": 2,
+      "explanation": "\"In case\" — ehtimolga qarshi ehtiyot chorasi (because, maybe); provided/as long as = faqat agar, unless = agar ... bo'lmasa.",
+      "source": "Gateway B2+ SB p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your brother keeps borrowing your clothes without asking, and it annoys you. Which sentence expresses this criticism correctly?",
+      "options": [
+        "I wish he wouldn't keep borrowing them.",
+        "I wish he hadn't kept borrowing them.",
+        "I wish he doesn't keep borrowing them.",
+        "I wish he won't keep borrowing them."
+      ],
+      "answer": 0,
+      "explanation": "Birovning takrorlanuvchi, bezovta qiluvchi odatini tanqid qilish uchun I wish + would/wouldn't + infinitive ishlatiladi.",
+      "source": "Gateway B2+ SB p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct future form.\n\"This time tomorrow I ______ across the Atlantic, so I won't be able to answer any messages.\"",
+      "options": [
+        "will fly",
+        "will be flying",
+        "will have flown",
+        "fly"
+      ],
+      "answer": 1,
+      "explanation": "Kelajakdagi aniq paytda davom etayotgan harakat uchun Future continuous (will be + -ing) ishlatiladi.",
+      "source": "Gateway B2+ SB p.68"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"By the end of this year, my grandparents ______ in the same house for fifty years.\"",
+      "options": [
+        "will live",
+        "will be living",
+        "will have been living",
+        "are going to live"
+      ],
+      "answer": 2,
+      "explanation": "\"By ... for fifty years\" — ma'lum paytgacha harakat qancha davom etganini Future perfect continuous ifodalaydi.",
+      "source": "Gateway B2+ SB p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence uses a reporting verb correctly?",
+      "options": [
+        "They accused me that I had broken the window.",
+        "She suggested me to take the earlier bus.",
+        "He denied to have taken the money.",
+        "They accused me of breaking the window."
+      ],
+      "answer": 3,
+      "explanation": "Accuse somebody of + gerund; suggest + gerund yoki that-gap, deny + gerund — boshqa variantlarda shu qoliplar buzilgan.",
+      "source": "Gateway B2+ SB p.80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rewrite the sentence using an impersonal reporting structure.\n\"People believe that the castle was built in the 11th century.\"\n\"The castle ______ in the 11th century.\"",
+      "options": [
+        "is believed to be built",
+        "is believed to have been built",
+        "was believed to have built",
+        "is believed that it was built"
+      ],
+      "answer": 1,
+      "explanation": "Ish-harakat o'tmishda va passiv bo'lgani uchun subject + be + believed + to have been + V3 ishlatiladi.",
+      "source": "Gateway B2+ SB p.80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the idiom.\n\"The new café was OK, but it wasn't anything to ______ home about.\"",
+      "options": [
+        "write",
+        "bring",
+        "take",
+        "call"
+      ],
+      "answer": 0,
+      "explanation": "\"Not anything to write home about\" — unchalik ajoyib emas degan idioma.",
+      "source": "Gateway B2+ SB p.140"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct preposition.\n\"The concert was organised ______ aid of a local children's hospital.\"",
+      "options": [
+        "on",
+        "by",
+        "in",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "\"In aid of\" — kimgadir yordam berish maqsadida (prepositional phrase, Unit 5).",
+      "source": "Gateway B2+ SB p.69"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the word that correctly completes the sentence.\n\"The protests were ______ off by a sudden rise in bus fares.\"",
+      "options": [
+        "stemmed",
+        "prompted",
+        "resulted",
+        "sparked"
+      ],
+      "answer": 3,
+      "explanation": "\"Spark off\" — biror voqeani boshlab yubormoq; stem from va result in boshqa predlog oladi, prompt esa \"off\" olmaydi.",
+      "source": "Gateway B2+ SB p.55"
+    }
+  ]
+}

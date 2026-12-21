@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 530,
+  "topicName": "Grammatika: Future continuous and future perfect.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"This time tomorrow I ___ on a beach in Antalya.\"",
+      "options": [
+        "'ll have lain",
+        "'ll be lying",
+        "lie",
+        "'ve been lying"
+      ],
+      "answer": 1,
+      "explanation": "Kelajakdagi aniq paytda davom etayotgan harakat (this time tomorrow) – future continuous.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"By the end of this year, I ___ fifty books.\"",
+      "options": [
+        "'ll be reading",
+        "read",
+        "'m reading",
+        "'ll have read"
+      ],
+      "answer": 3,
+      "explanation": "Kelajakdagi paytgacha (by the end of this year) tugallangan harakat – future perfect.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Don't phone me at eight – I ___ dinner with my family then.\"",
+      "options": [
+        "'ll be having",
+        "'ll have had",
+        "have",
+        "had"
+      ],
+      "answer": 0,
+      "explanation": "Soat sakkizda kechki ovqat davom etayotgan bo'ladi – future continuous; future perfect tugagan bo'lishni bildirardi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"By the time you get home, I ___ the cake, so it will be ready to eat straight away.\"",
+      "options": [
+        "bake",
+        "'m baking",
+        "'ll have baked",
+        "baked"
+      ],
+      "answer": 2,
+      "explanation": "'By the time' + kelajak – undan oldin tugaydigan ish: future perfect.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"In 2040, millions of people ___ to work in driverless cars every day.\"",
+      "options": [
+        "will be travelling",
+        "will have travelled",
+        "travel",
+        "are travelling"
+      ],
+      "answer": 0,
+      "explanation": "Kelajakdagi davrda odatiy, davom etayotgan holat – future continuous; 'every day' tugallanishni emas, jarayonni bildiradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Scientists hope they ___ a cure for this disease by 2035.\"",
+      "options": [
+        "will be finding",
+        "found",
+        "will have found",
+        "are finding"
+      ],
+      "answer": 2,
+      "explanation": "'By 2035' – shu vaqtgacha natija tugallangan bo'ladi: future perfect.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "By next July, they are married for ten years.",
+        "By next July, they will be marry for ten years.",
+        "Until next July, they will have married ten years.",
+        "By next July, they will have been married for ten years."
+      ],
+      "answer": 3,
+      "explanation": "Kelajakdagi nuqtagacha davomiylik: 'will have been ... for ten years'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What does \"By 10 p.m. I'll have watched the match\" mean?",
+      "options": [
+        "I'll be in the middle of the match at 10 p.m.",
+        "The match will finish before 10 p.m.",
+        "The match will start exactly at 10 p.m.",
+        "I want to watch the match after 10 p.m."
+      ],
+      "answer": 1,
+      "explanation": "Future perfect – harakat 22:00 dan oldin tugagan bo'ladi; o'rtasida bo'lish future continuous bo'lardi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the most polite way to ask about someone's plans: \"___ the car this evening? I'd like to borrow it.\"",
+      "options": [
+        "Will you have used",
+        "Are you use",
+        "Will you be using",
+        "Do you be using"
+      ],
+      "answer": 2,
+      "explanation": "Odamning rejasini xushmuomalalik bilan so'rashda future continuous ishlatiladi: 'Will you be using...?'",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Correct the mistake: \"Hurry up! By the time we arrive, the film will have been start.\"",
+      "options": [
+        "will be start",
+        "will have started",
+        "will starting",
+        "has been starting"
+      ],
+      "answer": 1,
+      "explanation": "Future perfect shakli: will have + past participle (started).",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

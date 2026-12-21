@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 854,
+  "topicName": "Money and finance: Understanding the global economy.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word form.\n\"Today's economies are closely linked. This ______ means that a crisis in one market is quickly felt in others.\"",
+      "options": [
+        "independence",
+        "interdependent",
+        "interdependence",
+        "independently"
+      ],
+      "answer": 2,
+      "explanation": "\"This\" dan keyin ot kerak va ma'no \"o'zaro bog'liqlik\": interdependence; interdependent — sifat, independence — mustaqillik (ma'noga zid).",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the word that best completes the sentence.\n\"The fashion company made a ______ profit last year – far more than anyone had expected.\"",
+      "options": [
+        "sizeable",
+        "affordable",
+        "fractional",
+        "disadvantaged"
+      ],
+      "answer": 0,
+      "explanation": "\"Sizeable\" — ancha katta (miqdor); maqoladagi \"at a sizeable profit\" birikmasi. Affordable — hamyonbop (narx haqida), fractional — juda kichik, ma'noga zid.",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is a DISADVANTAGE of globalisation for industrialised countries?",
+      "options": [
+        "a wider choice of products in the shops",
+        "cheaper clothes and electronics",
+        "faster economic growth",
+        "job losses when factories move abroad"
+      ],
+      "answer": 3,
+      "explanation": "Ishlab chiqarish arzon mamlakatga ko'chganda sanoati rivojlangan mamlakatlarda odamlar ishini yo'qotadi; qolganlari afzallik.",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the article, what positive change is happening as consumers learn more about how products are made?",
+      "options": [
+        "Factories are moving back to industrialised countries.",
+        "Companies are being pushed to improve ethical standards.",
+        "Transport of goods between countries is being banned.",
+        "Workers in developing countries are paid the same as in Europe."
+      ],
+      "answer": 1,
+      "explanation": "Maqolaga ko'ra iste'molchilar xabardor bo'lgani sari kompaniyalarga axloqiy standartlarni yaxshilash uchun bosim kuchaymoqda (Levi's misoli).",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sequence correctly shows how globalisation can lead to environmental problems?",
+      "options": [
+        "global warming → more transport → more goods traded → more CO2",
+        "more CO2 → more goods traded → more transport → global warming",
+        "more goods traded → more transport → more CO2 → global warming",
+        "more transport → global warming → more CO2 → more goods traded"
+      ],
+      "answer": 2,
+      "explanation": "Ko'proq savdo → ko'proq kema/samolyot/yuk mashinasi → ko'proq CO2 → global isish.",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"When raw materials are not available in one country, factories all over the world may stop. A local problem can have ______ effects.\"",
+      "options": [
+        "far-reaching",
+        "short-sighted",
+        "well-off",
+        "low-cost"
+      ],
+      "answer": 0,
+      "explanation": "\"Far-reaching\" — keng ko'lamli, uzoqqa yetadigan (ta'sir).",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which example best illustrates the idea of interdependence?",
+      "options": [
+        "A family grows all the vegetables it eats in its own garden.",
+        "A poor coffee harvest in Brazil raises coffee prices in European cafés.",
+        "A town council decides to build a new public library using only local money.",
+        "A student saves part of his pocket money every week."
+      ],
+      "answer": 1,
+      "explanation": "Bir mamlakatdagi hosil boshqa qit'adagi narxlarga ta'sir qiladi — bu mamlakatlarning o'zaro bog'liqligi.",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A jeans company offers money to factories in developing countries if they improve working conditions. What is this kind of offer called?",
+      "options": [
+        "a fine",
+        "a loan",
+        "a tax",
+        "a financial incentive"
+      ],
+      "answer": 3,
+      "explanation": "\"Financial incentive\" — biror narsani qilishga undash uchun beriladigan pul rag'bati (Levi's misoli).",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about globalisation is the most balanced, in line with the article?",
+      "options": [
+        "It only benefits rich countries and does nothing at all for poorer ones.",
+        "It has no real disadvantages for shoppers anywhere in the world.",
+        "It brings cheaper goods and jobs, but also poor conditions and pollution.",
+        "It harms every country equally, so it should be stopped completely."
+      ],
+      "answer": 2,
+      "explanation": "Maqola afzallik (arzon tovar, ish) va kamchiliklarni (yomon sharoit, ekologiya) birga ko'rsatadi.",
+      "source": "Gateway B2+ SB p.88–89"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is a multinational corporation?",
+      "options": [
+        "a company owned and run by the government",
+        "a large company that operates in several countries",
+        "a small business that sells only local products",
+        "a bank that lends money only to the governments of countries"
+      ],
+      "answer": 1,
+      "explanation": "Multinational corporation — bir nechta mamlakatda faoliyat yurituvchi yirik kompaniya (masalan, xom ashyoni bir joydan olib, boshqa joyda ishlab chiqaradi).",
+      "source": "Gateway B2+ SB p.88–89"
+    }
+  ]
+}

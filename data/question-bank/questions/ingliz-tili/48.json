@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 48,
+  "topicName": "I'd like va some/any",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Can I help you?\nB: Yes, ___ a sandwich, please.",
+      "options": [
+        "I like",
+        "I'd like",
+        "I'm like",
+        "I do like"
+      ],
+      "answer": 1,
+      "explanation": "Do'konda xohishni muloyim aytish: I'd like a sandwich.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There are ___ apples in the fridge.",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "answer": 0,
+      "explanation": "Darak gapda ko'plikdagi otdan oldin some.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sorry, we haven't got ___ bread today.",
+      "options": [
+        "some",
+        "a",
+        "any",
+        "an"
+      ],
+      "answer": 2,
+      "explanation": "Inkor gapda any ishlatiladi; bread sanalmaydi, a/an olmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is there ___ coffee?\nB: Yes, there's some in the cupboard.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "any"
+      ],
+      "answer": 3,
+      "explanation": "So'roq gapda any: Is there any coffee?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a shop:\nA: ___ a kilo of tomatoes, please.\nB: Here you are.",
+      "options": [
+        "I like",
+        "Would like",
+        "I'd like",
+        "I'd"
+      ],
+      "answer": 2,
+      "explanation": "Do'konda so'rash: I'd like a kilo of...",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We need ___ milk and ___ bananas.",
+      "options": [
+        "any / some",
+        "a / any",
+        "some / any",
+        "some / some"
+      ],
+      "answer": 3,
+      "explanation": "Darak gapda ikkalasida ham some.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I'd like any orange juice, please.",
+        "There aren't some biscuits left.",
+        "Is there any sugar in my tea?",
+        "I'd like a bread, please."
+      ],
+      "answer": 2,
+      "explanation": "So'roqda any to'g'ri; I'd like some juice, aren't any, some bread bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which part is wrong?\n'I'd like some rice, but there isn't some in the shop.'",
+      "options": [
+        "I'd like",
+        "some rice",
+        "isn't",
+        "some in"
+      ],
+      "answer": 3,
+      "explanation": "Inkor gapda some emas, any: there isn't any.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At a friend's house.\nHost: 'There's some cake. Can I give you a piece?'\nGuest: ___",
+      "options": [
+        "Yes, I like a piece.",
+        "Yes, I'd like a piece, thank you.",
+        "Yes, give me any.",
+        "Yes, I'd like any cake."
+      ],
+      "answer": 1,
+      "explanation": "Taklifga muloyim javob: I'd like + a piece; darak gapda any ishlatilmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'I'd like ___ stamps, please.' — 'Sorry, we haven't got ___ stamps today.'",
+      "options": [
+        "some / any",
+        "any / some",
+        "any / any",
+        "some / some"
+      ],
+      "answer": 0,
+      "explanation": "I'd like (darak) — some; haven't got (inkor) — any.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

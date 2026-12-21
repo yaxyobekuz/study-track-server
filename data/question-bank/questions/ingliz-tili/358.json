@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 358,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Crimes and criminals; Detective work; Phrasal verbs connected with investigating and finding.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A person who steals things from a shop while pretending to be a customer is a ___.",
+      "options": [
+        "burglar",
+        "pickpocket",
+        "shoplifter",
+        "mugger"
+      ],
+      "answer": 2,
+      "explanation": "Do'kondan o'g'irlovchi — shoplifter; burglar uyga bostirib kiradi, pickpocket cho'ntakdan o'g'irlaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone broke into our house last night and took the TV. It was a ___.",
+      "options": [
+        "shoplifting",
+        "vandalism",
+        "kidnapping",
+        "burglary"
+      ],
+      "answer": 3,
+      "explanation": "Uyga bostirib kirib o'g'irlash — burglary.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who deliberately damages public property, for example by spraying graffiti on buses, is a ___.",
+      "options": [
+        "vandal",
+        "thief",
+        "robber",
+        "murderer"
+      ],
+      "answer": 0,
+      "explanation": "Jamoat mulkini atayin buzuvchi — vandal.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The police found the suspect's ___ on the window, so they knew he had touched it.",
+      "options": [
+        "witnesses",
+        "fingerprints",
+        "alibis",
+        "statements"
+      ],
+      "answer": 1,
+      "explanation": "Barmoq izlari (fingerprints) kishi narsaga tekkanini isbotlaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a person who sees a crime happen and can describe it to the police.",
+      "options": [
+        "suspect",
+        "victim",
+        "witness",
+        "detective"
+      ],
+      "answer": 2,
+      "explanation": "Jinoyatni ko'rgan va tasvirlab bera oladigan shaxs — witness (guvoh).",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The detectives are ___ the bank robbery and hope to catch the robbers soon.",
+      "options": [
+        "looking up",
+        "coming across",
+        "giving up",
+        "looking into"
+      ],
+      "answer": 3,
+      "explanation": "'Look into' — tergov qilmoq, sinchiklab o'rganmoq.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While I was cleaning the attic, I ___ an old letter that explained the family mystery.",
+      "options": [
+        "came across",
+        "looked into",
+        "worked out",
+        "found out"
+      ],
+      "answer": 0,
+      "explanation": "'Come across' — tasodifan topib olmoq; 'find out' ma'lumotga ishlatiladi, narsaga emas.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The police ___ him with burglary after they found the stolen jewellery in his car.",
+      "options": [
+        "accused",
+        "charged",
+        "arrested",
+        "suspected"
+      ],
+      "answer": 1,
+      "explanation": "'Charge sb with' to'g'ri; 'accuse/suspect sb of', 'arrest sb for' boshqa predlog talab qiladi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It took the detective weeks, but she finally ___ who had stolen the painting.",
+      "options": [
+        "looked up",
+        "came across",
+        "worked out",
+        "looked for"
+      ],
+      "answer": 2,
+      "explanation": "'Work out' — o'ylab topmoq, aniqlamoq; 'look for' izlash jarayoni, natija emas.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which crime – criminal pair is INCORRECT?",
+      "options": [
+        "robbery – robber",
+        "murder – murderer",
+        "pickpocketing – pickpocket",
+        "theft – thiever"
+      ],
+      "answer": 3,
+      "explanation": "'Theft' jinoyatini qiluvchi — 'thief', 'thiever' degan so'z yo'q.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

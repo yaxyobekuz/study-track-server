@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 30,
+  "topicName": "Aniq va mavhum otlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat mavhum otlar berilgan?",
+      "options": [
+        "aql, sabr, quvonch",
+        "kitob, umid, daraxt",
+        "tosh, suv, non",
+        "orzu, gul, vijdon"
+      ],
+      "answer": 0,
+      "explanation": "Aql, sabr, quvonch — tushuncha va his-tuyg'uni bildiradi, sezgi a'zolari bilan bevosita idrok etilmaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat aniq otlar berilgan?",
+      "options": [
+        "daraxt, xayol, qum",
+        "daraxt, daftar, qum",
+        "g'azab, sevgi, fikr",
+        "daftar, baxt, qalam"
+      ],
+      "answer": 1,
+      "explanation": "Daraxt, daftar, qum — ko'rish, ushlash orqali bevosita seziladigan narsalar; xayol, baxt, g'azab mavhum otlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi mavhum ot yasama ot hisoblanadi?",
+      "options": [
+        "aql",
+        "sabr",
+        "bilim",
+        "baxt"
+      ],
+      "answer": 2,
+      "explanation": "Bilim — bil(moq) asosiga -im qo'shilib yasalgan mavhum ot; aql, sabr, baxt tub mavhum otlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda mavhum ot qatnashgan?",
+      "options": [
+        "Stol ustida kitob turibdi.",
+        "Hovlida olma daraxti o'sadi.",
+        "Akam bozordan non olib keldi.",
+        "Do'stlik har narsadan qimmat."
+      ],
+      "answer": 3,
+      "explanation": "Do'stlik — tushuncha nomi, mavhum ot; qolgan gaplardagi otlar (stol, kitob, hovli, non) aniq otlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qo'shimcha yordamida ko'pincha mavhum otlar yasaladi?",
+      "options": [
+        "-lik (yaxshilik, do'stlik)",
+        "-chi (ishchi, terimchi)",
+        "-zor (olmazor, paxtazor)",
+        "-xona (oshxona, darsxona)"
+      ],
+      "answer": 0,
+      "explanation": "-lik qo'shimchasi tushuncha nomlarini (yaxshilik, do'stlik) yasaydi; -chi shaxs, -zor va -xona o'rin bildiruvchi aniq otlar yasaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bolaning ko'zlarida umid uchqunlari porladi' gapidagi mavhum otni toping.",
+      "options": [
+        "ko'z",
+        "umid",
+        "bola",
+        "porladi"
+      ],
+      "answer": 1,
+      "explanation": "Umid — his-tuyg'u nomi, mavhum ot; bola, ko'z aniq otlar, porladi esa fe'l.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi barcha otlar mavhum?",
+      "options": [
+        "Ona mehri farzandga quvvat beradi.",
+        "Kitob – bilim manbai.",
+        "Halollik va sabr baxt keltiradi.",
+        "Bog'dagi gullar quvonch ulashadi."
+      ],
+      "answer": 2,
+      "explanation": "Halollik, sabr, baxt — uchalasi mavhum; boshqa gaplarda ona, farzand, kitob, bog', gul kabi aniq otlar bor.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda aniq ot va undan yasalgan mavhum ot berilgan?",
+      "options": [
+        "bog' – bog'bon",
+        "kitob – kitobxon",
+        "paxta – paxtazor",
+        "do'st – do'stlik"
+      ],
+      "answer": 3,
+      "explanation": "Do'st (shaxs, aniq) dan -lik bilan do'stlik (tushuncha, mavhum) yasalgan; bog'bon, kitobxon, paxtazor — aniq otdan yasalgan aniq otlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mavhum otlar haqidagi noto'g'ri fikrni toping.",
+      "options": [
+        "Mavhum otlar gapda ega vazifasida kela olmaydi.",
+        "Mavhum otlar tushuncha va his-tuyg'uni bildiradi.",
+        "Mavhum otlarning bir qismi -lik kabi qo'shimchalar bilan yasaladi.",
+        "Mavhum otlar tub ham, yasama ham bo'lishi mumkin (aql, bilim)."
+      ],
+      "answer": 0,
+      "explanation": "Mavhum otlar ham ega bo'la oladi: 'Do'stlik har narsadan qimmat' gapida do'stlik — ega.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ustoz shogirdlariga bilim, odob va sabr o'rgatdi' gapida nechta mavhum ot bor?",
+      "options": [
+        "2 ta",
+        "4 ta",
+        "3 ta",
+        "5 ta"
+      ],
+      "answer": 2,
+      "explanation": "Mavhum otlar: bilim, odob, sabr — 3 ta; ustoz va shogird aniq otlar.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

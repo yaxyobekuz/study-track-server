@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 625,
+  "topicName": "Lug'at: Studying at university; Life at university; do and make.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a talk given to a large group of students by a university teacher.",
+      "options": [
+        "lecture",
+        "seminar",
+        "tutorial",
+        "campus"
+      ],
+      "answer": 0,
+      "explanation": "Katta auditoriyada o'qiladigan ma'ruza — lecture; seminar/tutorial kichik guruhda muhokama.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many first-year students live in ___, which are student buildings on or near the campus.",
+      "options": [
+        "tuition fees",
+        "lecture theatres",
+        "halls of residence",
+        "student loans"
+      ],
+      "answer": 2,
+      "explanation": "Talabalar yotoqxonasi — halls of residence.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She is ___ research into renewable energy for her PhD.",
+      "options": [
+        "making",
+        "doing",
+        "taking",
+        "having"
+      ],
+      "answer": 1,
+      "explanation": "Collocation: do research.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Don't worry if you ___ a mistake in the seminar — that's how you learn.",
+      "options": [
+        "do",
+        "take",
+        "have",
+        "make"
+      ],
+      "answer": 3,
+      "explanation": "Collocation: make a mistake.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Very talented students can get a ___ to pay for their studies, and they don't have to pay it back.",
+      "options": [
+        "scholarship",
+        "loan",
+        "fee",
+        "degree"
+      ],
+      "answer": 0,
+      "explanation": "Qaytarilmaydigan o'qish puli — scholarship; loan qaytariladi.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student who is studying for a first degree at university is an ___.",
+      "options": [
+        "postgraduate",
+        "graduate",
+        "undergraduate",
+        "lecturer"
+      ],
+      "answer": 2,
+      "explanation": "Bakalavr talabasi — undergraduate; graduate o'qishni tugatgan, postgraduate magistr/doktorant.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake with 'do' or 'make'?",
+      "options": [
+        "I made a decision to change my course.",
+        "I did a lot of friends in my first week.",
+        "She always does her best in exams.",
+        "He made an effort to attend every lecture."
+      ],
+      "answer": 1,
+      "explanation": "To'g'risi: make friends; 'do friends' noto'g'ri.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I've ___ a lot of progress with my essay, but I still need to ___ some more reading.",
+      "options": [
+        "done / make",
+        "made / make",
+        "done / do",
+        "made / do"
+      ],
+      "answer": 3,
+      "explanation": "Collocations: make progress, do some reading.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which verb does NOT fit: \"to ___ a degree in physics\"?",
+      "options": [
+        "earn",
+        "get",
+        "make",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "do/get/have a degree to'g'ri; 'make a degree' ishlatilmaydi.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Could you ___ me a favour and ___ some notes for me in tomorrow's lecture?",
+      "options": [
+        "do / take",
+        "make / do",
+        "do / do",
+        "make / give"
+      ],
+      "answer": 0,
+      "explanation": "Collocations: do somebody a favour, take notes.",
+      "source": "Gateway B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 52,
+  "topicName": "Fe'lning tuzilishi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Qaror qilmoq' tuzilishiga ko'ra qanday fe'l?",
+      "options": [
+        "juft fe'l",
+        "sodda yasama fe'l",
+        "qo'shma fe'l",
+        "takroriy fe'l"
+      ],
+      "answer": 2,
+      "explanation": "'Qaror qilmoq' ot va fe'lning birikuvidan tuzilib, bir yaxlit ma'no (hal qilmoq) bildiradi — qo'shma fe'l.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ot + fe'l birikmasi qo'shma fe'l hosil qilgan?",
+      "options": [
+        "Onam menga bozorlik uchun pul berdi.",
+        "Ustoz bizga kitob berdi.",
+        "Akam ukasiga olma berdi.",
+        "Do'stim menga doim yordam beradi."
+      ],
+      "answer": 3,
+      "explanation": "'Yordam bermoq' — yaxlit ma'noli qo'shma fe'l (yordamlashmoq); qolganlarida 'bermoq' mustaqil fe'l, ot esa alohida bo'lak.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda juft fe'l qo'llangan?",
+      "options": [
+        "Akam kitobni o'qib chiqdi.",
+        "Kecha kun bo'yi uyni yuvdik-tozaladik.",
+        "Opam bizga yordam berdi.",
+        "Ukam maktabdan bugun ancha kech qaytdi."
+      ],
+      "answer": 1,
+      "explanation": "'Yuvdik-tozaladik' — ma'nosi yaqin ikki fe'lning juftlashuvi, defis bilan yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda chiziqcha (defis) to'g'ri qo'yilgan?",
+      "options": [
+        "Ukam xatni yozib-bo'ldi.",
+        "Biz mehmonni kutib-oldik.",
+        "Opam uyni yuvdi-supurdi.",
+        "Dadam tez qaror-qildi."
+      ],
+      "answer": 2,
+      "explanation": "Faqat juft fe'l qismlari chiziqcha bilan yoziladi (yuvdi-supurdi); yetakchi + ko'makchi fe'l (yozib bo'ldi) va ot + fe'l (qaror qildi) birikmalari ajratib yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda sodda (oddiy), qo'shma va juft fe'l aynan shu tartibda berilgan?",
+      "options": [
+        "ishlamoq, yuvmoq-tozalamoq, dam olmoq",
+        "qabul qilmoq, gapirmoq, yemoq-ichmoq",
+        "kelmoq, so'ramoq-surishtirmoq, yordam bermoq",
+        "yozmoq, hal qilmoq, bormoq-kelmoq"
+      ],
+      "answer": 3,
+      "explanation": "yozmoq — sodda, hal qilmoq — ot + fe'ldan tuzilgan qo'shma, bormoq-kelmoq — juft fe'l; boshqa qatorlarda turlar bor, lekin tartib boshqacha.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Talaba maqolani oxirigacha o'qib chiqdi' gapidagi ko'makchi fe'l qaysi?",
+      "options": [
+        "chiqdi",
+        "o'qib",
+        "oxirigacha",
+        "maqolani"
+      ],
+      "answer": 0,
+      "explanation": "'O'qib' — asosiy ma'noni beruvchi yetakchi fe'l, 'chiqdi' esa harakatning to'liq bajarilganini bildiruvchi ko'makchi fe'l.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'chiqmoq' fe'li o'z lug'aviy ma'nosini yo'qotib, ko'makchi fe'l vazifasida kelgan?",
+      "options": [
+        "Bola chaqqonlik bilan daraxtga chiqdi.",
+        "Biz bugun uydan erta chiqdik.",
+        "Men bu kitobni ikki kunda o'qib chiqdim.",
+        "Quyosh tog' ortidan chiqdi."
+      ],
+      "answer": 2,
+      "explanation": "Bu gapda 'chiqdim' yuqoriga yoki tashqariga harakatni emas, o'qish harakatining oxiriga yetganini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat tub (yasalmagan) fe'llar berilgan?",
+      "options": [
+        "ishlamoq, bormoq, o'ylamoq",
+        "bormoq, kelmoq, yozmoq",
+        "gapirmoq, kelmoq, yozmoq",
+        "kuchaymoq, olmoq, bermoq"
+      ],
+      "answer": 1,
+      "explanation": "ishla (ish+la), o'yla (o'y+la), gapir (gap+ir), kuchay (kuch+ay) — yasama fe'llar; bor, kel, yoz esa tub.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi fe'llarning barchasi qo'shma fe'l?",
+      "options": [
+        "imzo chekmoq, qabul qilmoq, dam olmoq",
+        "imzo chekmoq, yuvmoq-tozalamoq, ishlamoq",
+        "qabul qilmoq, bormoq-kelmoq, gapirmoq",
+        "yordam bermoq, yemoq-ichmoq, kuchaymoq"
+      ],
+      "answer": 0,
+      "explanation": "imzo chekmoq, qabul qilmoq, dam olmoq — ot + fe'ldan tuzilgan yaxlit ma'noli qo'shma fe'llar; boshqa qatorlarda juft fe'l yoki sodda fe'l aralashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juft fe'l zid (qarama-qarshi) ma'noli fe'llardan tuzilgan?",
+      "options": [
+        "yuvdi-tozaladi",
+        "bordi-keldi",
+        "so'radi-surishtirdi",
+        "yozdi-chizdi"
+      ],
+      "answer": 1,
+      "explanation": "'Bormoq' va 'kelmoq' qarama-qarshi yo'nalishdagi harakat; qolgan juftliklar yaqin ma'noli fe'llardan tuzilgan.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

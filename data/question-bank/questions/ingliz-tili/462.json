@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 462,
+  "topicName": "Tinglash: Book vs. film (video); Book descriptions. | Exam success: Completing notes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Listen/read: \"Most people say the book is better than the film. In the novel we hear the hero's thoughts, but in the film we only see what he does.\" What can the novel do that the film cannot, according to the speaker?",
+      "options": [
+        "use music to create tension",
+        "show what the main character is thinking",
+        "show the setting in bright colour",
+        "tell the whole story in less time"
+      ],
+      "answer": 1,
+      "explanation": "Matnda romanda qahramon fikrlari eshitilishi aytilgan, filmda esa faqat harakatlari ko'rinadi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are completing notes while listening. The note says: 'Film released in: ______'. What kind of information should you listen for?",
+      "options": [
+        "an adjective",
+        "a person's name",
+        "an action verb",
+        "a year or a date"
+      ],
+      "answer": 3,
+      "explanation": "'released in' dan keyin odatda yil/sana keladi — tinglashdan oldin so'z turini taxmin qilish kerak.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen/read: \"The film of 'Ocean Road' lasts just under two hours, so the director cut three of the novel's twelve chapters.\" Note: 'Number of chapters NOT in the film: ___'",
+      "options": [
+        "3",
+        "9",
+        "12",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Rejissyor 12 bobdan 3 tasini olib tashlagan — filmda yo'q boblar soni 3.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen/read: \"It's a moving story about a boy who loses his dog and travels across the country to find it. I cried at the end!\" What kind of book is being described?",
+      "options": [
+        "a funny science-fiction comedy",
+        "a factual guide to dog training",
+        "an emotional adventure story",
+        "a frightening horror story"
+      ],
+      "answer": 2,
+      "explanation": "'moving', 'I cried' — ta'sirli; 'travels across the country' — sarguzasht.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen/read: \"Some fans were disappointed because the film changed the ending: in the book, the sisters never meet again.\" Which statement is TRUE?",
+      "options": [
+        "In the film, the sisters never meet each other again.",
+        "All the fans loved the film's new ending.",
+        "In the book, the sisters do not see each other again.",
+        "The book and the film end in the same way."
+      ],
+      "answer": 2,
+      "explanation": "Matnda kitobda opa-singillar boshqa uchrashmasligi, film oxiri esa o'zgartirilgani aytilgan.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen/read: \"The author visited the film set twice and said she was happy with the actors.\" Statement: 'The author wrote the screenplay for the film.' Which is correct?",
+      "options": [
+        "Not Given – the text doesn't say who wrote it.",
+        "True – she visited the film set twice.",
+        "False – she was unhappy with the actors.",
+        "True – she chose all the actors herself."
+      ],
+      "answer": 0,
+      "explanation": "Matnda ssenariyni kim yozgani umuman aytilmagan — Not Given; aktyorlardan mamnunligi esa False ga zid.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen/read: \"The book came out in 2009, but the film wasn't made until six years later.\" Note: 'Film made in: ___'",
+      "options": [
+        "2009",
+        "2003",
+        "2021",
+        "2015"
+      ],
+      "answer": 3,
+      "explanation": "2009 + 6 = 2015; 2009 — kitob yili, chalg'ituvchi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen/read: \"I expected the film to be boring because the book is so long, but actually it was the opposite.\" What did the speaker think of the film?",
+      "options": [
+        "It was as boring as they had predicted.",
+        "It was more exciting than they had expected.",
+        "It was even longer than the book itself.",
+        "It followed the book less closely than usual."
+      ],
+      "answer": 1,
+      "explanation": "'the opposite' of boring — kutilganidan qiziqarliroq; uzunlik va sodiqlik haqida gap yo'q.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen/read: \"Tickets cost eight pounds fifty for students and ten pounds for adults.\" Note: 'Student ticket: £___'",
+      "options": [
+        "8.50",
+        "8.15",
+        "18.50",
+        "10.00"
+      ],
+      "answer": 0,
+      "explanation": "'eight pounds fifty' = £8.50; £10 kattalar uchun.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Listen/read: \"Unlike the book, which is told by the grandmother, the film is narrated by her grandson, who is only ten.\" Note: 'Narrator of the film: the ___'",
+      "options": [
+        "grandmother",
+        "grandson",
+        "author",
+        "director"
+      ],
+      "answer": 1,
+      "explanation": "'Unlike the book' — kitobda buvisi, filmda esa nevarasi hikoya qiladi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

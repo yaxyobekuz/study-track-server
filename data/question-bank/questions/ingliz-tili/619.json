@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 619,
+  "topicName": "Yozish: A formal email of complaint; A leaflet/poster.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are writing a formal email of complaint in British English. It begins \"Dear Sir or Madam\". Which ending follows the British formal convention?",
+      "options": [
+        "Yours faithfully,",
+        "Yours sincerely,",
+        "Love,",
+        "See you soon,"
+      ],
+      "answer": 0,
+      "explanation": "Britaniya rasmiy xatida 'Dear Sir or Madam' (ism noma'lum) bilan boshlansa, 'Yours faithfully' bilan tugatiladi; 'Yours sincerely' ism ma'lum bo'lganda.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening sentence for a formal email of complaint?",
+      "options": [
+        "Hi! Guess what happened to me in your shop the other day?",
+        "I'm really, really angry with your shop and everyone in it.",
+        "I am writing to complain about the service I received on 12 March.",
+        "Thanks for the email you sent me about your new products."
+      ],
+      "answer": 2,
+      "explanation": "Rasmiy shikoyat xati yozish sababini aniq va rasmiy bayon qilishdan boshlanadi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most formal way to say: \"The phone you sold me is rubbish.\"?",
+      "options": [
+        "Your phone is total rubbish, to be honest.",
+        "The phone I purchased from your shop is faulty.",
+        "The phone you sold me is really bad, OK?",
+        "Your phone is the worst thing I've ever had."
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy uslubda 'purchased' va 'faulty' kabi neytral so'zlar ishlatiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I returned the jacket two weeks ago; ___, I have not received a refund yet.",
+      "options": [
+        "because",
+        "so that",
+        "for example",
+        "however"
+      ],
+      "answer": 3,
+      "explanation": "Kutilganga zid ma'lumot uchun 'however' bog'lovchisi ishlatiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most effective headline for a leaflet encouraging students to save money?",
+      "options": [
+        "Save Smart: 5 Easy Ways to Make Your Money Last!",
+        "Information about money and saving it",
+        "A formal letter about student finances",
+        "I am writing to tell you about saving"
+      ],
+      "answer": 0,
+      "explanation": "Leaflet sarlavhasi qisqa, jozibali va o'quvchiga to'g'ridan-to'g'ri murojaat qiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a leaflet or poster but NOT of a formal email?",
+      "options": [
+        "\"Dear Sir or Madam\" at the start",
+        "\"Yours faithfully\" at the end",
+        "short headings and bullet points",
+        "a polite request for a refund"
+      ],
+      "answer": 2,
+      "explanation": "Leaflet/poster uchun qisqa sarlavha va ro'yxatlar xos; qolganlari rasmiy xat elementlari.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the most logical paragraph order for a formal email of complaint?",
+      "options": [
+        "details of the problem → closing → reason for writing → action you want",
+        "reason for writing → details of the problem → action you want → closing",
+        "action you want → reason for writing → closing → details of the problem",
+        "closing → details of the problem → action you want → reason for writing"
+      ],
+      "answer": 1,
+      "explanation": "Avval yozish sababi, keyin muammo tafsiloti, so'ng talab va nihoyat rasmiy yakun.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I would be grateful if you could ___ a full refund.",
+      "options": [
+        "give me back my money for",
+        "do me",
+        "make me",
+        "provide me with"
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy uslubda 'provide somebody with something'; 'do/make me a refund' noto'g'ri birikma.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in a formal email of complaint contains a mistake?",
+      "options": [
+        "I am writing to complain about my order.",
+        "I would be grateful if you could reply.",
+        "I look forward to hear from you soon.",
+        "Please find attached a copy of my receipt."
+      ],
+      "answer": 2,
+      "explanation": "look forward to dan keyin -ing shakl keladi: look forward to hearing.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence best suits a leaflet persuading teenagers to shop at the local market?",
+      "options": [
+        "I am writing to inform you about our local market today.",
+        "Fresh food, friendly faces — visit us every Saturday!",
+        "I would be grateful for a reply to this email.",
+        "Dear Sir or Madam, please accept my apology."
+      ],
+      "answer": 1,
+      "explanation": "Leaflet qisqa, jonli va buyruq mayli bilan to'g'ridan-to'g'ri murojaat qiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

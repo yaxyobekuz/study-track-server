@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 5,
+  "topicName": "Sonlarni tub ko'paytuvchilarga ajratish, EKUB va EKUK",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "a va b natural sonlar uchun EKUB(a; b) = 12, EKUK(a; b) = 360 va a = 72. b ni toping.",
+      "options": [
+        "30",
+        "120",
+        "48",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "a·b = EKUB·EKUK = 12·360 = 4320 ⇒ b = 4320 : 72 = 60. Tekshirish: EKUB(72; 60) = 12, EKUK = 360.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2520 sonining barcha turli tub ko'paytuvchilari yig'indisini toping.",
+      "options": [
+        "21",
+        "17",
+        "10",
+        "26"
+      ],
+      "answer": 1,
+      "explanation": "2520 = 2^3·3^2·5·7. Turli tub ko'paytuvchilar: 2, 3, 5, 7; yig'indisi 17.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bekatdan birinchi avtobus har 12 minutda, ikkinchisi har 18 minutda jo'naydi. Soat 7:00 da ular birga jo'nadi. Shundan keyin soat 10:00 gacha (10:00 ham hisobga olinsin) ular yana necha marta birga jo'naydi?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "EKUK(12; 18) = 36 minut. 180 minut ichida 180 : 36 = 5 marta (7:36, 8:12, 8:48, 9:24, 10:00).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "96 ta olma, 72 ta nok va 120 ta apelsindan bir xil sovg'alar tayyorlandi, barcha mevalar ishlatildi va sovg'alar soni eng ko'p bo'ldi. Bitta sovg'ada jami nechta meva bor?",
+      "options": [
+        "12",
+        "24",
+        "8",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Sovg'alar soni EKUB(96; 72; 120) = 24. Bitta sovg'ada 4 olma, 3 nok, 5 apelsin — jami 12 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Nechta uch xonali natural son 6 ga ham, 15 ga ham bo'linadi?",
+      "options": [
+        "10",
+        "30",
+        "33",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Son EKUK(6; 15) = 30 ga bo'linishi kerak. Uch xonali 30 ga karralilar: 120, 150, ..., 990 — 33 − 3 = 30 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki natural sonning ko'paytmasi 1080 ga, EKUB i esa 6 ga teng. Shu sonlarning EKUK ini toping.",
+      "options": [
+        "6480",
+        "90",
+        "360",
+        "180"
+      ],
+      "answer": 3,
+      "explanation": "EKUB·EKUK = a·b ⇒ EKUK = 1080 : 6 = 180.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yig'indisi 84 ga, EKUB i 12 ga teng bo'lgan natural sonlar juftligi (a; b) nechta? (a ≤ b, tartib hisobga olinmaydi)",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "a = 12x, b = 12y, x + y = 7, EKUB(x; y) = 1: (1;6), (2;5), (3;4). Jami 3 ta juftlik.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1·2·3·...·30 ko'paytmani tub ko'paytuvchilarga ajratganda 3 soni qanday darajada qatnashadi?",
+      "options": [
+        "10",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "30 gacha 3 ga karralilar 10 ta, 9 ga — 3 ta, 27 ga — 1 ta. Daraja 10 + 3 + 1 = 14.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A = 2^3·3^2·5 va B = 2^2·3^4·7 sonlari berilgan. EKUK(A; B) : EKUB(A; B) nisbatni toping.",
+      "options": [
+        "315",
+        "1260",
+        "210",
+        "630"
+      ],
+      "answer": 3,
+      "explanation": "EKUB = 2^2·3^2 = 36, EKUK = 2^3·3^4·5·7 = 22680. 22680 : 36 = 630.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'lchamlari 48 sm va 36 sm bo'lgan to'g'ri to'rtburchak shaklidagi qog'oz qoldiqsiz eng katta teng kvadratlarga qirqildi. Nechta kvadrat hosil bo'ldi?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Kvadrat tomoni EKUB(48; 36) = 12 sm. Soni (48 : 12)·(36 : 12) = 4·3 = 12.",
+      "source": "IDC 1"
+    }
+  ]
+}

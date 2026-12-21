@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 193,
+  "topicName": "Qo'shimcha adabiyotlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A, B, C nuqtalar to'g'ri chiziqda shu tartibda joylashgan, AB = 7 sm, BC = 5 sm. AB va BC kesmalar o'rtalari orasidagi masofani toping.",
+      "options": [
+        "1 sm",
+        "12 sm",
+        "3,5 sm",
+        "6 sm"
+      ],
+      "answer": 3,
+      "explanation": "O'rtalar orasidagi masofa AB/2 + BC/2 = 3,5 + 2,5 = 6 sm.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tekislikda 6 ta nuqta berilgan, ularning hech qaysi uchtasi bir to'g'ri chiziqda yotmaydi. Har ikki nuqta orqali to'g'ri chiziq o'tkazilsa, nechta to'g'ri chiziq hosil bo'ladi?",
+      "options": [
+        "30",
+        "15",
+        "12",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "Har juft nuqtaga bitta to'g'ri chiziq: C(6,2) = 6·5/2 = 15.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri chiziqda 5 ta nuqta belgilandi. Boshi shu nuqtalardan birida bo'lgan va shu to'g'ri chiziqda yotgan nechta nur bor?",
+      "options": [
+        "5",
+        "20",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Har bir nuqtadan to'g'ri chiziq bo'ylab qarama-qarshi 2 ta nur chiqadi: 5·2 = 10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A, B, C, D nuqtalar to'g'ri chiziqda shu tartibda joylashgan. AC = 10, BD = 14, AD = 20. BC ni toping.",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "AC + BD = AD + BC, chunki BC ikki marta hisoblanadi: BC = 10 + 14 − 20 = 4.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "C nuqta uzunligi 24 bo'lgan AB kesmani A dan boshlab 3 : 5 nisbatda bo'ladi, M — AB ning o'rtasi. CM ni toping.",
+      "options": [
+        "9",
+        "15",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "AC = 24·3/8 = 9, AM = 12, demak CM = 12 − 9 = 3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A, B, C nuqtalar bir to'g'ri chiziqda yotadi, AB = 8, BC = 3. AC kesma uzunligining barcha mumkin bo'lgan qiymatlari yig'indisini toping.",
+      "options": [
+        "16",
+        "11",
+        "5",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "C nuqta B dan A tomonda bo'lsa AC = 5, aks holda AC = 11; yig'indi 5 + 11 = 16.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tekislikda 4 ta to'g'ri chiziq o'tkazildi. Ular eng ko'pi bilan nechta kesishish nuqtasiga ega bo'lishi mumkin?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Har juft to'g'ri chiziq ko'pi bilan bitta nuqtada kesishadi: C(4,2) = 6.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tekislikda 5 ta to'g'ri chiziq o'tkazildi: ularning hech qaysi ikkitasi parallel emas va hech qaysi uchtasi bir nuqtadan o'tmaydi. Ular tekislikni nechta qismga bo'ladi?",
+      "options": [
+        "11",
+        "25",
+        "32",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "k-to'g'ri chiziq oldingilarni k − 1 nuqtada kesib, k ta yangi qism qo'shadi: 1 + 1 + 2 + 3 + 4 + 5 = 16.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uzunligi 18 sm bo'lgan AB kesmada C nuqta olingan va AC − CB = 4 sm. AC ni toping.",
+      "options": [
+        "7 sm",
+        "14 sm",
+        "9 sm",
+        "11 sm"
+      ],
+      "answer": 3,
+      "explanation": "AC + CB = 18 va AC − CB = 4, qo'shsak 2AC = 22, AC = 11 sm.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uzunligi 36 sm bo'lgan kesma 2 : 3 : 4 nisbatda uch bo'lakka bo'lindi. Chetki bo'laklar o'rtalari orasidagi masofani toping.",
+      "options": [
+        "18 sm",
+        "20 sm",
+        "24 sm",
+        "28 sm"
+      ],
+      "answer": 2,
+      "explanation": "Bo'laklar 8, 12, 16 sm; masofa 8/2 + 12 + 16/2 = 4 + 12 + 8 = 24 sm.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

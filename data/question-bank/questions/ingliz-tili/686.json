@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 686,
+  "topicName": "Money and finance: Avoiding debt.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ali gets £120 a month. He spends £45 on transport, £30 on food and £25 on going out. How much can he save each month?",
+      "options": [
+        "£20",
+        "£30",
+        "£25",
+        "£10"
+      ],
+      "answer": 0,
+      "explanation": "Xarajatlar: 45 + 30 + 25 = £100; 120 − 100 = £20 qoladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lola wants to buy a phone that costs £300. She can save £40 a month. What is the minimum number of months she needs to save?",
+      "options": [
+        "7 months",
+        "9 months",
+        "8 months",
+        "6 months"
+      ],
+      "answer": 2,
+      "explanation": "300 ÷ 40 = 7,5; 7 oyda faqat £280 yig'iladi, shuning uchun kamida 8 oy kerak.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these is a need rather than a want?",
+      "options": [
+        "The latest pair of designer trainers",
+        "A monthly bus pass to get to school",
+        "A new video game for the weekend",
+        "Eating out at a restaurant every Friday"
+      ],
+      "answer": 1,
+      "explanation": "Need — yashash/o'qish uchun zarur xarajat (maktabga yo'l); qolganlari istak (want) bo'lib, ulardan voz kechish mumkin.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ben borrows £200 at 10% simple interest per year. If he pays nothing back, how much will he owe after one year?",
+      "options": [
+        "£210",
+        "£200",
+        "£240",
+        "£220"
+      ],
+      "answer": 3,
+      "explanation": "10% × £200 = £20 foiz; 200 + 20 = £220.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kate has a £1,000 credit card debt. Every year 20% interest is added to the total she owes, and she pays nothing. How much will she owe after two years?",
+      "options": [
+        "£1,400",
+        "£1,440",
+        "£1,200",
+        "£1,240"
+      ],
+      "answer": 1,
+      "explanation": "1-yil: 1000 × 1,2 = 1200; 2-yil: 1200 × 1,2 = £1,440 (foizga ham foiz qo'shiladi).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which habit is most likely to lead someone into debt?",
+      "options": [
+        "Keeping a record of everything you spend",
+        "Saving a tenth of your income each month",
+        "Paying all of your bills on time",
+        "Spending more than you earn every month"
+      ],
+      "answer": 3,
+      "explanation": "Daromaddan ko'p sarflash farqni qarz bilan qoplashga majbur qiladi; qolgan odatlar qarzdan saqlaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What happens if you only make the minimum payment on a credit card each month?",
+      "options": [
+        "The bank cancels the rest of the debt",
+        "You pay no interest at all that month",
+        "The rest of the debt keeps growing with interest",
+        "Your credit card stops working at once"
+      ],
+      "answer": 2,
+      "explanation": "Minimal to'lovdan keyin qolgan qarzga foiz qo'shilaveradi, shuning uchun qarz uzoq vaqt saqlanadi va o'sadi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is an emergency fund?",
+      "options": [
+        "Money saved for unexpected costs, like a broken phone",
+        "A loan that a bank gives you for a holiday",
+        "Money you borrow from friends when you need it",
+        "A special discount that shops give to students"
+      ],
+      "answer": 0,
+      "explanation": "Emergency fund — kutilmagan xarajatlar uchun oldindan yig'ib qo'yilgan pul; u qarz olmaslikka yordam beradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mia earns £800 a month. She pays 40% of it in rent, £150 for food and £90 for transport. She also wants to save 15% of her income. How much is left for everything else?",
+      "options": [
+        "£240",
+        "£200",
+        "£150",
+        "£120"
+      ],
+      "answer": 3,
+      "explanation": "Ijara 320, ovqat 150, transport 90, jamg'arma 120: 800 − 680 = £120.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which way of using a credit card means you never pay interest?",
+      "options": [
+        "Paying only the minimum every month",
+        "Paying the full balance every month",
+        "Using several different cards at once",
+        "Taking out cash with the card"
+      ],
+      "answer": 1,
+      "explanation": "Har oy to'liq qoldiq to'lansa, qarz qolmaydi va foiz hisoblanmaydi; qolgan usullar foiz yoki qo'shimcha to'lovga olib keladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

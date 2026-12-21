@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 28,
+  "topicName": "Ot tushunchasi va turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi barcha so'zlar ot?",
+      "options": [
+        "kitob, chiroyli, daryo, shahar",
+        "o'qidi, shahar, quvonch, daryo",
+        "kitob, shahar, quvonch, daryo",
+        "kitob, shahar, uchta, daryo"
+      ],
+      "answer": 2,
+      "explanation": "kitob, shahar, quvonch, daryo — kim? nima? so'roqlariga javob beradi; chiroyli — sifat, o'qidi — fe'l, uchta — son.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aziz va Madina yozda Samarqandga, Registon maydoniga borishdi. Gapda nechta atoqli ot bor?",
+      "options": [
+        "4 ta",
+        "3 ta",
+        "5 ta",
+        "2 ta"
+      ],
+      "answer": 0,
+      "explanation": "Aziz, Madina, Samarqand, Registon — atoqli otlar; maydon — turdosh ot.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z turdosh ot hisoblanadi?",
+      "options": [
+        "Amudaryo",
+        "oqar",
+        "keng",
+        "daryo"
+      ],
+      "answer": 3,
+      "explanation": "daryo — bir turdagi narsalarning umumiy nomi (turdosh ot); Amudaryo — atoqli ot, oqar va keng — ot emas.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda lola so'zi turdosh otdan atoqli otga o'tgan?",
+      "options": [
+        "Dalada lolalar qip-qizil ochildi.",
+        "Lola bugun darsga kechikib keldi.",
+        "Bahorda adirdan lola terdik.",
+        "Qizil lola juda chiroyli gul."
+      ],
+      "answer": 1,
+      "explanation": "Darsga kechikkan Lola — kishi ismi, ya'ni atoqli ot; boshqa gaplarda gul nomi — turdosh ot.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z qayer? so'rog'iga javob beruvchi ot?",
+      "options": [
+        "bozor",
+        "tez",
+        "bordi",
+        "katta"
+      ],
+      "answer": 0,
+      "explanation": "bozor — joy nomini bildiruvchi ot (qayer?); tez, katta — belgi, bordi — harakat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat atoqli otlar berilgan?",
+      "options": [
+        "Navoiy, shoir, Toshkent, Quyosh",
+        "Navoiy, Oybek, Toshkent, Quyosh",
+        "Navoiy, Oybek, shahar, Quyosh",
+        "Navoiy, Oybek, Toshkent, quyoshli"
+      ],
+      "answer": 1,
+      "explanation": "Kishi ismi va taxallusi, shahar nomi, osmon jismi nomi atoqli ot; shoir, shahar — turdosh, quyoshli — sifat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Atoqli otlar turdosh otlardan qaysi jihati bilan farq qiladi?",
+      "options": [
+        "Bir turdagi narsalarning umumiy nomi, kichik harf bilan yoziladi",
+        "Harakatni bildiradi va nima qildi? so'rog'iga javob beradi",
+        "Yakka shaxs yoki narsaning maxsus nomi, bosh harf bilan yoziladi",
+        "Belgini bildiradi va qanday? so'rog'iga javob beradi"
+      ],
+      "answer": 2,
+      "explanation": "Atoqli ot bir turdagi narsalardan birini ajratib ko'rsatuvchi maxsus nom bo'lib, bosh harf bilan yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ot qatnashmagan?",
+      "options": [
+        "Do'stlik hamma narsadan qimmat.",
+        "Nihoyat bahor ham keldi.",
+        "Ukam juda xursand edi.",
+        "Biz tez-tez ko'rishib turamiz."
+      ],
+      "answer": 3,
+      "explanation": "biz — olmosh, tez-tez — ravish, ko'rishib turamiz — fe'l; boshqa gaplarda do'stlik, narsa, bahor, ukam otlari bor.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z ot emas?",
+      "options": [
+        "chiroy",
+        "go'zallik",
+        "rassom",
+        "chiroyli"
+      ],
+      "answer": 3,
+      "explanation": "chiroyli — belgini bildiradi, qanday? so'rog'iga javob beradi (sifat); qolganlari ot.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi barcha otlar turdosh otlar?",
+      "options": [
+        "Anvar hovlida to'p o'ynadi.",
+        "Bolalar hovlida to'p o'ynashdi.",
+        "Bolalar Chorsu bozoriga borishdi.",
+        "Bolalar \"Bilimdon\" ko'rsatuvini ko'rishdi."
+      ],
+      "answer": 1,
+      "explanation": "bolalar, hovli, to'p — turdosh otlar; Anvar, Chorsu, Bilimdon — atoqli otlar.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 23,
+  "topicName": "Bosh harflar imlosi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi nomlarning barchasi bosh harf bilan yoziladi?",
+      "options": [
+        "millat nomi, oy nomi, shahar nomi",
+        "hafta kuni, kishi ismi, taxallus",
+        "kishi ismi, taxallus, shahar nomi",
+        "kasb nomi, millat nomi, oy nomi"
+      ],
+      "answer": 2,
+      "explanation": "Kishi ismi, taxallusi va joy nomlari atoqli ot sifatida bosh harf bilan yoziladi; millat, oy, hafta kuni, kasb nomlari kichik harf bilan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bosh harf bilan bog'liq xato bor?",
+      "options": [
+        "Sinfimizda Rus va qozoq o'quvchilar bor.",
+        "Ukam Samarqanddagi litseyda o'qiydi.",
+        "Imtihon kelasi dushanba kuni bo'ladi.",
+        "Bobur \"Boburnoma\" asarini yozgan."
+      ],
+      "answer": 0,
+      "explanation": "Millat va xalq nomlari kichik harf bilan yoziladi: rus.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi geografik nomda bosh harf noto'g'ri qo'llangan?",
+      "options": [
+        "Chotqol tog'lari",
+        "Qizilqum cho'li",
+        "Sirdaryo viloyati",
+        "Orol Dengizi"
+      ],
+      "answer": 3,
+      "explanation": "Geografik nomning turdosh qismi (dengizi, tog'lari, cho'li) kichik harf bilan yoziladi: Orol dengizi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi nom to'g'ri yozilgan bo'lib, unda faqat birinchi so'z bosh harf bilan yozilgan?",
+      "options": [
+        "Vazirlar Mahkamasi",
+        "Toshkent davlat universiteti",
+        "Mirzo Ulug'bek",
+        "Abdulla Qodiriy"
+      ],
+      "answer": 1,
+      "explanation": "Oddiy muassasa nomlarida faqat birinchi so'z bosh harf bilan yoziladi; davlat organi nomi va kishi ismlarida har bir so'z bosh harf bilan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi nomlardan qaysi birining har bir so'zi bosh harf bilan yozilishi kerak?",
+      "options": [
+        "o'zbekiston respublikasi oliy majlisi",
+        "ikkinchi jahon urushi",
+        "toshkent davlat pedagogika universiteti",
+        "xotira va qadrlash kuni"
+      ],
+      "answer": 0,
+      "explanation": "Davlat oliy organlari nomidagi har bir so'z bosh harf bilan yoziladi: O'zbekiston Respublikasi Oliy Majlisi; qolganlarida faqat birinchi so'z (va atoqli ot).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda nom yozilishida xato bor?",
+      "options": [
+        "Men \"O'tkan kunlar\" romanini o'qidim.",
+        "Otam \"Xalq So'zi\" gazetasini o'qiydi.",
+        "Ukam \"Bilimdon\" ko'rsatuvini ko'radi.",
+        "Opam \"Saodat\" jurnaliga obuna bo'ldi."
+      ],
+      "answer": 1,
+      "explanation": "Gazeta, jurnal, asar nomlarida faqat birinchi so'z bosh harf bilan yoziladi: \"Xalq so'zi\".",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda yer so'zi bosh harf bilan yozilishi kerak edi?",
+      "options": [
+        "Dehqonlar bahorda yer haydashga kirishdi.",
+        "Bu yer juda go'zal va sokin ekan.",
+        "Olimlar yer va Mars orasidagi masofani o'lchashdi.",
+        "Uzoq qurg'oqchilikdan keyin yer yorilib ketdi."
+      ],
+      "answer": 2,
+      "explanation": "Sayyora nomi sifatida (Mars bilan qatorda) Yer bosh harf bilan yoziladi; tuproq yoki joy ma'nosida kichik harf bilan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bosh harf bilan yozilishi kerak bo'lgan so'z kichik harf bilan yozilgan?",
+      "options": [
+        "Bog'imizda olma va o'rik pishdi.",
+        "Ukam har dushanba suzishga boradi.",
+        "Kitobni do'konning yuqori javonidan oldim.",
+        "Hovlimizda olapar degan itimiz bor."
+      ],
+      "answer": 3,
+      "explanation": "Hayvonlarga qo'yilgan laqab atoqli ot hisoblanadi va bosh harf bilan yoziladi: Olapar.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap imloviy jihatdan to'g'ri?",
+      "options": [
+        "Navro'z Bayrami martda nishonlanadi.",
+        "Biz har yili Mart oyida dam olamiz.",
+        "Ustozlar kuni Oktabrda nishonlanadi.",
+        "Mustaqillik kuni 1-sentabrda nishonlanadi."
+      ],
+      "answer": 3,
+      "explanation": "Bayram nomida faqat birinchi so'z bosh harf bilan yoziladi, oy nomlari esa kichik harf bilan yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda orden yoki unvon nomi yozilishida xato bor?",
+      "options": [
+        "Ustoz \"Mehnat shuhrati\" ordeniga sazovor bo'ldi.",
+        "U \"Do'stlik\" Ordeni bilan taqdirlandi.",
+        "Unga \"Shuhrat\" medali topshirildi.",
+        "Unga \"El-yurt hurmati\" ordeni berildi."
+      ],
+      "answer": 1,
+      "explanation": "Qo'shtirnoq ichidagi nom bosh harf bilan, ordeni so'zi esa kichik harf bilan yoziladi: \"Do'stlik\" ordeni.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

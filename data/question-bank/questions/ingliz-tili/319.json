@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 319,
+  "topicName": "Grammatika: Present perfect with just, already and yet. | Exam success: Dialogue activities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"I can't come to the shops now. I haven't finished my homework ___.\"",
+      "options": [
+        "already",
+        "yet",
+        "just",
+        "ever"
+      ],
+      "answer": 1,
+      "explanation": "Inkor gapda \"hali ham ...madim\" ma'nosi uchun gap oxirida yet ishlatiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Don't buy any milk. I've ___ bought some.\"",
+      "options": [
+        "yet",
+        "ever",
+        "still",
+        "already"
+      ],
+      "answer": 3,
+      "explanation": "already — kutilganidan oldin, allaqachon bajarilgan ish; tasdiq gapda have va V3 orasida turadi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Sorry, Anna has ___ left — you missed her by one minute!\"",
+      "options": [
+        "just",
+        "yet",
+        "ever",
+        "never"
+      ],
+      "answer": 0,
+      "explanation": "\"bir daqiqa oldin\" — juda yaqinda bo'lgan ish, shuning uchun just.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question has the correct word order?",
+      "options": [
+        "Have you yet bought the tickets?",
+        "Have you bought yet the tickets?",
+        "Have you bought the tickets yet?",
+        "Yet have you bought the tickets?"
+      ],
+      "answer": 2,
+      "explanation": "yet savol va inkor gaplarda odatda gap oxirida keladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"We've ___ seen this film — let's watch something else.\"",
+      "options": [
+        "yet",
+        "ever",
+        "still",
+        "already"
+      ],
+      "answer": 3,
+      "explanation": "Filmni allaqachon ko'rganmiz, shuning uchun boshqasini tanlaymiz — already.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dialogue: A: \"Shall we go to the new sports shop this afternoon?\" B: \"___\"",
+      "options": [
+        "Yes, I have. Twice.",
+        "Good idea! What time shall we meet?",
+        "No, I haven't yet.",
+        "It's next to the bank."
+      ],
+      "answer": 1,
+      "explanation": "Taklifga (Shall we...?) mos javob — rozilik va uchrashuv vaqtini so'rash; boshqa javoblar boshqa savollarga tegishli.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "The shop hasn't already opened.",
+        "The shop has opened yet.",
+        "Has the shop opened yet?",
+        "Has the shop just opened yet?"
+      ],
+      "answer": 2,
+      "explanation": "yet savol va inkor gapda ishlatiladi; already inkorda, yet tasdiqda ishlatilmaydi, just va yet birga kelmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What does this sentence mean? \"Tom has just bought a new jacket.\"",
+      "options": [
+        "Tom bought a jacket a very short time ago.",
+        "Tom bought only a jacket and nothing else.",
+        "Tom is going to buy a jacket soon.",
+        "Tom bought a jacket earlier than expected."
+      ],
+      "answer": 0,
+      "explanation": "Present perfect bilan just — \"hozirgina\" degani; \"faqat\" ma'nosi bu yerda emas, \"kutilganidan oldin\" esa already.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Have you done your project yet?\" B: \"___ I finished it at the weekend.\"",
+      "options": [
+        "No, I've already done it.",
+        "Yes, I've already done it.",
+        "Yes, I haven't done it yet.",
+        "Yes, I've done it yet."
+      ],
+      "answer": 1,
+      "explanation": "B loyihani tugatgan, demak tasdiq + already. yet tasdiq gapda ishlatilmaydi, No/Yes esa mazmunga mos bo'lishi kerak.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct?",
+      "options": [
+        "She has already finished her essay.",
+        "She has finished her essay already.",
+        "She hasn't finished her essay yet.",
+        "She has finished already her essay."
+      ],
+      "answer": 3,
+      "explanation": "already fe'l va to'ldiruvchi orasiga qo'yilmaydi: has already finished yoki gap oxirida bo'ladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

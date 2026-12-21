@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 585,
+  "topicName": "Grammatika: Reported speech – commands.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Turn off your phones,' the usher said to the audience. Choose the correct reported command.",
+      "options": [
+        "The usher told the audience turn off their phones.",
+        "The usher said the audience to turn off their phones.",
+        "The usher told the audience that turn off their phones.",
+        "The usher told the audience to turn off their phones."
+      ],
+      "answer": 3,
+      "explanation": "Buyruq: tell + odam + to + infinitive; 'say' dan keyin odam to'g'ridan-to'g'ri kelmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Don't touch the paintings,' the guard told us. Choose the correct reported command.",
+      "options": [
+        "The guard told us don't touch the paintings.",
+        "The guard told us not to touch the paintings.",
+        "The guard told us not touch the paintings.",
+        "The guard told us to don't touch the paintings."
+      ],
+      "answer": 1,
+      "explanation": "Inkor buyruq: tell + odam + not to + infinitive.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Please sit down,' the teacher said to Ben. Choose the correct reported request.",
+      "options": [
+        "The teacher asked Ben sit down.",
+        "The teacher asked to Ben to sit down.",
+        "The teacher asked Ben to sit down.",
+        "The teacher asked Ben that he sits down."
+      ],
+      "answer": 2,
+      "explanation": "Iltimos 'ask + odam + to + infinitive' bilan uzatiladi, 'ask' dan keyin 'to' predlogi kelmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence reports a COMMAND rather than a statement?",
+      "options": [
+        "She told me to wait outside the theatre.",
+        "She told me she was waiting outside the theatre.",
+        "She said she had waited outside the theatre.",
+        "She told me that the theatre was closed."
+      ],
+      "answer": 0,
+      "explanation": "'Told me to + infinitive' buyruqni bildiradi; qolganlari darak gaplarni uzatadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Don't be late for the rehearsal,' the director told the actors. Choose the correct reported command.",
+      "options": [
+        "The director told the actors to not being late for the rehearsal.",
+        "The director told the actors not to be late for the rehearsal.",
+        "The director told the actors not being late for the rehearsal.",
+        "The director told the actors don't be late for the rehearsal."
+      ],
+      "answer": 1,
+      "explanation": "Inkor buyruq: not to be late; -ing shakli yoki 'don't' ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The conductor told the musicians to stop playing. What were her exact words?",
+      "options": [
+        "'Don't stop playing.'",
+        "'You stopped playing.'",
+        "'Did you stop playing?'",
+        "'Stop playing.'"
+      ],
+      "answer": 3,
+      "explanation": "'Told ... to stop' tasdiq buyruqni uzatadi: Stop playing.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Please don't take photos,' the guide said to me. Choose the correct reported request.",
+      "options": [
+        "The guide asked me don't take photos.",
+        "The guide asked me not take photos.",
+        "The guide asked me not to take photos.",
+        "The guide said me not to take photos."
+      ],
+      "answer": 2,
+      "explanation": "Inkor iltimos: ask + odam + not to + infinitive; 'said me' noto'g'ri.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "Mum said me to tidy my room.",
+        "Mum told me to tidy my room.",
+        "Mum asked me to tidy my room.",
+        "Mum told me not to leave my room untidy."
+      ],
+      "answer": 0,
+      "explanation": "'Say' dan keyin odam va to-infinitive kelmaydi; buyruq uchun told/asked me to ishlatiladi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Open your books and don't talk,' the teacher said to us. Choose the correct reported command.",
+      "options": [
+        "The teacher told us to open our books and don't talk.",
+        "The teacher told us open our books and not talk.",
+        "The teacher said us to open our books and not to talk.",
+        "The teacher told us to open our books and not to talk."
+      ],
+      "answer": 3,
+      "explanation": "Ikkala buyruq ham to-infinitive bilan: to open ... and not to talk; your → our.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bring your sketchbook tomorrow,' Ms Lee told me. Choose the correct reported command.",
+      "options": [
+        "Ms Lee told me to bring your sketchbook tomorrow.",
+        "Ms Lee told me to bring my sketchbook the next day.",
+        "Ms Lee told me bring my sketchbook the next day.",
+        "Ms Lee told me that I bring my sketchbook the next day."
+      ],
+      "answer": 1,
+      "explanation": "to + infinitive, your → my, tomorrow → the next day.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

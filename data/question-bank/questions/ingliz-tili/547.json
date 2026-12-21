@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 547,
+  "topicName": "Tinglash: Extracurricular activities (video); How to use web sources.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read what a student says. \"Hi, I'm Dilnoza. I joined the school debating club last year because I wanted to feel more confident speaking in public. We meet every Tuesday after lessons. At first I was really nervous, but now I enjoy arguing about topics like school uniforms and technology.\" Which statement is TRUE?",
+      "options": [
+        "The club meets every day after lessons.",
+        "She joined because her friends were members.",
+        "She has become less nervous since joining.",
+        "She has won several debating competitions."
+      ],
+      "answer": 2,
+      "explanation": "'At first I was really nervous, but now I enjoy' — u kamroq hayajonlanadigan bo'lgan; boshqalari noto'g'ri yoki aytilmagan.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the announcement. \"Our school orchestra is looking for new members. You don't need to be an expert, but you should be able to read music. Rehearsals are on Thursdays from four to six. Last term we performed at the city festival.\" Which statement is NOT GIVEN in the text?",
+      "options": [
+        "Beginners who are able to read music are welcome to join.",
+        "Each rehearsal lasts two hours.",
+        "The orchestra has performed in public.",
+        "The orchestra won a prize at the city festival."
+      ],
+      "answer": 3,
+      "explanation": "Festivalda chiqish qilgani aytilgan, ammo sovrin haqida ma'lumot yo'q (Not Given).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Activities that students do outside normal lessons, such as clubs and sports teams, are called ___ activities.",
+      "options": [
+        "extracurricular",
+        "compulsory",
+        "timetabled",
+        "examined"
+      ],
+      "answer": 0,
+      "explanation": "Extracurricular — darsdan tashqari mashg'ulotlar.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'd like to ___ a new hobby this year — maybe photography.",
+      "options": [
+        "take off",
+        "take up",
+        "give up",
+        "look up"
+      ],
+      "answer": 1,
+      "explanation": "Take up — yangi mashg'ulotni boshlash; give up — tashlash.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When you express an idea from a website in your own words, you are ___.",
+      "options": [
+        "plagiarising",
+        "quoting",
+        "downloading",
+        "paraphrasing"
+      ],
+      "answer": 3,
+      "explanation": "Paraphrase — fikrni o'z so'zlaring bilan qayta ifodalash; quote — aynan ko'chirish.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best example of acknowledging a web source?",
+      "options": [
+        "Everyone knows that ...",
+        "I found this somewhere online: ...",
+        "According to the National Geographic website (2023), ...",
+        "It is a well-known fact that ..."
+      ],
+      "answer": 2,
+      "explanation": "Manbani tan olish — sayt nomi va sanasini aniq ko'rsatish.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student copies sentences from a blog, changes a few words and gives no reference. Which is true?",
+      "options": [
+        "It is acceptable because some of the words were changed.",
+        "It is still plagiarism because the source isn't acknowledged.",
+        "It is fine as long as the blog is popular.",
+        "It is only a real problem if the teacher happens to notice it."
+      ],
+      "answer": 1,
+      "explanation": "Bir necha so'zni almashtirish yetarli emas; manba ko'rsatilmasa bu plagiat.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a student says. \"When I research online, I never copy and paste. I read two or three sources, close the pages, and then write notes from memory. At the end, I list every website I used with the date I visited it.\" Which statement is FALSE?",
+      "options": [
+        "She copies key sentences directly into her notes.",
+        "She uses more than one source.",
+        "She records the date when she visited each of the websites.",
+        "She writes notes without looking at the pages."
+      ],
+      "answer": 0,
+      "explanation": "'I never copy and paste' — u gaplarni to'g'ridan-to'g'ri ko'chirmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'The drama club is looking for new members.' B: '___' Which reply best shows interest?",
+      "options": [
+        "Not really. I prefer doing nothing.",
+        "Did they? When was it last week?",
+        "Really? How often do they meet?",
+        "Yes, they were members last year."
+      ],
+      "answer": 2,
+      "explanation": "Qiziqish bildirish uchun qo'shimcha savol beriladi: How often do they meet?",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which note is the best example of good note-taking from a web source?",
+      "options": [
+        "A copy of the whole paragraph from the page, pasted word for word",
+        "Interesting stuff about sleep — find it later",
+        "Sleep is good. Everyone knows that already.",
+        "Teens need 8–10 hrs sleep (sleepfoundation.org, 12/2024)"
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi qayd — qisqa asosiy fakt va manba hamda sanasi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

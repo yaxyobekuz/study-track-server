@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 178,
+  "topicName": "Grammatika: Present perfect with ever and never.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "___ you ever seen a whale?",
+      "options": [
+        "Have",
+        "Did",
+        "Has",
+        "Do"
+      ],
+      "answer": 0,
+      "explanation": "Present perfect savoli: Have + you + ever + V3.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She has never ___ a snake.",
+      "options": [
+        "touch",
+        "touches",
+        "touched",
+        "touching"
+      ],
+      "answer": 2,
+      "explanation": "has + V3: touched.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother ___ never been to the mountains.",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "He/she/it bilan has: My brother has never been.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Have you ever ___ to Australia?",
+      "options": [
+        "been",
+        "go",
+        "went",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "Tajriba haqida: Have you ever been to...?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Have you ever eaten insects? B: No, I ___.",
+      "options": [
+        "didn't",
+        "haven't",
+        "hasn't",
+        "don't"
+      ],
+      "answer": 1,
+      "explanation": "Have bilan savolga qisqa javob: No, I haven't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've never ___ such a beautiful butterfly!",
+      "options": [
+        "saw",
+        "see",
+        "seen",
+        "seeing"
+      ],
+      "answer": 2,
+      "explanation": "see → saw → seen; have dan keyin V3 (seen).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I have never swam in the ocean.",
+        "I haven't never swum in the ocean.",
+        "I have ever swum in the ocean.",
+        "I have never swum in the ocean."
+      ],
+      "answer": 3,
+      "explanation": "swim → swam → swum; never o'zi inkor, haven't bilan ishlatilmaydi; ever darak gapda ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "Has she ever ridden a horse?",
+        "Have you ever climb a mountain?",
+        "We've never seen a bear.",
+        "They've never flown in a plane."
+      ],
+      "answer": 1,
+      "explanation": "have dan keyin V3 kerak: Have you ever climbed...?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct word order.",
+      "options": [
+        "Has ever your dad caught a fish?",
+        "Your dad has ever caught a fish?",
+        "Has your dad ever caught a fish?",
+        "Has your dad caught ever a fish?"
+      ],
+      "answer": 2,
+      "explanation": "Has + ega + ever + V3.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means 'This is my first time on an island'?",
+      "options": [
+        "I've ever been on an island before.",
+        "I was on an island before.",
+        "I've been on many islands before.",
+        "I've never been on an island before."
+      ],
+      "answer": 3,
+      "explanation": "Hech qachon bo'lmagan = I've never been ... before.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    }
+  ]
+}

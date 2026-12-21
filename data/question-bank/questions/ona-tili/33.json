@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 33,
+  "topicName": "Otning gapda vazifasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Kuzda bog'bon olmalarni terdi' gapidagi ega vazifasidagi otni toping.",
+      "options": [
+        "bog'bon",
+        "olmalarni",
+        "kuzda",
+        "terdi"
+      ],
+      "answer": 0,
+      "explanation": "Bog'bon — bosh kelishikda, kim? so'rog'iga javob berib, ish-harakat bajaruvchisini bildiradi — ega.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ot kesim vazifasida kelgan?",
+      "options": [
+        "Shifokor bemorni ko'rdi.",
+        "Akam – shifokor.",
+        "Shifokorga rahmat aytdik.",
+        "Shifokorning xonasi yorug'."
+      ],
+      "answer": 1,
+      "explanation": "'Akam – shifokor' gapida shifokor egaga nisbatan hukmni bildiradi — kesim.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tushum kelishigidagi ot gapda odatda qaysi bo'lak vazifasida keladi?",
+      "options": [
+        "ega",
+        "kesim",
+        "to'ldiruvchi",
+        "aniqlovchi"
+      ],
+      "answer": 2,
+      "explanation": "Tushum kelishigidagi ot (kitobni o'qidi) kimni? nimani? so'rog'iga javob berib, to'ldiruvchi bo'ladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Daryoning suvi tiniq' gapida 'daryoning' so'zi qaysi gap bo'lagi?",
+      "options": [
+        "ega",
+        "to'ldiruvchi",
+        "kesim",
+        "aniqlovchi"
+      ],
+      "answer": 3,
+      "explanation": "Qaratqich kelishigidagi ot o'zidan keyingi otni aniqlab keladi: daryoning (nimaning?) suvi — aniqlovchi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda otlashgan so'z qatnashgan?",
+      "options": [
+        "Yaxshidan ot qoladi.",
+        "Yaxshi odam hurmat qozonadi.",
+        "Bu kitob juda yaxshi.",
+        "U yaxshi niyat bilan keldi."
+      ],
+      "answer": 0,
+      "explanation": "'Yaxshidan' — sifat ot o'rnida qo'llanib, kelishik qo'shimchasini olgan, ya'ni otlashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kattalarni hurmat qil, kichiklarni izzat qil' gapidagi otlashgan so'zlar asli qaysi so'z turkumiga mansub?",
+      "options": [
+        "son",
+        "sifat",
+        "fe'l",
+        "ravish"
+      ],
+      "answer": 1,
+      "explanation": "Katta, kichik — belgi bildiruvchi sifatlar; ular ot o'rnida qo'llanib, -lar va -ni qo'shimchalarini olgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda otlashgan so'z qaratqich kelishigida kelib, aniqlovchi vazifasini bajargan?",
+      "options": [
+        "Kattalar gapirganda jim o'tir.",
+        "Kattalarga hurmat ko'rsat.",
+        "Kattalarning gapiga quloq sol.",
+        "Katta uyning derazasi ochiq."
+      ],
+      "answer": 2,
+      "explanation": "Kattalarning — otlashgan sifat, -ning qo'shimchasini olib 'gapiga' so'zini aniqlagan; A da ega, B da to'ldiruvchi, D da 'katta' otlashmagan, oddiy sifat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ot ham ega, ham kesim vazifasida kelgan?",
+      "options": [
+        "Toshkentga xorijdan mehmonlar keldi.",
+        "Toshkentning ko'chalari keng.",
+        "Biz Toshkentda yashaymiz.",
+        "Toshkent – O'zbekistonning poytaxti."
+      ],
+      "answer": 3,
+      "explanation": "Toshkent — ega, poytaxti — kesim; ikkalasi ham ot. Boshqa gaplarda kesim fe'l yoki sifat bilan ifodalangan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bolalar daryoning sohilidan toshlarni terishdi' gapidagi otlarning vazifasi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "bolalar – ega, daryoning – aniqlovchi, toshlarni – to'ldiruvchi",
+        "bolalar – ega, daryoning – to'ldiruvchi, toshlarni – aniqlovchi",
+        "bolalar – kesim, daryoning – aniqlovchi, toshlarni – to'ldiruvchi",
+        "bolalar – ega, daryoning – aniqlovchi, toshlarni – ega"
+      ],
+      "answer": 0,
+      "explanation": "Bolalar (kimlar?) – ega, daryoning (nimaning?) – aniqlovchi, toshlarni (nimani?, -ni bilan) – to'ldiruvchi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifat otlashmagan?",
+      "options": [
+        "Qizilini menga ber.",
+        "Kattalar maslahat berdi.",
+        "Qizil olma pishdi.",
+        "Yomonga yaqin yurma."
+      ],
+      "answer": 2,
+      "explanation": "'Qizil olma'da qizil ot oldida belgi bildirib kelgan — sifat; qolgan gaplarda sifat ot qo'shimchalarini olib otlashgan.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

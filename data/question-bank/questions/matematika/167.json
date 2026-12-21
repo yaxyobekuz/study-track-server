@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 167,
+  "topicName": "Murakkab funksiya hosilasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "f(x) = (3x − 1)^5 bo'lsa, f'(1) ni toping.",
+      "options": [
+        "80",
+        "16",
+        "120",
+        "240"
+      ],
+      "answer": 3,
+      "explanation": "f'(x) = 5(3x − 1)^4·3 = 15(3x − 1)^4, f'(1) = 15·16 = 240.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = √(x^2 + 9) bo'lsa, f'(4) ni toping.",
+      "options": [
+        "4/5",
+        "1/10",
+        "8/5",
+        "2/5"
+      ],
+      "answer": 0,
+      "explanation": "f'(x) = 2x/(2√(x^2 + 9)) = x/√(x^2 + 9), f'(4) = 4/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = cos^2 3x bo'lsa, f'(π/12) ni toping.",
+      "options": [
+        "−1",
+        "−3",
+        "3",
+        "−3/2"
+      ],
+      "answer": 1,
+      "explanation": "f'(x) = 2cos 3x·(−sin 3x)·3 = −3sin 6x, f'(π/12) = −3sin(π/2) = −3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = e^(2x − 4) bo'lsa, f'(2) ni toping.",
+      "options": [
+        "1",
+        "e^2",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "f'(x) = 2e^(2x − 4), f'(2) = 2e^0 = 2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = ln(x^2 + 3) bo'lsa, f'(1) ni toping.",
+      "options": [
+        "1/2",
+        "1/4",
+        "2",
+        "ln 4"
+      ],
+      "answer": 0,
+      "explanation": "f'(x) = 2x/(x^2 + 3), f'(1) = 2/4 = 1/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = 1/(2x + 1)^2 bo'lsa, f'(0) ni toping.",
+      "options": [
+        "−2",
+        "−4",
+        "4",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "f(x) = (2x + 1)^(−2), f'(x) = −2(2x + 1)^(−3)·2 = −4/(2x + 1)^3, f'(0) = −4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = sin^3 2x bo'lsa, f'(π/8) ni toping.",
+      "options": [
+        "3√2/4",
+        "3/2",
+        "3√2/2",
+        "√2/2"
+      ],
+      "answer": 2,
+      "explanation": "f'(x) = 3sin^2 2x·cos 2x·2 = 6sin^2 2x·cos 2x; x = π/8 da 6·(1/2)·(√2/2) = 3√2/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = ln(tg x) bo'lsa, f'(π/12) ni toping.",
+      "options": [
+        "2",
+        "1/4",
+        "2√3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "f'(x) = (1/tg x)·(1/cos^2 x) = 1/(sin x·cos x) = 2/sin 2x, f'(π/12) = 2/(1/2) = 4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = (x^2 − 1)^3 bo'lsa, f'(x) = 0 tenglama nechta turli ildizga ega?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "f'(x) = 3(x^2 − 1)^2·2x = 6x(x^2 − 1)^2 = 0 → x = 0, x = 1, x = −1.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = x·√(1 − x^2) bo'lsa, f'(0,6) ni toping.",
+      "options": [
+        "0,35",
+        "0,8",
+        "0,55",
+        "−0,1"
+      ],
+      "answer": 0,
+      "explanation": "f'(x) = √(1 − x^2) − x^2/√(1 − x^2) = (1 − 2x^2)/√(1 − x^2); x = 0,6 da 0,28/0,8 = 0,35.",
+      "source": "IDC 3"
+    }
+  ]
+}

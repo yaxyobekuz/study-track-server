@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 367,
+  "topicName": "Gapirish: Apologising; Discussing crime stories; Telling stories.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You arrive late to meet your friend. Which apology is best?",
+      "options": [
+        "Sorry, but it really isn't my fault at all, you know.",
+        "You're often late too, so it doesn't matter.",
+        "Late? I'm never late. You're too early.",
+        "I'm really sorry I'm late. The bus didn't come."
+      ],
+      "answer": 3,
+      "explanation": "Kechirim + sabab — to'g'ri uzr so'rash; qolganlari aybni inkor qiladi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend apologises for forgetting your birthday. Which reply ACCEPTS the apology?",
+      "options": [
+        "Don't worry about it. It doesn't matter.",
+        "Yes, you really should be sorry.",
+        "I accept your apologise, OK.",
+        "Never mind it, it's matter."
+      ],
+      "answer": 0,
+      "explanation": "'Don't worry about it / It doesn't matter' — uzrni qabul qilish iboralari.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I apologise ___ breaking your phone.\"",
+      "options": [
+        "to",
+        "for",
+        "on",
+        "of"
+      ],
+      "answer": 1,
+      "explanation": "'Apologise for + -ing' — biror narsa uchun uzr so'ramoq.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"First, I heard a noise in the kitchen. ___, I saw a shadow at the window. Finally, I called the police.\"",
+      "options": [
+        "Finally",
+        "At first",
+        "Then",
+        "In conclusion"
+      ],
+      "answer": 2,
+      "explanation": "Hikoya ketma-ketligi: First – Then – Finally.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "While discussing a crime story, which question asks about the ENDING?",
+      "options": [
+        "How did it start?",
+        "Who was the main character?",
+        "Where did it happen?",
+        "How did it end?"
+      ],
+      "answer": 3,
+      "explanation": "'How did it end?' — hikoya qanday tugaganini so'raydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend is telling you a story. Which reply shows you are interested?",
+      "options": [
+        "Really? What happened next?",
+        "I know. Please be quiet.",
+        "So what? Who cares about it?",
+        "I'm not listening right now."
+      ],
+      "answer": 0,
+      "explanation": "'Really? What happened next?' — qiziqish bildirib, davom etishga undaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You forgot to do your homework. Which apology to your teacher is the most appropriate?",
+      "options": [
+        "Sorry mate, forgot it, lol. Not a big deal.",
+        "I'm very sorry, I forgot it. Can I bring it tomorrow?",
+        "Oops! My bad, whatever. It happens to everyone.",
+        "Homework? I didn't really feel like doing it."
+      ],
+      "answer": 1,
+      "explanation": "O'qituvchiga rasmiyroq uzr + yechim taklif qilish mos; qolganlari norasmiy va hurmatsiz.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I ___ along the street when I suddenly ___ a loud crash.\"",
+      "options": [
+        "walked / was hearing",
+        "was walking / was hearing",
+        "was walking / heard",
+        "am walking / heard"
+      ],
+      "answer": 2,
+      "explanation": "Davom etayotgan fon harakati — past continuous, uni bo'lgan qisqa voqea — past simple.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reply includes an apology, an explanation AND an offer to fix the problem?",
+      "options": [
+        "Sorry about your headphones. I really am very, very sorry about them.",
+        "I broke your headphones, but to be honest, they were really old.",
+        "I'm really sorry, I'll buy you some new headphones next week.",
+        "I'm sorry I broke your headphones – I sat on them. I'll buy new ones."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri javobda uchala qism bor: uzr, sabab ('I sat on them') va taklif; qolganlarida bittasi yetishmaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would NOT help to keep listeners interested in your story?",
+      "options": [
+        "Anyway, the story isn't important, so let's stop.",
+        "You'll never guess what happened next!",
+        "Suddenly, all the lights went out.",
+        "At that very moment, someone knocked loudly on the door."
+      ],
+      "answer": 0,
+      "explanation": "Hikoyani ahamiyatsiz deb to'xtatish qiziqishni so'ndiradi; qolganlari hayajon qo'shadi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

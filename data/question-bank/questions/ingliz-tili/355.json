@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 355,
+  "topicName": "Yozish: An informal email; Making a timetable.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening for an informal email to your friend Jake?",
+      "options": [
+        "Dear Sir or Madam,",
+        "Hi Jake,",
+        "To whom it may concern,",
+        "Dear Mr Jake,"
+      ],
+      "answer": 1,
+      "explanation": "Do'stga norasmiy xat 'Hi + ism' bilan boshlanadi; qolganlari rasmiy yoki xato.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which ending is best for an informal email to a close friend?",
+      "options": [
+        "Yours faithfully, Anna Smith",
+        "Yours sincerely, Ms A. Smith",
+        "Write back soon! Love, Anna",
+        "Kind regards, A. Smith (Mrs)"
+      ],
+      "answer": 2,
+      "explanation": "'Write back soon! Love,...' — norasmiy yakun; 'Yours faithfully/sincerely' rasmiy xatlar uchun.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is typical of an informal email?",
+      "options": [
+        "I am writing to inform you that I received your letter.",
+        "I wish to express my gratitude for your correspondence.",
+        "Please find attached the information you requested.",
+        "Thanks for your email – it was great to hear from you!"
+      ],
+      "answer": 3,
+      "explanation": "Norasmiy xatda qisqartmalar, undov va do'stona ohang ishlatiladi; qolganlari rasmiy uslub.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the function of \"Anyway, that's all for now.\" in an informal email?",
+      "options": [
+        "to show the email is ending",
+        "to introduce a new topic",
+        "to apologise for something",
+        "to ask the reader a question"
+      ],
+      "answer": 0,
+      "explanation": "'Anyway, that's all for now' — xatni yakunlashga o'tishni bildiradi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which order of paragraphs is most logical for an informal email?\n(a) Say goodbye and ask your friend to write back.\n(b) Thank your friend for their email.\n(c) Give your news about your new school.",
+      "options": [
+        "a – b – c",
+        "b – c – a",
+        "c – a – b",
+        "b – a – c"
+      ],
+      "answer": 1,
+      "explanation": "Avval minnatdorchilik, keyin asosiy yangilik, oxirida xayrlashish.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You describe your weekly timetable: \"We have dinner ___ 7 pm, and I have guitar lessons ___ Mondays.\"",
+      "options": [
+        "on / at",
+        "in / on",
+        "at / on",
+        "at / in"
+      ],
+      "answer": 2,
+      "explanation": "Soat oldidan 'at', hafta kunlari oldidan 'on' ishlatiladi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I'd love to come to your party. ___, I have a piano lesson until six, so I'll be a bit late.\"",
+      "options": [
+        "Because",
+        "So",
+        "Also",
+        "However"
+      ],
+      "answer": 3,
+      "explanation": "Taklifga rozilikdan keyin unga zid ma'lumot keladi (kech qolish) — 'However'.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT appropriate in an informal email to your cousin?",
+      "options": [
+        "I would be grateful if you could inform me of your arrival time.",
+        "Can't wait to see you next week!",
+        "Let me know when you're arriving.",
+        "Say hi to your parents for me."
+      ],
+      "answer": 0,
+      "explanation": "'I would be grateful if you could inform me...' — rasmiy uslub, qarindoshga yozilgan norasmiy xatga mos emas.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend asks: \"What do you do on a typical Saturday?\" Which reply uses tenses correctly?",
+      "options": [
+        "I'm usually getting up at nine, but this Saturday I visit my gran.",
+        "I usually get up at nine, but this Saturday I'm visiting my gran.",
+        "I usually getting up at nine, but this Saturday I visiting my gran.",
+        "I get usually up at nine, but this Saturday I'm visit my gran."
+      ],
+      "answer": 1,
+      "explanation": "Odatiy ish — present simple ('usually get up'), shu shanbadagi reja — present continuous ('I'm visiting').",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your timetable: football on Tuesdays and Thursdays, free on Wednesdays. Which sentence correctly suggests a day to meet?",
+      "options": [
+        "How about Thursday, when I'm free?",
+        "How about Tuesday, when I'm free?",
+        "How about Wednesday, when I'm free?",
+        "How about Tuesday or Thursday, then?"
+      ],
+      "answer": 2,
+      "explanation": "Jadvalga ko'ra faqat chorshanba (Wednesday) bo'sh; seshanba va payshanba futbol.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

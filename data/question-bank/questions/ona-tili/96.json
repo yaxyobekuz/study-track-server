@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 96,
+  "topicName": "Takrorlash: Oddiy gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Kecha kutubxonadan qiziqarli kitob oldim.\" gapida qaysi bo'lak ifodalanmagan?",
+      "options": [
+        "Ega",
+        "Aniqlovchi",
+        "Hol",
+        "To'ldiruvchi"
+      ],
+      "answer": 0,
+      "explanation": "kecha — payt holi, kutubxonadan — o'rin holi, qiziqarli — aniqlovchi, kitob — to'ldiruvchi, oldim — kesim; ega (men) ifodalanmagan, kesimdagi -m dan anglashiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kesim ot bilan ifodalangan?",
+      "options": [
+        "Akam shifoxonada ishlaydi.",
+        "Akam bugun erta turdi.",
+        "Mening akam shifokor.",
+        "Akam bizga yordam berdi."
+      ],
+      "answer": 2,
+      "explanation": "\"shifokor\" — ot; qolgan gaplarda kesim fe'l bilan ifodalangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bog'da olma, nok va o'rik pishdi.\" gapida qaysi bo'laklar uyushgan?",
+      "options": [
+        "Kesimlar",
+        "Egalar",
+        "To'ldiruvchilar",
+        "Hollar"
+      ],
+      "answer": 1,
+      "explanation": "\"olma, nok, o'rik\" — bitta kesimga (\"pishdi\") bog'langan uyushiq egalar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Biz ertalab maktabga piyoda bordik.\" gapidagi \"piyoda\" so'zi qanday hol?",
+      "options": [
+        "Payt holi",
+        "O'rin holi",
+        "Holat holi",
+        "Maqsad holi"
+      ],
+      "answer": 2,
+      "explanation": "\"piyoda\" harakatning qanday bajarilganini (qanday? qay holda?) bildiradi — holat holi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda vositasiz (bevosita) to'ldiruvchi bor?",
+      "options": [
+        "Men kitobdan foydalandim.",
+        "Men kitob haqida gapirdim.",
+        "Men kitobga qaradim.",
+        "Men kitobni o'qib chiqdim."
+      ],
+      "answer": 3,
+      "explanation": "Tushum kelishigidagi \"kitobni\" o'timli fe'lga bevosita bog'langan; qolganlari chiqish, jo'nalish kelishigi yoki ko'makchi orqali bog'langan bilvosita to'ldiruvchilar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda atov gap berilgan?",
+      "options": [
+        "Kuz kunlari oltinday.",
+        "Kuzning oltin kunlari.",
+        "Kuz kelganini sezdik.",
+        "Kuzda barglar sarg'ayadi."
+      ],
+      "answer": 1,
+      "explanation": "Atov gap narsa-hodisaning mavjudligini nomlab bildiradigan bir tarkibli gap; \"Kuz kunlari oltinday\"da esa \"oltinday\" kesim vazifasida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ustoz, sizga, albatta, katta rahmat aytamiz.\" gapida gap bo'laklari bilan grammatik bog'lanmagan nechta birlik bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 1,
+      "explanation": "\"Ustoz\" — undalma, \"albatta\" — kirish so'z; ikkalasi ham gap bo'lagi bo'lmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Akamning yangi mashinasi juda tez yuradi.\" gapidagi aniqlovchilar qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "yangi, tez",
+        "akamning, juda",
+        "mashinasi, tez",
+        "akamning, yangi"
+      ],
+      "answer": 3,
+      "explanation": "\"akamning\" (qaratqich aniqlovchi) va \"yangi\" (sifatlovchi) \"mashinasi\" egasini aniqlaydi; \"juda tez\" — hol.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda uyushiq bo'laklar orasida tinish belgisi XATO qo'yilgan?",
+      "options": [
+        "Bozordan olma, nok, uzum oldik.",
+        "Bozordan olma, nok va uzum oldik.",
+        "Bozordan olma, nok, va uzum oldik.",
+        "Bozordan ham olma, ham nok oldik."
+      ],
+      "answer": 2,
+      "explanation": "Yakka \"va\" bog'lovchisidan oldin vergul qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ertaga biz, albatta, kutubxonaga boramiz.\" gapining tahlili qaysi javobda to'g'ri?",
+      "options": [
+        "ertaga – payt holi, biz – ega, kutubxonaga – o'rin holi",
+        "ertaga – ega, biz – to'ldiruvchi, albatta – hol",
+        "biz – ega, albatta – payt holi, kutubxonaga – to'ldiruvchi",
+        "ertaga – aniqlovchi, kutubxonaga – o'rin holi, albatta – kesim"
+      ],
+      "answer": 0,
+      "explanation": "ertaga (qachon?) — payt holi, biz — ega, kutubxonaga (qayerga?) — o'rin holi; \"albatta\" kirish so'z, gap bo'lagi emas.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 311,
+  "topicName": "Yozish: A formal letter of opinion; A list/plan.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are writing a formal letter to a newspaper editor whose name you don't know. How do you begin?",
+      "options": [
+        "Hi Editor!",
+        "Hello my dear friend,",
+        "Dear Mr Editor,",
+        "Dear Sir or Madam,"
+      ],
+      "answer": 3,
+      "explanation": "Ismini bilmagan odamga rasmiy xat — Dear Sir or Madam.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You begin your letter with \"Dear Sir or Madam\". How do you finish it?",
+      "options": [
+        "Yours sincerely,",
+        "Love,",
+        "Yours faithfully,",
+        "See you very soon,"
+      ],
+      "answer": 2,
+      "explanation": "Dear Sir or Madam bilan boshlangan xat Yours faithfully bilan tugaydi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best first sentence of a formal letter of opinion?",
+      "options": [
+        "I'm writing coz I hate your article!!!",
+        "I am writing to give my opinion about your article on homelessness.",
+        "How are you? I'm fine, thanks.",
+        "Here's my news from the holidays."
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy xat maqsadini aytish bilan boshlanadi: I am writing to...",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used to give your opinion in a formal letter?",
+      "options": [
+        "In my opinion,",
+        "Guess what?",
+        "By the way, mate,",
+        "Lots of love,"
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy xatda fikr \"In my opinion\" yoki \"I believe\" bilan bildiriladi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is too INFORMAL for a formal letter?",
+      "options": [
+        "I do not agree with your article.",
+        "I believe that this is a serious problem.",
+        "Your article was rubbish, to be honest!",
+        "I hope that you will publish my letter."
+      ],
+      "answer": 2,
+      "explanation": "Rubbish, to be honest va undov — norasmiy uslub; rasmiy xatda muloyim iboralar ishlatiladi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a plan to help a local charity. Which item is the best for your list?",
+      "options": [
+        "Ask local shops to give food on Saturdays.",
+        "Have a lovely time and say hi to everybody!",
+        "Yours faithfully, The Student Council.",
+        "I am writing to complain about the town."
+      ],
+      "answer": 0,
+      "explanation": "Reja/ro'yxat aniq, qisqa harakatlardan iborat bo'ladi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best linking word: \"I believe young people should help more. ___, they can volunteer at weekends.\"",
+      "options": [
+        "However",
+        "Finally,",
+        "Yours",
+        "For example"
+      ],
+      "answer": 3,
+      "explanation": "Fikrni misol bilan quvvatlash — For example.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best linking word: \"Many people think our town is safe. ___, crime is a big problem in some areas.\"",
+      "options": [
+        "Also",
+        "However",
+        "For example",
+        "Firstly"
+      ],
+      "answer": 1,
+      "explanation": "Ikki qarama-qarshi fikrni bog'lash — However.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best final paragraph of a formal letter of opinion about pollution in the town?",
+      "options": [
+        "To sum up, I believe the town must act now. Thank you.",
+        "Firstly, there are lots of cars in the town centre.",
+        "Hi again! Write back soon and tell me all your news from the holidays.",
+        "Pollution is bad. Bye!"
+      ],
+      "answer": 0,
+      "explanation": "Yakuniy paragraf fikrni umumlashtiradi (To sum up) va muloyim xotima beradi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which mistake does this letter ending have?\n\"I hope you will think about my opinion. Yours faithfully, Love, Sam\"",
+      "options": [
+        "It does not give the writer's name at the end.",
+        "The writer gives an opinion in a formal letter.",
+        "The sentence \"I hope you will...\" is informal.",
+        "It uses two endings, and one of them is informal."
+      ],
+      "answer": 3,
+      "explanation": "Love — norasmiy xotima; rasmiy xatda faqat Yours faithfully va ism yoziladi.",
+      "source": "Gateway A2, Unit 8 — Writing: A formal letter of opinion; A list/plan (mavzu nomi asosida)"
+    }
+  ]
+}

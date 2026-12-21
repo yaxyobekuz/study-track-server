@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 136,
+  "topicName": "Grammatika: Present simple and present continuous.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"My dad usually ___ to work, but today he ___ the bus.\"",
+      "options": [
+        "walks / is taking",
+        "walks / takes",
+        "walk / is taking",
+        "is walking / takes"
+      ],
+      "answer": 0,
+      "explanation": "'usually' — odat (present simple), 'today' — hozirgi holat (present continuous).",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shh! The baby ___.\"",
+      "options": [
+        "sleep",
+        "is sleep",
+        "sleeps",
+        "is sleeping"
+      ],
+      "answer": 3,
+      "explanation": "'Shh!' hozir sodir bo'layotgan ishni ko'rsatadi — is sleeping.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We ___ jeans at school. We wear a uniform.\"",
+      "options": [
+        "doesn't wear",
+        "not wear",
+        "don't wear",
+        "aren't wearing"
+      ],
+      "answer": 2,
+      "explanation": "Maktab qoidasi — doimiy holat, present simple inkori: don't wear.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which time expression usually goes with the present continuous?",
+      "options": [
+        "usually",
+        "at the moment",
+        "once a week",
+        "every Saturday"
+      ],
+      "answer": 1,
+      "explanation": "'At the moment' hozirgi paytni bildiradi; qolganlari odatni bildiradi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ she often ___ shopping on Saturdays?\"",
+      "options": [
+        "Is / going",
+        "Does / go",
+        "Does / goes",
+        "Is / go"
+      ],
+      "answer": 1,
+      "explanation": "'often' — odat, present simple savoli: Does she go...?",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question asks about a habit, not about now?",
+      "options": [
+        "What are you buying?",
+        "Are you shopping at the moment?",
+        "Is she wearing a jacket today?",
+        "What do you buy on Saturdays?"
+      ],
+      "answer": 3,
+      "explanation": "'On Saturdays' — odat, shuning uchun present simple: What do you buy...? Qolganlari hozirgi paytni so'raydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Today I wear trainers, but I'm usually wearing boots.",
+        "Today I wearing trainers, but I usually wear boots.",
+        "Today I'm wearing trainers, but I usually am wearing boots.",
+        "Today I'm wearing trainers, but I usually wear boots."
+      ],
+      "answer": 3,
+      "explanation": "'Today' bilan present continuous, 'usually' bilan present simple.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Where's Kate?\" — \"She ___ in the changing room. She ___ on a dress.\"",
+      "options": [
+        "'s / 's trying",
+        "'s being / 's trying",
+        "is / tries",
+        "'s / try"
+      ],
+      "answer": 0,
+      "explanation": "Joylashuv uchun 'is', hozir bajarilayotgan ish uchun 'is trying'.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sam usually ___ football on Wednesdays, but at the moment he ___ because he's ill.\"",
+      "options": [
+        "play / isn't playing",
+        "plays / doesn't play",
+        "plays / isn't playing",
+        "is playing / doesn't play"
+      ],
+      "answer": 2,
+      "explanation": "'usually' — odat (plays), 'at the moment' — hozirgi holat (isn't playing).",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Look! Jack ___ a new jumper.\"",
+      "options": [
+        "wear",
+        "is wearing",
+        "wears",
+        "wearing"
+      ],
+      "answer": 1,
+      "explanation": "'Look!' hozirgi holatni ko'rsatadi: is wearing.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

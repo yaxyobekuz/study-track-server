@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 676,
+  "topicName": "Yozish: An article; Study tips and activities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence from an article: \"On stage, she is ____ fantastic.\"",
+      "options": [
+        "very",
+        "quite",
+        "absolutely",
+        "rather"
+      ],
+      "answer": 2,
+      "explanation": "\"Fantastic\" — kuchli (extreme) sifat, u absolutely/totally/completely bilan ishlatiladi; very, quite, rather oddiy sifatlar bilan keladi.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"His voice is ____ good, but it isn't amazing.\"",
+      "options": [
+        "quite",
+        "absolutely",
+        "totally",
+        "completely"
+      ],
+      "answer": 0,
+      "explanation": "\"Good\" oddiy sifat, \"but it isn't amazing\" o'rtacha darajani bildiradi — quite/rather; absolutely va totally kuchli sifatlar uchun.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct according to the rules for describing people?",
+      "options": [
+        "She is really brilliant at telling jokes.",
+        "She is extremely good at telling jokes.",
+        "She is rather shy when you first meet her.",
+        "She is very brilliant at telling jokes."
+      ],
+      "answer": 3,
+      "explanation": "\"Brilliant\" kuchli sifat — u very bilan ishlatilmaydi; really esa ham oddiy, ham kuchli sifatlar bilan keladi.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the model article about a famous person, which paragraph comes directly after the introductory information about the person?",
+      "options": [
+        "The person's main talent or talents",
+        "The person's appearance and personality",
+        "A brief conclusion about the person",
+        "A list of the person's prizes and awards"
+      ],
+      "answer": 1,
+      "explanation": "Reja: 1) ism va kirish ma'lumot, 2) tashqi ko'rinish va xarakter, 3) asosiy iste'dodlar, 4) qisqa xulosa.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An article begins: \"How many good singers are there today? Hundreds, maybe? But how many can write great songs?\" What is the purpose of these questions?",
+      "options": [
+        "To ask readers to send their answers to the magazine",
+        "To show that the writer doesn't know the answers",
+        "To list the singer's most important talents",
+        "To catch the reader's interest before naming the person"
+      ],
+      "answer": 3,
+      "explanation": "Maqola boshidagi ritorik savollar o'quvchini qiziqtiradi va keyin tanlangan shaxsni tanishtirishga olib keladi.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"He tends to wear normal clothes like jeans and T-shirts.\" What does this sentence mean?",
+      "options": [
+        "He wore normal clothes like jeans only once.",
+        "He usually wears normal clothes like jeans and T-shirts.",
+        "He is going to start wearing normal clothes.",
+        "He has to wear normal clothes like jeans at work."
+      ],
+      "answer": 1,
+      "explanation": "\"Tend to + fe'l\" odatiy, ko'p takrorlanadigan xatti-harakatni bildiradi (usually).",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "She has a very creative side.",
+        "She has a very creatively side.",
+        "She has very creative side.",
+        "She is a very creative side."
+      ],
+      "answer": 0,
+      "explanation": "Ibora \"has a ... side\": a + sifat + side; ravish (creatively) yoki a artiklsiz shakl xato.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which study tip suits a learner with strong musical intelligence best?",
+      "options": [
+        "Drawing colourful mind maps with pictures",
+        "Studying in a group and explaining ideas to others",
+        "Making up a song or rhythm to remember new words",
+        "Solving logic puzzles based on the new topic"
+      ],
+      "answer": 2,
+      "explanation": "Musiqiy intellekt ritm va ohangga tayanadi; mind map — fazoviy, guruhda tushuntirish — interpersonal, mantiqiy jumboq — mantiqiy-matematik.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Interpersonal intelligence includes understanding, communicating with and helping other people. Which study activity suits it?",
+      "options": [
+        "Making a timeline of historical dates alone",
+        "Explaining a new grammar rule to a classmate",
+        "Repeating new words to the beat of music",
+        "Writing a private diary about your feelings"
+      ],
+      "answer": 1,
+      "explanation": "Interpersonal intellekt boshqalar bilan muloqotga asoslanadi — sinfdoshga tushuntirish aynan shunday faoliyat.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student wrote: \"Ed is absolutely good singer. He tends to writing songs about everyday life.\" Which version corrects BOTH mistakes?",
+      "options": [
+        "Ed is an absolutely good singer. He tends to write songs about everyday life.",
+        "Ed is really good singer. He tends to writing songs about everyday life.",
+        "Ed is a absolutely good singer. He tends writing songs about everyday life.",
+        "Ed is a really good singer. He tends to write songs about everyday life."
+      ],
+      "answer": 3,
+      "explanation": "\"Good\" oddiy sifat — absolutely emas, really/very; singer oldidan a kerak; tend to dan keyin fe'lning bosh shakli (write) keladi.",
+      "source": "Gateway B2 SB p.48–49, p.53"
+    }
+  ]
+}

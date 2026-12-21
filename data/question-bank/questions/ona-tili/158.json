@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 158,
+  "topicName": "She'riy shakllar: qasida, masnaviy, murabba",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Masnaviyning qofiyalanish tartibi qaysi?",
+      "options": [
+        "a-a, b-b, v-v...",
+        "a-a, b-a, v-a...",
+        "a-a-a-a, b-b-b-a...",
+        "a-b, a-b, a-b..."
+      ],
+      "answer": 0,
+      "explanation": "Masnaviyda har bayt o'z ichida qofiyalanadi, har bir baytning qofiyasi alohida bo'ladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Nega katta hajmli syujetli dostonlar ko'pincha masnaviy shaklida yoziladi?",
+      "options": [
+        "Bitta qofiya butun asar bo'ylab o'zgarmay saqlanishi shart bo'lgani uchun",
+        "Masnaviy faqat to'rt misradan iborat bo'lib, ixcham bo'lgani uchun",
+        "Masnaviyda har band oxirida radif takrorlanishi shart bo'lgani uchun",
+        "Har bayt alohida qofiyalangani uchun uzun voqealarni bayon etish qulay"
+      ],
+      "answer": 3,
+      "explanation": "Har baytga yangi qofiya tanlash mumkinligi masnaviyni minglab baytli dostonlar uchun qulay qiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi asarlardan qaysi biri masnaviy shaklida yozilgan?",
+      "options": [
+        "Boburnoma",
+        "Majolis un-nafois",
+        "Lison ut-tayr",
+        "Mahbub ul-qulub"
+      ],
+      "answer": 2,
+      "explanation": "\"Lison ut-tayr\" — masnaviy shaklidagi doston; qolganlari nasriy asarlar.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qasidaning g'azaldan asosiy farqi nimada?",
+      "options": [
+        "Qofiyalanishi a-a, b-b, v-v tarzida bo'lib, har bayt alohida qofiyalanadi",
+        "Hajman ancha katta bo'lib, asosan madh (ulug'lash) maqsadida yoziladi",
+        "To'rt misrali bandlardan tuzilib, har band oxirida radif takrorlanadi",
+        "Matla bayti bo'lmaydi va birinchi baytining misralari qofiyalanmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Qasida g'azal kabi a-a, b-a qofiyalanadi, ammo hajmi katta va asosan madhiya xarakterida bo'ladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bandlari to'rt misradan iborat she'riy shakl qanday ataladi?",
+      "options": [
+        "Murabba",
+        "Muxammas",
+        "Musaddas",
+        "Masnaviy"
+      ],
+      "answer": 0,
+      "explanation": "Murabba (arabcha \"to'rtlik\") — to'rt misrali bandlardan tuziladi; muxammas — besh, musaddas — olti misrali.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qofiyalanish tizimiga ko'ra qaysi ikki she'riy shakl bir xil?",
+      "options": [
+        "Qasida va g'azal",
+        "Masnaviy va g'azal",
+        "Murabba va masnaviy",
+        "Qasida va masnaviy"
+      ],
+      "answer": 0,
+      "explanation": "Qasida ham, g'azal ham a-a, b-a, v-a tarzida qofiyalanadi; masnaviy esa a-a, b-b.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qasidada kirish qismidan asosiy madh qismiga o'tuvchi bayt(lar) qanday ataladi?",
+      "options": [
+        "Matla",
+        "Guruzgoh",
+        "Maqta",
+        "Nasib"
+      ],
+      "answer": 1,
+      "explanation": "Qasida odatda nasib (kirish), guruzgoh (o'tish), madh va duo qismlaridan iborat; guruzgoh — madhga o'tish joyi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi qofiyalanish tizimlaridan qaysi biri murabbaga xos?",
+      "options": [
+        "a-a, b-a, v-a, g-a...",
+        "a-a, b-b, v-v, g-g...",
+        "a-a-b-a",
+        "a-a-a-a, b-b-b-a, v-v-v-a..."
+      ],
+      "answer": 3,
+      "explanation": "Murabbaning birinchi bandi to'liq qofiyalanadi, keyingi bandlarning oxirgi misrasi birinchi band qofiyasiga qaytadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bir shoir 1200 baytli asar yozdi: har bayt o'z ichida qofiyalanadi, asarda bir qahramonning sarguzashtlari izchil hikoya qilinadi. Bu asar qaysi shaklda?",
+      "options": [
+        "Qasida",
+        "Masnaviy",
+        "Murabba",
+        "G'azal"
+      ],
+      "answer": 1,
+      "explanation": "Har bayti o'z ichida qofiyalangan (a-a, b-b) katta syujetli asar masnaviy (doston) shaklidir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "She'r 45 baytdan iborat; matla bilan boshlanib, keyingi baytlarning ikkinchi misralari matla qofiyasini takrorlaydi; unda hukmdorning adolati va saxovati ulug'lanadi. Bu qaysi shakl?",
+      "options": [
+        "G'azal",
+        "Masnaviy",
+        "Qasida",
+        "Murabba"
+      ],
+      "answer": 2,
+      "explanation": "Qofiyalanishi g'azalnikiga o'xshasa-da, katta hajm va madh mazmuni bu she'rning qasida ekanini ko'rsatadi.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

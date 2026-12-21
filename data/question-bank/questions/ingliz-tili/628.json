@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 628,
+  "topicName": "Grammatika: Present simple, present continuous and present habits; Present perfect simple and present perfect continuous.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes an annoying present habit?",
+      "options": [
+        "My flatmate leaves for lectures at eight every morning.",
+        "My flatmate is leaving for Spain next week.",
+        "My flatmate is always leaving dirty plates in the sink.",
+        "My flatmate has left some plates in the sink."
+      ],
+      "answer": 2,
+      "explanation": "'Always + present continuous' bezovta qiluvchi odatni bildiradi; boshqalari oddiy odat, kelajak reja va natija.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'This term I ___ a module on marine biology, and I'm really enjoying it.'",
+      "options": [
+        "am taking",
+        "take",
+        "was taking",
+        "have taken"
+      ],
+      "answer": 0,
+      "explanation": "'This term' — hozirgi vaqtinchalik holat, shuning uchun present continuous.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence uses 'will' to describe a typical present habit?",
+      "options": [
+        "I think he'll pass the exam without any problems.",
+        "On Sundays he'll often spend hours reading in the park.",
+        "Don't worry, I'll help you with the essay later.",
+        "He'll be twenty years old next month."
+      ],
+      "answer": 1,
+      "explanation": "'Will' + 'often/on Sundays' — xarakterli odatni ifodalaydi; qolganlari bashorat, taklif va kelajak fakt.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'So far this week I ___ three essays.'",
+      "options": [
+        "have been writing",
+        "am writing",
+        "write",
+        "have written"
+      ],
+      "answer": 3,
+      "explanation": "Bajarilgan miqdor (three essays) va 'so far' — present perfect simple; continuous jarayonni bildiradi, sonni emas.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'You look exhausted! ___ for your exams since six o'clock this morning?'",
+      "options": [
+        "Do you study",
+        "Are you studying",
+        "Did you use to study",
+        "Have you been studying"
+      ],
+      "answer": 3,
+      "explanation": "'Since six o'clock' bilan present perfect continuous: o'tmishdan hozirgacha davom etgan harakat va uning ko'rinib turgan natijasi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "I'm not understanding why this lecture is so popular.",
+        "I don't understand why this lecture is so popular.",
+        "This laptop is belonging to my tutor.",
+        "We are knowing the answer to that question now."
+      ],
+      "answer": 1,
+      "explanation": "Understand, belong, know — holat (stative) fe'llari, odatda continuous shaklda ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "How long have you been having that laptop?",
+        "I've known my tutor since my first year.",
+        "She's been working on her dissertation for months.",
+        "They've been arguing about the rent again."
+      ],
+      "answer": 0,
+      "explanation": "'Have' egalik ma'nosida stative fe'l: 'How long have you had that laptop?' bo'lishi kerak.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Compare: (A) 'I've been reading the book you lent me.' (B) 'I've read the book you lent me.' Which statement is true?",
+      "options": [
+        "Both A and B mean that I have finished the book",
+        "A means I finished the book a long time ago",
+        "A suggests I haven't finished it; B says I have finished it",
+        "B suggests the reading is still in progress"
+      ],
+      "answer": 2,
+      "explanation": "Present perfect continuous jarayonga urg'u beradi (tugamagan bo'lishi mumkin), simple esa yakunlangan natijani bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does the present continuous describe a temporary situation?",
+      "options": [
+        "I'm meeting my tutor at three o'clock tomorrow.",
+        "I'm staying with my aunt until I find a flat.",
+        "She's always borrowing my notes without asking.",
+        "We're having a test on Friday."
+      ],
+      "answer": 1,
+      "explanation": "'Until I find a flat' — vaqtinchalik holat; boshqalari kelajak reja, bezovta odat va ayni damdagi harakat.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the error: 'Tom is studying medicine since 2023. He usually gets good grades, although this term he is struggling with anatomy.'",
+      "options": [
+        "'usually gets' should be 'is usually getting'",
+        "'is struggling' should be 'has struggled'",
+        "'gets' should be 'has got'",
+        "'is studying' should be 'has been studying'"
+      ],
+      "answer": 3,
+      "explanation": "'Since 2023' o'tmishdan hozirgacha davom etayotgan harakat — present perfect continuous talab qiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

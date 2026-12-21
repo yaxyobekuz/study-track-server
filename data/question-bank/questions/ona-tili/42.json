@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 42,
+  "topicName": "Kasr va hisob sonlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Shaklning yettidan ikki qismi bo'yaldi.' Shaklning bo'yalmagan qismi kasr son bilan qanday ifodalanadi?",
+      "options": [
+        "yettidan besh",
+        "beshdan yetti",
+        "yettidan ikki",
+        "ikkidan besh"
+      ],
+      "answer": 0,
+      "explanation": "Butun 7/7; 7/7 − 2/7 = 5/7, ya'ni 'yettidan besh' (maxraj -dan bilan oldin keladi).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2/9 kasri so'z bilan qaysi qatorda to'g'ri ifodalangan?",
+      "options": [
+        "ikkidan to'qqiz",
+        "to'qqizdan ikki",
+        "to'qqiz-ikki",
+        "ikki to'qqizdan"
+      ],
+      "answer": 1,
+      "explanation": "Kasr sonda avval maxraj chiqish kelishigida, so'ng surat aytiladi: to'qqizdan ikki.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat kasr son ma'nosidagi so'zlar berilgan?",
+      "options": [
+        "yarim, birinchi, uchtadan",
+        "chorak, ikkala, beshta",
+        "yarim, chorak, uchdan bir",
+        "uchdan bir, uchov, uchinchi"
+      ],
+      "answer": 2,
+      "explanation": "Yarim, chorak, uchdan bir butunning qismini bildiradi; boshqa qatorlarda tartib, taqsim, jamlovchi, hisob sonlar aralashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "0,7 o'nli kasri so'z bilan qaysi qatorda to'g'ri ifodalangan?",
+      "options": [
+        "nol butun yettidan o'n",
+        "nol butun yetti o'ndan",
+        "o'ndan nol butun yetti",
+        "nol butun o'ndan yetti"
+      ],
+      "answer": 3,
+      "explanation": "O'nli kasr: butun qism + 'butun' + maxraj -dan + surat: nol butun o'ndan yetti.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda hisob (dona) son qatnashgan?",
+      "options": [
+        "Savatda o'nta tuxum bor edi.",
+        "O'ninchi qavatda yashaymiz.",
+        "Har biriga o'ntadan daftar berildi.",
+        "O'n kun dam olib qaytdik."
+      ],
+      "answer": 0,
+      "explanation": "'O'nta' -ta qo'shimchasi bilan hosil bo'lgan hisob (dona) son; 'o'ntadan' — taqsim son.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi hisob sonlar to'g'ri yozilgan?",
+      "options": [
+        "birta, oltita, to'qqizta",
+        "bitta, oltita, to'qqizta",
+        "bitta, oltta, to'qqizta",
+        "bita, oltita, to'qqizta"
+      ],
+      "answer": 1,
+      "explanation": "Bir + -ta talaffuz va yozuvda 'bitta' bo'ladi; olti + -ta = oltita.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda son otlashgan?",
+      "options": [
+        "Ikki do'st bog'da uchrashdi.",
+        "Ikkinchi dars endi tugadi.",
+        "Ikkini ikkiga qo'shsangiz, to'rt chiqadi.",
+        "Ikki kunlik yo'l yurdik."
+      ],
+      "answer": 2,
+      "explanation": "'Ikkini', 'ikkiga' — son ot o'rnida kelib, kelishik qo'shimchalarini olgan, ya'ni otlashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Beshinchilar bayramda chiqish qildi' gapidagi 'beshinchilar' so'zi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "tartib son o'z ma'nosida kelib, aniqlovchi vazifasini bajargan",
+        "taqsim son ko'plik shaklida kelib, kesim vazifasini bajargan",
+        "sanoq son otlashib, to'ldiruvchi vazifasida kelgan",
+        "tartib son otlashib, ko'plik qo'shimchasini olgan va ega bo'lib kelgan"
+      ],
+      "answer": 3,
+      "explanation": "Beshinchi (tartib son) + -lar: otlashgan, kim? so'rog'iga javob beradi va gapda ega.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda kasr son qatnashgan?",
+      "options": [
+        "Soat uchdan beri sizni kutyapman.",
+        "Ishning uchdan ikki qismi bajarildi.",
+        "Mehmonlarga uchtadan non berishdi.",
+        "Uchovidan biri hali kelmadi."
+      ],
+      "answer": 1,
+      "explanation": "'Uchdan ikki' — butunning qismini bildiruvchi kasr son; boshqa gaplarda -dan chiqish kelishigi yoki taqsim son qo'shimchasi tarkibida.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikma 2,5 miqdorni bildiradi?",
+      "options": [
+        "ikki chorak",
+        "ikkidan bir",
+        "ikki yarim",
+        "beshdan ikki"
+      ],
+      "answer": 2,
+      "explanation": "Ikki yarim = 2 + 0,5 = 2,5; ikki chorak = 0,5; ikkidan bir = 0,5; beshdan ikki = 0,4.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

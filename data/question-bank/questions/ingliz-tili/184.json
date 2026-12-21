@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 184,
+  "topicName": "Yozish: A blog post; A poster.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best title for a blog post about your trip to a national park?",
+      "options": [
+        "My amazing weekend in the mountains!",
+        "Dear Sir or Madam",
+        "Yours faithfully",
+        "Name: ___ Age: ___"
+      ],
+      "answer": 0,
+      "explanation": "Blog sarlavhasi qisqa va qiziqarli bo'ladi; qolganlari rasmiy xat yoki anketa elementlari.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where do readers usually write their comments on a blog post?",
+      "options": [
+        "In the title of the post",
+        "Before the date",
+        "At the end, after the post",
+        "In the first sentence"
+      ],
+      "answer": 2,
+      "explanation": "Blogda o'quvchilar izohlari post tugagandan keyin, pastda yoziladi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for the start of a friendly blog post?",
+      "options": [
+        "I am writing to inform you about my journey.",
+        "Hi everyone! Guess what I did last weekend?",
+        "Dear Mr Smith, I would like to complain.",
+        "To whom it may concern."
+      ],
+      "answer": 1,
+      "explanation": "Blog norasmiy uslubda: o'quvchilarga do'stona murojaat va savol.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We went to the lake ___ we wanted to see the birds. It was cold, ___ we had a great time.\"",
+      "options": [
+        "but / because",
+        "so / because",
+        "and / so",
+        "because / but"
+      ],
+      "answer": 3,
+      "explanation": "Birinchi bo'shliq sabab (because), ikkinchisi qarama-qarshilik (sovuq edi, lekin yaxshi o'tdi — but).",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best headline for a poster about a beach clean-up?",
+      "options": [
+        "Yesterday I went to the beach.",
+        "The beach is a place with sand.",
+        "Help clean our beach this Saturday!",
+        "Dear friends, how are you?"
+      ],
+      "answer": 2,
+      "explanation": "Poster sarlavhasi qisqa, chaqiriqli va tadbir haqida bo'ladi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Poster: \"SAVE OUR RIVER! Come and help! Bring gloves and a bag. Saturday, 10 a.m.\" What important information is missing?",
+      "options": [
+        "Where people should meet",
+        "What people should bring",
+        "What day the event is",
+        "What time it starts"
+      ],
+      "answer": 0,
+      "explanation": "Kun (Saturday), vaqt (10 a.m.) va nima olib kelish (gloves, bag) bor, lekin qayerda yig'ilish ko'rsatilmagan.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Posters often use imperatives. Which sentence is an imperative?",
+      "options": [
+        "We planted trees last year.",
+        "Have you ever planted a tree?",
+        "Trees are the best.",
+        "Join us and plant a tree!"
+      ],
+      "answer": 3,
+      "explanation": "Buyruq mayli fe'lning o'zak shaklidan boshlanadi: \"Join us...\"",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "From a travel blog: \"I've ___ been to Iceland, but I'd love to go there one day!\"",
+      "options": [
+        "ever",
+        "never",
+        "always",
+        "already"
+      ],
+      "answer": 1,
+      "explanation": "\"but I'd love to go\" — hali bormagan, demak \"never\"; tasdiq gapda \"ever\" ishlatilmaydi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the parts of a blog post in order.\na) Thanks for reading — leave a comment!\nb) Hi everyone! Today I want to tell you about my trip to Lake Baikal.\nc) We swam, took photos and saw the clearest water I've ever seen.",
+      "options": [
+        "b – c – a",
+        "a – b – c",
+        "c – b – a",
+        "b – a – c"
+      ],
+      "answer": 0,
+      "explanation": "Avval salomlashish va mavzu (b), keyin tafsilotlar (c), oxirida xayrlashish va izohga taklif (a).",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct for a blog post?",
+      "options": [
+        "Last summer I goed to Lake Issyk-Kul with my family.",
+        "Last summer I go to Lake Issyk-Kul with my family.",
+        "Last summer I went to Lake Issyk-Kul with my family.",
+        "Last summer I went to lake Issyk-Kul with my family"
+      ],
+      "answer": 2,
+      "explanation": "Gap bosh harf bilan boshlanadi, go ning o'tgan shakli — went (goed emas), I va joy nomlari (Lake Issyk-Kul) bosh harfda, oxirida nuqta.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Writing: A blog post; A poster"
+    }
+  ]
+}

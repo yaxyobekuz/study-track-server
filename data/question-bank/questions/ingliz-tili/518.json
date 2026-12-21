@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 518,
+  "topicName": "Numeracy: Explaining statistics.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a survey of 200 students, 50 said they cycle to school. What fraction of the students is this?",
+      "options": [
+        "a third",
+        "a quarter",
+        "a half",
+        "a fifth"
+      ],
+      "answer": 1,
+      "explanation": "50/200 = 1/4 — a quarter.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "60% of the residents use public transport every day. Which phrase describes this figure best?",
+      "options": [
+        "a small minority of residents",
+        "nearly all of the residents",
+        "the majority of residents",
+        "exactly half of the residents"
+      ],
+      "answer": 2,
+      "explanation": "60% yarmidan ko'p — majority; \"nearly all\" 90%+ ga mos keladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The number of tourists rose from 2 million to 4 million. The number of tourists ___.",
+      "options": [
+        "halved",
+        "tripled",
+        "fell",
+        "doubled"
+      ],
+      "answer": 3,
+      "explanation": "2 → 4 million — ikki baravar oshdi (doubled).",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "One in five people in the city is over 65. What percentage is this?",
+      "options": [
+        "20%",
+        "15%",
+        "25%",
+        "5%"
+      ],
+      "answer": 0,
+      "explanation": "1/5 = 0,2 = 20%.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Average rents rose from £800 to £1,000 a month. By what percentage did they increase?",
+      "options": [
+        "20%",
+        "200%",
+        "2%",
+        "25%"
+      ],
+      "answer": 3,
+      "explanation": "O'sish 200 funt; 200/800 = 0,25 = 25% (boshlang'ich qiymatga bo'linadi).",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The town's population fell from 120,000 to 90,000. Which sentence describes this correctly?",
+      "options": [
+        "It fell by a quarter.",
+        "It fell by a third.",
+        "It fell by half.",
+        "It rose by a quarter."
+      ],
+      "answer": 0,
+      "explanation": "Kamayish 30 000; 30 000/120 000 = 1/4.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A report says the city has 'approximately 3 million' residents. This means…",
+      "options": [
+        "exactly 3 million",
+        "about 3 million",
+        "at least 3 million",
+        "no more than 3 million"
+      ],
+      "answer": 1,
+      "explanation": "Approximately = taxminan, ozroq ko'p yoki kam bo'lishi mumkin.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Five districts have 2, 4, 4, 5 and 10 parks. What is the mean (average) number of parks?",
+      "options": [
+        "4",
+        "10",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "(2+4+4+5+10)/5 = 25/5 = 5; 4 — mediana va moda, o'rtacha emas.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A survey says: '3 out of 4 residents feel safe at night.' Which statement is FALSE?",
+      "options": [
+        "75% of residents feel safe at night.",
+        "Most residents do not feel safe at night.",
+        "A quarter of residents don't feel safe at night.",
+        "The majority of residents feel safe at night."
+      ],
+      "answer": 1,
+      "explanation": "3/4 = 75% o'zini xavfsiz his qiladi, demak ko'pchilik xavfsiz his qiladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence about a statistic is grammatically correct?",
+      "options": [
+        "Forty per cent of the residents is students.",
+        "Forty per cents of the residents are students.",
+        "Forty per cent of the residents are students.",
+        "The forty per cent of residents are students."
+      ],
+      "answer": 2,
+      "explanation": "\"Per cent\" ko'plik qo'shimchasini olmaydi; fe'l \"of\" dan keyingi otga (residents — ko'plik) moslashadi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

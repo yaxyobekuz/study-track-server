@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 174,
+  "topicName": "Badiiy vositalar amaliy",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Uning ko'zlari yulduzdek chaqnardi.» Gapda qaysi badiiy vosita qo'llangan?",
+      "options": [
+        "mubolag'a",
+        "jonlantirish",
+        "tazod",
+        "tashbih"
+      ],
+      "answer": 3,
+      "explanation": "Ko'zlar yulduzga -dek qo'shimchasi orqali o'xshatilgan — bu tashbih.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Shamol daraxtlarga nimadir shivirlab o'tdi.» Gapdagi badiiy vositani aniqlang.",
+      "options": [
+        "jonlantirish",
+        "tashbih",
+        "takrir",
+        "ritorik so'roq"
+      ],
+      "answer": 0,
+      "explanation": "Shamolga insonga xos «shivirlash» harakati berilgan — jonlantirish (tashxis).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Uning ovozi yetti iqlimga eshitildi.» Gapda qaysi badiiy vosita bor?",
+      "options": [
+        "tazod",
+        "tashbih",
+        "mubolag'a",
+        "sifatlash"
+      ],
+      "answer": 2,
+      "explanation": "Ovozning yetti iqlimga eshitilishi — haddan tashqari bo'rttirish, ya'ni mubolag'a.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kecha kulgan yuzlar bugun yig'laydi, / Yaqin bo'lgan dillar olis bo'ldilar.» Misralarda asosan qaysi badiiy san'at qo'llangan?",
+      "options": [
+        "jonlantirish",
+        "takrir",
+        "tazod (zidlash)",
+        "tashbih"
+      ],
+      "answer": 2,
+      "explanation": "Kecha–bugun, kulgan–yig'laydi, yaqin–olis kabi zid ma'noli so'zlar qarshilantirilgan — tazod.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada so'z ko'chma (metaforik) ma'noda qo'llangan?",
+      "options": [
+        "oltin uzuk",
+        "temir darvoza",
+        "kumush qoshiq",
+        "oltin qo'llar"
+      ],
+      "answer": 3,
+      "explanation": "«Oltin qo'llar» — mohir, ishbilarmon qo'llar ma'nosida; qolganlarida «oltin», «temir», «kumush» o'z ma'nosida (material).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kutaman, kutaman, ko'zim yo'lingda, / Kutaman, har tong seni kutaman.» Misralarda his-tuyg'uni kuchaytirish uchun asosan qaysi vosita qo'llangan?",
+      "options": [
+        "tazod",
+        "mubolag'a",
+        "takrir",
+        "tashbih"
+      ],
+      "answer": 2,
+      "explanation": "«Kutaman» so'zining qayta-qayta keltirilishi — takrir; u intizorlik tuyg'usini kuchaytiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kim aytadi bu yurtni sevmaydi deb?» Gapda qaysi badiiy vosita qo'llangan?",
+      "options": [
+        "tazod",
+        "ritorik so'roq",
+        "tashbih",
+        "jonlantirish"
+      ],
+      "answer": 1,
+      "explanation": "Javob talab qilmaydigan, fikrni ta'kidlash uchun berilgan so'roq — ritorik so'roq.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tashbih ham, jonlantirish ham qo'llangan?",
+      "options": [
+        "Oy tunda sokin va tinch porlab turardi.",
+        "Oy oltin tangadek porlab, bizga mehr bilan boqdi.",
+        "Oy oltin tangadek tunda porlab turardi.",
+        "Oy butun tun bo'yi bizga mehr bilan boqdi."
+      ],
+      "answer": 1,
+      "explanation": "«Tangadek» — tashbih, oyning «mehr bilan boqishi» — jonlantirish; boshqa gaplarda bittasi yoki hech biri yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifatlash (epitet) qo'llangan?",
+      "options": [
+        "Kuz kelganda daraxt barglari birin-ketin sarg'ayib ketdi.",
+        "Bog'da qurigan barglar shamolda sekin to'kilib yotar edi.",
+        "Ming yillik hijron bir kunda tugadi.",
+        "Oltin kuz bog'larni zarhal nurga cho'mdirdi."
+      ],
+      "answer": 3,
+      "explanation": "«Oltin kuz» — kuzning belgisini yorqin ifodalovchi sifatlash; qolgan gaplarda badiiy sifatlash yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda jonlantirish emas, balki o'xshatish (tashbih) qo'llangan?",
+      "options": [
+        "Tun qora chodirdek yerga cho'kdi.",
+        "Daryo qo'shiq kuylab oqardi.",
+        "Oy derazamdan mo'ralab qaradi.",
+        "Tog'lar sokin uyquga ketdi."
+      ],
+      "answer": 0,
+      "explanation": "Tun -dek vositasi bilan chodirga o'xshatilgan — tashbih; qolganlarida tog', daryo, oyga inson harakati berilgan (jonlantirish).",
+      "source": "TESTLAYN"
+    }
+  ]
+}

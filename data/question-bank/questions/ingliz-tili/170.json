@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 170,
+  "topicName": "Yozish: An informal email: giving news; A personal statement.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening for an informal email to a friend?",
+      "options": [
+        "Dear Sir or Madam,",
+        "To whom it may concern,",
+        "Hi Sam, how are you?",
+        "Yours faithfully,"
+      ],
+      "answer": 2,
+      "explanation": "Do'stga norasmiy xat Hi + ism bilan boshlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence introduces news in an informal email?",
+      "options": [
+        "I am writing to complain about a product.",
+        "I look forward to hearing from you.",
+        "Please find attached a copy of my CV.",
+        "Guess what? I have some great news!"
+      ],
+      "answer": 3,
+      "explanation": "Guess what? — norasmiy xatda yangilik aytishning odatiy iborasi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best ending for an informal email to a friend.",
+      "options": [
+        "Write soon! Love, Mia",
+        "Yours faithfully, Mia Brown",
+        "Dear Mia,",
+        "I am writing to apply"
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy xat Write soon! / Love bilan tugaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the news: 'Last week I ___ a job in a café. I start on Monday!'",
+      "options": [
+        "get",
+        "getted",
+        "got",
+        "have get"
+      ],
+      "answer": 2,
+      "explanation": "Last week — o'tgan zamon; get noto'g'ri fe'l: got.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A personal statement is ___.",
+      "options": [
+        "a letter to a friend about your holiday",
+        "a text about your skills and why you want a place",
+        "a story about the life of a famous person",
+        "a list of jobs from a local newspaper"
+      ],
+      "answer": 1,
+      "explanation": "Personal statement — o'z ko'nikmalaring va nega shu joyni xohlashingni yozgan matn.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most suitable for a personal statement?",
+      "options": [
+        "I am hard-working and I enjoy working in a team.",
+        "OMG, I'm sooo good at everything!!",
+        "My best friend is called Tom.",
+        "I didn't like my last teacher."
+      ],
+      "answer": 0,
+      "explanation": "Personal statement rasmiyroq bo'lib, shaxsiy sifatlarni ijobiy ko'rsatadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the parts of an informal email in the best order: a) Write back soon! b) Hi Leo, c) Guess what? I passed my exams! d) How are you?",
+      "options": [
+        "b, c, a, d",
+        "b, d, c, a",
+        "d, b, c, a",
+        "a, b, d, c"
+      ],
+      "answer": 1,
+      "explanation": "Salom → hol-ahvol → yangilik → yakunlovchi ibora.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'I didn't get the job at the shop, ___ I got one at the library!'",
+      "options": [
+        "because",
+        "so",
+        "but",
+        "or"
+      ],
+      "answer": 2,
+      "explanation": "Qarama-qarshi fikr — but.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a personal statement, which sentence gives evidence for a quality?",
+      "options": [
+        "I'm responsible and I'm also a very nice and kind person.",
+        "I want to be a responsible person in the future.",
+        "Responsible people are usually very good workers.",
+        "I'm responsible: I looked after my neighbour's dog for a month."
+      ],
+      "answer": 3,
+      "explanation": "Sifat (responsible) aniq misol bilan isbotlangan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in an informal email has a mistake?",
+      "options": [
+        "I'm really excited about it!",
+        "I didn't went to school yesterday.",
+        "Did you have a good weekend?",
+        "Say hello to your family."
+      ],
+      "answer": 1,
+      "explanation": "didn't dan keyin asosiy shakl kerak: I didn't go.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    }
+  ]
+}

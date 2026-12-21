@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 219,
+  "topicName": "O'qish: Inside the White House (video); To save the planet, begin at home!; My dream house.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The White House in Washington, D.C. is the home and office of the President of the United States. It has 132 rooms, 35 bathrooms and 6 levels. There is a cinema, a bowling alley and a tennis court. Every year thousands of people visit some of its rooms on free tours.' According to the text, what is TRUE?",
+      "options": [
+        "Visitors can see every single room in the house.",
+        "There are more bathrooms than rooms.",
+        "The President lives and works in the building.",
+        "Tours of the house are very expensive."
+      ],
+      "answer": 2,
+      "explanation": "Matnda 'home and office' deyilgan; tashrif buyuruvchilar faqat ba'zi xonalarni ko'radi, turlar bepul.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'The White House in Washington, D.C. is the home and office of the President of the United States. It has 132 rooms, 35 bathrooms and 6 levels. There is a cinema, a bowling alley and a tennis court. Every year thousands of people visit some of its rooms on free tours.' Statement: 'The President plays tennis every day.'",
+      "options": [
+        "Not Mentioned - the text doesn't say how often he plays.",
+        "True - the text says there is a tennis court.",
+        "False - the text says there is no tennis court.",
+        "False - the President never has any free time."
+      ],
+      "answer": 0,
+      "explanation": "Matnda tennis korti borligi aytilgan, lekin prezident qanchalik tez-tez o'ynashi haqida ma'lumot yo'q.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'You don't need to do something big to help the planet. Start in your own home. Turn off the lights when you leave a room. Don't leave the TV on standby - it still uses electricity. Have a shower, not a bath: a bath uses about twice as much water. And put on a jumper when you feel cold instead of turning up the heating.' What is the main idea of the text?",
+      "options": [
+        "Only big projects can save the planet.",
+        "Baths are better for you than showers.",
+        "Jumpers are more expensive than heating.",
+        "Small changes at home can help the planet."
+      ],
+      "answer": 3,
+      "explanation": "Matn uyda kichik o'zgarishlar sayyoraga yordam berishini aytadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'You don't need to do something big to help the planet. Start in your own home. Turn off the lights when you leave a room. Don't leave the TV on standby - it still uses electricity. Have a shower, not a bath: a bath uses about twice as much water. And put on a jumper when you feel cold instead of turning up the heating.' In the text, a TV 'on standby' is a TV that is...",
+      "options": [
+        "completely unplugged from the wall socket at night",
+        "turned off with the remote but still using power",
+        "broken and not working at all",
+        "turned on with the sound very loud"
+      ],
+      "answer": 1,
+      "explanation": "Matnda standby holatidagi TV hali ham elektr ishlatishi aytilgan - u to'liq o'chmagan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'You don't need to do something big to help the planet. Start in your own home. Turn off the lights when you leave a room. Don't leave the TV on standby - it still uses electricity. Have a shower, not a bath: a bath uses about twice as much water. And put on a jumper when you feel cold instead of turning up the heating.' Statement: 'A shower uses about half as much water as a bath.'",
+      "options": [
+        "False - a shower uses more water than a bath.",
+        "True - a bath uses about twice as much water.",
+        "Not Mentioned - the text doesn't compare them.",
+        "False - they use the same amount of water."
+      ],
+      "answer": 1,
+      "explanation": "Vanna ikki baravar ko'p suv ishlatsa, dush taxminan yarmini ishlatadi - bayonot to'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'My dream house is next to the sea. It isn't very big, but it's got a lot of windows, so it's always light. Downstairs there's a big kitchen and a living room with a huge sofa. Upstairs there are two bedrooms. My bedroom has got a balcony and I can see the sea from my bed. There isn't a garage because I don't need a car - I cycle everywhere.' Why is the house always light?",
+      "options": [
+        "It is next to the sea.",
+        "It is very big.",
+        "It has got a balcony with a sea view.",
+        "It has got a lot of windows."
+      ],
+      "answer": 3,
+      "explanation": "Matnda 'a lot of windows, so it's always light' deyilgan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'My dream house is next to the sea. It isn't very big, but it's got a lot of windows, so it's always light. Downstairs there's a big kitchen and a living room with a huge sofa. Upstairs there are two bedrooms. My bedroom has got a balcony and I can see the sea from my bed. There isn't a garage because I don't need a car - I cycle everywhere.' Which statement is FALSE?",
+      "options": [
+        "The writer drives a car to town.",
+        "The house has got two floors.",
+        "The writer can see the sea from bed.",
+        "The house isn't very big."
+      ],
+      "answer": 0,
+      "explanation": "Muallif mashina kerak emasligini, hamma joyga velosipedda borishini aytadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'My dream house is next to the sea. It isn't very big, but it's got a lot of windows, so it's always light. Downstairs there's a big kitchen and a living room with a huge sofa. Upstairs there are two bedrooms. My bedroom has got a balcony and I can see the sea from my bed. There isn't a garage because I don't need a car - I cycle everywhere.' The word 'huge' is closest in meaning to...",
+      "options": [
+        "very soft",
+        "very old",
+        "very big",
+        "very cheap"
+      ],
+      "answer": 2,
+      "explanation": "'Huge' - juda katta.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'The White House in Washington, D.C. is the home and office of the President of the United States. It has 132 rooms, 35 bathrooms and 6 levels. There is a cinema, a bowling alley and a tennis court. Every year thousands of people visit some of its rooms on free tours.' Why does the writer mention the cinema and the bowling alley?",
+      "options": [
+        "To show the house has places for fun, not only for work.",
+        "To show that the President works in the cinema.",
+        "To explain why the tours of the White House are free for visitors.",
+        "To show that the house is very old."
+      ],
+      "answer": 0,
+      "explanation": "Kino va bouling - dam olish joylari; ular uy faqat ish joyi emasligini ko'rsatadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'You don't need to do something big to help the planet. Start in your own home. Turn off the lights when you leave a room. Don't leave the TV on standby - it still uses electricity. Have a shower, not a bath: a bath uses about twice as much water. And put on a jumper when you feel cold instead of turning up the heating.' Which person is following the advice in the text?",
+      "options": [
+        "Bekzod leaves the TV on standby all night.",
+        "Malika has a long, hot bath every evening before she goes to bed.",
+        "Sardor leaves the lights on in empty rooms.",
+        "Dilnoza puts on a jumper instead of turning up the heating."
+      ],
+      "answer": 3,
+      "explanation": "Matnda sovuq bo'lsa isitishni oshirish o'rniga jumper kiyish maslahat berilgan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

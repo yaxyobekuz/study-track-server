@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 86,
+  "topicName": "Ega",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Kitob — bilim manbai' gapida ega qaysi so'z?",
+      "options": [
+        "bilim",
+        "manbai",
+        "kitob",
+        "bilim manbai"
+      ],
+      "answer": 2,
+      "explanation": "Ega — gapda nima haqida gap ketayotganini bildiruvchi bosh kelishikdagi bo'lak: nima? — kitob; 'bilim manbai' esa kesim.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega olmosh bilan ifodalangan?",
+      "options": [
+        "Biz ertaga sayohatga chiqamiz.",
+        "Sayohat ertaga boshlanadi.",
+        "Ertaga sayohatga chiqiladi.",
+        "Sayohatchilar ertaga yo'lga chiqadi."
+      ],
+      "answer": 0,
+      "explanation": "Biz — kishilik olmoshi, kim? so'rog'iga javob berib ega vazifasida kelgan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega son bilan ifodalangan?",
+      "options": [
+        "Ikki o'quvchi darsga kechikdi.",
+        "Darsga ikki marta kechikdi.",
+        "O'quvchilar ikkinchi darsga kechikdi.",
+        "Ikkovi darsga kechikdi."
+      ],
+      "answer": 3,
+      "explanation": "Ikkovi — jamlovchi son, kim? so'rog'iga javob berib ega bo'lgan; boshqa gaplarda son ega emas, boshqa so'zni aniqlab keladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega sifatdosh bilan ifodalangan?",
+      "options": [
+        "Kelgan mehmonlar zalga kirishdi.",
+        "Kelganlar zalga kirishdi.",
+        "Mehmonlar zalga kelishdi.",
+        "Zalga kelish boshlandi."
+      ],
+      "answer": 1,
+      "explanation": "Kelganlar — sifatdosh otlashib, ko'plik qo'shimchasini olgan va kimlar? so'rog'iga javob berib ega bo'lgan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega otlashgan sifat bilan ifodalangan?",
+      "options": [
+        "Yaxshi odam doim yordam beradi.",
+        "Bu ish juda yaxshi chiqdi.",
+        "U darslarni yaxshi o'qiydi.",
+        "Yaxshilar doim yordam beradi."
+      ],
+      "answer": 3,
+      "explanation": "Yaxshilar — sifat otlashib, ko'plik qo'shimchasini olgan va kimlar? so'rog'iga javob berib ega bo'lgan; A da 'yaxshi' egani aniqlaydi, B va C da ega 'ish' va 'u'.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega nima? so'rog'iga javob beradi?",
+      "options": [
+        "Bobom daraxtlarni sug'ordi.",
+        "Shamol daraxtlarni egdi.",
+        "Bolalar daraxt ekishdi.",
+        "Bog'bon daraxtlarni butadi."
+      ],
+      "answer": 1,
+      "explanation": "Shamol — jonsiz narsa, nima? so'rog'iga javob beradi; boshqa gaplarda ega shaxsni bildirib, kim? so'rog'iga javob beradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ega ot bilan ifodalanmagan?",
+      "options": [
+        "Hamma maydonga yig'ildi.",
+        "Toshkent — go'zal shahar.",
+        "Bolalar maydonda o'ynayapti.",
+        "Daraxtlar erta gulladi."
+      ],
+      "answer": 0,
+      "explanation": "Hamma — belgilash olmoshi bo'lib, ega vazifasida kelgan; qolgan gaplarda ega ot bilan ifodalangan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Kitobni ertalab Anvar o'qib chiqdi' gapida ega qaysi so'z?",
+      "options": [
+        "kitobni",
+        "ertalab",
+        "Anvar",
+        "o'qib chiqdi"
+      ],
+      "answer": 2,
+      "explanation": "So'z tartibi o'zgargan bo'lsa ham, ega bosh kelishikdagi kim? so'rog'iga javob beruvchi so'z — Anvar; 'kitobni' tushum kelishigida bo'lgani uchun ega bo'lolmaydi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Akamning do'sti bizga mehmon bo'lib keldi' gapida ega qaysi so'z?",
+      "options": [
+        "akamning",
+        "do'sti",
+        "bizga",
+        "mehmon"
+      ],
+      "answer": 1,
+      "explanation": "Kim keldi? — do'sti; 'akamning' qaratqich kelishigida bo'lib, egani aniqlab keladi, o'zi ega bo'lmaydi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'o'qish' so'zi ega vazifasida kelgan?",
+      "options": [
+        "O'qish menga katta zavq beradi.",
+        "O'qishni juda yaxshi ko'raman.",
+        "Ukam o'qishga kirdi.",
+        "Opam o'qishdan qaytdi."
+      ],
+      "answer": 0,
+      "explanation": "Bosh kelishikdagi 'o'qish' (nima?) kesim (zavq beradi) bilan bog'lanib ega bo'lgan; boshqa gaplarda u kelishik qo'shimchalarini olgan.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

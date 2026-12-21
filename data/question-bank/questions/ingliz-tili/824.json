@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 824,
+  "topicName": "Grammatika: Advanced future forms. | Exam success: Open cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Please don't ring the doorbell after ten – the baby ______ by then.\"",
+      "options": [
+        "'ll be sleeping",
+        "'ll have slept",
+        "has been sleeping",
+        "slept"
+      ],
+      "answer": 0,
+      "explanation": "Future continuous — kelajakdagi ma'lum paytda (by then = soat o'nda) davom etayotgan harakat.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"By the time you get home, I ______ dinner, so you can eat straight away.\"",
+      "options": [
+        "will be cooking",
+        "will have cooked",
+        "cooked",
+        "will cook"
+      ],
+      "answer": 1,
+      "explanation": "Future perfect simple — ma'lum paytgacha tugagan harakat (by the time).",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"By next June, my parents will ______ in this house for 25 years.\"",
+      "options": [
+        "be living",
+        "living",
+        "have been living",
+        "have been lived"
+      ],
+      "answer": 2,
+      "explanation": "Future perfect continuous — ma'lum paytgacha harakat qancha davom etganini ta'kidlaydi (for 25 years).",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The company is on the ______ of launching a tracking app for parents.\"",
+      "options": [
+        "border",
+        "side",
+        "line",
+        "verge"
+      ],
+      "answer": 3,
+      "explanation": "\"Be on the verge of\" — biror narsa yaqin orada sodir bo'lmoqchi.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Scientists say they are on the point ______ a cure for the disease.\"",
+      "options": [
+        "to find",
+        "of finding",
+        "of find",
+        "about finding"
+      ],
+      "answer": 1,
+      "explanation": "\"Be on the point of + -ing\" — juda yaqinda sodir bo'ladigan narsa.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Open cloze: write ONE word in the gap.\n\"Don't worry about the dishes – by the time you wake up, I'll ______ washed them all.\"",
+      "options": [
+        "be",
+        "been",
+        "have",
+        "had"
+      ],
+      "answer": 2,
+      "explanation": "Future perfect simple: will + have + V3 — harakat \"by the time\" paytigacha tugaydi.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"By the end of this month, Sara ______ for the company for exactly ten years, and in that time she ______ fifteen countries.\"",
+      "options": [
+        "will be working / will visit",
+        "will have worked / will be visiting",
+        "will be working / will have been visited",
+        "will have been working / will have visited"
+      ],
+      "answer": 3,
+      "explanation": "Davomiylik (for ten years) — future perfect continuous; natija/son (fifteen countries) — future perfect simple.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "By 2030, scientists will have been finding a cure for this disease.",
+        "This time tomorrow, I'll be flying to New York.",
+        "By midnight, I'll have finished all my homework.",
+        "By June, she'll have been teaching here for a decade."
+      ],
+      "answer": 0,
+      "explanation": "Topilish — tugallangan natija, shuning uchun \"will have found\" (future perfect simple) bo'lishi kerak.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: choose the words that fill both gaps.\n\"By the time the conference starts, the researchers (1) ______ have finished their report, and they will (2) ______ presenting it all afternoon.\"",
+      "options": [
+        "(1) would  (2) being",
+        "(1) are  (2) been",
+        "(1) will  (2) be",
+        "(1) shall  (2) have"
+      ],
+      "answer": 2,
+      "explanation": "(1) future perfect: will have finished; (2) future continuous: will be presenting.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: write ONE word in the gap.\n\"By this time next year, I will have ______ studying English for six years.\"",
+      "options": [
+        "be",
+        "been",
+        "being",
+        "had"
+      ],
+      "answer": 1,
+      "explanation": "Future perfect continuous: will have been + -ing.",
+      "source": "Gateway B2+ SB p.61, p.64, p.68"
+    }
+  ]
+}

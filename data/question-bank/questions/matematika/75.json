@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 75,
+  "topicName": "Ko'phadlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "P(x) = x^3 − 4x^2 + 5x − 7 ko'phadni x − 2 ga bo'lgandagi qoldiqni toping.",
+      "options": [
+        "−5",
+        "5",
+        "−7",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Bezu teoremasi: qoldiq P(2) = 8 − 16 + 10 − 7 = −5.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(2x − 1)^5·(x + 1)^2 ko'phad standart shaklga keltirilganda koeffitsiyentlari yig'indisini toping.",
+      "options": [
+        "1",
+        "32",
+        "4",
+        "−4"
+      ],
+      "answer": 2,
+      "explanation": "Koeffitsiyentlar yig'indisi P(1) ga teng: 1^5·2^2 = 4.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a ning qanday qiymatida x^3 + ax^2 − 4x + 4 ko'phad x − 1 ga qoldiqsiz bo'linadi?",
+      "options": [
+        "a = 1",
+        "a = −1",
+        "a = −3",
+        "a = 3"
+      ],
+      "answer": 1,
+      "explanation": "P(1) = 0 bo'lishi kerak: 1 + a − 4 + 4 = 0 ⇒ a = −1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^3 − 2x^2 − 5x + 6 ko'phadni x − 3 ga bo'lgandagi bo'linmani toping.",
+      "options": [
+        "x^2 − 5x + 10",
+        "x^2 + x + 2",
+        "x^2 − x − 2",
+        "x^2 + x − 2"
+      ],
+      "answer": 3,
+      "explanation": "Gorner sxemasi: 1 | 1 | −2 | 0 — bo'linma x^2 + x − 2, qoldiq 0.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(x^2 − 3x + 2)^3·(x − 4) ko'phadning ozod hadini toping.",
+      "options": [
+        "−32",
+        "8",
+        "32",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "Ozod had P(0) ga teng: 2^3·(−4) = −32.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^3 − 7x + 6 ko'phadni ko'paytuvchilarga ajrating.",
+      "options": [
+        "(x + 1)(x + 2)(x − 3)",
+        "(x − 1)(x + 2)(x − 3)",
+        "(x − 1)(x − 2)(x + 3)",
+        "(x − 1)(x − 2)(x − 3)"
+      ],
+      "answer": 2,
+      "explanation": "x = 1 ildiz (1 − 7 + 6 = 0); bo'lsak x^2 + x − 6 = (x − 2)(x + 3). Demak (x − 1)(x − 2)(x + 3).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "P(x) ko'phadni x − 1 ga bo'lganda qoldiq 3, x + 2 ga bo'lganda qoldiq −3. P(x) ni (x − 1)(x + 2) ga bo'lgandagi qoldiqni toping.",
+      "options": [
+        "x + 2",
+        "2x + 1",
+        "2x − 1",
+        "−2x + 5"
+      ],
+      "answer": 1,
+      "explanation": "Qoldiq ax + b: P(1) = a + b = 3, P(−2) = −2a + b = −3 ⇒ a = 2, b = 1. Qoldiq 2x + 1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x^4 + ax^2 + b ko'phad x^2 − 3x + 2 ga qoldiqsiz bo'linadi. a·b ni toping.",
+      "options": [
+        "20",
+        "−1",
+        "−9",
+        "−20"
+      ],
+      "answer": 3,
+      "explanation": "x^2 − 3x + 2 = (x − 1)(x − 2), demak P(1) = 1 + a + b = 0, P(2) = 16 + 4a + b = 0 ⇒ a = −5, b = 4, ab = −20.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2x^3 − x^2 − 13x − 6 ko'phadning barcha ildizlari ko'paytmasini toping.",
+      "options": [
+        "3",
+        "−3",
+        "6",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "x = 3 ildiz: 54 − 9 − 39 − 6 = 0. Bo'linma 2x^2 + 5x + 2 = (2x + 1)(x + 2). Ildizlar 3; −1/2; −2, ko'paytma 3.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x^2 − 2x + 3)^3 ko'phadning juft darajali hadlari koeffitsiyentlari yig'indisini (ozod had bilan) toping.",
+      "options": [
+        "104",
+        "216",
+        "112",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Juft darajalilar yig'indisi (P(1) + P(−1))/2 = (2^3 + 6^3)/2 = (8 + 216)/2 = 112.",
+      "source": "IDC 2"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 27,
+  "topicName": "Otkritka va shahardagi muloqot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "At the station: \"A: ___ a return ticket to Oxford, please? B: Sure. That's £12.\"",
+      "options": [
+        "Can I have",
+        "Can I has",
+        "I can have",
+        "Have I can"
+      ],
+      "answer": 0,
+      "explanation": "Iltimos qilish: Can I have ...? — 'can'dan keyin fe'l asosiy shaklda, so'roqda 'can' oldinga chiqadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A return ticket is a ticket ___.",
+      "options": [
+        "for a room in a hotel",
+        "to go there and not come back",
+        "to go there and come back",
+        "for a seat in a café"
+      ],
+      "answer": 2,
+      "explanation": "Return ticket — borib-qaytish chiptasi; faqat borish uchun chipta 'single ticket' deyiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "From a postcard: \"The hotel is very ___ – the beds are big and soft.\"",
+      "options": [
+        "friendly",
+        "comfortable",
+        "young",
+        "hungry"
+      ],
+      "answer": 1,
+      "explanation": "Katta va yumshoq karavotlar — qulaylik, ya'ni 'comfortable'; 'friendly' odamlar uchun ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The people in San Francisco are very ___. They always say hello and help us.\"",
+      "options": [
+        "comfortable",
+        "expensive",
+        "old",
+        "friendly"
+      ],
+      "answer": 3,
+      "explanation": "Salomlashib, yordam beradigan odamlar — 'friendly' (do'stona).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you usually end a postcard to your family?",
+      "options": [
+        "Dear Mum and Dad,",
+        "Hello, how are you?",
+        "Love, Anna",
+        "Can I have a ticket?"
+      ],
+      "answer": 2,
+      "explanation": "Oilaga otkritka 'Love, + ism' bilan tugaydi; 'Dear ...' esa boshlanishi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Can I have a single ticket to the city centre, please? B: ___",
+      "options": [
+        "Yes, I'm fine, thanks.",
+        "No, I'm not a student.",
+        "Yes, it's very friendly.",
+        "Yes, that's £3.50."
+      ],
+      "answer": 3,
+      "explanation": "Chipta so'ralganda kassir narxni aytadi: 'Yes, that's £3.50.'",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the postcard. \"Dear Tom, We're in San Francisco! The weather is hot and sunny. Our hotel is small but very comfortable, and the people here are friendly. The food is expensive, but it's very good. See you soon! Love, Kate\" Which sentence is TRUE?",
+      "options": [
+        "The hotel is big and comfortable.",
+        "The food isn't cheap.",
+        "The weather is cold.",
+        "The hotel isn't comfortable."
+      ],
+      "answer": 1,
+      "explanation": "Matnda 'The food is expensive' — demak ovqat arzon emas (isn't cheap); mehmonxona kichik, ob-havo issiq.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence for a postcard.",
+      "options": [
+        "The people here is very friendly.",
+        "The peoples here are very friendly.",
+        "The people here are very friendly.",
+        "The people here are very friendlies."
+      ],
+      "answer": 2,
+      "explanation": "'people' — ko'plik ot, shuning uchun 'are'; 'peoples' va 'friendlies' shakllari bu yerda noto'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A tourist wants to go to the museum by train and then come back to his hotel. What does he say at the ticket office?",
+      "options": [
+        "Can I have a single ticket to the museum, please?",
+        "Can I have a return ticket to the museum, please?",
+        "Can I have the museum, please?",
+        "I can have a return ticket to the museum, please?"
+      ],
+      "answer": 1,
+      "explanation": "Borib-qaytish uchun 'return ticket' kerak, so'roqda tartib 'Can I have ...?'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct request.",
+      "options": [
+        "Can I have two return tickets, please?",
+        "Can I have two returns tickets, please?",
+        "Can I have two return ticket, please?",
+        "I can have two return tickets, please?"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plik qo'shimchasi faqat otga qo'shiladi (tickets), 'return' sifatdek o'zgarmaydi; so'roq 'Can I ...?'.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

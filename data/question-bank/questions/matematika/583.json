@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 583,
+  "topicName": "Erica Meltzer Top-50 Hardest Reading/Grammar Questions",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "Ecologist Mara Lin hypothesizes that urban foxes have become bolder than rural foxes because city environments reward risk-taking with access to food.\n\nWhich finding, if true, would most directly support Lin's hypothesis?",
+      "options": [
+        "Rural foxes were observed to maintain larger home ranges than urban foxes do.",
+        "Urban and rural foxes in the study region were found to be genetically very similar.",
+        "Rural foxes were found to be more active at night than during the day.",
+        "Urban foxes approached unfamiliar food containers sooner than rural foxes did and obtained more food."
+      ],
+      "answer": 3,
+      "explanation": "Gipoteza ikki qismdan iborat: jasoratlilik va uning ovqat bilan mukofotlanishi — faqat shu dalil ikkalasini ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The senator's apology was widely criticized as ______: it acknowledged that \"mistakes were made\" without identifying who had made them.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "candid",
+        "evasive",
+        "effusive",
+        "belated"
+      ],
+      "answer": 1,
+      "explanation": "Kim xato qilganini aytmaslik — mas'uliyatdan qochish, ya'ni \"evasive\".",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The ruins of Great Zimbabwe—a medieval city whose granite walls were built without ______ were once the capital of a powerful trading state.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "mortar,",
+        "mortar",
+        "mortar—",
+        "mortar;"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shimcha ibora tire bilan ochilgan, demak tire bilan yopilishi shart.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Some historians argue that the printing press transformed European science only gradually. ______ for decades after Gutenberg, many scientific texts continued to circulate primarily as handwritten manuscripts.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Indeed,",
+        "Nevertheless,",
+        "In contrast,",
+        "Consequently,"
+      ],
+      "answer": 0,
+      "explanation": "Ikkinchi gap birinchi fikrni kuchaytiruvchi dalil — \"Indeed\".",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A researcher reported average daily screen time for two groups. Teens: 5.2 hours in 2015 and 7.1 hours in 2019. Adults: 3.9 hours in 2015 and 4.4 hours in 2019. The researcher noted that between 2015 and 2019, screen time increased for both groups, but ______\n\nWhich choice most effectively uses data from the report to complete the statement?",
+      "options": [
+        "the increase for adults was greater than the increase for teens over the period.",
+        "the increase for teens (1.9 hours) was much larger than that for adults (0.5 hours).",
+        "teens' screen time in 2015 was lower than adults' screen time in 2019.",
+        "adults' average daily screen time roughly doubled during this period."
+      ],
+      "answer": 1,
+      "explanation": "7.1 − 5.2 = 1.9 soat, 4.4 − 3.9 = 0.5 soat; boshqa variantlar ma'lumotga zid (5.2 > 4.4).",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the 1950s, many agronomists dismissed intercropping—growing two or more crops in the same field—as an outdated practice. Recent field trials, however, show that pairing maize with beans can raise total yields and reduce the need for nitrogen fertilizer, since beans host bacteria that fix nitrogen in the soil.\n\nWhich choice best states the main idea of the text?",
+      "options": [
+        "Intercropping, once dismissed, is now supported by evidence of practical benefits.",
+        "Agronomists in the 1950s carried out careful field trials of intercropping.",
+        "Maize requires more nitrogen fertilizer than any other cultivated crop.",
+        "Beans should replace maize in most modern agricultural systems."
+      ],
+      "answer": 0,
+      "explanation": "Matn ilgari rad etilgan usulga yangi dalillar foyda ko'rsatayotganini aytadi; qolganlari matndan tashqari da'vo.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After examining hundreds of fossilized footprints, the research team concluded that the dinosaurs had traveled in herds; ______ analysis also suggested that juveniles walked near the center of the group.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it's",
+        "their",
+        "its",
+        "they're"
+      ],
+      "answer": 2,
+      "explanation": "Antetsedent — \"the research team\" (birlik jamlovchi ot); egalik shakli \"its\" (it's = it is).",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Fungal networks connect the roots of many trees in a forest. In a laboratory study, seedlings linked to a mature tree's network received carbon from that tree, but only when the seedlings were heavily shaded.\n\nBased on the text, which conclusion is most strongly supported?",
+      "options": [
+        "Mature trees transfer carbon to all seedlings in a forest regardless of conditions.",
+        "Seedlings in full sunlight receive more carbon through fungal networks than shaded ones.",
+        "Fungal networks prevent seedlings from growing successfully in shaded areas.",
+        "Under certain conditions, carbon can move from a mature tree to seedlings through fungal networks."
+      ],
+      "answer": 3,
+      "explanation": "\"Only when ... shaded\" — uzatish faqat ma'lum sharoitda; \"all\" va \"regardless\" haddan oshgan xulosa.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The new policy requires applicants to submit a portfolio, ______ two letters of recommendation, and complete an interview.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "providing",
+        "to have provided",
+        "provide",
+        "provided"
+      ],
+      "answer": 2,
+      "explanation": "Parallel tuzilma: submit, provide, complete — bir xil shakldagi fe'llar.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The first prototype performed well in laboratory ______ in the field, it overheated within minutes.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "tests, however,",
+        "tests; however,",
+        "tests however;",
+        "tests, however"
+      ],
+      "answer": 1,
+      "explanation": "Ikki mustaqil gap \"however\" bilan bog'lansa: nuqtali vergul + however + vergul.",
+      "source": "Erica Meltzer Verbal, Top-50 Hardest"
+    }
+  ]
+}

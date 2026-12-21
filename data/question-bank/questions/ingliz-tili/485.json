@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 485,
+  "topicName": "Lug'at: Appearance; Personality; Synonyms and partial synonyms.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My uncle has no hair on his head. He's ___.",
+      "options": [
+        "blond",
+        "bald",
+        "curly",
+        "fair"
+      ],
+      "answer": 1,
+      "explanation": "bald — kal; blond/fair — och rangli soch, curly — jingalak.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'He's in his late fifties.' How old is he?",
+      "options": [
+        "exactly 50",
+        "about 51–53",
+        "over 60",
+        "about 57–59"
+      ],
+      "answer": 3,
+      "explanation": "late fifties — 50 yoshlarning oxiri (taxminan 57–59).",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone who always tells other people what to do is ___.",
+      "options": [
+        "bossy",
+        "shy",
+        "generous",
+        "easy-going"
+      ],
+      "answer": 0,
+      "explanation": "bossy — hammaga buyruq beradigan.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kamila never gets angry or worried; she's very relaxed. She's ___.",
+      "options": [
+        "moody",
+        "stubborn",
+        "easy-going",
+        "sensitive"
+      ],
+      "answer": 2,
+      "explanation": "easy-going — bosiq, xotirjam.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is the opposite of 'generous'?",
+      "options": [
+        "kind",
+        "honest",
+        "polite",
+        "mean"
+      ],
+      "answer": 3,
+      "explanation": "mean — xasis, saxiyning teskarisi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "He isn't fat, but he's big and strong because he goes to the gym. He's ___.",
+      "options": [
+        "well-built",
+        "skinny",
+        "overweight",
+        "slim"
+      ],
+      "answer": 0,
+      "explanation": "well-built — baquvvat, gavdali.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word describes a thin person in the most NEGATIVE way?",
+      "options": [
+        "slim",
+        "skinny",
+        "slender",
+        "thin"
+      ],
+      "answer": 1,
+      "explanation": "Qisman sinonimlar: slim/slender ijobiy, thin neytral, skinny salbiy (juda ozg'in).",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Handsome' usually describes men. Which word usually describes girls with a similar meaning?",
+      "options": [
+        "well-built",
+        "tanned",
+        "pretty",
+        "bossy"
+      ],
+      "answer": 2,
+      "explanation": "pretty — chiroyli (ko'proq qizlar uchun).",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair are NOT synonyms?",
+      "options": [
+        "sensible – sensitive",
+        "clever – bright",
+        "cheerful – happy",
+        "sociable – outgoing"
+      ],
+      "answer": 0,
+      "explanation": "sensible — aqlli/oqilona, sensitive — ta'sirchan; ma'nosi boshqa.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'He's so ___ — he never changes his mind, even when he's clearly wrong.'",
+      "options": [
+        "reliable",
+        "patient",
+        "confident",
+        "stubborn"
+      ],
+      "answer": 3,
+      "explanation": "stubborn — o'jar, fikridan qaytmaydigan.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

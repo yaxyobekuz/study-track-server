@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 684,
+  "topicName": "Grammatika: Modal verbs of speculation and deduction – past, present and future.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"She's been revising all week without a break. She ____ be tired.\"",
+      "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "should have"
+      ],
+      "answer": 2,
+      "explanation": "Kuchli dalilga asoslangan ishonchli xulosa — must + fe'l; mustn't taxmin uchun ishlatilmaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"That ____ be Jack at the door — he's in Australia this week.\"",
+      "options": [
+        "can't",
+        "must",
+        "mustn't",
+        "might"
+      ],
+      "answer": 0,
+      "explanation": "Jack Avstraliyada — demak, bu u bo'lishi mumkin emas: can't + fe'l (ishonchli inkor xulosa).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'm not sure where Kate is. She ____ be at the library, or maybe at the gym.\"",
+      "options": [
+        "must",
+        "can't",
+        "has to",
+        "might"
+      ],
+      "answer": 3,
+      "explanation": "Ishonch yo'q, bir nechta ehtimol bor — might/may/could; must va can't ishonchli xulosa bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The streets are all wet this morning. It ____ during the night.\"",
+      "options": [
+        "must rain",
+        "must have rained",
+        "can't have rained",
+        "should rain"
+      ],
+      "answer": 1,
+      "explanation": "O'tgan zamon haqida ishonchli xulosa — must have + V3; dalil (ho'l ko'chalar) yomg'ir yog'ganini ko'rsatadi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sara ____ stolen the money — she was with me all evening.\"",
+      "options": [
+        "must have",
+        "mustn't have",
+        "should have",
+        "can't have"
+      ],
+      "answer": 3,
+      "explanation": "Sara butun kech men bilan bo'lgan — demak, o'g'irlagan bo'lishi mumkin emas: can't have + V3.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence says that something is possible in the future, but not certain?",
+      "options": [
+        "The price of bitcoin must have risen last year.",
+        "The price of bitcoin may rise next year.",
+        "The price of bitcoin can't have risen last year.",
+        "The price of bitcoin rose sharply last year."
+      ],
+      "answer": 1,
+      "explanation": "May + fe'l kelajakdagi noaniq ehtimolni bildiradi; qolganlari o'tgan zamon haqida.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I can't find my wallet anywhere. I ____ it on the bus, but I'm not sure.\"",
+      "options": [
+        "may have left",
+        "must leave",
+        "can't have left",
+        "may leave"
+      ],
+      "answer": 0,
+      "explanation": "O'tgan zamon haqida noaniq taxmin — may/might have + V3; \"I'm not sure\" ishonchsizlikni ko'rsatadi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "She could have missed the train this morning.",
+        "They must be very rich to live in that house.",
+        "She can't to be at home because her car isn't there.",
+        "He might not know the answer to your question."
+      ],
+      "answer": 2,
+      "explanation": "Modal fe'ldan keyin to ishlatilmaydi: She can't be at home.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The lights are off and nobody answers the phone. They ____ out.\"",
+      "options": [
+        "can't be",
+        "must be",
+        "mustn't be",
+        "should have been"
+      ],
+      "answer": 1,
+      "explanation": "Dalillar (chiroq o'chiq, telefon javobsiz) uyda yo'qligini ko'rsatadi — ishonchli xulosa must be.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Be careful! You could have hurt yourself!\" What does the speaker mean?",
+      "options": [
+        "You were able to hurt yourself and you did.",
+        "You definitely hurt yourself a moment ago.",
+        "You were not allowed to hurt yourself.",
+        "It was possible for you to get hurt, but you didn't."
+      ],
+      "answer": 3,
+      "explanation": "Could have + V3 o'tgan zamonda sodir bo'lishi mumkin bo'lgan, lekin sodir bo'lmagan holatni bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

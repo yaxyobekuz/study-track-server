@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 506,
+  "topicName": "Ch 13: Higher Polynomials & Synthetic Division",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the remainder when p(x) = x^3 − 4x^2 + 2x + 5 is divided by x − 3?",
+      "options": [
+        "−64",
+        "2",
+        "5",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Qoldiq teoremasi: p(3) = 27 − 36 + 6 + 5 = 2.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Using synthetic division, 2x^3 + 3x^2 − 5x + 6 is divided by x + 2. What is the quotient?",
+      "options": [
+        "2x^2 + 7x + 9",
+        "2x^2 − x − 7",
+        "2x^2 + x − 3",
+        "2x^2 − x − 3"
+      ],
+      "answer": 3,
+      "explanation": "Ildiz −2: 2; 3 − 4 = −1; −5 + 2 = −3; qoldiq 6 + 6 = 12. Bo'linma 2x^2 − x − 3.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If x − 2 is a factor of p(x) = x^3 + kx^2 − 4x + 12, what is the value of k?",
+      "options": [
+        "−3",
+        "3",
+        "−6",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "p(2) = 8 + 4k − 8 + 12 = 4k + 12 = 0, demak k = −3.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many distinct x-intercepts does the graph of y = (x + 3)(x^2 − 9) have?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "(x + 3)(x − 3)(x + 3) = (x + 3)^2(x − 3): nollar faqat −3 va 3.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "For a polynomial function p, p(4) = 0. Which of the following must be true?",
+      "options": [
+        "x − 4 is a factor of p(x).",
+        "x + 4 is a factor of p(x).",
+        "p(x) divided by x − 4 has remainder 4.",
+        "p(0) = 4"
+      ],
+      "answer": 0,
+      "explanation": "Faktor teoremasi: p(4) = 0 ⇔ (x − 4) ko'paytuvchi.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which polynomial has zeros at exactly x = −2, x = 0, and x = 5?",
+      "options": [
+        "x(x − 2)(x + 5)",
+        "x(x + 2)(x − 5)",
+        "(x + 2)(x − 5)",
+        "x^2(x − 2)(x − 5)"
+      ],
+      "answer": 1,
+      "explanation": "Nol a bo'lsa, (x − a) ko'paytuvchi: x, (x + 2), (x − 5).",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Given that x − 1 is a factor of p(x) = x^3 − 6x^2 + 11x − 6, what is the sum of the other zeros of p?",
+      "options": [
+        "6",
+        "−5",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Sxematik bo'lish: p(x) = (x − 1)(x^2 − 5x + 6) = (x − 1)(x − 2)(x − 3); 2 + 3 = 5.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If x − 1 and x + 2 are both factors of p(x) = x^3 + ax^2 + bx − 6, where a and b are constants, what is the value of ab?",
+      "options": [
+        "5",
+        "3",
+        "−4",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "p(1) = 0 ⇒ a + b = 5; p(−2) = 0 ⇒ 4a − 2b = 14. Bundan a = 4, b = 1, ab = 4. (5 — a + b; 3 — a − b.)",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If (x^3 + 2x^2 − 5x − 6)/(x + 1) = ax^2 + bx + c for all x ≠ −1, what is the value of a + b + c?",
+      "options": [
+        "−6",
+        "−4",
+        "4",
+        "−2"
+      ],
+      "answer": 1,
+      "explanation": "Ildiz −1: 1; 2 − 1 = 1; −5 − 1 = −6; qoldiq 0. Bo'linma x^2 + x − 6, yig'indi 1 + 1 − 6 = −4.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The expression (6x^2 + 5x − 2)/(2x + 3) is equivalent to 3x − 2 + k/(2x + 3). What is the value of k?",
+      "options": [
+        "−4",
+        "−2",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "(2x + 3)(3x − 2) = 6x^2 + 5x − 6; qoldiq −2 − (−6) = 4.",
+      "source": "College Panda Math, Ch 13"
+    }
+  ]
+}

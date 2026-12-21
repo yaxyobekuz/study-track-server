@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 7,
+  "topicName": "Frazeologiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda frazeologik birlik (ibora) qo'llangan?",
+      "options": [
+        "Bola ko'zini ochib, derazadan tashqariga qaradi.",
+        "Choyxonada to'rtta katta ko'za turibdi.",
+        "Onasi o'g'lini kutib, ko'zi to'rt bo'ldi.",
+        "Ukam to'rt yoshga to'ldi."
+      ],
+      "answer": 2,
+      "explanation": "«Ko'zi to'rt bo'ldi» — «intizorlik bilan kutdi» ma'nosidagi ibora; qolgan gaplarda so'zlar o'z ma'nosida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Qo'li ochiq» iborasining ma'nosini toping.",
+      "options": [
+        "saxiy, bor narsasini ayamaydigan",
+        "har qanday ishga usta, epchil",
+        "o'g'irlikka moyil",
+        "bekorchi, ishsiz yurgan odam"
+      ],
+      "answer": 0,
+      "explanation": "«Qo'li ochiq» — saxiy; «qo'li gul» — usta, «qo'li egri» — o'g'ri ma'nosini beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi ibora «qattiq g'azablandi» ma'nosini bildiradi?",
+      "options": [
+        "og'zi qulog'ida bo'ldi",
+        "boshi osmonga yetdi",
+        "dami ichiga tushib ketdi",
+        "tepa sochi tikka bo'ldi"
+      ],
+      "answer": 3,
+      "explanation": "«Tepa sochi tikka bo'ldi» — juda jahli chiqdi; «og'zi qulog'ida», «boshi osmonga yetdi» — xursandlik, «dami ichiga tushdi» — jim bo'lib qoldi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi biri maqol hisoblanadi?",
+      "options": [
+        "Tuyaning dumi yerga tekkanda",
+        "Bilagi zo'r birni yiqar, bilimi zo'r — mingni.",
+        "Hamirdan qil sug'urgandek",
+        "boshi osmonga yetdi"
+      ],
+      "answer": 1,
+      "explanation": "Maqol tugal fikr va xulosa (pand-nasihat) ifodalaydi; matallar tugal hukm bermaydi, «boshi osmonga yetdi» esa ibora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ajratilgan birikma frazeologizm EMAS, erkin birikma sifatida qo'llangan?",
+      "options": [
+        "Sehrgarning nayrangini ko'rib, hamma og'zini ochib qoldi.",
+        "Shifokor so'raganda, bola og'zini katta ochdi.",
+        "Bu xabarni eshitib, uning yuragi yorilay dedi.",
+        "Mehmonlarni kutib, ko'zi yo'lda qoldi."
+      ],
+      "answer": 1,
+      "explanation": "Shifokor oldida og'iz ochish — so'zlarning to'g'ri ma'nosi; boshqa gaplarda birikmalar yaxlit ko'chma ma'noda (hayron qoldi, qo'rqdi, intizor bo'ldi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Frazeologik birliklarga xos BO'LMAGAN belgini toping.",
+      "options": [
+        "ko'pincha bitta so'zga teng ma'no beradi",
+        "nutqqa tayyor holda olib kiriladi",
+        "ma'nosi tarkibidagi so'zlar ma'nosidan kelib chiqmaydi",
+        "tarkibidagi so'zlarni ixtiyoriy almashtirish mumkin"
+      ],
+      "answer": 3,
+      "explanation": "Iboralar barqaror: «ko'zi to'rt bo'ldi» o'rniga «ko'zi besh bo'ldi» deyilmaydi, tarkibi o'zgartirilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Boshi osmonga yetdi» iborasiga zid ma'noli iborani toping.",
+      "options": [
+        "tarvuzi qo'ltig'idan tushdi",
+        "og'zi qulog'ida bo'ldi",
+        "do'ppisini osmonga otib yubordi",
+        "qulog'i ding bo'ldi"
+      ],
+      "answer": 0,
+      "explanation": "«Boshi osmonga yetdi» — juda xursand bo'ldi; «tarvuzi qo'ltig'idan tushdi» — umidi puchga chiqib, ruhi tushdi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ibora ma'nosiga mos kelmaydigan vaziyatda qo'llangan?",
+      "options": [
+        "Imtihondan a'lo olib, og'zi qulog'ida qoldi.",
+        "Do'stining gapini eshitib, qulog'iga ishonmadi.",
+        "Ukam juda yalqov, qo'li gul bola.",
+        "Sir ochilishidan qo'rqib, yuragi taka-puka bo'ldi."
+      ],
+      "answer": 2,
+      "explanation": "«Qo'li gul» — har ishga usta ma'nosida; «yalqov» so'zi bilan mazmunan zid, ibora noo'rin qo'llangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi iboralar o'zaro ma'nodosh?",
+      "options": [
+        "boshi osmonga yetdi — tarvuzi qo'ltig'idan tushdi",
+        "qo'li ochiq — qo'li qisqa",
+        "tili uzun — tilini tishladi",
+        "ko'z ochib yumguncha — qosh qoqquncha"
+      ],
+      "answer": 3,
+      "explanation": "Ikkala ibora ham «juda tez, bir lahzada» ma'nosini beradi; qolgan juftliklarda ma'no har xil yoki zid.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Maqol va matalni farqlovchi asosiy belgi qaysi?",
+      "options": [
+        "maqol tugal hukm-xulosa beradi, matal esa bermaydi",
+        "maqol she'riy, matal esa faqat nasriy bo'ladi",
+        "matalda so'zlar hech qachon ko'chma ma'noda kelmaydi",
+        "maqol bir so'zdan, matal bir necha so'zdan tuziladi"
+      ],
+      "answer": 0,
+      "explanation": "Maqol tugal fikr, pand-nasihat ifodalaydi; matal obrazli ifoda bo'lsa-da, tugal xulosa chiqarmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

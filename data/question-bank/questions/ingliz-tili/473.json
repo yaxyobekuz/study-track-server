@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 473,
+  "topicName": "Grammatika: have something done. | Exam success: Cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'I don't cut my own hair. I ___ every month.'",
+      "options": [
+        "have cut it",
+        "have it cut",
+        "cut it",
+        "have it cutting"
+      ],
+      "answer": 1,
+      "explanation": "have + narsa + V3: ishni boshqa odam bajaradi — have it cut.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'My laptop wasn't working, so I ___ yesterday.'",
+      "options": [
+        "had repaired it",
+        "have it repaired",
+        "repaired it by someone",
+        "had it repaired"
+      ],
+      "answer": 3,
+      "explanation": "Yesterday — o'tgan zamon: had + it + repaired (ustaga tuzattirdim).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'We're ___ our house painted next week.'",
+      "options": [
+        "having",
+        "have",
+        "had",
+        "being"
+      ],
+      "answer": 0,
+      "explanation": "Kelajakdagi reja present continuous'da: are having + narsa + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does this sentence mean? 'She had her phone screen replaced.'",
+      "options": [
+        "She replaced the screen herself.",
+        "She replaced another person's screen.",
+        "Someone replaced the screen for her.",
+        "The screen was replaced before she bought it."
+      ],
+      "answer": 2,
+      "explanation": "have something done — ishni o'zi emas, boshqa odam unga bajarib bergan.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Where ___ your eyes tested?'",
+      "options": [
+        "have you had to",
+        "are you having to",
+        "you have",
+        "do you have"
+      ],
+      "answer": 3,
+      "explanation": "Present simple savol: do you have + narsa + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Cloze. Choose the word for the gap: 'Every day, millions of photos are uploaded ___ social media sites.'",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "for"
+      ],
+      "answer": 0,
+      "explanation": "upload to — 'ga yuklash' birikmasi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I'm going to have serviced my car tomorrow.",
+        "I'm going to have my car serviced tomorrow.",
+        "I'm going to have my car service tomorrow.",
+        "I'm going to have my car to be serviced tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "Tartib: have + narsa + V3 (my car serviced).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cloze. Choose the word for the gap: 'Computers are used in almost every job today, ___ many people still find them difficult.'",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "unless"
+      ],
+      "answer": 2,
+      "explanation": "Ikki qism bir-biriga zid — 'but' qarama-qarshilik bildiradi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cloze. Choose the word for the gap: 'It was ___ a difficult test that nobody finished it.'",
+      "options": [
+        "such",
+        "so",
+        "too",
+        "very"
+      ],
+      "answer": 0,
+      "explanation": "such + a + sifat + ot ... that: natija ergash gapi (such a difficult test that...).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a DIFFERENT meaning from the others?",
+      "options": [
+        "Tom had his roof repaired.",
+        "Tom got his roof repaired.",
+        "Someone repaired Tom's roof for him.",
+        "Tom repaired his roof."
+      ],
+      "answer": 3,
+      "explanation": "Qolganlari — tomni usta tuzatgan; 'Tom repaired' — o'zi tuzatgan.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

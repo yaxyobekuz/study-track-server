@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 495,
+  "topicName": "Yozish: An informal email describing people; A positive-thinking list.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most suitable opening for an informal email to a friend?",
+      "options": [
+        "Hi Sam, thanks for your email!",
+        "Dear Sir or Madam, I am writing to inform you",
+        "To whom it may concern,",
+        "Dear Mr Smith, with reference to your letter"
+      ],
+      "answer": 0,
+      "explanation": "Do'stga norasmiy xat 'Hi + ism' va iliq so'z bilan boshlanadi; qolganlari rasmiy xat boshlanmalari.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which ending is appropriate for an informal email?",
+      "options": [
+        "Yours faithfully, Anna Brown",
+        "Write back soon! Love, Anna",
+        "I look forward to hearing from you. Yours sincerely",
+        "Regards, Ms A. Brown, Manager"
+      ],
+      "answer": 1,
+      "explanation": "Norasmiy xat 'Write back soon! Love,...' bilan tugaydi; boshqalari rasmiy uslub.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence best describes personality AND gives an example?",
+      "options": [
+        "She's got green eyes and lots of freckles on her face.",
+        "She's generous.",
+        "She's really generous – she always shares her lunch with me.",
+        "She is a girl who is in my class at school."
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi ta'rif xarakter sifatini misol bilan qo'llab-quvvatlaydi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linking word: 'He looks serious, ___ he's actually really funny.'",
+      "options": [
+        "so",
+        "because",
+        "or",
+        "but"
+      ],
+      "answer": 3,
+      "explanation": "Ikki qarama-qarshi fikr (jiddiy ko'rinadi — aslida kulgili) 'but' bilan bog'lanadi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most appropriate in an informal email?",
+      "options": [
+        "You'd really like him – he's so easy-going!",
+        "I would like to inform you that he is easy-going.",
+        "It is my opinion that the gentleman is easy-going.",
+        "Please be advised that he is easy-going."
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy xatda qisqartmalar, undov va jonli til ishlatiladi; qolganlari rasmiy iboralar.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which item would best fit in a positive-thinking list?",
+      "options": [
+        "I'm terrible at maths and I always will be.",
+        "I'm proud that I helped my brother with his homework.",
+        "Nobody listened to me at all today.",
+        "I never do anything right."
+      ],
+      "answer": 1,
+      "explanation": "Positive-thinking list o'z yutuqlari va ijobiy tomonlarini yozishdan iborat.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is CORRECT?",
+      "options": [
+        "He wears always a baseball cap.",
+        "He always is wearing a baseball cap.",
+        "He always wears a baseball cap.",
+        "Always he wears a baseball cap."
+      ],
+      "answer": 2,
+      "explanation": "Chastota ravishi asosiy fe'ldan oldin turadi va odatiy ish present simple'da: 'He always wears'.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the email extract: 'Anyway, that's all about Leo. What about your new classmates? Tell me all about them!' Where would this extract most likely appear?",
+      "options": [
+        "as the subject line of the email",
+        "in the opening greeting of the email",
+        "between Leo's appearance and his personality",
+        "in the final paragraph, before the closing"
+      ],
+      "answer": 3,
+      "explanation": "'Anyway, that's all about...' ta'rifni yakunlab, do'stga savol beradi — bu oxirgi paragrafga xos.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which version best avoids repeating the word 'nice'? Original: 'My cousin is nice. She's got a nice smile and she's nice to everyone.'",
+      "options": [
+        "My cousin is nice. She's got a nice smile and she's kind to everyone.",
+        "My cousin is lovely. She's got a warm smile and she's kind to everyone.",
+        "My cousin is very nice. She's got a very nice smile and is very nice.",
+        "My cousin is nice, with a nice smile, and nice to everyone."
+      ],
+      "answer": 1,
+      "explanation": "Sinonimlar (lovely, warm, kind) takrorni yo'qotadi va ta'rifni aniqroq qiladi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which item is written in the most effective way for a positive-thinking list?",
+      "options": [
+        "Maybe I'm not completely bad at some things.",
+        "Other people are worse than me at listening.",
+        "I'm good at listening to my friends.",
+        "Perhaps I'll be good at something one day."
+      ],
+      "answer": 2,
+      "explanation": "Samarali band aniq, ijobiy va hozirgi kuchli tomonni aytadi; noaniq yoki boshqalar bilan solishtiruvchi gaplar samarasiz.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

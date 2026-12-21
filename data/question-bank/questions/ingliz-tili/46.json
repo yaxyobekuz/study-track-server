@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 46,
+  "topicName": "Ravishlar; iltimos va taklif",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "He is a careful driver. He drives ___.",
+      "options": [
+        "careful",
+        "carefully",
+        "carefuly",
+        "care"
+      ],
+      "answer": 1,
+      "explanation": "Fe'lni ravish tasvirlaydi: careful + ly = carefully.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She speaks English very ___. She makes no mistakes.",
+      "options": [
+        "good",
+        "nice",
+        "fluent",
+        "well"
+      ],
+      "answer": 3,
+      "explanation": "good sifatining ravishi — well.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Please speak ___. The baby is asleep.",
+      "options": [
+        "quietly",
+        "quiet",
+        "quieter",
+        "quite"
+      ],
+      "answer": 0,
+      "explanation": "speak fe'lini ravish tasvirlaydi: quietly; quite — 'ancha' degan boshqa so'z.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are in a café and want a glass of water. What do you say?",
+      "options": [
+        "Can you have a glass of water?",
+        "I can have a glass of water.",
+        "Do I can have a glass of water?",
+        "Can I have a glass of water, please?"
+      ],
+      "answer": 3,
+      "explanation": "Biror narsa so'rash (request): Can I have ..., please?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend has a lot of heavy bags. You want to help. What do you say?",
+      "options": [
+        "Can you help me?",
+        "Can I help you?",
+        "Can you carry it for me?",
+        "Can I have your bags?"
+      ],
+      "answer": 1,
+      "explanation": "Yordam taklif qilish (offer): Can I help you?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We were late, so we ran ___ to the station.",
+      "options": [
+        "quick",
+        "slowly",
+        "quickly",
+        "quietly"
+      ],
+      "answer": 2,
+      "explanation": "Kechikkanmiz — tez yugurdik; fe'l bilan ravish: quickly.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She sings beautiful.",
+        "They play football good.",
+        "He drives very fastly.",
+        "He works hard every day."
+      ],
+      "answer": 3,
+      "explanation": "hard — ham sifat, ham ravish; beautifully, well, fast bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Can I use your phone, please?\nB: ___",
+      "options": [
+        "Yes, I can. Thank you very much.",
+        "Yes, of course. Here you are.",
+        "No, you can't. Here you are.",
+        "Yes, I can use it now."
+      ],
+      "answer": 1,
+      "explanation": "Iltimosga rozilik: Yes, of course. Here you are.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is an adjective, not an adverb?",
+      "options": [
+        "happily",
+        "badly",
+        "loudly",
+        "friendly"
+      ],
+      "answer": 3,
+      "explanation": "friendly -ly bilan tugasa ham sifat (a friendly man); qolganlari ravish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is an OFFER, not a request?",
+      "options": [
+        "Can I carry your bag for you?",
+        "Can you open the window, please?",
+        "Can I borrow your pen?",
+        "Can you help me with this?"
+      ],
+      "answer": 0,
+      "explanation": "Can I ... for you? — o'z yordamini taklif qilish; qolganlari iltimos.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

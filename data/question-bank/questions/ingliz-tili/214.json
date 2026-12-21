@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 214,
+  "topicName": "Gapirish: Introducing yourself; Comparing schools; Free-time activities.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You meet a new classmate. What is the most natural way to introduce yourself?",
+      "options": [
+        "Hello, my name Aziz and I new student here.",
+        "Hi, I'm Aziz. I'm new here. Nice to meet you.",
+        "Hi, I'm Aziz. How old you are? Nice to meet.",
+        "Good night, I'm Aziz. I'm new here. Goodbye."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri tanishuv: ism, qisqa ma'lumot va 'Nice to meet you'; boshqalarida grammatik yoki vaziyat xatosi bor.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone says: 'Nice to meet you.' What is the best reply?",
+      "options": [
+        "Yes, I am meeting.",
+        "Thank you, I'm fine, and you?",
+        "Me too nice.",
+        "Nice to meet you too."
+      ],
+      "answer": 3,
+      "explanation": "'Nice to meet you' ga 'Nice to meet you too' deb javob beriladi; 'I'm fine' - 'How are you?' ga javob.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question asks a new friend about their free-time activities?",
+      "options": [
+        "What do you do in your free time?",
+        "What do you do?",
+        "When is your free time?",
+        "How do you spend your pocket money every week?"
+      ],
+      "answer": 0,
+      "explanation": "Bo'sh vaqt mashg'ulotlari 'What do you do in your free time?' bilan so'raladi; 'What do you do?' kasbni so'raydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are comparing your school with a partner's school. Which sentence is correct?",
+      "options": [
+        "In my school we wear a uniform, but in your school you doesn't.",
+        "In my school we wears a uniform, and in your school no.",
+        "In my school we wear a uniform, but in your school you don't.",
+        "In my school we wear a uniform, but in your school you aren't."
+      ],
+      "answer": 2,
+      "explanation": "'You' bilan inkor 'don't' bo'ladi; 'wear' fe'li uchun 'aren't' ishlatilmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend says: 'I love playing football at the weekend.' You love it too. What do you say?",
+      "options": [
+        "Me neither! I play every Saturday.",
+        "So do not I. I play on Saturday.",
+        "I don't too. I play every Saturday.",
+        "Me too! I play every Saturday."
+      ],
+      "answer": 3,
+      "explanation": "Tasdiq gapga rozilik 'Me too' bilan bildiriladi; 'Me neither' inkor gapga javob.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence shows that you are REALLY interested in an activity?",
+      "options": [
+        "I'm really into photography.",
+        "Photography is OK, I suppose.",
+        "I don't mind photography.",
+        "I'm not very keen on photography."
+      ],
+      "answer": 0,
+      "explanation": "'Be really into' - juda qiziqmoq; 'OK, I suppose' va 'don't mind' neytral, 'not keen on' salbiy.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend says: 'I don't like getting up early.' You feel the same. Which reply is correct?",
+      "options": [
+        "Me too not.",
+        "Me either not.",
+        "Me neither.",
+        "I don't neither."
+      ],
+      "answer": 2,
+      "explanation": "Inkor gapga rozilik 'Me neither' bilan bildiriladi; boshqa variantlar grammatik jihatdan noto'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: 'I play the piano in my free time.' Which reply keeps the conversation going best?",
+      "options": [
+        "OK. That's nice for you.",
+        "Really? How often do you practise?",
+        "Yes. The piano is an instrument.",
+        "I see. I have got a bike."
+      ],
+      "answer": 1,
+      "explanation": "Qiziqish bildirib, savol berish suhbatni davom ettiradi; boshqa javoblar suhbatni to'xtatadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence describes a DIFFERENCE between two schools?",
+      "options": [
+        "Both of our schools start lessons at 8 o'clock.",
+        "Lessons start at 8 in my school, and they start at 8 in yours too.",
+        "Lessons start at 8 in my school, but they start at 9 in yours.",
+        "In both schools the lessons start at the same time."
+      ],
+      "answer": 2,
+      "explanation": "Farq 'but' va turli vaqtlar bilan ko'rsatiladi; qolgan gaplar o'xshashlikni bildiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a student's introduction contains a mistake?",
+      "options": [
+        "My brother study at the same school as me.",
+        "I live in Tashkent with my family.",
+        "I go to School Number 5 in my town.",
+        "I don't have any pets because my flat is small."
+      ],
+      "answer": 0,
+      "explanation": "'He/My brother' bilan present simple'da fe'lga -ies qo'shiladi: 'studies'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

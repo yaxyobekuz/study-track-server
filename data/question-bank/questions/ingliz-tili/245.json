@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 245,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Starter va Units 1–3): It's my life, Around the house, Fitness fanatics — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Ben ___ any brothers, but he has got two sisters.\"",
+      "options": [
+        "haven't got",
+        "doesn't got",
+        "isn't got",
+        "hasn't got"
+      ],
+      "answer": 3,
+      "explanation": "He bilan inkor: hasn't got; haven't I/you/we/they uchun.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"___ are my friends over there, Ana and Sam.\"",
+      "options": [
+        "Those",
+        "This",
+        "That",
+        "These"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plik va uzoqda (over there) — those.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"There ___ any milk in the fridge, so I'm going to the shop.\"",
+      "options": [
+        "aren't",
+        "isn't",
+        "hasn't",
+        "doesn't have"
+      ],
+      "answer": 1,
+      "explanation": "Milk — sanalmaydigan ot, birlik: there isn't any milk.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Look! The children ___ in the garden.\"",
+      "options": [
+        "play",
+        "plays",
+        "are playing",
+        "is playing"
+      ],
+      "answer": 2,
+      "explanation": "Look! — hozir sodir bo'layotgan ish: present continuous, children ko'plik → are playing.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I usually ___ the washing-up after dinner.\"",
+      "options": [
+        "do",
+        "make",
+        "take",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "Uy ishi iborasi: do the washing-up.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"My cat is sleeping ___ the sofa and the wall.\"",
+      "options": [
+        "next",
+        "between",
+        "opposite",
+        "in front"
+      ],
+      "answer": 1,
+      "explanation": "Ikki narsa orasida (… and …) — between.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"Dad usually ___ the car on Sundays, but today he ___ the dinner.\"",
+      "options": [
+        "is washing / cooks",
+        "wash / cooking",
+        "washes / is cooking",
+        "washes / cooks"
+      ],
+      "answer": 2,
+      "explanation": "usually — present simple (washes), today — hozirgi vaqtinchalik ish: present continuous (is cooking).",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "My friend speaks English fluent and plays the guitar well.",
+        "My friend speaks English fluently and plays the guitar good.",
+        "My friend speaks English fluent and plays the guitar good.",
+        "My friend speaks English fluently and plays the guitar well."
+      ],
+      "answer": 3,
+      "explanation": "Fe'lni ravish tasvirlaydi: fluently, well (good emas).",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"Tom ___ tidy his room — his mum does it for him.\"",
+      "options": [
+        "mustn't",
+        "doesn't have to",
+        "don't have to",
+        "has to"
+      ],
+      "answer": 1,
+      "explanation": "Zarurat yo'q — don't have to; Tom 3-shaxs birlik → doesn't have to.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "He is never late for school.",
+        "He never is late for school.",
+        "He is late never for school.",
+        "Never he is late for school."
+      ],
+      "answer": 0,
+      "explanation": "Takroriylik ravishi to be dan keyin turadi: is never.",
+      "source": "Gateway A2 Scope & Sequence, Starter–Unit 3"
+    }
+  ]
+}

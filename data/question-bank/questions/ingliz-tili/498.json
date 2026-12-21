@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 498,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Transport and travel; Accommodation; Phrasal verbs connected with travel.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word: 'Our ___ across the Channel by ferry took about ninety minutes.'",
+      "options": [
+        "flight",
+        "crossing",
+        "excursion",
+        "travel"
+      ],
+      "answer": 1,
+      "explanation": "Dengiz/ko'rfazni kesib o'tish — 'crossing'; 'travel' sanalmaydigan ot, 'flight' samolyot uchun.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word: 'Our class went on a day ___ to the castle.'",
+      "options": [
+        "travel",
+        "voyage",
+        "trip",
+        "crossing"
+      ],
+      "answer": 2,
+      "explanation": "Qisqa sayohat — 'a day trip'; 'voyage' uzoq dengiz sayohati.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'The plane will ___ in ten minutes, so please fasten your seatbelts.'",
+      "options": [
+        "check in",
+        "get off",
+        "see off",
+        "take off"
+      ],
+      "answer": 3,
+      "explanation": "Samolyotning havoga ko'tarilishi — 'take off'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'My parents came to the station to ___ when I left for university.'",
+      "options": [
+        "see me off",
+        "pick me up",
+        "check me in",
+        "get me on"
+      ],
+      "answer": 0,
+      "explanation": "Ketayotgan odamni kuzatib qo'yish — 'see someone off'; 'pick up' kelganda olib ketish.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'We stayed in a cheap ___ with shared dormitories and a kitchen for guests.'",
+      "options": [
+        "luxury hotel",
+        "campsite",
+        "youth hostel",
+        "cruise ship"
+      ],
+      "answer": 2,
+      "explanation": "Arzon, umumiy xonali va oshxonali joy — youth hostel.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'We have to ___ of the hotel by 11 a.m. on our last day.'",
+      "options": [
+        "check in",
+        "set off",
+        "get off",
+        "check out"
+      ],
+      "answer": 3,
+      "explanation": "Mehmonxonadan chiqib ketish rasmiylashtiruvi — 'check out of the hotel'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'journey' correctly?",
+      "options": [
+        "The journey from Tashkent to Samarkand takes two hours by train.",
+        "I love journey, so I go abroad every summer.",
+        "We had a great journey around the museum.",
+        "Journey is my favourite free-time activity in the summer."
+      ],
+      "answer": 0,
+      "explanation": "'Journey' — bir joydan ikkinchisiga borish, sanaladigan ot; 1-gapda to'g'ri ishlatilgan.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pair: 'Hurry up! We need to ___ the bus now. And remember to ___ at the third stop.'",
+      "options": [
+        "get on / get off",
+        "get up / get down",
+        "take on / take out",
+        "set off / set out"
+      ],
+      "answer": 1,
+      "explanation": "Avtobus, poyezdga chiqish 'get on', tushish 'get off'; boshqa juftliklar bu ma'noda ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "We set off early to avoid the traffic.",
+        "Can you pick me up from the station?",
+        "We got back home late at night.",
+        "We checked in the hotel at 3 p.m."
+      ],
+      "answer": 3,
+      "explanation": "To'g'risi 'checked in at the hotel' yoki 'checked into the hotel'; predlogsiz 'checked in the hotel' xato.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ali wants to sleep outdoors but doesn't want to carry a tent. He wants a bed, a small kitchen and to move from place to place. What is best for him?",
+      "options": [
+        "a caravan",
+        "a campsite",
+        "a B&B",
+        "a youth hostel"
+      ],
+      "answer": 0,
+      "explanation": "Karvan — yotoq va oshxonasi bor, joydan-joyga ko'chadigan turar joy; campsite uchun chodir kerak, B&B va hostel ko'chmaydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

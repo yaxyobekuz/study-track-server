@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 49,
+  "topicName": "Fe'l tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Fe'lga beriladigan so'roqlar qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "nima qildi? nima qilyapti? nima bo'ldi?",
+        "kim? nima? qayer?",
+        "qanday? qanaqa? qaysi?",
+        "qachon? qayerda? qanday?"
+      ],
+      "answer": 0,
+      "explanation": "Fe'l harakat yoki holatni bildirib, nima qildi? nima qilyapti? nima bo'ldi? kabi so'roqlarga javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bahor keldi. Dalalar ko'kardi. Qushlar daraxtlarda sayramoqda.' matnida nechta fe'l bor?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "answer": 1,
+      "explanation": "Fe'llar: keldi, ko'kardi, sayramoqda; bahor, dalalar, qushlar, daraxtlarda — otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'yoz' so'zi fe'l bo'lib kelgan?",
+      "options": [
+        "Yoz keldi, kunlar isib ketdi.",
+        "Bu yoz dengiz bo'yiga boramiz.",
+        "Bu xatni ertagacha chiroyli qilib yoz.",
+        "Yoz oylari juda issiq bo'ladi."
+      ],
+      "answer": 2,
+      "explanation": "C gapdagi 'yoz' — buyruq ma'nosidagi harakat (nima qil?); boshqalarida 'yoz' fasl nomi, ya'ni ot.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat fe'llar berilgan?",
+      "options": [
+        "o'qidi, o'quvchi, qizardi, ishladi",
+        "yozuv, ishladi, ko'kardi, o'qidi",
+        "terim, qizardi, ishladi, ko'kardi",
+        "o'qidi, ishladi, qizardi, ko'kardi"
+      ],
+      "answer": 3,
+      "explanation": "O'quvchi, yozuv, terim fe'ldan yasalgan bo'lsa ham predmet nomini bildiruvchi otlardir.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Quyosh chiqdi, qushlar sayradi' gapidagi fe'llar qaysi gap bo'lagi vazifasida kelgan?",
+      "options": [
+        "ikkalasi ham kesim",
+        "ikkalasi ham ega",
+        "ikkalasi ham hol",
+        "biri ega, biri kesim"
+      ],
+      "answer": 0,
+      "explanation": "'Chiqdi' va 'sayradi' egalarning (quyosh, qushlar) harakatini bildirib, kesim vazifasini bajaradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi fe'llar boshqa so'z turkumidan yasalgan?",
+      "options": [
+        "ishladi, keldi, ko'kardi",
+        "ishladi, kuchaydi, ko'kardi",
+        "yozdi, kuchaydi, ko'kardi",
+        "ishladi, kuchaydi, ko'rdi"
+      ],
+      "answer": 1,
+      "explanation": "Ish (ot) + -la, kuch (ot) + -ay, ko'k (sifat) + -ar; keldi, yozdi, ko'rdi — tub fe'llar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda fe'l qatnashMAGAN?",
+      "options": [
+        "Akam shifokor bo'ldi.",
+        "Akam kasalxonada ishlaydi.",
+        "Mening akam – shifokor.",
+        "Akam shifokorlik kasbini tanladi."
+      ],
+      "answer": 2,
+      "explanation": "C gapning kesimi 'shifokor' — ot; boshqa gaplarda bo'ldi, ishlaydi, tanladi fe'llari bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Fe'lga xos grammatik belgi qaysi qatorda ko'rsatilgan?",
+      "options": [
+        "-roq kabi daraja qo'shimchalarini oladi",
+        "-nchi, -tadan qo'shimchalarini oladi",
+        "faqat ko'plik va egalik qo'shimchalarini oladi",
+        "zamon va shaxs-son qo'shimchalarini olib o'zgaradi"
+      ],
+      "answer": 3,
+      "explanation": "Fe'l zamon va shaxs-son bo'yicha o'zgaradi (keldim, kelasan); -roq — sifat, -nchi, -tadan — son belgisi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda fe'llarning o'zagi (buyruq shakli) to'g'ri ajratilgan?",
+      "options": [
+        "o'qiyapti – o'qi, ishladi – ishla, keldi – kel",
+        "o'qiyapti – o'qi, ishladi – ish, keldi – kel",
+        "o'qiyapti – o'q, ishladi – ishla, keldi – kel",
+        "o'qiyapti – o'qiy, ishladi – ishla, keldi – keld"
+      ],
+      "answer": 0,
+      "explanation": "Fe'l o'zagi buyruq shaklining II shaxs birligiga teng: o'qi(-yapti), ishla(-di), kel(-di); 'ish' — ot, ishla- fe'li undan -la bilan yasalgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda fe'l predmetning bir holatdan boshqa holatga o'tishini bildiradi?",
+      "options": [
+        "Bola maydonda yugurdi.",
+        "Olmalar pishib qizardi.",
+        "Ota o'g'liga xat yozdi.",
+        "Qiz kitob o'qib o'tirdi."
+      ],
+      "answer": 1,
+      "explanation": "'Qizardi' — rangning o'zgarishi, ya'ni holat o'zgarishi; boshqa gaplarda faol harakat bildirilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

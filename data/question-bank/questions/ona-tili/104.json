@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 104,
+  "topicName": "Ergash gap turlari: aniqlovchi va hol",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda aniqlovchi ergash gap bor?",
+      "options": [
+        "Kitob o'qidim, chunki imtihon yaqin edi.",
+        "Agar vaqtim bo'lsa, kitob o'qiyman.",
+        "Garchi charchagan bo'lsam ham, kitob o'qidim.",
+        "Shunday kitoblar borki, ularni qayta-qayta o'qigingiz keladi."
+      ],
+      "answer": 3,
+      "explanation": "Ergash gap bosh gapdagi \"shunday kitoblar\" ning belgisini (qanday kitoblar?) ochib beradi — aniqlovchi ergash gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Daryo toshib ketdi, chunki tog'larda qor tez eridi.\" gapidagi ergash gap turi qaysi?",
+      "options": [
+        "Maqsad ergash gap",
+        "Shart ergash gap",
+        "Sabab ergash gap",
+        "Payt ergash gap"
+      ],
+      "answer": 2,
+      "explanation": "\"chunki\" bog'lovchisi bilan kelgan ergash gap bosh gapdagi voqeaning sababini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Agar ertaga havo ochiq bo'lsa, toqqa chiqamiz.\" gapidagi ergash gap turi qaysi?",
+      "options": [
+        "Payt ergash gap",
+        "Shart ergash gap",
+        "To'siqsiz ergash gap",
+        "Sabab ergash gap"
+      ],
+      "answer": 1,
+      "explanation": "\"agar ... -sa\" bosh gapdagi harakat qanday shart bilan bajarilishini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Garchi havo sovuq bo'lsa ham, biz sayrga chiqdik.\" gapidagi ergash gap turi qaysi?",
+      "options": [
+        "Shart ergash gap",
+        "Sabab ergash gap",
+        "Aniqlovchi ergash gap",
+        "To'siqsiz ergash gap"
+      ],
+      "answer": 3,
+      "explanation": "\"garchi ... -sa ham\" — bosh gapdagi harakat to'siqqa qaramay bajarilganini bildiradi; \"-sa\" bo'lgani uchun uni shart deb adashish tipik xato.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ko'p kitob o'qi, toki bilimli bo'lgin.\" gapidagi ergash gap turi qaysi?",
+      "options": [
+        "Sabab ergash gap",
+        "Payt ergash gap",
+        "Maqsad ergash gap",
+        "O'rin ergash gap"
+      ],
+      "answer": 2,
+      "explanation": "\"toki\" bog'lovchisi bilan kelgan ergash gap harakatning maqsadini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qayerda mehnat bo'lsa, o'sha yerda baraka bo'ladi.\" gapi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Shart ergash gap, chunki -sa qo'shimchasi bor",
+        "O'rin ergash gap; \"o'sha yerda\" ni izohlaydi",
+        "Aniqlovchi ergash gap; \"baraka\" ni izohlaydi",
+        "Payt ergash gap; \"bo'ladi\" kesimini izohlaydi"
+      ],
+      "answer": 1,
+      "explanation": "\"qayerda ... o'sha yerda\" nisbiy so'zlari o'rin munosabatini bildiradi; ergash gap bosh gapdagi o'rin holini izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Shunday odamlar borki, ular hech qachon taslim bo'lmaydi.\" gapidagi ergash gap haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Kesim ergash gap; \"bor\" kesimini izohlaydi",
+        "Ega ergash gap; \"odamlar\" egasini izohlaydi",
+        "Aniqlovchi ergash gap; \"shunday\" aniqlovchisini izohlaydi",
+        "Sabab ergash gap; \"bor\" kesimini izohlaydi"
+      ],
+      "answer": 2,
+      "explanation": "Ergash gap \"qanday odamlar?\" so'rog'iga javob bo'lib, bosh gapdagi \"shunday\" aniqlovchisining mazmunini ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qachon bahor kelsa, o'shanda dalalar yashillanadi.\" gapidagi ergash gap turi qaysi?",
+      "options": [
+        "Payt ergash gap",
+        "O'rin ergash gap",
+        "Shart ergash gap",
+        "Maqsad ergash gap"
+      ],
+      "answer": 0,
+      "explanation": "\"qachon ... o'shanda\" nisbiy so'zlari bosh gapdagi harakatning paytini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aniqlovchi ergash gapni hol ergash gaplardan farqlovchi belgi qaysi?",
+      "options": [
+        "Aniqlovchi ergash gap doim bosh gapdan oldin, hol ergash gap doim keyin keladi",
+        "Aniqlovchi ergash gap faqat -sa bilan, hol ergash gap faqat -ki bilan bog'lanadi",
+        "Hol ergash gap bosh gapdagi egani, aniqlovchi ergash gap esa kesimni izohlaydi",
+        "Aniqlovchi ergash gap ot bo'lakning belgisini, hol ergash gap harakatning paytini, o'rnini, sababini bildiradi"
+      ],
+      "answer": 3,
+      "explanation": "Aniqlovchi ergash gap bosh gapdagi otning belgisini (qanday?), hol ergash gap esa kesimdagi harakatning holatini (qachon? qayerda? nega?) izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"U darsga kech qoldi, ___ avtobus kechikdi.\" gapidagi bo'sh joyga sabab ergash gap hosil qiladigan qaysi bog'lovchi mos keladi?",
+      "options": [
+        "chunki",
+        "toki",
+        "agar",
+        "garchi"
+      ],
+      "answer": 0,
+      "explanation": "Avtobusning kechikishi kech qolish sababi — \"chunki\" sabab ergash gapni bog'laydi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

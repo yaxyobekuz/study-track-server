@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 404,
+  "topicName": "Grammatika: too and (not) enough.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I can't watch this film — it's for over-18s and I'm only 12. I'm not ___.",
+      "options": [
+        "enough old",
+        "old enough",
+        "too old",
+        "too young enough"
+      ],
+      "answer": 1,
+      "explanation": "enough sifatdan keyin keladi: old enough.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This soup is ___ hot to eat. Let's wait a few minutes.",
+      "options": [
+        "enough",
+        "very much",
+        "too",
+        "so much"
+      ],
+      "answer": 2,
+      "explanation": "too + sifat + to-infinitive — 'haddan ortiq', natijada ish qilib bo'lmaydi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We couldn't buy the tickets because we didn't have ___.",
+      "options": [
+        "money enough",
+        "too money",
+        "too much enough",
+        "enough money"
+      ],
+      "answer": 3,
+      "explanation": "enough otdan oldin keladi: enough money.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We can't see anything from the back of the room. The TV screen is ___.",
+      "options": [
+        "too small",
+        "small enough",
+        "not too small",
+        "enough small"
+      ],
+      "answer": 0,
+      "explanation": "Ko'rib bo'lmaydi — demak ekran haddan ortiq kichik: too small.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "He failed the test because he didn't study ___.",
+      "options": [
+        "too",
+        "too much",
+        "enough",
+        "so"
+      ],
+      "answer": 2,
+      "explanation": "Fe'ldan keyin enough keladi: didn't study enough — yetarlicha o'qimadi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'The box is light enough for a child to carry.' What does this mean?",
+      "options": [
+        "A child can't carry the box.",
+        "The box is too heavy for a child.",
+        "The box isn't light enough for a child.",
+        "A child can carry the box."
+      ],
+      "answer": 3,
+      "explanation": "light enough — yetarlicha yengil, demak bola ko'tara oladi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the same meaning as: 'The programme was too boring for us to watch until the end.'?",
+      "options": [
+        "The programme wasn't interesting enough for us to watch until the end.",
+        "The programme was interesting enough for us to watch until the end.",
+        "The programme wasn't too boring for us to watch until the end.",
+        "The programme was boring enough for us to watch until the end."
+      ],
+      "answer": 0,
+      "explanation": "too boring = not interesting enough (qarama-qarshi sifat + inkor + enough).",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She is tall enough to be a model.",
+        "She is enough tall to be a model.",
+        "She isn't tall enough to be a model.",
+        "She is too short to be a model."
+      ],
+      "answer": 1,
+      "explanation": "enough sifatdan oldin emas, keyin keladi: tall enough.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There are ___ people in this small room — we can hardly breathe!",
+      "options": [
+        "too much",
+        "enough",
+        "not enough",
+        "too many"
+      ],
+      "answer": 3,
+      "explanation": "Sanaladigan ot (people) bilan too many; too much sanalmaydigan otlar uchun.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "The sea wasn't enough warm for us to swim in.",
+        "The sea was too warm for us swimming in.",
+        "The sea wasn't warm enough for us to swim in.",
+        "The sea wasn't warm enough for us to swim in it."
+      ],
+      "answer": 2,
+      "explanation": "enough sifatdan keyin; for + kishi + to-infinitive tuzilmasida ega (the sea) qayta it bilan takrorlanmaydi.",
+      "source": "Gateway B1, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

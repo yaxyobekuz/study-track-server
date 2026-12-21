@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 301,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Feelings; Personality; Social problems.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I forgot my lines in the school play and everybody laughed. I felt really ___.",
+      "options": [
+        "proud",
+        "relaxed",
+        "embarrassed",
+        "excited"
+      ],
+      "answer": 2,
+      "explanation": "Hamma kulganda o'zini noqulay his qilish — embarrassed (uyalgan).",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Leo always shares his things and buys presents for his friends. He is very ___.",
+      "options": [
+        "generous",
+        "selfish",
+        "mean",
+        "shy"
+      ],
+      "answer": 0,
+      "explanation": "Narsalarini bo'lishadigan, sovg'a qiladigan odam — generous (saxiy); selfish va mean — teskari ma'nolar.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My little sister doesn't like speaking to people she doesn't know. She's quite ___.",
+      "options": [
+        "rude",
+        "confident",
+        "lazy",
+        "shy"
+      ],
+      "answer": 3,
+      "explanation": "Notanish odamlar bilan gaplashishdan tortinadigan odam — shy (uyatchan).",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There are many people in the city who have nowhere to live. ___ is a big problem there.",
+      "options": [
+        "Unemployment",
+        "Homelessness",
+        "Pollution",
+        "Crime"
+      ],
+      "answer": 1,
+      "explanation": "Yashash joyi yo'qligi — homelessness; unemployment — ishsizlik.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There are not enough jobs in our town, so many adults cannot find work. ___ is a serious problem here.",
+      "options": [
+        "Unemployment",
+        "Pollution",
+        "Bullying",
+        "Racism"
+      ],
+      "answer": 0,
+      "explanation": "Ish topa olmaslik — unemployment; boshqa so'zlar ish yo'qligini ifodalamaydi.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our teacher never gets angry when we ask the same question again and again. She's very ___.",
+      "options": [
+        "impatient",
+        "honest",
+        "patient",
+        "nervous"
+      ],
+      "answer": 2,
+      "explanation": "Takroriy savolga ham jahli chiqmaydigan odam — patient (sabrli).",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the word correctly?",
+      "options": [
+        "She is very lonely because she has lots of friends.",
+        "He felt jealous because his friend got a new bike.",
+        "I was bored because the film was so exciting.",
+        "They were relaxed because the exam was very difficult."
+      ],
+      "answer": 1,
+      "explanation": "Do'stida yangi velosiped borligi uchun hasad qilish — jealous; qolgan gaplarda sabab va his-tuyg'u bir-biriga zid.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is the opposite of \"polite\"?",
+      "options": [
+        "kind",
+        "honest",
+        "sensible",
+        "rude"
+      ],
+      "answer": 3,
+      "explanation": "Polite (odobli) so'zining zid ma'nolisi — rude (qo'pol).",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the word that does NOT describe a social problem.",
+      "options": [
+        "poverty",
+        "racism",
+        "generosity",
+        "bullying"
+      ],
+      "answer": 2,
+      "explanation": "Generosity (saxiylik) ijobiy fazilat; poverty, racism, bullying — ijtimoiy muammolar.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sara: \"I'm ___ about my exam tomorrow. What if I fail?\"\nTom: \"Don't worry. You always work hard and you're very ___.\"",
+      "options": [
+        "worried / hard-working",
+        "proud / lazy",
+        "relaxed / hard-working",
+        "worried / selfish"
+      ],
+      "answer": 0,
+      "explanation": "Imtihondan xavotir — worried; doim tirishqoq o'qiydigan odam — hard-working.",
+      "source": "Gateway A2, Unit 8 — Vocabulary: Feelings; Personality; Social problems (mavzu nomi asosida)"
+    }
+  ]
+}

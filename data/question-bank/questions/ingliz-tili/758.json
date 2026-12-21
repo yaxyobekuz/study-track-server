@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 758,
+  "topicName": "Gapirish: Giving a presentation; Describing headlines; Discussing the media.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most suitable way to BEGIN a presentation?",
+      "options": [
+        "Thank you very much for listening.",
+        "Today I'm going to talk about teens and social media.",
+        "Are there any questions at all?",
+        "So, to sum up everything that I've said so far today..."
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot boshida mavzu e'lon qilinadi; qolganlari yakunlash iboralari.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase does a presenter use to move to the next part of the talk?",
+      "options": [
+        "In conclusion,",
+        "First of all,",
+        "Thank you for your attention.",
+        "Moving on to my next point,"
+      ],
+      "answer": 3,
+      "explanation": "'Moving on to...' — keyingi qismga o'tish signali; 'In conclusion' yakun, 'First of all' boshlanish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase draws the audience's attention to a visual aid?",
+      "options": [
+        "As you can see from this chart,",
+        "To put it another way,",
+        "That brings me to the end.",
+        "I'd like to start by saying"
+      ],
+      "answer": 0,
+      "explanation": "'As you can see from this chart' — slayd/grafikka diqqatni qaratish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The headline \"TEEN HERO SAVES DOG FROM ICY LAKE\" suggests that the story is about ___.",
+      "options": [
+        "a dog that rescued a teenager from a lake",
+        "an opinion article about cold winters",
+        "a young person's brave rescue of an animal",
+        "a teenager who was rescued from a lake"
+      ],
+      "answer": 2,
+      "explanation": "Sarlavhada 'teen hero saves dog' — o'smir itni qutqargan; teskari variantlar sarlavhani noto'g'ri o'qish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the speculation about a photo with a headline: \"It ___ be about a film festival — I can see a red carpet, but I'm not sure.\"",
+      "options": [
+        "can't",
+        "needn't",
+        "shouldn't",
+        "could"
+      ],
+      "answer": 3,
+      "explanation": "Ehtimol (aniq emas — 'I'm not sure') 'could' bilan ifodalanadi; 'can't' imkonsizlik bildiradi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a discussion about the media, which phrase asks for someone's opinion?",
+      "options": [
+        "I'd say that celebrity news is boring.",
+        "How do you feel about celebrity news?",
+        "That's exactly what I think too.",
+        "Let me put it another way."
+      ],
+      "answer": 1,
+      "explanation": "'How do you feel about...?' — fikr so'rash; qolganlari o'z fikrini aytish yoki tushuntirish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "During your presentation, the audience looks confused. Which phrase helps you explain your idea differently?",
+      "options": [
+        "Let me put it another way.",
+        "That brings me to the end.",
+        "First of all, I'd like to say...",
+        "Moving on to my next slide..."
+      ],
+      "answer": 0,
+      "explanation": "'Let me put it another way' — fikrni boshqacha so'zlar bilan qayta tushuntirish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A presenter begins: \"Have you ever wondered how many hours a day you spend on news apps?\" Which technique is the presenter using?",
+      "options": [
+        "a summary of the main points of the talk",
+        "a source to support a statistic",
+        "a rhetorical question to engage the audience",
+        "a phrase to conclude the presentation"
+      ],
+      "answer": 2,
+      "explanation": "Javob kutilmaydigan savol — ritorik savol, tinglovchini jalb qilish usuli.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which response expresses strong disagreement politely?",
+      "options": [
+        "I couldn't agree more with what you've just said.",
+        "I'm afraid I see things quite differently.",
+        "You might have a point there.",
+        "That's partly true, I suppose."
+      ],
+      "answer": 1,
+      "explanation": "'I'm afraid I see things quite differently' — muloyim, ammo qat'iy e'tiroz; qolganlari to'liq yoki qisman rozilik.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"___ a recent survey, 60% of teenagers get their news from social media.\"",
+      "options": [
+        "In accordance",
+        "As regards to",
+        "Due to",
+        "According to"
+      ],
+      "answer": 3,
+      "explanation": "Manbaga tayanish 'According to...' bilan beriladi; 'due to' sabab bildiradi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

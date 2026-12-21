@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 455,
+  "topicName": "Lug'at: Fiction; Non-fiction; Phrasal verbs connected with reading and writing.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What do we call a book about a person's life written by that person?",
+      "options": [
+        "a biography",
+        "an encyclopedia",
+        "an autobiography",
+        "a novel"
+      ],
+      "answer": 2,
+      "explanation": "O'zi haqida o'zi yozgan kitob — autobiography; boshqa odam yozsa — biography.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A story set on a spaceship in the year 3000 is an example of...",
+      "options": [
+        "science fiction",
+        "historical fiction",
+        "romance",
+        "biography"
+      ],
+      "answer": 0,
+      "explanation": "Kelajak, kosmos, texnologiya — science fiction.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"If you don't know what a word means, ___ in a dictionary.\"",
+      "options": [
+        "write it out",
+        "make it up",
+        "cross it out",
+        "look it up"
+      ],
+      "answer": 3,
+      "explanation": "'Look up' — lug'at yoki ma'lumotnomadan qidirmoq.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"This isn't a true story — the writer ___ it all ___.\"",
+      "options": [
+        "looked / up",
+        "made / up",
+        "came / out",
+        "read / out"
+      ],
+      "answer": 1,
+      "explanation": "'Make up' — to'qib chiqarmoq, o'ylab topmoq.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these is NON-fiction?",
+      "options": [
+        "a cookbook",
+        "a fairy tale",
+        "a fantasy novel",
+        "a detective story"
+      ],
+      "answer": 0,
+      "explanation": "Retseptlar kitobi haqiqiy ma'lumot beradi — non-fiction; qolganlari to'qima asarlar.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Her new novel ___ next month — I can't wait to buy it.\"",
+      "options": [
+        "makes up",
+        "comes out",
+        "looks up",
+        "writes down"
+      ],
+      "answer": 1,
+      "explanation": "'Come out' — (kitob) nashr qilinmoq, chiqmoq.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"I didn't read the magazine carefully — I just ___ it while I was in the waiting room.\"",
+      "options": [
+        "read up on",
+        "wrote down",
+        "flicked through",
+        "filled in"
+      ],
+      "answer": 2,
+      "explanation": "'Flick through' — tez varaqlab ko'rmoq; 'read up on' — chuqur o'rganmoq, kontekstga zid.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A spy has 24 hours to stop an attack, and the story is full of tension and danger. What kind of book is it most likely to be?",
+      "options": [
+        "a horror story",
+        "a romance",
+        "a fantasy",
+        "a thriller"
+      ],
+      "answer": 3,
+      "explanation": "Josuslik, vaqt bosimi va hayajon — thriller; horror maqsadi qo'rqitish (g'ayritabiiy, dahshat).",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair contains one fiction genre and one non-fiction genre?",
+      "options": [
+        "thriller – horror",
+        "fantasy – biography",
+        "encyclopedia – atlas",
+        "romance – fairy tale"
+      ],
+      "answer": 1,
+      "explanation": "Fantasy — fiction, biography — non-fiction; boshqa juftliklar bir turga tegishli.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"The teacher asked Ana to ___ her story ___ to the whole class.\"",
+      "options": [
+        "read / up",
+        "write / back",
+        "read / out",
+        "look / through"
+      ],
+      "answer": 2,
+      "explanation": "'Read out' — ovoz chiqarib o'qib bermoq (boshqalarga).",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 329,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Useful inventions; Creating and inventing; Nouns ending in -ion.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"You use a ___ to wash plates and glasses automatically.\"",
+      "options": [
+        "dishwasher",
+        "washing machine",
+        "microwave",
+        "fridge"
+      ],
+      "answer": 0,
+      "explanation": "dishwasher — idish yuvish mashinasi; washing machine — kir yuvish mashinasi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"Alexander Fleming ___ penicillin in 1928.\"",
+      "options": [
+        "invented",
+        "designed",
+        "built",
+        "discovered"
+      ],
+      "answer": 3,
+      "explanation": "Penitsillin tabiatda mavjud bo'lgan, Fleming uni kashf qilgan — discover; invent — yangi narsa yaratish.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the noun from the verb \"invent\"?",
+      "options": [
+        "inventation",
+        "inventment",
+        "invention",
+        "inventance"
+      ],
+      "answer": 2,
+      "explanation": "invent + -ion = invention.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the noun from the verb \"decide\"?",
+      "options": [
+        "decidion",
+        "decision",
+        "decidation",
+        "decisement"
+      ],
+      "answer": 1,
+      "explanation": "decide → decision: -de -sion ga aylanadi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"With ___ in your car, you don't need a paper map.\"",
+      "options": [
+        "a remote control",
+        "a solar panel",
+        "a microwave oven",
+        "satellite navigation"
+      ],
+      "answer": 3,
+      "explanation": "Satellite navigation (GPS) yo'l ko'rsatadi, xarita kerak bo'lmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The engineers ___ the design of the car many times until it was perfect.\"",
+      "options": [
+        "improved",
+        "invented",
+        "discovered",
+        "explored"
+      ],
+      "answer": 0,
+      "explanation": "Mavjud dizaynni yaxshilash — improve; invent/discover yangi narsa uchun ishlatiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which noun is spelled correctly? (verb: describe)",
+      "options": [
+        "describtion",
+        "description",
+        "descripsion",
+        "describion"
+      ],
+      "answer": 1,
+      "explanation": "describe → description: b → p ga o'zgaradi va -tion qo'shiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"The ___ of the telephone changed communication forever.\"",
+      "options": [
+        "invent",
+        "inventor",
+        "invention",
+        "inventive"
+      ],
+      "answer": 2,
+      "explanation": "the ... of ... — ot kerak, ma'nosi narsa (ixtiro): invention; inventor — shaxs.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"A person who creates new machines is an ___, and the new machine is an ___.\"",
+      "options": [
+        "invention / inventor",
+        "inventive / inventor",
+        "inventor / invention",
+        "investor / invention"
+      ],
+      "answer": 2,
+      "explanation": "Shaxs — inventor (-or), narsa — invention (-ion).",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which -ion noun means \"a group of similar things that someone keeps, for example stamps\"?",
+      "options": [
+        "collection",
+        "correction",
+        "connection",
+        "direction"
+      ],
+      "answer": 0,
+      "explanation": "collect (yig'moq) → collection (to'plam).",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

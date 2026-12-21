@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 392,
+  "topicName": "Physical well-being: Learning some basics of first aid.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Someone has burnt their hand on a hot pan. What should you do first?",
+      "options": [
+        "Put some ice directly on the burn for an hour",
+        "Cover it with butter or oil",
+        "Hold it under cool running water",
+        "Burst any blisters immediately"
+      ],
+      "answer": 2,
+      "explanation": "Kuyishni darhol salqin oqar suv ostida sovutish kerak; muz, yog' va pufakchani yorish zarar beradi.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person has a nosebleed. What is the correct advice?",
+      "options": [
+        "Tilt your head back and swallow the blood",
+        "Lie down flat on your back and look up at the ceiling",
+        "Blow your nose hard to clear the blood",
+        "Lean forward and pinch the soft part of the nose"
+      ],
+      "answer": 3,
+      "explanation": "Burun qonaganda oldinga engashib, burunning yumshoq qismini qisib turish kerak; boshni orqaga tashlash noto'g'ri.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone is unconscious but breathing normally. You should put them in the ___ position.",
+      "options": [
+        "recovery",
+        "sitting",
+        "standing",
+        "rescue"
+      ],
+      "answer": 0,
+      "explanation": "Hushsiz, lekin nafas olayotgan odam yon tomonga — recovery position holatiga yotqiziladi.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A friend has twisted her ankle and it is swollen. Which is the best advice?",
+      "options": [
+        "Walk on it a lot so it doesn't get stiff",
+        "Rest it, put something cold on it and raise it",
+        "Rub it very hard for a long time to make the swelling go down",
+        "Put a hot water bottle on it straight away"
+      ],
+      "answer": 1,
+      "explanation": "Burilgan to'piqqa dam berish, sovuq narsa qo'yish va oyoqni ko'tarib qo'yish tavsiya etiladi.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A man has a deep cut on his arm and it is bleeding a lot. What should you do?",
+      "options": [
+        "Wash the wound with hot soapy water first",
+        "Keep the arm hanging down below the heart",
+        "Leave it uncovered so the air can dry it",
+        "Press firmly on the wound with a clean cloth"
+      ],
+      "answer": 3,
+      "explanation": "Kuchli qon ketishini to'xtatish uchun jarohatni toza mato bilan qattiq bosib turish kerak.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a small box with bandages and other things for treating injuries.",
+      "options": [
+        "first-aid kit",
+        "waiting room",
+        "health centre",
+        "prescription"
+      ],
+      "answer": 0,
+      "explanation": "Bint va boshqa vositalar saqlanadigan quti — first-aid kit (dori qutisi).",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Why is it important to check that the area is safe before you help an injured person?",
+      "options": [
+        "So that the person can stand up quickly",
+        "So that you don't get hurt yourself",
+        "Because the ambulance needs a clear road",
+        "Because you must always move the person"
+      ],
+      "answer": 1,
+      "explanation": "Yordam beruvchi o'zi ham jabrlanmasligi uchun avval xavfsizlikni tekshiradi.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A child is choking and cannot speak, cough or breathe. What should a first aider do?",
+      "options": [
+        "Give the child a glass of water to drink",
+        "Tell the child to lie down and keep still",
+        "Give firm back blows between the shoulder blades",
+        "Wait to see if the problem goes away"
+      ],
+      "answer": 2,
+      "explanation": "Nafas yo'li tiqilganda kurakning o'rtasiga qattiq urish (back blows) tavsiya etiladi; suv berish xavfli.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When you call the emergency services, what is the MOST important information to give?",
+      "options": [
+        "Where you are and what has happened",
+        "Your date of birth and your job",
+        "The name of the person's family doctor",
+        "How long you have known the injured person"
+      ],
+      "answer": 0,
+      "explanation": "Tez yordam xizmati uchun eng muhimi — manzil va nima sodir bo'lgani.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these is a MYTH (a wrong idea) about first aid?",
+      "options": [
+        "You should call for help in a serious emergency",
+        "You should keep an injured person warm and calm",
+        "You should wash your hands before treating a cut",
+        "You should put butter on a burn"
+      ],
+      "answer": 3,
+      "explanation": "Kuyishga yog' surtish noto'g'ri tushuncha: u issiqni ushlab qoladi va infeksiya xavfini oshiradi.",
+      "source": "Gateway B1, Unit 4 Life skills (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 56,
+  "topicName": "Shaxs-son qo'shimchalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Biz kecha kinoga bordik' gapidagi fe'lda -k qo'shimchasi qaysi shaxs-sonni bildiradi?",
+      "options": [
+        "I shaxs birlik",
+        "II shaxs ko'plik",
+        "III shaxs ko'plik",
+        "I shaxs ko'plik"
+      ],
+      "answer": 3,
+      "explanation": "bor-di-k: -k qo'shimchasi 'biz' bilan moslashadi, ya'ni I shaxs ko'plik.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega bilan kesim shaxs-sonda moslashmagan?",
+      "options": [
+        "Sen ertaga ertaroq kelaman.",
+        "Biz ertaga ertaroq kelamiz.",
+        "Siz ertaga ertaroq kelasiz.",
+        "Men ertaga ertaroq kelaman."
+      ],
+      "answer": 0,
+      "explanation": "'Sen' II shaxs birlik, kesim esa -man (I shaxs birlik) bilan kelgan; to'g'risi: 'Sen kelasan'.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bordim' va 'boraman' fe'llaridagi I shaxs birlik qo'shimchalarini toping.",
+      "options": [
+        "-di va -a",
+        "-im va -an",
+        "-m va -man",
+        "-dim va -aman"
+      ],
+      "answer": 2,
+      "explanation": "bor-di-m va bor-a-man: -di va -a zamon qo'shimchalari, shaxs-sonni esa -m va -man bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi fe'lda shaxs-son maxsus qo'shimchasiz (nol ko'rsatkich bilan) ifodalangan?",
+      "options": [
+        "keldim",
+        "keldi",
+        "kelding",
+        "keldik"
+      ],
+      "answer": 1,
+      "explanation": "III shaxs birlikda alohida shaxs-son qo'shimchasi yo'q: kel-di; qolganlarida -m, -ng, -k bor.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ko'plik shakli bir shaxsga nisbatan hurmat ma'nosida qo'llangan?",
+      "options": [
+        "Dadam ishdan endi qaytdilar.",
+        "Bolalar ishdan endi qaytdi.",
+        "O'quvchilar maktabga keldilar.",
+        "Biz ishdan endi qaytdik."
+      ],
+      "answer": 0,
+      "explanation": "Ega birlikda ('dadam'), kesim esa -lar bilan — bu hurmat ma'nosini bildiradi; boshqa gaplarda ega haqiqatan ko'plikda.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ertaga sizlarga albatta qo'ng'iroq qilaman' gapida qatnashmagan ega qaysi?",
+      "options": [
+        "siz",
+        "men",
+        "u",
+        "biz"
+      ],
+      "answer": 1,
+      "explanation": "Kesimdagi -man qo'shimchasi I shaxs birlikni bildiradi, demak ega — 'men'.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Sizlar bu masalani to'g'ri ...' gapini mos shakl bilan to'ldiring.",
+      "options": [
+        "yechdik",
+        "yechding",
+        "yechdingiz",
+        "yechdim"
+      ],
+      "answer": 2,
+      "explanation": "'Sizlar' II shaxs ko'plik, unga -ngiz qo'shimchasi mos keladi: yech-di-ngiz.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi fe'l I shaxs ko'plikda emas?",
+      "options": [
+        "o'qidik",
+        "o'qiymiz",
+        "o'qiyapmiz",
+        "o'qidingiz"
+      ],
+      "answer": 3,
+      "explanation": "-ngiz II shaxs ko'plik qo'shimchasi; -k va -miz esa I shaxs ko'plikni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zdagi -siz qo'shimchasi shaxs-son qo'shimchasi emas?",
+      "options": [
+        "kelasiz",
+        "uysiz",
+        "o'qiysiz",
+        "yozasiz"
+      ],
+      "answer": 1,
+      "explanation": "'Uysiz' — otga qo'shilib 'uyi yo'q' ma'noli sifat yasagan; qolganlarida -siz II shaxs ko'plikni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda 'kelmoq' fe'lining -di shakli shaxs-son bo'yicha to'g'ri o'zgargan?",
+      "options": [
+        "keldiman, keldisan, keldi, keldimiz, keldisiz",
+        "keldim, kelding, keldi, keldimiz, keldingiz",
+        "keldim, kelding, keldi, keldik, keldingiz",
+        "keldim, keldisan, keldi, keldik, keldisiz"
+      ],
+      "answer": 2,
+      "explanation": "-di shakli -m, -ng, -k, -ngiz qo'shimchalarini oladi; -man, -san, -miz, -siz unga qo'shilmaydi.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

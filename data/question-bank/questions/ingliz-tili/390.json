@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 390,
+  "topicName": "Grammatika: Present perfect with just, yet, already; Present perfect and past simple.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Don't call Mum now — she has ___ gone to bed.",
+      "options": [
+        "yet",
+        "just",
+        "ever",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "just — hozirgina sodir bo'lgan ish; u has va V3 orasida turadi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Have you finished your homework ___?",
+      "options": [
+        "already",
+        "just",
+        "yet",
+        "still"
+      ],
+      "answer": 2,
+      "explanation": "Savol gapda 'hali/allaqachon' ma'nosida gap oxirida yet ishlatiladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I don't need any more medicine. I've ___ taken two tablets this morning.",
+      "options": [
+        "yet",
+        "ever",
+        "never",
+        "already"
+      ],
+      "answer": 3,
+      "explanation": "already — kutilganidan oldin bajarilgan ish; darak gapda has/have va V3 orasida turadi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ my ankle when I was playing basketball last week.",
+      "options": [
+        "hurt",
+        "have hurt",
+        "have been hurting",
+        "had hurt"
+      ],
+      "answer": 0,
+      "explanation": "last week — tugagan o'tmish vaqti, shuning uchun Past simple ishlatiladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is Dan still in hospital? B: No, he ___ home yesterday.",
+      "options": [
+        "has come",
+        "has just come",
+        "came",
+        "comes"
+      ],
+      "answer": 2,
+      "explanation": "yesterday aniq o'tgan vaqt bo'lgani uchun Present perfect emas, Past simple (came) kerak.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "The doctor has called me back yet.",
+        "The doctor hasn't called yet me back.",
+        "The doctor has yet called me back.",
+        "The doctor hasn't called me back yet."
+      ],
+      "answer": 3,
+      "explanation": "yet inkor gapda gap oxirida keladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I have seen this film last night.",
+        "I've already seen this film.",
+        "I saw this film last night.",
+        "I've just seen this film."
+      ],
+      "answer": 0,
+      "explanation": "last night kabi aniq o'tgan vaqt bilan Present perfect ishlatilmaydi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___ you ever ___ stitches? B: Yes, I have. I ___ them when I cut my hand in 2022.",
+      "options": [
+        "Did / have / got",
+        "Have / had / got",
+        "Have / had / have got",
+        "Did / have / have got"
+      ],
+      "answer": 1,
+      "explanation": "Tajriba haqida savol Present perfect bilan, aniq vaqt (in 2022) haqidagi tafsilot esa Past simple bilan beriladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "We ___ to the new health centre three times so far, but we ___ there last month.",
+      "options": [
+        "went / haven't gone",
+        "have been / haven't gone",
+        "went / didn't go",
+        "have been / didn't go"
+      ],
+      "answer": 3,
+      "explanation": "so far — hozirgacha (Present perfect), last month — tugagan vaqt (Past simple).",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sam started reading the leaflet, but he is still reading it now. Which sentence describes this?",
+      "options": [
+        "Sam has already finished reading the leaflet.",
+        "Sam has just finished reading the leaflet.",
+        "Sam hasn't finished reading the leaflet yet.",
+        "Sam has finished reading the leaflet yet."
+      ],
+      "answer": 2,
+      "explanation": "Ish hali tugamagan: inkor + yet; yet tasdiq gapda ishlatilmaydi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 93,
+  "topicName": "Uyushiq bo'laklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Bog'da olma, o'rik, gilos pishdi' gapidagi uyushiq bo'laklar qaysi?",
+      "options": [
+        "olma, o'rik, gilos — uyushiq kesimlar",
+        "olma, o'rik, gilos — uyushiq egalar",
+        "bog'da, pishdi — uyushiq hollar",
+        "olma, pishdi — uyushiq bo'laklar"
+      ],
+      "answer": 1,
+      "explanation": "Olma, o'rik, gilos bir xil so'roqqa (nima?) javob beradi va bitta kesimga (pishdi) bog'lanadi — uyushiq egalar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bolalar kuldi, sakradi, o'ynadi' gapida qaysi bo'laklar uyushgan?",
+      "options": [
+        "egalar",
+        "to'ldiruvchilar",
+        "hollar",
+        "kesimlar"
+      ],
+      "answer": 3,
+      "explanation": "Kuldi, sakradi, o'ynadi — bitta egaga (bolalar) bog'langan, nima qildi? so'rog'iga javob beruvchi uyushiq kesimlar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Ukam rasm chizdi va she'r yodladi.",
+        "Ukam rasm chizdi, va she'r yodladi.",
+        "Ukam, rasm chizdi va she'r yodladi.",
+        "Ukam rasm chizdi va, she'r yodladi."
+      ],
+      "answer": 0,
+      "explanation": "Uyushiq bo'laklar 'va' bog'lovchisi bilan bog'langanda ular orasiga vergul qo'yilmaydi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda takroriy bog'lovchili uyushiq bo'laklar to'g'ri ajratilgan?",
+      "options": [
+        "U goh, kulib goh yig'lab gapirardi.",
+        "U, goh kulib goh yig'lab gapirardi.",
+        "U goh kulib, goh yig'lab gapirardi.",
+        "U goh kulib goh, yig'lab gapirardi."
+      ],
+      "answer": 2,
+      "explanation": "Takrorlanuvchi bog'lovchilar (goh... goh) bilan kelgan uyushiq bo'laklar orasiga, ikkinchi bog'lovchidan oldin vergul qo'yiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda zidlov bog'lovchisi bilan bog'langan uyushiq bo'laklar to'g'ri yozilgan?",
+      "options": [
+        "Xona kichik, ammo yorug' edi.",
+        "Xona kichik ammo, yorug' edi.",
+        "Xona, kichik ammo yorug' edi.",
+        "Xona kichik ammo yorug', edi."
+      ],
+      "answer": 0,
+      "explanation": "Zidlov bog'lovchilari (ammo, lekin, biroq) bilan bog'langan uyushiq bo'laklarda bog'lovchidan oldin vergul qo'yiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda uyushiq to'ldiruvchilar bor?",
+      "options": [
+        "Men do'konga borib, kerakli narsalarni oldim.",
+        "Men daftar, qalam va o'chirg'ich sotib oldim.",
+        "Men kecha va bugun do'konga bordim.",
+        "Akam va men do'konga bordik."
+      ],
+      "answer": 1,
+      "explanation": "Daftar, qalam, o'chirg'ich — nimani? so'rog'iga javob berib, 'sotib oldim' kesimiga bog'langan uyushiq to'ldiruvchilar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Umumlashtiruvchi so'z uyushiq bo'laklardan oldin kelgan gapni to'g'ri yozing.",
+      "options": [
+        "Stolda hamma o'quv qurollari bor — kitob, daftar: ruchka.",
+        "Stolda hamma o'quv qurollari bor, kitob, daftar, ruchka.",
+        "Stolda hamma o'quv qurollari bor; kitob: daftar, ruchka.",
+        "Stolda hamma o'quv qurollari bor: kitob, daftar, ruchka."
+      ],
+      "answer": 3,
+      "explanation": "Umumlashtiruvchi so'z (hamma o'quv qurollari) uyushiq bo'laklardan oldin kelsa, undan keyin ikki nuqta qo'yiladi, uyushiq bo'laklar vergul bilan ajratiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Umumlashtiruvchi so'z uyushiq bo'laklardan keyin kelganda qaysi tinish belgisi qo'yiladi?",
+      "options": [
+        "Qish, bahor, yoz, kuz — barcha fasllar go'zal.",
+        "Qish, bahor, yoz, kuz: barcha fasllar go'zal.",
+        "Qish, bahor, yoz, kuz, barcha fasllar go'zal.",
+        "Qish bahor yoz kuz — barcha, fasllar go'zal."
+      ],
+      "answer": 0,
+      "explanation": "Uyushiq bo'laklar umumlashtiruvchi so'zdan oldin kelsa, umumlashtiruvchi so'z oldidan tire qo'yiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda uyushiq bo'lak yo'q?",
+      "options": [
+        "U tez va aniq javob berdi.",
+        "Bog'da olma va nok pishdi.",
+        "Akamning do'sti bizga yangi kitob berdi.",
+        "U kitob va jurnallarni o'qidi."
+      ],
+      "answer": 2,
+      "explanation": "Bu gapdagi bo'laklarning hech biri bir xil so'roqqa javob berib, bir xil bo'lakka teng bog'lanmagan; boshqa gaplarda uyushiq hol, ega, to'ldiruvchi bor.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi XATO qo'yilgan?",
+      "options": [
+        "Ham ukam, ham singlim bayramga tayyorlandi.",
+        "Xona tor, lekin juda toza edi.",
+        "Bozordan olma, uzum, anor oldik.",
+        "Dam olish kuni biz kitob o'qidik, va kino ko'rdik."
+      ],
+      "answer": 3,
+      "explanation": "'Va' bog'lovchisi bilan bog'langan uyushiq kesimlar orasiga vergul qo'yilmaydi: o'qidik va kino ko'rdik.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

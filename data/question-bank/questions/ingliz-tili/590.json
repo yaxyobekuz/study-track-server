@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 590,
+  "topicName": "Gapirish: A school trip; Describing a past event; Extreme art; Team game. | Exam success: Describing past events.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Describing a school trip: \"We arrived at the museum at nine. ___ we had looked at the sculptures, we went up to the painting gallery.\"",
+      "options": [
+        "After",
+        "During",
+        "Then",
+        "While"
+      ],
+      "answer": 0,
+      "explanation": "\"After\" + ergash gap (past perfect) avval sodir bo'lgan ishni bildiradi; \"during\" dan keyin ot keladi, \"then\" gaplarni bunday bog'lamaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct form: \"While we ___ around the exhibition, the fire alarm suddenly went off.\"",
+      "options": [
+        "walked",
+        "were walking",
+        "had walked",
+        "have walked"
+      ],
+      "answer": 1,
+      "explanation": "Davom etayotgan fon harakat past continuous bilan, uni bo'lgan qisqa voqea past simple bilan beriladi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a speaking exam you are asked to describe a school trip you went on. Which answer follows the task best?",
+      "options": [
+        "Describe a trip you are planning for next year, using going to and will",
+        "List the places you visited using single words, without any sentences",
+        "Say where and when you went, what happened and how you felt, using past tenses",
+        "Talk about school trips in general, using only the present simple"
+      ],
+      "answer": 2,
+      "explanation": "Topshiriq o'tgan voqeani tasvirlashni so'raydi: qayer, qachon, nima bo'ldi, qanday his qildingiz — o'tgan zamonlarda.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Describing an extreme art show you visited: \"The installation was made of real rubbish, and at first I was quite ___ by it.\"",
+      "options": [
+        "disgusting",
+        "disgust",
+        "disgustingly",
+        "disgusted"
+      ],
+      "answer": 3,
+      "explanation": "Insonning his-tuyg'usi -ed sifat bilan beriladi (I was disgusted); -ing narsaning o'zini tasvirlaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A friend tells you: \"Last summer I saw an artist paint a huge picture with his feet!\" Which reply keeps the conversation going best?",
+      "options": [
+        "Really? What did it look like in the end?",
+        "Yes, I am agree with you completely.",
+        "I'm going to see a film next summer.",
+        "No, it isn't a picture of my feet."
+      ],
+      "answer": 0,
+      "explanation": "Qiziqish bildirib, o'tgan voqea haqida qo'shimcha savol berish suhbatni davom ettiradi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a team game your group must agree on one answer. Which phrase is best for inviting a quiet teammate to give an opinion?",
+      "options": [
+        "Be quiet, I'm talking now.",
+        "I've decided, so that's it.",
+        "What do you reckon, Ali?",
+        "That's what I said before."
+      ],
+      "answer": 2,
+      "explanation": "\"What do you reckon?\" — sherikni fikr bildirishga taklif qiladigan norasmiy ibora; qolganlari suhbatni to'xtatadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are describing a trip. The bus left BEFORE your group reached the station. Which sentence describes this correctly?",
+      "options": [
+        "When we reached the station, the bus left.",
+        "When we reached the station, the bus had already left.",
+        "When we had reached the station, the bus was leaving.",
+        "When we reached the station, the bus has already left."
+      ],
+      "answer": 1,
+      "explanation": "Avvalroq tugagan harakat past perfect (had already left) bilan beriladi; past simple ikki harakatni ketma-ket deb ko'rsatadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Describing the trip, you report the guide's words: \"You can't take photos here.\" Which sentence is correct?",
+      "options": [
+        "The guide said us we can't take photos here.",
+        "The guide told that we couldn't take photos there.",
+        "The guide told us we can't take photos here.",
+        "The guide told us we couldn't take photos there."
+      ],
+      "answer": 3,
+      "explanation": "\"Tell\" dan keyin kishi (us) keladi, zamon orqaga suriladi (can't → couldn't), here → there ga o'zgaradi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which underlined part of this spoken answer is WRONG? \"Last year our class (A) went to Samarkand. We (B) were visiting the Registan when our teacher (C) was suddenly calling us, so we (D) ran back to the bus.\"",
+      "options": [
+        "(A) went",
+        "(B) were visiting",
+        "(C) was suddenly calling",
+        "(D) ran"
+      ],
+      "answer": 2,
+      "explanation": "To'satdan sodir bo'lgan qisqa voqea past simple bilan beriladi: our teacher suddenly called us.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best way to describe your reaction to an extreme art show?",
+      "options": [
+        "I found the show very amazing.",
+        "I found the show absolutely amazing.",
+        "I was absolutely amazing by the show.",
+        "The show was absolutely amazed."
+      ],
+      "answer": 1,
+      "explanation": "\"Amazing\" kuchli (extreme) sifat — \"absolutely\" bilan ishlatiladi, \"very\" bilan emas; narsa -ing bilan tasvirlanadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

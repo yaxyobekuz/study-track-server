@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 639,
+  "topicName": "O'qish: Working life (video); What do you want from work?; An opinion essay.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text. 'A recent survey of 2,000 people aged 18–25 found that salary was not their top priority. 41% said they most wanted a job that gave them a sense of purpose, while 32% put flexible hours first. Only 19% named a high salary as the most important factor. The same people expected to change jobs at least five times before the age of 35.' According to the text, which statement is true?",
+      "options": [
+        "Most young people want a high salary above all",
+        "More people chose flexible hours than a high salary",
+        "Over half chose a sense of purpose as most important",
+        "Most expected to stay in one job until they were 35"
+      ],
+      "answer": 1,
+      "explanation": "32% moslashuvchan vaqtni, 19% yuqori maoshni tanlagan; 41% yarmidan kam.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. 'Mark's job as a games tester sounds like a dream, but the reality is less glamorous. He often plays the same level hundreds of times to track down bugs, and during busy periods he puts in twelve-hour days.' What does 'track down' mean here?",
+      "options": [
+        "create them on purpose",
+        "ignore completely",
+        "report to a manager",
+        "find after searching"
+      ],
+      "answer": 3,
+      "explanation": "'Track down' — qidirib topmoq: u xatolarni topish uchun bir bosqichni yuzlab marta o'ynaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. 'Mark's job as a games tester sounds like a dream, but the reality is less glamorous. He often plays the same level hundreds of times to track down bugs, and during busy periods he puts in twelve-hour days.' What is the writer's main point?",
+      "options": [
+        "A job that looks fun can be repetitive and tiring",
+        "Games testers earn more money than most other workers",
+        "Mark is planning to look for a different job",
+        "Playing video games is a good way to relax"
+      ],
+      "answer": 0,
+      "explanation": "'Sounds like a dream, but...' — qiziqarli ko'ringan ish aslida bir xil va charchatuvchi; maosh yoki ish almashtirish haqida gap yo'q.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an opinion essay, where should the writer normally state their opinion clearly?",
+      "options": [
+        "Only in the very last sentence of the whole essay",
+        "In every paragraph, but without any reasons",
+        "In the introduction and again in the conclusion",
+        "Nowhere, because an essay should stay neutral"
+      ],
+      "answer": 2,
+      "explanation": "Fikr-mulohaza inshosida fikr kirishda aytiladi va xulosada qayta ta'kidlanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the paragraph. 'Some people argue that working from home makes employees lazy. However, studies show that remote workers often put in longer hours than office staff. Therefore, ...' Which ending best completes the paragraph?",
+      "options": [
+        "employees should always be made to work in offices.",
+        "studies about work are rarely very reliable.",
+        "the claim that home working reduces effort seems unjustified.",
+        "most people become lazy when they are at home."
+      ],
+      "answer": 2,
+      "explanation": "'However' qarshi dalil keltiradi, 'Therefore' undan mantiqiy xulosa chiqaradi: dangasalik haqidagi da'vo asossiz.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which linker introduces an opposing view in an opinion essay?",
+      "options": [
+        "On the other hand,",
+        "Furthermore, in addition to this,",
+        "In addition,",
+        "For instance,"
+      ],
+      "answer": 0,
+      "explanation": "'On the other hand' qarama-qarshi fikrni kiritadi; qolganlari qo'shimcha yoki misol keltiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text. 'When Leila left her well-paid banking job to become a primary school teacher, her friends thought she would regret it. Three years on, she earns half as much, but she says she no longer counts the hours until Friday.' What can we infer about Leila?",
+      "options": [
+        "She regrets leaving her job in banking",
+        "She works fewer hours than she used to",
+        "Her friends have also become teachers",
+        "She finds her new job more satisfying"
+      ],
+      "answer": 3,
+      "explanation": "'No longer counts the hours until Friday' — ishidan zavq oladi; ish soatlari haqida ma'lumot yo'q.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract from an opinion essay. 'It is often said that money is the main reason people work. While a decent salary is undoubtedly important, I would argue that it rarely keeps people in a job they dislike. Recognition, good colleagues and opportunities to learn are what make most people stay.' What is the writer's opinion?",
+      "options": [
+        "Money is the main reason why people work",
+        "Pay matters, but other factors keep people in jobs",
+        "Salaries are not really important to most workers at all",
+        "People usually stay in jobs they dislike"
+      ],
+      "answer": 1,
+      "explanation": "Muallif maosh muhimligini tan oladi ('While...'), lekin odamlarni ishda e'tirof, hamkasblar va o'rganish ushlab turadi, deydi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An opinion essay begins: 'Should teenagers have part-time jobs? In my view, a few hours of work a week can be extremely beneficial.' Which sentence best begins the next paragraph?",
+      "options": [
+        "Firstly, a part-time job teaches young people to manage money.",
+        "In conclusion, teenagers should not work at all.",
+        "To sum up, both sides of the argument have equally good points.",
+        "Dear Sir, I am writing to you about part-time jobs."
+      ],
+      "answer": 0,
+      "explanation": "Kirishdan keyingi paragraf muallif fikrini qo'llab-quvvatlovchi birinchi dalil bilan boshlanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the sentence: 'The pay is modest, but the job offers plenty of security.' What does the writer suggest?",
+      "options": [
+        "The pay is high and the job is also very safe",
+        "The job is dangerous but extremely well paid for everyone",
+        "The pay is not high, but the job is unlikely to be lost",
+        "The job is temporary and also badly paid"
+      ],
+      "answer": 2,
+      "explanation": "'Modest' — kamtarona (yuqori emas), 'security' — ish joyini yo'qotmaslik kafolati.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

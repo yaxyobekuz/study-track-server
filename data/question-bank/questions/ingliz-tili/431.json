@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 431,
+  "topicName": "Grammatika: Modal verbs of obligation, prohibition and advice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You ________ use your phone during the exam. It's against the rules.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "shouldn't to",
+        "needn't to"
+      ],
+      "answer": 1,
+      "explanation": "Taqiq (qoidaga zid) — mustn't.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomorrow is Saturday, so I ________ get up early. I can stay in bed until ten.",
+      "options": [
+        "mustn't",
+        "didn't have to",
+        "must",
+        "don't have to"
+      ],
+      "answer": 3,
+      "explanation": "don't have to — zarurat yo'q; mustn't esa taqiqni bildiradi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You look really tired. You ________ go to bed earlier.",
+      "options": [
+        "should",
+        "must to",
+        "have",
+        "shouldn't"
+      ],
+      "answer": 0,
+      "explanation": "Maslahat — should + fe'l (to'siz).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At my old school, we ________ wear a uniform every day.",
+      "options": [
+        "must",
+        "musted",
+        "had to",
+        "have to"
+      ],
+      "answer": 2,
+      "explanation": "must ning o'tgan zamon shakli yo'q; o'tgan majburiyat — had to.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "________ wear a suit at your new job?",
+      "options": [
+        "Have you to",
+        "Must you to",
+        "Do you must",
+        "Do you have to"
+      ],
+      "answer": 3,
+      "explanation": "have to so'roq shaklini do yordamchisi bilan yasaydi: Do you have to...?",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"You don't have to tell Jack.\" What does this mean?",
+      "options": [
+        "It is forbidden to tell Jack.",
+        "It isn't necessary to tell Jack, but you can.",
+        "It is a good idea to tell Jack.",
+        "It is necessary to tell Jack."
+      ],
+      "answer": 1,
+      "explanation": "don't have to — majburiy emas; taqiq ma'nosi mustn't da.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You ought ________ apologise to her for being late.",
+      "options": [
+        "to",
+        "for",
+        "that",
+        "so"
+      ],
+      "answer": 0,
+      "explanation": "ought dan keyin to + fe'l keladi: ought to apologise.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "He musts finish it today.",
+        "You don't must smoke in this room.",
+        "She has to work on Saturdays.",
+        "We should to leave now."
+      ],
+      "answer": 2,
+      "explanation": "must ga -s qo'shilmaydi, inkori mustn't, should dan keyin to kelmaydi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Next year we ________ take an important exam, so we're studying hard.",
+      "options": [
+        "will must",
+        "will have to",
+        "must to",
+        "are must"
+      ],
+      "answer": 1,
+      "explanation": "Kelasi zamondagi majburiyat — will have to (will must bo'lmaydi).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A sign says: NO PARKING. What does it mean?",
+      "options": [
+        "You don't have to park here.",
+        "You should park here.",
+        "You needn't park here.",
+        "You mustn't park here."
+      ],
+      "answer": 3,
+      "explanation": "Belgi taqiqni bildiradi — mustn't.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

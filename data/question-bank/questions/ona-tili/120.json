@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 120,
+  "topicName": "Takrorlash: Punktuatsiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Asar nomi qaysi gapda to'g'ri yozilgan?",
+      "options": [
+        "Men O'tkan kunlar romanini, o'qidim.",
+        "Men «O'tkan kunlar romanini» o'qidim.",
+        "Men (O'tkan kunlar) romanini o'qidim.",
+        "Men «O'tkan kunlar» romanini o'qidim."
+      ],
+      "answer": 3,
+      "explanation": "Asar nomi qo'shtirnoq ichida yoziladi, «roman» kabi turdosh ot esa qo'shtirnoqdan tashqarida qoladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap oxiriga undov belgisi qo'yiladi?",
+      "options": [
+        "Ertaga qaysi fandan imtihon",
+        "Bugun havo bulutli",
+        "Qanday ajoyib kun",
+        "U kim bilan kelganini so'radim"
+      ],
+      "answer": 2,
+      "explanation": "Kuchli his-hayajonni ifodalovchi («Qanday ...») gap undov gap bo'lib, oxiriga undov belgisi qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda nuqtali vergul o'rinli qo'llangan?",
+      "options": [
+        "Men; kitob o'qidim va dars tayyorladim.",
+        "Bahorda dalalar yashillanadi, daraxtlar gullaydi; kuzda esa bog'lar mevaga to'ladi.",
+        "Olma; nok va uzum pishib yetildi.",
+        "Qachon kelasan; deb so'radi u mendan."
+      ],
+      "answer": 1,
+      "explanation": "Bog'lovchisiz qo'shma gapning yirik qismlari ichida vergul bo'lsa, qismlar o'zaro nuqtali vergul bilan ajratiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega va kesim orasiga tire qo'yilishi kerak?",
+      "options": [
+        "Paxta ( ) bizning boyligimiz.",
+        "U ( ) mening akam.",
+        "Bu bog' ( ) juda katta.",
+        "Akam ( ) kecha keldi."
+      ],
+      "answer": 0,
+      "explanation": "Ega va kesim bosh kelishikdagi ot bilan ifodalansa, ular orasiga tire qo'yiladi; ega olmosh, kesim sifat yoki fe'l bo'lsa, tire qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qavs qaysi gapda to'g'ri ishlatilgan?",
+      "options": [
+        "Alisher (Navoiy) 1441–1501 buyuk shoir va mutafakkir edi.",
+        "Alisher Navoiy 1441–(1501) buyuk shoir va mutafakkir edi.",
+        "(Alisher Navoiy 1441–1501) buyuk shoir va mutafakkir edi.",
+        "Alisher Navoiy (1441–1501) buyuk shoir va mutafakkir edi."
+      ],
+      "answer": 3,
+      "explanation": "Asosiy fikrga qo'shimcha ma'lumot (bu yerda yashagan yillari) qavs ichida beriladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Takroriy bog'lovchili uyushiq bo'laklar qatnashgan qaysi gapda vergul to'g'ri qo'yilgan?",
+      "options": [
+        "U ham, kitob ham gazeta o'qidi.",
+        "U ham kitob, ham gazeta o'qidi.",
+        "U, ham kitob ham gazeta o'qidi.",
+        "U ham kitob ham, gazeta o'qidi."
+      ],
+      "answer": 1,
+      "explanation": "Takroriy bog'lovchi (ham ... ham) bilan bog'langan uyushiq bo'laklarda vergul ikkinchi bog'lovchidan oldin qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'liq to'g'ri qo'yilgan?",
+      "options": [
+        "Albatta, men «Kecha va kunduz» romanini o'qiganman.",
+        "Albatta men, «Kecha va kunduz» romanini o'qiganman.",
+        "Albatta, men «Kecha va kunduz romanini» o'qiganman.",
+        "Albatta, men, «Kecha va kunduz» romanini o'qiganman."
+      ],
+      "answer": 0,
+      "explanation": "Kirish so'z (albatta) vergul bilan ajratiladi, ega (men) kesimdan ajratilmaydi, asar nomi esa turdosh ot qo'shilmagan holda qo'shtirnoqqa olinadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ikki nuqta xato qo'yilgan?",
+      "options": [
+        "Sumkamda uch narsa bor: kitob, daftar, qalam.",
+        "Bir narsani bilaman: mehnat hech qachon zoe ketmaydi.",
+        "Biz: ertaga sayohatga chiqamiz.",
+        "Daraxt ekishning foydasi katta: u havoni tozalaydi."
+      ],
+      "answer": 2,
+      "explanation": "Sodda gapda ega va kesim orasiga ikki nuqta qo'yilmaydi; qolgan gaplarda ikki nuqta umumlashtiruvchi so'zdan keyin yoki izohlovchi qism oldidan to'g'ri qo'llangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Hurmatli ustoz biz sizni hech qachon unutmaymiz chunki siz bizga bilim berdingiz» gapida nechta tinish belgisi tushirib qoldirilgan?",
+      "options": [
+        "3 ta",
+        "2 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "answer": 0,
+      "explanation": "Undalmadan (Hurmatli ustoz) keyin vergul, «chunki» oldidan vergul va gap oxirida tugallovchi belgi kerak — jami 3 ta.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Undov mazmunidagi ko'chirma gap qaysi variantda to'g'ri yozilgan?",
+      "options": [
+        "«Qanday baxtiyormiz!», — dedi u.",
+        "«Qanday baxtiyormiz», — dedi u!",
+        "«Qanday baxtiyormiz»! — dedi u.",
+        "«Qanday baxtiyormiz!» — dedi u."
+      ],
+      "answer": 3,
+      "explanation": "Ko'chirma undov gap bo'lsa, undov belgisi qo'shtirnoq ichida qoladi va qo'shtirnoqdan keyin vergulsiz tire qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

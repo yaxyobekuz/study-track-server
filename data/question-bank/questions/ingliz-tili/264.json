@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 264,
+  "topicName": "Grammatika: Past continuous.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "At 8 o'clock last night I ___ my homework.",
+      "options": [
+        "were doing",
+        "was doing",
+        "am doing",
+        "did doing"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishning aniq paytida davom etgan harakat: was/were + -ing; 'I' bilan was.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "They ___ football in the park when it started to rain.",
+      "options": [
+        "was playing",
+        "are playing",
+        "were playing",
+        "playing"
+      ],
+      "answer": 2,
+      "explanation": "Uzilgan, davom etayotgan harakat — past continuous; 'they' bilan were.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What ___ you doing at ten o'clock yesterday morning?",
+      "options": [
+        "was",
+        "did",
+        "are",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Past continuous so'rog'i: What + were + you + -ing.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "While I ___ to school, I saw an accident.",
+      "options": [
+        "was walking",
+        "walking",
+        "am walking",
+        "were walking"
+      ],
+      "answer": 0,
+      "explanation": "While dan keyin davom etgan fon harakat — past continuous; 'I' bilan was.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sorry, can you repeat that? I ___ attention.",
+      "options": [
+        "weren't paying",
+        "didn't paying",
+        "not was paying",
+        "wasn't paying"
+      ],
+      "answer": 3,
+      "explanation": "Past continuous inkori: wasn't + -ing.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Were you sleeping when I phoned you? B: No, I ___.",
+      "options": [
+        "didn't",
+        "wasn't",
+        "weren't",
+        "am not"
+      ],
+      "answer": 1,
+      "explanation": "Past continuous savoliga qisqa javob: No, I wasn't.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ___ a shower when the phone ___.",
+      "options": [
+        "was having / rang",
+        "was having / ringed",
+        "am having / rang",
+        "have had / rang"
+      ],
+      "answer": 0,
+      "explanation": "Davom etayotgan harakat (was having) qisqa harakat (rang) bilan bo'linadi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While my mum ___ dinner, my dad ___ the newspaper.",
+      "options": [
+        "cooked / was read",
+        "was cooking / reads",
+        "was cooking / was reading",
+        "cooks / was reading"
+      ],
+      "answer": 2,
+      "explanation": "While bilan bir vaqtda davom etgan ikki harakat — ikkalasi ham past continuous.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The children were ___ in the sea all afternoon.",
+      "options": [
+        "swiming",
+        "swimming",
+        "swimmming",
+        "swimed"
+      ],
+      "answer": 1,
+      "explanation": "Swim: qisqa unli + undosh — oxirgi undosh ikkilanadi: swimming.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means that dinner STARTED BEFORE Tom arrived?",
+      "options": [
+        "When Tom arrived, we had dinner.",
+        "Tom arrived, and then we had dinner.",
+        "After Tom arrived, we had dinner.",
+        "When Tom arrived, we were having dinner."
+      ],
+      "answer": 3,
+      "explanation": "Past continuous (were having) — Tom kelganda kechki ovqat allaqachon davom etayotgan edi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

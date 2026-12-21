@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 42,
+  "topicName": "SPEAKING VA LISTENING LAB 1",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Put the life events in a logical order:\na) got married  b) was born  c) went to school  d) had children",
+      "options": [
+        "b, c, a, d",
+        "c, b, a, d",
+        "b, a, c, d",
+        "a, b, c, d"
+      ],
+      "answer": 0,
+      "explanation": "Avval tug'iladi, keyin maktabga boradi, turmush quradi, so'ng farzandli bo'ladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My grandfather ___ born in 1950.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "Birlikdagi ega bilan o'tgan zamon: was born.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ married in 2015 and had her first child two years later.",
+      "options": [
+        "made",
+        "did",
+        "got",
+        "went"
+      ],
+      "answer": 2,
+      "explanation": "Birikma: get married → got married.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: When ___ you start school?\nB: When I was six.",
+      "options": [
+        "were",
+        "was",
+        "do",
+        "did"
+      ],
+      "answer": 3,
+      "explanation": "Past Simple so'roq: When did you start...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Student A: '___ did your parents meet?'\nStudent B: 'At university in Moscow.'",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "How old"
+      ],
+      "answer": 1,
+      "explanation": "Javob joyni bildiradi (at university), demak Where.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She left school at 18 and ___ to university.",
+      "options": [
+        "went",
+        "took",
+        "had",
+        "did"
+      ],
+      "answer": 0,
+      "explanation": "Birikma: go to university → went to university.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: 'Maria was born in Lisbon in 1985. She went to university in Madrid and started work as a teacher in 2009. She got married in 2012.'\nWhich information is NOT given in the text?",
+      "options": [
+        "where Maria was born",
+        "when Maria started work",
+        "where Maria got married",
+        "what Maria's job was"
+      ],
+      "answer": 2,
+      "explanation": "Matnda qachon turmush qurgani bor, lekin qayerda — aytilmagan (Not Given).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: 'Tom was born in 1990. He left school in 2008 and started work in a bank three years later.'\nWhen did Tom start work?",
+      "options": [
+        "in 2008",
+        "in 2011",
+        "in 1993",
+        "in 2010"
+      ],
+      "answer": 1,
+      "explanation": "Maktabni 2008 da bitirgan + 3 yil = 2011.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pairwork question for the answer 'In 2010.'",
+      "options": [
+        "When you left school?",
+        "When did you left school?",
+        "Where did you leave school?",
+        "When did you leave school?"
+      ],
+      "answer": 3,
+      "explanation": "Yil haqida — When; so'roq: did + asosiy fe'l (leave).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: My grandparents got married fifty years ago!\nB: ___",
+      "options": [
+        "Really? That's wonderful!",
+        "Really? What a pity!",
+        "Oh! Get well soon!",
+        "Really? Happy birthday!"
+      ],
+      "answer": 0,
+      "explanation": "Quvonchli yangilikka Really? va ijobiy munosabat mos keladi.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

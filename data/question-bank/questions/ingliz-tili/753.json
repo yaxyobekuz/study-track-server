@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 753,
+  "topicName": "Grammatika: Indirect questions; Question tags.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the indirect question: \"Could you tell me where ___?\"",
+      "options": [
+        "is the press office",
+        "the press office it is",
+        "does the press office",
+        "the press office is"
+      ],
+      "answer": 3,
+      "explanation": "Bilvosita so'roqda so'z tartibi darak gapdagidek: ega + fe'l (the press office is).",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the indirect question: \"Do you know ___ the journalist interviewed?\"",
+      "options": [
+        "whom did",
+        "who",
+        "who did",
+        "that"
+      ],
+      "answer": 1,
+      "explanation": "Bilvosita so'roqda yordamchi 'did' ishlatilmaydi: who the journalist interviewed.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"What time does the bulletin start?\" → \"I'd like to know what time ___.\"",
+      "options": [
+        "does the bulletin start",
+        "the bulletin will starts",
+        "the bulletin starts",
+        "starts the bulletin"
+      ],
+      "answer": 2,
+      "explanation": "Bilvosita so'roqda 'does' tushib qoladi, fe'l esa shaxsga moslanadi: the bulletin starts.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which indirect question is correct?",
+      "options": [
+        "Can you tell me why you didn't publish it?",
+        "Can you tell me why didn't you publish it?",
+        "Can you tell me why did you not publish it?",
+        "Can you tell me that why you didn't publish it?"
+      ],
+      "answer": 0,
+      "explanation": "So'roq so'zidan keyin darak tartib (you didn't publish) keladi; 'that' qo'shilmaydi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question tag: \"You've read today's paper, ___?\"",
+      "options": [
+        "didn't you",
+        "haven't you",
+        "don't you",
+        "have you"
+      ],
+      "answer": 1,
+      "explanation": "Gap Present Perfect va tasdiq — tag inkor shaklda 'haven't you'.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question tag: \"She doesn't watch the news, ___?\"",
+      "options": [
+        "doesn't she",
+        "is she",
+        "did she",
+        "does she"
+      ],
+      "answer": 3,
+      "explanation": "Inkor gapdan keyin tag tasdiq bo'ladi va yordamchi fe'l saqlanadi: does she.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question tag: \"Let's check the facts first, ___?\"",
+      "options": [
+        "will we",
+        "don't we",
+        "shall we",
+        "let we"
+      ],
+      "answer": 2,
+      "explanation": "'Let's...' bilan boshlangan taklifdan keyin tag 'shall we' bo'ladi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the question tag: \"I'm right about this, ___?\"",
+      "options": [
+        "aren't I",
+        "am not I",
+        "isn't I",
+        "don't I"
+      ],
+      "answer": 0,
+      "explanation": "'I am' tasdiq gapidan keyin standart tag 'aren't I' bo'ladi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the question tag: \"Nobody called the editor, ___?\"",
+      "options": [
+        "didn't they",
+        "do they",
+        "weren't they",
+        "did they"
+      ],
+      "answer": 3,
+      "explanation": "'Nobody' inkor ma'noli, shuning uchun tag tasdiq; olmosh sifatida 'they' olinadi: did they.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the indirect question: \"I wonder ___ they will announce the results today or tomorrow.\"",
+      "options": [
+        "that",
+        "whether",
+        "what",
+        "how"
+      ],
+      "answer": 1,
+      "explanation": "'... or ...' tanlovli bilvosita so'roq 'whether' bilan kiritiladi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

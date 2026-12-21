@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 166,
+  "topicName": "Oybek",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Oybekning «Navoiy» romanida qaysi davr tasvirlanadi?",
+      "options": [
+        "Amir Temur davridagi Samarqand saroy hayoti",
+        "Bobur davridagi Andijon",
+        "Xudoyorxon davridagi Qo'qon",
+        "Husayn Boyqaro davridagi Hirot hayoti"
+      ],
+      "answer": 3,
+      "explanation": "Roman Navoiyning Husayn Boyqaro saroyidagi faoliyati va Hirot hayotini aks ettiradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oybekning o'z bolalik xotiralari asosida yozilgan avtobiografik qissasi qaysi?",
+      "options": [
+        "«Shum bola»",
+        "«Bolalik»",
+        "«O'tmishdan ertaklar»",
+        "«Qutlug' qon»"
+      ],
+      "answer": 1,
+      "explanation": "«Bolalik» — Oybekning avtobiografik qissasi; «Shum bola» — G'afur G'ulom, «O'tmishdan ertaklar» — A. Qahhor asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oybekning «Qutlug' qon» romanida Yo'lchining turmush o'rtog'i, sodiq yori kim?",
+      "options": [
+        "Kumush",
+        "Zebi",
+        "Gulnor",
+        "Ra'no"
+      ],
+      "answer": 2,
+      "explanation": "Gulnor — Yo'lchining sevgani va turmush o'rtog'i; Kumush — «O'tkan kunlar», Zebi — «Kecha va kunduz», Ra'no — «Mehrobdan chayon» qahramoni.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oybekning «Qutlug' qon» romani bosh qahramoni kim?",
+      "options": [
+        "Yo'lchi",
+        "Otabek",
+        "Anvar",
+        "Miryoqub"
+      ],
+      "answer": 0,
+      "explanation": "«Qutlug' qon»da kambag'al yigit Yo'lchi taqdiri markazda turadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oybekning asl ismi qaysi?",
+      "options": [
+        "Muso Toshmuhammad o'g'li",
+        "Abdulhamid Sulaymon o'g'li",
+        "Abdulla Qodir o'g'li",
+        "G'afur G'ulom o'g'li"
+      ],
+      "answer": 0,
+      "explanation": "Oybek — Muso Toshmuhammad o'g'lining taxallusi; Abdulhamid Sulaymon o'g'li — Cho'lponning asl ismi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oybekning «Navoiy» asari janriga ko'ra qanday asar?",
+      "options": [
+        "Tarixiy tragediya",
+        "Tarixiy-biografik roman",
+        "Avtobiografik memuar",
+        "Hajviy hikoya"
+      ],
+      "answer": 1,
+      "explanation": "Asar buyuk shoir hayotini tarixiy asosda badiiy tasvirlagan tarixiy-biografik roman.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi asarlarning barchasi Oybekka tegishli?",
+      "options": [
+        "«Navoiy», «Sarob», «Bolalik»",
+        "«Qutlug' qon», «Kecha va kunduz», «Bolalik»",
+        "«Navoiy», «Qutlug' qon», «Bolalik»",
+        "«Navoiy», «Shum bola», «Qutlug' qon»"
+      ],
+      "answer": 2,
+      "explanation": "«Sarob» — A. Qahhor, «Kecha va kunduz» — Cho'lpon, «Shum bola» — G'afur G'ulom asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Oybek «Navoiy» romanida Alisher Navoiyni qanday obraz sifatida gavdalantiradi?",
+      "options": [
+        "Saroydan butunlay uzoq yashagan tarkidunyo so'fiy",
+        "Taxt uchun kurashgan isyonkor shahzoda",
+        "Faqat urushlarda qatnashgan sarkarda",
+        "Xalqparvar davlat arbobi, shoir va ilm-san'at homiysi"
+      ],
+      "answer": 3,
+      "explanation": "Romanda Navoiy adolatparvar arbob, buyuk shoir va olimlar, san'atkorlar homiysi sifatida ko'rsatiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Qutlug' qon» romanida qaysi tarixiy davr tasvirlangan?",
+      "options": [
+        "Husayn Boyqaro hukmronligi davri",
+        "Ikkinchi jahon urushi yillaridagi front ortidagi hayot",
+        "1916-yilgi xalq qo'zg'oloni arafasidagi hayot",
+        "Qo'qon xonligining XVIII asrdagi davri"
+      ],
+      "answer": 2,
+      "explanation": "«Qutlug' qon» XX asr boshidagi, 1916-yil qo'zg'oloni arafasidagi Toshkent va uning atrofi hayotini aks ettiradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bolalik» qissasi haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Muallifning Toshkentdagi bolalik yillari asosida yozilgan",
+        "Qo'qonlik yetim bolaning shahardagi kulgili sarguzashtlari",
+        "Urush yillarida ko'chirilgan bolalar hayoti",
+        "Alisher Navoiyning bolalik yillari tasviri"
+      ],
+      "answer": 0,
+      "explanation": "«Bolalik» — Oybekning o'zi boshidan kechirgan Toshkentdagi bolalik yillari (XX asr boshi) asosidagi avtobiografik qissa.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

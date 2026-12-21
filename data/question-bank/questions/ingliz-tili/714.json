@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 714,
+  "topicName": "Autonomy and enterprise: Bringing ideas to life.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Lena has two minutes to present her business idea to possible investors and persuade them to support it. This short presentation is called a ___.",
+      "options": [
+        "refund",
+        "receipt",
+        "loan",
+        "pitch"
+      ],
+      "answer": 3,
+      "explanation": "Pitch — investorlarni ishontirish uchun g'oyaning qisqa taqdimoti.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before producing 1,000 units, Lola builds one early working model of her invention to test it. This model is a ___.",
+      "options": [
+        "patent",
+        "prototype",
+        "brand",
+        "slogan"
+      ],
+      "answer": 1,
+      "explanation": "Prototype — sinash uchun yasalgan dastlabki ishchi namuna.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our smartwatch is designed mainly for teenagers who play sport, so teenage athletes are our ___.",
+      "options": [
+        "workforce",
+        "main competitors",
+        "target audience",
+        "shareholders"
+      ],
+      "answer": 2,
+      "explanation": "Target audience — mahsulot asosan mo'ljallangan odamlar guruhi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which document gives an inventor the legal right to stop other people copying an invention?",
+      "options": [
+        "a patent",
+        "a prototype",
+        "an invoice",
+        "a CV"
+      ],
+      "answer": 0,
+      "explanation": "Patent — ixtiroga huquqiy egalikni himoya qiluvchi hujjat.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jake wants to sell phone cases made from recycled plastic. Before he makes anything, he asks 200 students what they think of the idea and how much they would pay. What is Jake doing?",
+      "options": [
+        "launching his product",
+        "paying back his investors",
+        "writing a review of his product",
+        "carrying out market research"
+      ],
+      "answer": 3,
+      "explanation": "Mahsulot ishlab chiqarishdan oldin xaridorlar fikri va narxni so'rash — bozor tadqiqoti (market research).",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An entrepreneur is someone who ___.",
+      "options": [
+        "starts a business and takes financial risks",
+        "works for a big company on a fixed salary",
+        "lends money to banks for interest",
+        "reviews new products for magazines"
+      ],
+      "answer": 0,
+      "explanation": "Entrepreneur — moliyaviy tavakkal bilan o'z biznesini boshlovchi tadbirkor.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sara's crowdfunding page says: 'Goal: £2,000. Give £20 – get a sticker. Give £50 – get the finished game and your name in the credits.' Why does she offer bigger rewards for bigger amounts?",
+      "options": [
+        "To make the game cheaper to produce",
+        "To encourage backers to give more money",
+        "To avoid having to reach her goal",
+        "To limit the number of backers"
+      ],
+      "answer": 1,
+      "explanation": "Katta summa uchun qimmatroq mukofot homiylarni ko'proq pul berishga undaydi — maqsadga tezroq yetish uchun.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which order of steps for bringing an idea to life is logical?",
+      "options": [
+        "launch → find a problem → build a prototype → research the market → test and improve",
+        "build a prototype → launch → research the market → find a problem → test and improve",
+        "find a problem → research the market → build a prototype → test and improve → launch",
+        "test and improve → launch → find a problem → build a prototype → research the market"
+      ],
+      "answer": 2,
+      "explanation": "Mahsulotni sinab-yaxshilamasdan va prototip yasamasdan sotuvga chiqarib bo'lmaydi; muammo va bozorni o'rganish boshida bo'ladi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Testers tell Tom that his app is useful but confusing to navigate. At the 'test and improve' stage, what should he do next?",
+      "options": [
+        "Launch the app immediately without changes",
+        "Redesign the menus and test the app again",
+        "Stop the project because it has failed",
+        "Ignore the testers because the app is useful"
+      ],
+      "answer": 1,
+      "explanation": "Test-and-improve bosqichi — fikr asosida o'zgartirish kiritib, qayta sinash.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a pitch for a new earphone clip, which sentence describes the PROBLEM, not the product?",
+      "options": [
+        "Our clip attaches earphones to any bag.",
+        "Each clip costs only £1 to produce.",
+        "Every year students lose earphones on buses.",
+        "We plan to sell it in all the school shops nearby."
+      ],
+      "answer": 2,
+      "explanation": "Muammo — mahsulot hal qiladigan vaziyat (quloqchinlarni yo'qotish); qolganlari mahsulot, narx va sotuv rejasi haqida.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 126,
+  "topicName": "Tinglash: Online passwords (video); A presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read what an IT expert says in a video.\n\"A good password is long — at least eight characters. Use letters, numbers and symbols. Don't use your name or your birthday. And use a different password for every website.\"\nWhich password follows ALL the expert's advice?",
+      "options": [
+        "anna2009",
+        "12345678",
+        "G7#tree!river",
+        "password"
+      ],
+      "answer": 2,
+      "explanation": "Uzun, harf, raqam va belgilar aralash; ism yoki tug'ilgan yil emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what an IT expert says in a video.\n\"A good password is long — at least eight characters. Use letters, numbers and symbols. Don't use your name or your birthday. And use a different password for every website.\"\nWhy is \"maria0512\" a bad password for a girl called Maria?",
+      "options": [
+        "It has her name in it.",
+        "It is too long.",
+        "It has no letters.",
+        "It has too many symbols."
+      ],
+      "answer": 0,
+      "explanation": "Ekspert ism ishlatmaslikni aytdi; unda belgi ham yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what an IT expert says in a video.\n\"A good password is long — at least eight characters. Use letters, numbers and symbols. Don't use your name or your birthday. And use a different password for every website.\"\nWhich piece of advice is NOT MENTIONED by the expert?",
+      "options": [
+        "Use symbols in your password.",
+        "Don't use your birthday.",
+        "Use a different password for every website.",
+        "Change your password every month."
+      ],
+      "answer": 3,
+      "explanation": "Parolni har oy o'zgartirish haqida matnda hech narsa aytilmagan (Not Mentioned).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what an IT expert says in a video.\n\"A good password is long — at least eight characters. Use letters, numbers and symbols. Don't use your name or your birthday. And use a different password for every website.\"\nAccording to the expert, which statement is FALSE?",
+      "options": [
+        "A good password has eight or more characters.",
+        "One password for all your websites is fine.",
+        "Symbols make a password better.",
+        "A birthday is a bad password."
+      ],
+      "answer": 1,
+      "explanation": "Ekspert har sayt uchun boshqa parol ishlatishni aytdi — bitta parol hamma saytga mos degan bayonot noto'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a presentation, a student says: \"___, I'm going to talk about the history of the Internet. After that, I'll show you some funny videos.\" Choose the best word.",
+      "options": [
+        "First",
+        "Finally",
+        "In the end",
+        "Last"
+      ],
+      "answer": 0,
+      "explanation": "Taqdimotning boshlanish bosqichi — First; Finally/In the end yakun uchun.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A presenter says: \"OK, let's look at the next slide.\" What is she doing?",
+      "options": [
+        "Finishing her presentation",
+        "Asking the audience a question",
+        "Saying hello to the audience",
+        "Moving to a new part of her talk"
+      ],
+      "answer": 3,
+      "explanation": "\"the next slide\" — keyingi qismga o'tish.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Sam keeps his passwords on a piece of paper on his desk. His little brother often uses his computer.\" What is the main risk?",
+      "options": [
+        "His passwords are too long.",
+        "His brother can read and use his passwords.",
+        "He has too many different passwords.",
+        "His computer is too old."
+      ],
+      "answer": 1,
+      "explanation": "Parollar ochiq joyda — ukasi ularni ko'rib, ishlatishi mumkin.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the end of a presentation.\n\"So, remember my three tips: make it long, mix it up and keep it secret. Thank you for listening.\"\nWhat is the presentation about?",
+      "options": [
+        "How to make a long video",
+        "How to keep a diary secret",
+        "How to make a safe password",
+        "How to mix colours on slides"
+      ],
+      "answer": 2,
+      "explanation": "Uzun qilish, aralashtirish, sir saqlash — xavfsiz parol yaratish maslahatlari.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what an IT expert says in a video.\n\"A good password is long — at least eight characters. Use letters, numbers and symbols. Don't use your name or your birthday. And use a different password for every website.\"\nWhich person does NOT follow the advice?",
+      "options": [
+        "Lia uses \"sky!7Moon44\" only for her email.",
+        "Tim's password has 12 characters with symbols.",
+        "Ben uses \"Ben#2011\" for his email and for his games.",
+        "Eva uses different passwords for two websites."
+      ],
+      "answer": 2,
+      "explanation": "Ben ismini ishlatadi va bitta parolni ikki joyda qo'llaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the most logical order for a short presentation.\n1) Thank you. Any questions?\n2) Hello, everyone. My talk is about online safety.\n3) First, passwords. Next, social networks.\n4) Finally, here's my most important tip.",
+      "options": [
+        "2 – 3 – 4 – 1",
+        "2 – 4 – 3 – 1",
+        "1 – 2 – 3 – 4",
+        "3 – 2 – 4 – 1"
+      ],
+      "answer": 0,
+      "explanation": "Kirish → asosiy qismlar → yakuniy maslahat → minnatdorchilik va savollar.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

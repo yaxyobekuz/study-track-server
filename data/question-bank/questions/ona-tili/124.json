@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 124,
+  "topicName": "Muallif maqsadini aniqlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Ertaga, 15-sentabr kuni, soat 10:00 da maktab hovlisida kuzgi yarmarka bo'lib o'tadi. Yarmarkada o'quvchilarning qo'l mehnati buyumlari namoyish etiladi.» Muallifning asosiy maqsadi qaysi?",
+      "options": [
+        "Ishontirish",
+        "His-tuyg'uga ta'sir etish",
+        "Ko'ngilxushlik, kuldirish",
+        "Xabar berish"
+      ],
+      "answer": 3,
+      "explanation": "Matnda faqat tadbirning vaqti, joyi va mazmuni xolis aytilgan — maqsad xabar berish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Har kuni 30 daqiqa piyoda yurish yurak faoliyatini yaxshilaydi, ortiqcha vaznni kamaytiradi va asabni tinchlantiradi. Demak, liftdan voz kechib, zinadan yurishni bugundan boshlang!» Muallifning asosiy maqsadi qaysi?",
+      "options": [
+        "Xabar berish",
+        "Ishontirish",
+        "His-tuyg'uga ta'sir etish",
+        "Ko'ngilxushlik, kuldirish"
+      ],
+      "answer": 1,
+      "explanation": "Muallif dalillar keltirib, o'quvchini aniq harakatga (zinadan yurishga) undaydi — bu ishontirish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ukam ertalab shoshib, bir oyog'iga qizil, ikkinchisiga ko'k paypoq kiyib maktabga ketibdi. Sinfdoshlari «Bu qanaqa moda?» deyishganda, u ikkilanmay: «Yangi moda, hali sizlarga yetib kelmagan!» deb javob beribdi.» Muallifning asosiy maqsadi qaysi?",
+      "options": [
+        "Ko'ngilxushlik, kuldirish",
+        "Xabar berish",
+        "Ishontirish",
+        "His-tuyg'uga ta'sir etish"
+      ],
+      "answer": 0,
+      "explanation": "Kulgili vaziyat va kutilmagan javob o'quvchini kuldirishga, ko'ngilni ochishga qaratilgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Onamning qo'llari... Ularning har bir ajinida biz uchun uyqusiz o'tgan tunlar, bizni deb to'kilgan ko'z yoshlari yashiringan.» Muallifning asosiy maqsadi qaysi?",
+      "options": [
+        "Aniq ma'lumot yetkazish",
+        "O'quvchini kuldirish, ko'nglini ochish",
+        "O'quvchida chuqur his-tuyg'u uyg'otish",
+        "Statistik dalillar bilan isbotlash"
+      ],
+      "answer": 2,
+      "explanation": "Obrazli, hissiy tasvir (ajin, uyqusiz tunlar, ko'z yoshi) o'quvchining his-tuyg'ulariga ta'sir etishga xizmat qiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi belgi muallifning asosan ishontirish maqsadida yozganini ko'rsatadi?",
+      "options": [
+        "Voqea joyi va vaqtini baho bermasdan xolis qayd etish",
+        "Fikrni dalillar bilan asoslab, o'quvchini muayyan qarorga chaqirish",
+        "Kulgili vaziyat va kutilmagan yakundan foydalanish",
+        "Faqat ta'riflar va atamalarni ketma-ket keltirish"
+      ],
+      "answer": 1,
+      "explanation": "Ishontiruvchi matnda muallif dalil keltiradi va o'quvchini biror fikr yoki harakatni qabul qilishga undaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi parchada muallifning maqsadi xabar berish?",
+      "options": [
+        "Bu kitobni o'qimasangiz, ko'p narsani boy berasiz — hoziroq o'qing!",
+        "Tulki quyondan qarz olib, oxiri o'zi qarzdor bo'lib qolibdi-da!",
+        "Vatan — ona, uni sevmagan farzand hech qachon baxt topmaydi.",
+        "Toshkent–Samarqand yo'nalishidagi poyezdlar jadvali 1-dekabrdan o'zgaradi."
+      ],
+      "answer": 3,
+      "explanation": "Jadval o'zgarishi haqidagi gap xolis axborot beradi; qolganlari undash, kuldirish va hissiy ta'sirga qaratilgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yangi «Ziyo» o'quv markazi 2020-yildan beri faoliyat yuritadi. Bitiruvchilarimizning aksariyati oliygohlarga qabul qilingan. Farzandingiz kelajagini o'ylasangiz, bugunoq ro'yxatdan o'ting!» Matnda ma'lumot ham bor. Muallifning ASOSIY maqsadi qaysi?",
+      "options": [
+        "Xabar berish",
+        "His-tuyg'uga ta'sir etish",
+        "Ishontirish",
+        "Ko'ngilxushlik, kuldirish"
+      ],
+      "answer": 2,
+      "explanation": "Faktlar mustaqil axborot emas, reklama uchun dalil vazifasini bajaradi; yakundagi chaqiriq maqsad ishontirish ekanini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi parchalar bir mavzuda (choy) yozilgan. Qaysi birida muallifning maqsadi ishontirish?",
+      "options": [
+        "Choyda foydali moddalar ko'p — gazli ichimlik o'rniga choy tanlang!",
+        "Choy qadimdan Xitoyda iste'mol qilib kelinadi va keyinchalik boshqa mamlakatlarga tarqalgan.",
+        "Buvim choy damlaganda butun xonadon bir dasturxonga yig'ilardi, o'sha iliq kechalar hamon yodimda.",
+        "Mehmon uchinchi piyolani ichib: «Endi ketsam bo'lar», dedi-yu, yana ikki soat o'tirib qoldi."
+      ],
+      "answer": 0,
+      "explanation": "Dalil (foydali moddalar) va chaqiriq (choy tanlang) birgalikda ishontirish maqsadini ko'rsatadi; qolganlari xabar, hissiy ta'sir va kuldirishga xizmat qiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Maqolaning birinchi qismida muallif yo'l-transport hodisalari soni haqida raqamlar keltiradi, ikkinchi qismida «Siz ham befarq bo'lmang, yo'l qoidalariga rioya qiling!» deb murojaat qiladi. Bu tuzilma muallifning qaysi maqsadini ko'rsatadi?",
+      "options": [
+        "Faqat xolis xabar yetkazish",
+        "O'quvchini kuldirib, ko'nglini ochish",
+        "Dalillar orqali ishontirib, harakatga undash",
+        "Voqeani badiiy obrazlar bilan tasvirlash"
+      ],
+      "answer": 2,
+      "explanation": "Raqamlar dalil vazifasini bajaradi, murojaat esa o'quvchini harakatga chaqiradi — bu ishontiruvchi matn tuzilmasi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kecha shahar bog'ida 200 tup chinor ko'chati ekildi. Tadbirda 150 nafar ko'ngilli ishtirok etdi.» O'quvchi bu matnning maqsadini «ishontirish» deb belgiladi, chunki ko'chat ekish — ezgu ish. Qaysi baho to'g'ri?",
+      "options": [
+        "To'g'ri: ezgu ish haqidagi har qanday matn ishontirishga qaratilgan",
+        "Xato: raqamlar bor matnning maqsadi doim ko'ngilxushlikdir",
+        "To'g'ri: ko'ngillilar haqida yozilgani uchun maqsad — ta'sir etish",
+        "Xato: matn chaqiriqsiz xolis faktlardan iborat, maqsad — xabar berish"
+      ],
+      "answer": 3,
+      "explanation": "Maqsad mavzuga emas, matnning qanday yozilganiga qarab aniqlanadi; bu yerda baho, dalil yoki chaqiriq yo'q — faqat axborot.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

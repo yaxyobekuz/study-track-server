@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 153,
+  "topicName": "Social skills and citizenship: Working in a team.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Your teammate is explaining an idea, but you disagree with it. What should you do first?",
+      "options": [
+        "Ignore the idea and start your own work.",
+        "Say \"No!\" loudly before they finish speaking.",
+        "Wait until they finish, then say your opinion politely.",
+        "Tell the others that the idea is silly."
+      ],
+      "answer": 2,
+      "explanation": "Avval tinglab, keyin fikrni muloyim bildirish kerak.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your group has a project. Which sentence shows good teamwork?",
+      "options": [
+        "Let's share the jobs. You can do the pictures.",
+        "I want to do everything alone, so please wait.",
+        "Your ideas are bad, so I'm not listening.",
+        "I don't want to help with this project today."
+      ],
+      "answer": 0,
+      "explanation": "Ishni taqsimlash — jamoaviy ishning asosiy belgisi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend makes a mistake in the match. What is the most helpful thing to say?",
+      "options": [
+        "You're the worst player here!",
+        "It's your fault that we're losing.",
+        "Go and sit down, please.",
+        "Don't worry, you can do it!"
+      ],
+      "answer": 3,
+      "explanation": "Jamoadoshni qo'llab-quvvatlash va ruhlantirish kerak, ayblash emas.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'This poster is big. Can you ___ me with it, please?'",
+      "options": [
+        "do",
+        "help",
+        "make",
+        "take"
+      ],
+      "answer": 1,
+      "explanation": "Yordam so'rash: Can you help me with...?",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word describes a person who leads a team?",
+      "options": [
+        "member",
+        "leader",
+        "fan",
+        "spectator"
+      ],
+      "answer": 1,
+      "explanation": "Jamoani boshqaradigan kishi — leader; member — oddiy a'zo.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'In our group Sam writes, Lily draws and I check the spelling.' What does this group do well?",
+      "options": [
+        "They all do the same job.",
+        "They share the work.",
+        "Sam does everything for them.",
+        "They need the teacher to do it."
+      ],
+      "answer": 1,
+      "explanation": "Har kim o'z vazifasini bajaradi (Sam yozadi, Lily chizadi, men tekshiraman) — ular ishni bo'lishadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best rule for a team?",
+      "options": [
+        "Everybody gives ideas and we decide together.",
+        "The leader always decides everything alone.",
+        "Only the best players can say their ideas.",
+        "We never change our plan, even if it fails."
+      ],
+      "answer": 0,
+      "explanation": "Yaxshi jamoada har kim fikr bildiradi va qaror birga qabul qilinadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two team members disagree about an idea. What is the best thing to do?",
+      "options": [
+        "Stop working on the project for a week.",
+        "Shout until one person gives up the idea.",
+        "Listen to both ideas and choose together.",
+        "Ask the teacher to do the whole project."
+      ],
+      "answer": 2,
+      "explanation": "Kelishmovchilikda ikkala fikrni tinglab, birgalikda tanlash eng to'g'ri yo'l.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Yesterday our team lost because every player wanted to score and nobody passed the ball.' What was the problem?",
+      "options": [
+        "The players were very tired after a long training.",
+        "The other team had a better and faster goalkeeper.",
+        "The players arrived late and missed the warm-up.",
+        "The players played for themselves, not for the team."
+      ],
+      "answer": 3,
+      "explanation": "Hamma gol urmoqchi bo'lgan, hech kim pas bermagan — ya'ni jamoa uchun emas, o'zi uchun o'ynagan.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence describes a good team player?",
+      "options": [
+        "She helps others and is happy when the team wins.",
+        "She only wants to be the star of every match.",
+        "She gets angry when other players score goals.",
+        "She often forgets to come to the team training."
+      ],
+      "answer": 0,
+      "explanation": "Yaxshi jamoa o'yinchisi boshqalarga yordam beradi va jamoa g'alabasidan quvonadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

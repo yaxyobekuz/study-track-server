@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 110,
+  "topicName": "Takrorlash: Qo'shma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap ergashgan qo'shma gap?",
+      "options": [
+        "Kun bulutli edi, lekin yomg'ir yog'madi.",
+        "Kun bulutli bo'lsa ham, yomg'ir yog'madi.",
+        "Kun bulutli edi, yomg'ir esa yog'madi.",
+        "Kun bulutli, ammo ancha iliq edi."
+      ],
+      "answer": 1,
+      "explanation": "\"Bo'lsa ham\" to'siqsiz ergash gapni hosil qiladi, u bosh gapga tobe bog'langan. \"Lekin\" va \"esa\" bilan tuzilganlari bog'langan qo'shma gap, \"Kun bulutli, ammo ancha iliq edi\" — uyushiq kesimli sodda gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qo'shma gap zidlov bog'lovchisi yordamida tuzilgan?",
+      "options": [
+        "Yo sen kel, yo men boray.",
+        "Ham yomg'ir yog'di, ham shamol esdi.",
+        "Goh quyosh chiqadi, goh bulut qoplaydi.",
+        "Men chaqirdim, biroq u eshitmadi."
+      ],
+      "answer": 3,
+      "explanation": "\"Biroq\" — zidlov bog'lovchisi. \"Yo...yo\" va \"goh...goh\" ayiruv, \"ham...ham\" biriktiruv bog'lovchilari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Akam shifokor, opam esa o'qituvchi.\" Gapdagi \"esa\" qismlar orasida qanday munosabatni ifodalaydi?",
+      "options": [
+        "qiyoslash-zidlash",
+        "shart",
+        "sabab",
+        "payt"
+      ],
+      "answer": 0,
+      "explanation": "\"Esa\" ikki qismdagi voqea yoki belgilarni bir-biriga qiyoslab, chog'ishtirib ko'rsatadi; shart, sabab, payt ma'nosi bu yerda yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Kim ko'p o'qisa, u ko'p biladi.\" Ergash gap turini aniqlang.",
+      "options": [
+        "kesim ergash gap",
+        "to'ldiruvchi ergash gap",
+        "ega ergash gap",
+        "aniqlovchi ergash gap"
+      ],
+      "answer": 2,
+      "explanation": "Bosh gapdagi \"u\" olmoshi ega vazifasida, uning mazmunini \"kim ko'p o'qisa\" ergash gapi ochib beradi; shuning uchun bu ega ergash gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bilamanki, sen bu ishni uddalaysan.\" Ergash gap turini aniqlang.",
+      "options": [
+        "ega ergash gap",
+        "to'ldiruvchi ergash gap",
+        "sabab ergash gap",
+        "aniqlovchi ergash gap"
+      ],
+      "answer": 1,
+      "explanation": "Ergash gap bosh gapdagi \"bilaman\" fe'lining to'ldiruvchisi vazifasida (nimani bilaman?), \"-ki\" yordamida bog'langan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sen bugun navbatchisan\", — dedi sinf sardori menga. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Sinf sardori menga bugun navbatchi ekanini aytdi.",
+        "Sinf sardori menga bugun navbatchisan, deb aytdi.",
+        "Sinf sardori menga bugun navbatchi ekaningni aytdi.",
+        "Sinf sardori menga bugun navbatchi ekanimni aytdi."
+      ],
+      "answer": 3,
+      "explanation": "\"Sen\" deb murojaat qilingan shaxs — muallifning o'zi, shuning uchun o'zlashtirmada I shaxs egaligi (ekanimni) ishlatiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'chirma gap bilan bog'liq tinish belgilari to'g'ri?",
+      "options": [
+        "Ustoz so'radi \"Vazifani kim bajardi?\"",
+        "Ustoz so'radi: \"Vazifani kim bajardi?\"",
+        "Ustoz so'radi: \"Vazifani kim bajardi\"?",
+        "Ustoz so'radi, \"Vazifani kim bajardi?\""
+      ],
+      "answer": 1,
+      "explanation": "Muallif gapi oldin kelganda undan keyin ikki nuqta qo'yiladi, so'roq belgisi ko'chirma gapning oxirida qo'shtirnoq ichida turadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qo'ng'iroq chalinganda, o'quvchilar hovliga chiqishdi, ba'zilari o'ynay boshladi, boshqalari esa kitob o'qidi.\" Gapda nechta predikativ qism bor?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "5 ta",
+        "4 ta"
+      ],
+      "answer": 3,
+      "explanation": "Qismlar: qo'ng'iroq chalinganda (payt ergash gap); o'quvchilar chiqishdi; ba'zilari o'ynay boshladi; boshqalari kitob o'qidi — jami 4 ta.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shunday odamlar borki, ular hech qachon taslim bo'lmaydi.\" Ergash gap turini aniqlang.",
+      "options": [
+        "ega ergash gap",
+        "to'ldiruvchi ergash gap",
+        "aniqlovchi ergash gap",
+        "kesim ergash gap"
+      ],
+      "answer": 2,
+      "explanation": "Ergash gap bosh gapdagi \"shunday\" ko'rsatish so'zi orqali \"odamlar\"ning belgisini ochib beradi, shuning uchun aniqlovchi ergash gap hisoblanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikdagi gaplar mazmunan yaqin, lekin biri ergashgan, ikkinchisi bog'lovchisiz qo'shma gap?",
+      "options": [
+        "\"Yo'llar loy edi, chunki tun bo'yi yomg'ir yog'di.\" / \"Yo'llar loy edi: tun bo'yi yomg'ir yog'gan edi.\"",
+        "\"Yomg'ir yog'di va yo'llar loy bo'ldi.\" / \"Yomg'ir yog'di, yo'llar loy bo'ldi.\"",
+        "\"Yomg'ir yog'gani uchun yo'llar loy bo'ldi.\" / \"Yomg'ir yog'sa, yo'llar loy bo'ladi.\"",
+        "\"Yomg'ir yog'di, lekin yo'llar quruq edi.\" / \"Yomg'ir kuchli yog'di, yo'llar esa negadir quruq qoldi.\""
+      ],
+      "answer": 0,
+      "explanation": "\"Chunki\" sabab ergash gapni hosil qiladi; \"Yo'llar loy edi: tun bo'yi yomg'ir yog'gan edi\" gapida xuddi shu sabab munosabati ikki nuqta orqali bog'lovchisiz ifodalangan. \"Va\"/vergul hamda \"lekin\"/\"esa\" juftliklarida ergashgan gap yo'q, \"yog'gani uchun\"/\"yog'sa\" juftligida ikkalasi ergashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

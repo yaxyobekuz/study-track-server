@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 13,
+  "topicName": "Oddiy kasrlar va ular ustida amallar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ifodaning qiymatini toping: (3/4 − 2/3) : 5/12",
+      "options": [
+        "5/12",
+        "1/12",
+        "1/5",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "3/4 − 2/3 = 9/12 − 8/12 = 1/12; 1/12 : 5/12 = 1/12 · 12/5 = 1/5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yig'indini hisoblang: 1/(1·2) + 1/(2·3) + 1/(3·4) + ... + 1/(9·10)",
+      "options": [
+        "1/10",
+        "10/11",
+        "11/10",
+        "9/10"
+      ],
+      "answer": 3,
+      "explanation": "1/(n(n+1)) = 1/n − 1/(n+1), yig'indi teleskopik: 1 − 1/10 = 9/10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kasrning suratiga 2 qo'shilsa, kasr 1/2 ga teng bo'ladi; maxrajidan 3 ayirilsa, kasr 1/3 ga teng bo'ladi. Dastlabki kasrni toping.",
+      "options": [
+        "1/6",
+        "2/9",
+        "1/4",
+        "3/8"
+      ],
+      "answer": 0,
+      "explanation": "Shartlar: maxraj = 2·(surat + 2) va maxraj − 3 = 3·surat. Demak 2·surat + 4 − 3 = 3·surat ⇒ surat = 1, maxraj = 6. Tekshirish: 3/6 = 1/2, 1/(6 − 3) = 1/3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sonning 3/5 qismi 42 ga teng. Shu sonning 2/7 qismini toping.",
+      "options": [
+        "12",
+        "20",
+        "70",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Son 42 : 3/5 = 70. Uning 2/7 qismi 70·2/7 = 20.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi kasrlardan eng kattasini toping.",
+      "options": [
+        "5/8",
+        "7/12",
+        "11/18",
+        "13/20"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy maxraj 360: 5/8 = 225/360, 7/12 = 210/360, 11/18 = 220/360, 13/20 = 234/360. Eng kattasi 13/20.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Birinchi ishchi ishni 6 kunda, ikkinchisi 12 kunda bajaradi. Ular 2 kun birga ishlagach, qolgan ishni ikkinchi ishchi yolg'iz bajardi. Ikkinchi ishchi yana necha kun ishladi?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Birgalikdagi unum 1/6 + 1/12 = 1/4; 2 kunda 1/2 qism bajariladi. Qolgan 1/2 qismni ikkinchisi 1/2 : 1/12 = 6 kunda bajaradi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodaning qiymatini toping: 2 1/3 · 1 2/7 − 3 1/2 : 1 3/4",
+      "options": [
+        "5",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "2 1/3 · 1 2/7 = 7/3 · 9/7 = 3; 3 1/2 : 1 3/4 = 7/2 · 4/7 = 2; 3 − 2 = 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maxraji 24 ga teng bo'lgan nechta qisqarmas to'g'ri kasr mavjud? (n/24, n — natural son)",
+      "options": [
+        "12",
+        "8",
+        "11",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "n/24 qisqarmas bo'lishi uchun n 2 ga ham, 3 ga ham bo'linmasligi kerak: n = 1, 5, 7, 11, 13, 17, 19, 23 — 8 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi birinchi kuni kitobning 1/3 qismini, ikkinchi kuni qolgan qismining 3/8 qismini o'qidi. Shundan keyin 150 bet o'qilmay qoldi. Kitob necha betli?",
+      "options": [
+        "400",
+        "240",
+        "360",
+        "320"
+      ],
+      "answer": 2,
+      "explanation": "Birinchi kundan keyin 2/3 qoldi; ikkinchi kuni 3/8 · 2/3 = 1/4 o'qildi. Qolgan 2/3 − 1/4 = 5/12 qism 150 bet ⇒ kitob 150 : 5/12 = 360 bet.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kasr qisqartirilganda 4/7 hosil bo'ladi, uning surati va maxraji yig'indisi esa 44 ga teng. Shu kasrning maxrajini toping.",
+      "options": [
+        "28",
+        "16",
+        "21",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "Kasr 4k/7k: 11k = 44 ⇒ k = 4. Kasr 16/28, maxraji 28.",
+      "source": "IDC 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 185,
+  "topicName": "Kombinatorika va Nyuton binomi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "(x + 2)^5 ko'phadning yoyilmasida x^3 oldidagi koeffitsientni toping.",
+      "options": [
+        "80",
+        "10",
+        "40",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy had C(5,k)·x^(5−k)·2^k; x^3 uchun k = 2: C(5,2)·2^2 = 10·4 = 40.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(3x − 1)^4 ko'phad yoyilmasidagi barcha koeffitsientlar yig'indisini toping.",
+      "options": [
+        "16",
+        "256",
+        "81",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Koeffitsientlar yig'indisi x = 1 dagi qiymatga teng: (3 − 1)^4 = 16.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(x − 2)^7 yoyilmasining 4-hadini toping (x ning kamayuvchi darajalari bo'yicha).",
+      "options": [
+        "280x^4",
+        "560x^3",
+        "84x^5",
+        "−280x^4"
+      ],
+      "answer": 3,
+      "explanation": "T4 = C(7,3)·x^4·(−2)^3 = 35·(−8)·x^4 = −280x^4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x + 1/x)^8 yoyilmasidagi x ga bog'liq bo'lmagan hadni toping.",
+      "options": [
+        "56",
+        "70",
+        "28",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Had C(8,k)·x^(8−2k); 8 − 2k = 0 bo'lsa k = 4, C(8,4) = 70.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x^2 − 2/x)^6 yoyilmasidagi ozod hadni toping.",
+      "options": [
+        "−240",
+        "240",
+        "60",
+        "−160"
+      ],
+      "answer": 1,
+      "explanation": "Had C(6,k)·(−2)^k·x^(12−3k); k = 4 da C(6,4)·16 = 15·16 = 240.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(1 + x)^n yoyilmasining 3-hadi koeffitsienti 45 ga teng. n ni toping.",
+      "options": [
+        "9",
+        "45",
+        "15",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "3-had koeffitsienti C(n,2) = n(n−1)/2 = 45, bundan n = 10.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yig'indini hisoblang: C(9,1) + C(9,3) + C(9,5) + C(9,7) + C(9,9).",
+      "options": [
+        "256",
+        "512",
+        "128",
+        "255"
+      ],
+      "answer": 0,
+      "explanation": "Toq indeksli binomial koeffitsientlar yig'indisi barcha koeffitsientlar yig'indisining yarmi: 2^9 / 2 = 2^8 = 256.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(1 + √2)^5 = a + b√2 (a, b — butun sonlar) bo'lsa, a ni toping.",
+      "options": [
+        "29",
+        "70",
+        "41",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "Juft k li hadlar: C(5,0) + C(5,2)·2 + C(5,4)·4 = 1 + 20 + 20 = 41 (b = 5 + 20 + 4 = 29).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "C(12,5) + C(12,6) yig'indisi quyidagilardan qaysi biriga teng?",
+      "options": [
+        "C(13,5)",
+        "C(24,11)",
+        "C(13,6)",
+        "C(12,11)"
+      ],
+      "answer": 2,
+      "explanation": "Paskal xossasi: C(n,k−1) + C(n,k) = C(n+1,k), demak C(12,5) + C(12,6) = C(13,6).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(1 + 2x)^7 yoyilmasida x^k oldidagi koeffitsient eng katta bo'ladigan k ni toping.",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Koeffitsientlar C(7,k)·2^k: k = 4 da 560, k = 5 da 672, k = 6 da 448; eng kattasi k = 5.",
+      "source": "IDC 3"
+    }
+  ]
+}

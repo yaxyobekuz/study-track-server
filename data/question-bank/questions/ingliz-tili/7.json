@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 7,
+  "topicName": "Kasblar va shaxsiy ma'lumot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "She ___ a doctor. She's a nurse.",
+      "options": [
+        "aren't",
+        "not",
+        "isn't",
+        "am not"
+      ],
+      "answer": 2,
+      "explanation": "\"She\" bilan inkor shakli \"isn't\" (is not).",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My name is John Smith. My surname is ___.",
+      "options": [
+        "Smith",
+        "John",
+        "John Smith",
+        "Mr"
+      ],
+      "answer": 0,
+      "explanation": "Surname — familiya, ya'ni oxirgi ism: Smith.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jack is in a classroom with thirty students. He's a ___.",
+      "options": [
+        "nurse",
+        "taxi driver",
+        "shop assistant",
+        "teacher"
+      ],
+      "answer": 3,
+      "explanation": "Sinfxonada o'quvchilar bilan bo'lgan kasb egasi — teacher (o'qituvchi).",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She's ___ actor.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "two"
+      ],
+      "answer": 1,
+      "explanation": "Kasb oldidan a/an keladi; \"actor\" unli tovush bilan boshlanadi — \"an actor\".",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"They are not teachers.\" Which short form is correct?",
+      "options": [
+        "They isn't teachers.",
+        "They not teachers.",
+        "They aren't teachers.",
+        "They amn't teachers."
+      ],
+      "answer": 2,
+      "explanation": "\"They\" bilan inkor: are not = aren't.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at the form.\nFirst name: Maria\nSurname: Lopez\n___: 15 King Street, London",
+      "options": [
+        "Surname",
+        "Address",
+        "Job",
+        "Married"
+      ],
+      "answer": 1,
+      "explanation": "Ko'cha va shahar nomi — manzil (address).",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I'm not a student.",
+        "I amn't a student.",
+        "I not am a student.",
+        "I isn't a student."
+      ],
+      "answer": 0,
+      "explanation": "\"I\" bilan inkor faqat \"I'm not\" (I am not); \"amn't\" shakli yo'q.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "He isn't a engineer.",
+        "He not an engineer.",
+        "He aren't an engineer.",
+        "He isn't an engineer."
+      ],
+      "answer": 3,
+      "explanation": "\"He\" bilan \"isn't\"; \"engineer\" unli tovush bilan boshlanadi — \"an\".",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tom and Ben are ___.",
+      "options": [
+        "a police officers",
+        "police officers",
+        "police officer",
+        "a police officer"
+      ],
+      "answer": 1,
+      "explanation": "Ikki kishi — kasb ko'plikda va \"a\"siz: police officers.",
+      "source": "New Headway Beginner, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the form.\nName: Kate Brown\nJob: journalist\nMarried: No\nAddress: 21 Park Road\nWhich sentence is TRUE?",
+      "options": [
+        "Her surname is Kate.",
+        "She's a teacher.",
+        "She isn't married.",
+        "She isn't a journalist."
+      ],
+      "answer": 2,
+      "explanation": "Formada \"Married: No\" — demak u turmush qurmagan; familiyasi Brown, kasbi journalist.",
+      "source": "New Headway Beginner, Unit 3"
+    }
+  ]
+}

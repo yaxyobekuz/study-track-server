@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 71,
+  "topicName": "Yordamchi so'z turkumlari kirish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Yordamchi so'zlarga xos xususiyatni toping.",
+      "options": [
+        "so'roqqa javob berib, gap bo'lagi vazifasida keladi",
+        "mustaqil leksik ma'noga ega emas, gap bo'lagi bo'lmaydi",
+        "narsa, belgi yoki harakatni bevosita nomlaydi",
+        "kelishik va egalik qo'shimchalarini erkin oladi"
+      ],
+      "answer": 1,
+      "explanation": "Yordamchi so'zlar mustaqil ma'noga ega emas, so'roqqa javob bermaydi va gap bo'lagi bo'lmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat yordamchi so'zlar berilgan?",
+      "options": [
+        "va, kitob, uchun, lekin",
+        "biz, bilan, ham, ammo",
+        "va, uchun, faqat, lekin",
+        "uchun, tez, faqat, va"
+      ],
+      "answer": 2,
+      "explanation": "Kitob — ot, biz — olmosh, tez — ravish (mustaqil so'zlar).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Akam va men kutubxona uchun kitob hamda jurnal oldik, lekin vaqtimiz kam qoldi.' Gapda nechta yordamchi so'z bor?",
+      "options": [
+        "3 ta",
+        "5 ta",
+        "6 ta",
+        "4 ta"
+      ],
+      "answer": 3,
+      "explanation": "va, uchun, hamda, lekin — 4 ta; qolgan so'zlar mustaqil.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yordamchi so'z turkumlari qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "ko'makchi, bog'lovchi, olmosh",
+        "ko'makchi, bog'lovchi, yuklama",
+        "bog'lovchi, yuklama, ravish",
+        "undov, taqlid, modal so'z"
+      ],
+      "answer": 1,
+      "explanation": "Yordamchi so'zlar — ko'makchi, bog'lovchi va yuklama; olmosh va ravish mustaqil turkum.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yordamchi so'zlar haqidagi qaysi fikr noto'g'ri?",
+      "options": [
+        "so'z va gaplarni o'zaro bog'lash uchun xizmat qiladi",
+        "so'z yoki gapga qo'shimcha ma'no qo'sha oladi",
+        "so'roqqa javob beradi va gapda mustaqil bo'lak bo'ladi",
+        "odatda shakl jihatdan o'zgarmaydi, qo'shimcha olmaydi"
+      ],
+      "answer": 2,
+      "explanation": "Yordamchi so'zlar so'roqqa javob bermaydi va mustaqil gap bo'lagi bo'lmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda yordamchi so'z qatnashmagan?",
+      "options": [
+        "Bolalar ertalab hovlini tozalashdi.",
+        "Bolalar ertalab hovli va ko'chani tozalashdi.",
+        "Bolalar ertalab faqat hovlini tozalashdi.",
+        "Bolalar bayram uchun hovlini tozalashdi."
+      ],
+      "answer": 0,
+      "explanation": "Birinchi gapda faqat mustaqil so'zlar bor; va, faqat, uchun — yordamchi so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikda birinchi so'z mustaqil, ikkinchisi yordamchi so'z?",
+      "options": [
+        "va – kitob",
+        "lekin – ammo",
+        "tez – chiroyli",
+        "daftar – bilan"
+      ],
+      "answer": 3,
+      "explanation": "Daftar — ot (mustaqil), bilan — yordamchi; boshqa juftliklarda tartib boshqa yoki ikkalasi bir guruhdan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ukam bilan kutubxonaga bordim, lekin kitob ololmadim.' Gapdagi 'bilan' va 'lekin' haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "bilan — mustaqil so'z, chunki so'roqqa javob beradi; lekin — yordamchi",
+        "ikkalasi ham so'roqqa javob berib, mustaqil gap bo'lagi bo'ladi",
+        "ikkalasi ham yordamchi so'z: mustaqil ma'noga ega emas, gap bo'lagi bo'lmaydi",
+        "lekin — mustaqil so'z, bilan — yordamchi, chunki otga qo'shilib keladi"
+      ],
+      "answer": 2,
+      "explanation": "Bilan ham, lekin ham yordamchi so'z: mustaqil leksik ma'nosi yo'q, so'roqqa javob bermaydi va o'zi alohida gap bo'lagi bo'lmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z gapda mustaqil gap bo'lagi bo'la olmaydi?",
+      "options": [
+        "kecha",
+        "ammo",
+        "ular",
+        "baland"
+      ],
+      "answer": 1,
+      "explanation": "Ammo — yordamchi so'z, gap bo'lagi bo'lmaydi; kecha, ular, baland — mustaqil so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda yordamchi so'z bog'lash uchun emas, so'zga qo'shimcha ma'no (ta'kid) berish uchun qo'llangan?",
+      "options": [
+        "Faqat Anvar vaqtida keldi.",
+        "Anvar va Karim vaqtida kelishdi.",
+        "Anvar Karim bilan vaqtida keldi.",
+        "Anvar keldi, ammo Karim kechikdi."
+      ],
+      "answer": 0,
+      "explanation": "Faqat Anvar so'zini ajratib, ta'kidlaydi, hech narsani bog'lamaydi; va, bilan, ammo esa bog'lash vazifasida.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

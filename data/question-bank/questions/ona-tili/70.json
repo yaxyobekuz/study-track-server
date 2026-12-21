@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 70,
+  "topicName": "Takrorlash: Olmosh",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Men o'sha kitobni hech kimga bermadim.' Gapdagi olmoshlarning turi tartib bilan to'g'ri berilgan qatorni toping.",
+      "options": [
+        "kishilik, ko'rsatish, bo'lishsizlik",
+        "kishilik, belgilash, so'roq",
+        "o'zlik, ko'rsatish, bo'lishsizlik",
+        "kishilik, ko'rsatish, belgilash"
+      ],
+      "answer": 0,
+      "explanation": "Men — kishilik, o'sha — ko'rsatish, hech kimga — bo'lishsizlik olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda olmoshlarning yozilishida xato bor?",
+      "options": [
+        "mening, bunga, o'zimga",
+        "menning, bunga, o'zimga",
+        "uning, shunda, hammaga",
+        "sening, o'shanda, kimga"
+      ],
+      "answer": 1,
+      "explanation": "Men + ning = mening (bitta n); menning noto'g'ri.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda to'rt xil turdagi olmosh qatnashgan?",
+      "options": [
+        "Men bu ishni hech kimga ishonmayman.",
+        "Biz hammamiz bu ishga qo'shildik.",
+        "Men o'zim bu ishni hech kimga ishonmayman.",
+        "Bu ishni kim o'zi bajardi?"
+      ],
+      "answer": 2,
+      "explanation": "Men — kishilik, o'zim — o'zlik, bu — ko'rsatish, hech kimga — bo'lishsizlik: 4 tur; qolganlarida 3 turdan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda olmosh ot o'rnida kelmagan?",
+      "options": [
+        "Ular bahorda ochiladi.",
+        "Bahorda nima ochiladi?",
+        "Hammasi bahorda ochildi.",
+        "Bunday gullar bahorda ochiladi."
+      ],
+      "answer": 3,
+      "explanation": "Bunday — belgi bildiradi, sifat o'rnida; ular, nima, hammasi — ot o'rnida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'O'zingizni' so'zining to'g'ri tahlilini toping.",
+      "options": [
+        "kishilik olmoshi, II shaxs ko'plik egalik, tushum kelishigi",
+        "o'zlik olmoshi, II shaxs ko'plik egalik, tushum kelishigi",
+        "o'zlik olmoshi, II shaxs birlik egalik, qaratqich kelishigi",
+        "o'zlik olmoshi, I shaxs ko'plik egalik, tushum kelishigi"
+      ],
+      "answer": 1,
+      "explanation": "o'z (o'zlik) + ingiz (II shaxs ko'plik egalik) + ni (tushum kelishigi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi olmoshlar bir turga mansub?",
+      "options": [
+        "hamma – hech kim",
+        "o'sha – o'z",
+        "qaysi – qancha",
+        "biz – barcha"
+      ],
+      "answer": 2,
+      "explanation": "Qaysi va qancha — ikkalasi so'roq olmoshi; qolgan juftliklar turli turlardan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Olmosh qatnashmagan gapni toping.",
+      "options": [
+        "Bog'dagi daraxtlar gulladi.",
+        "Har bir daraxt gulladi.",
+        "Bu daraxtlar gulladi.",
+        "Qaysi daraxt gulladi?"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi gapda olmosh yo'q; har bir — belgilash, bu — ko'rsatish, qaysi — so'roq olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi ikkala olmosh ham bir turga mansub?",
+      "options": [
+        "Men o'zimga ishonaman.",
+        "Men hech kimga ishonmayman.",
+        "Men bunga ishonaman.",
+        "Men senga ishonaman."
+      ],
+      "answer": 3,
+      "explanation": "Men va senga — ikkalasi kishilik olmoshi; boshqalarida kishilik bilan o'zlik, bo'lishsizlik, ko'rsatish olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'roq olmoshi qatnashgan gapni toping.",
+      "options": [
+        "Har bir sinfda kutubxona bor.",
+        "Shu sinfda o'qiyman.",
+        "Nechanchi sinfda o'qiysan?",
+        "Hech qaysi sinfda bo'sh joy yo'q."
+      ],
+      "answer": 2,
+      "explanation": "Nechanchi — so'roq olmoshi; har bir — belgilash, shu — ko'rsatish, hech qaysi — bo'lishsizlik.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olmosh kesim vazifasida kelgan?",
+      "options": [
+        "Men bugun navbatchiman.",
+        "Bugungi navbatchi menman.",
+        "Bugun meni navbatchi qilishdi.",
+        "Mening navbatim bugun."
+      ],
+      "answer": 1,
+      "explanation": "Menman — kim? so'rog'iga javob bo'lib, kesim; boshqalarida ega, to'ldiruvchi, aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

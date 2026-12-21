@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 295,
+  "topicName": "Tinglash: Wildlife centres (video); The Northern White Rhino.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text from a wildlife centre talk.\n\"Our wildlife centre opened in 2005. We look after injured animals such as foxes, owls and hedgehogs. When the animals are healthy again, we take them back to the wild. Volunteers help us every day – they clean, feed the animals and talk to visitors. The centre is open from Tuesday to Sunday, and entry is free for children under 12.\"\nAccording to the text, which statement is true?",
+      "options": [
+        "The centre keeps every animal for the rest of its life.",
+        "The centre returns healthy animals to the wild.",
+        "The centre only looks after birds, such as owls.",
+        "The centre is closed to visitors on Sundays."
+      ],
+      "answer": 1,
+      "explanation": "Matnda sog'aygan hayvonlar tabiatga qaytarilishi aytilgan; qolgan gaplar matnga zid.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text from a wildlife centre talk.\n\"Our wildlife centre opened in 2005. We look after injured animals such as foxes, owls and hedgehogs. When the animals are healthy again, we take them back to the wild. Volunteers help us every day – they clean, feed the animals and talk to visitors. The centre is open from Tuesday to Sunday, and entry is free for children under 12.\"\nWhat do the volunteers do at the centre?",
+      "options": [
+        "They work there only at weekends and on holidays.",
+        "They are doctors who operate on the sick animals.",
+        "They sell tickets to the visitors at the entrance.",
+        "They help with cleaning and feeding and chat with visitors."
+      ],
+      "answer": 3,
+      "explanation": "Ko'ngillilar har kuni tozalaydi, ovqatlantiradi va mehmonlar bilan gaplashadi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text from a wildlife centre talk.\n\"Our wildlife centre opened in 2005. We look after injured animals such as foxes, owls and hedgehogs. When the animals are healthy again, we take them back to the wild. Volunteers help us every day – they clean, feed the animals and talk to visitors. The centre is open from Tuesday to Sunday, and entry is free for children under 12.\"\nAccording to the text, who can enter the centre for free?",
+      "options": [
+        "a nine-year-old girl",
+        "a twelve-year-old boy",
+        "an adult who comes on a Sunday",
+        "a volunteer's grandmother"
+      ],
+      "answer": 0,
+      "explanation": "Kirish 12 yoshdan kichik bolalar uchun bepul; 9 yoshli qiz shunday bola. 12 yoshli 'under 12' ga kirmaydi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text from a wildlife centre talk.\n\"Our wildlife centre opened in 2005. We look after injured animals such as foxes, owls and hedgehogs. When the animals are healthy again, we take them back to the wild. Volunteers help us every day – they clean, feed the animals and talk to visitors. The centre is open from Tuesday to Sunday, and entry is free for children under 12.\"\nA family is planning a visit. Which plan fits the information in the talk?",
+      "options": [
+        "Going on Monday to watch the animals being fed in the morning.",
+        "Paying nothing for a fourteen-year-old child.",
+        "Going on Saturday with a nine-year-old, who enters free.",
+        "Visiting the centre on every day of the week."
+      ],
+      "answer": 2,
+      "explanation": "Markaz dushanbadan tashqari ochiq (Tuesday–Sunday); 9 yoshli bola bepul kiradi — faqat shu reja mos.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text about the northern white rhino.\n\"The northern white rhino is one of the rarest animals on Earth. The last male, Sudan, died in Kenya in 2018. Today only two females are alive, and they live in a protected area with guards who watch them 24 hours a day. They cannot have babies naturally, so scientists are trying to use new technology to save the species.\"\nAccording to the text, which statement is true?",
+      "options": [
+        "Several young males live in the protected area.",
+        "Sudan is still alive and lives in Kenya.",
+        "The rhinos can have babies without any help.",
+        "No males are left, and only two females remain."
+      ],
+      "answer": 3,
+      "explanation": "Oxirgi erkak (Sudan) 2018 da o'lgan, hozir faqat ikkita urg'ochi qolgan.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text about the northern white rhino.\n\"The northern white rhino is one of the rarest animals on Earth. The last male, Sudan, died in Kenya in 2018. Today only two females are alive, and they live in a protected area with guards who watch them 24 hours a day. They cannot have babies naturally, so scientists are trying to use new technology to save the species.\"\nWhy are scientists trying to use new technology?",
+      "options": [
+        "The guards cannot watch the rhinos at night.",
+        "The rhinos are too dangerous for the guards.",
+        "Sudan wanted to move to a new place.",
+        "The rhinos cannot have babies in a natural way."
+      ],
+      "answer": 3,
+      "explanation": "Matnda: 'They cannot have babies naturally, so scientists are trying to use new technology'.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text about the northern white rhino.\n\"The northern white rhino is one of the rarest animals on Earth. The last male, Sudan, died in Kenya in 2018. Today only two females are alive, and they live in a protected area with guards who watch them 24 hours a day. They cannot have babies naturally, so scientists are trying to use new technology to save the species.\"\nHow are the two rhinos protected?",
+      "options": [
+        "Guards watch them all day and all night.",
+        "They are kept in a zoo far away from Kenya.",
+        "Scientists stay with them only at night.",
+        "They share a park with many other rhinos."
+      ],
+      "answer": 0,
+      "explanation": "'Guards who watch them 24 hours a day' — kechayu kunduz qo'riqlanadi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The dodo is extinct.\" This means that ____.",
+      "options": [
+        "there are no dodos alive any more",
+        "dodos are very dangerous animals",
+        "dodos live only in wildlife centres",
+        "dodos eat only plants and fruit"
+      ],
+      "answer": 0,
+      "explanation": "Extinct — turi butunlay yo'q bo'lib ketgan.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Poachers kill rhinos for their horns.\" A poacher is ____.",
+      "options": [
+        "a person who works in a wildlife centre",
+        "a scientist who studies wild animals",
+        "a person who hunts animals illegally",
+        "a tourist who takes photos of animals"
+      ],
+      "answer": 2,
+      "explanation": "Poacher — hayvonlarni noqonuniy ovlaydigan odam (brakoner).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text about the northern white rhino.\n\"The northern white rhino is one of the rarest animals on Earth. The last male, Sudan, died in Kenya in 2018. Today only two females are alive, and they live in a protected area with guards who watch them 24 hours a day. They cannot have babies naturally, so scientists are trying to use new technology to save the species.\"\nWhat can we say about Sudan, according to the text?",
+      "options": [
+        "He was the last northern white rhino of any kind.",
+        "He died in 2018 because poachers hunted him down.",
+        "He was the last male of his kind and died in Kenya.",
+        "He is one of the two female rhinos guarded today."
+      ],
+      "answer": 2,
+      "explanation": "Matnda Sudan oxirgi erkak ekani va 2018 da Keniyada o'lgani aytilgan; boshqa gaplar matnga zid yoki matnda yo'q.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

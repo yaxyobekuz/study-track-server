@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 103,
+  "topicName": "Ergash gap turlari: to'ldiruvchi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda to'ldiruvchi ergash gap bor?",
+      "options": [
+        "Shunisi aniqki, vaqt juda qimmat.",
+        "Gap shundaki, vaqt juda qimmat.",
+        "Men shuni angladimki, vaqt juda qimmat.",
+        "Vaqt qimmat, lekin biz buni ko'pincha sezmaymiz."
+      ],
+      "answer": 2,
+      "explanation": "Ergash gap bosh gapdagi \"shuni\" to'ldiruvchisining mazmunini ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ustoz shuni aytdiki, imtihon ertaga bo'ladi.\" gapida ergash gap bosh gapdagi qaysi bo'lakni izohlaydi?",
+      "options": [
+        "ustoz",
+        "shuni",
+        "aytdi",
+        "imtihon"
+      ],
+      "answer": 1,
+      "explanation": "\"shuni\" — tushum kelishigidagi to'ldiruvchi; ergash gap uning mazmunini ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Kim so'rasa, unga to'g'risini ayt.\" gapidagi ergash gap haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Ega ergash gap; bosh gapdagi \"unga\" ni izohlaydi",
+        "To'ldiruvchi ergash gap; bosh gapdagi \"unga\" ni izohlaydi",
+        "Kesim ergash gap; \"ayt\" kesimini izohlaydi",
+        "Ega ergash gap; \"kim\" so'zi bosh gapning egasi bo'ladi"
+      ],
+      "answer": 1,
+      "explanation": "\"kim ... unga\" nisbiy so'zlari bog'lagan; \"unga\" — jo'nalish kelishigidagi to'ldiruvchi, ergash gap uni izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'ldiruvchi ergash gap bosh gapdagi qanday so'zni izohlaydi?",
+      "options": [
+        "\"shunisi\" kabi ega vazifasidagi olmoshni",
+        "\"shu(ki)\" kabi kesim vazifasidagi olmoshni",
+        "Bosh gapdagi undalmani",
+        "\"shuni, shunga, shundan\" kabi to'ldiruvchi vazifasidagi olmoshni"
+      ],
+      "answer": 3,
+      "explanation": "To'ldiruvchi ergash gap bosh gapdagi to'ldiruvchining (ko'pincha shuni, shunga, shundan) mazmunini ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bosh gapda to'ldiruvchi so'z ifodalanmagan, lekin ergash gap to'ldiruvchi vazifasini bajaradi?",
+      "options": [
+        "Men shuni eshitdimki, u chet elga ketibdi.",
+        "Ma'lum bo'ldiki, u chet elga ketibdi.",
+        "Eshitdimki, u chet elga ketibdi.",
+        "Gap shundaki, u chet elga ketibdi."
+      ],
+      "answer": 2,
+      "explanation": "Nimani eshitdim? — ergash gap o'timli \"eshitmoq\" fe'li talab qilgan to'ldiruvchi o'rnida kelgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Nima eksang, shuni o'rasan.\" gapidagi ergash gap va uning turi qaysi javobda to'g'ri?",
+      "options": [
+        "\"Nima eksang\" — to'ldiruvchi ergash gap",
+        "\"shuni o'rasan\" — to'ldiruvchi ergash gap",
+        "\"Nima eksang\" — ega ergash gap",
+        "\"shuni o'rasan\" — ega ergash gap"
+      ],
+      "answer": 0,
+      "explanation": "\"nima ... shuni\" nisbiy so'zlari; \"Nima eksang\" ergash gapi bosh gapdagi \"shuni\" to'ldiruvchisini izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi ergash gap turi qolganlaridan farq qiladi?",
+      "options": [
+        "Shuni unutmaki, vaqt qaytmaydi.",
+        "Bilib qo'yki, mehnat – baxt kaliti.",
+        "Shunga ishonamanki, ertaga havo ochiladi.",
+        "Shunisi yaxshiki, ertaga havo ochiladi."
+      ],
+      "answer": 3,
+      "explanation": "\"Shunisi yaxshi\" — ega ergash gap; qolganlarida ergash gap to'ldiruvchi vazifasida (nimani? nimaga?).",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Men shunga aminmanki u albatta keladi\" gapida vergul qayerga qo'yilishi kerak?",
+      "options": [
+        "\"shunga\" so'zidan keyin",
+        "\"aminmanki\" so'zidan keyin",
+        "\"Men\" va \"shunga\" so'zlaridan keyin",
+        "\"albatta\" so'zidan keyin"
+      ],
+      "answer": 1,
+      "explanation": "Vergul bosh gap (\"Men shunga aminmanki\") bilan ergash gap orasiga, -ki dan keyin qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"___, kitob – eng yaxshi do'st.\" Qaysi bosh gap qo'yilsa, to'ldiruvchi ergash gapli qo'shma gap hosil bo'ladi?",
+      "options": [
+        "Shunisi aniqki",
+        "Gap shundaki",
+        "Haqiqat shuki",
+        "Shuni yodda tutki"
+      ],
+      "answer": 3,
+      "explanation": "\"Shuni yodda tut\" da \"shuni\" — to'ldiruvchi; qolganlari ega yoki kesim ergash gap hosil qiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda to'ldiruvchi ergash gap bosh gapdan oldin kelgan?",
+      "options": [
+        "Kimdan qarz olsang, unga vaqtida qaytar.",
+        "Men bildimki, u haq ekan.",
+        "Shuni aytingki, ertaga yig'ilish bor.",
+        "Ustoz shuni ta'kidladiki, mehnat zarur."
+      ],
+      "answer": 0,
+      "explanation": "\"Kimdan qarz olsang\" ergash gapi bosh gapdan oldin kelib, undagi \"unga\" to'ldiruvchisini (kimga qaytar?) izohlaydi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

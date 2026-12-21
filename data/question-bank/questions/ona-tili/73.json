@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 73,
+  "topicName": "Zidlov va ayruv bog'lovchilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda zidlov bog'lovchisi qatnashgan?",
+      "options": [
+        "Havo sovuq edi, biroq bolalar sayrga chiqishdi.",
+        "Kutubxonadan kitob yoki jurnal olib kel.",
+        "Bola goh kuladi, goh yig'lab o'tiradi.",
+        "Ali va Vali ertalab maktabga jo'nab ketdi."
+      ],
+      "answer": 0,
+      "explanation": "«Biroq» — zidlov bog'lovchisi: ikki qism mazmunini bir-biriga qarshi qo'yadi; yoki, goh...goh — ayiruv, va — biriktiruv.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat ayiruv bog'lovchilari berilgan?",
+      "options": [
+        "yoki, yoxud, goh...goh, dam...dam",
+        "ammo, yoki, biroq, yo...yo, holbuki",
+        "va, hamda, yoki, ham...ham",
+        "lekin, balki, holbuki, biroq"
+      ],
+      "answer": 0,
+      "explanation": "Yoki, yoxud, goh...goh, dam...dam — ayiruv bog'lovchilari; ammo, lekin, biroq, balki — zidlov, va, hamda — biriktiruv.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh o'ringa mazmunga mos bog'lovchini qo'ying: «U ko'p mehnat qildi, ... imtihondan o'ta olmadi.»",
+      "options": [
+        "yoki",
+        "hamda",
+        "biroq",
+        "goh"
+      ],
+      "answer": 2,
+      "explanation": "Kutilgan natija (o'tish) o'rniga unga zid natija aytilyapti, shuning uchun zidlov bog'lovchisi «biroq» mos.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Dam yomg'ir yog'adi, dam quyosh charaqlaydi» gapidagi bog'lovchi qanday ma'no ifodalaydi?",
+      "options": [
+        "Ikkinchi hodisa birinchisining natijasi ekanini",
+        "Ikki hodisaning bir vaqtda inkor qilinishini",
+        "Hodisalarning navbatma-navbat almashinib turishini",
+        "Ikki hodisaning mazmunan bir-biriga zid ekanini"
+      ],
+      "answer": 2,
+      "explanation": "Takroriy «dam...dam» ayiruv bog'lovchisi hodisalarning galma-gal almashinishini bildiradi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Goh, shamol esadi, goh yomg'ir yog'adi.",
+        "Goh shamol esadi, goh yomg'ir yog'adi.",
+        "Goh shamol esadi goh, yomg'ir yog'adi.",
+        "Goh shamol esadi goh yomg'ir, yog'adi."
+      ],
+      "answer": 1,
+      "explanation": "Takroriy ayiruv bog'lovchilarida vergul ikkinchi «goh» dan oldin qo'yiladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «balki» zidlov bog'lovchisi vazifasida kelib, ikki qismni bog'lagan?",
+      "options": [
+        "Balki ertaga yomg'ir yog'ar.",
+        "Ertaga balki biz ham borarmiz.",
+        "Balki u bu gapni eshitmagandir.",
+        "U oddiy o'quvchi emas, balki sinf sardori."
+      ],
+      "answer": 3,
+      "explanation": "Faqat oxirgi gapda «balki» «emas» bilan juft kelib, inkor qilingan qismga boshqasini qarshi qo'yadi (zidlov bog'lovchisi); qolganlarida u taxmin bildiruvchi modal so'z, hech narsani bog'lamaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi bog'lovchilar o'zaro ma'nodosh bo'lib, bir-birining o'rnida qo'llana oladi?",
+      "options": [
+        "ammo – biroq",
+        "goh – biroq",
+        "yoki – lekin",
+        "va – yoxud"
+      ],
+      "answer": 0,
+      "explanation": "«Ammo» va «biroq» — ikkalasi ham zidlov bog'lovchisi, ma'nodosh.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yo sen kelasan, yo men boraman» gapida bog'lovchi qanday ma'no ifodalaydi?",
+      "options": [
+        "Ikki harakat galma-gal takrorlanishini",
+        "Ikkinchi harakat birinchisiga zid qo'yilishini",
+        "Ikki harakat bir vaqtda ro'y berishini",
+        "Ikki harakatdan faqat bittasi amalga oshishini"
+      ],
+      "answer": 3,
+      "explanation": "«Yo...yo» ayiruv bog'lovchisi sanalgan harakatlardan faqat birining bo'lishini bildiradi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ayiruv bog'lovchisi uyushiq bo'laklarni bog'lagan?",
+      "options": [
+        "Men chaqirdim, ammo u kelmadi.",
+        "Choy yoki sharbat tayyorlang.",
+        "Kitob juda qiziq, lekin sahifalari ko'p ekan.",
+        "Biz kutdik, biroq mehmon kelmadi."
+      ],
+      "answer": 1,
+      "explanation": "«Yoki» — ayiruv bog'lovchisi, «choy» va «sharbat» uyushiq to'ldiruvchilarini bog'lagan; qolganlarida zidlov bog'lovchilari.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda zidlov bog'lovchisidan oldin vergul tushib qolgan?",
+      "options": [
+        "Goh kulib, goh yig'lab gapirdi.",
+        "Men uni chaqirdim lekin u eshitmadi.",
+        "Choy yoki qahva ichasizmi?",
+        "U do'konga borib kitob va daftar olib keldi."
+      ],
+      "answer": 1,
+      "explanation": "Zidlov bog'lovchisi bilan bog'langan gap qismlari orasiga vergul qo'yiladi: «...chaqirdim, lekin...»; yakka «yoki» va «va» dan oldin vergul qo'yilmaydi.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

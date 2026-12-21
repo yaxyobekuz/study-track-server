@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 53,
+  "topicName": "O'qish, tinglash va his-tuyg'ular",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: I'm cold.\nB: ___",
+      "options": [
+        "Why don't you put on a jumper?",
+        "Why don't you open the window?",
+        "Why don't you have a cold drink?",
+        "Why don't you take off your coat?"
+      ],
+      "answer": 0,
+      "explanation": "Sovqotgan odamga issiq kiyim kiyishni maslahat beriladi; qolganlari yanada sovqotiradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: I'm hungry.\nB: ___",
+      "options": [
+        "Why don't you have a glass of water?",
+        "Why don't you go for a swim?",
+        "Why don't you make a sandwich?",
+        "Why don't you go to bed early?"
+      ],
+      "answer": 2,
+      "explanation": "Och odamga ovqat taklif qilinadi; suv — chanqaganga, uxlash — charchaganga.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which person is probably TIRED?",
+      "options": [
+        "Ann has no food at home and wants to eat.",
+        "Tom worked for twelve hours and wants to sleep.",
+        "Jim is waiting for his exam results.",
+        "Liz is laughing at a party with friends."
+      ],
+      "answer": 1,
+      "explanation": "12 soat ishlab, uxlagisi kelgan odam — tired; Ann — hungry, Jim — worried, Liz — happy.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I want to ___ my old bike, and my friend wants to buy it.",
+      "options": [
+        "lose",
+        "find",
+        "spend",
+        "sell"
+      ],
+      "answer": 3,
+      "explanation": "buy so'zining qarama-qarshisi — sell (sotmoq).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair of verbs is NOT opposite?",
+      "options": [
+        "open – close",
+        "remember – forget",
+        "win – lose",
+        "start – begin"
+      ],
+      "answer": 3,
+      "explanation": "start va begin — sinonimlar, qolganlari qarama-qarshi juftliklar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The shops ___ at 9 a.m. and close at 6 p.m.",
+      "options": [
+        "finish",
+        "open",
+        "stop",
+        "leave"
+      ],
+      "answer": 1,
+      "explanation": "close fe'lining jufti — open: do'konlar soat 9 da ochiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: Mark has an important exam today. He didn't sleep well, he can't eat his breakfast and he keeps looking at his watch.\nHow does Mark feel?",
+      "options": [
+        "bored",
+        "hungry",
+        "worried",
+        "angry"
+      ],
+      "answer": 2,
+      "explanation": "Imtihon oldidan uxlay olmaslik, ovqat yemaslik, soatga qarash — xavotir (worried) belgilari.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I've got a headache.\nWhich reply is grammatically correct?",
+      "options": [
+        "Why don't you take an aspirin?",
+        "Why don't you taking an aspirin?",
+        "Why you don't take an aspirin?",
+        "Why don't you to take an aspirin?"
+      ],
+      "answer": 0,
+      "explanation": "Why don't you + fe'lning oddiy shakli (to va -ing siz).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: Lucy works in a shop in London. She sells clothes. She loves her job, but she doesn't like getting up early.\nWhich sentence is TRUE?",
+      "options": [
+        "Lucy likes getting up early.",
+        "Lucy's job is selling clothes.",
+        "Lucy doesn't enjoy her work.",
+        "Lucy works in a clothes factory."
+      ],
+      "answer": 1,
+      "explanation": "Matnda She sells clothes deyilgan; qolgan gaplar matnga zid.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word completes BOTH sentences?\n1) I always ___ my keys. Where are they?\n2) Our team never wins — we always ___.",
+      "options": [
+        "forget",
+        "miss",
+        "lose",
+        "leave"
+      ],
+      "answer": 2,
+      "explanation": "lose — yo'qotmoq ham, yutqazmoq ham; forget/leave faqat 1-gapga mos keladi.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

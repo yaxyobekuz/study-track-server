@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 180,
+  "topicName": "The world around you: Reducing pollution.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "We can reduce air pollution in our town if more people ___ to work by bus or by bike.",
+      "options": [
+        "drive",
+        "fly",
+        "travel",
+        "park"
+      ],
+      "answer": 2,
+      "explanation": "Avtobus yoki velosipedda ishga borish havoni kamroq ifloslantiradi; \"drive/fly to work by bus\" mantiqsiz, \"park\" esa ma'noga to'g'ri kelmaydi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which action REUSES something instead of recycling it?",
+      "options": [
+        "Using an old jam jar to keep pencils in",
+        "Putting glass bottles in the recycling bin",
+        "Throwing old paper into a rubbish bin",
+        "Buying new plastic bags every week"
+      ],
+      "answer": 0,
+      "explanation": "Reuse — narsani qayta ishlov bermay, yana boshqa maqsadda ishlatish; idishni qalamdon qilish aynan shunday.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Don't drop ___ in the street. Put it in a bin!",
+      "options": [
+        "pollution",
+        "energy",
+        "traffic",
+        "litter"
+      ],
+      "answer": 3,
+      "explanation": "Ko'chaga tashlanadigan mayda chiqindi \"litter\" deyiladi; pollution, energy, traffic tashlanmaydi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Plastic bags are bad for the sea, but plastic bottles are even ___. They are the ___ problem for sea animals.",
+      "options": [
+        "badder / baddest",
+        "worse / worst",
+        "worse / most bad",
+        "more bad / worst"
+      ],
+      "answer": 1,
+      "explanation": "\"bad\" noto'g'ri sifat: bad – worse – the worst.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which person is doing the most to reduce waste?",
+      "options": [
+        "Mia refills her own water bottle at home.",
+        "Dan buys a new plastic bottle every day.",
+        "Ola throws her old bottles in the river.",
+        "Sam leaves the tap running all day."
+      ],
+      "answer": 0,
+      "explanation": "Qayta to'ldiriladigan shaxsiy shisha chiqindini kamaytiradi; qolganlari isrofgarchilik yoki ifloslantirish.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Have you ever ___ part in a clean-up day at the beach?",
+      "options": [
+        "took",
+        "take",
+        "taken",
+        "taking"
+      ],
+      "answer": 2,
+      "explanation": "Present perfect: have + V3; take ning uchinchi shakli — taken (took — past simple).",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A factory puts dirty water into the river. Now the river is very ___.",
+      "options": [
+        "pollution",
+        "polluted",
+        "pollute",
+        "polluting"
+      ],
+      "answer": 1,
+      "explanation": "\"be\" dan keyin holatni bildiruvchi sifat kerak: polluted — ifloslangan.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Two years ago, shops in Lena's town gave out 500 plastic bags a day. Then the school started a 'Bring your own bag' week. Now shops give out 200 bags a day.\" Which sentence is true?",
+      "options": [
+        "Shops in the town don't give out bags now.",
+        "The school sells plastic bags to people.",
+        "People in the town use more bags now.",
+        "People in the town use fewer bags than before."
+      ],
+      "answer": 3,
+      "explanation": "Kuniga 500 tadan 200 taga tushgan — demak, paketlar avvalgidan kam ishlatilmoqda.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There is no rubbish on it at all! This is ___ beach in our country.",
+      "options": [
+        "the most clean",
+        "cleaner",
+        "the cleanest",
+        "the cleaner"
+      ],
+      "answer": 2,
+      "explanation": "Bir bo'g'inli sifatning orttirma darajasi: the + clean + -est.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Recycling is good for the planet: making a new can from old cans uses ___ energy than making it from new metal.",
+      "options": [
+        "less",
+        "more",
+        "fewer",
+        "least"
+      ],
+      "answer": 0,
+      "explanation": "Qayta ishlash energiyani tejaydi, shuning uchun \"less\" (sanalmaydigan ot energy bilan; fewer — sanaladigan otlar uchun).",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Life skills: Reducing pollution"
+    }
+  ]
+}

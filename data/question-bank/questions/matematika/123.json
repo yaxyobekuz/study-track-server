@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 123,
+  "topicName": "Logarifmik tengsizliklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "log₂(x − 1) < 3 tengsizlikning nechta butun yechimi bor?",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "0 < x − 1 < 8 ⇒ 1 < x < 9: 2, 3, ..., 8 — 7 ta.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: log_(1/3)(2x + 1) ≥ −2",
+      "options": [
+        "[4; +∞)",
+        "(−1/2; 4]",
+        "(−∞; 4]",
+        "(−1/2; 4)"
+      ],
+      "answer": 1,
+      "explanation": "Asos < 1: 0 < 2x + 1 ≤ (1/3)^(−2) = 9 ⇒ −1/2 < x ≤ 4.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: log₀,₅(x^2 − 3x) > −2",
+      "options": [
+        "(−1; 0) ∪ (3; 4)",
+        "(−1; 4)",
+        "(−∞; −1) ∪ (4; +∞)",
+        "(0; 3)"
+      ],
+      "answer": 0,
+      "explanation": "0 < x^2 − 3x < 4: x < 0 yoki x > 3, hamda −1 < x < 4 ⇒ (−1; 0) ∪ (3; 4).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: lg x + lg(x − 3) ≤ 1",
+      "options": [
+        "[−2; 5]",
+        "(0; 5]",
+        "[5; +∞)",
+        "(3; 5]"
+      ],
+      "answer": 3,
+      "explanation": "x > 3 va x(x − 3) ≤ 10 ⇒ −2 ≤ x ≤ 5; kesishma (3; 5].",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "log₂^2 x − 5log₂ x + 6 ≤ 0 tengsizlikning nechta butun yechimi bor?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "2 ≤ log₂ x ≤ 3 ⇒ 4 ≤ x ≤ 8: 4, 5, 6, 7, 8 — 5 ta.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "log₃(2x − 1) > 2 tengsizlikni qanoatlantiruvchi eng kichik butun sonni toping.",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "2x − 1 > 9 ⇒ x > 5; eng kichik butun son 6.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: log_x(2x − 1) > 1",
+      "options": [
+        "(1; +∞)",
+        "(1/2; 1) ∪ (1; +∞)",
+        "(1/2; +∞)",
+        "(0; 1) ∪ (1; +∞)"
+      ],
+      "answer": 1,
+      "explanation": "x > 1: 2x − 1 > x ⇒ x > 1. 0 < x < 1: 0 < 2x − 1 < x ⇒ 1/2 < x < 1. Birlashma (1/2; 1) ∪ (1; +∞).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: log₂(x + 3) ≥ log₂(5 − x)",
+      "options": [
+        "[1; +∞)",
+        "(−3; 1]",
+        "[1; 5)",
+        "(1; 5)"
+      ],
+      "answer": 2,
+      "explanation": "x + 3 ≥ 5 − x > 0 ⇒ x ≥ 1 va x < 5 ⇒ [1; 5).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: (x − 2) · log₀,₅ x ≥ 0",
+      "options": [
+        "(0; 1] ∪ [2; +∞)",
+        "[1; 2]",
+        "[2; +∞)",
+        "(0; 2]"
+      ],
+      "answer": 1,
+      "explanation": "log₀,₅ x ning ishorasi 1 − x niki bilan bir xil (x > 0) ⇒ (x − 2)(1 − x) ≥ 0 ⇒ 1 ≤ x ≤ 2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "log₃(x^2 − x) ≤ log₃(x + 3) tengsizlikning nechta butun yechimi bor?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "x^2 − x > 0 va x^2 − x ≤ x + 3 ⇒ x ∈ [−1; 0) ∪ (1; 3]: butun yechimlar −1, 2, 3 — 3 ta.",
+      "source": "IDC 2"
+    }
+  ]
+}

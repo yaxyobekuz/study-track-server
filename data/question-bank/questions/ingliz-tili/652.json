@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 652,
+  "topicName": "Lug'at: Words connected with transport and travel (journey, travel, trip, voyage); Prefixes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The ____ across the Atlantic took three weeks by ship.",
+      "options": [
+        "excursion",
+        "voyage",
+        "commute",
+        "travel"
+      ],
+      "answer": 1,
+      "explanation": "Dengiz orqali uzoq safar — voyage; 'travel' — sanalmaydigan umumiy ot, 'excursion' — qisqa sayr.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Air ____ has become much cheaper over the last twenty years.",
+      "options": [
+        "voyage",
+        "journey",
+        "travel",
+        "trip"
+      ],
+      "answer": 2,
+      "explanation": "Umuman sayohat qilish faoliyati (sanalmaydigan) — travel: air travel.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How was your ____ to work this morning? Was the traffic bad?",
+      "options": [
+        "travels",
+        "voyage",
+        "travel",
+        "journey"
+      ],
+      "answer": 3,
+      "explanation": "A nuqtadan B nuqtaga borish jarayoni — journey; 'travel' sanalmaydi, 'voyage' — dengiz safari.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We went on a day ____ to the seaside and came back in the evening.",
+      "options": [
+        "journey",
+        "voyage",
+        "trip",
+        "travel"
+      ],
+      "answer": 2,
+      "explanation": "Borib qaytiladigan qisqa safar — trip (a day trip).",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The hotel was terrible and ____ — we paid far too much for it.",
+      "options": [
+        "mispriced",
+        "overpriced",
+        "repriced",
+        "underpriced"
+      ],
+      "answer": 1,
+      "explanation": "over- 'haddan ortiq' ma'nosini beradi: overpriced — juda qimmat.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ____ the timetable and missed the last train home.",
+      "options": [
+        "underread",
+        "misread",
+        "overread",
+        "reread"
+      ],
+      "answer": 1,
+      "explanation": "mis- 'noto'g'ri' ma'nosini beradi: misread — noto'g'ri o'qimoq.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which word does the prefix mean 'between'?",
+      "options": [
+        "international",
+        "multinational",
+        "submarine",
+        "postgraduate"
+      ],
+      "answer": 0,
+      "explanation": "inter- — 'orasida'; sub- — 'ostida', post- — 'keyin', multi- — 'ko'p'.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which word does the prefix mean 'former'?",
+      "options": [
+        "pre-booked",
+        "co-pilot",
+        "semi-final",
+        "ex-colleague"
+      ],
+      "answer": 3,
+      "explanation": "ex- — 'sobiq'; co- — 'birga', semi- — 'yarim', pre- — 'oldindan'.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Our flight was cancelled, so we had to ____ it for the following week.",
+      "options": [
+        "rebook",
+        "overbook",
+        "misbook",
+        "unbook"
+      ],
+      "answer": 0,
+      "explanation": "re- — 'qaytadan': rebook — qayta band qilish; overbook — joydan ko'p sotish.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'travel' correctly?",
+      "options": [
+        "She loves reading about his travels in South America.",
+        "It's a three-hour travel by coach to Leeds.",
+        "Did you have a nice travel to your aunt's?",
+        "We had a long travel to the airport yesterday."
+      ],
+      "answer": 0,
+      "explanation": "'Travel' sanalmaydi (a travel bo'lmaydi); ko'plikdagi 'travels' — uzoq sayohatlar ma'nosida to'g'ri.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

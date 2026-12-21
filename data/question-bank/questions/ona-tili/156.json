@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 156,
+  "topicName": "Sufi Olloyor va boshqalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sufi Olloyorning turkiy tilda yozilgan, maktab va madrasalarda darslik sifatida keng o'qilgan asari qaysi?",
+      "options": [
+        "Sabot ul-ojizin",
+        "Murod ul-orifin",
+        "Hibat ul-haqoyiq",
+        "Mahbub ul-qulub"
+      ],
+      "answer": 0,
+      "explanation": "\"Sabot ul-ojizin\" turkiy tilda yozilgan va uzoq yillar maktablarda o'qitilgan; \"Murod ul-orifin\" esa forsiy.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sabot ul-ojizin\" asarining mazmuni qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Ikki oshiqning sarguzashtlari tasvirlangan ishqiy-romantik doston",
+        "Aqida va tasavvuf odoblarini she'riy yo'lda o'rgatuvchi asar",
+        "Xiva xonlari hukmronligi davri voqealari yozilgan tarixiy asar",
+        "Poraxo'r amaldorlar ustidan kulingan hajviy she'rlar to'plami"
+      ],
+      "answer": 1,
+      "explanation": "Asar diniy-axloqiy masalalar, e'tiqod va tasavvuf odoblarini sodda she'riy tilda o'rgatadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sufi Olloyor yashagan davr to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "XI asrning ikkinchi yarmi — XII asr boshi",
+        "XV asrning ikkinchi yarmi — XVI asr boshi",
+        "XVII asr ikkinchi yarmi — XVIII asr boshi",
+        "XIX asrning oxiri — XX asr boshi"
+      ],
+      "answer": 2,
+      "explanation": "Sufi Olloyor XVII asrda tug'ilib, 1720-yillar boshida vafot etgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qutadg'u bilig\" asarining muallifi va nomining ma'nosi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Ahmad Yugnakiy — \"Haqiqatlar tuhfasi\"",
+        "Mahmud Koshg'ariy — \"Turkiy so'zlar devoni\"",
+        "Yusuf Xos Hojib — \"Saodatga eltuvchi bilim\"",
+        "Yusuf Xos Hojib — \"Haqiqatlar tuhfasi\""
+      ],
+      "answer": 2,
+      "explanation": "\"Qutadg'u bilig\" (XI asr) — Yusuf Xos Hojib asari, \"baxtga, saodatga eltuvchi bilim\" ma'nosida; \"Haqiqatlar tuhfasi\" — \"Hibat ul-haqoyiq\".",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ahmad Yugnakiyning \"Hibat ul-haqoyiq\" asarida ilgari surilgan g'oyalar qaysi javobda to'g'ri berilgan?",
+      "options": [
+        "Ilmning foydasi, tilni tiyish, saxiylik va kamtarlik",
+        "Jang san'ati, qal'a qamali va qo'shin tuzish tartibi",
+        "Ishqiy sarguzashtlar va oshiqlarning hijron iztiroblari",
+        "Davlat chegaralari va savdo yo'llarining tavsifi"
+      ],
+      "answer": 0,
+      "explanation": "\"Hibat ul-haqoyiq\" axloqiy-ta'limiy asar bo'lib, ilm, odob, til saqlash, saxovat kabi fazilatlarni targ'ib qiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi asarlardan qaysi biri axloqiy-ta'limiy (pandnoma) asar EMAS?",
+      "options": [
+        "Boburnoma",
+        "Qutadg'u bilig",
+        "Hibat ul-haqoyiq",
+        "Sabot ul-ojizin"
+      ],
+      "answer": 0,
+      "explanation": "\"Boburnoma\" — memuar-tarixiy asar; qolganlari pand-nasihat, axloq va odobni o'rgatuvchi ta'limiy asarlardir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qutadg'u bilig\" dagi ramziy obrazlardan qaysi biri aqlni ifodalaydi?",
+      "options": [
+        "Kuntug'di",
+        "Oyto'ldi",
+        "O'zg'urmish",
+        "O'gdulmish"
+      ],
+      "answer": 3,
+      "explanation": "Kuntug'di — adolat, Oyto'ldi — davlat (baxt), O'gdulmish — aql, O'zg'urmish — qanoat (oqibat) ramzi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Gulxaniyning \"Zarbulmasal\" asari ta'limiy adabiyotda o'ziga xos o'rin tutishining sababi nima?",
+      "options": [
+        "Faqat ruboiylardan tuzilgan bo'lib, har bir ruboiyda bitta hukmdor madh etiladi",
+        "Voqealar qushlar tilidan hikoya qilinib, ko'plab maqol va masallar orqali axloqiy xulosa beriladi",
+        "Tarixiy shaxslar hayotini xronologik tartibda bayon qiluvchi tazkira hisoblanadi",
+        "Arab tili grammatikasini she'riy yo'lda o'rgatuvchi madrasa darsligi bo'lgan"
+      ],
+      "answer": 1,
+      "explanation": "\"Zarbulmasal\" — qushlar tilidan aytilgan allegorik asar; ichidagi masal va maqollar pand-nasihat vazifasini bajaradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qobusnoma\" haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Sufi Olloyor shogirdlari uchun turkiy tilda yozgan she'riy aqida kitobi",
+        "Kaykovus o'g'liga atab yozgan, hayot odoblari va kasb-hunar haqidagi pandnoma",
+        "Yusuf Xos Hojib Qoraxoniy hukmdorga taqdim etgan falsafiy doston",
+        "Gulxaniy Qo'qon xoniga bag'ishlab yozgan allegorik masallar to'plami"
+      ],
+      "answer": 1,
+      "explanation": "\"Qobusnoma\" (XI asr) — Kaykovusning o'g'li Gilonshohga nasihatnomasi; uni keyinchalik Ogahiy o'zbekchaga o'girgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sufi Olloyor ijodi haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "U faqat forsiy yozgan, \"Sabot ul-ojizin\" esa vafotidan keyin turkchaga o'girilgan",
+        "U \"Qutadg'u bilig\"ni davom ettirib, asarning ikkinchi qismini yozib tugatgan",
+        "U Navoiyning shogirdi bo'lib, umrining oxirigacha Hirotda yashab ijod qilgan",
+        "U turkiy va forsiy tilda yozgan: \"Sabot ul-ojizin\" turkiy, \"Maslak ul-muttaqin\" forsiy"
+      ],
+      "answer": 3,
+      "explanation": "Sufi Olloyor ikki tilda ijod qilgan: \"Maslak ul-muttaqin\" va \"Murod ul-orifin\" forsiy, \"Sabot ul-ojizin\" turkiy.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

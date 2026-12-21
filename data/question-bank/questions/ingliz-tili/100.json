@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 100,
+  "topicName": "Gapirish: Giving directions; Which hobby?.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Excuse me, how do I get to the library?\nB: ___",
+      "options": [
+        "Yes, it's a very big library.",
+        "The library is very interesting.",
+        "Go to straight on and left turn.",
+        "Go straight on and turn left at the bank."
+      ],
+      "answer": 3,
+      "explanation": "Yo'l so'ralganda yo'nalish beriladi: \"Go straight on... turn left at...\"; oxirgi variantda grammatika xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Turn left ___ the traffic lights.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "Yo'l ko'rsatishda \"turn left/right at the traffic lights\" deyiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The café is ___ the bank and the post office.",
+      "options": [
+        "next",
+        "opposite of",
+        "between",
+        "in front"
+      ],
+      "answer": 2,
+      "explanation": "Ikki bino o'rtasida — between ... and ...; next/in front dan keyin \"to/of\" kerak, \"opposite of\" xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to find a chemist's. What do you say to a stranger?",
+      "options": [
+        "Excuse me, is there a chemist's near here?",
+        "Hey, where chemist's?",
+        "Tell me the chemist's now.",
+        "Excuse me, where chemist's is?"
+      ],
+      "answer": 0,
+      "explanation": "Notanishga xushmuomala va to'g'ri savol: \"Excuse me, is there a ... near here?\"",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What do you do in your free time?\nB: ___",
+      "options": [
+        "Yes, I do. I like chess a lot.",
+        "I usually plays chess with my brother.",
+        "I usually play chess with my brother.",
+        "My free time is chess with my brother."
+      ],
+      "answer": 2,
+      "explanation": "Wh- savolga yes/no bilan javob berilmaydi; I bilan plays emas, play ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do you like dancing?\nB: ___",
+      "options": [
+        "Yes, I love it. I go to classes twice a week.",
+        "Yes, I am. I go to classes twice a week.",
+        "No, I don't like. I hate it very much.",
+        "Yes, I do it love. I go to classes."
+      ],
+      "answer": 0,
+      "explanation": "\"Do you...?\" ga \"Yes, I do / I love it\" javobi to'g'ri; \"I don't like\" dan keyin to'ldiruvchi (it) kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Directions: \"You're at the station. Go straight on and take the first left. Walk past the park. The museum is opposite the park.\"\nWhich statement is true?",
+      "options": [
+        "The museum is next to the station.",
+        "The museum is across the street from the park.",
+        "You turn right after the station.",
+        "The museum is behind the park."
+      ],
+      "answer": 1,
+      "explanation": "\"opposite\" — ro'parasida, ya'ni ko'chaning narigi tomonida.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the conversation in order:\na) Excuse me, where's the sports centre?\nb) Thank you very much.\nc) It's in Green Street. Go straight on and turn right.\nd) You're welcome.",
+      "options": [
+        "a – c – b – d",
+        "a – b – c – d",
+        "c – a – d – b",
+        "a – d – c – b"
+      ],
+      "answer": 0,
+      "explanation": "Avval savol, keyin yo'l ko'rsatish, so'ng minnatdorchilik va unga javob.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Is the swimming pool far from here?\nB: ___",
+      "options": [
+        "No, it doesn't. It's five minutes.",
+        "Yes, it's. It's about five minutes.",
+        "No, it isn't. It's a five-minutes walk.",
+        "No, it isn't. It's a five-minute walk."
+      ],
+      "answer": 3,
+      "explanation": "\"Is...?\" ga \"No, it isn't\"; qisqa javobda \"Yes, it's\" bo'lmaydi; sifat vazifasida \"five-minute\" birlikda.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hobby club ads:\nHorse riding – look after horses and ride in the fields.\nMaking models – make planes and cars at home.\nVideo games – play online with friends.\nReading comics – read stories in the library.\nSam says: \"I like being outside and I love animals.\" Which club is best for Sam?",
+      "options": [
+        "Video games",
+        "Horse riding",
+        "Reading comics",
+        "Making models"
+      ],
+      "answer": 1,
+      "explanation": "Faqat otchilik klubi (horses, fields) tashqarida va hayvonlar bilan bog'liq.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

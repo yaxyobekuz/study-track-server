@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 68,
+  "topicName": "Grammatika: have got; possessive adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My sister ___ a new bike.",
+      "options": [
+        "have got",
+        "is got",
+        "got has",
+        "has got"
+      ],
+      "answer": 3,
+      "explanation": "He/she/it bilan - has got.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ you got a pet?\" \"Yes, I ___.\"",
+      "options": [
+        "Has ... have",
+        "Have ... have",
+        "Have ... have got",
+        "Do ... have got"
+      ],
+      "answer": 1,
+      "explanation": "Savol: Have you got...? Qisqa javob: Yes, I have (got so'zisiz).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This is Mr and Mrs Lee. ___ house is in Seoul.",
+      "options": [
+        "There",
+        "They",
+        "Their",
+        "His"
+      ],
+      "answer": 2,
+      "explanation": "They ga mos egalik sifati - their.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our school is very old. ___ classrooms are big.",
+      "options": [
+        "Its",
+        "It's",
+        "Their",
+        "Her"
+      ],
+      "answer": 0,
+      "explanation": "Maktab (it) ga tegishli - its; it's = it is.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Anna ___ any brothers or sisters.",
+      "options": [
+        "hasn't got",
+        "haven't got",
+        "isn't got",
+        "doesn't got"
+      ],
+      "answer": 0,
+      "explanation": "She bilan inkor - hasn't got.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ben and I are cousins. ___ grandparents are from Ireland.",
+      "options": [
+        "We",
+        "Their",
+        "Our",
+        "Your"
+      ],
+      "answer": 2,
+      "explanation": "Ben and I = we, egalik sifati - our.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My parents has got a dog. It's name is Rex.",
+        "My parents have got a dog. Its name is Rex.",
+        "My parents have got a dog. It's name is Rex.",
+        "My parents has got a dog. Its name is Rex."
+      ],
+      "answer": 1,
+      "explanation": "Parents (they) - have got; itning egaligi - its (apostrofsiz).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Has your sister got a laptop?\" \"No, ___. But she's got a tablet.\"",
+      "options": [
+        "she isn't",
+        "she haven't",
+        "she not got",
+        "she hasn't"
+      ],
+      "answer": 3,
+      "explanation": "Qisqa javob: No, she hasn't. 'got' qisqa javobda ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"Tom and Sara have got a new teacher. Her name is Mrs Smith. They're teacher is nice.\"",
+      "options": [
+        "have got",
+        "Her",
+        "They're",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "They're = they are; egalik uchun 'Their teacher' bo'lishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Have your grandparents got a garden?",
+        "Has your grandparents got a garden?",
+        "Have got your grandparents a garden?",
+        "Do your grandparents have got a garden?"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plik ega - Have + ega + got...? tartibi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

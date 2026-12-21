@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1050,
+  "topicName": "Task 1: xat turlari va register",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A formal letter begins \"Dear Sir or Madam\". Which ending is correct?",
+      "options": [
+        "Yours sincerely",
+        "Best wishes",
+        "Yours faithfully",
+        "Love"
+      ],
+      "answer": 2,
+      "explanation": "Ism noma'lum bo'lsa ('Dear Sir or Madam') — 'Yours faithfully' (britancha qoida).",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A formal letter begins \"Dear Mr Harris\". Which ending is correct?",
+      "options": [
+        "Yours sincerely",
+        "Yours faithfully",
+        "Cheers",
+        "See you soon"
+      ],
+      "answer": 0,
+      "explanation": "Familiya bilan murojaat qilinganda — 'Yours sincerely'.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which opening sentence is appropriate for a formal letter of complaint?",
+      "options": [
+        "\"Just a quick note to say I'm annoyed!\"",
+        "\"Guess what happened with my order?\"",
+        "\"Hope you're well — sorry I haven't written!\"",
+        "\"I am writing to complain about the service I received.\""
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy xat maqsadni bevosita bildiradi: 'I am writing to complain about...'.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of an informal letter?",
+      "options": [
+        "Contractions like 'I'm' and 'can't'",
+        "Passive forms such as 'It was decided'",
+        "Phrases like 'I would be grateful if...'",
+        "The ending 'Yours faithfully'"
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy xatda qisqartmalar (I'm, can't) odatiy.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the formal equivalent of \"Can you tell me when the course starts?\"",
+      "options": [
+        "\"Tell me when the course starts, OK?\"",
+        "\"I would be grateful if you could tell me when the course starts.\"",
+        "\"So when's the course starting?\"",
+        "\"Let me know when it starts, yeah?\""
+      ],
+      "answer": 1,
+      "explanation": "'I would be grateful if you could...' — rasmiy so'rov iborasi.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is suitable for ending an informal letter to a friend?",
+      "options": [
+        "\"I look forward to hearing from you at your earliest convenience.\"",
+        "\"Please do not hesitate to contact me.\"",
+        "\"Can't wait to see you — write soon!\"",
+        "\"I await your prompt reply.\""
+      ],
+      "answer": 2,
+      "explanation": "Do'stga xat norasmiy, samimiy ibora bilan tugaydi.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence mixes registers and would be inappropriate in a formal letter to a hotel manager?",
+      "options": [
+        "\"I would like to request a refund for my stay.\"",
+        "\"The room was not cleaned during my visit.\"",
+        "\"I trust you will look into this matter.\"",
+        "\"The staff were really awful, to be honest.\""
+      ],
+      "answer": 3,
+      "explanation": "'Really awful, to be honest' — so'zlashuv uslubi; rasmiy xatda ishlatilmaydi.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the most formal replacement for the phrasal verb in: \"I want to find out about the job.\"",
+      "options": [
+        "obtain information about",
+        "look into a bit",
+        "check out",
+        "get to know about"
+      ],
+      "answer": 0,
+      "explanation": "'Find out' ning rasmiy muqobili — 'obtain information about'; boshqalari norasmiy.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a formal letter, in which paragraph should you state the reason for writing?",
+      "options": [
+        "In the final paragraph, before signing",
+        "In the first paragraph",
+        "In the P.S. after the signature",
+        "In the middle, after the details"
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy xatning birinchi paragrafi xat maqsadini bildiradi.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair shows the correct informal → formal change?",
+      "options": [
+        "\"I'm sorry\" → \"I'm really sorry\"",
+        "\"Thanks a lot\" → \"Thanks loads\"",
+        "\"I need\" → \"I require\"",
+        "\"Write soon\" → \"Write back soon\""
+      ],
+      "answer": 2,
+      "explanation": "'Need' ning rasmiy muqobili 'require'; boshqa juftlar baribir norasmiy qoladi.",
+      "source": "Successful Writing Upper-Int. (mavzu mazmuni asosida)"
+    }
+  ]
+}

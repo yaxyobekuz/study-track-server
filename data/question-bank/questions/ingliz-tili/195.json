@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 195,
+  "topicName": "Tinglash: Visiting London (video); Talking about a poem.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Guide: \"Welcome to London! First, we're going to walk along the river to Big Ben. After lunch, we're going to take a red double-decker bus to Buckingham Palace. We aren't going to use the Underground today.\" Which statement is TRUE?",
+      "options": [
+        "The group is going to travel by Underground.",
+        "The group is going to see Big Ben before lunch.",
+        "The group is going to have lunch at the Palace.",
+        "The group is going to walk to Buckingham Palace."
+      ],
+      "answer": 1,
+      "explanation": "Gid avval (tushlikdan oldin) Big Ben'ga piyoda borishlarini aytadi; Palace'ga avtobusda borishadi, metrodan foydalanishmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Anna: \"We're staying in a small hotel near Tower Bridge. Every morning we take the Tube to the city centre. Tomorrow we're going to visit the British Museum because it's free.\" Which statement is NOT GIVEN in the text?",
+      "options": [
+        "Their hotel is near Tower Bridge.",
+        "The British Museum is free.",
+        "Their hotel is very expensive.",
+        "They travel by bus every morning."
+      ],
+      "answer": 2,
+      "explanation": "Mehmonxona narxi haqida hech narsa aytilmagan (Not Given); \"by bus\" esa matnga zid (ular Tube'da yurishadi).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jack: \"It's too far to walk, and the buses are slow in the city centre. Let's take the ___ — the trains come every two minutes.\"",
+      "options": [
+        "Thames",
+        "Eye",
+        "Palace",
+        "Tube"
+      ],
+      "answer": 3,
+      "explanation": "Londondagi yer osti poyezdi (metro) \"the Tube\" deyiladi; \"trains\" so'zi shunga ishora qiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teacher: \"Listen to the poem again. The words 'rain' and 'train' ___ — they have the same sound at the end.\"",
+      "options": [
+        "rhyme",
+        "repeat",
+        "translate",
+        "describe"
+      ],
+      "answer": 0,
+      "explanation": "Oxiri bir xil eshitiladigan so'zlar qofiyalanadi — rhyme.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the lines: 'The sun is hot, the sky is blue, / I'm going to the beach with you.' Which words rhyme?",
+      "options": [
+        "sun / sky",
+        "hot / blue",
+        "beach / with",
+        "blue / you"
+      ],
+      "answer": 3,
+      "explanation": "Qator oxiridagi \"blue\" va \"you\" bir xil /uː/ tovush bilan tugaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student is giving her opinion about a poem in class. Which sentence is correct?",
+      "options": [
+        "I think this poem is about the sea.",
+        "I think this poem it is about the sea.",
+        "I'm thinking this poem about the sea.",
+        "I think this poem should about the sea."
+      ],
+      "answer": 0,
+      "explanation": "Fikr bildirish: I think + to'liq gap (subject + verb): this poem is about...",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Leo: \"I read a poem by Robert Louis Stevenson called 'Windy Nights'. I really like it because it has a strong rhythm, like a horse running. But it's quite difficult — there are some old words.\" Which statement is TRUE?",
+      "options": [
+        "Leo wrote the poem 'Windy Nights'.",
+        "Leo thinks the poem is very easy.",
+        "Leo likes the rhythm of the poem.",
+        "Leo doesn't like the poem because it's old."
+      ],
+      "answer": 2,
+      "explanation": "Leo she'rni ritmi uchun yoqtirishini aytadi; muallif Stevenson, she'r esa \"quite difficult\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Guide: \"It's raining now, but the forecast says it's going to be sunny this afternoon. So we're going to visit the museum this morning and go to the park after lunch.\" Why is the group going to the museum in the morning?",
+      "options": [
+        "Because the park is closed in the morning.",
+        "Because it's raining in the morning.",
+        "Because the museum is free in the morning.",
+        "Because the guide doesn't like parks."
+      ],
+      "answer": 1,
+      "explanation": "Ertalab yomg'ir yog'yapti, kunduzi quyoshli bo'ladi — shuning uchun avval muzeyga (yopiq joyga) borishadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mia: \"We're going to see a musical in the West End on Saturday. The tickets were expensive, but my dad bought them for my birthday. The show starts at half past seven.\" What can we NOT know from the text?",
+      "options": [
+        "the date of Mia's birthday",
+        "what day the show is",
+        "who paid for the tickets",
+        "what time the show starts"
+      ],
+      "answer": 0,
+      "explanation": "Chiptalar tug'ilgan kun sovg'asi, lekin tug'ilgan kun qachonligi aytilmagan; kun (Saturday), to'lovchi (dad) va vaqt (7:30) berilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"This poem has got three verses (groups of lines). There are twelve lines altogether, and every verse has the same number of lines.\" How many lines are there in each verse?",
+      "options": [
+        "three",
+        "four",
+        "six",
+        "twelve"
+      ],
+      "answer": 1,
+      "explanation": "12 qatorni 3 ta bir xil bandga (verse) bo'lsak, har bandda 12 ÷ 3 = 4 qator bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    }
+  ]
+}

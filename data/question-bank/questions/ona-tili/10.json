@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 10,
+  "topicName": "Uyadosh so'zlar va neologizmlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi so'zlar uyadosh so'zlar hisoblanadi?",
+      "options": [
+        "lola, atirgul, chinnigul, binafsha",
+        "katta, ulkan, buyuk, bahaybat",
+        "issiq, sovuq, baland, past",
+        "o't (olov), o't (ko'kat), o't (yurib o't)"
+      ],
+      "answer": 0,
+      "explanation": "Uyadosh so'zlar bir umumiy tur (gul) nomi ostida birlashadi; ikkinchi qator sinonimlar, to'rtinchisi omonimlar.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Olma, nok, o'rik, ...» uyadosh so'zlar qatoriga qaysi so'z mos kelmaydi?",
+      "options": [
+        "shaftoli",
+        "anor",
+        "sabzi",
+        "behi"
+      ],
+      "answer": 2,
+      "explanation": "Qatordagi so'zlar meva nomlari; sabzi esa sabzavot, u boshqa uyaga mansub.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z eskirgan so'z (arxaizm) hisoblanadi?",
+      "options": [
+        "kompyuter",
+        "bitik",
+        "maktab",
+        "daftar"
+      ],
+      "answer": 1,
+      "explanation": "«Bitik» — «xat, yozuv» ma'nosidagi eskirgan so'z; narsa bor, lekin hozir boshqa so'z bilan ataladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda neologizm (yangi so'z) qo'llangan?",
+      "options": [
+        "Qadimda lashkar shaharni qamal qildi.",
+        "Bobom bizga ertak aytib berdi.",
+        "Bog'da olma va nok pishdi.",
+        "Opam onlayn darsda qatnashdi."
+      ],
+      "answer": 3,
+      "explanation": "«Onlayn» — yaqinda tilga kirgan, yangi tushunchani ifodalovchi so'z; «lashkar» esa eskirgan so'z.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat o'zlashgan (boshqa tillardan kirgan) so'zlar berilgan?",
+      "options": [
+        "suv, tosh, ko'z, kitob",
+        "yer, ko'k, bosh, oyoq",
+        "tog', qor, gazeta, ot",
+        "kitob, maktab, gazeta, avtobus"
+      ],
+      "answer": 3,
+      "explanation": "Kitob, maktab — arab tilidan, gazeta, avtobus — rus tili orqali kirgan; suv, tosh, yer, tog' — o'z qatlam so'zlari.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bodring, pomidor, sabzi, karam» uyadosh so'zlarini birlashtiruvchi umumiy nom qaysi?",
+      "options": [
+        "meva",
+        "sabzavot",
+        "poliz ekini",
+        "don ekini"
+      ],
+      "answer": 1,
+      "explanation": "Sanalgan so'zlarning barchasi sabzavot turlarining nomlari.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Eskirgan so'z va uning hozirgi muqobili berilgan qaysi juftlik NOTO'G'RI?",
+      "options": [
+        "lashkar — qo'shin",
+        "bitik — xat",
+        "sipoh — o'qituvchi",
+        "ulus — el, xalq"
+      ],
+      "answer": 2,
+      "explanation": "«Sipoh» — askar, jangchi ma'nosidagi eskirgan so'z; uni «o'qituvchi» deb izohlash xato.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi uyadosh so'zlar qatoriga boshqa guruhdan so'z aralashgan?",
+      "options": [
+        "qarg'a, chumchuq, musicha, ko'rshapalak",
+        "skripka, dutor, rubob, tanbur",
+        "it, mushuk, sigir, qo'y",
+        "qayin, terak, chinor, archa"
+      ],
+      "answer": 0,
+      "explanation": "Ko'rshapalak uchsa ham qush emas, sutemizuvchi hayvon; qolgan qatorlar bir turdagi narsalar nomlari.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Neologizmlar haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Faqat boshqa tillardan olingan so'zlargina neologizm bo'ladi.",
+        "Neologizm hech qachon umumiste'mol so'ziga aylanmaydi.",
+        "Keng ommalashgach, neologizm yangilik belgisini yo'qotadi.",
+        "Neologizmlar faqat badiiy asarlarda qo'llanadi."
+      ],
+      "answer": 2,
+      "explanation": "Yangi so'z hammaga tanish bo'lib qolgach (masalan, «televizor»), endi neologizm hisoblanmaydi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ulus lashkari g'alaba qozondi» gapidagi eskirgan so'zlarni hozirgi so'zlar bilan almashtirgan to'g'ri variantni toping.",
+      "options": [
+        "Xalq lashkari g'alaba qozondi.",
+        "Xalq qo'shini g'alaba qozondi.",
+        "Ulus qo'shini g'alaba qozondi.",
+        "Shahar askari g'alaba qozondi."
+      ],
+      "answer": 1,
+      "explanation": "«Ulus» — xalq, «lashkar» — qo'shin; ikkala eskirgan so'z ham almashtirilishi va ma'no saqlanishi kerak.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

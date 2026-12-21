@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 88,
+  "topicName": "Gap turlari: ifoda maqsadiga ko'ra",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Kitobingni menga berib tur' gapi ifoda maqsadiga ko'ra qanday gap?",
+      "options": [
+        "buyruq gap",
+        "darak gap",
+        "so'roq gap",
+        "istak gap"
+      ],
+      "answer": 0,
+      "explanation": "Gapda tinglovchini harakatga undash ifodalangan, kesim buyruq-istak maylida (berib tur).",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap istak gap hisoblanadi?",
+      "options": [
+        "Yoz tez kela qoldi.",
+        "Yoz qachon keladi?",
+        "Yozni sabr bilan kuting.",
+        "Qani endi yoz tezroq kelsa!"
+      ],
+      "answer": 3,
+      "explanation": "'Qani endi' so'zi va shart maylidagi fe'l (kelsa) orqali so'zlovchining orzu-istagi ifodalangan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap darak gap?",
+      "options": [
+        "Ertaga ekskursiyaga boramizmi?",
+        "Ertaga ekskursiyaga boramiz.",
+        "Ertaga ekskursiyaga boringlar.",
+        "Ertaga ekskursiyaga borsak edi."
+      ],
+      "answer": 1,
+      "explanation": "Darak gap biror voqea-hodisa haqida xabar beradi; boshqa misollar so'roq, buyruq va istak gaplar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ertaga imtihon bormi?' gapida so'roq qanday vosita bilan ifodalangan?",
+      "options": [
+        "so'roq olmoshi va ohang",
+        "faqat so'z tartibi",
+        "-mi yuklamasi va so'roq ohangi",
+        "buyruq mayli qo'shimchasi"
+      ],
+      "answer": 2,
+      "explanation": "Gapda so'roq -mi yuklamasi (bormi) va so'roq ohangi orqali ifodalangan, so'roq olmoshi yo'q.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Vatanini sevmagan odam ham odammi?' gapi haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "darak gap bo'lib, oxiriga albatta nuqta qo'yiladi",
+        "buyruq gap bo'lib, harakatga undaydi",
+        "istak gap bo'lib, orzuni ifodalaydi",
+        "so'roq gap shaklida, lekin javob talab qilmaydi"
+      ],
+      "answer": 3,
+      "explanation": "Bu ritorik so'roq gap: shakli so'roq, ammo javob kutilmaydi, fikr ta'kidlab ifodalanadi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap ifoda maqsadiga ko'ra boshqalaridan farq qiladi?",
+      "options": [
+        "Kosh, ukam ham kelsa edi.",
+        "Darsga yaxshi tayyorlan.",
+        "Qani endi yomg'ir yog'sa!",
+        "Imtihondan a'lo olsam edi."
+      ],
+      "answer": 1,
+      "explanation": "'Darsga yaxshi tayyorlan.' — kesim buyruq maylida, tinglovchini harakatga undaydi (buyruq gap); qolganlari kosh, qani endi, shart mayli + edi orqali orzu-istak bildiruvchi istak gaplar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda gaplar darak, so'roq, buyruq, istak tartibida berilgan?",
+      "options": [
+        "Kitobni o'qidingmi? Kitobni o'qiding. Kitobni o'qi. Kitobni o'qisang edi.",
+        "Kitobni o'qiding. Kitobni o'qi. Kitobni o'qidingmi? Kitobni o'qisang edi.",
+        "Kitobni o'qiding. Kitobni o'qidingmi? Kitobni o'qi. Kitobni o'qisang edi.",
+        "Kitobni o'qiding. Kitobni o'qidingmi? Kitobni o'qisang edi. Kitobni o'qi."
+      ],
+      "answer": 2,
+      "explanation": "Xabar (o'qiding) — darak, -mi — so'roq, buyruq mayli (o'qi) — buyruq, shart mayli + edi (o'qisang edi) — istak.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda so'roq olmoshi bo'lsa-da, gap ifoda maqsadiga ko'ra darak gap hisoblanadi?",
+      "options": [
+        "Uning qayerdan kelganini hech kim bilmaydi.",
+        "U bu yerga qayerdan kelib qoldi?",
+        "Sen uyingga qachon qaytasan?",
+        "Bu qiziqarli kitobni kim yozgan ekan?"
+      ],
+      "answer": 0,
+      "explanation": "Gapda 'qayerdan' so'zi bor, lekin gap savol bermaydi, balki xabar beradi — shuning uchun darak gap, oxiriga nuqta qo'yiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'roq gapda so'roq faqat ohang orqali ifodalangan?",
+      "options": [
+        "Sen ertaga kelasanmi?",
+        "Sen ertaga kelasan?",
+        "Sen qachon kelasan?",
+        "Sen ertaga kelasan-a?"
+      ],
+      "answer": 1,
+      "explanation": "Bu gapda -mi yuklamasi ham, so'roq olmoshi ham, -a yuklamasi ham yo'q — so'roq faqat ohang bilan ifodalangan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ifoda maqsadiga ko'ra gap turlari haqidagi qaysi fikr noto'g'ri?",
+      "options": [
+        "Buyruq gap tinglovchini biror harakatga undaydi",
+        "So'roq gap ma'lum bir javobni talab qilishi mumkin",
+        "Darak gapning kesimi faqat tasdiq shaklida bo'ladi",
+        "Istak gapda so'zlovchining orzu-istagi ifodalanadi"
+      ],
+      "answer": 2,
+      "explanation": "Darak gap tasdiq shaklida ham (U keldi), inkor shaklida ham (U kelmadi) bo'lishi mumkin.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 6,
+  "topicName": "O'qish va tinglash: Nyu-Yorkdagi sayyohlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the postcard.\n\"Hello from New York! I'm here with my friend Sam. The hotel is fantastic and the food is great. But the weather is awful — it's cold and it's wet!\"\nWhat is bad in New York?",
+      "options": [
+        "the hotel",
+        "the food",
+        "Sam",
+        "the weather"
+      ],
+      "answer": 3,
+      "explanation": "\"Awful\" — juda yomon; matnda faqat ob-havo (weather) awful deyilgan.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Mike and Lucy are from Australia. They're on holiday in New York. Mike is twenty-one and Lucy is nineteen.\"\nHow old is Lucy?",
+      "options": [
+        "21",
+        "19",
+        "90",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Matnda \"Lucy is nineteen\" — 19.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "fifteen + six = ?",
+      "options": [
+        "twenty",
+        "nineteen",
+        "twenty-one",
+        "nine"
+      ],
+      "answer": 2,
+      "explanation": "15 + 6 = 21 — inglizcha \"twenty-one\" (chiziqcha bilan).",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you write 18 in words?",
+      "options": [
+        "eighteen",
+        "eighty",
+        "eightteen",
+        "eigthteen"
+      ],
+      "answer": 0,
+      "explanation": "18 — \"eighteen\" (bitta t); \"eighty\" — 80.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The hotel isn't awful. It's ___!",
+      "options": [
+        "fantastic",
+        "terrible",
+        "horrible",
+        "bad"
+      ],
+      "answer": 0,
+      "explanation": "\"Awful\" ning teskarisi \"fantastic\" (ajoyib); qolganlari \"awful\" ga ma'nodosh.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"The coffee in the café is awful, but the pizza is fantastic.\"\nWhat does the writer think about the pizza?",
+      "options": [
+        "It's very bad.",
+        "It's cold.",
+        "It's very good.",
+        "It's OK, not great."
+      ],
+      "answer": 2,
+      "explanation": "\"Fantastic\" — juda yaxshi, ajoyib degani; \"but\" qahva bilan qarama-qarshilikni ko'rsatadi.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ben is fifteen. His sister is six years older. How old is she?",
+      "options": [
+        "nine",
+        "twenty",
+        "sixteen",
+        "twenty-one"
+      ],
+      "answer": 3,
+      "explanation": "Older — kattaroq: 15 + 6 = 21 (twenty-one); 9 — ayirish xatosi.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Ana and Rosa are from Brazil. They're in New York for five days. The hotel is near Central Park. It's fantastic, but it's very expensive.\"\nWhich sentence is TRUE?",
+      "options": [
+        "The hotel is cheap.",
+        "The hotel is expensive.",
+        "Ana is from New York.",
+        "They're in New York for fifteen days."
+      ],
+      "answer": 1,
+      "explanation": "Matnda \"it's very expensive\" deyilgan; qolgan gaplar matnga zid.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Hi, I'm Kim. I'm from Seoul, in Korea. I'm in New York with my brother. The museums are fantastic!\"\nWhich information is NOT in the text?",
+      "options": [
+        "where Kim is from",
+        "who Kim is with",
+        "what Kim thinks of the museums",
+        "how old Kim is"
+      ],
+      "answer": 3,
+      "explanation": "Matnda Kimning qayerdanligi, kim bilanligi va muzeylar haqida fikri bor, lekin yoshi aytilmagan.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What comes next? twelve, fifteen, eighteen, ___",
+      "options": [
+        "twenty",
+        "twenty-one",
+        "nineteen",
+        "twenty-four"
+      ],
+      "answer": 1,
+      "explanation": "Har safar 3 ga oshadi: 18 + 3 = 21 (twenty-one).",
+      "source": "New Headway Beginner, Unit 2"
+    }
+  ]
+}

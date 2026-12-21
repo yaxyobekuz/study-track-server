@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 102,
+  "topicName": "Ergash gap turlari: ega va kesim",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega ergash gap bor?",
+      "options": [
+        "Shunisi aniqki, biz albatta yutamiz.",
+        "Maqsadim shuki, yaxshi o'qiyman.",
+        "Gap shundaki, u bugun kelmaydi.",
+        "Orzuim shuki, shifokor bo'laman."
+      ],
+      "answer": 0,
+      "explanation": "Bosh gapda \"shunisi\" — ega, ergash gap uning mazmunini ochadi; qolganlarida ergash gap kesimni (shu, shunda) izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ergash gap bosh gapning kesimini izohlaydi?",
+      "options": [
+        "Ma'lum bo'ldiki, u rost gapirgan ekan.",
+        "Mening orzuim shuki, uchuvchi bo'laman.",
+        "Kim ko'p o'qisa, u ko'p biladi.",
+        "Shunisi yaxshiki, hamma sog'-salomat."
+      ],
+      "answer": 1,
+      "explanation": "\"orzuim shu\" — \"shu\" kesim, ergash gap uning mazmunini ochgan: kesim ergash gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Kim mehnat qilsa, u rohat ko'radi.\" gapidagi ergash gap haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Kesim ergash gap; \"ko'radi\" kesimini izohlaydi",
+        "Ega ergash gap; \"rohat\" so'zini izohlaydi",
+        "Ega ergash gap; bosh gapdagi \"u\" ni izohlaydi",
+        "Kesim ergash gap; \"u\" olmoshini izohlaydi"
+      ],
+      "answer": 2,
+      "explanation": "\"kim ... u\" nisbiy so'zlari bog'lagan; ergash gap bosh gapdagi ega — \"u\" olmoshining mazmunini ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Gap shundaki, poyezd kechikdi.\" gapida ergash gap bosh gapdagi qaysi so'zni izohlaydi?",
+      "options": [
+        "gap",
+        "shunda",
+        "poyezd",
+        "kechikdi"
+      ],
+      "answer": 1,
+      "explanation": "Bosh gap \"Gap shunda(ki)\": \"gap\" — ega, \"shunda\" — kesim; ergash gap kesimni izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ma'lum bo'ldiki, u bu ishga aloqador emas ekan.\" gapi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Kesim ergash gap: ergash gap \"ma'lum bo'ldi\" kesimini izohlaydi",
+        "Bosh gap \"u bu ishga aloqador emas ekan\" qismi",
+        "Bitta kesimli oddiy gap",
+        "Ega ergash gap: bosh gapda ega yo'q, uni ergash gap ifodalaydi"
+      ],
+      "answer": 3,
+      "explanation": "Nima ma'lum bo'ldi? — \"u bu ishga aloqador emas ekan\"; ergash gap bosh gapdagi ifodalanmagan ega o'rnida keladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kesim ergash gapli qo'shma gapda bosh gapning kesimi ko'pincha nima bilan ifodalanadi?",
+      "options": [
+        "O'timli fe'l bilan",
+        "Shart maylidagi fe'l bilan",
+        "-ki olgan \"shu\", \"shunda\" kabi ko'rsatish olmoshlari bilan",
+        "Undalma bilan"
+      ],
+      "answer": 2,
+      "explanation": "Masalan: \"Maqsadim shuki ...\", \"Gap shundaki ...\" — kesim ko'rsatish olmoshi, uning mazmunini ergash gap ochadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Shunisi qiziqki, u hech narsani bilmas ekan.\" va \"Qiziq tomoni shuki, u hech narsani bilmas ekan.\" gaplari haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Birinchisida ega ergash gap, ikkinchisida kesim ergash gap",
+        "Ikkalasida ham ega ergash gap",
+        "Birinchisida kesim ergash gap, ikkinchisida ega ergash gap",
+        "Ikkalasida ham kesim ergash gap"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi bosh gapda \"shunisi\" — ega; ikkinchisida \"qiziq tomoni\" — ega, \"shu\" — kesim va ergash gap shu kesimni izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega ergash gap bosh gapga nisbiy so'zlar yordamida bog'langan?",
+      "options": [
+        "Shunisi aniqki, kelajak bizniki.",
+        "Orzum shuki, shifokor bo'laman.",
+        "Ma'lum bo'ldiki, poyezd kechikadi.",
+        "Kim so'zida tursa, o'sha hurmat topadi."
+      ],
+      "answer": 3,
+      "explanation": "\"kim ... o'sha\" — nisbiy so'zlar; ergash gap bosh gapdagi ega \"o'sha\" ni izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Shunisi aniqki, bahor yaqin.\" ega ergash gapli qo'shma gapi qaysi variantda kesim ergash gapli qo'shma gapga to'g'ri aylantirilgan?",
+      "options": [
+        "Shunisi aniq, chunki bahor yaqin.",
+        "Aniq narsa shuki, bahor yaqin.",
+        "Bahor yaqin, shunisi aniq emas.",
+        "Agar bahor yaqin bo'lsa, aniq."
+      ],
+      "answer": 1,
+      "explanation": "\"Aniq narsa shu(ki)\" bosh gapida \"shu\" kesim bo'lib, ergash gap uni izohlaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ega ergash gapli qo'shma gap qaysi variantda to'g'ri yozilgan?",
+      "options": [
+        "Shunisi muhim ki hamma vaqtida keldi.",
+        "Shunisi, muhimki hamma vaqtida keldi.",
+        "Shunisi muhimki, hamma vaqtida keldi.",
+        "Shunisi muhimki hamma, vaqtida keldi."
+      ],
+      "answer": 2,
+      "explanation": "-ki bosh gap kesimiga qo'shib yoziladi, undan keyin vergul qo'yiladi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

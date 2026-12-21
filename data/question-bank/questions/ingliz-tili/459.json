@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 459,
+  "topicName": "Grammatika: Reported speech – questions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Where do you live?\" she asked me. → She asked me where I ___.",
+      "options": [
+        "did live",
+        "do live",
+        "was live",
+        "lived"
+      ],
+      "answer": 3,
+      "explanation": "Ko'chirma so'roqda do/did yordamchisi tushib qoladi, zamon orqaga suriladi: live → lived.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Are you hungry?\" Mum asked. → Mum asked ___ I was hungry.",
+      "options": [
+        "that",
+        "if",
+        "what",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "Yes/No savollari ko'chirma gapda if/whether bilan bog'lanadi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What time does the train leave?\" he asked. → He asked what time the train ___.",
+      "options": [
+        "did leave",
+        "does leave",
+        "left",
+        "was leave"
+      ],
+      "answer": 2,
+      "explanation": "Ko'chirma so'roqda darak gap tartibi, does tushadi va zamon o'tadi: left.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Have you read this book?\" she asked me. Choose the correct reported question.",
+      "options": [
+        "She asked me whether I had read that book.",
+        "She asked me had I read that book.",
+        "She asked me if I have read this book?",
+        "She asked to me whether I read this book."
+      ],
+      "answer": 0,
+      "explanation": "whether + darak tartibi; present perfect → past perfect, this → that; so'roq belgisi qo'yilmaydi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Who wrote this poem?\" the teacher asked. → The teacher asked who ___ that poem.",
+      "options": [
+        "had written",
+        "did write",
+        "had he written",
+        "would write"
+      ],
+      "answer": 0,
+      "explanation": "'who' ega vazifasida — tartib o'zgarmaydi; wrote → had written.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Can you help me?\" Tom asked Sara. → Tom asked Sara ___.",
+      "options": [
+        "if could she help him",
+        "that she could help him",
+        "if she could help him",
+        "if she can help me"
+      ],
+      "answer": 2,
+      "explanation": "if + darak tartibi; can → could, you → she, me → him.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the correct reported question?",
+      "options": [
+        "The interviewer asked me what was my favourite book.",
+        "The interviewer asked me what my favourite book was.",
+        "The interviewer asked me that what my favourite book was.",
+        "The interviewer asked me what my favourite book is?"
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma so'roqda ega fe'ldan oldin turadi (my favourite book was), 'that' qo'shilmaydi, '?' qo'yilmaydi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Last month Jack asked me, \"Why didn't you come to the party yesterday?\" → Jack asked me why ___.",
+      "options": [
+        "hadn't I come to the party the day before",
+        "I didn't come to the party yesterday",
+        "did I not come to the party the day before",
+        "I hadn't come to the party the day before"
+      ],
+      "answer": 3,
+      "explanation": "Darak tartibi (I hadn't), didn't come → hadn't come, yesterday → the day before.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Do you know where she lives?\" the officer asked me. → The officer asked me ___.",
+      "options": [
+        "if did I know where she lived",
+        "if I knew where did she live",
+        "if I knew where she lived",
+        "do I know where she lived"
+      ],
+      "answer": 2,
+      "explanation": "Ikkala so'roq ham darak tartibida (I knew, she lived); do/did yordamchisi tushadi, zamon bir pog'ona orqaga suriladi, yes/no qismi if bilan beriladi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word correctly completes BOTH sentences? 1) She asked me ___ I liked sci-fi. 2) He wanted to know ___ the library was open on Sundays.",
+      "options": [
+        "that",
+        "whether",
+        "what",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "Ikkalasi ham yes/no savoli — whether (yoki if) bilan bog'lanadi; 'that' so'roqni bildirmaydi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 560,
+  "topicName": "Tinglash: Smart homes (video); Brainstorming a topic. | Exam success: Multiple-choice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: \"In a smart home, you can control the heating, the lights and even the oven from an app on your phone, wherever you are.\" What advantage does the speaker describe?",
+      "options": [
+        "Smart homes are cheaper to build.",
+        "Phones work better inside smart homes.",
+        "You can control devices from anywhere.",
+        "You never need to cook again."
+      ],
+      "answer": 2,
+      "explanation": "'from an app... wherever you are' — qurilmalarni masofadan boshqarish mumkin.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"My fridge sends me a message when we run out of milk. At first I found it useful, but now the constant notifications drive me mad.\" How does the speaker feel about the fridge now?",
+      "options": [
+        "excited about it",
+        "confused by it",
+        "frightened of it",
+        "irritated by it"
+      ],
+      "answer": 3,
+      "explanation": "'drive me mad' — juda bezor qilmoqda, ya'ni irritated.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a multiple-choice listening task, what should you do BEFORE you listen?",
+      "options": [
+        "Read the questions and options and underline key words.",
+        "Decide that the longest option is probably correct.",
+        "Write a summary of what you think you will hear.",
+        "Read only the questions and ignore the options."
+      ],
+      "answer": 0,
+      "explanation": "Tinglashdan oldin savol va variantlarni o'qib, kalit so'zlarni belgilash kerak (Exam success: Multiple-choice).",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Some people worry that smart speakers are always listening. The company says the device only starts recording after you say its name.\" According to the company, which statement is TRUE?",
+      "options": [
+        "The device records everything you say all day.",
+        "The device records only after it hears its name.",
+        "The device is dangerous and should be avoided by all.",
+        "The device cannot be switched off by users."
+      ],
+      "answer": 1,
+      "explanation": "Kompaniya fikricha, qurilma nomi aytilgandan keyingina yozib oladi.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are brainstorming the topic 'Smart homes' before a talk. Which group of ideas belongs under the heading 'Disadvantages'?",
+      "options": [
+        "saving energy, comfort, remote control",
+        "lights, heating, security cameras",
+        "privacy risks, high cost, hacking",
+        "older people, families, students"
+      ],
+      "answer": 2,
+      "explanation": "Maxfiylik xavfi, qimmatlik va xakerlik — kamchiliklar; qolganlari afzallik, qurilmalar yoki foydalanuvchilar.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"The system learns your routine. If you usually get home at six, it turns the heating on half an hour earlier.\" When does the heating come on?",
+      "options": [
+        "at exactly six o'clock",
+        "at half past six",
+        "at five o'clock",
+        "at half past five"
+      ],
+      "answer": 3,
+      "explanation": "Soat oltidan yarim soat oldin — 5:30.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"I thought about getting a robot vacuum cleaner — my sister loves hers — but in the end I spent the money on a smart lock.\" What did the speaker buy?",
+      "options": [
+        "a smart lock",
+        "a robot vacuum cleaner",
+        "nothing at all",
+        "a present for his sister"
+      ],
+      "answer": 0,
+      "explanation": "'in the end I spent the money on a smart lock' — yakuniy qaror smart lock; robot changyutgich faqat chalg'ituvchi.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Smart sensors can help older people live independently: they notice if someone falls and call a relative. However, experts say technology should never replace human contact.\" What is the experts' opinion?",
+      "options": [
+        "Older people should stop using smart sensors in their homes.",
+        "Technology helps, but people still need real contact.",
+        "The sensors are not accurate enough yet.",
+        "Relatives no longer need to visit at all."
+      ],
+      "answer": 1,
+      "explanation": "'However... should never replace human contact' — texnologiya foydali, ammo insoniy muloqot o'rnini bosmaydi.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a multiple-choice listening task, you hear all three options mentioned in the recording. What is the best strategy?",
+      "options": [
+        "Choose the option you hear mentioned first.",
+        "Choose the option mentioned most often.",
+        "Listen for the option the speaker finally confirms.",
+        "Choose the option with the same words."
+      ],
+      "answer": 2,
+      "explanation": "Yozuvda odatda barcha variantlar tilga olinadi; muhimi — so'zlovchi oxirida qaysi birini tasdiqlashi.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"It's not that I don't trust the technology — I just don't see the point of a kettle you can switch on from the bus.\" What is the speaker's attitude to the smart kettle?",
+      "options": [
+        "He is worried it is unsafe.",
+        "He doesn't trust the technology.",
+        "He wants to use it on the bus.",
+        "He thinks it is unnecessary."
+      ],
+      "answer": 3,
+      "explanation": "'I don't see the point' — keraksiz deb hisoblaydi; 'It's not that I don't trust' ishonchsizlikni inkor qiladi.",
+      "source": "Gateway B1+, Unit 6 Listening (mavzu nomi asosida)"
+    }
+  ]
+}

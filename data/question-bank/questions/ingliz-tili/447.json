@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 447,
+  "topicName": "Personal well-being: Managing friendships.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Your friend tells you a secret and asks you not to tell anyone. Later another friend asks you what's wrong with her. What is the best response?",
+      "options": [
+        "\"Promise not to tell, and I'll explain everything.\"",
+        "\"I'll post a hint about it online later.\"",
+        "\"Sorry, it's not my secret to share.\"",
+        "\"Ask the others — they probably know too.\""
+      ],
+      "answer": 2,
+      "explanation": "Ishonchni saqlash — sirni boshqalarga aytmaslik va buni muloyim tushuntirish.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You forgot to meet your friend and she is upset. Which is the best apology?",
+      "options": [
+        "\"I'm sorry I forgot. That wasn't fair. Can we meet tomorrow?\"",
+        "\"Calm down, it really isn't a very big deal, is it?\"",
+        "\"Well, you forget lots of things too, you know.\"",
+        "\"Sorry, but you should have reminded me again.\""
+      ],
+      "answer": 0,
+      "explanation": "Yaxshi uzr: aybni tan olish, his-tuyg'uni hurmat qilish va yechim taklif qilish.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A friend is telling you about a problem. Which response shows good listening?",
+      "options": [
+        "\"That's nothing. Let me tell you what happened to me.\"",
+        "\"Can we talk later? I'm in the middle of a video.\"",
+        "\"You should just stop being so sensitive about it.\"",
+        "\"So you feel left out because they didn't invite you?\""
+      ],
+      "answer": 3,
+      "explanation": "Faol tinglash — eshitganini o'z so'zlari bilan qaytarib, tushunganini tekshirish.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Some friends want you to skip a lesson with them. Which reply is assertive (clear and respectful)?",
+      "options": [
+        "\"You're all so stupid for even thinking of it.\"",
+        "\"No thanks, I'm going to class. See you at lunch.\"",
+        "\"Er... OK, I suppose, if everyone else is going...\"",
+        "\"Maybe... I don't know... whatever you all want.\""
+      ],
+      "answer": 1,
+      "explanation": "Assertiv javob — o'z qarorini aniq va hurmat bilan aytish, tajovuz yoki bo'ysunishsiz.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is a sign of a HEALTHY friendship?",
+      "options": [
+        "You can disagree and still stay friends.",
+        "Your friend decides who else you can talk to.",
+        "You always have to agree to avoid arguments.",
+        "One of you always pays and the other always chooses."
+      ],
+      "answer": 0,
+      "explanation": "Sog'lom do'stlikda fikrlar farqi munosabatni buzmaydi; nazorat va tengsizlik — xavfli belgilar.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Two of your friends have argued because of a misunderstanding. What is the best first step?",
+      "options": [
+        "Post about the argument online so everyone can comment.",
+        "Help them talk calmly in private and hear each side.",
+        "Tell everyone in the class to choose one side.",
+        "Stop talking to both of them for a few weeks."
+      ],
+      "answer": 1,
+      "explanation": "Tushunmovchilikni hal qilish — xotirjam, yolg'iz suhbat va har ikki tomonni tinglash.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence expresses your feelings WITHOUT blaming your friend?",
+      "options": [
+        "\"You always ruin our plans at the last minute.\"",
+        "\"You never think about anyone except yourself.\"",
+        "\"I feel hurt when plans change without a message.\"",
+        "\"Everyone agrees that you're really unreliable.\""
+      ],
+      "answer": 2,
+      "explanation": "'I' statement — o'z his-tuyg'usi haqida gapirish; qolganlari 'you' bilan ayblaydi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A friend keeps asking to copy your homework. Which response is honest but still friendly?",
+      "options": [
+        "\"Fine, take it, but this is really the last time, OK?\"",
+        "\"Ask someone else. Honestly, I don't care what you do.\"",
+        "\"If you ask again, I'll tell the teacher about you.\"",
+        "\"I won't give you my answers, but I can explain the exercise.\""
+      ],
+      "answer": 3,
+      "explanation": "Chegarani aniq qo'yish va shu bilan birga yordam taklif qilish — do'stona va halol.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Someone you met online asks to meet you alone and to keep it a secret from your parents. What should you do?",
+      "options": [
+        "Meet them in a public place without telling anyone.",
+        "Say no and tell a trusted adult about it.",
+        "Agree, because you have chatted for many months.",
+        "Send them your address so they can visit you."
+      ],
+      "answer": 1,
+      "explanation": "Sir saqlashni so'rash — xavf belgisi; rad etib, ishonchli kattaga aytish kerak.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You and an old friend now have different interests and see each other less. Which attitude is the most realistic?",
+      "options": [
+        "If a friendship changes, you must have done something wrong.",
+        "You shouldn't make new friends so you don't hurt old ones.",
+        "Friendships can change; you can still be friendly.",
+        "True friends have to spend every single day together."
+      ],
+      "answer": 2,
+      "explanation": "Qiziqishlar o'zgarishi bilan do'stlik ham o'zgarishi tabiiy; bu kimningdir aybi emas.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1045,
+  "topicName": "CEFR Multilevel: tuzilishi, baholash va strategiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is NOT one of the four sections of the CEFR Multilevel exam?",
+      "options": [
+        "Listening",
+        "Reading",
+        "Grammar",
+        "Speaking"
+      ],
+      "answer": 2,
+      "explanation": "Imtihon 4 bo'limdan iborat: Listening, Reading, Writing, Speaking; Grammar alohida bo'lim emas.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A candidate scores Listening 60, Reading 55, Writing 48, Speaking 57. What is the final score and level?",
+      "options": [
+        "55 — B2",
+        "55 — B1",
+        "57 — B2",
+        "48 — B1"
+      ],
+      "answer": 0,
+      "explanation": "(60+55+48+57)/4 = 220/4 = 55; 51–64 oralig'i — B2.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which final score falls in the B1 band?",
+      "options": [
+        "37",
+        "50",
+        "51",
+        "65"
+      ],
+      "answer": 1,
+      "explanation": "B1 — 38–50; 37 B1 dan past, 51 — B2, 65 — C1.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A candidate's scores are 52, 49, 51 and 48. What level do they get?",
+      "options": [
+        "B2, because two sections are above 50",
+        "C1, because the total is over 200",
+        "B1, because the average is 50",
+        "B2, because the best score is 52"
+      ],
+      "answer": 2,
+      "explanation": "Yakuniy ball — o'rtacha: 200/4 = 50, bu B1 (38–50).",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the maximum score for a single section of the exam?",
+      "options": [
+        "50",
+        "100",
+        "64",
+        "75"
+      ],
+      "answer": 3,
+      "explanation": "Har bo'lim 0–75 ballik.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If a candidate improves their Writing score by 8 points and the other scores stay the same, how much does the final score rise?",
+      "options": [
+        "by 2 points",
+        "by 8 points",
+        "by 4 points",
+        "by 32 points"
+      ],
+      "answer": 0,
+      "explanation": "Yakuniy ball 4 bo'lim o'rtachasi: 8/4 = 2 ball.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A candidate has Listening 70, Reading 68 and Writing 60. What is the lowest Speaking score that gives C1?",
+      "options": [
+        "58",
+        "60",
+        "62",
+        "65"
+      ],
+      "answer": 2,
+      "explanation": "C1 uchun o'rtacha ≥ 65, ya'ni yig'indi ≥ 260; 260 − 198 = 62.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A candidate scored 75 in three sections and got a final score of 70. What was the fourth section score?",
+      "options": [
+        "65",
+        "55",
+        "60",
+        "70"
+      ],
+      "answer": 1,
+      "explanation": "Yig'indi 70×4 = 280; 280 − 225 = 55.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Candidate A: 64, 64, 64, 64. Candidate B: 75, 75, 50, 60. Which statement is true?",
+      "options": [
+        "Both candidates get C1.",
+        "A gets C1 and B gets B2.",
+        "Both candidates get B2.",
+        "B gets C1 although one section is in the B1 band."
+      ],
+      "answer": 3,
+      "explanation": "A: 64 — B2; B: 260/4 = 65 — C1, garchi 50 B1 oralig'ida bo'lsa ham.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A candidate's scores are Listening 40, Reading 44, Writing 30, Speaking 34. Which statement is correct?",
+      "options": [
+        "The final score is 37, which is below the B1 band.",
+        "The final score is 38, so the level is B1.",
+        "The final score is 44, the best section score.",
+        "The final score is 37, which is in the B1 band."
+      ],
+      "answer": 0,
+      "explanation": "148/4 = 37; B1 38 dan boshlanadi, demak daraja B1 ga yetmaydi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    }
+  ]
+}

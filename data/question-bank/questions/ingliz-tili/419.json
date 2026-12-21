@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 419,
+  "topicName": "The world around you: Reducing our ecological footprint.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Modern cars are more fuel-efficient than old ones.\" A fuel-efficient car ___.",
+      "options": [
+        "can only use electricity, not petrol",
+        "goes faster than other cars on the road",
+        "produces more greenhouse gases than others",
+        "uses less fuel to travel the same distance"
+      ],
+      "answer": 3,
+      "explanation": "Fuel-efficient — bir xil masofaga kamroq yoqilg'i sarflaydi.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which action directly reduces your PRIMARY carbon footprint?",
+      "options": [
+        "buying more processed and packaged meat",
+        "leaving your charger plugged in all day",
+        "taking the train instead of flying on holiday",
+        "watching more TV instead of reading"
+      ],
+      "answer": 2,
+      "explanation": "Sayohat — bevosita (primary) iz; poyezd samolyotdan ancha kam chiqindi chiqaradi.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Rail travel is three times more fuel-efficient than air travel.\" What does this mean?",
+      "options": [
+        "A train uses about a third of the fuel a plane uses for the same trip.",
+        "A plane uses about a third of the fuel a train uses for the same trip.",
+        "Trains are about three times faster than planes on long journeys.",
+        "Trains carry three times fewer passengers than planes do."
+      ],
+      "answer": 0,
+      "explanation": "Uch baravar samaraliroq — o'sha safar uchun taxminan uchdan bir yoqilg'i sarflaydi.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unplug your mobile phone when it has finished ___.",
+      "options": [
+        "charge",
+        "to charge",
+        "charged",
+        "charging"
+      ],
+      "answer": 3,
+      "explanation": "\"Finish\" fe'lidan keyin -ing shakl keladi: finished charging.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"An automatic dishwasher uses about 40 litres of water. Washing dishes by hand can use up to 75 litres.\" Which conclusion is logical?",
+      "options": [
+        "Washing by hand always uses less water than a dishwasher.",
+        "Using a dishwasher can use less water than washing by hand.",
+        "A dishwasher uses almost twice as much water as washing by hand.",
+        "Both ways of washing dishes use exactly the same water."
+      ],
+      "answer": 1,
+      "explanation": "40 litr < 75 litrgacha — idish yuvish mashinasi kamroq suv sarflashi mumkin.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When we burn fossil fuels like coal and oil, the amount of ___ in the atmosphere increases.",
+      "options": [
+        "fresh water",
+        "ice caps",
+        "greenhouse gases",
+        "seeds"
+      ],
+      "answer": 2,
+      "explanation": "Qazilma yoqilg'ini yoqish atmosferada issiqxona gazlarini ko'paytiradi.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your school wants to reduce its WATER footprint, not its carbon footprint. Which idea helps most?",
+      "options": [
+        "switching off the lights at the end of the day",
+        "fixing the dripping taps in the washrooms",
+        "turning off all computers every night",
+        "walking or cycling to school"
+      ],
+      "answer": 1,
+      "explanation": "Oqayotgan jo'mraklarni tuzatish suvni tejaydi; qolganlari elektr/yoqilg'i (carbon) bilan bog'liq.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are making a poster to persuade teenagers to save water. Which slogan is the most persuasive?",
+      "options": [
+        "Water is a liquid made of hydrogen and oxygen.",
+        "Our school has twenty taps in the washrooms.",
+        "Some people use water and some people don't.",
+        "Small change, big difference: turn off the tap!"
+      ],
+      "answer": 3,
+      "explanation": "Ishontiruvchi shior qisqa, harakatga chaqiradi va natijani ko'rsatadi.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these is part of your SECONDARY water footprint?",
+      "options": [
+        "the water used to grow the cotton for your T-shirt",
+        "the water you drink during the school day",
+        "the water you use when you have a shower",
+        "the water you use to brush your teeth"
+      ],
+      "answer": 0,
+      "explanation": "Sotib olingan narsani ishlab chiqarishga ketgan suv — bilvosita (secondary) iz.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "People are worried about ___: summers are getting hotter and the weather is more extreme.",
+      "options": [
+        "fuel efficiency",
+        "climate change",
+        "recycling",
+        "charging"
+      ],
+      "answer": 1,
+      "explanation": "Ob-havoning uzoq muddatli o'zgarishi — climate change.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 556,
+  "topicName": "Grammatika: The passive; have something done.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"The first telephone call ___ by Alexander Graham Bell in 1876.\"",
+      "options": [
+        "was made",
+        "made",
+        "has been made",
+        "was making"
+      ],
+      "answer": 0,
+      "explanation": "O'tgan zamondagi aniq sana (1876) va harakatni bajaruvchi 'by' bilan berilgan — Past simple passive: was made.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Right now, a new type of battery ___ in our university laboratory.\"",
+      "options": [
+        "is testing",
+        "is being tested",
+        "has tested",
+        "is tested"
+      ],
+      "answer": 1,
+      "explanation": "'Right now' — hozir davom etayotgan harakat, batareya o'zi sinamaydi: Present continuous passive (is being tested).",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"My laptop wasn't working, so I ___ yesterday.\"",
+      "options": [
+        "had repaired it",
+        "had it repair",
+        "had it repaired",
+        "have it repaired"
+      ],
+      "answer": 2,
+      "explanation": "Ishni boshqa odam bajargan: have + object + past participle; 'yesterday' uchun o'tgan zamon — had it repaired.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct passive form of: \"Engineers will design the new robot next year.\"",
+      "options": [
+        "The new robot will design next year.",
+        "The new robot is going to design next year.",
+        "The new robot will been designed next year.",
+        "The new robot will be designed next year."
+      ],
+      "answer": 3,
+      "explanation": "Kelasi zamon passivi: will + be + past participle.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Since 2010, millions of smartphones ___ in this factory.\"",
+      "options": [
+        "have been produced",
+        "were produced",
+        "have produced",
+        "are being produced"
+      ],
+      "answer": 0,
+      "explanation": "'Since 2010' — hozirgacha davom etgan davr: Present perfect passive (have been produced).",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Lola doesn't cut her own hair. She ___ every month at a salon.\"",
+      "options": [
+        "cuts it",
+        "has it cut",
+        "has cut it",
+        "is cut it"
+      ],
+      "answer": 1,
+      "explanation": "Odatiy harakat, ishni sartarosh bajaradi: Present simple'da have something done — has it cut.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "The bridge is going to build next spring.",
+        "The bridge going to be built next spring.",
+        "The bridge is going to be built next spring.",
+        "The bridge is going to been built next spring."
+      ],
+      "answer": 2,
+      "explanation": "be going to passivi: is going to + be + past participle; ko'prik o'zi qurmaydi.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Thieves stole Tom's car last night. Which sentence describes this unpleasant experience?",
+      "options": [
+        "Tom had stolen his car last night.",
+        "Tom has his car stolen last night.",
+        "Tom had his car steal last night.",
+        "Tom had his car stolen last night."
+      ],
+      "answer": 3,
+      "explanation": "have something done noxush hodisa uchun ham ishlatiladi: had + his car + stolen (past participle).",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"This medicine ___ by children under 12.\"",
+      "options": [
+        "must not be taken",
+        "must not take",
+        "must not be take",
+        "must not been taken"
+      ],
+      "answer": 0,
+      "explanation": "Modal fe'l bilan passiv: modal + be + past participle — must not be taken.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "The results were being analysed when the power went off.",
+        "The new vaccine has been develop by a team in Oxford.",
+        "Our classroom windows are cleaned every month.",
+        "The winners will be announced at tomorrow's ceremony."
+      ],
+      "answer": 1,
+      "explanation": "Passivda past participle kerak: 'has been developed', 'develop' emas.",
+      "source": "Gateway B1+, Unit 6 Grammar (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 501,
+  "topicName": "Grammatika: Past simple, past continuous and past perfect; used to.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'I ___ along the beach when I found an old coin.'",
+      "options": [
+        "walked",
+        "have walked",
+        "am walking",
+        "was walking"
+      ],
+      "answer": 3,
+      "explanation": "Davom etayotgan fon harakati — past continuous, uni bo'lgan qisqa harakat — past simple.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'When we arrived at the station, the train ___, so we had to wait an hour for the next one.'",
+      "options": [
+        "had already left",
+        "already left",
+        "was already leaving",
+        "has already left"
+      ],
+      "answer": 0,
+      "explanation": "Poyezd biz kelishimizdan OLDIN ketib bo'lgan — past perfect.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'My grandfather ___ smoke, but he stopped ten years ago.'",
+      "options": [
+        "use to",
+        "used to",
+        "was used to",
+        "usually"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi, hozir yo'q odat — 'used to + infinitive'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'I ___ like vegetables when I was a child, but now I love them.'",
+      "options": [
+        "don't use to",
+        "wasn't use to",
+        "didn't use to",
+        "didn't use"
+      ],
+      "answer": 2,
+      "explanation": "Inkor shakli: 'didn't use to + infinitive' (did bilan 'use' -d siz).",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes two actions happening at the same time in the past?",
+      "options": [
+        "Dad had cooked dinner before Mum came home.",
+        "While Dad was cooking, Mum was reading the paper.",
+        "Dad cooked dinner and then Mum washed up.",
+        "Dad used to cook dinner every Sunday."
+      ],
+      "answer": 1,
+      "explanation": "Ikki parallel davom etgan harakat — ikkalasi ham past continuous, 'while' bilan.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: '___ live in the countryside when you were young?'",
+      "options": [
+        "Do you use to",
+        "Were you used to",
+        "Did you use to",
+        "Have you used to"
+      ],
+      "answer": 2,
+      "explanation": "Savol shakli: 'Did you use to + infinitive?'",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option: 'By the time the firefighters arrived, the fire ___ most of the building.'",
+      "options": [
+        "destroyed",
+        "was destroying",
+        "has destroyed",
+        "had destroyed"
+      ],
+      "answer": 3,
+      "explanation": "'By the time' — o'tmishdagi bir nuqtagacha tugagan harakat, past perfect.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the difference? A: 'When I got home, my sister cooked dinner.' B: 'When I got home, my sister had cooked dinner.'",
+      "options": [
+        "In A she cooked after I arrived; in B dinner was ready.",
+        "In A dinner was ready; in B she cooked after I arrived.",
+        "Both sentences mean dinner was ready when I arrived.",
+        "In A she was in the middle of cooking when I arrived."
+      ],
+      "answer": 0,
+      "explanation": "Past simple — men kelgach pishirdi; past perfect — men kelguncha tayyor edi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I went to Paris last summer.",
+        "I used to go to the cinema every Saturday.",
+        "I used to go to Paris last summer.",
+        "We used to have a dog called Max."
+      ],
+      "answer": 2,
+      "explanation": "'Used to' takroriy odat yoki holat uchun; bir martalik harakat ('last summer') uchun past simple kerak.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sequence: 'It ___ when we left the café. We ___ our umbrellas at home, so we ___ wet.'",
+      "options": [
+        "rained / left / were getting",
+        "was raining / left / had got",
+        "had rained / were leaving / got",
+        "was raining / had left / got"
+      ],
+      "answer": 3,
+      "explanation": "Fon — past continuous (was raining), oldinroq bo'lgan — past perfect (had left), natija — past simple (got).",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

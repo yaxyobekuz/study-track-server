@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 60,
+  "topicName": "Yakuniy imtihon",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: My name's Jack. I'm a firefighter. I work four days a week, from 8 a.m. to 8 p.m. On my free days I go fishing with my son.\nHow many hours does Jack work every week?",
+      "options": [
+        "32",
+        "12",
+        "48",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "8 a.m.–8 p.m. = 12 soat; 12 × 4 kun = 48 soat.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ any milk in the fridge.",
+      "options": [
+        "aren't",
+        "isn't",
+        "is",
+        "not"
+      ],
+      "answer": 1,
+      "explanation": "milk sanalmaydigan ot: There isn't any milk.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sorry, I ___ come to your party on Saturday. I'm busy.",
+      "options": [
+        "can't",
+        "don't",
+        "am not",
+        "won't can"
+      ],
+      "answer": 0,
+      "explanation": "Imkoniyat yo'qligi — can't + fe'l.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where ___ you yesterday evening? I phoned you twice.",
+      "options": [
+        "was",
+        "did",
+        "are",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "yesterday — o'tgan zamon, you bilan were.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You buy medicine at a ___.",
+      "options": [
+        "chemist's",
+        "newsagent's",
+        "butcher's",
+        "post office"
+      ],
+      "answer": 0,
+      "explanation": "Dori dorixonada (chemist's) sotiladi; newsagent's — gazeta, butcher's — go'sht.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Would you like ___ more tea?",
+      "options": [
+        "much",
+        "a",
+        "many",
+        "some"
+      ],
+      "answer": 3,
+      "explanation": "Taklif (Would you like...?) gaplarida some ishlatiladi; tea sanalmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best way to start an informal email to a friend?",
+      "options": [
+        "Dear Sir or Madam,",
+        "To Sam from me.",
+        "Hi Sam, how are you?",
+        "Yours faithfully, Sam"
+      ],
+      "answer": 2,
+      "explanation": "Do'stga norasmiy xat Hi + ism bilan boshlanadi; Dear Sir or Madam — rasmiy.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___ you see the match last night?\nB: Yes, I ___. It was great!",
+      "options": [
+        "Do / do",
+        "Did / did",
+        "Did / saw",
+        "Were / was"
+      ],
+      "answer": 1,
+      "explanation": "Past Simple so'rog'i Did bilan, qisqa javob: Yes, I did.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the sign: MUSEUM — open Tuesday to Sunday, 10 a.m.–5 p.m. Children under 12: free.\nWhich is TRUE?",
+      "options": [
+        "You can visit the museum on Monday morning.",
+        "A ten-year-old can visit for free on Saturday.",
+        "The museum closes at ten in the evening.",
+        "Children under 12 can only visit on Sunday."
+      ],
+      "answer": 1,
+      "explanation": "Shanba ochiq kun, 10 yoshli bola 12 dan kichik — bepul.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "How much brothers and sisters have you got?",
+        "How many brothers and sisters you have got?",
+        "How many brothers and sisters have you got?",
+        "How many brother and sister have you got?"
+      ],
+      "answer": 2,
+      "explanation": "Sanaladigan ko'plik ot bilan How many; so'roqda have + you + got.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

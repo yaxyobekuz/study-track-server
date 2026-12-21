@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 587,
+  "topicName": "Art and culture: Appreciating art.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A painting that does not try to show people or objects realistically, but uses shapes and colours instead, is ___.",
+      "options": [
+        "abstract",
+        "realistic",
+        "a portrait",
+        "detailed"
+      ],
+      "answer": 0,
+      "explanation": "Abstract — mavhum san'at: real narsalarni emas, shakl va ranglarni tasvirlaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question would help you appreciate a painting most deeply?",
+      "options": [
+        "How much did the frame of this painting cost?",
+        "How many other people are in the room now?",
+        "What feelings does the artist want me to have?",
+        "Is this the biggest painting in the gallery?"
+      ],
+      "answer": 2,
+      "explanation": "San'atni qadrlash asar mazmuni va uyg'otadigan tuyg'ularni o'ylashdan boshlanadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence expresses a personal OPINION about a work of art, not a fact?",
+      "options": [
+        "The painting was finished by the artist in the year 1889.",
+        "The colours make the picture feel calm and peaceful.",
+        "It is painted in oil paint on a canvas.",
+        "It now hangs in a museum in New York."
+      ],
+      "answer": 1,
+      "explanation": "'Make the picture feel calm' — shaxsiy taassurot; sana, material va joy esa faktlar.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The artist used dark colours and heavy clouds to create a ___ of sadness.",
+      "options": [
+        "frame",
+        "gallery",
+        "price",
+        "mood"
+      ],
+      "answer": 3,
+      "explanation": "Mood — kayfiyat, asardagi umumiy his; frame — ramka.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which advice about visiting an art gallery is the most sensible?",
+      "options": [
+        "Try to see every painting in less than an hour.",
+        "Only look at works by very famous artists.",
+        "Choose a few works and look at them carefully.",
+        "Walk past quickly so you don't get tired."
+      ],
+      "answer": 2,
+      "explanation": "Bir nechta asarni diqqat bilan ko'rish ularni chuqurroq tushunishga yordam beradi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'You can see the thick ___ of paint, which show how quickly the artist worked.'",
+      "options": [
+        "brushstrokes",
+        "canvases",
+        "easels",
+        "sketches"
+      ],
+      "answer": 0,
+      "explanation": "Brushstrokes — mo'yqalam izlari; easel — molbert, canvas — xolst.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reply shows the best way to respond to a work of art you don't like?",
+      "options": [
+        "It's rubbish — anyone could paint something like that in five minutes.",
+        "I don't like it, so it can't possibly be good art.",
+        "Modern art is never worth looking at, in my opinion.",
+        "I don't love it, but I can see why the artist chose bright colours."
+      ],
+      "answer": 3,
+      "explanation": "Asar yoqmasa ham, rassomning tanlovini tushunishga harakat qilish — san'atni qadrlashning to'g'ri yo'li.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about appreciating art is the most accurate?",
+      "options": [
+        "Every painting has only one correct meaning that we must find.",
+        "People can interpret the same work in different ways.",
+        "Only experts are able to understand art properly.",
+        "A work is good only if it looks realistic."
+      ],
+      "answer": 1,
+      "explanation": "San'at asari turli talqinlarga ochiq; qolgan fikrlar haddan tashqari qat'iy.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A ___ is a person who looks after a museum's collection and decides how the works are displayed.",
+      "options": [
+        "curator",
+        "critic",
+        "collector",
+        "guide"
+      ],
+      "answer": 0,
+      "explanation": "Curator — kurator, kolleksiyani boshqaradi; critic taqriz yozadi, collector asar to'playdi, guide ekskursiya o'tkazadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence best supports an opinion with evidence from the artwork itself?",
+      "options": [
+        "It feels lonely because I didn't sleep well last night.",
+        "It feels lonely, and that's all I want to say about it.",
+        "It feels lonely because the only figure is small and far away.",
+        "It feels lonely because it's in such a famous museum."
+      ],
+      "answer": 2,
+      "explanation": "Fikr asardagi detal (yolg'iz, kichik figura) bilan asoslangan; qolganlari asarga aloqasiz sabablar.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

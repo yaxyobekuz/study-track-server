@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 57,
+  "topicName": "Kurs bo'yicha umumiy takrorlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ does the film start?\nB: At 7.30.",
+      "options": [
+        "How long",
+        "What time",
+        "Where",
+        "How much"
+      ],
+      "answer": 1,
+      "explanation": "Aniq vaqt so'raladi — What time.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ is this jacket?\nB: It's £45.",
+      "options": [
+        "How much",
+        "How many",
+        "Which",
+        "How often"
+      ],
+      "answer": 0,
+      "explanation": "Narx so'ralganda How much ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb goes with ALL of these: ___ a photo, ___ a shower, ___ the bus?",
+      "options": [
+        "make",
+        "do",
+        "take",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "take a photo, take a shower, take the bus — uchala birikma ham to'g'ri; have a photo / have the bus noto'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last year I ___ to Italy, and next year I ___ to Spain.",
+      "options": [
+        "go / am going to go",
+        "went / went",
+        "am going / go",
+        "went / am going to go"
+      ],
+      "answer": 3,
+      "explanation": "Last year — Past Simple (went), next year — reja (am going to go).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At the end of a party, what do you say to the host?",
+      "options": [
+        "Nice to meet you.",
+        "How do you do?",
+        "Here you are.",
+        "Thank you for a lovely evening."
+      ],
+      "answer": 3,
+      "explanation": "Xayrlashayotganda mezbonga minnatdorchilik bildiriladi; Nice to meet you / How do you do — tanishuvda aytiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word has a DIFFERENT vowel sound?",
+      "options": [
+        "meat",
+        "seat",
+        "bread",
+        "tea"
+      ],
+      "answer": 2,
+      "explanation": "meat, seat, tea — /iː/; bread — /e/.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Have a nice weekend!\nB: ___",
+      "options": [
+        "Thanks, you too!",
+        "Yes, I have.",
+        "Fine, thank you.",
+        "Nice to meet you too."
+      ],
+      "answer": 0,
+      "explanation": "Tilakka javob — Thanks, you too!; Yes, I have — have so'zini noto'g'ri tushunish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Every morning Ben ___ coffee, but yesterday he ___ tea, and now he ___ juice.",
+      "options": [
+        "drinks / drinks / drinks",
+        "drinks / drank / is drinking",
+        "is drinking / drank / drinks",
+        "drank / drinks / is drinking"
+      ],
+      "answer": 1,
+      "explanation": "every morning — Present Simple, yesterday — Past Simple, now — Present Continuous.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Where you went on holiday?",
+        "Where did you went on holiday?",
+        "Where did you go on holiday?",
+        "Where do you went on holiday?"
+      ],
+      "answer": 2,
+      "explanation": "Past Simple so'rog'i: did + subject + fe'lning oddiy shakli (go).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word has the stress on the SECOND syllable?",
+      "options": [
+        "hotel",
+        "doctor",
+        "teacher",
+        "morning"
+      ],
+      "answer": 0,
+      "explanation": "ho-TEL — urg'u ikkinchi bo'g'inda; qolganlarida birinchi bo'g'inda.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

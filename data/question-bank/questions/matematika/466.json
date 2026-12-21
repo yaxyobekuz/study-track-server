@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 466,
+  "topicName": "Ch 6: Inequalities & Systems of Inequalities",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is the solution to the inequality −3x + 7 > 19 ?",
+      "options": [
+        "x > −4",
+        "x < −4",
+        "x < 4",
+        "x > 4"
+      ],
+      "answer": 1,
+      "explanation": "−3x > 12; manfiy songa bo'lganda belgi o'zgaradi: x < −4.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At a fair, Sam pays a $15 entrance fee and $4.50 for each ride. If Sam has $60 to spend, what is the greatest number of rides he can take?",
+      "options": [
+        "9",
+        "13",
+        "11",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "15 + 4,5r ≤ 60 → r ≤ 10. (13 — kirish to'lovini hisobga olmaslik: 60/4,5 ≈ 13,3.)",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following points (x, y) is a solution to the system of inequalities y > 2x − 1 and y < −x + 5 ?",
+      "options": [
+        "(1, 3)",
+        "(3, 4)",
+        "(0, −2)",
+        "(2, 4)"
+      ],
+      "answer": 0,
+      "explanation": "(1, 3): 3 > 1 va 3 < 4 — ikkalasi bajariladi. (2, 4) da 4 < 3 bajarilmaydi, (3, 4) da 4 > 5 bajarilmaydi.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many integers x satisfy −2 ≤ 3x + 4 < 13 ?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "−6 ≤ 3x < 9 → −2 ≤ x < 3: x = −2, −1, 0, 1, 2 — 5 ta.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the least value of x that satisfies x/2 − 3 ≥ x/3 + 1 ?",
+      "options": [
+        "12",
+        "6",
+        "30",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "6 ga ko'paytiramiz: 3x − 18 ≥ 2x + 6 → x ≥ 24.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A truck can carry at most 2,000 kilograms. The driver weighs 75 kilograms, and each box the truck carries weighs 25 kilograms. Which inequality represents the possible numbers of boxes, b, the truck can carry along with the driver?",
+      "options": [
+        "75 + 25b ≥ 2,000",
+        "75 + 25b ≤ 2,000",
+        "25 + 75b ≤ 2,000",
+        "75b + 25 ≥ 2,000"
+      ],
+      "answer": 1,
+      "explanation": "Haydovchi 75 kg + b ta quti 25b kg; \"at most\" — ≤ belgisi.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If (a, b) is a solution to the system y ≥ 3x + 1 and y ≥ −x + 9, what is the least possible value of b ?",
+      "options": [
+        "9",
+        "1",
+        "7",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Yechimlar sohasining eng past nuqtasi chiziqlar kesishmasida: 3x + 1 = −x + 9 → x = 2, y = 7. (2 — bu x koordinata.)",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the following values of x satisfies both 5 − 2x < 1 and 3x − 4 ≤ 2x + 3 ?",
+      "options": [
+        "7",
+        "2",
+        "8",
+        "−3"
+      ],
+      "answer": 0,
+      "explanation": "Birinchisi: x > 2 (qat'iy), ikkinchisi: x ≤ 7. Faqat 7 ikkala shartga mos; 2 qat'iy tengsizlikni qanoatlantirmaydi.",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A club sells T-shirts for $12 each and hats for $8 each. The club wants to earn at least $600 and can sell at most 70 items in total. If the club sells 20 hats, what is the least number of T-shirts it must sell?",
+      "options": [
+        "36",
+        "37",
+        "50",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "12s + 160 ≥ 600 → s ≥ 36,67 → s = 37; s + 20 ≤ 70 sharti ham bajariladi. (36 — pastga yaxlitlash xatosi.)",
+      "source": "College Panda Math, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If −3 < x < 2 and 1 < y < 4, which of the following could be the value of x − y ?",
+      "options": [
+        "1",
+        "−7",
+        "3",
+        "−5"
+      ],
+      "answer": 3,
+      "explanation": "x − y eng kichigi −3 − 4 = −7, eng kattasi 2 − 1 = 1 ga yaqinlashadi, lekin chegaralar kirmaydi: −7 < x − y < 1. Faqat −5 mos.",
+      "source": "College Panda Math, Ch 6"
+    }
+  ]
+}

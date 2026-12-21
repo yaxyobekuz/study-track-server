@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 379,
+  "topicName": "Eng katta va eng kichik qiymat topishga oid geometrik masalalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Asosi kvadrat bo'lgan to'g'ri burchakli parallelepipedning barcha qirralari uzunliklari yig'indisi 48 ga teng. Parallelepiped hajmining eng katta qiymatini toping.",
+      "options": [
+        "64",
+        "54",
+        "72",
+        "48"
+      ],
+      "answer": 0,
+      "explanation": "8a + 4h = 48 dan h = 12 − 2a, V = a²(12 − 2a); V′ = 24a − 6a² = 0 dan a = 4, h = 4, V = 64.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomoni 12 bo'lgan kvadrat shaklidagi tunukaning burchaklaridan tomoni x bo'lgan teng kvadratlar kesib olinib, usti ochiq quti yasaldi. Qutining eng katta hajmini toping.",
+      "options": [
+        "108",
+        "100",
+        "144",
+        "128"
+      ],
+      "answer": 3,
+      "explanation": "V = x(12 − 2x)²; V′ = (12 − 2x)(12 − 6x) = 0 dan x = 2, V = 2·64 = 128.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hajmi 16π ga teng silindrlar ichida to'la sirti eng kichik bo'lganining to'la sirti yuzini toping.",
+      "options": [
+        "34π",
+        "32π",
+        "24π",
+        "16π"
+      ],
+      "answer": 2,
+      "explanation": "h = 16/r², S = 2πr² + 32π/r; S′ = 0 dan r³ = 8, r = 2, h = 4; S = 8π + 16π = 24π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki tomoni 6 va 8 ga teng bo'lgan uchburchaklar ichida yuzi eng katta bo'lganining yuzini toping.",
+      "options": [
+        "48",
+        "24",
+        "12",
+        "28"
+      ],
+      "answer": 1,
+      "explanation": "S = (1/2)·6·8·sin γ; sin γ = 1 da (γ = 90°) eng katta: S = 24.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 5 bo'lgan aylanaga ichki chizilgan to'g'ri to'rtburchaklar ichida yuzi eng kattasining yuzini toping.",
+      "options": [
+        "25",
+        "100",
+        "50",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "Diagonal 10 ga teng: S = x·√(100 − x²) eng katta qiymatga x = 5√2 da (kvadrat) erishadi: S = 50.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Koordinatalar boshidan 3x + 4y = 20 to'g'ri chiziq nuqtalarigacha bo'lgan masofalarning eng kichigini toping.",
+      "options": [
+        "5",
+        "4",
+        "3",
+        "20/7"
+      ],
+      "answer": 1,
+      "explanation": "Eng kichik masofa — perpendikulyar uzunligi: d = |−20|/√(3² + 4²) = 20/5 = 4.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi √3 ga teng sharga ichki chizilgan silindrlar ichida hajmi eng kattasining hajmini toping.",
+      "options": [
+        "4π",
+        "6π",
+        "2√3π",
+        "8π/3"
+      ],
+      "answer": 0,
+      "explanation": "r² = 3 − h²/4, V = π(3h − h³/4); V′ = 0 dan h = 2, r² = 2; V = π·2·2 = 4π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yasovchisi 3√3 ga teng konuslar ichida hajmi eng kattasining hajmini toping.",
+      "options": [
+        "27π",
+        "9π",
+        "6√3π",
+        "18π"
+      ],
+      "answer": 3,
+      "explanation": "r² = 27 − h², V = (π/3)(27h − h³); V′ = 0 dan h = 3, r² = 18; V = (1/3)π·18·3 = 18π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hajmi 27π bo'lgan usti ochiq silindrsimon bak yasash kerak. Sarflanadigan material (asos va yon sirt yuzlari yig'indisi) eng kam bo'lganda bu yuz nechaga teng?",
+      "options": [
+        "36π",
+        "27π",
+        "45π",
+        "18π"
+      ],
+      "answer": 1,
+      "explanation": "h = 27/r², S = πr² + 54π/r; S′ = 0 dan r³ = 27, r = 3, h = 3; S = 9π + 18π = 27π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Perimetri 12 ga teng to'g'ri to'rtburchak o'z tomonlaridan biri atrofida aylantirildi. Hosil bo'lgan silindr hajmining eng katta qiymatini toping.",
+      "options": [
+        "27π",
+        "36π",
+        "24π",
+        "32π"
+      ],
+      "answer": 3,
+      "explanation": "Radius a, balandlik 6 − a: V = πa²(6 − a); V′ = π(12a − 3a²) = 0 dan a = 4, V = π·16·2 = 32π.",
+      "source": "IDC STEREOMETRIYA"
+    }
+  ]
+}

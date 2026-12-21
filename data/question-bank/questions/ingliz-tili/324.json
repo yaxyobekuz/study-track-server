@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 324,
+  "topicName": "Gapirish: Shopping; Your clothes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Shop assistant: \"Can I help you?\" You don't want help yet. What do you say?",
+      "options": [
+        "No, thanks. I'm just watching.",
+        "Yes, I look, thank you.",
+        "No, thanks. I'm just looking.",
+        "No, I'm only seeing."
+      ],
+      "answer": 2,
+      "explanation": "Do'konda yordam kerak bo'lmasa: \"I'm just looking\" — tayyor ibora.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to put on a jacket in the shop to see if it is OK. What do you ask?",
+      "options": [
+        "Can I try on it?",
+        "Can I try this jacket on?",
+        "Can I wear in this jacket?",
+        "Can I put this jacket?"
+      ],
+      "answer": 1,
+      "explanation": "try on — kiyib ko'rmoq; olmosh (it) bilan \"try it on\", ot bilan \"try this jacket on\" bo'ladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Shop assistant: \"What size are you?\" Choose the best answer.",
+      "options": [
+        "I'm a medium, I think.",
+        "I'm fine, thanks.",
+        "It's forty pounds.",
+        "I'd like it in blue."
+      ],
+      "answer": 0,
+      "explanation": "O'lcham so'ralganda o'lchamni aytamiz (small/medium/large).",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Shop assistant: \"How would you like to pay?\" Choose the correct answer.",
+      "options": [
+        "In card, please.",
+        "On card, please.",
+        "For card, please.",
+        "By card, please."
+      ],
+      "answer": 3,
+      "explanation": "To'lov usuli \"by\" bilan: by card, in cash.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: \"What do you usually wear at the weekend?\" Choose the best answer.",
+      "options": [
+        "Yes, I usually wear at weekend.",
+        "I usually wear jeans and a hoodie.",
+        "I'm wearing my uniform now.",
+        "I have worn jeans tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "\"usually\" — odat, present simple bilan javob beriladi va aniq kiyimlar aytiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to know the price of a scarf. What do you say?",
+      "options": [
+        "How many costs this scarf?",
+        "How much does cost this scarf?",
+        "How much is this scarf?",
+        "What price is it costing?"
+      ],
+      "answer": 2,
+      "explanation": "Narx: \"How much is...?\" yoki \"How much does it cost?\"; boshqa variantlarda grammatik xato bor.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend tries on a shirt. The size is perfect, but the colour makes him look ill. What do you say?",
+      "options": [
+        "It suits you, but it doesn't fit you.",
+        "It doesn't fit you or suit you.",
+        "It fits and suits you perfectly.",
+        "It fits you, but it doesn't suit you."
+      ],
+      "answer": 3,
+      "explanation": "fit — o'lchami to'g'ri kelmoq; suit — yarashmoq. O'lcham yaxshi, rang yarashmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are looking at some shoes. \"These are nice. Have you got ___ in a size 39?\"",
+      "options": [
+        "them",
+        "it",
+        "they",
+        "that one"
+      ],
+      "answer": 0,
+      "explanation": "shoes — ko'plikdagi narsa (juft), shuning uchun olmosh them (it/that one — birlik, they — ega olmoshi).",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You bought a sweater yesterday, but it's too big. Which is the most polite and correct thing to say in the shop?",
+      "options": [
+        "Change this sweater for a smaller size, quick.",
+        "You must change this sweater, it's too big.",
+        "I'd like that you change this sweater, please.",
+        "Excuse me, I'd like to change this sweater for a smaller size."
+      ],
+      "answer": 3,
+      "explanation": "\"Excuse me, I'd like to...\" — muloyim va grammatik to'g'ri; buyruq ohangi va \"I'd like that you\" noto'g'ri.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"Do you like shopping for clothes?\" Which answer is best in a speaking exam?",
+      "options": [
+        "Not really. It's boring, so I usually shop online.",
+        "No.",
+        "Yes, I like.",
+        "Yes, I have bought."
+      ],
+      "answer": 0,
+      "explanation": "Imtihonda javobni sabab bilan kengaytirish kerak; \"Yes, I like\" va \"I have bought\" esa to'liq emas/xato.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Speaking"
+    }
+  ]
+}

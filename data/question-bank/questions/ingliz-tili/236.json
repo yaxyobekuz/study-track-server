@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 236,
+  "topicName": "Grammatika: have to/don't have to, must/mustn't.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"In our school we ___ wear a uniform. It's a rule.\"",
+      "options": [
+        "has to",
+        "having to",
+        "have to",
+        "don't have to"
+      ],
+      "answer": 2,
+      "explanation": "Qoida — majburiyat: we have to; we bilan has emas, have.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"It's Saturday tomorrow, so I ___ get up early. I can sleep until ten.\"",
+      "options": [
+        "mustn't",
+        "have to",
+        "doesn't have to",
+        "don't have to"
+      ],
+      "answer": 3,
+      "explanation": "Erta turish shart emas — don't have to; mustn't esa taqiqni bildiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"You ___ use your phone during the exam. It isn't allowed.\"",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "must",
+        "doesn't must"
+      ],
+      "answer": 0,
+      "explanation": "Ruxsat etilmagan narsa — taqiq: mustn't.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"___ your brother have to work on Sundays?\"",
+      "options": [
+        "Do",
+        "Does",
+        "Has",
+        "Is it"
+      ],
+      "answer": 1,
+      "explanation": "have to so'roq gapda do/does bilan yasaladi; your brother — 3-shaxs birlik: Does.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"My mum is a nurse. She ___ work at night sometimes.\"",
+      "options": [
+        "have to",
+        "must to",
+        "haves to",
+        "has to"
+      ],
+      "answer": 3,
+      "explanation": "She bilan have to → has to; must dan keyin to qo'yilmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A sign at the pool says: \"NO RUNNING\". What does it mean?",
+      "options": [
+        "You mustn't run near the pool.",
+        "You don't have to run near the pool.",
+        "You have to run near the pool.",
+        "You must run near the pool."
+      ],
+      "answer": 0,
+      "explanation": "'NO …' belgisi taqiq — mustn't; don't have to faqat 'shart emas' degani.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means 'it isn't necessary'?",
+      "options": [
+        "You mustn't bring any food — it isn't allowed here.",
+        "You don't have to bring food — lunch is free.",
+        "You must bring food — there's no café.",
+        "You have to bring food — we don't sell any."
+      ],
+      "answer": 1,
+      "explanation": "don't have to — zarurat yo'qligi (lunch is free); mustn't — taqiq.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "He doesn't has to wear a tie.",
+        "He mustn't to wear a tie at work.",
+        "He doesn't have to wear a tie.",
+        "He don't have to wear a tie."
+      ],
+      "answer": 2,
+      "explanation": "doesn't dan keyin have (has emas); mustn't dan keyin to yo'q; he bilan doesn't.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do I have to pay for the museum?\nB: No, it's free. You ___ pay.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "have to",
+        "must always"
+      ],
+      "answer": 0,
+      "explanation": "Bepul — to'lash shart emas: don't have to; mustn't 'to'lash taqiqlangan' degan ma'no beradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair has the SAME meaning?",
+      "options": [
+        "You don't have to come. = Coming is not allowed.",
+        "You mustn't shout. = Shouting is not necessary.",
+        "You don't have to pay. = Paying is really necessary.",
+        "You mustn't be late. = Being late is not allowed."
+      ],
+      "answer": 3,
+      "explanation": "mustn't = ruxsat yo'q; don't have to = zarur emas. Faqat shu juftlikda ma'no mos.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    }
+  ]
+}

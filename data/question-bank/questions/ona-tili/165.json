@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 165,
+  "topicName": "Cho'lpon",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Kecha va kunduz» romanida mingboshiga majburan xotin qilib berilib, keyin surgun qilingan qiz kim?",
+      "options": [
+        "Zebi",
+        "Kumush",
+        "Ra'no",
+        "Gulnor"
+      ],
+      "answer": 0,
+      "explanation": "Romanning bosh qahramoni Zebi Akbarali mingboshiga xotin qilib beriladi va oxiri Sibirga surgun qilinadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kecha va kunduz»da Zebining mutaassib otasi kim?",
+      "options": [
+        "Akbarali mingboshi",
+        "Miryoqub",
+        "Solih maxdum",
+        "Razzoq so'fi"
+      ],
+      "answer": 3,
+      "explanation": "Razzoq so'fi — diniy mutaassib ota; Akbarali — mingboshi, Miryoqub — uning yaqin kishisi, Solih maxdum — Qodiriy romanidagi obraz.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kecha va kunduz» romanida Zebi kimga xotin qilib beriladi?",
+      "options": [
+        "Miryoqubga",
+        "Akbarali mingboshiga",
+        "Otabekka",
+        "Razzoq so'fining shogirdiga"
+      ],
+      "answer": 1,
+      "explanation": "Zebi ko'p xotinli Akbarali mingboshiga majburan beriladi — bu uning fojiasining boshlanishi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi to'plamlarning barchasi Cho'lponga tegishli?",
+      "options": [
+        "«Uyg'onish», «Tuyg'ular», «Soz»",
+        "«Buloqlar», «Tong nafasi», «Soz»",
+        "«Uyg'onish», «Buloqlar», «Tong sirlari»",
+        "«Tong sirlari», «Qutlug' qon», «Soz»"
+      ],
+      "answer": 2,
+      "explanation": "Cho'lpon to'plamlari: «Uyg'onish», «Buloqlar», «Tong sirlari», «Soz»; «Tuyg'ular» — Oybek, «Tong nafasi» — E. Vohidov, «Qutlug' qon» — Oybek romani.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Cho'lpon Shekspirning qaysi asarini o'zbek tiliga tarjima qilgan?",
+      "options": [
+        "«Hamlet»",
+        "«Otello»",
+        "«Qirol Lir»",
+        "«Romeo va Juletta»"
+      ],
+      "answer": 0,
+      "explanation": "Cho'lpon «Hamlet» tragediyasini o'zbek tiliga o'girgan; bu tarjima o'zbek tarjimachiligining yirik namunasi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi sahna asarlaridan qaysi biri Cho'lponga tegishli?",
+      "options": [
+        "«Yorqinoy»",
+        "«Padarkush»",
+        "«Abulfayzxon»",
+        "«Zaharli hayot»"
+      ],
+      "answer": 0,
+      "explanation": "«Yorqinoy» — Cho'lpon dramasi; «Padarkush» — Behbudiy, «Abulfayzxon» — Fitrat, «Zaharli hayot» — Hamza asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kecha va kunduz» romanining nashr etilgan qismi va nomining ramziy ma'nosi haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Faqat «Kunduz» qismi bosilgan; «kunduz» — o'tmish ramzi",
+        "Faqat «Kecha» qismi bosilgan; «kecha» — zulm va jaholat davri ramzi",
+        "Ikkala qism bosilgan; «kecha» — yorug' kelajak ramzi",
+        "Roman uch qismli; «kunduz» — urush davri ramzi"
+      ],
+      "answer": 1,
+      "explanation": "Romanning faqat «Kecha» qismi nashr etilgan, «Kunduz» bizgacha yetib kelmagan; «kecha» — eski tuzumdagi zulmat ramzi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cho'lpon lirikasining yetakchi motivini belgilang.",
+      "options": [
+        "Faqat tabiat va fasllar tasviri",
+        "Sof tasavvufiy ilohiy ishq",
+        "Erk, ozodlik va mazlum Vatan qayg'usi",
+        "Saroy va hukmdorlar madhi"
+      ],
+      "answer": 2,
+      "explanation": "Cho'lpon she'rlarida («Buzilgan o'lkaga», «Xalq» va b.) erk, ozodlik orzusi va Vatan dardi markaziy o'rinda.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kecha va kunduz»da mingboshining yaqin kishisi, so'z hunari bilan el hurmatini qozongan, ayyor va xushomadgo'y obraz kim?",
+      "options": [
+        "Razzoq so'fi",
+        "Akbarali mingboshi",
+        "Hasanali",
+        "Miryoqub"
+      ],
+      "answer": 3,
+      "explanation": "Miryoqub — mingboshi atrofidagi ayyor, xushomadgo'y, so'zga usta obraz; Hasanali — «O'tkan kunlar» qahramoni.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Cho'lpon» taxallusining ma'nosi va shoir tug'ilgan shahar to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "Tong yulduzi — Qo'qon",
+        "Erkin shamol — Andijon",
+        "Tong yulduzi — Andijon",
+        "Oqar buloq — Toshkent"
+      ],
+      "answer": 2,
+      "explanation": "Cho'lpon — tong yulduzi (Zuhro); Abdulhamid Sulaymon o'g'li Cho'lpon Andijonda tug'ilgan.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

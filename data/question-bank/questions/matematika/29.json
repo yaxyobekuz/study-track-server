@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 29,
+  "topicName": "O'lchov birliklar. Birhadlar va algebraik ifodalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang va gektarlarda ifodalang: 2,5 km² + 3500 a − 150 000 m²",
+      "options": [
+        "585 ga",
+        "45 ga",
+        "270 ga",
+        "135 ga"
+      ],
+      "answer": 2,
+      "explanation": "1 km² = 100 ga, 1 ga = 100 a = 10 000 m²: 250 ga + 35 ga − 15 ga = 270 ga.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Avtomobil 72 km/soat tezlik bilan 45 sekund harakatlandi. U necha metr yo'l bosdi?",
+      "options": [
+        "3240 m",
+        "900 m",
+        "9000 m",
+        "1200 m"
+      ],
+      "answer": 1,
+      "explanation": "72 km/soat = 72 000 m : 3600 s = 20 m/s; 20 · 45 = 900 m.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang va litrlarda ifodalang: 0,45 m³ − 150 dm³",
+      "options": [
+        "300 l",
+        "0,3 l",
+        "30 l",
+        "3000 l"
+      ],
+      "answer": 0,
+      "explanation": "0,45 m³ = 450 dm³; 450 − 150 = 300 dm³ = 300 l.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Birhadni standart shaklga keltiring: −3a^2b · (−2ab^3)^2 · (1/6)a",
+      "options": [
+        "2a^5b^7",
+        "−2a^5b^7",
+        "−2a^4b^6",
+        "−12a^5b^7"
+      ],
+      "answer": 1,
+      "explanation": "(−2ab^3)^2 = 4a^2b^6; −3 · 4 · 1/6 = −2; a^(2+2+1) b^(1+6) = a^5b^7.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "−5a^2b^3 · 0,4ab^2 ko'paytmani standart shaklga keltiring. Hosil bo'lgan birhadning koeffitsiyenti va darajasini toping.",
+      "options": [
+        "−20 va 8",
+        "2 va 8",
+        "−2 va 6",
+        "−2 va 8"
+      ],
+      "answer": 3,
+      "explanation": "−5 · 0,4 = −2; a^3b^5 — daraja 3 + 5 = 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x = −2, y = 3 bo'lganda 3x^2y − 2xy^2 + x ifodaning qiymatini toping.",
+      "options": [
+        "74",
+        "−2",
+        "70",
+        "34"
+      ],
+      "answer": 2,
+      "explanation": "3·4·3 = 36; −2·(−2)·9 = 36; 36 + 36 + (−2) = 70.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'xshash hadlarni ixchamlang: 5a^2b − 3ab^2 + 2a^2b − (−4ab^2) − 7a^2b",
+      "options": [
+        "7ab^2",
+        "−7ab^2",
+        "14a^2b + ab^2",
+        "ab^2"
+      ],
+      "answer": 3,
+      "explanation": "a^2b oldidagi koeffitsiyentlar: 5 + 2 − 7 = 0; ab^2 oldida: −3 + 4 = 1. Natija ab^2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hovuzning o'lchamlari 25 m × 12 m × 1,6 m. Hovuzni to'ldirish uchun necha litr suv kerak?",
+      "options": [
+        "4 800 000 l",
+        "48 000 l",
+        "480 000 l",
+        "480 l"
+      ],
+      "answer": 2,
+      "explanation": "Hajm 25 · 12 · 1,6 = 480 m³; 1 m³ = 1000 l, demak 480 000 l.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2x^a y^3 va −5x^4 y^(b+1) o'xshash birhadlar bo'lsa, a + b ni toping.",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "O'xshash birhadlarda harflar darajalari teng: a = 4, b + 1 = 3 ⇒ b = 2; a + b = 6.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ta daftar x so'mdan va b ta ruchka har biri daftardan 500 so'm arzon narxda sotib olindi. Jami to'langan pul miqdorini ifodalang.",
+      "options": [
+        "(a + b)x − 500",
+        "ax + b(x − 500)",
+        "ax + bx − 500a",
+        "a(x − 500) + bx"
+      ],
+      "answer": 1,
+      "explanation": "Daftarlar narxi ax, bitta ruchka x − 500 so'm, b ta ruchka b(x − 500); jami ax + b(x − 500).",
+      "source": "IDC 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 64,
+  "topicName": "Kishilik olmoshlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda kishilik olmoshlari qaratqich kelishigida to'g'ri yozilgan?",
+      "options": [
+        "menning, senning, uning",
+        "mening, sening, uning",
+        "mening, senning, unning",
+        "menning, sening, uning"
+      ],
+      "answer": 1,
+      "explanation": "Men, sen olmoshlariga -ning qo'shilganda bitta n yoziladi: mening, sening; u + ning = uning.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'u' so'zi kishilik olmoshi?",
+      "options": [
+        "U uyda hozir hech kim yashamaydi.",
+        "U kitobni menga olib bering.",
+        "U ertaga Toshkentga jo'naydi.",
+        "U tomonda katta bog' bor."
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda u shaxs o'rnida kelib ega bo'lgan — kishilik olmoshi; boshqalarida u otdan oldin kelib ko'rsatadi — ko'rsatish olmoshi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha shakllarda 'u' olmoshiga kelishik qo'shilganda n tovushi orttirilgan?",
+      "options": [
+        "unga, unda, undan",
+        "uni, uning, unga",
+        "unga, uni, undan",
+        "uning, unda, uni"
+      ],
+      "answer": 0,
+      "explanation": "u + n + ga, u + n + da, u + n + dan; uni (u + ni) va uning (u + ning) da tovush orttirilmaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kishilik olmoshi chiqish kelishigida kelgan gapni toping.",
+      "options": [
+        "Bu sovg'ani senga atab olib qo'ydim.",
+        "Bu sovg'ani senda ko'rgan edim.",
+        "Bu sovg'ani seni deb oldim.",
+        "Bu sovg'ani sendan kutmagan edim."
+      ],
+      "answer": 3,
+      "explanation": "Sendan — -dan chiqish kelishigi; senga — jo'nalish, senda — o'rin-payt, seni — tushum.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'siz' olmoshi bir kishiga hurmat ma'nosida qo'llangan?",
+      "options": [
+        "Bolalar, siz hammangiz safga turing.",
+        "Siz uchalangiz ertaga navbatchisiz.",
+        "Ustoz, siz bizga bu mavzuni yana tushuntirib bering.",
+        "O'quvchilar, siz bugun imtihon topshirasiz."
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda siz bitta shaxsga (ustozga) hurmat bilan murojaat; qolganlarida bir necha kishiga nisbatan ko'plik ma'nosida.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kishilik olmoshining yozilishida xato bor?",
+      "options": [
+        "Ustoz bizni ham bayramga taklif qildi.",
+        "Akam menni ham bayramga taklif qildi.",
+        "Do'stim seni ham bayramga taklif qildi.",
+        "Ular uni ham bayramga taklif qilishdi."
+      ],
+      "answer": 1,
+      "explanation": "Men + ni = meni (bitta n); menni shakli noto'g'ri.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kishilik olmoshi to'ldiruvchi vazifasida?",
+      "options": [
+        "Onam bizni bozorga yubordi.",
+        "Biz bozorga erta bordik.",
+        "Bozorga birinchi kelganlar biz edik.",
+        "Bizning uyimiz bozorga yaqin."
+      ],
+      "answer": 0,
+      "explanation": "Bizni — kimni? so'rog'iga javob beradi, to'ldiruvchi; boshqalarida ega, kesim, aniqlovchi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Men senga aytdim, u esa bizni kutmadi, chunki ular shoshayotgan edi.' Gapda nechta kishilik olmoshi bor?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "3 ta"
+      ],
+      "answer": 1,
+      "explanation": "men, senga, u, bizni, ular — 5 ta; esa va chunki — yordamchi so'zlar.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ular' olmoshi qaysi shaxs-sonni bildiradi va qanday tuzilgan?",
+      "options": [
+        "III shaxs birlik; u + -lar",
+        "II shaxs ko'plik; u + -lar",
+        "III shaxs ko'plik; u + -lar",
+        "I shaxs ko'plik; u + -lar"
+      ],
+      "answer": 2,
+      "explanation": "Ular — u (III shaxs) olmoshiga -lar ko'plik qo'shimchasi qo'shilgan, III shaxs ko'plik.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda kishilik olmoshi aniqlovchi vazifasida kelgan?",
+      "options": [
+        "Sizni majlisga taklif qilishdi.",
+        "Siz bu taklifni ma'qulladingiz.",
+        "Bu yangi taklif birinchi bo'lib sizdan chiqdi.",
+        "Sizning taklifingiz hammaga ma'qul bo'ldi."
+      ],
+      "answer": 3,
+      "explanation": "Sizning — kimning? so'rog'iga javob bo'lib, taklifingiz so'zini aniqlaydi; boshqalarida to'ldiruvchi va ega.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

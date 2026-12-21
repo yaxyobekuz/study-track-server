@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 325,
+  "topicName": "Yozish: A job application form; A special T-shirt.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "On a job application form, what do you write next to \"Surname\"?",
+      "options": [
+        "your first name",
+        "your family name",
+        "your nickname",
+        "your title (Mr/Ms)"
+      ],
+      "answer": 1,
+      "explanation": "Surname — familiya (family name); first name — ism.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the correct answer for \"Date of birth\" on a form?",
+      "options": [
+        "14/03/2010",
+        "14 years old",
+        "Tashkent",
+        "March"
+      ],
+      "answer": 0,
+      "explanation": "Date of birth — tug'ilgan kun to'liq sana (kun/oy/yil) bilan yoziladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A form asks for your \"Nationality\". You are from Uzbekistan. What do you write?",
+      "options": [
+        "Uzbekistan",
+        "Tashkent",
+        "Uzbek language",
+        "Uzbek"
+      ],
+      "answer": 3,
+      "explanation": "Nationality — millat/fuqarolik sifatida yoziladi (Uzbek), mamlakat nomi emas.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A form asks: \"Why do you want this job in our clothes shop?\" Which answer is best?",
+      "options": [
+        "Because money and also clothes are good.",
+        "I want job in shop because I like.",
+        "I'm interested in fashion and I enjoy helping people.",
+        "I am liking clothes very much always."
+      ],
+      "answer": 2,
+      "explanation": "Javob to'liq gap, grammatik to'g'ri va ish uchun sababni ko'rsatadi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which line from a form has a capital letter mistake?",
+      "options": [
+        "I live in tashkent with my family.",
+        "I speak English and Russian.",
+        "My birthday is in March.",
+        "I can work on Mondays."
+      ],
+      "answer": 0,
+      "explanation": "Shahar nomlari (Tashkent) bosh harf bilan yoziladi; tillar, oylar va hafta kunlari ham bosh harfda — ular to'g'ri.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct for the \"Experience\" part of the form?",
+      "options": [
+        "I have work in a charity shop twice.",
+        "I have worked in a charity shop twice.",
+        "I worked in a charity shop since twice.",
+        "I am work in a charity shop twice."
+      ],
+      "answer": 1,
+      "explanation": "Tajriba haqida present perfect: have + V3 (worked).",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are describing your special T-shirt. Which phrase has the correct adjective order?",
+      "options": [
+        "a white lovely cotton T-shirt",
+        "a cotton lovely white T-shirt",
+        "a lovely white cotton T-shirt",
+        "a lovely cotton white T-shirt"
+      ],
+      "answer": 2,
+      "explanation": "Sifatlar tartibi: fikr (lovely) → rang (white) → material (cotton) → ot.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At the end of a job application form you see \"Signature: ______\". What do you do?",
+      "options": [
+        "print your full name in capital letters",
+        "write the date when you fill in the form",
+        "write the name of the shop you want",
+        "sign your name by hand in your own way"
+      ],
+      "answer": 3,
+      "explanation": "Signature — imzo: ismingizni o'z qo'lingiz bilan, o'zingizga xos tarzda yozasiz.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT appropriate in a job application form?",
+      "options": [
+        "I am hard-working and good with people.",
+        "Hi!! I'm super cool and I love shops lol",
+        "I can work on Saturdays and Sundays.",
+        "I have a first aid certificate."
+      ],
+      "answer": 1,
+      "explanation": "Ariza rasmiy hujjat: \"Hi!!\", \"lol\", \"super cool\" — norasmiy uslub, mos emas.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the text about a special T-shirt: \"My special T-shirt is blue. ___ it's very old, I love it because my grandfather gave it to me.\"",
+      "options": [
+        "Because",
+        "So",
+        "Also",
+        "Although"
+      ],
+      "answer": 3,
+      "explanation": "Qarama-qarshilik (eski, lekin yaxshi ko'raman) — Although; Because sabab, So natija bildiradi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida), Writing"
+    }
+  ]
+}

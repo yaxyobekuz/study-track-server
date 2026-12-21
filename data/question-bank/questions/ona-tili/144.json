@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 144,
+  "topicName": "Amaliy esse: ta'lim mavzusi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Zamonaviy ta'limda yodlashdan ko'ra fikrlash muhim» mavzusidagi esse uchun eng aniq tezis qaysi?",
+      "options": [
+        "Ta'lim har bir inson hayotida juda muhim va beqiyos o'rin tutadi, bu hammaga ayon.",
+        "Bu essemda yodlash va fikrlash haqida, ularning farqi haqida batafsil yozmoqchiman.",
+        "Maktab yodlashga emas, ma'lumotni tahlil qilib xulosa chiqarishga o'rgatsagina, o'quvchi hayotga tayyor bo'ladi.",
+        "Maktablarda turli fanlar o'qitiladi va ularning har biri o'quvchiga ma'lum bilim beradi, shuning uchun hammasi kerak."
+      ],
+      "answer": 2,
+      "explanation": "Tezis aniq pozitsiya bildirib, nima uchun shunday ekanini ko'rsatishi kerak; boshqalari umumiy yoki rasmiy e'lon.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Repetitorga haddan tashqari tayanish o'quvchi mustaqilligini susaytiradi» tezisi uchun eng mos dalil qaysi?",
+      "options": [
+        "Repetitorlar xizmati ko'pgina oilalar uchun ancha qimmat bo'lib, oila byudjetiga ancha og'irlik qiladi.",
+        "Hozir ko'plab o'quvchilar maktabdan tashqari kamida bitta fan bo'yicha repetitorga qatnaydi.",
+        "Repetitorlar orasida ham yaxshi mutaxassislar uchraydi.",
+        "Faqat repetitor tushuntirgan masalani yecha oladigan o'quvchi imtihonda notanish masalada qiynaladi."
+      ],
+      "answer": 3,
+      "explanation": "Dalil mustaqillik susayishining aniq oqibatini ko'rsatadi; qolganlari narx, ommaviylik yoki tezisga aloqasiz fikr.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ta'lim mavzusidagi essening qaysi gapi hissiy, asossiz baho bo'lib, dalil vazifasini bajarmaydi?",
+      "options": [
+        "Hozirgi maktablar umuman hech narsa o'rgatmaydi, bu hammaga ma'lum.",
+        "Loyiha darslarida o'quvchilar vazifani o'zaro taqsimlashni o'rganadi.",
+        "Amaliy mashg'ulotlar nazariy bilimni mustahkamlashga yordam beradi.",
+        "Muntazam takrorlash o'rganilgan mavzuni uzoq esda saqlashga xizmat qiladi."
+      ],
+      "answer": 0,
+      "explanation": "«Umuman hech narsa», «hammaga ma'lum» — dalilsiz, mutlaq va hissiy da'vo; qolganlari asoslangan fikrlar.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ustoz — ikkinchi ota-ona» mavzusidagi essening qaysi kirish gapi o'quvchi qiziqishini uyg'otib, mavzuga bevosita olib kiradi?",
+      "options": [
+        "Ushbu esseda men ustozlar va ularning hayotimizdagi o'rni haqida yozib o'taman.",
+        "Hayotimizda shunday inson bo'ladiki, bitta so'zi kelajagimizni o'zgartiradi — bu ustozdir.",
+        "«Ustoz» so'zi ikki bo'g'indan iborat ot hisoblanadi.",
+        "Dunyoda juda ko'p va turli-tuman kasblar mavjud, ulardan biri esa o'qituvchilik kasbi hisoblanadi."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri variant qiziqish uyg'otib, darhol mavzuga olib kiradi; qolganlari quruq e'lon, aloqasiz ma'lumot yoki juda uzoqdan boshlash.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«An'anaviy va masofaviy ta'lim» mavzusidagi qiyoslash essesi uchun qaysi tuzilma to'g'ri?",
+      "options": [
+        "Faqat bitta shaklni batafsil ta'riflab, ikkinchisini umuman tilga olmaslik",
+        "Har bir shaklni bir-biriga aloqasiz, boshqa-boshqa mezonlar bilan ta'riflash",
+        "Ikkala shaklning paydo bo'lish tarixini sanab, hech qanday baho bermaslik",
+        "Ikkala shaklni bir xil mezonlar (sifat, qulaylik, muloqot) bo'yicha solishtirib, so'ng xulosa berish"
+      ],
+      "answer": 3,
+      "explanation": "Qiyoslash umumiy mezonlar asosida bo'lsagina mazmunli bo'ladi va xulosaga olib keladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muammo: o'quvchilarning kitob o'qishga qiziqishi pastligi. Qaysi taklif aniq va amalga oshirilishi mumkin?",
+      "options": [
+        "Har sinfda oyiga bir marta o'quvchilar o'zi tanlagan kitob bo'yicha munozara o'tkazish",
+        "Barcha o'quvchilarni kuniga uch yuz sahifa kitob o'qishga majburlash",
+        "Kitob o'qimagan o'quvchilarni barcha maktab tadbirlari va to'garaklardan butunlay chetlatish",
+        "Bu muammoni hal qilishni vaqtning o'ziga topshirib, kutib turish"
+      ],
+      "answer": 0,
+      "explanation": "Taklif real, bosqichli va qiziqishni oshirishga qaratilgan; boshqalari majburlash, jazo yoki harakatsizlik.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Mashhur tadbirkorlarning ba'zilari oliy o'qishni tugatmagan, demak, oliy ta'lim muvaffaqiyat uchun keraksiz.» Bu dalildagi mantiqiy xato nimada?",
+      "options": [
+        "Dalilda mashhur tadbirkorlarning ismi keltirilmagani asosiy xato",
+        "Kam sonli istisnolar asosida hamma uchun umumiy xulosa chiqarilgan",
+        "Fikr juda qisqa ifodalangani uchun u avtomatik noto'g'ri",
+        "Dalil ta'limga emas, sport sohasiga oid bo'lib qolgan"
+      ],
+      "answer": 1,
+      "explanation": "Bir necha istisno umumiy qoidani rad etmaydi; ulardan «hamma uchun keraksiz» degan xulosa chiqarish — mantiqiy xato.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraf: «Bilimli o'quvchi ham muloqot ko'nikmasiz yutuqqa erisha olmaydi. Masalan, olimpiada g'olibi Sardor universitetdagi suhbatda fikrini ravon ayta olmay, grantdan quruq qoldi.» Paragrafga qaysi qism yetishmaydi?",
+      "options": [
+        "Paragrafning asosiy fikrini bildiruvchi mavzu gapi",
+        "Fikrni tasdiqlovchi aniq hayotiy misol",
+        "Misolni tezis bilan bog'lovchi izoh va kichik xulosa gapi",
+        "Paragraf boshidagi «birinchidan» degan kirish so'zi"
+      ],
+      "answer": 2,
+      "explanation": "Paragrafda mavzu gapi ham, misol ham bor, lekin misoldan qanday xulosa kelib chiqishi izohlanmagan.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ta'lim mavzusidagi essening qaysi gapi asosiy qismga emas, kirish qismiga mos?",
+      "options": [
+        "Tez o'zgarayotgan dunyoda ta'limning maqsadi qanday bo'lishi kerak?",
+        "Masalan, guruh loyihasida ishlagan o'quvchilar vazifani taqsimlashni o'rganadi.",
+        "Shuning uchun maktablarda loyiha darslari soni oshirilsa, maqsadga muvofiq bo'lardi.",
+        "Ikkinchidan, loyiha asosidagi ta'lim o'quvchining mas'uliyatini oshiradi."
+      ],
+      "answer": 0,
+      "explanation": "Ritorik savol mavzuga kirish va o'quvchini fikrlashga undash vositasi; qolganlari misol, xulosaviy taklif va asosiy qism dalili.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Gaplardan mantiqiy paragraf tuzing.\n1) Shu tariqa u ikki yilda ingliz tilini erkin biladigan bo'ldi.\n2) Mustaqil ta'lim inson imkoniyatlarini kengaytiradi.\n3) Masalan, akam har kuni bir soatdan bepul onlayn kurslarda shug'ullandi.\n4) Demak, o'qishni faqat sinf xonasi bilan cheklab qo'ymaslik kerak.",
+      "options": [
+        "3-1-2-4",
+        "2-1-3-4",
+        "2-3-1-4",
+        "4-2-3-1"
+      ],
+      "answer": 2,
+      "explanation": "Mavzu gapi (2) → misol (3) → misol natijasi (1) → kichik xulosa (4).",
+      "source": "Mukammal esse"
+    }
+  ]
+}

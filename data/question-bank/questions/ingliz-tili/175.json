@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 175,
+  "topicName": "O'qish: The animal Olympics (video); The Great Pacific Garbage Patch; A blog post. | Exam success: Multiple-choice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The Great Pacific Garbage Patch is a large area of rubbish in the Pacific Ocean, between California and Hawaii. Most of the rubbish is plastic. Ocean currents bring it there from many countries. Sea animals sometimes eat the plastic because they think it is food.' What is the main idea of the text?",
+      "options": [
+        "Hawaii has a lot of rubbish on its beaches.",
+        "Plastic rubbish collects in part of the ocean.",
+        "Sea animals really like eating plastic food.",
+        "Scientists cleaned the Pacific Ocean last year."
+      ],
+      "answer": 1,
+      "explanation": "Matn okeanning bir hududida plastik chiqindi to'planishi haqida.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The Great Pacific Garbage Patch is a large area of rubbish in the Pacific Ocean, between California and Hawaii. Most of the rubbish is plastic. Ocean currents bring it there from many countries. Sea animals sometimes eat the plastic because they think it is food.' Why do sea animals eat the plastic?",
+      "options": [
+        "They are very hungry.",
+        "People give it to them.",
+        "They think it is food.",
+        "It tastes good to them."
+      ],
+      "answer": 2,
+      "explanation": "Matnda: because they think it is food.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The Great Pacific Garbage Patch is a large area of rubbish in the Pacific Ocean, between California and Hawaii. Most of the rubbish is plastic. Ocean currents bring it there from many countries. Sea animals sometimes eat the plastic because they think it is food.' What brings the rubbish to the patch?",
+      "options": [
+        "ships from Hawaii",
+        "people from California",
+        "sea animals",
+        "ocean currents"
+      ],
+      "answer": 3,
+      "explanation": "Matnda: Ocean currents bring it there.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'In the animal Olympics, the cheetah wins the 100 metres. It can run at over 100 km per hour. The winner of the high jump is the flea, a tiny insect. It jumps many times its own height.' In the text, 'tiny' means ___.",
+      "options": [
+        "very fast",
+        "very small",
+        "very tall",
+        "very strong"
+      ],
+      "answer": 1,
+      "explanation": "Burga — kichik hasharot; tiny = juda kichik.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'In the animal Olympics, the cheetah wins the 100 metres. It can run at over 100 km per hour. The winner of the high jump is the flea, a tiny insect. It jumps many times its own height.' Which statement is true?",
+      "options": [
+        "The flea wins the 100 metres race in the text.",
+        "The cheetah is a very small insect.",
+        "The cheetah can run at over 100 km per hour.",
+        "The flea jumps one hundred metres."
+      ],
+      "answer": 2,
+      "explanation": "Matnda: It can run at over 100 km per hour.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the blog post: 'Hi everyone! Last Saturday my class went to the beach to pick up rubbish. We found bottles, bags and even an old shoe! It was hard work, but we felt great. Next month we want to clean the river.' What is the writer's main purpose?",
+      "options": [
+        "To sell old shoes and bags online",
+        "To complain about a boring school trip",
+        "To explain how rivers and beaches form",
+        "To tell readers about a cleaning activity"
+      ],
+      "answer": 3,
+      "explanation": "Blog sinfning sohilni tozalagani haqida xabar beradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the blog post: 'Hi everyone! Last Saturday my class went to the beach to pick up rubbish. We found bottles, bags and even an old shoe! It was hard work, but we felt great. Next month we want to clean the river.' Which question can you NOT answer from the blog?",
+      "options": [
+        "How many students went to the beach?",
+        "What did the class find on the beach?",
+        "When did the class go to the beach?",
+        "What do they want to do next month?"
+      ],
+      "answer": 0,
+      "explanation": "O'quvchilar soni blogda aytilmagan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a multiple-choice reading task, what is the best strategy?",
+      "options": [
+        "Choose the option that has exactly the same words as the text",
+        "Always choose the option that is the longest",
+        "Find the right part of the text and check every option",
+        "Read only the questions and not the text"
+      ],
+      "answer": 2,
+      "explanation": "Tegishli qismni topib, har bir variantni matn bilan solishtirish kerak; bir xil so'zlar tuzoq bo'lishi mumkin.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'The Great Pacific Garbage Patch is a large area of rubbish in the Pacific Ocean, between California and Hawaii. Most of the rubbish is plastic. Ocean currents bring it there from many countries. Sea animals sometimes eat the plastic because they think it is food.' Which conclusion is best supported by the text?",
+      "options": [
+        "The patch is near the coast of Europe.",
+        "The rubbish does not come from just one country.",
+        "All the rubbish in the patch is plastic.",
+        "Sea animals never eat any of the plastic."
+      ],
+      "answer": 1,
+      "explanation": "Matnda: from many countries. 'Most' deyilgan, 'all' emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'In the animal Olympics, the cheetah wins the 100 metres. It can run at over 100 km per hour. The winner of the high jump is the flea, a tiny insect. It jumps many times its own height.' Why is the flea the winner of the high jump?",
+      "options": [
+        "It jumps very high for its size.",
+        "It is the biggest insect.",
+        "It runs faster than a cheetah.",
+        "It is stronger than a horse."
+      ],
+      "answer": 0,
+      "explanation": "Burga o'z bo'yidan ko'p marta baland sakraydi — hajmiga nisbatan juda baland.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    }
+  ]
+}

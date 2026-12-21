@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 126,
+  "topicName": "So'z ma'nosini kontekstdan anglash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Bobom g'oyat kamsuqum odam edi: hech qachon o'z yutuqlari bilan maqtanmas, aksincha, boshqalarning xizmatini ulug'lardi.» Kontekstga ko'ra «kamsuqum» so'zining ma'nosi qaysi?",
+      "options": [
+        "Kamtar, o'zini ko'z-ko'z qilmaydigan",
+        "Ko'p gapiradigan, maqtanchoq",
+        "Kambag'al, muhtoj",
+        "Jahldor, qo'pol"
+      ],
+      "answer": 0,
+      "explanation": "Ikki nuqtadan keyingi izoh (maqtanmas, boshqalarni ulug'lardi) so'zning «kamtar» ma'nosini ochib beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Sayohatchilar sahroda uch kun yurib, nihoyat vohaga yetishdi: atrof yam-yashil, buloq suvi jildirab oqardi.» «Voha» so'zining ma'nosi qaysi?",
+      "options": [
+        "Baland tog' cho'qqisi",
+        "Qumli, suvsiz tekislik",
+        "Katta shahar markazi",
+        "Cho'l ichidagi suvli, ko'kalamzor joy"
+      ],
+      "answer": 3,
+      "explanation": "Ikki nuqtadan keyingi tasvir (yam-yashil, buloq) vohaning cho'l ichidagi suvli, yashil joy ekanini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Akasi juda saxiy, ukasi esa aksincha, mumsik: birovga bir burda non berishga ham qiynaladi.» «Mumsik» so'zining ma'nosi qaysi?",
+      "options": [
+        "Saxovatli, qo'li ochiq",
+        "Baxil, xasis",
+        "Ochko'z, ko'p yeydigan",
+        "Kamgap, uyatchan"
+      ],
+      "answer": 1,
+      "explanation": "«Aksincha» so'zi «saxiy» ning zid ma'nosiga ishora qiladi, keyingi izoh esa buni tasdiqlaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Shifokor bemorning ahvoli turg'un ekanini, ya'ni keskin o'zgarishlar kuzatilmayotganini aytdi.» «Turg'un» so'zining ma'nosi qaysi?",
+      "options": [
+        "Og'ir, xavfli",
+        "Tez yaxshilanayotgan",
+        "Barqaror, o'zgarmas",
+        "Noma'lum, aniqlanmagan"
+      ],
+      "answer": 2,
+      "explanation": "«Ya'ni» bilan berilgan izoh (keskin o'zgarish yo'q) so'zning «barqaror» ma'nosini bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ustoz masalani qayta-qayta tushuntirdi, nihoyat Aziz uning tagiga yetdi va mustaqil yechib berdi.» «Tagiga yetdi» iborasining ma'nosi qaysi?",
+      "options": [
+        "Pastki qismiga tushib qoldi",
+        "Masalani keyinga qoldirdi",
+        "Yechimdan butunlay voz kechdi",
+        "Mohiyatini to'liq tushundi"
+      ],
+      "answer": 3,
+      "explanation": "Kontekstdagi natija (mustaqil yechib berdi) iboraning «mohiyatini anglab yetdi» ma'nosini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Musobaqada jamoamiz raqiblarini mag'lub etib, muzaffar bo'ldi; ishqibozlar g'oliblarni gullar bilan kutib oldi.» «Muzaffar» so'zining ma'nosi qaysi?",
+      "options": [
+        "Mag'lub, yengilgan",
+        "Charchagan, holdan toygan",
+        "G'olib, zafar qozongan",
+        "Durang o'ynagan"
+      ],
+      "answer": 2,
+      "explanation": "«Raqiblarini mag'lub etib» va «g'oliblarni» so'zlari «muzaffar» ning sinonim ma'nosini ochadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Qishloq ahli hashar qilib, tiqilib qolgan bulog'ning ko'zini ochishdi, suv yana jildirab oqa boshladi.» Bu gapda «ko'z» so'zi qaysi ma'noda qo'llangan?",
+      "options": [
+        "Suv sizib chiqadigan joy, manba",
+        "Ko'rish a'zosi",
+        "Uzukning qimmatbaho toshi",
+        "Derazaning oynasi"
+      ],
+      "answer": 0,
+      "explanation": "«Bulog'ning ko'zi» va «suv yana oqa boshladi» birikmalari so'zning suv chiqadigan teshik ma'nosida kelganini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Uning javobi shu qadar mujmal ediki, ustoz: «Aniqroq gapir, nima demoqchisan?» deb so'radi.» «Mujmal» so'zining ma'nosi qaysi?",
+      "options": [
+        "Chuqur, falsafiy",
+        "Noaniq, tushunarsiz",
+        "Qisqa va lo'nda",
+        "Kutilmagan, yangi"
+      ],
+      "answer": 1,
+      "explanation": "Ustozning «Aniqroq gapir» degan talabi javobning noaniq bo'lganini ko'rsatadi; boshqa ma'nolar bu reaksiyani izohlamaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Talaba kvartirani ijaraga oldi, ya'ni uy egasiga har oy haq to'lab, unda vaqtincha yashaydigan bo'ldi.» «Ijara» so'zining ma'nosini qaysi kontekst vositasi ochib bergan?",
+      "options": [
+        "Zid ma'noli so'z (antonim)",
+        "Misollarning sanab o'tilishi",
+        "«Ya'ni» bilan berilgan izoh",
+        "So'zning tarkibiy qismlari"
+      ],
+      "answer": 2,
+      "explanation": "«Ya'ni» dan keyingi qism so'zning ma'nosini to'g'ridan-to'g'ri izohlaydi; gapda antonim yoki misollar sanog'i yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bemor kuchli og'riqqa uzoq bardosh berdi, hech nolimadi; uning bu tahammuli shifokorlarni ham lol qoldirdi.» «Tahammul» so'zining ma'nosi qaysi?",
+      "options": [
+        "Qo'rquv, vahima",
+        "Chidam, sabr-toqat",
+        "Shikoyat, norozilik",
+        "Shoshqaloqlik, betoqatlik"
+      ],
+      "answer": 1,
+      "explanation": "«Bardosh berdi, hech nolimadi» degan izoh «tahammul» ning chidam, sabr ma'nosini ko'rsatadi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

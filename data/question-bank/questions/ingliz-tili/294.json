@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 294,
+  "topicName": "Numeracy: Using infographics.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a survey of 200 students, 50 said their favourite animal was the dolphin. What percentage is this?",
+      "options": [
+        "50%",
+        "25%",
+        "20%",
+        "40%"
+      ],
+      "answer": 1,
+      "explanation": "50 / 200 = 0,25, ya'ni 25%.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An infographic says: \"1 in 4 people in our town walk to work.\" Which means the same?",
+      "options": [
+        "Four people in the town walk to work.",
+        "A third of the people walk to work.",
+        "A quarter of the people walk to work.",
+        "Forty per cent of people walk to work."
+      ],
+      "answer": 2,
+      "explanation": "1/4 — a quarter (chorak), ya'ni 25%.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A pie chart shows land in a national park: forest 45%, grassland 30%, water 10%, desert ?. What percentage is desert?",
+      "options": [
+        "25%",
+        "10%",
+        "20%",
+        "15%"
+      ],
+      "answer": 3,
+      "explanation": "100% − (45% + 30% + 10%) = 15%.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An infographic shows that 62% of teenagers recycle plastic. Which phrase describes this correctly?",
+      "options": [
+        "more than half",
+        "less than half",
+        "nearly all",
+        "about a quarter"
+      ],
+      "answer": 0,
+      "explanation": "62% — 50% dan ko'p, demak more than half.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A bar chart shows visitors to a wildlife park: Mon 160, Tue 80, Wed 150, Thu 90. Which statement is true?",
+      "options": [
+        "Wednesday had the fewest visitors.",
+        "Thursday had more visitors than Wednesday.",
+        "Monday had twice as many visitors as Tuesday.",
+        "Tuesday had 20 fewer visitors than Thursday."
+      ],
+      "answer": 2,
+      "explanation": "160 = 2 × 80; boshqa gaplar diagrammaga zid (Tue va Thu farqi 10).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An infographic says the number of tigers in a country rose from 3,200 to 4,800. By what percentage did it increase?",
+      "options": [
+        "50%",
+        "1,600%",
+        "33%",
+        "150%"
+      ],
+      "answer": 0,
+      "explanation": "O'sish 4800 − 3200 = 1600; 1600 / 3200 = 0,5 = 50%.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a park with 40 rhinos, 3/8 are black rhinos and the rest are white rhinos. How many white rhinos are there?",
+      "options": [
+        "15",
+        "25",
+        "24",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Qora: 40 × 3/8 = 15; oq: 40 − 15 = 25.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Data: in 2020, 12 people used the new bus every day; in 2023, 24 people used it. Which headline is NOT supported by the data?",
+      "options": [
+        "Bus use doubled in three years",
+        "Bus use rose by 100%",
+        "Bus use increased by 12 people",
+        "Bus use tripled in three years"
+      ],
+      "answer": 3,
+      "explanation": "12 dan 24 ga — ikki baravar (100%) oshish; uch baravar bo'lishi uchun 36 kerak edi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an infographic, each tree icon = 500 trees. One row shows four and a half icons. How many trees does the row show?",
+      "options": [
+        "2,000",
+        "4,500",
+        "2,500",
+        "2,250"
+      ],
+      "answer": 3,
+      "explanation": "4,5 × 500 = 2250.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a class of 30 students, 40% prefer cats, 1/3 prefer dogs and the rest prefer fish. How many prefer fish?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Mushuk: 30 × 0,4 = 12; it: 30 / 3 = 10; baliq: 30 − 12 − 10 = 8.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

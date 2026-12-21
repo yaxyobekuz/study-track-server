@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 29,
+  "topicName": "Otning tuzilishi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat qo'shma otlar berilgan?",
+      "options": [
+        "belbog', qo'lqop, toshbaqa",
+        "ota-ona, belbog', qo'lqop",
+        "ishchi, toshbaqa, ko'zoynak",
+        "oshxona, sinfdosh, ko'zoynak"
+      ],
+      "answer": 0,
+      "explanation": "Belbog' (bel+bog'), qo'lqop (qo'l+qop), toshbaqa (tosh+baqa) — ikki asosdan tuzilgan qo'shma otlar; ota-ona juft, ishchi, oshxona, sinfdosh yasama.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z yasama ot?",
+      "options": [
+        "toshbaqa",
+        "paxtakor",
+        "daftar",
+        "aka-uka"
+      ],
+      "answer": 1,
+      "explanation": "Paxtakor — paxta asosiga -kor ot yasovchi qo'shimchasi qo'shilgan; toshbaqa qo'shma, daftar tub, aka-uka juft ot.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Juft otlar to'g'ri yozilgan qatorni toping.",
+      "options": [
+        "ota ona, el-yurt, idish-tovoq",
+        "otaona, elyurt, idishtovoq",
+        "ota-ona, el-yurt, idish-tovoq",
+        "ota-ona, el yurt, idish tovoq"
+      ],
+      "answer": 2,
+      "explanation": "Juft otlar qismlari chiziqcha bilan yoziladi: ota-ona, el-yurt, idish-tovoq.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "-dosh qo'shimchasi yordamida yasalgan otlar qatorini toping.",
+      "options": [
+        "sinfdosh, paxtakor, ishchi",
+        "kursdosh, tilshunos, bog'bon",
+        "hamkasb, sinfdosh, kitobxon",
+        "sinfdosh, yo'ldosh, vatandosh"
+      ],
+      "answer": 3,
+      "explanation": "Sinfdosh, yo'ldosh, vatandosh — uchala so'z -dosh bilan yasalgan; boshqa qatorlarda -kor, -chi, -shunos, -bon, -xon kabi boshqa qo'shimchalar bor.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Takroriy ot qatnashgan gapni toping.",
+      "options": [
+        "Yillar-yillar o'tdi, u qaytmadi.",
+        "Ota-onasini juda sog'indi.",
+        "Bog'larda olmalar pishdi.",
+        "Oshxonadan yoqimli hid taraldi."
+      ],
+      "answer": 0,
+      "explanation": "Yillar-yillar — bir otning takroridan hosil bo'lgan takroriy ot; ota-ona esa juft ot (ikki xil so'z).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi barcha so'zlar ot yasovchi qo'shimcha bilan yasalgan?",
+      "options": [
+        "ishchi, ishla, olmazor",
+        "kuchli, olmazor, darsxona",
+        "ishchi, olmazor, kitobim",
+        "ishchi, olmazor, darsxona"
+      ],
+      "answer": 3,
+      "explanation": "-chi (ishchi), -zor (olmazor), -xona (darsxona) ot yasaydi; -la fe'l (ishla), -li sifat (kuchli) yasaydi, kitobimdagi -im esa egalik qo'shimchasi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Otlarni tuzilishiga ko'ra juftlang: 1) toshbaqa, 2) bog'bon, 3) aka-uka, 4) daftar; a) tub (sodda), b) yasama (sodda), c) qo'shma, d) juft.",
+      "options": [
+        "1b, 2c, 3d, 4a",
+        "1c, 2b, 3d, 4a",
+        "1c, 2a, 3d, 4b",
+        "1c, 2b, 3a, 4d"
+      ],
+      "answer": 1,
+      "explanation": "Toshbaqa — qo'shma, bog'bon (bog'+-bon) — yasama, aka-uka — juft, daftar — tub ot.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda o'rin-joy ma'nosini bildiruvchi yasama otlar berilgan?",
+      "options": [
+        "paxtakor, oshpaz, kitobxon",
+        "olmazor, ishchi, taklifnoma",
+        "olmazor, oshxona, kutubxona",
+        "bog'bon, oshxona, sinfdosh"
+      ],
+      "answer": 2,
+      "explanation": "-zor va -xona qo'shimchalari o'rin-joy otlarini yasaydi: olmazor, oshxona, kutubxona; boshqa qatorlarda shaxs otlari aralashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikdagi ikkala ot ham tuzilishiga ko'ra bir xil turga kiradi?",
+      "options": [
+        "aka-uka – yillar-yillar",
+        "bog'bon – belbog'",
+        "daftar – oshpaz",
+        "toshbaqa – kungaboqar"
+      ],
+      "answer": 3,
+      "explanation": "Toshbaqa (tosh+baqa) va kungaboqar ikkalasi qo'shma ot; aka-uka juft, yillar-yillar takroriy; bog'bon yasama, belbog' qo'shma; daftar tub, oshpaz yasama.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qo'shma ot ham, juft ot ham qatnashgan?",
+      "options": [
+        "Ishchilar qo'lqop kiyib ishladilar.",
+        "Ota-onasi unga qo'lqop olib berdi.",
+        "Aka-ukalar bog'da birga ishlashdi.",
+        "Yillar-yillar o'tib, oshxona ta'mirlandi."
+      ],
+      "answer": 1,
+      "explanation": "Ota-ona — juft ot, qo'lqop — qo'shma ot; qolgan gaplarda ulardan faqat bittasi yoki takroriy/yasama otlar bor.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

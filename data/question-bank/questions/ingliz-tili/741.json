@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 741,
+  "topicName": "ICT: Using technology for study.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which source is usually the most reliable for a school science project?",
+      "options": [
+        "an anonymous blog post",
+        "the website of a university",
+        "a comment on social media",
+        "an advert for a product"
+      ],
+      "answer": 1,
+      "explanation": "Universitet saytida mualliflar ma'lum va ma'lumot tekshiriladi; anonim blog, izoh va reklama ishonchsiz.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To find web pages that contain the exact phrase climate change effects, you should ___.",
+      "options": [
+        "write the phrase in capital letters",
+        "put the phrase in quotation marks",
+        "add a question mark after each word",
+        "type each word on a new line"
+      ],
+      "answer": 1,
+      "explanation": "Qidiruv tizimlarida qo'shtirnoq aynan shu iborani izlaydi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Copying text from a website into your essay without saying where it came from is called ___.",
+      "options": [
+        "plagiarism",
+        "browsing",
+        "citation",
+        "backing up"
+      ],
+      "answer": 0,
+      "explanation": "Manbani ko'rsatmasdan ko'chirish — plagiarism; citation esa manbani ko'rsatish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When you use information from a website in your project, you should ___ the source at the end.",
+      "options": [
+        "delete",
+        "hack",
+        "cite",
+        "upload"
+      ],
+      "answer": 2,
+      "explanation": "Cite the source — manbaga havola berish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question helps you check if online information is up to date?",
+      "options": [
+        "How many pictures are on the page?",
+        "Is the website's design colourful?",
+        "Do my friends visit this website?",
+        "When was the page last updated?"
+      ],
+      "answer": 3,
+      "explanation": "Dolzarblikni sahifa oxirgi yangilangan sana ko'rsatadi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which file name will make it easiest to find your work later?",
+      "options": [
+        "document1.docx",
+        "aaaaaaaaaaaa.docx",
+        "History_essay_WW2_draft2.docx",
+        "new new final.docx"
+      ],
+      "answer": 2,
+      "explanation": "Fan, mavzu va versiya ko'rsatilgan nom faylni tez topishga yordam beradi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lola types 'volcano' into a search engine and gets 50 million results for her essay on the 2010 eruption in Iceland. What should she do to narrow her search?",
+      "options": [
+        "Use only the first result",
+        "Type the word in capitals",
+        "Remove the key word",
+        "Add more specific key words"
+      ],
+      "answer": 3,
+      "explanation": "Aniq kalit so'zlar (eruption Iceland 2010) natijalar sonini kamaytirib, mosligini oshiradi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which password is the strongest for your school online account?",
+      "options": [
+        "T7#qLm!29zR",
+        "password123",
+        "lola2008",
+        "qwertyuiop"
+      ],
+      "answer": 0,
+      "explanation": "Kuchli parol uzun bo'lib, katta-kichik harf, raqam va belgilarni aralashtiradi; qolganlari oson topiladi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A website claims that a new 'miracle' pill improves memory by 300%. It has no author's name, and its only link goes to a page where you can buy the pill. What is the main reason to doubt it?",
+      "options": [
+        "It uses numbers and percentages.",
+        "It wants to sell the product it praises.",
+        "The pill is a new product.",
+        "The topic of the site is memory."
+      ],
+      "answer": 1,
+      "explanation": "Muallif yo'q va sayt maqtagan mahsulotini sotadi — xolis emas, tijorat maqsadi bor.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your group must write a report together from different homes, and everyone needs to edit the same version at the same time. Which tool is most suitable?",
+      "options": [
+        "a shared online document",
+        "a printed copy sent by post",
+        "a file on one person's memory stick",
+        "a calculator app on a phone"
+      ],
+      "answer": 0,
+      "explanation": "Bulutdagi umumiy hujjatni bir vaqtda hamma tahrirlay oladi; boshqalari bunga imkon bermaydi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — ICT: Using technology for study"
+    }
+  ]
+}

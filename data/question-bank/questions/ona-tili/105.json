@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 105,
+  "topicName": "Bog'lovchisiz qo'shma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap bog'lovchisiz qo'shma gap hisoblanadi?",
+      "options": [
+        "Bola darsdan qaytdi, ovqatlandi, kitobini ochdi.",
+        "Kun isidi, bog'da birinchi gullar ochildi.",
+        "Kun isigani uchun bog'da gullar ochildi.",
+        "Kun isidi va bog'da birinchi gullar ochildi."
+      ],
+      "answer": 1,
+      "explanation": "\"Kun isidi\" va \"gullar ochildi\" — ikki predikativ qism faqat ohang va mazmun orqali bog'langan. \"Ovqatlandi, kitobini ochdi\" — uyushiq kesimli sodda gap, \"isigani uchun\" — ergashgan, \"va\" bilan bog'langani — bog'lovchili qo'shma gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi bog'lovchisiz qo'shma gapda ikki nuqta o'rinli qo'yilgan?",
+      "options": [
+        "Bolalar hovlida o'ynardi: kattalar suhbatlashardi.",
+        "Qo'ng'iroq chalindi: o'quvchilar sinfga kirishdi.",
+        "Bir narsani yaxshi bilaman: mehnat hech qachon zoye ketmaydi.",
+        "Kitobni oldim: sahifalarini birma-bir varaqladim."
+      ],
+      "answer": 2,
+      "explanation": "Ikki nuqta ikkinchi qism birinchisini izohlaganda qo'yiladi: \"bir narsa\" nima ekanini ikkinchi qism ochib beradi. Qolganlarida voqealar bir paytda yoki ketma-ket sodir bo'lgani uchun vergul kerak.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bugun maktab hovlisi gavjum ( ) bitiruvchilar uchun so'nggi qo'ng'iroq bayrami o'tkazilmoqda.\" Qavs o'rniga qaysi tinish belgisi qo'yiladi?",
+      "options": [
+        "vergul",
+        "tire",
+        "ikki nuqta",
+        "nuqtali vergul"
+      ],
+      "answer": 2,
+      "explanation": "Qavsdan keyingi qism hovli nega gavjum ekanining sababini bildiradi; sabab yoki izoh munosabatida bog'lovchisiz qo'shma gap qismlari orasiga ikki nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bog'lovchisiz qo'shma gap qismlari orasiga qaysi holatda tire qo'yiladi?",
+      "options": [
+        "ikkinchi qism birinchisiga keskin zid bo'lganda yoki undan kelib chiqadigan natijani bildirganda",
+        "qismlar bir paytda sodir bo'layotgan voqealarni sanab ko'rsatganda",
+        "ikkinchi qism birinchi qismda aytilgan fikrning mazmunini izohlab berganda",
+        "qismlar keng tarqalib, ularning ichida vergullar qo'llangan bo'lganda"
+      ],
+      "answer": 0,
+      "explanation": "Tire zidlash va natija munosabatini ko'rsatadi; bir paytdagi voqealarni sanashda vergul, izohda ikki nuqta, keng tarqalgan qismlarda nuqtali vergul qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Kuz kirib, daraxtlar sarg'aya boshladi ( ) dalalarda, oftobning so'nggi iliqligidan foydalanib, dehqonlar g'o'zapoya yig'ishardi.\" Qavs o'rniga qaysi belgi eng to'g'ri?",
+      "options": [
+        "vergul",
+        "nuqtali vergul",
+        "ikki nuqta",
+        "tire"
+      ],
+      "answer": 1,
+      "explanation": "Qismlar keng tarqalgan va ichida vergullar bor, qismlar mazmunan sanash munosabatida; bunday holda ular nuqtali vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi qismlar orasidagi ma'no munosabatiga mos kelmaydi?",
+      "options": [
+        "Havo aynidi, osmonni qora bulutlar qopladi.",
+        "Uning gapiga ishonmadim: u ko'p marta va'dasini buzgan.",
+        "Hamma uxlab yotardi, faqat oshxonada chiroq yonib turardi.",
+        "Eshikni ochdim: ichkariga kirib, chiroqni yoqdim."
+      ],
+      "answer": 3,
+      "explanation": "\"Eshikni ochdim\" va \"chiroqni yoqdim\" ketma-ket harakatlar bo'lib, ikkinchi qism birinchisini izohlamaydi ham, sababini ham bildirmaydi; bu yerda ikki nuqta emas, vergul kerak.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qish kirdi, kunlar qisqardi, bolalar chanalarini olib, tepalikka chiqishdi, uchishdi.\" Gapda nechta predikativ qism bor?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "answer": 1,
+      "explanation": "Predikativ qismlar: qish kirdi; kunlar qisqardi; bolalar chiqishdi, uchishdi. Oxirgi qismda \"chiqishdi, uchishdi\" bitta ega (bolalar)ning uyushiq kesimlari, shuning uchun ular bitta qism.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ikkinchi qism birinchi qismning mazmunini izohlab beradi?",
+      "options": [
+        "Qo'ng'iroq chalindi, tanaffus boshlandi.",
+        "Men chaqirdim — u javob bermadi.",
+        "Oy chiqdi, atrof biroz yorishdi.",
+        "Otam bir narsani tayinladi: vaqtni behuda o'tkazmaslik kerak."
+      ],
+      "answer": 3,
+      "explanation": "\"Bir narsa\" nima ekanini ikkinchi qism ochib beradi, shuning uchun ikki nuqta qo'yilgan. Boshqalarida ketma-ketlik yoki zidlik munosabati bor.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Bog'imiz bu yil hosilga kirmadi: bahorda qattiq sovuq urgan edi.\" va \"Bahorda qattiq sovuq urdi — bog'imiz bu yil hosilga kirmadi.\" gaplari qanday farqlanadi?",
+      "options": [
+        "Birinchisida ikkinchi qism sababni, ikkinchisida ikkinchi qism natijani bildiradi.",
+        "Ikkala gapda ham ikkinchi qism birinchi qismdagi voqeaning sababini bildiradi.",
+        "Birinchisida ikkinchi qism natijani, ikkinchisida ikkinchi qism sababni bildiradi.",
+        "Ikkala gapda ham qismlar bir-biriga keskin zid munosabatda turadi."
+      ],
+      "answer": 0,
+      "explanation": "Ikki nuqtadan keyingi qism sababni (nega hosil yo'q), tiredan keyingi qism esa natijani (sovuq urgani oqibati) bildiradi; belgi ana shu farqni ko'rsatadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shamol guvillardi va yomg'ir sharillab quyardi.\" gapidan \"va\" bog'lovchisi tushirilsa, qanday gap hosil bo'ladi?",
+      "options": [
+        "uyushiq kesimli sodda gap; kesimlar orasiga vergul qo'yiladi",
+        "ergashgan qo'shma gap; qismlar orasiga tire qo'yiladi",
+        "bog'lovchisiz qo'shma gap; qismlar orasiga ikki nuqta qo'yiladi",
+        "bog'lovchisiz qo'shma gap; qismlar orasiga vergul qo'yiladi"
+      ],
+      "answer": 3,
+      "explanation": "Gapda ikkita alohida ega va kesim bor (shamol guvillardi; yomg'ir quyardi), ular bir paytda sodir bo'lmoqda; bog'lovchi tushirilganda bog'lovchisiz qo'shma gap hosil bo'lib, qismlar vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

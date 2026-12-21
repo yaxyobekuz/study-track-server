@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 604,
+  "topicName": "Gapirish: Describing photos – 2; Discussing conspiracy theories; Talking about what you would have done.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Describing a photo, which sentence shows that you are NOT certain?",
+      "options": [
+        "It looks as if they might be at some kind of protest.",
+        "They are definitely at a protest in the city centre.",
+        "I know that these people are protesting about taxes.",
+        "This is a protest, and everybody there is angry."
+      ],
+      "answer": 0,
+      "explanation": "\"It looks as if...\" va \"might\" — taxmin bildiradi; qolganlari qat'iy fikr.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the photo, everybody is holding an umbrella, so it ___ raining.",
+      "options": [
+        "can't be",
+        "must have",
+        "might have",
+        "must be"
+      ],
+      "answer": 3,
+      "explanation": "Dalilga asoslangan ishonch — must be + -ing.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is correct for talking about something far behind the people in a photo?",
+      "options": [
+        "At the backside, there's an old castle.",
+        "In the background, there's an old castle.",
+        "On the behind, there's an old castle.",
+        "In the backwards, there's an old castle."
+      ],
+      "answer": 1,
+      "explanation": "Rasmda orqa reja — in the background.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A friend believes a conspiracy theory. Which reply shows polite disagreement?",
+      "options": [
+        "That's the most stupid idea I've ever heard in my life.",
+        "Yes, you're right, I believe absolutely everything you say.",
+        "I see your point, but I'm not convinced there's any evidence.",
+        "Whatever. I don't care about it and I'm not listening."
+      ],
+      "answer": 2,
+      "explanation": "Xushmuomala e'tiroz: avval fikrni tan olib, keyin shubha bildirish.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"There's no way the Moon landings were faked – thousands of people worked on them.\" Which sentence means the same?",
+      "options": [
+        "The Moon landings must have been faked.",
+        "The Moon landings can't have been faked.",
+        "The Moon landings might have been faked.",
+        "The Moon landings mustn't be faked."
+      ],
+      "answer": 1,
+      "explanation": "\"There's no way\" — imkonsizlikka ishonch; o'tmish uchun can't have been + V3.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend says: \"I saw someone drop their wallet, but I didn't say anything.\" Which reply is grammatically correct?",
+      "options": [
+        "If I'd been you, I'd have told them.",
+        "If I was you, I will tell them.",
+        "If I had been you, I would tell them yesterday.",
+        "If I would be you, I had told them."
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi tasavvuriy holat: If + past perfect, would have + V3.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Comparing two photos: \"In the first photo the people might be on holiday, ___ in the second they seem to be at work.\"",
+      "options": [
+        "so",
+        "because",
+        "whereas",
+        "unless"
+      ],
+      "answer": 2,
+      "explanation": "Ikki rasmni qarama-qarshi qo'yish uchun whereas ishlatiladi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The people in the photo look exhausted and their boots are covered in mud. They ___ for hours.\"",
+      "options": [
+        "must walk",
+        "can't have been walking",
+        "might be walk",
+        "must have been walking"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishda uzoq davom etgan harakat haqida ishonchli xulosa — must have been + -ing.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While discussing conspiracy theories, which statement is a FACT rather than speculation?",
+      "options": [
+        "Neil Armstrong walked on the Moon in 1969.",
+        "The government might be hiding aliens somewhere.",
+        "The photos could have been made in a studio.",
+        "Someone must have paid the astronauts to lie."
+      ],
+      "answer": 0,
+      "explanation": "1969-yilda Armstrongning Oyga qadam qo'ygani — tasdiqlangan fakt; qolganlari might/could/must bilan taxmin.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Talking about what you would have done, which sentence is correct?",
+      "options": [
+        "If I would have been in her position, I had refused the offer.",
+        "If I was in her position, I would have refuse the offer.",
+        "If I had been in her position, I would have refused the offer.",
+        "If I had been in her position, I will have refused the offer."
+      ],
+      "answer": 2,
+      "explanation": "3-tur shart: If + past perfect, would have + V3.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

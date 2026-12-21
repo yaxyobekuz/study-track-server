@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 55,
+  "topicName": "Ravishdosh",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ravishdosh qo'llangan?",
+      "options": [
+        "Tugagan darsdan keyin uyga qaytdik.",
+        "Darsning tugashini kutdik.",
+        "Dars tugagach, uyga qaytdik.",
+        "Dars tugadi, uyga qaytdik."
+      ],
+      "answer": 2,
+      "explanation": "'Tugagach' — -gach qo'shimchali ravishdosh, asosiy harakatning paytini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kitobni o'qib bo'lgach, menga berib tur' gapida -gach qo'shimchasi qanday ma'noni bildiradi?",
+      "options": [
+        "ikki harakat bir vaqtda davom etishini",
+        "harakatning chegarasi, ya'ni 'qadar'ni",
+        "harakatning maqsadini, sababini",
+        "bir harakat tugagach ikkinchisi boshlanishini"
+      ],
+      "answer": 3,
+      "explanation": "-gach ravishdoshi asosiy harakatdan oldin tugagan harakatni, ya'ni 'keyin' ma'nosini beradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Men qaytguncha shu yerda kutib tur' gapidagi ravishdosh qanday ma'no bildiradi?",
+      "options": [
+        "asosiy harakat davom etadigan chegarani",
+        "asosiy harakatdan keyingi harakatni",
+        "harakatning bajarilish tarzini",
+        "harakatning bajarilmaganini"
+      ],
+      "answer": 0,
+      "explanation": "-guncha ravishdoshi 'qaytgunimcha, qaytishim bilan tugaydigan muddatgacha' degan chegara ma'nosini beradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi ravishdosh imlo jihatdan to'g'ri yozilgan?",
+      "options": [
+        "chiqgach",
+        "chiqkach",
+        "chiqqach",
+        "chiqach"
+      ],
+      "answer": 2,
+      "explanation": "q bilan tugagan o'zakka -gach emas, -qach qo'shiladi: chiq + qach = chiqqach.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Qiz jilmayib javob berdi' gapida ravishdosh qaysi gap bo'lagi?",
+      "options": [
+        "ega",
+        "hol",
+        "aniqlovchi",
+        "to'ldiruvchi"
+      ],
+      "answer": 1,
+      "explanation": "'Qanday javob berdi?' — 'jilmayib'; ravishdosh harakatning holatini bildirib, hol bo'lgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -ib shaklidagi so'z mustaqil hol emas, ko'makchi fe'l bilan birga bitta kesim tarkibida kelgan?",
+      "options": [
+        "Ukam uy vazifasini yozib bo'ldi.",
+        "Qiz jilmayib salom berdi.",
+        "Bobom hassaga tayanib yurdi.",
+        "Onam choy damlab, dasturxon yozdi."
+      ],
+      "answer": 0,
+      "explanation": "'Yozib bo'ldi' — yetakchi fe'l + ko'makchi fe'l, harakat tugaganini bildiruvchi yaxlit kesim; qolganlarida -ib shakli alohida hol.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bo'lishsiz ravishdosh qo'llangan?",
+      "options": [
+        "U bugun nonushta qilmadi.",
+        "U nonushta qilmay ishga ketdi.",
+        "Nonushta qilmaslik zararli.",
+        "Nonushta qilmagan bola charchadi."
+      ],
+      "answer": 1,
+      "explanation": "'Qilmay' — -may qo'shimchali bo'lishsiz ravishdosh ('qilmasdan'); qolganlari boshqa fe'l shakllari.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ravishdosh maqsad ma'nosini bildiradi?",
+      "options": [
+        "Dam olgach, ishga qaytdik.",
+        "Dam olguncha ishlab turdik.",
+        "Biz dam olgani tog'ga bordik.",
+        "Yaxshi dam olib, ishga qaytdik."
+      ],
+      "answer": 2,
+      "explanation": "-gani qo'shimchali ravishdosh 'nima maqsadda?' so'rog'iga javob beradi: dam olish uchun bordik.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ravishdoshga xos bo'lmagan belgini toping.",
+      "options": [
+        "bo'lishsiz shaklga ega bo'lishi",
+        "nisbat qo'shimchasini olishi",
+        "gapda ko'pincha hol bo'lishi",
+        "kelishik qo'shimchalarini olishi"
+      ],
+      "answer": 3,
+      "explanation": "Ravishdosh nisbat (yozdirib) va bo'lishsizlik (yozmay) shakllarini oladi, gapda hol bo'ladi, lekin kelishik bilan turlanmaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Yomg'ir tindi. Biz sayrga chiqdik' gaplarini ma'nosini saqlagan holda ravishdosh yordamida birlashtiring.",
+      "options": [
+        "Yomg'ir tinguncha, biz sayrga chiqdik.",
+        "Yomg'ir tingach, biz sayrga chiqdik.",
+        "Yomg'ir tinmay, biz sayrga chiqdik.",
+        "Yomg'ir tingani, biz sayrga chiqdik."
+      ],
+      "answer": 1,
+      "explanation": "Birinchi harakat tugab, keyin ikkinchisi boshlangan — bu ma'noni -gach ravishdoshi beradi; -guncha va -may ma'noni o'zgartiradi.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

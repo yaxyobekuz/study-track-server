@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 253,
+  "topicName": "Tinglash: Edinburgh (video); A presentation of a new product. | Exam success: True/False/Not Mentioned.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Text: 'Edinburgh is the capital of Scotland. Its famous castle stands on a hill in the centre of the city. Every August, thousands of artists come to Edinburgh for the Festival Fringe, and the streets are full of music and comedy.' Which statement is TRUE?",
+      "options": [
+        "The castle is next to the sea.",
+        "Only Scottish artists come to the festival.",
+        "Edinburgh is a small village in England.",
+        "The Festival Fringe takes place in summer."
+      ],
+      "answer": 3,
+      "explanation": "Matnda festival avgustda bo'lishi aytilgan — avgust yoz oyi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: 'Edinburgh is the capital of Scotland. Its famous castle stands on a hill in the centre of the city. Every August, thousands of artists come to Edinburgh for the Festival Fringe, and the streets are full of music and comedy.' Which statement is FALSE?",
+      "options": [
+        "Edinburgh is the capital of Scotland.",
+        "The castle is in a small village outside the city.",
+        "There is music in the streets in August.",
+        "Many artists visit the city every year."
+      ],
+      "answer": 1,
+      "explanation": "Matnda qal'a shahar markazidagi tepalikda turadi deyilgan, shahardan tashqaridagi qishloqda emas — bu matnga zid.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: 'Edinburgh is the capital of Scotland. Its famous castle stands on a hill in the centre of the city. Every August, thousands of artists come to Edinburgh for the Festival Fringe, and the streets are full of music and comedy.' Which statement is NOT MENTIONED in the text?",
+      "options": [
+        "Tickets for the festival are expensive.",
+        "The castle is on a hill.",
+        "Comedy is part of the festival.",
+        "The festival happens every year."
+      ],
+      "answer": 0,
+      "explanation": "Chiptalar narxi haqida matnda hech narsa yo'q; qolgan uchtasi matnda bor.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are starting a presentation of a new product. Which sentence is the best opening?",
+      "options": [
+        "Thank you for listening, any questions?",
+        "So, that's all from me today.",
+        "Today I'm going to tell you about our new product.",
+        "Finally, let's look at the price."
+      ],
+      "answer": 2,
+      "explanation": "Taqdimot boshida mavzu e'lon qilinadi: 'Today I'm going to tell you about...'.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for the END of a product presentation?",
+      "options": [
+        "Thank you for listening. Are there any questions?",
+        "First, I'm going to show you the design.",
+        "Good morning, my name is Kate.",
+        "Let me start with the main idea."
+      ],
+      "answer": 0,
+      "explanation": "Taqdimot oxirida tinglovchilarga rahmat aytiladi va savollar so'raladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: 'Good morning, everyone. Today I'm going to present our new product, the SunBag. It's a school bag with a small solar panel on the front, so you can charge your phone while you walk. It costs £35 and it comes in three colours.' Which statement is TRUE?",
+      "options": [
+        "The SunBag is only available in black.",
+        "The solar panel is on the back of the bag.",
+        "The SunBag costs more than £50.",
+        "You can charge a phone with the SunBag."
+      ],
+      "answer": 3,
+      "explanation": "Matnda 'so you can charge your phone' deyilgan; rang uchta, panel old tomonda, narxi £35.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: 'Good morning, everyone. Today I'm going to present our new product, the SunBag. It's a school bag with a small solar panel on the front, so you can charge your phone while you walk. It costs £35 and it comes in three colours.' Statement: 'The SunBag is cheaper than other school bags.' What is the correct answer?",
+      "options": [
+        "True — the text says it costs only £35",
+        "False — the text says the SunBag is more expensive than other bags",
+        "Not Mentioned — the text gives no comparison with other bags",
+        "False — the text does not give a price"
+      ],
+      "answer": 2,
+      "explanation": "Matnda narx (£35) bor, lekin boshqa sumkalar bilan solishtirish yo'q — shuning uchun Not Mentioned.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a True/False/Not Mentioned task, when should you choose 'False'?",
+      "options": [
+        "When the text does not talk about the idea at all",
+        "When the text says the opposite of the statement",
+        "When the statement uses different words from the text",
+        "When you did not hear the answer clearly"
+      ],
+      "answer": 1,
+      "explanation": "False — matn bayonotga zid bo'lsa; umuman aytilmagan bo'lsa Not Mentioned tanlanadi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: 'Arthur's Seat is an old volcano in a big park in Edinburgh. You can walk to the top in about an hour and see the whole city.' Which statement is TRUE?",
+      "options": [
+        "Arthur's Seat is a new building in the centre of the city.",
+        "You need a car to get to the top.",
+        "Arthur's Seat is a famous café.",
+        "You can see Edinburgh from the top of Arthur's Seat."
+      ],
+      "answer": 3,
+      "explanation": "Matnda tepaga chiqib butun shaharni ko'rish mumkinligi aytilgan.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: 'Our walking tour of the Old Town takes two hours. Adults pay £12, and children under five go free.' Statement: 'Young children don't pay for the tour.' What is the correct answer?",
+      "options": [
+        "True — 'go free' means they don't pay",
+        "False — everybody pays £12",
+        "Not Mentioned — the text doesn't talk about children",
+        "False — the tour is only for adults"
+      ],
+      "answer": 0,
+      "explanation": "'Children under five go free' — besh yoshgacha bolalar pul to'lamaydi, demak bayonot to'g'ri (boshqacha so'zlar bilan).",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

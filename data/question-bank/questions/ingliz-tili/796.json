@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 796,
+  "topicName": "Grammatika: Verbs + object + ing forms and infinitive.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"My parents always encouraged me ______ a second language.\"",
+      "options": [
+        "to learn",
+        "learn",
+        "learning",
+        "to learning"
+      ],
+      "answer": 0,
+      "explanation": "\"Encourage + object + to-infinitive\": encouraged me to learn.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The teacher wasn't happy with our work, so she made us ______ the whole essay again.\"",
+      "options": [
+        "to rewrite",
+        "rewrite",
+        "rewriting",
+        "to rewriting"
+      ],
+      "answer": 1,
+      "explanation": "\"Make + object\" dan keyin \"to\"siz infinitiv keladi: made us rewrite.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"I came into the room and caught my little brother ______ my diary.\"",
+      "options": [
+        "to read",
+        "read",
+        "reading",
+        "to have read"
+      ],
+      "answer": 2,
+      "explanation": "\"Catch + object + -ing\" — kimnidir biror (yomon) ishni qilayotgan paytda ustidan chiqish.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence suggests that the speaker heard only PART of the action, not the whole of it?",
+      "options": [
+        "I heard my neighbour play the whole sonata.",
+        "I saw my neighbour lock the door and leave.",
+        "I watched my neighbour cross the street.",
+        "I heard my neighbour playing the piano as I walked past."
+      ],
+      "answer": 3,
+      "explanation": "Hear/see + object + -ing harakatning bir qismini (jarayonda) ko'rish/eshitishni bildiradi; \"to\"siz infinitiv esa harakatni boshidan oxirigacha.",
+      "source": "Gateway B2+ SB p.38, p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The guide advised us ______ the museum early in the morning to avoid the crowds.\"",
+      "options": [
+        "visiting",
+        "to visit",
+        "visit",
+        "that visit"
+      ],
+      "answer": 1,
+      "explanation": "\"Advise + object + to-infinitive\": advised us to visit.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "They let us leave the lesson early.",
+        "She persuaded him to apply for the job.",
+        "The manager made them to work until midnight.",
+        "I noticed someone watching us from the car."
+      ],
+      "answer": 2,
+      "explanation": "\"Make + object\" dan keyin \"to\" ishlatilmaydi: made them work. Let — to'g'ridan infinitiv, persuade — to-infinitive, notice — -ing bilan to'g'ri.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Walking along the beach always makes me ______ calm and relaxed.\"",
+      "options": [
+        "feel",
+        "to feel",
+        "feeling",
+        "felt"
+      ],
+      "answer": 0,
+      "explanation": "\"Make + object + infinitive without to\": makes me feel.",
+      "source": "Gateway B2+ SB p.38"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence can the gap be correctly filled with EITHER 'improve' OR 'to improve'?",
+      "options": [
+        "The new coach let the team ______ their tactics on their own.",
+        "The new coach helped the team ______ their results.",
+        "The new coach made the team ______ their fitness.",
+        "The new coach forced the team ______ their discipline."
+      ],
+      "answer": 1,
+      "explanation": "\"Help + object\" dan keyin ham \"to\"siz, ham to-infinitive ishlatiladi. Let va make — faqat \"to\"siz, force — faqat to-infinitive.",
+      "source": "Gateway B2+ SB p.38, p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"When I got home, I found my cat ______ peacefully on my laptop.\"",
+      "options": [
+        "to sleep",
+        "sleep",
+        "slept",
+        "sleeping"
+      ],
+      "answer": 3,
+      "explanation": "\"Find + object + -ing\" — kimnidir/nimanidir biror holatda topish: found my cat sleeping.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The police officer warned the drivers ______ too fast on the icy road.\"",
+      "options": [
+        "not to drive",
+        "not driving",
+        "to not driving",
+        "don't drive"
+      ],
+      "answer": 0,
+      "explanation": "\"Warn + object + (not) to-infinitive\": warned them not to drive.",
+      "source": "Gateway B2+ SB p.42"
+    }
+  ]
+}

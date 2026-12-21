@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 147,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Sports; Sports competitions; Sports people.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'At my school we ___ judo on Mondays and we ___ tennis on Fridays.'",
+      "options": [
+        "play / do",
+        "go / play",
+        "do / play",
+        "do / go"
+      ],
+      "answer": 2,
+      "explanation": "Jang san'atlari bilan 'do' (do judo), to'p o'yinlari bilan 'play' (play tennis) ishlatiladi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sport do we use with the verb 'go'?",
+      "options": [
+        "cycling",
+        "basketball",
+        "volleyball",
+        "rugby"
+      ],
+      "answer": 0,
+      "explanation": "-ing bilan tugaydigan sport turlari 'go' bilan keladi: go cycling; to'p o'yinlari 'play' bilan.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who rides a bike in races is a ___.",
+      "options": [
+        "runner",
+        "swimmer",
+        "player",
+        "cyclist"
+      ],
+      "answer": 3,
+      "explanation": "Velosipedda poyga qiluvchi — cyclist; runner yuguradi, swimmer suzadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who watches a match at the stadium is a ___.",
+      "options": [
+        "referee",
+        "spectator",
+        "captain",
+        "champion"
+      ],
+      "answer": 1,
+      "explanation": "Stadionda o'yinni tomosha qiluvchi kishi — spectator.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In football, the person who controls the match and gives yellow cards is the ___.",
+      "options": [
+        "coach",
+        "referee",
+        "captain",
+        "goalkeeper"
+      ],
+      "answer": 1,
+      "explanation": "O'yinni boshqarib, sariq kartochka beradigan kishi — referee (hakam).",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Olympic ___ take place every four years.",
+      "options": [
+        "Cups",
+        "Matches",
+        "Races",
+        "Games"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma — the Olympic Games; u har to'rt yilda o'tkaziladi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "My sister goes skiing in winter.",
+        "My sister plays skiing in winter.",
+        "My sister goes ski in winter.",
+        "My sister go skiing in winter."
+      ],
+      "answer": 0,
+      "explanation": "Skiing 'go' bilan ishlatiladi va he/she bilan fe'lga -es qo'shiladi: goes skiing.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'The players want to ___ the cup and ___ their rivals in the final.'",
+      "options": [
+        "beat / win",
+        "win / win",
+        "win / beat",
+        "beat / beat"
+      ],
+      "answer": 2,
+      "explanation": "Kubok yoki o'yinni 'win' qilamiz, raqib jamoani esa 'beat' qilamiz.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "People play tennis on a ___, but they run races on a ___.",
+      "options": [
+        "pool / court",
+        "court / track",
+        "track / pool",
+        "court / pool"
+      ],
+      "answer": 1,
+      "explanation": "Tennis maydoni — court, yugurish musobaqalari uchun yo'lak — track; pool — suzish havzasi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two players reach the last match of a tennis tournament. That match is the ___, and the winner becomes the ___.",
+      "options": [
+        "final / champion",
+        "final / spectator",
+        "semi-final / referee",
+        "champion / final"
+      ],
+      "answer": 0,
+      "explanation": "Musobaqaning oxirgi o'yini — final, uning g'olibi — champion.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

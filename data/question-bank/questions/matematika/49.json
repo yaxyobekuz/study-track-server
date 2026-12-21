@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 49,
+  "topicName": "Chiziqli tenglamalar sistemasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sistemani yeching va xy ko'paytmani toping: x + y = 7, x − y = 3",
+      "options": [
+        "12",
+        "21",
+        "10",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shsak 2x = 10, x = 5; y = 2; xy = 10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistemaning yechimini toping: 2x + 3y = 13, 3x − y = 3",
+      "options": [
+        "(3; 2)",
+        "(2; 3)",
+        "(−2; 3)",
+        "(2; −3)"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchisidan y = 3x − 3; 2x + 9x − 9 = 13 ⇒ x = 2, y = 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a ning qanday qiymatida x + y = a, x − y = 2 sistemaning yechimi x = 2y shartni qanoatlantiradi?",
+      "options": [
+        "2",
+        "6",
+        "4",
+        "−6"
+      ],
+      "answer": 1,
+      "explanation": "x = (a + 2)/2, y = (a − 2)/2. (a + 2)/2 = a − 2 ⇒ a = 6 (x = 4, y = 2).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistemani yeching va x + y ni toping: x/2 + y/3 = 4, x/3 − y/2 = 1/2",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "6 ga ko'paytirsak: 3x + 2y = 24, 2x − 3y = 3. Yechim x = 6, y = 3; x + y = 9.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "5x + 2y = 1, 3x + 2y = −1 sistemaning yechimi (x; y) bo'lsa, x^2 + y^2 ni toping.",
+      "options": [
+        "3",
+        "−3",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Ayirsak 2x = 2, x = 1; 2y = 1 − 5 = −4, y = −2; x^2 + y^2 = 1 + 4 = 5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi sistemalardan qaysi biri cheksiz ko'p yechimga ega?",
+      "options": [
+        "x + 2y = 3, 2x + 4y = 5",
+        "x + 2y = 3, 2x + 4y = 6",
+        "x + 2y = 3, 2x − 4y = 6",
+        "x − 2y = 3, 2x + 4y = 6"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi tenglama birinchisini 2 ga ko'paytirishdan hosil bo'lgan: koeffitsiyentlar va ozod hadlar proporsional.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(2; 1) juftlik ax + by = 8, bx − ay = 1 sistemaning yechimi bo'lsa, ab ni toping.",
+      "options": [
+        "6",
+        "5",
+        "8",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "2a + b = 8 va 2b − a = 1. a = 2b − 1 ni qo'ysak 5b − 2 = 8 ⇒ b = 2, a = 3; ab = 6.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sistemani yeching va x + y ni toping: 1/x + 1/y = 5/6, 1/x − 1/y = 1/6",
+      "options": [
+        "6",
+        "1",
+        "5/6",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "1/x = u, 1/y = v: u + v = 5/6, u − v = 1/6 ⇒ u = 1/2, v = 1/3; x = 2, y = 3, x + y = 5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x + y = 5, y + z = 7, x + z = 6 bo'lsa, xyz ni toping.",
+      "options": [
+        "9",
+        "18",
+        "24",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Hammasini qo'shsak 2(x + y + z) = 18, x + y + z = 9; x = 9 − 7 = 2, y = 3, z = 4; xyz = 24.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "m ning qanday qiymatida mx + 2y = 3, 2x + my = 3 sistema yechimga ega emas?",
+      "options": [
+        "−2",
+        "2",
+        "0",
+        "±2"
+      ],
+      "answer": 0,
+      "explanation": "m/2 = 2/m ⇒ m = ±2. m = 2 da tenglamalar bir xil (cheksiz ko'p yechim), m = −2 da −1 ≠ 1 — yechim yo'q.",
+      "source": "IDC 1"
+    }
+  ]
+}

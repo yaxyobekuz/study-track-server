@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 19,
+  "topicName": "Bo'g'in va urg'u",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "O'qituvchi so'zida nechta ochiq bo'g'in bor?",
+      "options": [
+        "2 ta",
+        "4 ta",
+        "3 ta",
+        "1 ta"
+      ],
+      "answer": 2,
+      "explanation": "o'-qi-tuv-chi: o', qi, chi — unli bilan tugagan ochiq bo'g'inlar (3 ta), tuv — yopiq.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z faqat yopiq bo'g'inlardan iborat?",
+      "options": [
+        "maktab",
+        "kitob",
+        "olma",
+        "bola"
+      ],
+      "answer": 0,
+      "explanation": "mak-tab: ikkala bo'g'in undosh bilan tugaydi; ki-tob, ol-ma, bo-la so'zlarida ochiq bo'g'in bor.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z bo'g'inlarga to'g'ri ajratilgan?",
+      "options": [
+        "mu-staq-il-lik",
+        "must-a-qil-lik",
+        "mus-taq-il-lik",
+        "mus-ta-qil-lik"
+      ],
+      "answer": 3,
+      "explanation": "Ikki unli orasidagi bitta undosh keyingi bo'g'inga o'tadi, yonma-yon ikki undosh ajraladi: mus-ta-qil-lik.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zni bo'g'in ko'chirish qoidasiga ko'ra satrdan satrga ko'chirib bo'lmaydi?",
+      "options": [
+        "bola",
+        "ona",
+        "maktab",
+        "kitob"
+      ],
+      "answer": 1,
+      "explanation": "o-na tarzida ko'chirilsa, satr oxirida bitta harf qoladi — bu mumkin emas; qolganlari bo-la, mak-tab, ki-tob tarzida ko'chiriladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olma so'zida urg'u birinchi bo'g'inga tushadi?",
+      "options": [
+        "Bu kitobni olma, u meniki.",
+        "Bog'da olma pishib yetildi.",
+        "Olma daraxti oppoq gulladi.",
+        "Bozordan bir kilo olma oldim."
+      ],
+      "answer": 0,
+      "explanation": "Inkor -ma qo'shimchasi urg'u olmaydi, shuning uchun fe'l shaklidagi olma so'zida urg'u ol- bo'g'iniga tushadi; meva nomida urg'u oxirgi bo'g'inda.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kitoblarimizdan so'zida urg'u qaysi bo'g'inga tushadi?",
+      "options": [
+        "ki",
+        "dan",
+        "tob",
+        "miz"
+      ],
+      "answer": 1,
+      "explanation": "O'zbek tilida urg'u odatda oxirgi bo'g'inga tushadi va qo'shimcha qo'shilganda oxirgi bo'g'inga ko'chadi: ki-tob-la-ri-miz-DAN.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qo'shimcha qo'shilganda urg'u o'zida emas, oldingi bo'g'inda qoladi?",
+      "options": [
+        "-lar ko'plik qo'shimchasi (bolalar)",
+        "-chi yasovchi qo'shimchasi (ishchi)",
+        "-mi so'roq yuklamasi (keldimi)",
+        "-dan qo'shimchasi (uydan)"
+      ],
+      "answer": 2,
+      "explanation": "-mi yuklamasi urg'u olmaydi: kel-DI-mi; -lar, -chi, -dan qo'shimchalari urg'uni o'ziga tortadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda urg'u o'rni o'zgarsa, so'z ma'nosi ham o'zgaradi?",
+      "options": [
+        "kitob",
+        "bahor",
+        "maktab",
+        "atlas"
+      ],
+      "answer": 3,
+      "explanation": "AT-las — xaritalar to'plami, at-LAS — ipak mato: urg'u ma'no farqlaydi; kitob, bahor, maktab so'zlarida urg'u o'rni bilan ma'no farqlanmaydi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z bo'g'inlarining tuzilishi 'undosh+unli+undosh' va 'undosh+unli' tartibida?",
+      "options": [
+        "olma",
+        "kitob",
+        "bola",
+        "kelsa"
+      ],
+      "answer": 3,
+      "explanation": "kel-sa: kel — undosh+unli+undosh, sa — undosh+unli; ol-ma (unli+undosh), ki-tob, bo-la boshqacha tuzilgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tutuq belgili ta'lim so'zi qanday bo'g'inlarga bo'linadi?",
+      "options": [
+        "ta-'lim",
+        "ta'-lim",
+        "t-a'lim",
+        "ta'l-im"
+      ],
+      "answer": 1,
+      "explanation": "Tutuq belgisi o'zidan oldingi unli bilan bir bo'g'inda qoladi: ta'-lim.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

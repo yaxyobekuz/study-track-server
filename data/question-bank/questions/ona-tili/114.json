@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 114,
+  "topicName": "Ikki nuqta va nuqtali vergul",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Savatda uch xil meva bor edi ( ) olma, nok va anor.\" Qavs o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "ikki nuqta",
+        "tire",
+        "nuqtali vergul",
+        "vergul"
+      ],
+      "answer": 0,
+      "explanation": "Umumlashtiruvchi so'z (uch xil meva) uyushiq bo'laklardan oldin kelganda undan keyin ikki nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ustozning bir odati bor edi ( ) darsni doim she'r o'qish bilan boshlardi.\" Qavs o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "vergul",
+        "tire",
+        "ikki nuqta",
+        "nuqtali vergul"
+      ],
+      "answer": 2,
+      "explanation": "Ikkinchi qism birinchi qismdagi \"bir odat\" nima ekanini izohlab beradi; izoh munosabatidagi bog'lovchisiz qo'shma gap qismlari orasiga ikki nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ikki nuqta xato qo'yilgan?",
+      "options": [
+        "Do'konda hamma narsa bor edi: non, sut, guruch.",
+        "Bir narsani unutma: so'z — kumush, sukut — oltin.",
+        "Otam doim shunday derdi: \"Halol bo'l.\"",
+        "Mening do'stlarim: juda mehribon va kamtar."
+      ],
+      "answer": 3,
+      "explanation": "Bu gapda umumlashtiruvchi so'z ham, izoh ham, ko'chirma ham yo'q: \"do'stlarim\" ega, \"mehribon va kamtar\" uyushiq kesim; ega va kesim orasiga ikki nuqta qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bahor kelib, qorlar eriy boshladi ( ) daryolar, ko'llar, ariqlar suvga to'ldi ( ) qushlar, issiq o'lkalardan qaytib, uya qura boshladi.\" Qavslar o'rniga qaysi belgilar qo'yiladi?",
+      "options": [
+        "vergul, vergul",
+        "nuqtali vergul, nuqtali vergul",
+        "ikki nuqta, nuqtali vergul",
+        "tire, vergul"
+      ],
+      "answer": 1,
+      "explanation": "Qo'shma gapning qismlari keng tarqalgan va ichida vergullar bor, shuning uchun ular bir-biridan nuqtali vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sayohatga olish kerak: issiq kiyim, ya'ni kurtka, shapka va qo'lqop ( ) oziq-ovqat, ya'ni non, konserva va suv ( ) dori-darmon.\" Qavslar o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "vergul",
+        "ikki nuqta",
+        "nuqtali vergul",
+        "tire"
+      ],
+      "answer": 2,
+      "explanation": "Uyushiq bo'laklar keng tarqalgan va ularning ichida vergullar bo'lgani uchun ular o'zaro nuqtali vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bobom ko'pincha takrorlardi ( ) \"Ilm — saodat kaliti.\"\" Qavs o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "ikki nuqta",
+        "vergul",
+        "tire",
+        "nuqtali vergul"
+      ],
+      "answer": 0,
+      "explanation": "Muallif gapi ko'chirma gapdan oldin kelganda undan keyin ikki nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ikki nuqta o'rniga tire qo'yilishi kerak edi?",
+      "options": [
+        "Sumkada hamma narsa bor: kitob, daftar, ruchka.",
+        "Bir narsani bilib qo'y: vaqt hech kimni kutmaydi.",
+        "Kitob, daftar, ruchka: hammasi sumkada turibdi.",
+        "U eshikdan kirib dedi: \"Kech qoldim.\""
+      ],
+      "answer": 2,
+      "explanation": "Umumlashtiruvchi so'z (hammasi) uyushiq bo'laklardan keyin kelgan, bunday holda uyushiq bo'laklardan so'ng ikki nuqta emas, tire qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda nuqtali vergul o'rinli qo'llangan?",
+      "options": [
+        "Biz bozordan; olma va nok olib keldik.",
+        "Yoz bo'yi, ayniqsa iyulda, havo juda issiq bo'ldi; kuzda esa, kutilmaganda, sovuq erta tushdi.",
+        "Ertaga, agar havo ochiq va iliq bo'lsa; biz butun sinfimiz bilan birga tog'ga sayohatga chiqamiz.",
+        "Bog'imizda bu yil olma; nok; uzum va anor juda erta pishdi."
+      ],
+      "answer": 1,
+      "explanation": "Nuqtali vergul qo'shma gapning ichida vergullar bo'lgan keng tarqalgan qismlari orasiga qo'yiladi. Ergash gap bilan bosh gap, oddiy uyushiq bo'laklar yoki gap bo'laklari orasiga nuqtali vergul qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Havo juda issiq edi: harorat qirq darajaga yetdi.\" Ikki nuqtadan keyingi qism birinchi qismga nisbatan qanday vazifa bajaradi?",
+      "options": [
+        "birinchi qismdagi voqeaning natijasini bildiradi",
+        "birinchi qismdagi fikrni aniqlab, izohlab beradi",
+        "birinchi qismga keskin zid fikrni bildiradi",
+        "birinchi qismdan keyin sodir bo'lgan voqeani bildiradi"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi qism havo qanchalik issiq ekanini aniq dalil bilan izohlaydi; izoh munosabatida ikki nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ikki nuqta ham, nuqtali vergul ham to'g'ri qo'llangan?",
+      "options": [
+        "Kutubxonada uch bo'lim bor; badiiy adabiyot, ya'ni o'zbek va jahon adabiyoti, ilmiy adabiyot: davriy nashrlar.",
+        "Kutubxonada: uch bo'lim bor; badiiy, ilmiy va davriy nashrlar.",
+        "Kutubxonada uch bo'lim bor: badiiy adabiyot; ilmiy adabiyot, davriy nashrlar.",
+        "Kutubxonada uch bo'lim bor: badiiy, ya'ni o'zbek va jahon adabiyoti; ilmiy adabiyot; davriy nashrlar."
+      ],
+      "answer": 3,
+      "explanation": "Umumlashtiruvchi \"uch bo'lim\"dan keyin ikki nuqta qo'yiladi; ichida vergul bo'lgan keng tarqalgan uyushiq bo'laklar bir xilda nuqtali vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

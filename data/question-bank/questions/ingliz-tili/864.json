@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 864,
+  "topicName": "Grammatika: Participle clauses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"______ the weather forecast, we decided to cancel the picnic.\"",
+      "options": [
+        "Having seen",
+        "Seen",
+        "Having been seen",
+        "To see"
+      ],
+      "answer": 0,
+      "explanation": "Bir harakat (prognozni ko'rish) ikkinchisidan oldin bo'lgan — perfect participle \"having seen\" ishlatiladi.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"______ by millions of viewers, the final became the most popular programme of the year.\"",
+      "options": [
+        "Watching",
+        "Having watched",
+        "Watched",
+        "Being watching"
+      ],
+      "answer": 2,
+      "explanation": "Final tomosha qilingan (passiv ma'no) — past participle \"watched\".",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"______ a rest after the long climb, I sat down on a rock.\"",
+      "options": [
+        "Needed",
+        "Needing",
+        "To have needed",
+        "Being needed"
+      ],
+      "answer": 1,
+      "explanation": "Sababni bildiruvchi present participle: \"Needing a rest\" = Because I needed a rest.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Walking home, the rain started.",
+        "Walking home, I got caught in the rain.",
+        "Walked home, I got caught in the rain.",
+        "Having walked home, the rain started."
+      ],
+      "answer": 1,
+      "explanation": "Participle clause egasi asosiy gap egasi bilan bir xil bo'lishi kerak: uyga \"men\" yurayotgan edim, yomg'ir emas.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the sentence closest in meaning to:\n\"Because she didn't know the way, she asked a police officer.\"",
+      "options": [
+        "Not knowing the way, she asked a police officer.",
+        "Knowing not the way, she asked a police officer.",
+        "Not known the way, she asked a police officer.",
+        "Having not know the way, she asked a police officer."
+      ],
+      "answer": 0,
+      "explanation": "Inkor participle clause \"not + -ing\" shaklida yasaladi: Not knowing...",
+      "source": "Gateway B2+ SB p.98"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"______ her final exams, Zara went travelling around South America for three months.\"",
+      "options": [
+        "Finished",
+        "Being finished",
+        "Having been finished",
+        "Having finished"
+      ],
+      "answer": 3,
+      "explanation": "Imtihonlarni Zara o'zi tugatgan (aktiv) va bu sayohatdan oldin — \"Having finished\".",
+      "source": "Gateway B2+ SB p.98"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the second sentence so that it has a similar meaning to the first.\n\"The painting was badly damaged in the flood, so it had to be restored.\"\n\"______, the painting had to be restored.\"",
+      "options": [
+        "Damaging badly in the flood",
+        "Badly damaged in the flood",
+        "Having badly damaged in the flood",
+        "Being badly damaging in the flood"
+      ],
+      "answer": 1,
+      "explanation": "Rasm zarar ko'rgan (passiv) — past participle \"damaged\" kerak; aktiv shakllar ma'noni buzadi.",
+      "source": "Gateway B2+ SB p.98"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does the participle clause give a REASON for the action in the main clause?",
+      "options": [
+        "Walking along the beach, she found a gold ring.",
+        "Opening the door, I saw a stranger in the hall.",
+        "Built in 1890, the bridge is still in use today.",
+        "Feeling exhausted, he went to bed before nine."
+      ],
+      "answer": 3,
+      "explanation": "\"Feeling exhausted\" = Because he felt exhausted — sabab. Qolganlarida vaqt yoki ta'rif ifodalangan.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "Having been told the news, she phoned her parents.",
+        "Taught by her grandmother, she learnt to knit at six.",
+        "Having been arrived late, he missed the start of the film.",
+        "Not wanting to wake the baby, they whispered."
+      ],
+      "answer": 2,
+      "explanation": "\"Arrive\" o'timsiz fe'l, passiv shakli bo'lmaydi: to'g'risi \"Having arrived late\".",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct ending.\n\"Known as the 'Venice of the North', ______\"",
+      "options": [
+        "tourists love visiting Amsterdam.",
+        "it is easy for tourists to get lost in Amsterdam.",
+        "Amsterdam attracts millions of tourists every year.",
+        "many people visit Amsterdam's canals."
+      ],
+      "answer": 2,
+      "explanation": "\"Venice of the North\" deb Amsterdam ataladi, shuning uchun asosiy gap egasi Amsterdam bo'lishi shart.",
+      "source": "Gateway B2+ SB p.106"
+    }
+  ]
+}

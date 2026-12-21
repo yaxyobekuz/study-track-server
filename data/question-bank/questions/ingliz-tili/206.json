@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 206,
+  "topicName": "O'qish: The BRIT School (video); Teenage stress; An informal email. | Exam success: True/False/Not Mentioned.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Text: \"The BRIT School is in Croydon, in south London. Students don't pay to study there. It's a school for students aged 14 to 19 who love music, dance, theatre and film. Students study normal subjects like English and maths, but they also spend a lot of time on the arts. Adele and Amy Winehouse are former students. Getting a place isn't easy: lots of young people apply every year.\" Which statement is TRUE?",
+      "options": [
+        "Students pay a lot of money to study there.",
+        "The school is in the north of London.",
+        "Students as young as 14 can study there.",
+        "Students don't study maths at the school."
+      ],
+      "answer": 2,
+      "explanation": "Matnda 14 yoshdan 19 yoshgacha o'quvchilar o'qishi aytilgan — 14 yoshli o'quvchi o'qiy oladi; to'lov yo'q, maktab janubiy Londonda, matematika o'qitiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"The BRIT School is in Croydon, in south London. Students don't pay to study there. It's a school for students aged 14 to 19 who love music, dance, theatre and film. Students study normal subjects like English and maths, but they also spend a lot of time on the arts. Adele and Amy Winehouse are former students. Getting a place isn't easy: lots of young people apply every year.\" Which statement is NOT MENTIONED?",
+      "options": [
+        "The school has got a big swimming pool.",
+        "Students don't pay to study there.",
+        "Lots of young people want a place there.",
+        "Adele is a former student."
+      ],
+      "answer": 0,
+      "explanation": "Basseyn haqida matnda hech narsa yo'q; qolganlari matnda bor (True).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"The BRIT School is in Croydon, in south London. Students don't pay to study there. It's a school for students aged 14 to 19 who love music, dance, theatre and film. Students study normal subjects like English and maths, but they also spend a lot of time on the arts. Adele and Amy Winehouse are former students. Getting a place isn't easy: lots of young people apply every year.\" In the text, 'apply' means ___.",
+      "options": [
+        "leave the school early",
+        "pay money for lessons",
+        "practise a lot at home",
+        "ask officially for a place"
+      ],
+      "answer": 3,
+      "explanation": "\"Getting a place isn't easy: lots of young people apply\" — joy olish uchun rasman ariza berish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Many teenagers feel stressed. Exams are a big reason, but they aren't the only one. Some teenagers worry about friends or social media. Doctors say teenagers need eight to ten hours of sleep a night, but a lot of them only sleep about seven. Exercise helps too. Even a short walk after school can make you feel calmer.\" Which statement is FALSE?",
+      "options": [
+        "Some teenagers worry about social media.",
+        "Exams are the only reason for teen stress.",
+        "A short walk can help you feel calmer.",
+        "Many teenagers don't sleep enough."
+      ],
+      "answer": 1,
+      "explanation": "Matnda: Exams are a big reason, but they aren't the only one — demak bu bayonot False.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Many teenagers feel stressed. Exams are a big reason, but they aren't the only one. Some teenagers worry about friends or social media. Doctors say teenagers need eight to ten hours of sleep a night, but a lot of them only sleep about seven. Exercise helps too. Even a short walk after school can make you feel calmer.\" Which statement is NOT MENTIONED?",
+      "options": [
+        "Teenagers need eight to ten hours of sleep.",
+        "Exercise can help with stress.",
+        "Friends can be a reason for stress.",
+        "Girls feel more stressed than boys."
+      ],
+      "answer": 3,
+      "explanation": "Qizlar va o'g'il bolalarni taqqoslash matnda yo'q; qolganlari matnda aytilgan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Many teenagers feel stressed. Exams are a big reason, but they aren't the only one. Some teenagers worry about friends or social media. Doctors say teenagers need eight to ten hours of sleep a night, but a lot of them only sleep about seven. Exercise helps too. Even a short walk after school can make you feel calmer.\" What is the best title for the text?",
+      "options": [
+        "How to pass all your exams",
+        "The dangers of social media",
+        "Why teens get stressed and what helps",
+        "Doctors and their busy lives"
+      ],
+      "answer": 2,
+      "explanation": "Matn stress sabablari (imtihon, do'stlar, ijtimoiy tarmoq) va yechimlar (uyqu, sport) haqida.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Email: \"Hi Jake, Thanks for your email! My new school is great. I get up at seven and the bus leaves at quarter to eight. Lessons start at half past eight. My favourite subject is drama — we have it on Tuesdays and Thursdays. I don't like PE much because it's always outside, even in winter! What about you? Write soon, Ben\" Which statement is TRUE?",
+      "options": [
+        "Ben has drama twice a week.",
+        "Ben's lessons start at quarter to eight.",
+        "Ben loves PE because it's outside.",
+        "Ben walks to school every day."
+      ],
+      "answer": 0,
+      "explanation": "Drama seshanba va payshanba — haftada ikki marta; darslar 8:30 da, Ben avtobusda boradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Email: \"Hi Jake, Thanks for your email! My new school is great. I get up at seven and the bus leaves at quarter to eight. Lessons start at half past eight. My favourite subject is drama — we have it on Tuesdays and Thursdays. I don't like PE much because it's always outside, even in winter! What about you? Write soon, Ben\" Which statement is NOT MENTIONED?",
+      "options": [
+        "Ben gets up at seven.",
+        "Ben's new school is near his house.",
+        "Drama is Ben's favourite subject.",
+        "Ben does PE outside."
+      ],
+      "answer": 1,
+      "explanation": "Maktab uyga yaqinmi — aytilmagan; qolgan uchtasi xatda bor.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to end an informal email to a friend, like Ben's?",
+      "options": [
+        "Yours faithfully, Ben Smith",
+        "Dear Sir, Ben",
+        "I look forward to your reply, Mr Smith",
+        "Bye for now, Ben"
+      ],
+      "answer": 3,
+      "explanation": "Norasmiy xat do'stona ibora bilan tugaydi (Bye for now / Write soon); qolganlari rasmiy.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a True/False/Not Mentioned task, when is the answer 'Not Mentioned'?",
+      "options": [
+        "when the text doesn't give the information",
+        "when the statement says the opposite of the text",
+        "when the text uses exactly the same words",
+        "when the information is in the title"
+      ],
+      "answer": 0,
+      "explanation": "Not Mentioned — matnda bu ma'lumot umuman yo'q; matnga zid bo'lsa — False.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

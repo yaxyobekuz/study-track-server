@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 261,
+  "topicName": "Koordinatalar sistemasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A(−2; 3) va B(4; −5) nuqtalar orasidagi masofani toping.",
+      "options": [
+        "14",
+        "2√5",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "AB = √((4 + 2)² + (−5 − 3)²) = √(36 + 64) = 10.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "AB kesmaning o'rtasi M(1; −1), A(−3; 4). B nuqtaning koordinatalarini toping.",
+      "options": [
+        "(−7; 9)",
+        "(4; −5)",
+        "(5; −2)",
+        "(5; −6)"
+      ],
+      "answer": 3,
+      "explanation": "B = 2M − A = (2 + 3; −2 − 4) = (5; −6).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchlari A(1; 1), B(5; 1), C(3; 7) bo'lgan uchburchak yuzini toping.",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "AB asos Ox ga parallel, uzunligi 4; C dan AB gacha balandlik 7 − 1 = 6; S = 4·6/2 = 12.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A(3; −4) nuqta avval Ox o'qiga, so'ngra koordinata boshiga nisbatan simmetrik akslantirildi. Hosil bo'lgan nuqtani toping.",
+      "options": [
+        "(3; 4)",
+        "(−3; −4)",
+        "(−3; 4)",
+        "(4; −3)"
+      ],
+      "answer": 1,
+      "explanation": "Ox ga nisbatan: (3; 4); koordinata boshiga nisbatan: (−3; −4).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ox o'qida A(1; 2) va B(5; 6) nuqtalardan teng uzoqlikda joylashgan nuqtani toping.",
+      "options": [
+        "(7; 0)",
+        "(3; 0)",
+        "(0; 7)",
+        "(6; 0)"
+      ],
+      "answer": 0,
+      "explanation": "(x − 1)² + 4 = (x − 5)² + 36 ⇒ 8x = 56 ⇒ x = 7.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A(−1; 2) va B(5; −7). C nuqta AB kesmani A dan hisoblaganda 2 : 1 nisbatda bo'ladi. C ni toping.",
+      "options": [
+        "(1; −1)",
+        "(2; −5)",
+        "(3; −4)",
+        "(4; −5)"
+      ],
+      "answer": 2,
+      "explanation": "C = (A + 2B)/3 = ((−1 + 10)/3; (2 − 14)/3) = (3; −4).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABCD parallelogrammning uchta uchi A(1; 2), B(4; 3), C(6; 7). D uchini toping.",
+      "options": [
+        "(9; 8)",
+        "(−1; −2)",
+        "(3; 5)",
+        "(3; 6)"
+      ],
+      "answer": 3,
+      "explanation": "Diagonallar o'rtasi umumiy: A + C = B + D ⇒ D = (1 + 6 − 4; 2 + 7 − 3) = (3; 6).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchlari A(2; 1), B(8; 1), C(5; 7) bo'lgan uchburchak medianalarining kesishish nuqtasini toping.",
+      "options": [
+        "(5; 4)",
+        "(5; 3)",
+        "(5; 1)",
+        "(15; 9)"
+      ],
+      "answer": 1,
+      "explanation": "Og'irlik markazi koordinatalari uchlar koordinatalarining o'rta arifmetigi: ((2 + 8 + 5)/3; (1 + 1 + 7)/3) = (5; 3).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchlari A(−1; −1), B(3; 2), C(6; −2) bo'lgan uchburchak yuzini toping.",
+      "options": [
+        "25",
+        "5√2",
+        "10",
+        "25/2"
+      ],
+      "answer": 3,
+      "explanation": "AB = 5, BC = 5, AC = √50; AB² + BC² = AC², demak B burchak to'g'ri; S = 5·5/2 = 25/2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kvadratning qarama-qarshi uchlari A(1; 1) va C(5; 7). Kvadrat yuzini toping.",
+      "options": [
+        "26",
+        "52",
+        "13",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "Diagonal d² = 4² + 6² = 52; kvadrat yuzi S = d²/2 = 26.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

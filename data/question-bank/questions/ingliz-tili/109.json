@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 109,
+  "topicName": "Grammatika: Countable and uncountable nouns; some, any, a/an. | Exam success: Completing the dialogue.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Can I have ___ apple, please?",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "any"
+      ],
+      "answer": 1,
+      "explanation": "apple sanaladigan, birlikda va unli bilan boshlanadi — an.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There isn't ___ bread in the cupboard.",
+      "options": [
+        "any",
+        "some",
+        "a",
+        "an"
+      ],
+      "answer": 0,
+      "explanation": "bread sanalmaydi; inkor gapda any ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is uncountable?",
+      "options": [
+        "egg",
+        "banana",
+        "sandwich",
+        "rice"
+      ],
+      "answer": 3,
+      "explanation": "rice (guruch) sanalmaydigan ot; qolganlari sanaladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We've got ___ tomatoes, so we can make a salad.",
+      "options": [
+        "any",
+        "a",
+        "some",
+        "an"
+      ],
+      "answer": 2,
+      "explanation": "Tasdiq gapda ko'plikdagi ot bilan some.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Are there ___ biscuits in the box?",
+      "options": [
+        "a",
+        "an",
+        "any",
+        "one"
+      ],
+      "answer": 2,
+      "explanation": "So'roq gapda ko'plikdagi ot bilan any; a/an/one birlik bilan keladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is correct?",
+      "options": [
+        "a milk",
+        "an milk",
+        "many milk",
+        "some milk"
+      ],
+      "answer": 3,
+      "explanation": "milk sanalmaydi — a/an va son bilan emas, some bilan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Is there any juice?\nB: No, ___, but there's some water.",
+      "options": [
+        "there isn't",
+        "there aren't",
+        "there is",
+        "it isn't"
+      ],
+      "answer": 0,
+      "explanation": "juice sanalmaydi (birlik) — \"No, there isn't\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"I've got an orange, some eggs and a bread.\"",
+      "options": [
+        "an orange → a orange",
+        "a bread → some bread",
+        "some eggs → any eggs",
+        "I've got → I has got"
+      ],
+      "answer": 1,
+      "explanation": "bread sanalmaydi, a bilan ishlatilmaydi — some bread.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Let's make pancakes. Have we got any flour?\nB: ___\nA: Great! And eggs?\nB: We've got two.",
+      "options": [
+        "Yes, there's some in the cupboard.",
+        "Yes, there are some in the cupboard.",
+        "No, we haven't got any eggs.",
+        "Yes, it's a flour in the cupboard."
+      ],
+      "answer": 0,
+      "explanation": "flour sanalmaydi — there's some; tuxum haqidagi javob dialog davomiga zid.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the best strategy for completing a dialogue?",
+      "options": [
+        "Choose the sentence with the most words in it.",
+        "Choose a sentence with a word from the dialogue.",
+        "Read only the line just before the gap.",
+        "Check that your answer fits the lines before and after."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri javob bo'shliqdan oldingi va keyingi gap bilan mantiqan bog'lanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

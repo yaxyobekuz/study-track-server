@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 45,
+  "topicName": "Sifat-son-ravish farqlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'zlar sifat, son, ravish tartibida berilgan?",
+      "options": [
+        "aqlli, ikkinchi, ertaga",
+        "ertaga, aqlli, ikkinchi",
+        "aqlli, ertaga, ikkinchi",
+        "ikkinchi, aqlli, ertaga"
+      ],
+      "answer": 0,
+      "explanation": "Aqlli — sifat (qanday?), ikkinchi — tartib son (nechanchi?), ertaga — payt ravishi (qachon?).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Kechagi' so'zi qaysi so'z turkumiga oid?",
+      "options": [
+        "ravish — payt ma'nosini saqlab qolgani uchun",
+        "sifat — 'kecha' ravishidan -gi qo'shimchasi bilan yasalgan",
+        "ot — 'kecha' (tun) so'ziga qo'shimcha qo'shilgan",
+        "son — voqealarning tartibini bildirgani uchun"
+      ],
+      "answer": 1,
+      "explanation": "-gi sifat yasovchi qo'shimcha: kechagi (qanday? qaysi?) voqea — otga bog'lanib, belgi bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Uchinchi bekatda ertalab yangi avtobusga chiqdik' gapidagi so'zlar va ularning so'roqlari qaysi qatorda to'g'ri moslangan?",
+      "options": [
+        "uchinchi – qanday?, ertalab – qachon?, yangi – nechanchi?",
+        "uchinchi – nechanchi?, ertalab – qanday?, yangi – qachon?",
+        "uchinchi – nechanchi?, ertalab – qachon?, yangi – qanday?",
+        "uchinchi – qachon?, ertalab – nechanchi?, yangi – qanday?"
+      ],
+      "answer": 2,
+      "explanation": "Tartib son nechanchi?, payt ravishi qachon?, sifat qanday? so'rog'iga javob beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda o'rin ravishi qatnashgan?",
+      "options": [
+        "Ichki hovlida gullar ochildi.",
+        "Uyning tashqi ko'rinishi chiroyli.",
+        "U ustki kiyimini yechdi.",
+        "Mehmonlar ichkariga kirishdi."
+      ],
+      "answer": 3,
+      "explanation": "'Ichkariga' fe'lga bog'langan o'rin ravishi; ichki, tashqi, ustki esa -ki qo'shimchasi bilan yasalgan sifatlar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z so'z turkumiga ko'ra boshqalaridan farq qiladi?",
+      "options": [
+        "beshinchi",
+        "baland",
+        "aqlli",
+        "qizg'ish"
+      ],
+      "answer": 0,
+      "explanation": "Beshinchi — tartib son; baland, aqlli, qizg'ish — sifatlar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z so'z turkumiga ko'ra boshqalaridan farq qiladi?",
+      "options": [
+        "birinchi",
+        "birdan",
+        "bittadan",
+        "ikkala"
+      ],
+      "answer": 1,
+      "explanation": "Birdan — ravish (qay tarzda?); birinchi — tartib, bittadan — taqsim, ikkala — jamlovchi son.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifat, son va ravish uchalasi ham qatnashgan?",
+      "options": [
+        "Uchta daftarni stolga qo'ydim.",
+        "Yangi daftarlar bugun keltirildi.",
+        "Bugun uchta yangi daftar oldim.",
+        "Bugun uchinchi darsda yozdik."
+      ],
+      "answer": 2,
+      "explanation": "Bugun — ravish, uchta — son, yangi — sifat; boshqa gaplarda uchalasidan biri yetishmaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda otlashgan so'z son turkumiga oid?",
+      "options": [
+        "Yaxshilar doim yordamga keladi.",
+        "Kattalarga hurmat bilan qara.",
+        "Qizillarni alohida savatga soling.",
+        "Uchinchilar safga tizilib turdi."
+      ],
+      "answer": 3,
+      "explanation": "Uchinchilar — otlashgan tartib son; yaxshilar, kattalar, qizillar — otlashgan sifatlar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi so'zlar bir xil so'z turkumiga oid?",
+      "options": [
+        "ertaga – kechqurun",
+        "ertaga – ertangi",
+        "tez-tez – tezkor",
+        "uchta – uchqur"
+      ],
+      "answer": 0,
+      "explanation": "Ertaga va kechqurun — ikkalasi payt ravishi; ertangi, tezkor, uchqur — sifat.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'zning turkumi to'g'ri aniqlangan?",
+      "options": [
+        "'oltinchi' – sifat",
+        "'jo'rttaga' – ravish",
+        "'qizg'ish' – ravish",
+        "'mardlarcha' – son"
+      ],
+      "answer": 1,
+      "explanation": "Jo'rttaga — maqsad ravishi; oltinchi — son, qizg'ish — sifat, mardlarcha — ravish.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

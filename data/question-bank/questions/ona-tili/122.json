@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 122,
+  "topicName": "Asosiy fikrni topish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Kitob o'qish insonning so'z boyligini oshiradi. Muntazam o'qiydigan bola o'z fikrini erkin va ravon ifodalaydi. Bundan tashqari, kitob tasavvurni kengaytirib, ijodiy fikrlashga o'rgatadi.» Matnning asosiy fikri qaysi?",
+      "options": [
+        "Bolalar kitobni kattalarga qaraganda ko'proq o'qiydi",
+        "Kitob o'qish faqat so'z boyligini oshirishga xizmat qiladi",
+        "Kitob o'qish insonning nutqi va tafakkurini rivojlantiradi",
+        "Ijodiy fikrlash faqat tasavvurning kengligiga bog'liq"
+      ],
+      "answer": 2,
+      "explanation": "Matndagi barcha gaplar kitobning nutq va fikrlashga foydasini ko'rsatadi; boshqa variantlar matnda yo'q yoki juda tor.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Yer yuzidagi suvning juda oz qismi chuchuk suvdir. Aholi ko'paygani sari ichimlik suviga ehtiyoj ham ortmoqda. Shuning uchun har bir oila suvni tejashni kundalik odatga aylantirishi zarur.» Matnga eng mos sarlavha qaysi?",
+      "options": [
+        "Yer yuzidagi okeanlar",
+        "Aholi ko'payishining sabablari",
+        "Oilaviy an'analar tarixi",
+        "Suvni asrash — davr talabi"
+      ],
+      "answer": 3,
+      "explanation": "Matn suvni tejash zarurligi haqida; boshqa sarlavhalar matnning faqat bir so'zigagina tayanadi yoki unga aloqasiz.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«(1) Ertalab badantarbiya qilgan odam kun bo'yi tetik yuradi. (2) Sport bilan shug'ullanish uyquni yaxshilaydi, kayfiyatni ko'taradi. (3) Demak, jismoniy faollik sog'lom turmushning asosidir.» Matnning asosiy fikri qaysi gapda ifodalangan?",
+      "options": [
+        "1-gapda",
+        "3-gapda",
+        "2-gapda",
+        "Bir vaqtda 1- va 2-gaplarda"
+      ],
+      "answer": 1,
+      "explanation": "«Demak» bilan boshlangan xulosa gapi oldingi misollarni umumlashtirib, asosiy fikrni beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ko'p o'quvchilar uy vazifasini oxirgi daqiqaga qoldiradi. Natijada ish shoshilinch bajariladi, xatolar ko'payadi. Vazifani o'z vaqtida boshlash esa ham sifatni, ham xotirjamlikni ta'minlaydi.» Asosiy fikr qaysi?",
+      "options": [
+        "Vazifani kechiktirmay bajarish natijani yaxshilaydi",
+        "O'quvchilarga uy vazifasi berilmasligi kerak",
+        "Shoshilinch ishlash xatolarni kamaytiradi",
+        "Xotirjamlik faqat dam olish paytida keladi"
+      ],
+      "answer": 0,
+      "explanation": "Matn vazifani kechiktirish zararini va o'z vaqtida bajarish foydasini qiyoslab, kechiktirmaslik kerakligini ta'kidlaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Shaharlarda daraxtlar kesilishi havo ifloslanishini kuchaytirmoqda. Daraxtlar changni ushlab qoladi, havoni kislorodga boyitadi. Shuning uchun har bir mahallada ko'kalamzorlashtirish ishlarini kuchaytirish lozim.» Matnning mavzusi va asosiy fikri to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Mavzu — shahardagi daraxtlar; asosiy fikr — ko'kalamzorlashtirishni kuchaytirish zarur",
+        "Mavzu — ko'kalamzorlashtirish zarurligi; asosiy fikr — shahardagi daraxtlar",
+        "Mavzu — havodagi kislorod; asosiy fikr — chang havoni tozalaydi",
+        "Mavzu — mahalla hayoti; asosiy fikr — ifloslanish tabiiy hol"
+      ],
+      "answer": 0,
+      "explanation": "Mavzu — matn nima haqida ekani, asosiy fikr — muallif shu mavzu haqida nimani ta'kidlayotgani; bu yerda xulosa gapi asosiy fikrni beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«(1) Telefondan uzoq foydalanish ko'zni charchatadi. (2) Kechasi ekranga qarash uyquni buzadi. (3) Zamonaviy telefonlar turli ranglarda ishlab chiqariladi. (4) Shuning uchun telefondan foydalanish vaqtini cheklash foydali.» Qaysi gap asosiy fikrni qo'llab-quvvatlamaydi?",
+      "options": [
+        "1-gap",
+        "2-gap",
+        "3-gap",
+        "4-gap"
+      ],
+      "answer": 2,
+      "explanation": "Asosiy fikr — telefondan foydalanishni cheklash; telefonlarning rangi haqidagi gap bu fikrga dalil bo'lmaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ko'pchilik muvaffaqiyatni omad bilan bog'laydi. Haqiqatan ham, ba'zan tasodif yordam beradi. Ammo uzoq muddatli yutuqlar ortida doimo tinimsiz mehnat va sabr turadi.» Matnning asosiy fikri qaysi?",
+      "options": [
+        "Muvaffaqiyat faqat omad va tasodifga bog'liq",
+        "Tasodif hech qachon insonga yordam bermaydi",
+        "Ko'pchilik mehnatni omaddan ustun qo'yadi",
+        "Barqaror muvaffaqiyat asosan mehnat va sabrga bog'liq"
+      ],
+      "answer": 3,
+      "explanation": "«Ammo» dan keyingi gap muallifning asosiy fikrini beradi; oldingi gaplar u rad etayotgan qarashni ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Asalarilar faqat asal beribgina qolmaydi. Ular guldan gulga uchib, o'simliklarni changlatadi. Olimlarning hisob-kitobicha, ko'plab meva va sabzavotlar hosili aynan asalarilar mehnatiga bog'liq.» Eng mos sarlavha qaysi?",
+      "options": [
+        "Hasharotlar olamining sirlari",
+        "Asalarilar — hosilning posbonlari",
+        "Asalning shifobaxsh xususiyatlari",
+        "Asalari qanday uchadi?"
+      ],
+      "answer": 1,
+      "explanation": "Matnning markazida asalarilarning changlatish orqali hosilga ta'siri turadi; «hasharotlar olami» juda keng, qolganlari esa matnning asosiy fikriga mos emas.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Qadimda xalqimiz non ushatishni alohida odob deb bilgan. Nonni yerga tashlash, uning ustidan hatlash qattiq qoralangan. Bu odatlar kishilarni mehnatga, rizqqa hurmat ruhida tarbiyalagan.» Qaysi xulosa matndan kelib chiqmaydi?",
+      "options": [
+        "Non xalqimizda rizq ramzi sifatida qadrlangan",
+        "Nonga munosabat orqali mehnatga hurmat tarbiyalangan",
+        "Nonni yerga tashlash odobsizlik hisoblangan",
+        "Nonni hurmat qilish odati bugun butunlay unutilgan"
+      ],
+      "answer": 3,
+      "explanation": "Matnda bugungi kun haqida hech narsa aytilmagan; qolgan xulosalar matndagi gaplarga tayanadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bola har kuni tongda bog'dagi qari o'rikka suv quyardi. Qo'shnilar kulishardi: «Bu daraxt allaqachon qurigan». Bahorda esa o'rikning bir shoxida oppoq gul ochildi.» Matnning asosiy g'oyasi qaysi?",
+      "options": [
+        "Sabr va g'amxo'rlik umidsiz tuyulgan ishda ham natija beradi",
+        "Qo'shnilarning maslahatiga doim quloq solish kerak",
+        "Qari daraxtlarni vaqtida kesib tashlash lozim",
+        "Bahorda barcha daraxtlar albatta gullaydi"
+      ],
+      "answer": 0,
+      "explanation": "G'oya ochiq aytilmagan, voqea yakunidan anglashiladi: bolaning sabrli mehnati boshqalar umidsiz deb bilgan daraxtni qayta jonlantirdi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

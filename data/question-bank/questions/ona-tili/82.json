@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 82,
+  "topicName": "Takrorlash: Yordamchi so'z turkumlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat yordamchi so'z turkumlari ko'rsatilgan?",
+      "options": [
+        "ko'makchi, bog'lovchi, yuklama",
+        "yuklama, sifat, bog'lovchi",
+        "ko'makchi, ravish, yuklama",
+        "bog'lovchi, olmosh, ko'makchi"
+      ],
+      "answer": 0,
+      "explanation": "Yordamchi so'z turkumlari — ko'makchi, bog'lovchi, yuklama; ravish, olmosh, sifat — mustaqil turkumlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bog'lovchi, ko'makchi va yuklama — uchalasi ham qatnashgan?",
+      "options": [
+        "Darsdan keyin bordim, lekin u kelmadi.",
+        "Men-ku bordim, lekin u kelmadi.",
+        "Men-ku darsdan keyin bordim.",
+        "Men-ku darsdan keyin bordim, lekin u kelmadi."
+      ],
+      "answer": 3,
+      "explanation": "-ku — yuklama, keyin — ko'makchi, lekin — bog'lovchi; qolgan gaplarda ulardan biri yetishmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z gapda mustaqil gap bo'lagi vazifasini bajara olmaydi?",
+      "options": [
+        "chiroyli",
+        "lekin",
+        "kitob",
+        "o'qidi"
+      ],
+      "answer": 1,
+      "explanation": "«Lekin» — yordamchi so'z (bog'lovchi), mustaqil lug'aviy ma'noga ega emas, gap bo'lagi bo'lmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Ehtimol, u keladi, lekin kechikadi.",
+        "Ehtimol, u keladi lekin kechikadi.",
+        "Ehtimol, u keladi, lekin, kechikadi.",
+        "Ehtimol u keladi, lekin kechikadi."
+      ],
+      "answer": 0,
+      "explanation": "Modal so'z «ehtimol» vergul bilan ajratiladi, zidlov bog'lovchisi «lekin» dan oldin vergul qo'yiladi, undan keyin esa qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'makchi bilan bog'lovchining farqi qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Ko'makchi so'zdan keyin kelib uni boshqa so'zga bog'laydi, bog'lovchi bo'laklar va gaplarni bog'laydi",
+        "Ko'makchi mustaqil gap bo'lagi bo'ladi, bog'lovchi esa gap bo'lagi bo'la olmaydi",
+        "Ko'makchi gaplarni bog'laydi, bog'lovchi esa so'zga faqat qo'shimcha ma'no beradi",
+        "Ko'makchi doim so'zdan oldin, bog'lovchi esa doim gapning oxirida keladi"
+      ],
+      "answer": 0,
+      "explanation": "Ko'makchi bir so'zdan keyin kelib, uni boshqa so'zga tobe bog'laydi; bog'lovchi gap bo'laklari yoki gaplarni bog'laydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda yuklama qatnashmagan?",
+      "options": [
+        "Biz-ku uyga vaqtida qaytdik.",
+        "Siz uyga qaytdingizmi?",
+        "Faqat biz uyga qaytdik.",
+        "Biz darsdan so'ng uyga qaytdik."
+      ],
+      "answer": 3,
+      "explanation": "Oxirgi gapda yuklama yo'q, «so'ng» — ko'makchi; qolganlarida -ku, -mi, faqat yuklamalari bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Albatta», «voy», «shaqir-shuqur» so'zlarining turi qaysi qatorda tartib bilan to'g'ri ko'rsatilgan?",
+      "options": [
+        "modal so'z, taqlid so'z, undov",
+        "undov, modal so'z, taqlid so'z",
+        "modal so'z, undov, taqlid so'z",
+        "yuklama, undov, modal so'z"
+      ],
+      "answer": 2,
+      "explanation": "Albatta — modal so'z, voy — undov, shaqir-shuqur — tovushga taqlid so'z.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi bog'lovchining turi noto'g'ri ko'rsatilgan?",
+      "options": [
+        "yoxud — ayiruv bog'lovchisi",
+        "chunki — zidlov bog'lovchisi",
+        "biroq — zidlov bog'lovchisi",
+        "na...na — inkor bog'lovchisi"
+      ],
+      "answer": 1,
+      "explanation": "«Chunki» — zidlov emas, sabab ma'nosidagi ergashtiruvchi bog'lovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kasallik sababli u darsga kelmadi» gapining ma'nodosh variantini toping.",
+      "options": [
+        "Garchi kasal bo'lsa ham, u darsga keldi.",
+        "U darsga kelmadi, chunki kasal edi.",
+        "U kasal edi, chunki darsga kelmadi.",
+        "Agar kasal bo'lsa, u darsga kelmaydi."
+      ],
+      "answer": 1,
+      "explanation": "Vazifadosh ko'makchi «sababli» ifodalagan sabab munosabatini «chunki» bog'lovchisi ham ifodalaydi: sabab — kasallik, natija — kelmaslik.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat yordamchi so'zlar berilgan?",
+      "options": [
+        "bilan, tez, -mi, faqat",
+        "ammo, yoki, kitob, uchun",
+        "bilan, lekin, -mi, faqat",
+        "lekin, u, uchun, -chi"
+      ],
+      "answer": 2,
+      "explanation": "Bilan — ko'makchi, lekin — bog'lovchi, -mi, faqat — yuklama; tez (ravish), u (olmosh), kitob (ot) — mustaqil so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

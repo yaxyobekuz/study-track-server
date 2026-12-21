@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 150,
+  "topicName": "Grammatika: Past simple of to be; There was/There were.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Yesterday I ___ at home, but my parents ___ at work.'",
+      "options": [
+        "were / was",
+        "was / was",
+        "am / were",
+        "was / were"
+      ],
+      "answer": 3,
+      "explanation": "I bilan 'was', they (my parents) bilan 'were' ishlatiladi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ there many people at the match last night?",
+      "options": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "answer": 1,
+      "explanation": "'many people' ko'plikda va o'tgan zamon (last night) — Were there...?",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ a big cinema in our town in 1995.",
+      "options": [
+        "were",
+        "is",
+        "was",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "Birlikdagi ot (a big cinema) va o'tgan sana — there was.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ at school last Monday because it was a holiday.",
+      "options": [
+        "weren't",
+        "wasn't",
+        "didn't",
+        "aren't"
+      ],
+      "answer": 0,
+      "explanation": "We bilan to be ning o'tgan zamon inkori — weren't.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Was the film good? B: No, it ___.",
+      "options": [
+        "weren't",
+        "didn't",
+        "wasn't",
+        "isn't"
+      ],
+      "answer": 2,
+      "explanation": "Was bilan berilgan savolga qisqa javob: No, it wasn't.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ any players on the pitch at six o'clock.",
+      "options": [
+        "weren't",
+        "wasn't",
+        "were",
+        "didn't"
+      ],
+      "answer": 0,
+      "explanation": "'any players' — ko'plik va inkor: there weren't any.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "There was two goals in the first half.",
+        "There were two goals in the first half.",
+        "There were a goal in the first half.",
+        "There weren't a goal in the first half."
+      ],
+      "answer": 1,
+      "explanation": "Ko'plik (two goals) bilan 'there were'; birlik (a goal) bilan 'there was/wasn't' bo'lishi kerak.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Where ___ you and your sister last weekend?",
+      "options": [
+        "was",
+        "did",
+        "are",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "'you and your sister' ko'plik va 'last weekend' o'tgan zamon — were.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct question: '___ any milk in the fridge yesterday?'",
+      "options": [
+        "Were there",
+        "Was there",
+        "There was",
+        "Did there"
+      ],
+      "answer": 1,
+      "explanation": "Milk sanalmaydigan ot, shuning uchun birlik shakli: Was there any milk...? So'roq gapda was oldinga chiqadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Were your friends at the party? B: Yes, ___.",
+      "options": [
+        "they was",
+        "there were",
+        "they were",
+        "they did"
+      ],
+      "answer": 2,
+      "explanation": "Were bilan savolga qisqa javob: Yes, they were; 'there were' bu yerda mos emas.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

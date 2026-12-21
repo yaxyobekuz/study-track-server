@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 195,
+  "topicName": "Zaif tomonlar ustida ishlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Mock testda eng ko'p uchragan xato — h va x harflarini adashtirish. Qaysi qatorda barcha so'zlar to'g'ri yozilgan?",
+      "options": [
+        "hayot, hursand, mehnat",
+        "xayot, xursand, mehnat",
+        "hayot, xursand, mehnat",
+        "hayot, xursand, mexnat"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri yozilishi: hayot, xursand, mehnat.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'zlar qo'shib yoki ajratib yozish qoidasiga ko'ra to'g'ri yozilgan?",
+      "options": [
+        "harkim, hech narsa, allakim",
+        "har kim, hech narsa, allakim",
+        "har kim, hechnarsa, allakim",
+        "har kim, hech narsa, alla kim"
+      ],
+      "answer": 1,
+      "explanation": "\"Har\", \"hech\" so'zlari keyingi so'zdan ajratib yoziladi; \"alla-\" qismi esa qo'shib yoziladi: allakim.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kelishik qo'shimchasi xato ishlatilgan?",
+      "options": [
+        "Ukamning daftarini oldim.",
+        "Maktabning hovlisi keng.",
+        "Darsni ustoz tushuntirib berdi.",
+        "Kitobni muqovasi yirtilibdi."
+      ],
+      "answer": 3,
+      "explanation": "Qaratqich vazifasida -ning kerak: \"Kitobning muqovasi\"; -ni tushum kelishigi bu yerda xato.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi ko'chirma gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "— Ertaga kelaman, — dedi Anvar.",
+        "— Ertaga kelaman — dedi Anvar.",
+        "— Ertaga kelaman, dedi Anvar.",
+        "Ertaga kelaman, — dedi Anvar."
+      ],
+      "answer": 0,
+      "explanation": "Dialogda ko'chirma gap tire bilan boshlanadi, undan keyin muallif gapi oldidan vergul va tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Gapning egasini toping: \"Kecha kutubxonadan olgan kitobim juda qiziqarli ekan.\"",
+      "options": [
+        "kecha",
+        "kutubxonadan",
+        "kitobim",
+        "qiziqarli"
+      ],
+      "answer": 2,
+      "explanation": "Kim/nima? — \"kitobim\" — ega; \"qiziqarli ekan\" — kesim, \"olgan\" — aniqlovchi, \"kecha\" — hol.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda to'ldiruvchi ergash gap bor?",
+      "options": [
+        "Agar yomg'ir yog'sa, sayr qoldiriladi.",
+        "Shuni unutmaki, mehnat insonni ulug'laydi.",
+        "Kim ko'p o'qisa, u ko'p biladi.",
+        "Qayerda gul ko'p bo'lsa, o'sha yerda asalari ko'p."
+      ],
+      "answer": 1,
+      "explanation": "Bosh gapdagi \"shuni\" (to'ldiruvchi) ergash gap orqali izohlanadi; qolganlari shart, ega va o'rin ergash gaplar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Paxtakorlarimizga\" so'zining tarkibi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "paxtakor+la+rimiz+ga",
+        "paxta+korlar+imiz+ga",
+        "paxta+kor+lari+miz+ga",
+        "paxta+kor+lar+imiz+ga"
+      ],
+      "answer": 3,
+      "explanation": "paxta (o'zak) + kor (so'z yasovchi) + lar (ko'plik) + imiz (egalik) + ga (jo'nalish kelishigi).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z ravishdosh hisoblanadi?",
+      "options": [
+        "yozib",
+        "yozgan",
+        "yozish",
+        "yozuvchi"
+      ],
+      "answer": 0,
+      "explanation": "-ib — ravishdosh qo'shimchasi; \"yozgan\" — sifatdosh, \"yozish\" — harakat nomi, \"yozuvchi\" — yasama ot.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uyushiq bo'laklar va umumlashtiruvchi so'z bilan bog'liq qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Olma, nok, uzum: bularning hammasi pishdi.",
+        "Bozorda meva ko'p, olma, nok, uzum.",
+        "Olma, nok, uzum — bularning hammasi pishdi.",
+        "Bozorda: meva ko'p olma, nok, uzum."
+      ],
+      "answer": 2,
+      "explanation": "Umumlashtiruvchi so'z uyushiq bo'laklardan keyin kelsa, undan oldin tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'z ma'nosiga mos ishlatilmagan (paronim xatosi)?",
+      "options": [
+        "Devordagi surat juda chiroyli edi.",
+        "Mashina katta suratda harakatlandi.",
+        "Ishlar yuqori sur'atda bajarildi.",
+        "Bu rassomning eng yaxshi surati."
+      ],
+      "answer": 1,
+      "explanation": "Tezlik ma'nosida \"sur'at\" yoziladi; \"surat\" — rasm. \"Mashina katta suratda\" emas, \"katta sur'atda\" bo'lishi kerak.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

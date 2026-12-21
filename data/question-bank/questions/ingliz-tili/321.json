@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 321,
+  "topicName": "Money and finance: Investigating ethical trade.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What does \"ethical trade\" mean?",
+      "options": [
+        "selling goods at the lowest possible price for shoppers",
+        "buying only products that are made in your own country",
+        "selling goods only on the internet and not in shops",
+        "trading in a way that treats workers fairly"
+      ],
+      "answer": 3,
+      "explanation": "Ethical trade — mahsulot ishlab chiqaruvchi ishchilarga adolatli munosabat (haq, sharoit) bilan savdo qilish.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The money that a worker gets for each hour or week of work is a ___.\"",
+      "options": [
+        "profit",
+        "wage",
+        "discount",
+        "receipt"
+      ],
+      "answer": 1,
+      "explanation": "wage — ish haqi (soatbay/haftalik). profit — foyda, discount — chegirma, receipt — chek.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A company sells a T-shirt for $20. It costs the company $12 to make and transport it. What is the company's $8 called?",
+      "options": [
+        "price",
+        "wage",
+        "profit",
+        "cost"
+      ],
+      "answer": 2,
+      "explanation": "Sotish narxidan xarajat ayirilgandagi qoldiq (20 − 12 = 8) — foyda, ya'ni profit.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You see a Fairtrade label on a bar of chocolate. What does it tell you?",
+      "options": [
+        "The cocoa farmers got a fair price for their crop.",
+        "The chocolate is cheaper than other brands.",
+        "The chocolate has no sugar in it at all.",
+        "The chocolate was made in a European factory."
+      ],
+      "answer": 0,
+      "explanation": "Fairtrade belgisi ishlab chiqaruvchi fermerlar adolatli (kafolatlangan) narx olganini bildiradi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are investigating if a clothes brand is ethical. Which question is the MOST useful?",
+      "options": [
+        "How many colours does the T-shirt come in?",
+        "Where are the clothes made, and how are workers paid?",
+        "Is the brand's shop close to my house?",
+        "How many people bought the T-shirt last year?"
+      ],
+      "answer": 1,
+      "explanation": "Etiklikni tekshirish — ishlab chiqarish joyi, ishchilar haqi va sharoiti haqida ma'lumot to'plash.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which statement is an OPINION, not a fact?",
+      "options": [
+        "Fairtrade products carry a special label.",
+        "Fairtrade farmers receive a minimum price.",
+        "Some factory workers earn very low wages.",
+        "Everyone should buy only Fairtrade products."
+      ],
+      "answer": 3,
+      "explanation": "\"should\" — shaxsiy fikr, maslahat; qolganlari tekshirsa bo'ladigan faktlar.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A Fairtrade coffee costs £3.00 and a normal coffee costs £2.40. Which sentence is true?",
+      "options": [
+        "The normal coffee is 60p cheaper.",
+        "The normal coffee is 60p more expensive than the Fairtrade one.",
+        "The Fairtrade coffee is the cheaper one.",
+        "Both coffees cost the same."
+      ],
+      "answer": 0,
+      "explanation": "3.00 − 2.40 = 0.60: oddiy kofe 60 pens arzon (cheaper than). Boshqa variantlar narxlarga zid.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Before Ana joined a Fairtrade cooperative, she sold her cotton to a middleman who paid her any price he wanted. Now the cooperative sells directly to companies, and Ana gets a minimum price even when world prices fall. With the extra money, the village has built a new school.\" What is the main advantage for Ana?",
+      "options": [
+        "She doesn't need to grow cotton any more.",
+        "She can decide the world price of cotton.",
+        "She gets a guaranteed minimum price for her cotton.",
+        "She now works as a teacher at the village's new school."
+      ],
+      "answer": 2,
+      "explanation": "Matnda Ana jahon narxi tushganda ham minimal narx olishi aytilgan — bu asosiy foyda.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"In ethical trade, the ___ is the person who buys the product, and the ___ is the person who grows or makes it.\"",
+      "options": [
+        "producer / consumer",
+        "retailer / consumer",
+        "consumer / retailer",
+        "consumer / producer"
+      ],
+      "answer": 3,
+      "explanation": "consumer — iste'molchi (sotib oluvchi), producer — ishlab chiqaruvchi (yetishtiruvchi). retailer — do'kon, u mahsulotni yetishtirmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lola has £30. She buys an ethical T-shirt for £18 and as many pairs of Fairtrade socks at £5 a pair as she can. What happens?",
+      "options": [
+        "She buys 3 pairs and has £0 left.",
+        "She buys 2 pairs and has £2 left.",
+        "She buys 2 pairs and has £12 left.",
+        "She buys 6 pairs and has £0 left."
+      ],
+      "answer": 1,
+      "explanation": "30 − 18 = 12 funt qoladi; 12 ga 2 juft (10 funt) sig'adi, 2 funt qoladi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 Life skills (mavzu nomi asosida)"
+    }
+  ]
+}

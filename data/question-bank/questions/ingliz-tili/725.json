@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 725,
+  "topicName": "Grammatika: The passive with say, know, believe, etc..",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'People say that the castle is haunted.' Choose the correct passive sentence.",
+      "options": [
+        "The castle says to be haunted.",
+        "The castle is said to be haunted.",
+        "The castle is said being haunted.",
+        "It is said the castle to be haunted."
+      ],
+      "answer": 1,
+      "explanation": "Subject + is said + to-infinitive yoki It is said that + gap.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It is believed that the thief ___ the country already.",
+      "options": [
+        "to have left",
+        "having left",
+        "be leaving",
+        "has left"
+      ],
+      "answer": 3,
+      "explanation": "It is believed THAT dan keyin to'liq gap (ega + fe'l) keladi: the thief has left.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'People think the president is staying in a hotel.' Choose the correct passive sentence.",
+      "options": [
+        "The president is thought to be staying in a hotel.",
+        "The president is thought staying in a hotel.",
+        "The president is thought to have stay in a hotel.",
+        "The president thinks to be staying in a hotel."
+      ],
+      "answer": 0,
+      "explanation": "Hozir davom etayotgan harakat — continuous infinitive: to be + -ing.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Experts expect that prices will rise.' Choose the correct passive sentence.",
+      "options": [
+        "Prices are expecting to rise.",
+        "Prices expected rising.",
+        "Prices are expected to rise.",
+        "It is expected prices to rise."
+      ],
+      "answer": 2,
+      "explanation": "Subject + be expected + to-infinitive; 'It is expected' dan keyin 'that' gap kerak.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It ___ that the volcano could erupt again soon.",
+      "options": [
+        "is feared",
+        "fears",
+        "is fearing",
+        "has feared"
+      ],
+      "answer": 0,
+      "explanation": "Shaxssiz passive: It is feared that... (xavotir bildiriladi).",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Thousands of people ___ to have died in the earthquake.",
+      "options": [
+        "report",
+        "are reporting",
+        "are reported",
+        "have reported"
+      ],
+      "answer": 2,
+      "explanation": "Subject + be reported + perfect infinitive: are reported to have died.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'People believe that the ship sank in 1820.' Choose the correct passive sentence.",
+      "options": [
+        "The ship is believed to sink in 1820.",
+        "The ship was believed to have sunk in 1820.",
+        "The ship is believed to have sank in 1820.",
+        "The ship is believed to have sunk in 1820."
+      ],
+      "answer": 3,
+      "explanation": "Hozir ishoniladi (is believed), harakat o'tmishda — perfect infinitive: to have sunk (V3 = sunk).",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'People knew that he was a brilliant scientist.' Choose the correct passive sentence.",
+      "options": [
+        "He is known to have been a brilliant scientist.",
+        "He was known to be a brilliant scientist.",
+        "He was known being a brilliant scientist.",
+        "It was known him to be a brilliant scientist."
+      ],
+      "answer": 1,
+      "explanation": "Bilish o'tmishda (was known), holat bir vaqtda — oddiy infinitive: to be.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'The suspect is said to have been hiding in the forest.' What does this sentence mean?",
+      "options": [
+        "People said the suspect is hiding in the forest.",
+        "The suspect says he has been hiding in the forest.",
+        "People say the suspect has been hiding in the forest.",
+        "People say the suspect will hide in the forest."
+      ],
+      "answer": 2,
+      "explanation": "Is said — hozir aytiladi; to have been hiding — oldindan davom etib kelgan harakat.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She is said that she is rich.",
+        "It is said that she is rich.",
+        "She is said to be rich.",
+        "It is known that she is rich."
+      ],
+      "answer": 0,
+      "explanation": "Shaxs ega bo'lsa to-infinitive kerak (She is said to be rich); 'that' gap faqat 'It is said' bilan.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

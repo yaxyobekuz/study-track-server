@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 80,
+  "topicName": "Undov, taqlid, modal so'zlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda his-hayajon undovi qatnashgan?",
+      "options": [
+        "Albatta, men ham boraman.",
+        "Kimdir eshikni taq-taq taqillatdi.",
+        "Hoy, bola, tezroq bu yoqqa kelgin!",
+        "Voy, qo'limni kuydirib oldim!"
+      ],
+      "answer": 3,
+      "explanation": "«Voy» — og'riq, his-hayajonni ifodalaydi; «hoy» — buyruq-xitob undovi, «taq-taq» — taqlid, «albatta» — modal so'z.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda taqlid so'z qatnashgan?",
+      "options": [
+        "Ura, biz bu bahsda yutdik!",
+        "Oh, naqadar go'zal va betakror manzara!",
+        "Devordagi soat chiq-chiq yurardi.",
+        "Shubhasiz, u g'olib bo'ladi."
+      ],
+      "answer": 2,
+      "explanation": "«Chiq-chiq» — tovushga taqlid so'z; oh, ura — undov, shubhasiz — modal so'z.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yalt-yalt», «lip-lip», «milt-milt» so'zlari qaysi guruhga kiradi?",
+      "options": [
+        "His-hayajonni ifodalovchi undovlar",
+        "Holatga (ko'rinishga) taqlid so'zlar",
+        "Buyruq-xitob ma'nosidagi undovlar",
+        "Tovushga taqlid so'zlar"
+      ],
+      "answer": 1,
+      "explanation": "Bu so'zlar tovush emas, yorug'lik, harakat ko'rinishiga taqlidni bildiradi — holatga taqlid so'zlar.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda modal so'z qatnashgan?",
+      "options": [
+        "Ey, do'stim, sabr qil.",
+        "Ehtimol, ertaga qor yog'ar.",
+        "Qushlar chug'ur-chug'ur sayrardi.",
+        "Ertaga bu yerga faqat sen kelasan."
+      ],
+      "answer": 1,
+      "explanation": "«Ehtimol» — so'zlovchining fikrga taxmin munosabatini bildiruvchi modal so'z.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda modal so'z so'zlovchining fikrga gumon, taxmin munosabatini bildirgan?",
+      "options": [
+        "Albatta, men ertaga sizga kelaman.",
+        "Afsuski, u bugun bizga kelmadi.",
+        "Aftidan, ular kech qolishadi.",
+        "Shubhasiz, bu juda to'g'ri qaror."
+      ],
+      "answer": 2,
+      "explanation": "«Aftidan» — gumon, taxmin bildiruvchi modal so'z; albatta, shubhasiz — ishonch (qat'iylik), afsuski — afsus munosabatini bildiradi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda taqlid so'zdan yasalgan fe'l qatnashgan?",
+      "options": [
+        "Eshik g'ich-g'ich ochildi.",
+        "Eshik sekin ochildi.",
+        "Voy, eshik ochilib ketdi!",
+        "Eshik sekin g'ichirladi."
+      ],
+      "answer": 3,
+      "explanation": "«G'ichirladi» — «g'ichir» taqlid so'zidan yasalgan fe'l; «g'ich-g'ich» — taqlid so'zning o'zi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Afsuski poyezd, ketib qoldi.",
+        "Afsuski, poyezd ketib qoldi.",
+        "Afsuski poyezd ketib qoldi.",
+        "Afsuski poyezd ketib, qoldi."
+      ],
+      "answer": 1,
+      "explanation": "«Afsuski» — modal so'z, gapning boshqa bo'laklaridan vergul bilan ajratiladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat modal so'zlar berilgan?",
+      "options": [
+        "albatta, shubhasiz, ehtimol, aftidan",
+        "ura, voy, ey, hoy, ehe, uh",
+        "taq-tuq, yalt-yalt, g'ing, shiq",
+        "albatta, oh, ehtimol, shaq-shuq"
+      ],
+      "answer": 0,
+      "explanation": "Albatta, shubhasiz, ehtimol, aftidan — modal so'zlar; oh, ura, voy, ey, hoy — undov; taq-tuq, yalt-yalt — taqlid.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda undov so'z buyruq-xitob (chaqiriq) ma'nosida qo'llangan?",
+      "options": [
+        "Hoy, yigitlar, bu yoqqa qarang!",
+        "Ura, nihoyat ta'til boshlandi!",
+        "Voy, bugun havo qanday sovuq!",
+        "Oh, qanday ajoyib manzara!"
+      ],
+      "answer": 0,
+      "explanation": "«Hoy» — kimnidir chaqirish, diqqatini tortish uchun ishlatiladigan buyruq-xitob undovi; oh, voy, ura — his-hayajon undovlari.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Darhaqiqat, sen haq ekansan» gapidagi «darhaqiqat» so'zi qaysi turkumga mansub va qanday ma'no bildiradi?",
+      "options": [
+        "Modal so'z; fikrning to'g'riligini tasdiqlaydi",
+        "Undov so'z; kuchli his-hayajonni ifodalaydi",
+        "Ravish; harakatning bajarilish holatini bildiradi",
+        "Yuklama; so'roq ma'nosini kuchaytiradi"
+      ],
+      "answer": 0,
+      "explanation": "«Darhaqiqat» — modal so'z, so'zlovchi fikrning haqiqatligini tasdiqlaydi va vergul bilan ajratiladi.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

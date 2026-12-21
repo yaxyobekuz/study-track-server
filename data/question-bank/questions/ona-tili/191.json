@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 191,
+  "topicName": "Amaliy: test yechish strategiyasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Imtihon 150 daqiqa: 35 ta yopiq va 10 ta ochiq savol. O'quvchi ochiq savollarga 60 daqiqa, yakuniy tekshirishga 10 daqiqa ajratdi. Bitta yopiq savolga o'rtacha qancha vaqt qoladi?",
+      "options": [
+        "taxminan 1,7 daqiqa",
+        "taxminan 3 daqiqa",
+        "taxminan 2,3 daqiqa",
+        "taxminan 4,3 daqiqa"
+      ],
+      "answer": 2,
+      "explanation": "150 − 60 − 10 = 80 daqiqa; 80 : 35 ≈ 2,3 daqiqa.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Savol: \"Qaysi qatorda imlo xatosi YO'Q?\" Savoldagi inkor so'zini e'tiborsiz qoldirgan o'quvchi odatda qanday xato qiladi?",
+      "options": [
+        "Javob varaqasida savol raqamini adashtiradi",
+        "Xatosi bor qatorni izlab, uni javob deb belgilaydi",
+        "Barcha qatorlarni to'g'ri deb hisoblaydi",
+        "Savolni ochiq savol deb o'ylab, javobni yozadi"
+      ],
+      "answer": 1,
+      "explanation": "Inkor so'zi (YO'Q, EMAS) savol shartini teskariga aylantiradi; uni o'tkazib yuborgan o'quvchi aksincha javobni tanlaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mashq sharti: yopiq savolda noto'g'ri javob uchun ball ayrilmaydi, vaqt esa cheklangan. Ikki variant aniq noto'g'ri, qolgan ikkitasi orasida ikkilanyapsiz. Eng to'g'ri harakat qaysi?",
+      "options": [
+        "Ikkisidan qoidaga mosrog'ini belgilab, savolni belgilab qo'yish va keyin qaytish",
+        "Savolni javobsiz qoldirib, imtihon oxirida vaqt qolsa qaytadan o'ylab ko'rish",
+        "Shu savolda javob aniq bo'lmaguncha 10 daqiqagacha o'tirish",
+        "To'rtta variant orasidan tavakkal bittasini belgilash"
+      ],
+      "answer": 0,
+      "explanation": "Ball ayrilmasa, javobsiz qoldirish foydasiz; ikki variantdan biri tanlansa ehtimol 50%, belgi esa keyin qaytishga imkon beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi ish tartibi 150 daqiqani eng samarali taqsimlaydi?",
+      "options": [
+        "Savollarni ketma-ket yechish va qiyin savolni to'liq yechmaguncha keyingisiga hech o'tmaslik",
+        "Avval eng qiyin savollarni, keyin osonlarini yechish",
+        "Faqat ochiq savollarni yechib, yopiqlarni oxirgi 10 daqiqaga qoldirish",
+        "Avval ishonchli savollarni tez yechib, qiyinlarini belgilash va oxirida ularga qaytish"
+      ],
+      "answer": 3,
+      "explanation": "Oson savollar ballini avval kafolatlash va qiyinlarga qolgan vaqtni sarflash vaqt yo'qotishning oldini oladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn bo'yicha savol: \"Muallif fikriga ko'ra, ...\". Qaysi yondashuv to'g'ri javobni topishga olib keladi?",
+      "options": [
+        "O'zingizning shu masaladagi fikringizga eng yaqin variantni tanlash",
+        "Matndagi so'zlarni eng ko'p takrorlagan variantni tanlash",
+        "Har bir variantni matndagi tegishli jumla bilan solishtirib, dalili bor variantni tanlash",
+        "Eng uzun va batafsil yozilgan variantni tanlash"
+      ],
+      "answer": 2,
+      "explanation": "Javob matnga tayanishi kerak; matn so'zlarini takrorlovchi variant ko'pincha tuzoq, shaxsiy fikr esa muallif fikri emas.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ochiq savol: \"Gapdagi ravishdoshni yozing: 'Ukam darsini tugatib, hovliga chiqdi.'\" Javob qanday yozilishi to'g'ri?",
+      "options": [
+        "tugatib",
+        "tugat",
+        "darsini tugatib",
+        "tugatib chiqdi"
+      ],
+      "answer": 0,
+      "explanation": "So'ralgan bitta so'z — -ib qo'shimchali ravishdosh \"tugatib\"; ortiqcha so'z qo'shilsa javob noto'g'ri hisoblanadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi 35 ta yopiq savolga har biriga o'rtacha 2 daqiqa, yakuniy tekshirishga 15 daqiqa ajratdi. 150 daqiqalik imtihonda 10 ta ochiq savolning har biriga o'rtacha necha daqiqa qoladi?",
+      "options": [
+        "8 daqiqa",
+        "6,5 daqiqa",
+        "5 daqiqa",
+        "7,5 daqiqa"
+      ],
+      "answer": 1,
+      "explanation": "35 · 2 = 70; 150 − 70 − 15 = 65 daqiqa; 65 : 10 = 6,5 daqiqa.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Imtihon tugashiga 10 daqiqa qoldi, barcha savollar yechilgan. Qaysi ish eng foydali?",
+      "options": [
+        "Barcha yopiq savollarni boshidan qaytadan yechib chiqib, javoblarni kerak bo'lsa o'zgartirish",
+        "Birinchi taassurot bilan belgilangan javoblarni sababsiz almashtirish",
+        "Qoralamaga yangi misollar yozib, mashq qilish",
+        "Javob varaqasidagi belgilar savol raqamlariga mosligini va ochiq javoblar imlosini tekshirish"
+      ],
+      "answer": 3,
+      "explanation": "Oxirgi daqiqalarda texnik xatolar (raqam siljishi, imlo) tekshiriladi; asossiz javob almashtirish ko'pincha ball yo'qotadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi 35 ta yopiq savoldan 20 tasini 40 daqiqada yechdi, qolgan 15 tasi qiyinroq. U ochiq savollarga 50 daqiqa, tekshirishga 10 daqiqa qoldirmoqchi (jami 150 daqiqa). Qolgan har bir yopiq savolga o'rtacha qancha vaqt ajrata oladi?",
+      "options": [
+        "taxminan 3,3 daqiqa",
+        "4 daqiqa",
+        "taxminan 2,7 daqiqa",
+        "taxminan 6,7 daqiqa"
+      ],
+      "answer": 0,
+      "explanation": "150 − 40 − 50 − 10 = 50 daqiqa; 50 : 15 ≈ 3,3 daqiqa.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ochiq savol: \"Gapdagi barcha sifatlarni yozing: 'Keng va yorug' xonada yangi stol turardi.'\" To'g'ri javobni toping.",
+      "options": [
+        "keng, yorug'",
+        "keng, yorug', yangi",
+        "keng, yorug', yangi, xonada",
+        "yorug', yangi"
+      ],
+      "answer": 1,
+      "explanation": "Sifatlar — keng, yorug', yangi; \"xonada\" — ot. Ochiq savolda bitta sifat tushib qolsa ham javob to'liq emas.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

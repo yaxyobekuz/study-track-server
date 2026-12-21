@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 128,
+  "topicName": "Gapirish: Asking for and giving information; Gadgets. | Exam success: Information exchange.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You want to know the price of a tablet in a shop. What do you ask?",
+      "options": [
+        "How much is this tablet?",
+        "How many is this tablet?",
+        "What much is this tablet?",
+        "How much are this tablet?"
+      ],
+      "answer": 0,
+      "explanation": "Narx so'rash: How much is...? (birlik).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___?\nB: It's black and silver.",
+      "options": [
+        "What is it colour",
+        "What colour is it",
+        "How colour is it",
+        "Which is colour it"
+      ],
+      "answer": 1,
+      "explanation": "Rang so'rash: What colour is it?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Can your new phone take good photos?\nB: ___",
+      "options": [
+        "Yes, it does. The camera is great.",
+        "Yes, it is. The camera is great.",
+        "Yes, it can. The camera is great.",
+        "Yes, it can takes great photos."
+      ],
+      "answer": 2,
+      "explanation": "Can savoliga qisqa javob: Yes, it can.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Information exchange. Your partner has information about a gadget. You want to know what it is used for. What do you ask?",
+      "options": [
+        "What do it does?",
+        "What can it to do?",
+        "What it can do?",
+        "What can you do with it?"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri savol tartibi: What can you do with it? (can egadan oldin).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: How old is your laptop?\nB: ___",
+      "options": [
+        "It is three year old.",
+        "It has three years.",
+        "It's about three years old.",
+        "It's old three years."
+      ],
+      "answer": 2,
+      "explanation": "Yosh haqida: It's ... years old (has emas).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You don't understand the information your partner says. What is the best thing to say?",
+      "options": [
+        "Sorry, can you repeat that, please?",
+        "What? Speak!",
+        "No. Again.",
+        "I understand, thanks."
+      ],
+      "answer": 0,
+      "explanation": "Xushmuomala tarzda takrorlashni so'rash: Sorry, can you repeat that, please?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the gadget card.\n\"SmartWatch X: £79, blue or black, battery: 2 days, can count your steps.\"\nA: How long does the battery last?\nB: ___",
+      "options": [
+        "£79.",
+        "Blue or black.",
+        "It counts your steps.",
+        "Two days."
+      ],
+      "answer": 3,
+      "explanation": "Batareya qancha ishlashi so'ralgan — kartada: 2 days.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question has a mistake?",
+      "options": [
+        "Where can you buy it?",
+        "Where you can buy it?",
+        "How much does it cost?",
+        "What colour is it?"
+      ],
+      "answer": 1,
+      "explanation": "Savolda can egadan oldin turadi: Where can you buy it?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the answer and choose the correct question.\nB: \"It costs fifty pounds and you can buy it online.\"",
+      "options": [
+        "How much is it and where can I buy it?",
+        "What colour is it and how old is it?",
+        "How big is it and can it take photos?",
+        "Who has it and when do you use it?"
+      ],
+      "answer": 0,
+      "explanation": "Javob narx va qayerdan sotib olish haqida — mos savol: How much...? where can I buy it?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Information exchange. Student A: \"My gadget is small. You can listen to music with it, but you can't make phone calls.\" Which gadget is it?",
+      "options": [
+        "A mobile phone",
+        "A printer",
+        "An MP3 player",
+        "A desktop computer"
+      ],
+      "answer": 2,
+      "explanation": "Kichik, musiqa tinglanadi, qo'ng'iroq qilib bo'lmaydi — MP3 player.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

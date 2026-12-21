@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1046,
+  "topicName": "Format; multiple choice; note-taking",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"I was going to take the train, but it was cancelled, so in the end my brother drove me.\"\nHow did the speaker travel?",
+      "options": [
+        "By train",
+        "By bus",
+        "By car",
+        "On foot"
+      ],
+      "answer": 2,
+      "explanation": "Poyezd bekor bo'lgan, oxir-oqibat akasi mashinada olib borgan — 'in the end' kalit ibora.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"The meeting was originally at nine, then moved to ten, but we've just been told it'll start at half past ten.\"\nWhen will the meeting start?",
+      "options": [
+        "9:00",
+        "10:30",
+        "10:00",
+        "9:30"
+      ],
+      "answer": 1,
+      "explanation": "Oxirgi o'zgarish — 'half past ten' (10:30); oldingi vaqtlar chalg'ituvchi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In multiple-choice listening, why should you read the questions and options before the audio starts?",
+      "options": [
+        "To know what information to listen for",
+        "To write the answers before hearing anything",
+        "To translate every option into your language",
+        "To count how many words each option has"
+      ],
+      "answer": 0,
+      "explanation": "Savollarni oldindan o'qish nimani tinglash kerakligini bildiradi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "While taking notes, a student writes: \"price ↑ b/c demand ↑\". What does this note mean?",
+      "options": [
+        "The price fell without any demand.",
+        "The price and demand both fell.",
+        "Demand rose because the price fell.",
+        "The price rose because demand rose."
+      ],
+      "answer": 3,
+      "explanation": "↑ — oshdi, b/c — because: narx talab oshgani uchun oshdi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Most students think the library is the best place to revise, but I actually find the café quieter in the mornings.\"\nWhere does the speaker prefer to study in the mornings?",
+      "options": [
+        "In the library",
+        "At the café",
+        "At home",
+        "In the classroom"
+      ],
+      "answer": 1,
+      "explanation": "Ko'pchilik kutubxonani aytadi, lekin so'zlovchi o'zi kafeni afzal ko'radi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The audio in the Listening section is played twice. What is the most useful thing to do during the second listening?",
+      "options": [
+        "Start reading the next part's questions",
+        "Check and confirm the answers chosen the first time",
+        "Stop listening and rest",
+        "Rewrite all the questions on the paper"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi tinglashda birinchi marta tanlangan javoblar tekshiriladi va tasdiqlanadi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"I wouldn't say the course was cheap, and the timetable wasn't ideal, but the teachers made it worth every penny.\"\nWhat is the speaker's overall opinion of the course?",
+      "options": [
+        "It was too expensive to be worth it.",
+        "The timetable was its best feature.",
+        "It was good value because of the teachers.",
+        "It was cheap but badly taught."
+      ],
+      "answer": 2,
+      "explanation": "'Worth every penny' — o'qituvchilar tufayli pulga arziydi; kamchiliklar 'but' dan oldin.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Sam suggested a picnic, and Lucy wanted the cinema, but since it's going to rain, we agreed on Lucy's idea.\"\nWhat will they do?",
+      "options": [
+        "Have a picnic",
+        "Stay at home",
+        "Go to a museum",
+        "Go to the cinema"
+      ],
+      "answer": 3,
+      "explanation": "Yomg'ir sababli Lyusining taklifiga, ya'ni kinoga kelishilgan.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Tickets are twelve pounds for adults, but students pay half, and I've got my student card.\"\nHow much will the speaker pay?",
+      "options": [
+        "£6",
+        "£12",
+        "£24",
+        "£2"
+      ],
+      "answer": 0,
+      "explanation": "Talabalar yarmini to'laydi: 12/2 = 6 funt.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At the end of the Listening section, a student transfers answers to the answer sheet. Which mistake would lose a mark even if the answer was heard correctly?",
+      "options": [
+        "Writing the answer in capital letters",
+        "Writing the answer next to the wrong question number",
+        "Using a pencil as instructed",
+        "Checking spelling before transferring"
+      ],
+      "answer": 1,
+      "explanation": "Javob noto'g'ri raqam qatoriga ko'chirilsa, to'g'ri eshitilgan bo'lsa ham hisobga olinmaydi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    }
+  ]
+}

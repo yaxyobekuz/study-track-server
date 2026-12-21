@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 591,
+  "topicName": "Yozish: A film review; An art poster. | Exam success: Following the instructions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which paragraph plan is typical for a film review?",
+      "options": [
+        "title and type of film → short plot → opinion of acting → recommendation",
+        "recommendation → title → the ending explained → actors' birthdays",
+        "plot of the ending → list of all actors → cinema prices → title",
+        "opinion → opinion → opinion → title of the film at the end"
+      ],
+      "answer": 0,
+      "explanation": "Sharh odatda film nomi/janri, qisqa syujet, fikr (aktyorlar, effektlar) va tavsiya bilan tuziladi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a film review, which tense do writers usually use to summarise the plot?",
+      "options": [
+        "past perfect",
+        "present simple",
+        "future continuous",
+        "present perfect continuous"
+      ],
+      "answer": 1,
+      "explanation": "Syujet sharhda odatda present simple bilan bayon qilinadi: The film tells the story of...",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the review: \"The ___ is brilliant – every actor is completely convincing.\"",
+      "options": [
+        "plot",
+        "soundtrack",
+        "cast",
+        "setting"
+      ],
+      "answer": 2,
+      "explanation": "\"Cast\" — filmdagi barcha aktyorlar; ishonarli o'yin aktyorlarga tegishli.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most suitable way to end a film review?",
+      "options": [
+        "The film started at eight o'clock in the evening.",
+        "My cousin is also called Tom.",
+        "Then the hero opens the door.",
+        "If you enjoy thrillers, don't miss it!"
+      ],
+      "answer": 3,
+      "explanation": "Sharh oxirida o'quvchiga tavsiya beriladi; qolganlari tavsiya emas.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a poster for an art exhibition. Which information is essential?",
+      "options": [
+        "the dates, the place and the opening times",
+        "the artist's favourite food and pets",
+        "the full history of every single painting shown",
+        "the plot of the artist's favourite film"
+      ],
+      "answer": 0,
+      "explanation": "Poster o'quvchiga qachon va qayerga kelishni aniq aytishi kerak.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence should a good film review NOT include?",
+      "options": [
+        "The film is set in a small town in the 1950s.",
+        "The special effects are impressive, but the music is dull.",
+        "In the final scene we discover the detective is the killer.",
+        "It is a fast-moving thriller directed by a young director."
+      ],
+      "answer": 2,
+      "explanation": "Sharh oxirgi sirni ochib qo'ymasligi kerak (spoiler); qolganlari oddiy sharh ma'lumotlari.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Task: \"Write a film review (120–150 words). Say what the film is about, what you liked or didn't like, and whether you recommend it.\" A student wrote 140 words about the plot and the acting. What is missing?",
+      "options": [
+        "a description of the plot",
+        "the correct number of words",
+        "an opinion about the acting",
+        "a recommendation to the reader"
+      ],
+      "answer": 3,
+      "explanation": "Talabada uchta nuqta bor; syujet va aktyorlar haqida yozilgan, lekin tavsiya berilmagan — ko'rsatmani to'liq bajarmagan.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Posters often use imperatives to speak directly to the reader. Which line for a school art week poster contains an imperative?",
+      "options": [
+        "Visitors are invited to the exhibition in the hall.",
+        "Join us and paint the walls of our school!",
+        "Everyone will be able to see the new pictures.",
+        "We hope that you will enjoy our art week."
+      ],
+      "answer": 1,
+      "explanation": "Imperative (buyruq shakli) — \"Join us and paint...\"; qolganlari oddiy darak yoki majhul gaplar.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence for a film review.",
+      "options": [
+        "Although the effects are impressive, the dialogue is weak.",
+        "Despite the effects are impressive, the dialogue is rather weak.",
+        "Although the impressive effects, the dialogue is rather weak.",
+        "However the effects are impressive, the dialogue is rather weak."
+      ],
+      "answer": 0,
+      "explanation": "\"Although\" dan keyin to'liq gap keladi; \"despite\" dan keyin ot/-ing, \"however\" esa gaplarni bunday bog'lamaydi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The task says: \"Write a film review for your school magazine.\" Which opening follows the instructions best?",
+      "options": [
+        "Dear Sir or Madam, I am writing to complain about...",
+        "Hi Mum, just a quick note before I leave...",
+        "Looking for a great film this weekend? Then read on!",
+        "Chapter 1: It was a dark and stormy night..."
+      ],
+      "answer": 2,
+      "explanation": "Maktab jurnali o'quvchilari uchun sharh qiziqarli savol bilan ochiladi; shikoyat xati, shaxsiy xat va hikoya janriga mos emas.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

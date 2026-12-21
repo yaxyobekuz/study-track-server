@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 858,
+  "topicName": "Yozish: A report; Researching and presenting a product. | Exam success: Reports.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most appropriate way to begin a report for an international research company?",
+      "options": [
+        "Hi everyone! Let me tell you all about fashion here.",
+        "The aim of this report is to outline current teenage fashion trends.",
+        "Looking for the latest styles? Look no further than the shops in my town!",
+        "Dear Sir or Madam, I am writing to complain about fashion."
+      ],
+      "answer": 1,
+      "explanation": "Hisobot \"The aim/purpose of this report is to outline ...\" bilan boshlanadi; boshqalari maqola, norasmiy yoki shikoyat xati uslubi.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature should you AVOID in a formal report?",
+      "options": [
+        "headings for each section",
+        "passive and impersonal structures",
+        "contractions such as 'don't' and 'it's'",
+        "linkers such as 'Moreover' and 'Consequently'"
+      ],
+      "answer": 2,
+      "explanation": "Writing bank: rasmiy hisobotda qisqartmalar (contractions) ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best phrase to begin the final section of a report.\n\"______, I would recommend that advertisers use more realistic models.\"",
+      "options": [
+        "All things considered",
+        "Imagine",
+        "If fashion is more your scene",
+        "To begin with"
+      ],
+      "answer": 0,
+      "explanation": "\"All things considered\" — hisobotni yakunlovchi ibora; boshqalari maqola uslubi yoki boshlanish uchun.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best formal version of this note for a report?\n\"Lots of teenagers think adverts are fake.\"",
+      "options": [
+        "Loads of teens reckon that ads are totally fake.",
+        "Lots of teenagers are thinking adverts are fake.",
+        "A considerable number of teenager considers adverts fake.",
+        "A considerable number of teenagers consider adverts unrealistic."
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy lug'at (a considerable number of, consider, unrealistic) va to'g'ri moslashuv (teenagers consider); C variantda ot birlikda — xato.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence with an impersonal structure suitable for a report.\n\"It ______ that young people spend over three hours a day online.\"",
+      "options": [
+        "is estimated",
+        "estimates",
+        "has estimated",
+        "is estimating"
+      ],
+      "answer": 0,
+      "explanation": "Impersonal struktura: It + be + past participle + that; hisobotga rasmiylik va masofa beradi.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"______ of the students surveyed said they buy clothes online.\"",
+      "options": [
+        "The most",
+        "Most",
+        "Almost",
+        "Mostly"
+      ],
+      "answer": 1,
+      "explanation": "\"Most of the + ko'plik ot\"; \"the most of\", \"almost of\", \"mostly of\" noto'g'ri.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linker.\n\"Online adverts are cheap to produce. ______, many small companies now prefer them to TV commercials.\"",
+      "options": [
+        "However",
+        "Consequently",
+        "Although",
+        "In contrast"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi gap birinchisining natijasi — consequence linker: Consequently.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The task asks you to (1) outline popular styles, (2) explain how important fashion is for teenagers, and (3) recommend improvements to the fashion industry. Which plan of section headings fits the task best?",
+      "options": [
+        "Introduction – My favourite clothes – A shopping trip – Conclusion",
+        "Introduction – Prices of clothes – Famous fashion designers – Advertising history",
+        "Introduction – Current trends – The importance of fashion – Recommendations",
+        "Current trends – Recommendations – Introduction – A personal story"
+      ],
+      "answer": 2,
+      "explanation": "Hisobot topshiriqdagi uchta bandni tartib bilan, sarlavhalar ostida yoritishi kerak: kirish, trendlar, ahamiyati, tavsiyalar.",
+      "source": "Gateway B2+ SB p.92–93"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are presenting your research on where your trainers are made. Which sentence is most suitable for the 'findings' section of a written report?",
+      "options": [
+        "I totally love these trainers, they're amazing!",
+        "Guess where these trainers are made? You will never ever guess the right answer!",
+        "Trainers are cool, aren't they? Everyone has some.",
+        "The research shows the trainers are designed in Germany but made in Vietnam."
+      ],
+      "answer": 3,
+      "explanation": "Findings bo'limi faktlarni neytral, rasmiy uslubda beradi; qolganlari hissiy va norasmiy.",
+      "source": "Gateway B2+ SB p.89"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are writing a report for the school student council (your peers) instead of for a company. According to the Exam success advice, how should the style change?",
+      "options": [
+        "It can be slightly more relaxed in tone but should still inform the reader.",
+        "It should use slang and jokes to keep readers interested.",
+        "It should become a personal story told in the past tense.",
+        "It must stay exactly as formal as a report that is written for a company."
+      ],
+      "answer": 0,
+      "explanation": "Exam success: tengdoshlar uchun hisobot biroz kamroq rasmiy bo'ladi, lekin baribir ma'lumot beruvchi bo'lib qoladi.",
+      "source": "Gateway B2+ SB p.92–93"
+    }
+  ]
+}

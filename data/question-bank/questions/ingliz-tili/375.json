@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 375,
+  "topicName": "Grammatika: some, any, much, many, a lot (of), a few, a little.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"I can't help you with your project this week — I have very ___ free time.\"",
+      "options": [
+        "a few",
+        "many",
+        "little",
+        "few"
+      ],
+      "answer": 2,
+      "explanation": "'Time' sanalmaydigan ot, 'very little' — juda oz (deyarli yo'q) ma'nosida.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"There aren't ___ students in our class who speak Chinese.\"",
+      "options": [
+        "many",
+        "little",
+        "a little",
+        "much"
+      ],
+      "answer": 0,
+      "explanation": "'Students' sanaladigan ko'plikdagi ot, inkor gapda 'many' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"We've got ___ fresh bread for lunch today.\"",
+      "options": [
+        "a few",
+        "many",
+        "any",
+        "some"
+      ],
+      "answer": 3,
+      "explanation": "Darak gapda 'some' ishlatiladi; 'any' darak gapda bunday ma'noda kelmaydi, 'a few/many' esa sanalmaydigan 'bread' bilan ishlatilmaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She hasn't much of experience, but she has little of useful contacts.",
+        "She doesn't have much experience, but she has a few useful contacts.",
+        "She doesn't have much experience, but she has a little useful contacts.",
+        "She doesn't have many experience, but she has a few useful contacts."
+      ],
+      "answer": 1,
+      "explanation": "'Experience' (tajriba) sanalmaydi — 'much'; 'contacts' sanaladi — 'a few'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"I know ___ words in Japanese, so I can say hello and thank you.\"",
+      "options": [
+        "a few",
+        "much",
+        "few",
+        "a little"
+      ],
+      "answer": 0,
+      "explanation": "'Words' sanaladi; 'a few' — bir nechta (yetarli), 'few' esa 'deyarli yo'q' ma'nosini beradi va 'so I can...' ga zid.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option: \"Unfortunately, ___ tourists visit our town in winter, so most hotels close.\"",
+      "options": [
+        "little",
+        "a few",
+        "a little",
+        "few"
+      ],
+      "answer": 3,
+      "explanation": "'Unfortunately' va mehmonxonalar yopilishi salbiy ma'no — 'few' (juda oz, yetarli emas); 'tourists' sanalgani uchun 'little' emas.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"How ___ languages does your teacher speak?\"",
+      "options": [
+        "few",
+        "lot",
+        "many",
+        "much"
+      ],
+      "answer": 2,
+      "explanation": "Sanaladigan ko'plikdagi ot bilan son so'ralganda 'How many' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"We've got (A) a lot of homework, but we haven't got (B) many information about (C) the project, so we need (D) some help.\"",
+      "options": [
+        "C — the project",
+        "B — many information",
+        "D — some help",
+        "A — a lot of homework"
+      ],
+      "answer": 1,
+      "explanation": "'Information' sanalmaydigan ot, 'much information' bo'lishi kerak.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"There isn't ___ milk left, so I'll buy some on my way home.\"",
+      "options": [
+        "a few",
+        "many",
+        "some",
+        "any"
+      ],
+      "answer": 3,
+      "explanation": "Inkor gapda sanalmaydigan ot bilan 'any' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of sentences is BOTH correct?",
+      "options": [
+        "There's a little sugar. / There are a few eggs.",
+        "There's a few sugar. / There are a little eggs.",
+        "There's a few sugar. / There are a few eggs.",
+        "There's a little sugar. / There are a little eggs."
+      ],
+      "answer": 0,
+      "explanation": "'A little' sanalmaydigan ot (sugar) bilan, 'a few' sanaladigan ko'plik (eggs) bilan ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

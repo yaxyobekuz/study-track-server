@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 101,
+  "topicName": "Matnli masalalar (2-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Mahsulot narxi avval 20% ga oshirildi, so'ng yangi narx 20% ga kamaytirildi. Dastlabki narxga nisbatan narx qanday o'zgardi?",
+      "options": [
+        "4% ga oshdi",
+        "o'zgarmadi",
+        "2% ga kamaydi",
+        "4% ga kamaydi"
+      ],
+      "answer": 3,
+      "explanation": "Narx 1,2 · 0,8 = 0,96 marta o'zgardi, ya'ni 4% ga kamaydi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "200 g 15% li va 300 g 10% li tuz eritmalari aralashtirildi. Hosil bo'lgan eritmadagi tuz konsentratsiyasini toping.",
+      "options": [
+        "25%",
+        "12,5%",
+        "12%",
+        "11%"
+      ],
+      "answer": 2,
+      "explanation": "Tuz: 30 + 30 = 60 g, eritma 500 g; 60/500 = 0,12 = 12%.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ota 40 yoshda, o'g'li 10 yoshda. Necha yildan keyin ota o'g'lidan 2 marta katta bo'ladi?",
+      "options": [
+        "30 yildan keyin",
+        "20 yildan keyin",
+        "15 yildan keyin",
+        "10 yildan keyin"
+      ],
+      "answer": 1,
+      "explanation": "40 + x = 2(10 + x) ⇒ x = 20. Tekshirish: 60 = 2 · 30.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tarkibida 30% mis bo'lgan 20 kg qotishmaga necha kg sof mis qo'shilsa, misning ulushi 44% bo'ladi?",
+      "options": [
+        "5 kg",
+        "6 kg",
+        "4 kg",
+        "2,8 kg"
+      ],
+      "answer": 0,
+      "explanation": "(6 + x)/(20 + x) = 0,44 ⇒ 6 + x = 8,8 + 0,44x, 0,56x = 2,8, x = 5 kg.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bankka yillik 10% murakkab foiz bilan 5 000 000 so'm qo'yildi. 2 yildan keyin hisobda qancha pul bo'ladi?",
+      "options": [
+        "6 000 000 so'm",
+        "5 500 000 so'm",
+        "6 100 000 so'm",
+        "6 050 000 so'm"
+      ],
+      "answer": 3,
+      "explanation": "5 000 000 · 1,1^2 = 5 000 000 · 1,21 = 6 050 000 so'm.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tovar narxi 25% ga arzonlashtirilgandan keyin 900 000 so'm bo'ldi. Tovarning dastlabki narxini toping.",
+      "options": [
+        "1 200 000 so'm",
+        "1 175 000 so'm",
+        "1 125 000 so'm",
+        "1 000 000 so'm"
+      ],
+      "answer": 0,
+      "explanation": "Yangi narx dastlabkining 75% i: x · 0,75 = 900 000 ⇒ x = 1 200 000 so'm (1 125 000 — 900 000 ga 25% qo'shishdagi xato).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yangi uzilgan qo'ziqorinning 90% i suv, quritilganiniki esa 12% i suv. 22 kg yangi qo'ziqorindan necha kg quritilgan qo'ziqorin olinadi?",
+      "options": [
+        "3 kg",
+        "2,5 kg",
+        "2,2 kg",
+        "2,64 kg"
+      ],
+      "answer": 1,
+      "explanation": "Quruq modda 22 · 0,1 = 2,2 kg o'zgarmaydi va quritilganning 88% ini tashkil etadi: 2,2/0,88 = 2,5 kg.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A son B sondan 25% ga katta. B son A sondan necha foiz kichik?",
+      "options": [
+        "80% ga",
+        "75% ga",
+        "25% ga",
+        "20% ga"
+      ],
+      "answer": 3,
+      "explanation": "A = 1,25B ⇒ B = A/1,25 = 0,8A, ya'ni B son A dan 20% ga kichik.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "720 000 so'm ikki kishi o'rtasida 3 : 5 nisbatda taqsimlandi. Katta ulush qancha?",
+      "options": [
+        "270 000 so'm",
+        "432 000 so'm",
+        "450 000 so'm",
+        "400 000 so'm"
+      ],
+      "answer": 2,
+      "explanation": "Jami 3 + 5 = 8 ulush, bir ulush 90 000 so'm; katta ulush 5 · 90 000 = 450 000 so'm.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ona va qizining yoshlari yig'indisi 50 ga teng. 5 yil oldin ona qizidan 4 marta katta edi. Ona hozir necha yoshda?",
+      "options": [
+        "37 yoshda",
+        "13 yoshda",
+        "35 yoshda",
+        "40 yoshda"
+      ],
+      "answer": 0,
+      "explanation": "Qizi d yoshda: (50 − d) − 5 = 4(d − 5) ⇒ 45 − d = 4d − 20, d = 13; ona 50 − 13 = 37 yoshda.",
+      "source": "IDC 2"
+    }
+  ]
+}

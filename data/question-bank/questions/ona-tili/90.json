@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 90,
+  "topicName": "To'ldiruvchi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Ukam xatni pochtaga tashladi' gapidagi bevosita to'ldiruvchini toping.",
+      "options": [
+        "ukam",
+        "pochtaga",
+        "xatni",
+        "tashladi"
+      ],
+      "answer": 2,
+      "explanation": "Bevosita to'ldiruvchi tushum kelishigida kelib, nimani? so'rog'iga javob beradi: xatni tashladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Onam menga yangi ko'ylak sovg'a qildi' gapidagi bilvosita to'ldiruvchi qaysi?",
+      "options": [
+        "onam",
+        "menga",
+        "ko'ylak",
+        "yangi"
+      ],
+      "answer": 1,
+      "explanation": "Menga — jo'nalish kelishigida, kimga? so'rog'iga javob beradi, bilvosita to'ldiruvchi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'makchi bilan ifodalangan to'ldiruvchi bor?",
+      "options": [
+        "Biz yozda sayohat qildik.",
+        "Biz uzoq sayohat qildik.",
+        "Biz sayohatni yaxshi ko'ramiz.",
+        "Biz do'stlarimiz bilan sayohat qildik."
+      ],
+      "answer": 3,
+      "explanation": "'Do'stlarimiz bilan' — kim bilan? so'rog'iga javob beruvchi, ko'makchili bilvosita to'ldiruvchi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Opam kitob o'qiyapti' gapidagi 'kitob' so'zi qaysi gap bo'lagi?",
+      "options": [
+        "belgisiz tushum kelishigidagi bevosita to'ldiruvchi",
+        "bosh kelishikdagi ega",
+        "jo'nalish kelishigidagi bilvosita to'ldiruvchi",
+        "bosh kelishikdagi kesim"
+      ],
+      "answer": 0,
+      "explanation": "Kitob — nimani? so'rog'iga javob beradi, tushum kelishigi qo'shimchasi tushib qolgan (belgisiz) bevosita to'ldiruvchi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l bevosita to'ldiruvchini talab qila oladi?",
+      "options": [
+        "yozmoq",
+        "uxlamoq",
+        "kulmoq",
+        "yugurmoq"
+      ],
+      "answer": 0,
+      "explanation": "Bevosita to'ldiruvchi o'timli fe'llarga bog'lanadi: xat yozmoq; uxlamoq, kulmoq, yugurmoq o'timsiz fe'llar.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Talabalar ustozdan maslahat so'rashdi' gapidagi 'ustozdan' so'zi haqida to'g'ri fikrni toping.",
+      "options": [
+        "kimni? so'rog'iga javob beruvchi bevosita to'ldiruvchi",
+        "kim? so'rog'iga javob beruvchi ega",
+        "kimdan? so'rog'iga javob beruvchi bilvosita to'ldiruvchi",
+        "kimning? so'rog'iga javob beruvchi bo'lak"
+      ],
+      "answer": 2,
+      "explanation": "Ustozdan — chiqish kelishigida, kimdan? so'rog'iga javob beradi, demak bilvosita to'ldiruvchi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ustoz o'quvchilarga yangi mavzuni tushuntirdi' gapida nechta to'ldiruvchi bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 1,
+      "explanation": "O'quvchilarga (kimlarga? — bilvosita) va mavzuni (nimani? — bevosita) — 2 ta to'ldiruvchi; 'yangi' mavzuni aniqlab keladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'kitob' so'zi to'ldiruvchi vazifasida kelgan?",
+      "options": [
+        "Kitobning muqovasi yirtildi.",
+        "Kitob stol ustida turibdi.",
+        "Bu — yangi kitob.",
+        "Kitobni javonga qo'ydim."
+      ],
+      "answer": 3,
+      "explanation": "Kitobni — tushum kelishigida, nimani? so'rog'iga javob beradi; boshqa gaplarda u qaratqich, ega yoki kesim vazifasida.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Biz Vatan haqida qo'shiq kuyladik' gapidagi to'ldiruvchilar to'g'ri tahlil qilingan javobni toping.",
+      "options": [
+        "Vatan haqida — bevosita, qo'shiq — bilvosita",
+        "Vatan haqida — bilvosita, qo'shiq — bevosita",
+        "ikkalasi ham bevosita to'ldiruvchi",
+        "ikkalasi ham bilvosita to'ldiruvchi"
+      ],
+      "answer": 1,
+      "explanation": "'Vatan haqida' ko'makchi bilan kelgan (nima haqida?) — bilvosita; 'qo'shiq' belgisiz tushumda (nimani?) — bevosita.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bevosita to'ldiruvchi yo'q?",
+      "options": [
+        "Men unga to'liq ishonaman.",
+        "Men uni darhol tanidim.",
+        "U xat yozib tugatdi.",
+        "Biz bog'da daraxt ekdik."
+      ],
+      "answer": 0,
+      "explanation": "Ishonmoq o'timsiz fe'l, 'unga' jo'nalish kelishigidagi bilvosita to'ldiruvchi; qolgan gaplarda uni, xat, daraxt — bevosita to'ldiruvchi.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

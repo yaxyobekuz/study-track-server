@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 12,
+  "topicName": "Do'stni tasvirlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Lena is funny ___ she is very clever.",
+      "options": [
+        "but",
+        "and",
+        "or",
+        "so"
+      ],
+      "answer": 1,
+      "explanation": "Ikki ijobiy xususiyat qo'shiladi — \"and\"; \"but\" qarama-qarshilik uchun.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dan is very nice, ___ he isn't funny.",
+      "options": [
+        "and",
+        "or",
+        "too",
+        "but"
+      ],
+      "answer": 3,
+      "explanation": "\"but\" joins two contrasting ideas (nice / not funny).",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a text called \"My best friend\". Which is the best opening sentence?",
+      "options": [
+        "My best friend's name is Daniel.",
+        "He has a black dog too.",
+        "And he is very funny.",
+        "But he isn't tall."
+      ],
+      "answer": 0,
+      "explanation": "Matn do'stni tanishtirishdan boshlanadi; \"too\", \"and\", \"but\" bilan boshlangan gaplar davom gaplari.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes how a person LOOKS?",
+      "options": [
+        "He's very kind.",
+        "He's funny.",
+        "He has short brown hair.",
+        "He's clever."
+      ],
+      "answer": 2,
+      "explanation": "Tashqi ko'rinish — soch, ko'z, bo'y; kind, funny, clever — xarakter.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Correct this sentence: \"My friend is a girl very nice.\"",
+      "options": [
+        "My friend is a girl nice very.",
+        "My friend is very a nice girl.",
+        "My friend is a nice very girl.",
+        "My friend is a very nice girl."
+      ],
+      "answer": 3,
+      "explanation": "Tartib: a + very + sifat + ot.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen to Sam (text): \"My friend Ali is twenty. He's from Tashkent. He's a student, and he's very friendly.\"\nWhich question does Sam NOT answer?",
+      "options": [
+        "What's Ali's surname?",
+        "How old is Ali?",
+        "Where is Ali from?",
+        "What's Ali's job?"
+      ],
+      "answer": 0,
+      "explanation": "Yoshi, qayerdanligi va kasbi aytilgan, familiyasi esa aytilmagan.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about a friend is correct?",
+      "options": [
+        "Her name is Emma and she from England.",
+        "Her name Emma and she's from England.",
+        "Her name is Emma and she's from England.",
+        "Her name is Emma and her from England."
+      ],
+      "answer": 2,
+      "explanation": "Ikkala qismda ham \"to be\" kerak (name is, she's); \"her\" egalik olmoshi, fe'l o'rnida ishlatilmaydi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best way to improve this text?\n\"My friend is Bob. Bob is tall. Bob is funny.\"",
+      "options": [
+        "My friend is Bob. His tall and funny.",
+        "My friend is Bob. He's tall and funny.",
+        "My friend is Bob. He tall and funny.",
+        "My friend is Bob. Bob tall and Bob funny."
+      ],
+      "answer": 1,
+      "explanation": "Takror o'rniga olmosh (he's) va \"and\" ishlatiladi; \"His\" egalik, fe'l o'rnini bosmaydi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "She's eyes are blue.",
+        "She has long hair.",
+        "She's a very good friend.",
+        "She has a brother and a sister."
+      ],
+      "answer": 0,
+      "explanation": "Ot oldidan egalik olmoshi kerak: \"Her eyes are blue\"; \"She's\" = she is.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"My friend Jess is short and she has long red hair. Her sister Kim is tall, but she has short hair.\"\nWho is tall with short hair?",
+      "options": [
+        "Jess",
+        "Jess and Kim",
+        "Jess's brother",
+        "Kim"
+      ],
+      "answer": 3,
+      "explanation": "Matnda \"Kim is tall ... she has short hair\" deyilgan.",
+      "source": "New Headway Beginner, Unit 4"
+    }
+  ]
+}

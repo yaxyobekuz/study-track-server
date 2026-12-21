@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 724,
+  "topicName": "Grammatika: The passive; The passive – verbs with two objects.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The new bridge ___ next year.",
+      "options": [
+        "will build",
+        "is building",
+        "will be built",
+        "has built"
+      ],
+      "answer": 2,
+      "explanation": "Ko'prik o'zi qurmaydi — kelasi zamon passive: will be + V3.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The museum ___ at the moment, so it's closed to visitors.",
+      "options": [
+        "is being renovated",
+        "is renovating",
+        "has been renovate",
+        "was renovated"
+      ],
+      "answer": 0,
+      "explanation": "Hozir davom etayotgan jarayon, passive: is being + V3.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By the time the firefighters arrived, most of the forest ___.",
+      "options": [
+        "had destroyed",
+        "was destroying",
+        "has been destroyed",
+        "had been destroyed"
+      ],
+      "answer": 3,
+      "explanation": "O'tgan voqeadan oldin tugagan harakat, passive: had been + V3.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'They offered Maria a scholarship.' Choose the correct passive sentence.",
+      "options": [
+        "Maria offered a scholarship.",
+        "Maria was offered a scholarship.",
+        "Maria was offered to a scholarship.",
+        "Maria has offered a scholarship."
+      ],
+      "answer": 1,
+      "explanation": "Ikki to'ldiruvchili fe'l: shaxs ega bo'ladi — Maria was offered a scholarship.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Somebody has stolen my bike.' Choose the correct passive sentence.",
+      "options": [
+        "My bike has stolen.",
+        "My bike has been stolen.",
+        "My bike was being stolen.",
+        "My bike has been stealing."
+      ],
+      "answer": 1,
+      "explanation": "Present perfect passive: has been + V3; 'somebody' agent sifatida tushib qoladi.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'The teacher showed the students the results.' Choose the correct passive sentence.",
+      "options": [
+        "The results were shown for the students.",
+        "The results showed to the students.",
+        "The results were showing to the students.",
+        "The results were shown to the students."
+      ],
+      "answer": 3,
+      "explanation": "Narsa ega bo'lsa, shaxs 'to' bilan keladi: shown to the students.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which passive sentence is INCORRECT?",
+      "options": [
+        "The problem was explained me.",
+        "I was told the truth.",
+        "The truth was told to me.",
+        "We were taught French."
+      ],
+      "answer": 0,
+      "explanation": "Explain ikki to'ldiruvchi olmaydi: The problem was explained TO me. Tell va teach ikki to'ldiruvchili fe'llar.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The victims ___ food and blankets as soon as they ___.",
+      "options": [
+        "gave / rescued",
+        "were given / rescued",
+        "were given / were rescued",
+        "were giving / were rescued"
+      ],
+      "answer": 2,
+      "explanation": "Qurbonlarga berildi va ular qutqarildi — ikkala harakat ham ularga nisbatan bajarilgan, ikkalasi passive.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'People must not leave bags unattended.' Choose the correct passive sentence.",
+      "options": [
+        "Bags must not leave unattended.",
+        "Bags must not been left unattended.",
+        "Bags must not be leaving unattended.",
+        "Bags must not be left unattended."
+      ],
+      "answer": 3,
+      "explanation": "Modal passive: modal + be + V3.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which passive sentence should the agent (by...) be left out?",
+      "options": [
+        "My wallet was stolen by someone.",
+        "Hamlet was written by Shakespeare.",
+        "The match was won by our school team.",
+        "The vaccine was developed by a team in Oxford."
+      ],
+      "answer": 0,
+      "explanation": "Agent noma'lum yoki keraksiz bo'lsa (by someone, by people) tushirib qoldiriladi; qolganlarida u muhim ma'lumot.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

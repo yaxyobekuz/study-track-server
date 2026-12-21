@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 328,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Wildlife watch, The world around me, Top shops — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Look at those black clouds! It ___ rain.\"",
+      "options": [
+        "will",
+        "is raining",
+        "rains",
+        "'s going to"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi dalilga (qora bulutlar) asoslangan bashorat — be going to.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"I ___ my cousin on Saturday — we've already bought the train tickets.\"",
+      "options": [
+        "visit",
+        "visited",
+        "'m visiting",
+        "have visited"
+      ],
+      "answer": 2,
+      "explanation": "Oldindan kelishilgan kelasi reja (chiptalar olingan) — present continuous for future.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"This shop is ___ than the one in the city centre.\"",
+      "options": [
+        "more cheap",
+        "cheaper",
+        "cheapest",
+        "the cheaper"
+      ],
+      "answer": 1,
+      "explanation": "Bir bo'g'inli sifat: cheap → cheaper than.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"It was ___ day of the year — 42°C!\"",
+      "options": [
+        "the hottest",
+        "the hotter",
+        "hottest",
+        "the most hot"
+      ],
+      "answer": 0,
+      "explanation": "Orttirma daraja: the + hot + t + est (undosh ikkilanadi).",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"I bought ___ umbrella yesterday, and today ___ umbrella is broken!\"",
+      "options": [
+        "a / the",
+        "the / an",
+        "an / the",
+        "an / an"
+      ],
+      "answer": 2,
+      "explanation": "Birinchi marta tilga olinganda an (unli tovush oldidan), ikkinchi marta — the.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question: \"___ you ever seen a dolphin in the wild?\"",
+      "options": [
+        "Did",
+        "Has",
+        "Are",
+        "Have"
+      ],
+      "answer": 3,
+      "explanation": "Present perfect + ever: Have you ever + V3 (seen).",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She is the most generous person I have ever met.",
+        "She is the more generous person I have ever met.",
+        "She is most generous person I ever have met.",
+        "She is the most generous person I have never met."
+      ],
+      "answer": 0,
+      "explanation": "Orttirma daraja (the most generous) + present perfect ever (I have ever met) — tipik birikma.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of words are opposites?",
+      "options": [
+        "shy – quiet",
+        "generous – mean",
+        "angry – annoyed",
+        "cheerful – happy"
+      ],
+      "answer": 1,
+      "explanation": "generous (saxiy) va mean (xasis) — qarama-qarshi; qolganlari ma'nodosh.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"You buy medicine at the ___ and fresh bread at the ___.\"",
+      "options": [
+        "chemist's / baker's",
+        "baker's / chemist's",
+        "butcher's / newsagent's",
+        "chemist's / butcher's"
+      ],
+      "answer": 0,
+      "explanation": "Dori — chemist's, non — baker's; butcher's — go'sht do'koni.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"We ___ to ___ seaside next weekend. Dad has booked a hotel.\"",
+      "options": [
+        "'re going / a",
+        "go / –",
+        "'re going / the",
+        "are go / the"
+      ],
+      "answer": 2,
+      "explanation": "Kelishilgan reja — present continuous ('re going); \"the seaside\" — doim the bilan.",
+      "source": "Gateway 2nd ed. A2, Review Units 7–9 (mavzu nomi asosida)"
+    }
+  ]
+}

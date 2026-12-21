@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 769,
+  "topicName": "Grammatika: Present and past habits. | Exam success: Word-formation cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which option best shows that the speaker finds the habit ANNOYING?\n\"My little brother ______ my headphones without asking.\"",
+      "options": [
+        "is always borrowing",
+        "used to borrow",
+        "will usually borrow",
+        "usually borrows"
+      ],
+      "answer": 0,
+      "explanation": "Present Continuous + always — hozirgi zerikarli, asabga tegadigan odat.",
+      "source": "Gateway B2+ SB p.12, p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"When we were kids, we ______ a tree house in our garden.\"",
+      "options": [
+        "will have",
+        "used to have",
+        "were always having",
+        "would have"
+      ],
+      "answer": 1,
+      "explanation": "\"Have\" bu yerda holat (state) fe'li; o'tmishdagi holat uchun \"used to\" ishlatiladi, \"would\" faqat harakatlar uchun.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "Every morning, my dad will make coffee before anyone else is up.",
+        "When I was little, my grandma would sing to me at bedtime.",
+        "My flatmate is always leaving dirty dishes in the sink.",
+        "I used to live in Bukhara for ten years before we moved."
+      ],
+      "answer": 3,
+      "explanation": "Muddat (for ten years) aytilganda \"used to\" emas, Past Simple ishlatiladi: \"I lived in Bukhara for ten years\".",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"As a teenager, my brother ______ eat vegetables, but now he's a vegetarian.\"",
+      "options": [
+        "wouldn't use to",
+        "used not",
+        "didn't use to",
+        "wasn't used to"
+      ],
+      "answer": 2,
+      "explanation": "\"Used to\" ning inkor shakli — \"didn't use to + infinitive\"; \"used not\" dan keyin \"to\" kerak, \"wasn't used to\" dan keyin esa -ing shakl keladi va ma'nosi boshqa.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence can the past simple verb NOT be replaced with \"used to\"?",
+      "options": [
+        "We went camping every August when I was a child.",
+        "My uncle smoked a pipe when he was younger.",
+        "Every Sunday we walked to my grandparents' house.",
+        "We went camping in Scotland once, in 2019."
+      ],
+      "answer": 3,
+      "explanation": "\"Used to\" faqat takrorlanadigan odat yoki holat uchun; bir martalik voqea (once, in 2019) uchun faqat Past Simple ishlatiladi.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Every summer evening, my grandfather ______ sit on the balcony and tell stories for hours – he still does it now.\"",
+      "options": [
+        "will",
+        "would",
+        "used to",
+        "is always"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi neytral odat \"will + infinitive\" bilan ifodalanadi; \"he still does it now\" o'tmish shakllarini (would, used to) inkor qiladi.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"When I was younger, my sister ______ my clothes without asking, which really annoyed me.\"",
+      "options": [
+        "has always borrowed",
+        "was always borrowing",
+        "will always borrow",
+        "is always borrowing"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi zerikarli odat — Past Continuous + always.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Word-formation cloze. Use the word in capitals to complete the gap.\n\"Despite her strong ______ with the new rules, she followed them without complaint.\" (AGREE)",
+      "options": [
+        "disagreeness",
+        "agreeance",
+        "disagreement",
+        "agreement"
+      ],
+      "answer": 2,
+      "explanation": "\"Despite\" va \"without complaint\" qarama-qarshilik talab qiladi — inkor ma'noli ot kerak: dis- + agree + -ment.",
+      "source": "Gateway B2+ SB p.9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Word-formation cloze. Use the word in capitals to complete the gap.\n\"Two ______ from our school were chosen to take part in the national debate.\" (PARTICIPATE)",
+      "options": [
+        "participance",
+        "participant",
+        "participations",
+        "participants"
+      ],
+      "answer": 3,
+      "explanation": "\"Two\" ko'plikni, \"from our school\" shaxsni talab qiladi: participant + -s.",
+      "source": "Gateway B2+ SB p.9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Word-formation cloze. Use the word in capitals to complete the gap.\n\"It took the team ages to agree because there were several ______ about the best route.\" (ARGUE)",
+      "options": [
+        "arguements",
+        "arguments",
+        "argument",
+        "arguings"
+      ],
+      "answer": 1,
+      "explanation": "\"Several\" ko'plik talab qiladi; argue + -ment yasalganda oxirgi \"e\" tushib qoladi: arguments.",
+      "source": "Gateway B2+ SB p.9"
+    }
+  ]
+}

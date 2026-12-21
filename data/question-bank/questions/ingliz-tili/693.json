@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 693,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Parts of the body; Words connected with health; Idioms connected with health and illness.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "After falling off his bike, Tom couldn't bend his arm because he had hurt the joint in the middle of it — his ___.",
+      "options": [
+        "wrist",
+        "ankle",
+        "elbow",
+        "shin"
+      ],
+      "answer": 2,
+      "explanation": "Qo'lning o'rtasidagi bo'g'im — elbow (tirsak); wrist — bilak bo'g'imi, ankle — to'piq, shin — boldir old qismi.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My new shoes are too tight at the back and have given me a blister on my ___.",
+      "options": [
+        "heel",
+        "calf",
+        "hip",
+        "thigh"
+      ],
+      "answer": 0,
+      "explanation": "Poyabzalning orqa qismi tovonga (heel) tegadi; calf, hip, thigh oyoq kiyimi bilan ishqalanmaydi.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I twisted my ankle playing football and now it's badly ___ — it's twice its normal size.",
+      "options": [
+        "dizzy",
+        "allergic",
+        "unconscious",
+        "swollen"
+      ],
+      "answer": 3,
+      "explanation": "Hajmi kattalashgan a'zo — swollen (shishgan); dizzy — boshi aylangan, allergic va unconscious mos emas.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The doctor wrote me a ___ for some antibiotics, and I took it to the chemist's.",
+      "options": [
+        "recipe",
+        "prescription",
+        "receipt",
+        "description"
+      ],
+      "answer": 1,
+      "explanation": "Shifokor yozadigan dori qog'ozi — prescription; recipe — ovqat retsepti, receipt — chek.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I've had flu all week, but I'm feeling much better now — I'm definitely ___.",
+      "options": [
+        "under the weather",
+        "at death's door",
+        "on the mend",
+        "black and blue"
+      ],
+      "answer": 2,
+      "explanation": "On the mend — sog'ayib kelmoqda; qolgan iboralar kasal, juda og'ir yoki ko'karib ketgan holatni bildiradi.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the idiom correctly?",
+      "options": [
+        "I'm feeling under the weather, so I'm going to run a marathon today.",
+        "Grandad has just had a check-up and the doctor gave him a clean bill of health.",
+        "After the fight, his face was as fit as a fiddle.",
+        "She was on the mend, so she had to stay in hospital for another month."
+      ],
+      "answer": 1,
+      "explanation": "A clean bill of health — tekshiruvdan keyin sog'lom deb topilish; boshqa gaplarda idioma ma'nosi mazmunga zid.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your ___ protects your brain, while your ribs protect your heart and lungs.",
+      "options": [
+        "skull",
+        "spine",
+        "hip",
+        "thigh"
+      ],
+      "answer": 0,
+      "explanation": "Miyani bosh suyagi (skull) himoya qiladi; spine — umurtqa pog'onasi, hip — son-chanoq, thigh — son.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word combination is NOT correct?",
+      "options": [
+        "have a splitting headache",
+        "catch a cold",
+        "run a high temperature",
+        "make a sore throat"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma 'have a sore throat'; 'make' bilan ishlatilmaydi, qolganlari tabiiy kollokatsiyalar.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My back ___ after I'd spent all day working in the garden.",
+      "options": [
+        "injured",
+        "ached",
+        "wounded",
+        "damaged"
+      ],
+      "answer": 1,
+      "explanation": "Ache — o'z-o'zidan og'rimoq (to'ldiruvchisiz); injure, wound, damage o'timli fe'l va ma'nosi mos emas.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sarah has been working too hard and not sleeping enough. She feels tired and weak and catches every cold going. She's ___.",
+      "options": [
+        "on the mend",
+        "as fit as a fiddle",
+        "run-down",
+        "in one piece"
+      ],
+      "answer": 2,
+      "explanation": "Run-down — charchoq tufayli holsizlangan va kasallikka moyil; qolganlari sog'lom holatni bildiradi.",
+      "source": "Gateway B2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

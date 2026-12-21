@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 550,
+  "topicName": "Yozish: A formal letter of application; An information text. | Exam success: Thinking about the reader.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best to put just before 'Yours...' at the end of a letter of application?",
+      "options": [
+        "Write back soon, OK?",
+        "Talk to you later.",
+        "Hope to hear from you, mate.",
+        "I look forward to hearing from you."
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy xat oxirida: I look forward to hearing from you; qolganlari norasmiy.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which opening sentence is most suitable for a letter of application?",
+      "options": [
+        "Hi there! I really, really want that job at your summer camp this year, OK?",
+        "I'm writing cos I saw your ad on the website.",
+        "I am writing to apply for the position of assistant at your summer camp.",
+        "Give me the job at the summer camp, please."
+      ],
+      "answer": 2,
+      "explanation": "Rasmiy ariza xati maqsadni aniq aytish bilan boshlanadi: I am writing to apply for...",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most formal?",
+      "options": [
+        "Can you send me more info?",
+        "I would be grateful if you could send me further information.",
+        "Send me more details ASAP.",
+        "Just drop me a line with all the details when you get a minute."
+      ],
+      "answer": 1,
+      "explanation": "I would be grateful if you could... — rasmiy, muloyim so'rov.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a letter of application, where should you describe your relevant skills and experience?",
+      "options": [
+        "In the main paragraphs, after saying why you are writing",
+        "In the greeting line, before the word 'Dear'",
+        "Only in the very last sentence of the letter, before signing",
+        "After your signature at the end of the letter"
+      ],
+      "answer": 0,
+      "explanation": "Tuzilma: kirish (maqsad) → asosiy qism (tajriba, ko'nikmalar) → yakun.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is most helpful in an information text for new students?",
+      "options": [
+        "Long paragraphs with no breaks between them",
+        "Personal jokes about the writer's friends and family",
+        "Clear headings that divide the text into topics",
+        "Informal short forms like 'u' and 'thx'"
+      ],
+      "answer": 2,
+      "explanation": "Axborot matnida sarlavhalar o'quvchiga kerakli ma'lumotni tez topishga yordam beradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing an information text about your school for 12-year-old visitors. What is the best choice?",
+      "options": [
+        "Use as many technical words as you possibly can",
+        "Write the whole text as one very long paragraph with no breaks",
+        "Assume the readers already know the school well",
+        "Use simple language and explain any special terms"
+      ],
+      "answer": 3,
+      "explanation": "O'quvchini hisobga olish (thinking about the reader): yoshiga mos, sodda til.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would NOT be appropriate in a formal letter of application?",
+      "options": [
+        "Anyway, hope you like my letter — bye for now!",
+        "I have attached my CV for your consideration.",
+        "I am available for an interview at any time.",
+        "I would welcome the chance to discuss this further."
+      ],
+      "answer": 0,
+      "explanation": "'Anyway... bye for now!' — norasmiy uslub, ariza xatiga mos emas.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which version of 'I've got loads of experience with kids' is best for a formal letter of application?",
+      "options": [
+        "I've got lots and lots of experience with kids.",
+        "I have considerable experience of working with children.",
+        "I have got loads of experience with kiddies.",
+        "Me, I've got experience with kids, loads of it."
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy uslubda qisqartmalar va so'zlashuv so'zlari (loads, kids) ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A formal letter begins 'Dear Mr Thompson'. Which ending is correct?",
+      "options": [
+        "Yours faithfully",
+        "Yours sincerely",
+        "Lots of love",
+        "Cheers"
+      ],
+      "answer": 1,
+      "explanation": "Ism ma'lum bo'lsa (Dear Mr Thompson) — Yours sincerely; Dear Sir or Madam bo'lsa — Yours faithfully.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is best for an information text that gives readers facts?",
+      "options": [
+        "I think the library opens at some time in the morning.",
+        "The library, which I love, opens whenever, more or less.",
+        "The library is open from 8 a.m. to 5 p.m., Monday to Friday.",
+        "You probably know when the library opens anyway."
+      ],
+      "answer": 2,
+      "explanation": "Axborot matni aniq, xolis faktlar beradi; noaniq va shaxsiy fikrlar o'quvchiga foydasiz.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

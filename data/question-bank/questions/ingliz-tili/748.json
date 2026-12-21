@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 748,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Creative arts, Surviving disaster, Digital world — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"I finished the soundtrack yesterday,\" the composer said. → The composer said that he ___ the soundtrack the day before.",
+      "options": [
+        "has finished",
+        "finishes",
+        "would finish",
+        "had finished"
+      ],
+      "answer": 3,
+      "explanation": "Ko'chirma gapda Past Simple odatda Past Perfect ga o'tadi: finished → had finished.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Where did you record the album?\" the journalist asked. → The journalist asked the band ___.",
+      "options": [
+        "where had they recorded the album",
+        "where they had recorded the album",
+        "where did they record the album",
+        "that where they recorded the album"
+      ],
+      "answer": 1,
+      "explanation": "O'zlashtirma so'roqda so'z tartibi darak gapdagidek (they had recorded) bo'ladi, 'did' va 'that' ishlatilmaydi.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Don't touch the camera!\" → The director warned us ___ the camera.",
+      "options": [
+        "to not touching",
+        "don't touch",
+        "not to touch",
+        "not touching"
+      ],
+      "answer": 2,
+      "explanation": "'warn somebody not to do something' — taqiqli buyruq o'zlashtirma gapda 'not to + fe'l' bo'ladi.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The village ___ by the floods last year.\"",
+      "options": [
+        "was destroyed",
+        "destroyed",
+        "has destroyed",
+        "was destroying"
+      ],
+      "answer": 0,
+      "explanation": "Qishloq harakatni bajaruvchi emas, unga ta'sir qilingan va 'last year' bor — Past Simple Passive: was destroyed.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "People believe that the volcano erupted 2,000 years ago. → The volcano is believed ___ 2,000 years ago.",
+      "options": [
+        "to erupt",
+        "to have erupted",
+        "that it erupted",
+        "having erupted"
+      ],
+      "answer": 1,
+      "explanation": "Hozir ishoniladi, voqea esa o'tmishda bo'lgan — 'is believed + perfect infinitive': to have erupted.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "They gave the survivors blankets. → The survivors ___ blankets.",
+      "options": [
+        "were giving",
+        "gave",
+        "have giving",
+        "were given"
+      ],
+      "answer": 3,
+      "explanation": "Ikki to'ldiruvchili fe'lda shaxs ega bo'lib keladi: The survivors were given blankets.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The town took years to recover ___ the hurricane.\"",
+      "options": [
+        "of",
+        "with",
+        "from",
+        "at"
+      ],
+      "answer": 2,
+      "explanation": "'recover from something' — biror narsadan o'ziga kelmoq; turg'un predlogli birikma.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The app ___ I downloaded yesterday keeps crashing.\"",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "whose"
+      ],
+      "answer": 0,
+      "explanation": "Narsa (app) uchun aniqlovchi ergash gapda 'that/which' ishlatiladi; 'who' shaxs uchun, 'what' bu yerda xato.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"My laptop, ___ I bought only a month ago, has already broken down.\"",
+      "options": [
+        "that",
+        "what",
+        "it",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "Vergul bilan ajratilgan (non-defining) ergash gapda 'that' ishlatilmaydi — faqat 'which'.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"I'll never forget ___ my first computer — I was so excited.\"",
+      "options": [
+        "to get",
+        "getting",
+        "get",
+        "to have get"
+      ],
+      "answer": 1,
+      "explanation": "'forget + -ing' o'tmishdagi voqeani eslashni bildiradi; 'forget to do' — biror ishni qilishni unutish.",
+      "source": "Gateway B2, Units 7–9 (mavzu nomi asosida)"
+    }
+  ]
+}

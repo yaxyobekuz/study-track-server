@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 24,
+  "topicName": "Murakkab imlo holatlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi so'zlar to'g'ri yozilgan?",
+      "options": [
+        "she'r, mano, jur'at",
+        "she'r, ma'no, jurat",
+        "sheyr, ma'no, jur'at",
+        "she'r, ma'no, jur'at"
+      ],
+      "answer": 3,
+      "explanation": "Bu so'zlarda tutuq belgisi talaffuz va ma'noni ifodalaydi: she'r, ma'no, jur'at.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'z tutuq belgisiga bog'liq ma'nosiga mos ishlatilgan?",
+      "options": [
+        "Devorga oilaviy sur'at osildi.",
+        "Poyezd katta sur'at bilan yurdi.",
+        "Poyezd katta surat bilan yurdi.",
+        "Rassom chiroyli sur'at chizdi."
+      ],
+      "answer": 1,
+      "explanation": "sur'at — tezlik, surat — rasm: poyezd sur'at bilan yuradi, devorga surat osiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda h va x harflari to'g'ri yozilgan?",
+      "options": [
+        "xayot, xalq, harakat, xabar",
+        "hayot, halq, harakat, xabar",
+        "hayot, xalq, harakat, xabar",
+        "hayot, xalq, xarakat, habar"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri imlo: hayot, harakat (h bilan); xalq, xabar (x bilan).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z noto'g'ri yozilgan?",
+      "options": [
+        "tabiyiy",
+        "tabiiy",
+        "ijtimoiy",
+        "sun'iy"
+      ],
+      "answer": 0,
+      "explanation": "tabiat so'ziga -iy qo'shilib tabiiy (ikki i bilan) yoziladi; tabiyiy shakli xato.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda qo'sh unlili so'zlar to'g'ri yozilgan?",
+      "options": [
+        "mudofa, inshoot, matbaa",
+        "mudofaa, inshoot, matbaa",
+        "mudofaa, inshot, matbaa",
+        "mudofaa, inshoot, matba"
+      ],
+      "answer": 1,
+      "explanation": "Bu o'zlashma so'zlar qo'sh unli bilan yoziladi: mudofaa, inshoot, matbaa.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z adabiy til imlosiga mos yozilgan?",
+      "options": [
+        "tug'ulgan",
+        "sentyabr",
+        "oltmush",
+        "tug'ilgan"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri shakllar: tug'ilgan, sentabr, oltmish.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z to'g'ri yozilgan?",
+      "options": [
+        "mo''jiza",
+        "mo'jiza",
+        "mojiza",
+        "mu'jiza"
+      ],
+      "answer": 0,
+      "explanation": "o' harfidan keyin tutuq belgisi talaffuz qilinadigan so'zlarda ikkala belgi yoziladi: mo''jiza.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikda h va x harfi almashsa so'z ma'nosi o'zgaradi?",
+      "options": [
+        "hayot – xayot",
+        "xabar – habar",
+        "hol – xol",
+        "harf – xarf"
+      ],
+      "answer": 2,
+      "explanation": "hol — holat, xol — badandagi dog'; boshqa juftliklarda ikkinchi shakl shunchaki imlo xatosi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda imlo xatosi bor?",
+      "options": [
+        "Qishlog'imizda yangi maktab qurildi.",
+        "O'rtoqim menga kitob sovg'a qildi.",
+        "Do'stligimiz yillar davomida mustahkamlandi.",
+        "Yuragim quvonchga to'lib ketdi."
+      ],
+      "answer": 1,
+      "explanation": "o'rtoq + im → o'rtog'im bo'lishi kerak: q unli oldida g' ga almashadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda imlo xatosi yo'q?",
+      "options": [
+        "Extiyot bo'ling, ko'chada muz bor.",
+        "Ehtiyot bo'ling, ko'cha da muz bor.",
+        "Ehtiyot bo'ling, ko'chada muz bor.",
+        "Ehtiyod bo'ling, ko'chada muz bor."
+      ],
+      "answer": 2,
+      "explanation": "ehtiyot — e va h bilan, oxiri t bilan yoziladi; -da qo'shimchasi so'zga qo'shib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

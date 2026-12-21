@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 119,
+  "topicName": "Lug'at: Computers; Using computers; The Internet.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You use this to type letters and numbers on a computer. What is it?",
+      "options": [
+        "mouse",
+        "screen",
+        "speaker",
+        "keyboard"
+      ],
+      "answer": 3,
+      "explanation": "Harf va raqamlarni terish uchun klaviatura (keyboard) ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Don't forget to ___ your work before you turn off the computer, or you will lose it.\"",
+      "options": [
+        "print",
+        "click",
+        "save",
+        "type"
+      ],
+      "answer": 2,
+      "explanation": "Ishni yo'qotmaslik uchun uni saqlash (save) kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word does NOT belong to the group?\nwebsite – email – browser – printer",
+      "options": [
+        "website",
+        "printer",
+        "email",
+        "browser"
+      ],
+      "answer": 1,
+      "explanation": "printer — qurilma (hardware); qolganlari Internet bilan bog'liq so'zlar.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I want to watch this film offline, so I need to ___ it from the Internet first.\"",
+      "options": [
+        "download",
+        "upload",
+        "log off",
+        "delete"
+      ],
+      "answer": 0,
+      "explanation": "Internetdan kompyuterga olish — download; upload esa teskari yo'nalish.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word: \"Write your username and ___ to log on to the website.\"",
+      "options": [
+        "keyboard",
+        "link",
+        "file",
+        "password"
+      ],
+      "answer": 3,
+      "explanation": "Saytga kirish uchun foydalanuvchi nomi va parol (password) kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair has OPPOSITE meanings?",
+      "options": [
+        "type – write",
+        "log on – log off",
+        "click – press",
+        "website – web page"
+      ],
+      "answer": 1,
+      "explanation": "log on (tizimga kirish) va log off (chiqish) — qarama-qarshi ma'noli.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Tom takes a photo with his phone. Then he puts it on his blog for his friends.\" Which verb describes what Tom does with the photo?",
+      "options": [
+        "He downloads it.",
+        "He prints it.",
+        "He uploads it.",
+        "He deletes it."
+      ],
+      "answer": 2,
+      "explanation": "Rasmni o'z blogiga (internetga) joylash — upload.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence where the computer word is used correctly.",
+      "options": [
+        "Click on the link to open the web page.",
+        "Type on the mouse to open the web page.",
+        "Print the screen with your keyboard to send an email.",
+        "Download your keyboard to search the Internet."
+      ],
+      "answer": 0,
+      "explanation": "Havolani (link) bosish (click) orqali sahifa ochiladi; qolganlarida so'zlar mantiqsiz qo'llangan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which device is used to SEE people in a video chat, not to hear them?",
+      "options": [
+        "headphones",
+        "webcam",
+        "speakers",
+        "microphone"
+      ],
+      "answer": 1,
+      "explanation": "Videochatda ko'rish uchun veb-kamera (webcam); qolganlari ovoz bilan bog'liq.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the text: \"I ___ for information about pandas with a search engine. Then I ___ the best web page and read it on paper.\"",
+      "options": [
+        "print / search",
+        "upload / save",
+        "delete / type",
+        "search / print"
+      ],
+      "answer": 3,
+      "explanation": "Qidiruv tizimida ma'lumot izlash — search; qog'ozda o'qish uchun — print.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

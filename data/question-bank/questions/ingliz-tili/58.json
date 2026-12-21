@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 58,
+  "topicName": "WRITING WORKSHOP: mini-tarjimai hol",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best opening for a mini autobiography?",
+      "options": [
+        "Bukhara is a big city with many old buildings.",
+        "I am going to finish my story here now.",
+        "My favourite food is plov and I eat it a lot.",
+        "My name is Dilnoza and I was born in Bukhara."
+      ],
+      "answer": 3,
+      "explanation": "Tarjimai hol o'zini tanishtirish va tug'ilgan joydan boshlanadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which tense do you use to write about your birth and early childhood?",
+      "options": [
+        "Present Continuous",
+        "Present Simple",
+        "Past Simple",
+        "going to"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi tugallangan voqealar (tug'ilish, bolalik) Past Simple bilan yoziladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct linking word: I was born in Namangan, ___ now I live in Tashkent.",
+      "options": [
+        "because",
+        "but",
+        "so",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Ikki qarama-qarshi fakt (u yerda tug'ilgan, endi boshqa joyda yashaydi) but bilan bog'lanadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which paragraph plan is the most logical for a mini autobiography?",
+      "options": [
+        "birth and family → school → future plans",
+        "future plans → birth and family → school",
+        "school → future plans → birth and family",
+        "hobbies → future plans → birth and family"
+      ],
+      "answer": 0,
+      "explanation": "Hayot hikoyasi vaqt tartibida: tug'ilish → maktab → kelajak rejalari.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Find the mistake in this sentence from a student's draft: I born in 2011 in Andijan.",
+      "options": [
+        "born must be borned",
+        "in 2011 must be on 2011",
+        "It needs was: I was born",
+        "Andijan needs the"
+      ],
+      "answer": 2,
+      "explanation": "Tug'ilishni aytishda was/were born ishlatiladi: I was born in 2011.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for the LAST paragraph of a mini autobiography?",
+      "options": [
+        "I was born on the 5th of May.",
+        "In the future I'm going to study medicine.",
+        "My father's name is Karim.",
+        "When I was six, I started school."
+      ],
+      "answer": 1,
+      "explanation": "Oxirgi paragraf odatda kelajak rejalari haqida (going to) bo'ladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Editing a draft: which sentence has a capital letter mistake?",
+      "options": [
+        "We visited a big city last summer.",
+        "My sister speaks French very well.",
+        "I was born in May in Termez.",
+        "We visited london last summer."
+      ],
+      "answer": 3,
+      "explanation": "Shahar nomi (London) doim bosh harf bilan yoziladi; tillar, oylar va joy nomlari ham bosh harf bilan — qolgan gaplar to'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A mini autobiography must be 80–100 words. A student's draft has 140 words. What is the best thing to do when editing?",
+      "options": [
+        "Remove repeated or less important details.",
+        "Add more sentences about the weather.",
+        "Write the same ideas in a longer way.",
+        "Remove the full stops to join sentences."
+      ],
+      "answer": 0,
+      "explanation": "Tahrirda so'z sonini kamaytirish uchun takror va muhim bo'lmagan tafsilotlar olib tashlanadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best words for the gaps: ___ I was born in Fergana. ___ I was seven, I started school. ___ I'm in Year 7.",
+      "options": [
+        "When / In 2012 / Now",
+        "In 2012 / When / Now",
+        "Now / When / In 2012",
+        "In 2012 / Now / When"
+      ],
+      "answer": 1,
+      "explanation": "Vaqt tartibi: aniq yil (In 2012) → When I was seven → hozirgi holat (Now).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with NO mistake.",
+      "options": [
+        "Me and my brother goes to the same school.",
+        "My brother and me goes to same school.",
+        "My brother and I goes to the same school.",
+        "My brother and I go to the same school."
+      ],
+      "answer": 3,
+      "explanation": "Ega vazifasida My brother and I, ko'plik bo'lgani uchun go (goes emas).",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

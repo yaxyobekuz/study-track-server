@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 80,
+  "topicName": "Grammatika: Possessive 's; Possessive pronouns; Regular and irregular plural nouns.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "This is ___ bag. (Anna)",
+      "options": [
+        "Annas",
+        "Annas'",
+        "Anna is",
+        "Anna's"
+      ],
+      "answer": 3,
+      "explanation": "Egalikni bildirish uchun birlikdagi otga 's qo'shiladi: Anna's bag.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ bedroom is very big. (my two sisters)",
+      "options": [
+        "sister's",
+        "sisters'",
+        "sisters's",
+        "sisters"
+      ],
+      "answer": 1,
+      "explanation": "-s bilan tugagan ko'plikdagi otga faqat apostrof qo'shiladi: my two sisters' bedroom.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is this your pen?\nB: No, it isn't ___. It's Tom's.",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "answer": 1,
+      "explanation": "Otsiz yakka turgan egalik olmoshi kerak: mine; \"my\" doim otdan oldin keladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the plural of \"child\"?",
+      "options": [
+        "childs",
+        "childrens",
+        "childes",
+        "children"
+      ],
+      "answer": 3,
+      "explanation": "\"Child\" — noto'g'ri (irregular) ko'plik: children; unga yana -s qo'shilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There are three ___ on the table.",
+      "options": [
+        "boxes",
+        "boxs",
+        "boxies",
+        "boxen"
+      ],
+      "answer": 0,
+      "explanation": "-x bilan tugagan otlarga -es qo'shiladi: box → boxes.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Two ___ live in this building.",
+      "options": [
+        "familys",
+        "familyes",
+        "families",
+        "familes"
+      ],
+      "answer": 2,
+      "explanation": "Undosh + y bilan tugagan otlarda y → i bo'lib -es qo'shiladi: families.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "The childrens' toys are in the box.",
+        "The children toys's are in the box.",
+        "The childs' toys are in the box.",
+        "The children's toys are in the box."
+      ],
+      "answer": 3,
+      "explanation": "\"Children\" -s bilan tugamaydi, shuning uchun unga 's qo'shiladi: children's.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "That isn't their car. ___ is blue and this one is red.",
+      "options": [
+        "Theirs",
+        "Their",
+        "They're",
+        "There's"
+      ],
+      "answer": 0,
+      "explanation": "Otni almashtiruvchi egalik olmoshi \"theirs\" (= their car); \"their\" otsiz ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "Those are my two brothers' bikes.",
+        "The women's shoes are expensive.",
+        "These keys are her.",
+        "Is this black dog yours?"
+      ],
+      "answer": 2,
+      "explanation": "Otsiz egalik olmoshi \"hers\" bo'lishi kerak: These keys are hers.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There are five ___ in my family: three women and two ___.",
+      "options": [
+        "people / men",
+        "persons / mans",
+        "peoples / men",
+        "people / mans"
+      ],
+      "answer": 0,
+      "explanation": "\"Person\" ko'pligi odatda people, \"man\" ko'pligi men — ikkalasi irregular.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

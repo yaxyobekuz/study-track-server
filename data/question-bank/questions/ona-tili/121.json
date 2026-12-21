@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 121,
+  "topicName": "O'qib tushunish strategiyalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Imtihondan oldin o'quvchi uzun matnning umumiy mavzusini bir daqiqada bilib olishi kerak. U qaysi o'qish usulidan foydalanishi lozim?",
+      "options": [
+        "Scanning — aniq bir ma'lumotni izlab topish",
+        "Skimming — umumiy mazmunni tez olish",
+        "Intensive — har bir jumlani chuqur tahlil qilish",
+        "Ovoz chiqarib, ifodali o'qish"
+      ],
+      "answer": 1,
+      "explanation": "Matnning umumiy mazmunini qisqa vaqtda aniqlash uchun skimming (tezkor o'qish) qo'llaniladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sayohatchi poyezdlar jadvalidan Samarqandga soat 18:30 da jo'naydigan reys raqamini topmoqchi. Qaysi o'qish usuli eng mos?",
+      "options": [
+        "Scanning — faqat kerakli vaqtni izlab topish",
+        "Skimming — jadvalning umumiy tuzilishini tushunish",
+        "Intensive — jadvaldagi har bir qatorni tahlil qilish",
+        "Jadvalni boshidan oxirigacha yod olish"
+      ],
+      "answer": 0,
+      "explanation": "Aniq ma'lumotni (vaqt, raqam) topish uchun scanning qo'llaniladi: ko'z faqat kerakli belgini izlaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Huquq darsida o'quvchilar qonun moddasidagi har bir jumlaning ma'nosini va ular orasidagi bog'lanishni tushunishlari kerak. Qaysi usul talab qilinadi?",
+      "options": [
+        "Skimming — umumiy mazmunni olish",
+        "Scanning — kalit so'zni topish",
+        "Intensive — chuqur, batafsil o'qish",
+        "Faqat sarlavhani o'qib, xulosa qilish"
+      ],
+      "answer": 2,
+      "explanation": "Har bir jumlani tushunish va tahlil qilish intensive (chuqur) o'qishni talab qiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Skimming paytida o'quvchi asosan nimalarga e'tibor qaratadi?",
+      "options": [
+        "Har bir so'zning lug'aviy ma'nosi va to'g'ri yozilishiga",
+        "Faqat matndagi raqam va sanalarga",
+        "Matndagi tinish belgilarining qo'yilishiga",
+        "Sarlavha, birinchi va oxirgi gaplar, xatboshilar boshiga"
+      ],
+      "answer": 3,
+      "explanation": "Tezkor o'qishda umumiy g'oya ko'pincha sarlavha, kirish va xulosa gaplarida beriladi, shuning uchun ularga qaraladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Scanning usulini to'g'ri qo'llash qaysi javobda ko'rsatilgan?",
+      "options": [
+        "Matnni boshidan oxirigacha har bir gapini tahlil qilib o'qish",
+        "Faqat sarlavhani o'qib, matn haqida xulosa chiqarish",
+        "Matnni ikki marta ovoz chiqarib, shoshmasdan o'qish",
+        "Kalit so'z yoki raqamni belgilab, faqat shuni qidirish"
+      ],
+      "answer": 3,
+      "explanation": "Scanningda nima izlanayotgani oldindan aniq bo'ladi va ko'z faqat shu belgini qidiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Testda «Matnga ko'ra kutubxona qaysi yili ochilgan?» degan savol berildi. Eng samarali yo'l qaysi?",
+      "options": [
+        "Matnni butunlay qayta-qayta o'qib, umumiy g'oyani aniqlash",
+        "Yil va «ochilgan» so'zini qidirib, o'sha joyni o'qish",
+        "Faqat matnning sarlavhasiga qarab javob berish",
+        "Matnni o'qimasdan, eng ko'p uchraydigan yilni belgilash"
+      ],
+      "answer": 1,
+      "explanation": "Aniq detal so'ralganda kalit so'z bo'yicha scanning qilinadi, keyin topilgan joy aniqlik uchun diqqat bilan o'qiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Imtihonda 5 ta savolli uzun matn berildi, vaqt esa kam. Qaysi ketma-ketlik eng maqbul?",
+      "options": [
+        "Skimming bilan umumiy mazmunni olish, savollarga ko'ra scanning qilish, javob joyini chuqur o'qish",
+        "Avval matnni intensive o'qib, so'ng savollarga qaytib, javoblarni xotiradan yozish",
+        "Faqat savollarni o'qib, matnga qaramasdan mantiqan javob belgilash",
+        "Matnni scanning bilan o'qib chiqib, savollarni oxirida skimming qilish"
+      ],
+      "answer": 0,
+      "explanation": "Usullarni birlashtirish vaqtni tejaydi: umumiy tasavvur — skimming, kerakli joy — scanning, aniq javob — intensive o'qish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'qish usullari haqidagi qaysi fikr NOTO'G'RI?",
+      "options": [
+        "Skimming tez, lekin unda tafsilotlar ko'pincha o'tkazib yuboriladi",
+        "Intensive o'qish ko'p vaqt oladi, ammo chuqur tushunish beradi",
+        "Scanning matnning umumiy g'oyasini aniqlash uchun eng qulay usuldir",
+        "Scanningda izlanayotgan ma'lumotga aloqasiz qismlar o'tkazib yuboriladi"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy g'oyani aniqlash skimmingning vazifasi; scanning esa aniq detalni topish uchun ishlatiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi topshiriq intensive (chuqur) o'qishni talab qiladi?",
+      "options": [
+        "Maqolada nechta shahar nomi tilga olinganini aniqlash",
+        "Muallif fikrini qanday dalillar bilan asoslaganini va ularning ishonchliligini baholash",
+        "Maqola sportga yoki iqtisodga oid ekanini bilish",
+        "Maqola muallifining ismi va familiyasini topish"
+      ],
+      "answer": 1,
+      "explanation": "Dalillarni tahlil qilish va baholash matnni chuqur, batafsil o'qishni talab qiladi; qolganlari scanning yoki skimming bilan bajariladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi «Matnning asosiy g'oyasi qaysi?» degan savolga javob berish uchun matndan faqat raqam va sanalarni qidirdi. Uning xatosi nimada?",
+      "options": [
+        "Matnni juda sekin, intensive usulda o'qib chiqqan",
+        "Umumiy savolga skimming usulini qo'llab yuborgan",
+        "Umumiy mazmun so'ralgan savolga scanning usulini qo'llagan",
+        "Matnni o'qishdan oldin savolni ko'rib chiqqan"
+      ],
+      "answer": 2,
+      "explanation": "Asosiy g'oya skimming bilan aniqlanadi; raqam va sanalarni izlash (scanning) umumiy savolga javob bermaydi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

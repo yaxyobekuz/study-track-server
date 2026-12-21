@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 203,
+  "topicName": "Final tahlil + QAROR",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "O'quvchi FINAL TEST 1 da 45 ta savoldan 36 tasiga to'g'ri javob berdi. Natija necha foiz?",
+      "options": [
+        "75%",
+        "36%",
+        "80%",
+        "85%"
+      ],
+      "answer": 2,
+      "explanation": "36 : 45 = 0,8 → 80%.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Natijalar (45 savoldan): Mock 1 — 27, Mock 2 — 31, Mock 3 — 34, Final 1 — 36. Eng katta o'sish qaysi bosqichda bo'lgan?",
+      "options": [
+        "Mock 1 → Mock 2",
+        "Mock 2 → Mock 3",
+        "Mock 3 → Final 1",
+        "Hamma bosqichda o'sish teng"
+      ],
+      "answer": 0,
+      "explanation": "O'sish: +4, +3, +2; eng kattasi Mock 1 dan Mock 2 ga.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "FINAL TEST 2 xato jurnali: imlo — 4, punktuatsiya — 2, adabiyot — 1, o'qib tushunish — 1. Imtihongacha bir hafta qoldi. Qaysi reja natijani eng ko'p oshiradi?",
+      "options": [
+        "Har bir bo'limga teng vaqt ajratish",
+        "Asosiy vaqtni imloga, qolganini punktuatsiyaga ajratish",
+        "Adabiyotni boshidan to'liq qayta o'qib chiqish",
+        "Xatolarni tahlil qilmay, faqat yangi testlar yechish"
+      ],
+      "answer": 1,
+      "explanation": "8 xatoning 6 tasi imlo va punktuatsiyada; eng ko'p xato bo'lgan bo'limlarga ustuvorlik berish natijani tezroq oshiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Final 1 natijasi — 36, Final 2 natijasi — 38 to'g'ri javob (har biri 45 savoldan). O'rtacha natija necha foiz?",
+      "options": [
+        "taxminan 82%",
+        "taxminan 84%",
+        "taxminan 80%",
+        "taxminan 74%"
+      ],
+      "answer": 0,
+      "explanation": "(36 + 38) : 2 = 37; 37 : 45 ≈ 0,822 → taxminan 82%.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qoida: ikki final testning har birida kamida 70% va o'rtacha kamida 75% bo'lsa, imtihonga kirish tavsiya etiladi (har test 45 savol). Qaysi o'quvchiga tavsiya beriladi?",
+      "options": [
+        "31 va 40 to'g'ri javob",
+        "33 va 34 to'g'ri javob",
+        "32 va 36 to'g'ri javob",
+        "30 va 45 to'g'ri javob"
+      ],
+      "answer": 2,
+      "explanation": "70% = 31,5 savol, o'rtacha 75% = 33,75 savol. 32 va 36: ikkalasi ≥ 31,5, o'rtacha 34 — shartlar bajariladi; 33 va 34 da o'rtacha 33,5.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Final testdagi 10 ta xatoning 6 tasi vaqt yetmagani sababli oxirgi savollar javobsiz qolgani bilan bog'liq. Tahlilga ko'ra asosiy muammo nima?",
+      "options": [
+        "Imlo qoidalarini bilmaslik",
+        "Adabiyot faktlarini eslay olmaslik",
+        "Punktuatsiya qoidalaridagi bo'shliq",
+        "Vaqtni boshqara olmaslik"
+      ],
+      "answer": 3,
+      "explanation": "Xatolarning ko'pchiligi bilimsizlik emas, javobsiz qolgan savollar — demak, vaqt taqsimotini to'g'rilash kerak.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'limlar bo'yicha natija: imlo — 8/10, sintaksis — 6/10, punktuatsiya — 9/10, adabiyot — 5/10. O'rtacha natijadan past bo'lgan bo'limlarni toping.",
+      "options": [
+        "Faqat adabiyot",
+        "Sintaksis va adabiyot",
+        "Imlo va sintaksis",
+        "Adabiyot va punktuatsiya"
+      ],
+      "answer": 1,
+      "explanation": "O'rtacha: (8 + 6 + 9 + 5) : 4 = 7; undan past — sintaksis (6) va adabiyot (5).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchining natijasi 45 savoldan 30 ta to'g'ri javobdan 36 taga oshdi. To'g'ri javoblar soni necha foizga ko'paygan?",
+      "options": [
+        "taxminan 13,3%",
+        "6%",
+        "taxminan 16,7%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Nisbiy o'sish: (36 − 30) : 30 = 0,2 → 20%; 13,3% esa foiz punktidagi farq (66,7% → 80%).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Imtihongacha 10 kun, kuniga 2 soat mashg'ulot. Zaif bo'limlar: adabiyot (10 tadan 5 xato) va sintaksis (10 tadan 4 xato). Vaqt xatolar soniga proporsional taqsimlansa, adabiyotga jami qancha vaqt ajratiladi?",
+      "options": [
+        "taxminan 11,1 soat",
+        "10 soat",
+        "taxminan 8,9 soat",
+        "12,5 soat"
+      ],
+      "answer": 0,
+      "explanation": "Jami 20 soat; 20 · 5/9 ≈ 11,1 soat (sintaksisga ≈ 8,9 soat).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Final testda 10 ta ochiq savoldan 4 tasi, 35 ta yopiq savoldan 31 tasi to'g'ri. Qaysi xulosa to'g'ri?",
+      "options": [
+        "Yopiq savollar ochiq savollarga nisbatan zaifroq",
+        "Umumiy natija 80% dan yuqori",
+        "Ochiq savollar natijasi (40%) yopiqlardan ancha past, shu tur ustida ishlash kerak",
+        "Ikkala savol turida natija deyarli bir xil"
+      ],
+      "answer": 2,
+      "explanation": "Ochiq: 4/10 = 40%, yopiq: 31/35 ≈ 89%; umumiy 35/45 ≈ 77,8% — 80% dan past.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 548,
+  "topicName": "Erica Meltzer Grammar Advanced: Hardest Boundary & Punctuation",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The museum's newest exhibit features artifacts from three ancient Mesopotamian ______ Ur, Babylon, and Nineveh.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "cities:",
+        "cities;",
+        "cities",
+        "cities, they are"
+      ],
+      "answer": 0,
+      "explanation": "Mustaqil gapdan keyin ro'yxat — ikki nuqta. Nuqtali vergul ikki mustaqil gapni ajratadi, bu yerda ro'yxat qismi gap emas.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The bridge was scheduled to reopen in ______ repairs took longer than expected, and it remained closed until August.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "May, however,",
+        "May however",
+        "May; however,",
+        "May, however;"
+      ],
+      "answer": 2,
+      "explanation": "Ikki mustaqil gap orasida \"however\" — oldidan nuqtali vergul, keyin vergul. Vergul bilan bo'lsa comma splice bo'ladi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The violinist's debut album—recorded in a single afternoon in her grandmother's living ______ became an unexpected bestseller.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "room,",
+        "room—",
+        "room;",
+        "room"
+      ],
+      "answer": 1,
+      "explanation": "Qo'shimcha qism tire bilan ochilgan, xuddi shunday tire bilan yopilishi kerak.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Coral reefs cover less than 1 percent of the ocean ______ they support roughly a quarter of all known marine species.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "floor,",
+        "floor yet",
+        "floor: yet",
+        "floor, yet"
+      ],
+      "answer": 3,
+      "explanation": "Ikki mustaqil gap orasida 'yet' bog'lovchisi oldidan vergul qo'yiladi: \"floor, yet they support\". Faqat vergul — comma splice; vergulsiz — run-on; ikki nuqta bu yerda noto'g'ri.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The astronomer ______ discovered the comet in 2019 was only twenty-three years old at the time.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "who,",
+        ", who",
+        "who",
+        ", who,"
+      ],
+      "answer": 2,
+      "explanation": "\"Who discovered the comet\" qaysi astronomligini aniqlaydi (restrictive) — vergulsiz; ega va kesim orasiga ham vergul qo'yilmaydi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last year's prize for agricultural research went to agronomist ______ for her work on drought-resistant wheat.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Amina Yusuf",
+        "Amina Yusuf,",
+        ", Amina Yusuf",
+        ": Amina Yusuf"
+      ],
+      "answer": 0,
+      "explanation": "Artiklsiz unvon + ism (agronomist Amina Yusuf) bir butun — vergul bilan ajratilmaydi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Among the most important ingredients in a traditional loaf of bread ______ flour, water, salt, and yeast.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "are:",
+        "are;",
+        "are—",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "Ikki nuqta faqat to'liq mustaqil gapdan keyin keladi; kesim (are) va uning to'ldiruvchisi orasiga tinish belgisi qo'yilmaydi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "hard",
+      "text": "This summer, the orchestra's tour will stop in Lyon, ______ Turin, Italy; and Geneva, Switzerland.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "France,",
+        "France;",
+        "France:",
+        "France—"
+      ],
+      "answer": 1,
+      "explanation": "Ro'yxat elementlari ichida vergul bor (shahar, davlat), shuning uchun elementlar nuqtali vergul bilan ajratiladi — qolgan qismdagi \"Italy;\" kabi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The board's decision to move the company's headquarters from Chicago to ______ surprised many longtime employees.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Denver,",
+        "Denver;",
+        "Denver",
+        "Denver—"
+      ],
+      "answer": 2,
+      "explanation": "Ega (The decision ... to Denver) va kesim (surprised) orasiga hech qanday tinish belgisi qo'yilmaydi.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The novel's narrator, a retired lighthouse ______ recounts the storm that changed his village forever.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "keeper,",
+        "keeper—",
+        "keeper",
+        "keeper;"
+      ],
+      "answer": 0,
+      "explanation": "Izohlovchi (appositive) vergul bilan ochilgan — vergul bilan yopiladi; tire bilan aralashtirish mumkin emas.",
+      "source": "Erica Meltzer Verbal, Grammar Advanced"
+    }
+  ]
+}

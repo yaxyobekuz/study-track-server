@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 417,
+  "topicName": "Grammatika: Zero conditional; First conditional. | Exam success: Sentence transformation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If you heat ice, it ___.",
+      "options": [
+        "melts",
+        "melted",
+        "would melt",
+        "has melting"
+      ],
+      "answer": 0,
+      "explanation": "Doim to'g'ri bo'ladigan holat — zero conditional: If + present simple, present simple.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If it ___ tomorrow, we'll stay at home and watch a film.",
+      "options": [
+        "will rain",
+        "rains",
+        "rained",
+        "is rain"
+      ],
+      "answer": 1,
+      "explanation": "First conditional'da \"if\" qismida present simple, will ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B1 SB p.77"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hurry up! If you don't leave now, you ___ the bus.",
+      "options": [
+        "missed",
+        "would miss",
+        "are miss",
+        "'ll miss"
+      ],
+      "answer": 3,
+      "explanation": "Kelajakdagi mumkin bo'lgan natija — will + verb.",
+      "source": "Gateway 2nd ed. B1 SB p.77"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rewrite the sentence keeping the same meaning.\n\"Stop wasting water or there will be a drought.\" (IF)\nIf we ___ wasting water, there will be a drought.",
+      "options": [
+        "won't stop",
+        "not stop",
+        "don't stop",
+        "stop not"
+      ],
+      "answer": 2,
+      "explanation": "Ma'no: to'xtamasak qurg'oqchilik bo'ladi; if qismida present simple inkori — don't stop.",
+      "source": "Gateway 2nd ed. B1 SB p.73"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence describes something that is ALWAYS or generally true?",
+      "options": [
+        "If you don't water plants, they die.",
+        "If we don't recycle paper, we'll need to cut down more trees.",
+        "If the sun comes out later, we'll go to the beach.",
+        "If she finishes work early, she'll come tonight."
+      ],
+      "answer": 0,
+      "explanation": "Zero conditional (present + present) umumiy haqiqatni bildiradi; qolganlari aniq kelajak holatlari (first conditional).",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is punctuated correctly?",
+      "options": [
+        "You get green, if you mix blue and yellow.",
+        "If you mix blue and yellow you, get green.",
+        "If, you mix blue and yellow you get green.",
+        "If you mix blue and yellow, you get green."
+      ],
+      "answer": 3,
+      "explanation": "\"If\" qismi oldin kelsa, undan keyin vergul qo'yiladi; \"if\" ikkinchi kelsa, vergul kerak emas.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"If it will be sunny tomorrow, we'll have a picnic in the park.\"",
+      "options": [
+        "\"we'll have\" should be \"we have\"",
+        "\"will be\" should be \"is\"",
+        "\"If\" should be \"Unless\"",
+        "\"tomorrow\" should be \"yesterday\""
+      ],
+      "answer": 1,
+      "explanation": "Shart qismida will ishlatilmaydi: If it is sunny..., we'll have....",
+      "source": "Gateway 2nd ed. B1 SB p.80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You have just finished a sentence transformation task. What is the most important thing to check?",
+      "options": [
+        "Every sentence uses a different tense from the original sentence.",
+        "You have changed the form of the word given in capital letters.",
+        "The meaning is the same and you haven't used more words than allowed.",
+        "Your new sentences are longer than the original ones."
+      ],
+      "answer": 2,
+      "explanation": "Imtihon maslahati: ma'no o'zgarmaganini va so'zlar soni chegaradan oshmaganini tekshiring.",
+      "source": "Gateway 2nd ed. B1 SB p.73"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If we cut down more forests, there ___ more deserts in the future.",
+      "options": [
+        "are being",
+        "will be",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Kelajakdagi natija — first conditional: will + verb.",
+      "source": "Gateway 2nd ed. B1 SB p.77"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the general truth: \"If you ___ breakfast, you ___ hungry before lunch.\"",
+      "options": [
+        "won't eat / get",
+        "don't eat / will got",
+        "not eat / getting",
+        "don't eat / get"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy haqiqat — zero conditional: If + present simple, present simple.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    }
+  ]
+}

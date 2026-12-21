@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 233,
+  "topicName": "Trapetsiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning o'rta chizig'i 11 ga, asoslari ayirmasi 8 ga teng. Kichik asosini toping.",
+      "options": [
+        "15",
+        "3",
+        "9",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "a + b = 22, a − b = 8 ⇒ b = 7.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli trapetsiyaning asoslari 6 va 16 ga, yon tomoni 13 ga teng. Uning balandligini toping.",
+      "options": [
+        "10",
+        "12",
+        "11",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Yon tomon proyeksiyasi (16 − 6)/2 = 5, balandlik √(169 − 25) = 12.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning diagonali uning o'rta chizig'ini 3 va 7 ga teng kesmalarga ajratadi. Trapetsiyaning katta asosini toping.",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "O'rta chiziq kesmalari diagonal hosil qilgan uchburchaklarning o'rta chiziqlari: asoslar 2·3 = 6 va 2·7 = 14.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli trapetsiyaning asoslari 5 va 13 ga, o'tkir burchagi 60° ga teng. Trapetsiya perimetrini toping.",
+      "options": [
+        "34",
+        "26",
+        "30",
+        "42"
+      ],
+      "answer": 0,
+      "explanation": "Yon tomon proyeksiyasi (13 − 5)/2 = 4, yon tomon 4/cos60° = 8. P = 5 + 13 + 16 = 34.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning asoslari 4 va 10 ga, diagonallaridan biri 21 ga teng. Diagonallar kesishish nuqtasi bu diagonalni qanday kesmalarga ajratadi? Katta kesmani toping.",
+      "options": [
+        "6",
+        "15",
+        "10,5",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Diagonallar kesishib, asoslar nisbatida bo'linadi (4 : 10): 21 · 10/14 = 15 va 6.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Trapetsiyaning asoslari 6 va 12 ga teng. Diagonallar kesishish nuqtasi orqali asoslarga parallel to'g'ri chiziq o'tkazildi. Uning trapetsiya ichidagi kesmasi uzunligini toping.",
+      "options": [
+        "9",
+        "6√2",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Bu kesma 2ab/(a + b) = 2·6·12/18 = 8 ga teng (o'xshash uchburchaklardan, har yarmi 4).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Trapetsiyaning asoslari 18 va 8 ga teng. Diagonallarining o'rtalarini tutashtiruvchi kesma uzunligini toping.",
+      "options": [
+        "5",
+        "13",
+        "10",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Diagonallar o'rtalari o'rta chiziqda yotadi; ular orasidagi kesma (a − b)/2 = (18 − 8)/2 = 5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Trapetsiyaning katta asosidagi burchaklari 52° va 74° ga teng. Kichik asosidagi katta burchakni toping.",
+      "options": [
+        "106°",
+        "116°",
+        "128°",
+        "138°"
+      ],
+      "answer": 2,
+      "explanation": "Har bir yon tomonga yopishgan burchaklar yig'indisi 180°: 180° − 52° = 128°, 180° − 74° = 106°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli trapetsiyaning diagonallari o'zaro perpendikulyar, asoslari 7 va 17 ga teng. Trapetsiya balandligini toping.",
+      "options": [
+        "10",
+        "5",
+        "24",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Diagonallar asoslar bilan teng yonli to'g'ri burchakli uchburchaklar hosil qiladi: h = 7/2 + 17/2 = 12 (o'rta chiziqqa teng).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli trapetsiyaning asoslari 5 va 11 ga, katta yon tomoni 10 ga teng. Trapetsiya balandligini toping.",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "√61"
+      ],
+      "answer": 1,
+      "explanation": "Katta yon tomon proyeksiyasi 11 − 5 = 6, balandlik (kichik yon tomon) √(100 − 36) = 8.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

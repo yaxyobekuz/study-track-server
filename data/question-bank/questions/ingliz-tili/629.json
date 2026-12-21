@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 629,
+  "topicName": "Grammatika: Gerunds and infinitives – 1.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: '___ in a hall of residence is a great way to make friends.'",
+      "options": [
+        "Live",
+        "To living",
+        "Lived",
+        "Living"
+      ],
+      "answer": 3,
+      "explanation": "Gap egasi vazifasidagi harakat gerund (-ing) bilan ifodalanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'She's thinking about ___ a master's degree next year.'",
+      "options": [
+        "to do",
+        "doing",
+        "do",
+        "to doing"
+      ],
+      "answer": 1,
+      "explanation": "Predlogdan (about) keyin gerund keladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'We can't afford ___ a flat in the city centre.'",
+      "options": [
+        "renting",
+        "rent",
+        "to rent",
+        "rented"
+      ],
+      "answer": 2,
+      "explanation": "'Afford' fe'lidan keyin to-infinitive ishlatiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb is normally followed by an infinitive, NOT a gerund?",
+      "options": [
+        "refuse",
+        "avoid",
+        "admit",
+        "risk"
+      ],
+      "answer": 0,
+      "explanation": "Refuse + to do; avoid, admit, risk esa -ing shaklini talab qiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'He was the first person in his family ___ to university.'",
+      "options": [
+        "to go",
+        "go",
+        "gone",
+        "for going"
+      ],
+      "answer": 0,
+      "explanation": "'The first/the last + (noun) + to-infinitive' qolipi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'At seventeen, I'm not old enough ___ in the elections.'",
+      "options": [
+        "voting",
+        "for voting",
+        "to vote",
+        "vote"
+      ],
+      "answer": 2,
+      "explanation": "'Adjective + enough + to-infinitive' qolipi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I'm looking forward to start university in September.",
+        "I'm looking forward to starting university in September.",
+        "I look forward start university in September.",
+        "I'm looking forward for starting university in September."
+      ],
+      "answer": 1,
+      "explanation": "'Look forward to' da 'to' — predlog, shuning uchun undan keyin gerund (starting) keladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "She managed to finish her essay on time.",
+        "They agreed to share the cost of the books.",
+        "I can't stand getting up early for lectures.",
+        "He admitted to copy his friend's answers."
+      ],
+      "answer": 3,
+      "explanation": "'Admit' dan keyin gerund: 'admitted copying' yoki 'admitted to copying'.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Maybe we should join the debating society,' said Kim. Which report is correct?",
+      "options": [
+        "Kim suggested to join the debating society.",
+        "Kim suggested us to join the debating society.",
+        "Kim suggested joining the debating society.",
+        "Kim suggested join the debating society."
+      ],
+      "answer": 2,
+      "explanation": "'Suggest' dan keyin gerund keladi (yoki that-gap); 'suggest to do' va 'suggest somebody to do' xato.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pair: 'I hope ___ my degree next year, and I'm considering ___ abroad afterwards.'",
+      "options": [
+        "to finish / working",
+        "finishing / to work",
+        "to finish / to work",
+        "finishing / working"
+      ],
+      "answer": 0,
+      "explanation": "Hope + to-infinitive, consider + gerund.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 132,
+  "topicName": "Aralash matn mashqlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Parcha: \"Mazkur buyruq e'lon qilingan kundan boshlab kuchga kiradi. Uning ijrosini nazorat qilish direktor o'rinbosari zimmasiga yuklansin.\" Parcha qaysi uslubga mansub?",
+      "options": [
+        "Publitsistik uslub",
+        "Rasmiy uslub",
+        "Ilmiy uslub",
+        "Badiiy uslub"
+      ],
+      "answer": 1,
+      "explanation": "\"Buyruq\", \"kuchga kiradi\", \"yuklansin\" — rasmiy hujjatga xos qolip va buyruq shakli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bir mavzudagi to'rt parchadan qaysi biri publitsistik uslubda yozilgan?",
+      "options": [
+        "Daraxtlar fotosintez jarayonida karbonat angidridni yutib, kislorod ajratadi.",
+        "Ko'kalamzorlashtirish ishlari 1-apreldan 15-aprelgacha o'tkazilsin.",
+        "Qari tut shoxlarini yoyib, hovlida o'ynayotgan bolalarga soya tutardi.",
+        "Bugun bittadan daraxt eksak, ertaga farzandlarimiz toza havodan nafas oladi — buni unutmaylik!"
+      ],
+      "answer": 3,
+      "explanation": "Jamoatchilikka murojaat va da'vat (\"unutmaylik!\") publitsistikaga xos; qolganlari ilmiy, rasmiy va badiiy.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Testda 30 daqiqada 3 ta matn bo'yicha 15 ta savolga javob berish kerak. O'quvchi birinchi matnning bitta qiyin savoliga yopishib, 18 daqiqa sarfladi. Endi eng to'g'ri harakat qaysi?",
+      "options": [
+        "Qiyin savolni belgilab, keyingi matnlarga o'tish va vaqt qolsa qaytish",
+        "Birinchi matndagi hamma savolni hal qilmaguncha shu yerda qolish",
+        "Qolgan matnlarni o'qimasdan javoblarni tavakkal belgilash",
+        "Birinchi matnni yana boshidan sekin o'qib chiqish"
+      ],
+      "answer": 0,
+      "explanation": "Vaqtni boshqarishda bitta savolga tiqilib qolmaslik kerak: qolgan savollarga vaqt ajratib, qiyiniga oxirida qaytiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uzun ilmiy maqoladan faqat bitta sanani topish kerak. Qaysi o'qish usuli eng samarali?",
+      "options": [
+        "Matnni so'zma-so'z chuqur o'qish (intensive)",
+        "Faqat sarlavha va xulosani o'qib, sanani taxmin qilish",
+        "Raqamlarni izlab, ko'z yugurtirib o'qish (scanning)",
+        "Matnni ovoz chiqarib ikki marta o'qish"
+      ],
+      "answer": 2,
+      "explanation": "Aniq ma'lumot (sana) kerak bo'lganda matn to'liq o'qilmaydi, balki o'sha ma'lumot izlanadi — bu scanning.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Sog'lom ovqatlanish — kasalliklarning oldini olishning eng arzon yo'li. Keling, bugundan boshlaylik!\" B: \"Kundalik ratsionda oqsil, yog' va uglevodlar nisbati taxminan 1:1:4 bo'lishi tavsiya etiladi.\" Qaysi fikr to'g'ri?",
+      "options": [
+        "A — ilmiy (ta'rif bor), B — publitsistik (tavsiya bor)",
+        "Ikkala parcha ham rasmiy uslubda yozilgan",
+        "A — badiiy (obraz bor), B — rasmiy (buyruq bor)",
+        "A — publitsistik (da'vat bor), B — ilmiy (aniq me'yor, atamalar)"
+      ],
+      "answer": 3,
+      "explanation": "A da muallif bahosi va \"Keling...\" da'vati bor; B da atamalar va aniq nisbat — ilmiy uslub belgisi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matnni o'qishdan oldin unga berilgan savollarni ko'zdan kechirib chiqish nima beradi?",
+      "options": [
+        "Matnni umuman o'qimasdan javob topishga imkon beradi",
+        "Matnda nimaga e'tibor berishni oldindan bilib, vaqt tejaladi",
+        "Matnning qaysi uslubda yozilganini o'z-o'zidan aniqlab beradi",
+        "Javob berilishi kerak bo'lgan savollar soni kamayadi"
+      ],
+      "answer": 1,
+      "explanation": "Savollarni oldindan bilgan o'quvchi kerakli joyni maqsadli o'qiydi va qayta-qayta o'qishga vaqt sarflamaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hujjatdan parcha: \"Ariza. Men, Karimov Jasur, meni ombor mudiri lavozimiga qabul qilishingizni so'rayman. Voy, bu ish mening azaliy orzuim edi-yu!\" Qaysi qism rasmiy uslub me'yorini buzgan?",
+      "options": [
+        "\"Voy, bu ish mening azaliy orzuim edi-yu!\" gapi",
+        "\"Ariza\" sarlavhasining qo'yilishi",
+        "Ariza beruvchining ism-familiyasi va lavozim nomi",
+        "\"qabul qilishingizni so'rayman\" iborasi"
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy hujjatda undov so'z va hissiy ifoda ishlatilmaydi; qolgan qismlar ariza qolipiga mos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi parcha so'zlashuv uslubiga mansub?",
+      "options": [
+        "Bozorlar faoliyati to'g'risidagi nizom tasdiqlansin.",
+        "Non mahsulotlari tarkibida uglevodlar ko'p bo'ladi.",
+        "— Qayoqqa? — Bozorga. Non-pon olib kelay-chi.",
+        "Tong otar-otmas bozor jonlanib, non hidi taraldi."
+      ],
+      "answer": 2,
+      "explanation": "Qisqa savol-javob, to'liqsiz gaplar va \"-chi\" kabi yuklama so'zlashuv uslubiga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Imtihonga 60 daqiqa beriladi: badiiy matn — 8, ilmiy matn — 12, publitsistik matn — 10, rasmiy matn — 10 ta savol. Har savolga teng vaqt ajratilsa, ilmiy matnga necha daqiqa to'g'ri keladi?",
+      "options": [
+        "15 daqiqa",
+        "18 daqiqa",
+        "12 daqiqa",
+        "20 daqiqa"
+      ],
+      "answer": 1,
+      "explanation": "Jami 40 savol, har biriga 60 : 40 = 1,5 daqiqa; ilmiy matn: 12 · 1,5 = 18 daqiqa.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "E'lon: \"25-dekabr kuni soat 14:00 da maktab majlislar zalida ota-onalar yig'ilishi bo'lib o'tadi. Kun tartibi: birinchi yarim yillik natijalari.\" E'londan qaysi ma'lumotni bilib BO'LMAYDI?",
+      "options": [
+        "Yig'ilish qachon boshlanishi",
+        "Yig'ilish qayerda o'tishi",
+        "Yig'ilishda nima muhokama qilinishi",
+        "Yig'ilish qancha davom etishi"
+      ],
+      "answer": 3,
+      "explanation": "E'londa sana, vaqt, joy va kun tartibi bor, lekin davomiyligi ko'rsatilmagan.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 81,
+  "topicName": "Grammatika: Question words; this, that, these, those; Articles. | Exam success: Conversation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ is your birthday?\nB: It's in May.",
+      "options": [
+        "Where",
+        "Who",
+        "How",
+        "When"
+      ],
+      "answer": 3,
+      "explanation": "Vaqt (oy, sana) so'ralganda \"When\" ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ is your science teacher?\nB: Mr Brown.",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "How"
+      ],
+      "answer": 1,
+      "explanation": "Shaxs haqida so'ralganda \"Who\" ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at ___ birds over there in the tree!",
+      "options": [
+        "this",
+        "those",
+        "that",
+        "these"
+      ],
+      "answer": 1,
+      "explanation": "Ko'plik va uzoqdagi narsalar uchun \"those\" (over there).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've got ___ umbrella and ___ dictionary in my bag.",
+      "options": [
+        "a / an",
+        "an / an",
+        "a / a",
+        "an / a"
+      ],
+      "answer": 3,
+      "explanation": "Unli tovush bilan boshlanadigan so'z oldidan \"an\" (an umbrella), undosh oldidan \"a\" (a dictionary).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ old is your brother?\nB: He's fifteen.",
+      "options": [
+        "How",
+        "What",
+        "Which",
+        "Who"
+      ],
+      "answer": 0,
+      "explanation": "Yosh so'ralganda \"How old\" birikmasi ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___\nB: It's twelve euros.",
+      "options": [
+        "How many is this T-shirt?",
+        "What much is this T-shirt?",
+        "How much is this T-shirt?",
+        "How old is this T-shirt?"
+      ],
+      "answer": 2,
+      "explanation": "Narx \"How much is ...?\" bilan so'raladi; \"How many\" sanaladigan ko'plik uchun.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My dad is ___ doctor. He works in ___ hospital near our house. ___ hospital is very big.",
+      "options": [
+        "an / a / The",
+        "a / the / A",
+        "the / a / The",
+        "a / a / The"
+      ],
+      "answer": 3,
+      "explanation": "Kasb va birinchi eslatishda \"a\", ikkinchi marta o'sha shifoxona haqida gapirganda \"the\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Are ___ your books here on my desk?\nB: Yes, they are. And is ___ my pencil case over there?",
+      "options": [
+        "these / that",
+        "this / those",
+        "those / this",
+        "these / those"
+      ],
+      "answer": 0,
+      "explanation": "Yaqindagi ko'plik — these, uzoqdagi birlik — that.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "What colour your bag is?",
+        "Which colour are your bag?",
+        "What colour is your bag?",
+        "How colour is your bag?"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri tartib: What colour + is + ega; \"bag\" birlik bo'lgani uchun \"is\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Is that your phone?\nB: ___",
+      "options": [
+        "No, it isn't. It's my sister's.",
+        "No, it isn't. It's my sister.",
+        "No, that isn't. It's my sisters.",
+        "No, it not. It's my sister's."
+      ],
+      "answer": 0,
+      "explanation": "Qisqa javob \"No, it isn't\" va egalik \"my sister's (phone)\" — suhbatga mantiqan va grammatik mos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

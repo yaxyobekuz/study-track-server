@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 73,
+  "topicName": "Ikkinchi va yuqori darajali tenglamalar sistemasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tenglamalar sistemasi: x + y = 7, xy = 12. x^2 + y^2 ni toping.",
+      "options": [
+        "25",
+        "49",
+        "37",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "x^2 + y^2 = (x + y)^2 − 2xy = 49 − 24 = 25.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistemani yeching va xy ni toping: x − y = 2, x^2 − y^2 = 24.",
+      "options": [
+        "24",
+        "12",
+        "35",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "x^2 − y^2 = (x − y)(x + y) ⇒ x + y = 12. Demak x = 7, y = 5, xy = 35.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistema: y = x + 1, x^2 + y^2 = 25. x + y yig'indi qanday qiymatlarni qabul qiladi?",
+      "options": [
+        "7",
+        "7 va −7",
+        "1 va −1",
+        "5 va −5"
+      ],
+      "answer": 1,
+      "explanation": "2x^2 + 2x − 24 = 0 ⇒ x = 3 (y = 4) yoki x = −4 (y = −3). x + y = 7 yoki −7.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistema: x^2 + y^2 = 13, xy = 6. x + y ning eng katta qiymatini toping.",
+      "options": [
+        "13",
+        "√13",
+        "25",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "(x + y)^2 = x^2 + y^2 + 2xy = 25 ⇒ x + y = ±5; eng kattasi 5.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 parabola va y = 2x + 3 to'g'ri chiziq kesishish nuqtalari ordinatalarining yig'indisini toping.",
+      "options": [
+        "2",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "x^2 = 2x + 3 ⇒ x = 3 yoki x = −1; ordinatalar 9 va 1, yig'indi 10.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi juftliklardan qaysi biri 2x + y = 5, x^2 + xy = 6 sistemaning yechimi?",
+      "options": [
+        "(1; 3)",
+        "(3; 1)",
+        "(−2; 9)",
+        "(2; 1)"
+      ],
+      "answer": 3,
+      "explanation": "y = 5 − 2x ni qo'yamiz: x^2 − 5x + 6 = 0 ⇒ x = 2 (y = 1) yoki x = 3 (y = −1). Variantlardan faqat (2; 1).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sistema nechta yechimga ega: x + y + xy = 11, x^2y + xy^2 = 30?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "x + y = s, xy = p: s + p = 11, sp = 30 ⇒ (s; p) = (5; 6) yoki (6; 5). Yechimlar (2; 3), (3; 2), (1; 5), (5; 1) — 4 ta.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sistema: x^2 − 3xy + 2y^2 = 0, x^2 + y^2 = 20. xy ko'paytmaning eng katta qiymatini toping.",
+      "options": [
+        "10",
+        "8",
+        "20",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "(x − y)(x − 2y) = 0. x = y ⇒ 2y^2 = 20, xy = 10; x = 2y ⇒ 5y^2 = 20, xy = 2y^2 = 8. Eng kattasi 10.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sistema: x^2 + y^2 = 34, x + y + xy = 23. x + y ni toping.",
+      "options": [
+        "−10",
+        "8 yoki −10",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "s^2 − 2p = 34, s + p = 23 ⇒ s^2 + 2s − 80 = 0, s = 8 yoki −10. s = −10 da p = 33, t^2 + 10t + 33 = 0 ning D < 0. Demak x + y = 8.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sistema: x^3 + y^3 = 35, x + y = 5. x^2 + y^2 ni toping.",
+      "options": [
+        "25",
+        "19",
+        "12",
+        "13"
+      ],
+      "answer": 3,
+      "explanation": "x^3 + y^3 = (x + y)^3 − 3xy(x + y) ⇒ 35 = 125 − 15xy, xy = 6; x^2 + y^2 = 25 − 12 = 13.",
+      "source": "IDC 2"
+    }
+  ]
+}

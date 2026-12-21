@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 125,
+  "topicName": "ICT: Preparing presentations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best tip for presentation slides?",
+      "options": [
+        "Write all your speech on the slides.",
+        "Use a few words and big pictures.",
+        "Use very small letters to fit more text.",
+        "Put ten different colours on every slide."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi slayd — kam so'z, katta rasm; butun matnni slaydga yozish xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your talk must be 5 minutes, but when you practise it takes 8 minutes. What is the best thing to do?",
+      "options": [
+        "Speak twice as fast",
+        "Add more slides with more text",
+        "Make the letters smaller",
+        "Cut some slides and words"
+      ],
+      "answer": 3,
+      "explanation": "Taqdimot vaqtga sig'ishi uchun ortiqcha ma'lumot va slaydlarni qisqartirish kerak; juda tez gapirish tushunarsiz bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student reads every word from his slides and never looks up. What is the best advice for him?",
+      "options": [
+        "Look at your audience and speak to them.",
+        "Read faster and more quietly from the slides.",
+        "Add more words to every slide.",
+        "Turn your back to the audience."
+      ],
+      "answer": 0,
+      "explanation": "Tinglovchilarga qarab, ular bilan gaplashish kerak — slayddan o'qib berish emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the tip: \"Speak ___ so everybody in the room can hear you.\"",
+      "options": [
+        "quietly",
+        "badly",
+        "clearly",
+        "quickly"
+      ],
+      "answer": 2,
+      "explanation": "Hamma eshitishi uchun aniq (clearly) gapirish kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is a good way to START a presentation?",
+      "options": [
+        "That's the end of my presentation.",
+        "Hello, everyone. Today I'm talking about robots.",
+        "Any questions?",
+        "Thank you for listening to my talk today."
+      ],
+      "answer": 1,
+      "explanation": "Kirish: salomlashish va mavzuni aytish. Qolganlari yakunlash iboralari.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase tells the audience you are moving to your LAST point?",
+      "options": [
+        "First of all, ...",
+        "Next, let's look at ...",
+        "Finally, my last tip is",
+        "To start with, ..."
+      ],
+      "answer": 2,
+      "explanation": "Finally — oxirgi nuqtaga o'tishni bildiradi; First of all va To start with boshlash uchun, Next esa o'rtadagi qism uchun.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the steps for preparing a presentation in the best order.\n1) Practise in front of a friend.\n2) Choose your topic and find information.\n3) Make the slides.\n4) Give the presentation.",
+      "options": [
+        "2 – 3 – 1 – 4",
+        "3 – 2 – 4 – 1",
+        "1 – 2 – 3 – 4",
+        "2 – 1 – 4 – 3"
+      ],
+      "answer": 0,
+      "explanation": "Mavzu va ma'lumot → slaydlar → mashq → taqdimot.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which slide title is the best for a presentation about healthy food?",
+      "options": [
+        "Healthy food and a lot of other things and ideas about many different foods",
+        "Slide",
+        "Tips",
+        "Five tips for healthy eating"
+      ],
+      "answer": 3,
+      "explanation": "Sarlavha qisqa va mavzuni aniq bildirishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice is BAD for a presentation?",
+      "options": [
+        "Use pictures to show your ideas.",
+        "Check your spelling on the slides.",
+        "Stand up straight and smile at the audience.",
+        "Use long sentences and lots of difficult words."
+      ],
+      "answer": 3,
+      "explanation": "Uzun gaplar va qiyin so'zlar tinglovchiga tushunarsiz — yomon maslahat.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Pia's presentation is 3 minutes, but she has 25 slides with a lot of text.\" What is her main problem?",
+      "options": [
+        "She doesn't have enough slides.",
+        "She has too many slides for the time.",
+        "Her presentation is too long.",
+        "She has no text on her slides."
+      ],
+      "answer": 1,
+      "explanation": "3 daqiqaga 25 ta matnli slayd juda ko'p — vaqtga sig'maydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

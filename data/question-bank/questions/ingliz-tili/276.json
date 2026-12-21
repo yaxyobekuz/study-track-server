@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 276,
+  "topicName": "Grammatika: Countable and uncountable nouns; some/any/a/an.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "There's ___ apple in my bag.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "any"
+      ],
+      "answer": 2,
+      "explanation": "Unli tovush bilan boshlanuvchi sanaladigan birlik ot oldidan 'an'.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We haven't got ___ milk.",
+      "options": [
+        "some",
+        "a",
+        "an",
+        "any"
+      ],
+      "answer": 3,
+      "explanation": "Inkor gapda sanalmaydigan ot bilan 'any'.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which noun is uncountable?",
+      "options": [
+        "rice",
+        "egg",
+        "banana",
+        "sandwich"
+      ],
+      "answer": 0,
+      "explanation": "rice sanalmaydi (a rice deyilmaydi).",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'd like ___ rice, please.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "any"
+      ],
+      "answer": 1,
+      "explanation": "Sanalmaydigan ot (rice) bilan iltimosda 'some' ishlatiladi; a/an sanalmaydigan otga qo'yilmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Is there ___ bread in the kitchen?",
+      "options": [
+        "any",
+        "a",
+        "an",
+        "one"
+      ],
+      "answer": 0,
+      "explanation": "Bread sanalmaydi; so'roq gapda 'any'.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I need an information.",
+        "I need some information.",
+        "I need some informations.",
+        "I need a information."
+      ],
+      "answer": 1,
+      "explanation": "information sanalmaydi: ko'plik -s ham, a/an ham olmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"There are some tomatoes, an onion and a bread on the table.\"",
+      "options": [
+        "some tomatoes",
+        "an onion",
+        "a bread",
+        "on the table"
+      ],
+      "answer": 2,
+      "explanation": "bread sanalmaydi: 'some bread' yoki 'a loaf of bread' bo'lishi kerak.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I've got ___ eggs, but I haven't got ___ flour.\"",
+      "options": [
+        "any / some",
+        "an / any",
+        "some / a",
+        "some / any"
+      ],
+      "answer": 3,
+      "explanation": "Darak gapda some, inkor gapda any.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct?",
+      "options": [
+        "There isn't any sugar in my coffee.",
+        "There are any biscuits on the plate.",
+        "Have you got any sisters?",
+        "I'd like some advice."
+      ],
+      "answer": 1,
+      "explanation": "Darak gapda 'any' emas, 'some' ishlatiladi: There are some biscuits.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which group has ONLY uncountable nouns?",
+      "options": [
+        "milk, rice, sugar",
+        "milk, egg, sugar",
+        "rice, carrot, water",
+        "bread, apple, juice"
+      ],
+      "answer": 0,
+      "explanation": "egg, carrot, apple sanaladi; milk, rice, sugar sanalmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

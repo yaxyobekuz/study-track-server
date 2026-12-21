@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 253,
+  "topicName": "To'rtburchak va aylana",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "ABCD to'rtburchak aylanaga ichki chizilgan, ∠A = 75°, ∠B = 110°. ∠D ni toping.",
+      "options": [
+        "105°",
+        "70°",
+        "75°",
+        "85°"
+      ],
+      "answer": 1,
+      "explanation": "Ichki chizilgan to'rtburchakda qarama-qarshi burchaklar yig'indisi 180°: ∠D = 180° − ∠B = 70°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABCD to'rtburchakka aylana ichki chizilgan. AB = 7, BC = 9, CD = 12 bo'lsa, DA ni toping.",
+      "options": [
+        "10",
+        "14",
+        "4",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi chizilgan to'rtburchakda AB + CD = BC + DA: 19 = 9 + DA ⇒ DA = 10.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rombning diagonallari 12 va 16. Rombga ichki chizilgan aylana radiusini toping.",
+      "options": [
+        "9,6",
+        "5",
+        "6",
+        "4,8"
+      ],
+      "answer": 3,
+      "explanation": "Tomon √(36 + 64) = 10, S = 12·16/2 = 96, balandlik 96/10 = 9,6; r = h/2 = 4,8.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 7 va 24 bo'lgan to'g'ri to'rtburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "25",
+        "12",
+        "12,5",
+        "15,5"
+      ],
+      "answer": 2,
+      "explanation": "Diagonal √(49 + 576) = 25 — diametr; R = 12,5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanaga tashqi chizilgan to'rtburchakning perimetri 36, aylana radiusi 4. To'rtburchak yuzini toping.",
+      "options": [
+        "72",
+        "144",
+        "36",
+        "48"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi chizilgan ko'pburchak uchun S = p·r = 18·4 = 72.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari ketma-ket berilgan qaysi to'rtburchakka aylana ichki chizish mumkin?",
+      "options": [
+        "5, 7, 9, 8",
+        "4, 9, 6, 8",
+        "6, 8, 10, 8",
+        "5, 6, 7, 9"
+      ],
+      "answer": 2,
+      "explanation": "Shart: qarama-qarshi tomonlar yig'indilari teng. 6 + 10 = 8 + 8 = 16; qolganlarida 14 ≠ 15, 10 ≠ 17, 12 ≠ 15.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kvadratga ichki chizilgan doiraning yuzi 9π. Shu kvadratga tashqi chizilgan doira yuzini toping.",
+      "options": [
+        "36π",
+        "18π",
+        "9π√2",
+        "27π"
+      ],
+      "answer": 1,
+      "explanation": "r = 3 ⇒ tomon 6, R = 6√2/2 = 3√2; S = π·18 = 18π.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD to'rtburchak aylanaga ichki chizilgan va ∠A : ∠B : ∠C = 3 : 4 : 6. ∠D ni toping.",
+      "options": [
+        "80°",
+        "120°",
+        "140°",
+        "100°"
+      ],
+      "answer": 3,
+      "explanation": "∠A + ∠C = 9k = 180° ⇒ k = 20°, ∠B = 80°; ∠D = 180° − 80° = 100°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning tomoni 8, o'tkir burchagi 30°. Rombga ichki chizilgan aylana radiusini toping.",
+      "options": [
+        "4",
+        "2",
+        "2√3",
+        "4√3"
+      ],
+      "answer": 1,
+      "explanation": "Balandlik h = 8·sin 30° = 4, ichki aylana diametri balandlikka teng: r = 2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri to'rtburchak radiusi 5 bo'lgan aylanaga ichki chizilgan, uning bir tomoni 6. To'g'ri to'rtburchak yuzini toping.",
+      "options": [
+        "24",
+        "30",
+        "60",
+        "48"
+      ],
+      "answer": 3,
+      "explanation": "Diagonal = diametr = 10, ikkinchi tomon √(100 − 36) = 8; S = 6·8 = 48.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 178,
+  "topicName": "Takrorlash: fonetika",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda faqat til oldi unlilari qatnashgan?",
+      "options": [
+        "ko'zgu",
+        "bilim",
+        "buloq",
+        "tomosha"
+      ],
+      "answer": 1,
+      "explanation": "Til oldi unlilari: i, e, a; «bilim»da faqat i bor, qolganlarida til orqa o, u, o' unlilari qatnashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda lablangan unli yo'q?",
+      "options": [
+        "ko'z",
+        "eshik",
+        "olma",
+        "uzum"
+      ],
+      "answer": 1,
+      "explanation": "Lablangan unlilar: o, u, o'; «eshik»dagi e va i lablanmagan unlilar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zdagi barcha undoshlar jarangsiz?",
+      "options": [
+        "tikish",
+        "kitob",
+        "sakkiz",
+        "qishloq"
+      ],
+      "answer": 0,
+      "explanation": "«tikish»da t, k, sh — jarangsiz; «kitob»da b, «sakkiz»da z jarangli, «qishloq»da l sonor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zdagi barcha undoshlar sonor undoshlar?",
+      "options": [
+        "bahor",
+        "lagan",
+        "mayin",
+        "yorug'"
+      ],
+      "answer": 2,
+      "explanation": "Sonorlar: m, n, ng, l, r, y; «mayin»da m, y, n — hammasi sonor; «bahor»da h, «lagan»da g, «yorug'»da g' sonor emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda tovush tushishi hodisasi yuz bergan?",
+      "options": [
+        "haqqi",
+        "kuragi",
+        "kitobi",
+        "burni"
+      ],
+      "answer": 3,
+      "explanation": "burun + i → burni: ikkinchi bo'g'indagi u tushgan; «kuragi»da almashinuv, «haqqi»da ortish bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlarda tovush almashinuvi kuzatiladi?",
+      "options": [
+        "tilagi, hissi, ko'ngli",
+        "burni, yuragi, o'g'li",
+        "haqqi, qishlog'i, kitobi",
+        "yuragi, qishlog'i, tilagi"
+      ],
+      "answer": 3,
+      "explanation": "yurak+i → yuragi, qishloq+i → qishlog'i, tilak+i → tilagi: k→g, q→g' almashgan; boshqa qatorlarda tushish yoki ortish aralash.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda undosh tovush ortishi kuzatiladi?",
+      "options": [
+        "hissi",
+        "o'g'li",
+        "ishi",
+        "sharqi"
+      ],
+      "answer": 0,
+      "explanation": "his + i → hissi: s undoshi ortgan; «o'g'li»da unli tushgan, «ishi», «sharqi»da o'zgarish yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Mustaqillik» so'zida nechta bo'g'in bor va ulardan nechtasi yopiq?",
+      "options": [
+        "5 ta, 3 tasi yopiq",
+        "4 ta, 2 tasi yopiq",
+        "4 ta, 3 tasi yopiq",
+        "3 ta, 2 tasi yopiq"
+      ],
+      "answer": 2,
+      "explanation": "mus-ta-qil-lik: 4 ta unli — 4 bo'g'in; mus, qil, lik undosh bilan tugagan (yopiq), ta — ochiq.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yozma» so'zida urg'u birinchi bo'g'inga tushsa, so'z qanday ma'no bildiradi?",
+      "options": [
+        "ot (yozuv)",
+        "sifat (yozma ish)",
+        "bo'lishsiz buyruq fe'li (yozmagin)",
+        "harakat nomi (yozish)"
+      ],
+      "answer": 2,
+      "explanation": "Urg'u birinchi bo'g'inda — YOZma (yozmagin) bo'lishsiz fe'l; oxirgi bo'g'inda — yozMA ish (sifat). Urg'u ma'noni farqlaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi so'zlar faqat bitta unli fonema bilan farqlanadi?",
+      "options": [
+        "qosh – qoshiq",
+        "ot – oti",
+        "tol – til",
+        "kitob – kitobi"
+      ],
+      "answer": 2,
+      "explanation": "tol va til faqat o / i unlisi bilan farqlanib, turli ma'no bildiradi — fonemaning ma'no farqlash vazifasi; boshqalarida tovush qo'shilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

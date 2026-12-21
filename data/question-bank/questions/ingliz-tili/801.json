@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 801,
+  "topicName": "Gapirish: Presentations – 1; Exceptional abilities; Brain puzzles. | Exam success: Giving a presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which expression is used in a presentation to introduce an OPPOSING point of view?",
+      "options": [
+        "To sum up, ...",
+        "There's no denying that ...",
+        "First of all, ...",
+        "Returning to my main point, ..."
+      ],
+      "answer": 1,
+      "explanation": "\"There's no denying that...\" — qarama-qarshi fikrni tan olib keltirish uchun ishlatiladi; qolganlari boshlash, tartiblash yoki xulosa iboralari.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence from a presentation.\n\"______ the Internet gives us instant access to information, this does not mean that we understand it better.\"",
+      "options": [
+        "Whilst it's true that",
+        "To sum up,",
+        "Furthermore,",
+        "The first thing I'd like to say is"
+      ],
+      "answer": 0,
+      "explanation": "\"Whilst it's true that X, this does not mean that Y\" — qarshi fikrni tan olib, unga javob berish tuzilmasi.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put these sentences from a presentation in the most logical order.\na) To sum up, books are still the best way to train the mind.\nb) Even so, I still believe that reading on paper helps us concentrate.\nc) The first thing I'd like to say is that reading is vital for our brains.\nd) You can't argue with the fact that online articles are convenient.",
+      "options": [
+        "c – b – d – a",
+        "d – c – a – b",
+        "c – d – b – a",
+        "a – d – b – c"
+      ],
+      "answer": 2,
+      "explanation": "Tuzilma: fikrni bildirish (c) → qarshi fikr (d) → unga javob (b) → xulosa (a).",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the Exam success advice, what should you do when you give a presentation?",
+      "options": [
+        "Read your script aloud word for word so you don't make mistakes.",
+        "Avoid using notes completely and improvise everything.",
+        "Use notes to remind you of your ideas, but look up at your audience.",
+        "Keep your eyes on your notes so you don't lose your place."
+      ],
+      "answer": 2,
+      "explanation": "Maslahat: eslatma (notes) dan foydalanish mumkin, lekin uni o'qib bermaslik, yuzni yashirmay auditoriyaga qarash kerak.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student's presentation argues that reading is better for the brain than video games. After saying \"You can't deny that video games can improve problem-solving skills,\" which sentence should come next?",
+      "options": [
+        "That doesn't alter my opinion that reading develops deeper concentration.",
+        "Furthermore, video games are excellent for the brain.",
+        "To sum up, video games are the best choice for young people.",
+        "I'd like to begin by saying that games are popular."
+      ],
+      "answer": 0,
+      "explanation": "Qarshi fikr keltirilgandan keyin unga javob (counterargument) berish kerak: \"That doesn't alter my opinion that...\". B va C esa notiqning o'z pozitsiyasiga zid.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression is NOT used to conclude a presentation?",
+      "options": [
+        "To sum up, ...",
+        "All in all, ...",
+        "Returning to my main point, ...",
+        "Let's not forget that ..."
+      ],
+      "answer": 3,
+      "explanation": "\"Let's not forget that...\" qarshi fikrga javob berishda ishlatiladi; qolganlari xulosa iboralari.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression best introduces an ADDITIONAL argument that supports your opinion?",
+      "options": [
+        "What's more, ...",
+        "Even so, ...",
+        "Whilst it's true that ...",
+        "To sum up, ..."
+      ],
+      "answer": 0,
+      "explanation": "\"What's more\" (= Furthermore) qo'shimcha dalil qo'shadi; \"Even so\" qarshi fikrga javob, \"Whilst it's true\" qarshi fikrni tan olish.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student is giving a presentation arguing that brain puzzles keep the mind sharp. She says: 'I accept that doing a sudoku every day won't turn you into a genius. ______, regular puzzles do help older people stay mentally active.'\nWhich expression best fills the gap?",
+      "options": [
+        "Furthermore",
+        "Even so",
+        "To sum up",
+        "Similarly"
+      ],
+      "answer": 1,
+      "explanation": "Avval qarshi fikr tan olinadi (\"I accept that...\"), keyin unga javob beriladi — \"Even so\" (Responding to opposing points of view). Furthermore va Similarly fikrni qo'shadi, To sum up — xulosa iborasi.",
+      "source": "Gateway B2+ SB p.38–39"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence uses a presentation expression INCORRECTLY?",
+      "options": [
+        "There's no denying that the Internet is useful.",
+        "You can't argue with the fact that phones distract students.",
+        "Let's not forget that printed books are still popular.",
+        "Whilst it's true that, many people now read online."
+      ],
+      "answer": 3,
+      "explanation": "\"Whilst it's true that\" dan keyin to'liq gap kelib, keyin asosiy gap bo'lishi kerak (Whilst it's true that X, Y); bu yerda ibora mustaqil ishlatilgan va vergul noto'g'ri.",
+      "source": "Gateway B2+ SB p.39"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student ends her presentation like this: 'Finally, some people say that learning a language is a waste of time.' What is wrong with this ending, according to the presentation guide?",
+      "options": [
+        "She should have started with this opposing point.",
+        "She used 'Finally' instead of 'Firstly'.",
+        "She finished with an opposing point instead of restating her opinion.",
+        "She gave too many arguments in her presentation."
+      ],
+      "answer": 2,
+      "explanation": "Qo'llanmaga ko'ra taqdimot o'z fikrini qayta ta'kidlash bilan tugashi kerak; qarshi fikr o'rtada keltirilib, unga javob berilishi lozim.",
+      "source": "Gateway B2+ SB p.39"
+    }
+  ]
+}

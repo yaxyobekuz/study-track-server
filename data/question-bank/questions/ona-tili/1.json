@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 1,
+  "topicName": "So'z va uning ma'nosi",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "'Bolalarimizga' so'zida nechta grammatik ma'no ifodalovchi qo'shimcha bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 2,
+      "explanation": "bola (leksik ma'no) + -lar (ko'plik) + -imiz (egalik) + -ga (jo'nalish kelishigi) — 3 ta grammatik ma'no ifodalovchi qo'shimcha.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'zning leksik va grammatik ma'nosi haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Leksik ma'no har bir so'zning o'ziga xos ma'nosi, grammatik ma'no esa ko'p so'zlar uchun umumiy",
+        "Grammatik ma'no faqat bitta so'zga xos bo'lib, boshqa so'zlarda takrorlanmaydi",
+        "Leksik ma'no so'zga qo'shilgan kelishik va egalik qo'shimchalari orqali ifodalanadi",
+        "So'zning leksik ma'nosi gapdagi o'rniga qarab har safar yangidan paydo bo'ladi"
+      ],
+      "answer": 0,
+      "explanation": "Leksik ma'no so'zning o'ziga xos (lug'aviy) ma'nosi; ko'plik, kelishik kabi grammatik ma'nolar ko'plab so'zlarda umumiy holda takrorlanadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikda so'zlarning leksik ma'nosi bir xil, grammatik ma'nosi esa har xil?",
+      "options": [
+        "daftarga – qalamga",
+        "kitobni – kitobga",
+        "o'qidi – yozdi",
+        "akam – ukam"
+      ],
+      "answer": 1,
+      "explanation": "'Kitobni' va 'kitobga' bir xil leksik ma'noli (kitob), lekin biri tushum, ikkinchisi jo'nalish kelishigida.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ukamga' so'zi bilan grammatik ma'nosi to'liq bir xil bo'lgan so'zni toping.",
+      "options": [
+        "ukamni",
+        "ukangga",
+        "ukalarga",
+        "opamga"
+      ],
+      "answer": 3,
+      "explanation": "'Ukamga' va 'opamga' — ikkalasida I shaxs birlik egalik (-m) va jo'nalish kelishigi (-ga); faqat leksik ma'nosi farqlanadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Izohli lug'atdagi «Kitob va boshqa bosma nashrlar to'planib saqlanadigan hamda kitobxonlarga o'qish uchun beriladigan muassasa» ta'rifi qaysi so'zning leksik ma'nosi?",
+      "options": [
+        "kutubxona",
+        "kitobxon",
+        "nashriyot",
+        "kitob do'koni"
+      ],
+      "answer": 0,
+      "explanation": "Kitoblarni saqlab, o'qish uchun beradigan muassasa — kutubxona; kitobxon — o'quvchi, nashriyot — kitob chiqaradi, do'kon — sotadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'quvchi kitobda 'zahmatkash' so'zini uchratdi, lekin ma'nosini bilmaydi. Bu so'zni o'z faol so'z boyligiga aylantirish uchun qaysi yo'l eng samarali?",
+      "options": [
+        "Imlo lug'atidan topib, to'g'ri yozilishini yodlab olish",
+        "So'zni bo'g'inlarga ajratib, tovushlarini sanab chiqish",
+        "Izohli lug'atdan ma'nosini aniqlab, u bilan o'zi gap tuzish",
+        "Ma'nosini aniqlamay, so'zni daftarga ko'p marta ko'chirish"
+      ],
+      "answer": 2,
+      "explanation": "So'z boyligi so'zning leksik ma'nosini (izohli lug'atdan) bilib, uni nutqda qo'llash orqali oshadi; imlo, bo'g'in yoki ko'chirish ma'noni o'rgatmaydi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi gaplarda kelishik qo'shimchasini olgan so'zlardan qaysi biri grammatik ma'nosiga ko'ra qolganlaridan farq qiladi? 1) Biz maktabga bordik. 2) U bozorga ketdi. 3) Ukam dalaga chiqdi. 4) Opam kitobni oldi.",
+      "options": [
+        "maktabga",
+        "bozorga",
+        "dalaga",
+        "kitobni"
+      ],
+      "answer": 3,
+      "explanation": "'Maktabga', 'bozorga', 'dalaga' — jo'nalish kelishigida, 'kitobni' esa tushum kelishigida.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Kitoblarimdan' va 'daftarlaringizga' so'zlari qaysi grammatik ma'no jihatidan bir xil?",
+      "options": [
+        "egalik (shaxs-son) ma'nosi",
+        "ko'plik ma'nosi",
+        "kelishik ma'nosi",
+        "egalik va kelishik ma'nosi"
+      ],
+      "answer": 1,
+      "explanation": "Ikkalasida ham -lar ko'plikni bildiradi; egalik har xil (-im — I shaxs birlik, -ingiz — II shaxs), kelishik ham har xil (-dan — chiqish, -ga — jo'nalish).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Keldingizmi?' so'zida qaysi grammatik ma'no ifodalanmagan?",
+      "options": [
+        "o'tgan zamon",
+        "shaxs (II shaxs)",
+        "so'roq",
+        "inkor"
+      ],
+      "answer": 3,
+      "explanation": "kel + -di (o'tgan zamon) + -ngiz (II shaxs) + -mi (so'roq); inkor qo'shimchasi (-ma) yo'q.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi matnda qanday nutq kamchiligi bor? «Anvar uyga keldi. Keyin u ovqatlandi. Keyin u dars qildi. Keyin u uxladi.»",
+      "options": [
+        "Bir xil so'zlar keraksiz takrorlanib, nutq qashshoqlashgan",
+        "So'zlar noto'g'ri leksik ma'noda qo'llangan",
+        "Gaplardagi so'zlar tartibi buzilgan",
+        "Matnda imlo xatolari uchraydi"
+      ],
+      "answer": 0,
+      "explanation": "'Keyin u' qayta-qayta takrorlangan — bu so'z boyligi kamligini ko'rsatadi; boshqa so'zlar to'g'ri ma'no va tartibda.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

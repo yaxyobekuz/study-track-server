@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 37,
+  "topicName": "Sifat tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda qavs ichidagi so'z sifat?",
+      "options": [
+        "(Shirin) qovun keltirdi.",
+        "Bolalarga (shirinlik) tarqatdi.",
+        "(Qovun) juda shirin ekan.",
+        "Qovunning (shirasi) oqdi."
+      ],
+      "answer": 0,
+      "explanation": "Shirin — qanday? so'rog'iga javob berib, qovunning belgisini bildiradi — sifat; shirinlik, qovun, shira — nima? so'rog'iga javob beruvchi otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Keng ko'chada baland binolar qad rostlagan' gapidagi sifatlarni toping.",
+      "options": [
+        "ko'chada, binolar",
+        "keng, baland",
+        "keng, qad",
+        "baland, rostlagan"
+      ],
+      "answer": 1,
+      "explanation": "Keng (qanday ko'cha?) va baland (qanday binolar?) — belgi bildiruvchi sifatlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Daraxtning yashil barglari sarg'aya boshladi' gapidagi sifat qaysi so'zning belgisini bildiradi?",
+      "options": [
+        "daraxtning",
+        "boshladi",
+        "barglari",
+        "sarg'aya"
+      ],
+      "answer": 2,
+      "explanation": "Sifat — yashil; u o'zidan keyingi barglari otiga bog'lanib, qanday barglar? so'rog'iga javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifat kesim vazifasida kelgan?",
+      "options": [
+        "Iliq shamol esdi.",
+        "Iliq kunlar keldi.",
+        "Onam iliq suv berdi.",
+        "Bugun havo iliq."
+      ],
+      "answer": 3,
+      "explanation": "'Havo iliq' gapida iliq egaga nisbatan hukmni bildiradi — kesim; boshqa gaplarda ot oldida aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat sifatlar berilgan?",
+      "options": [
+        "shirin, qizil, dumaloq",
+        "shirin, olma, dumaloq",
+        "qizil, yugurdi, dumaloq",
+        "shirinlik, qizil, dumaloq"
+      ],
+      "answer": 0,
+      "explanation": "Shirin, qizil, dumaloq — belgi bildiradi; olma, shirinlik ot, yugurdi fe'l.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sifat va u bildirgan belgi to'g'ri juftlangan javobni toping.",
+      "options": [
+        "achchiq – rang-tus",
+        "achchiq – maza-ta'm",
+        "yashil – shakl-hajm",
+        "dumaloq – maza-ta'm"
+      ],
+      "answer": 1,
+      "explanation": "Achchiq — maza-ta'm belgisi; yashil rang-tus, dumaloq shakl belgisini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifat ot oldida kelib, aniqlovchi vazifasini bajargan?",
+      "options": [
+        "Bu odam juda mehnatkash.",
+        "Odam mehnatkash bo'lsa, hurmat topadi.",
+        "Mehnatkash odam hurmat topadi.",
+        "Bu yigit ham mehnatkash ekan."
+      ],
+      "answer": 2,
+      "explanation": "'Mehnatkash odam'da sifat ot oldida belgi bildirib kelgan — aniqlovchi; qolgan gaplarda u kesim vazifasida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z sifat emas, chunki belgini emas, belgi nomini predmet sifatida bildiradi?",
+      "options": [
+        "yaxshi",
+        "chiroyli",
+        "aqlli",
+        "yaxshilik"
+      ],
+      "answer": 3,
+      "explanation": "Yaxshilik — -lik bilan yasalgan mavhum ot (nima?); yaxshi, chiroyli, aqlli esa qanday? so'rog'iga javob beruvchi sifatlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sifat haqidagi noto'g'ri fikrni toping.",
+      "options": [
+        "Sifat ot kabi har doim ko'plik va kelishik qo'shimchalarini olib keladi.",
+        "Sifat predmetning belgisini bildiradi.",
+        "Sifat gapda ko'pincha aniqlovchi bo'ladi.",
+        "Sifat gapda kesim vazifasida ham kela oladi."
+      ],
+      "answer": 0,
+      "explanation": "Sifat odatda ot oldida qo'shimchasiz keladi (qizil olma); ko'plik va kelishikni faqat otlashganda oladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifatlar eng ko'p?",
+      "options": [
+        "Katta bog'da shirin va sersuv olmalar pishdi.",
+        "Qadimiy shaharning tor va egri ko'chalari sokin edi.",
+        "Yosh bola birdan kulib yubordi.",
+        "Sovuq shamol tun bo'yi esdi."
+      ],
+      "answer": 1,
+      "explanation": "B gapda 4 ta sifat (qadimiy, tor, egri, sokin), A gapda 3 ta (katta, shirin, sersuv), qolganlarida 1 tadan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

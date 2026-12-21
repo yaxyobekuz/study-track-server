@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 446,
+  "topicName": "Ch 2: Percentages & Multi-Step Interest",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The price of a jacket was $80. The price was increased by 25%, and then the new price was decreased by 20%. What is the final price of the jacket?",
+      "options": [
+        "$84",
+        "$76",
+        "$82",
+        "$80"
+      ],
+      "answer": 3,
+      "explanation": "80 · 1,25 = 100; 100 · 0,80 = 80. Foizlar ketma-ket ko'paytiriladi, qo'shilmaydi.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "40 is what percent of 250?",
+      "options": [
+        "62.5%",
+        "16%",
+        "6.25%",
+        "10%"
+      ],
+      "answer": 1,
+      "explanation": "40/250 = 0,16 = 16%.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After a 30% discount, a shirt costs $42. What was the original price of the shirt?",
+      "options": [
+        "$58",
+        "$54.60",
+        "$60",
+        "$72"
+      ],
+      "answer": 2,
+      "explanation": "Chegirmadan keyingi narx 70%: 42 / 0,7 = 60.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A town's population of 1,200 increases by 5% each year. What will the population be after 2 years?",
+      "options": [
+        "1,323",
+        "1,260",
+        "1,326",
+        "1,320"
+      ],
+      "answer": 0,
+      "explanation": "1200 · 1,05^2 = 1200 · 1,1025 = 1323.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When a number is increased by 40%, the result is 154. What is the number?",
+      "options": [
+        "110",
+        "114",
+        "92.4",
+        "115.5"
+      ],
+      "answer": 0,
+      "explanation": "1,4n = 154 → n = 110.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria deposits $2,000 in an account that earns 3% interest compounded annually. To the nearest dollar, how much will be in the account after 3 years?",
+      "options": [
+        "$2,060",
+        "$2,254",
+        "$2,185",
+        "$2,180"
+      ],
+      "answer": 2,
+      "explanation": "2000 · 1,03^3 ≈ 2185,45 → 2185. (2180 — oddiy foiz xatosi.)",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An investment of $500 earns 6% annual interest compounded quarterly. Which function gives the value V, in dollars, of the investment after t years?",
+      "options": [
+        "V = 500(1.06)^(4t)",
+        "V = 500(1.015)^(4t)",
+        "V = 500(1.24)^t",
+        "V = 500(1.015)^t"
+      ],
+      "answer": 1,
+      "explanation": "Har chorakda 6%/4 = 1,5% qo'shiladi, yiliga 4 marta: 500(1,015)^(4t).",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The value of x is 20% greater than y, and y is 25% less than z. The value of x is what percent of z?",
+      "options": [
+        "85%",
+        "95%",
+        "105%",
+        "90%"
+      ],
+      "answer": 3,
+      "explanation": "x = 1,2y, y = 0,75z → x = 1,2 · 0,75z = 0,9z.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The price of an item was increased by p% and then the new price was decreased by p%. The final price was 96% of the original price. What is the value of p?",
+      "options": [
+        "16",
+        "4",
+        "20",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "(1 + p/100)(1 − p/100) = 1 − (p/100)^2 = 0,96 → (p/100)^2 = 0,04, p = 20.",
+      "source": "College Panda Math, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A store sold 30% more items in March than in February, and 10% fewer items in April than in March. If the store sold 1,404 items in April, how many items did it sell in February?",
+      "options": [
+        "1,200",
+        "1,170",
+        "1,080",
+        "1,287"
+      ],
+      "answer": 0,
+      "explanation": "Fevral F: aprel = F · 1,3 · 0,9 = 1,17F = 1404 → F = 1200.",
+      "source": "College Panda Math, Ch 2"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 501,
+  "topicName": "Ch 12: Quadratic Functions & Transformations",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the minimum value of the function f(x) = x^2 − 8x + 11?",
+      "options": [
+        "4",
+        "−5",
+        "11",
+        "−16"
+      ],
+      "answer": 1,
+      "explanation": "To'liq kvadrat: f(x) = (x − 4)^2 − 5, minimum −5 (x = 4 da).",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The graph of y = x^2 is shifted 2 units to the right and 3 units up. Which equation represents the new graph?",
+      "options": [
+        "y = x^2 + 4x + 7",
+        "y = x^2 − 4x + 1",
+        "y = x^2 + 4x + 1",
+        "y = x^2 − 4x + 7"
+      ],
+      "answer": 3,
+      "explanation": "y = (x − 2)^2 + 3 = x^2 − 4x + 4 + 3 = x^2 − 4x + 7.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the maximum value of the function f(x) = −(x + 1)(x − 5)?",
+      "options": [
+        "9",
+        "5",
+        "2",
+        "−9"
+      ],
+      "answer": 0,
+      "explanation": "Nollar −1 va 5, simmetriya o'qi x = 2; f(2) = −(3)(−3) = 9.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Let f(x) = x^2 − 3x and g(x) = f(x + 2). What is the value of g(3)?",
+      "options": [
+        "−2",
+        "2",
+        "10",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "g(3) = f(5) = 25 − 15 = 10.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the following is equivalent to y = 2x^2 + 12x + 13 and displays the vertex of its graph as constants?",
+      "options": [
+        "y = 2(x + 3)^2 − 5",
+        "y = 2(x − 3)^2 − 5",
+        "y = 2(x + 3)^2 + 4",
+        "y = 2(x + 6)^2 − 23"
+      ],
+      "answer": 0,
+      "explanation": "2(x^2 + 6x) + 13 = 2(x + 3)^2 − 18 + 13 = 2(x + 3)^2 − 5; uch (−3, −5).",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If f(x) = (x − 1)^2 + 4, what is the vertex of the graph of y = −f(x)?",
+      "options": [
+        "(−1, 4)",
+        "(−1, −4)",
+        "(1, −4)",
+        "(1, 4)"
+      ],
+      "answer": 2,
+      "explanation": "−f(x) grafikni x o'qiga nisbatan aks ettiradi: (1, 4) → (1, −4).",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A parabola has its vertex at (2, −3) and passes through the point (5, 15). What is the y-intercept of the parabola?",
+      "options": [
+        "13",
+        "−3",
+        "8",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "y = a(x − 2)^2 − 3; 15 = 9a − 3 → a = 2; x = 0 da y = 2·4 − 3 = 5.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The function f has zeros at x = −2 and x = 6. What are the zeros of the function g(x) = f(x − 3)?",
+      "options": [
+        "−5 and 3",
+        "1 and 9",
+        "−2 and 6",
+        "−6 and 18"
+      ],
+      "answer": 1,
+      "explanation": "f(x − 3) grafikni 3 birlik o'ngga suradi: −2 + 3 = 1, 6 + 3 = 9.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The height, in feet, of a ball t seconds after it is launched is h(t) = −16t^2 + 64t + 5. What is the maximum height of the ball, in feet?",
+      "options": [
+        "69",
+        "64",
+        "37",
+        "133"
+      ],
+      "answer": 0,
+      "explanation": "Uch t = −64/(2·(−16)) = 2; h(2) = −64 + 128 + 5 = 69.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The graph of which function is a parabola that opens downward and has its vertex in Quadrant II?",
+      "options": [
+        "f(x) = −(x − 2)^2 + 3",
+        "f(x) = (x + 2)^2 + 3",
+        "f(x) = −(x + 2)^2 − 3",
+        "f(x) = −(x + 2)^2 + 3"
+      ],
+      "answer": 3,
+      "explanation": "a < 0 — pastga ochiladi; uch (−2, 3): x < 0, y > 0 — II chorak.",
+      "source": "College Panda Math, Ch 12"
+    }
+  ]
+}

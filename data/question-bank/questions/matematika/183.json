@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 183,
+  "topicName": "Kombinatorika",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "1, 2, 3, 4, 5, 6 raqamlaridan raqamlari takrorlanmaydigan nechta to'rt xonali son tuzish mumkin?",
+      "options": [
+        "1296",
+        "360",
+        "15",
+        "720"
+      ],
+      "answer": 1,
+      "explanation": "O'rinlashtirish: A(6, 4) = 6·5·4·3 = 360.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "12 ta jamoa ishtirok etgan turnirda har ikki jamoa o'zaro bir martadan o'ynadi. Jami nechta o'yin o'tkazilgan?",
+      "options": [
+        "132",
+        "144",
+        "66",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Har o'yin — 2 ta jamoaning tartibsiz juftligi: C(12, 2) = 12·11/2 = 66.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qavariq 12 burchakning nechta diagonali bor?",
+      "options": [
+        "66",
+        "108",
+        "60",
+        "54"
+      ],
+      "answer": 3,
+      "explanation": "Diagonallar soni n(n − 3)/2 = 12·9/2 = 54 (C(12, 2) dan 12 ta tomon ayiriladi).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "6 kishi bir qatorga o'tirishi kerak. A va B yonma-yon o'tiradigan usullar soni nechta?",
+      "options": [
+        "240",
+        "120",
+        "720",
+        "480"
+      ],
+      "answer": 0,
+      "explanation": "A va B ni bitta blok deb olamiz: 5! = 120, blok ichida 2 tartib: 120·2 = 240.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "6 o'g'il va 4 qizdan iborat guruhdan aynan 2 nafar qiz qatnashadigan 5 kishilik jamoani necha usulda tuzish mumkin?",
+      "options": [
+        "60",
+        "252",
+        "120",
+        "90"
+      ],
+      "answer": 2,
+      "explanation": "C(4, 2)·C(6, 3) = 6·20 = 120.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A(n, 2) = 56 tenglamani yeching (A — o'rinlashtirishlar soni).",
+      "options": [
+        "7",
+        "28",
+        "14",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "A(n, 2) = n(n − 1) = 56 → n = 8.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"MATEMATIKA\" so'zining harflarini o'rnini almashtirib nechta turli \"so'z\" (harflar ketma-ketligi) hosil qilish mumkin?",
+      "options": [
+        "151200",
+        "3628800",
+        "302400",
+        "75600"
+      ],
+      "answer": 0,
+      "explanation": "10 ta harf: M — 2, A — 3, T — 2, E, I, K — 1 tadan. Takrorli o'rin almashtirish: 10!/(2!·3!·2!) = 151200.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Raqamlari takrorlanmaydigan nechta uch xonali juft son mavjud?",
+      "options": [
+        "360",
+        "328",
+        "320",
+        "256"
+      ],
+      "answer": 1,
+      "explanation": "Oxirgi raqam 0: 9·8 = 72. Oxirgi raqam 2, 4, 6 yoki 8: 4·8·8 = 256 (birinchi raqam 0 bo'lmaydi). Jami 328.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "6 ta har xil kitobni 3 kishiga har biriga 2 tadan necha usulda taqsimlash mumkin?",
+      "options": [
+        "15",
+        "720",
+        "45",
+        "90"
+      ],
+      "answer": 3,
+      "explanation": "Birinchi kishiga C(6, 2) = 15, ikkinchisiga C(4, 2) = 6, uchinchisiga qolgani: 15·6 = 90.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Raqamlari chapdan o'ngga qat'iy o'sib boradigan nechta besh xonali son mavjud?",
+      "options": [
+        "252",
+        "120",
+        "126",
+        "15120"
+      ],
+      "answer": 2,
+      "explanation": "0 raqami qatnasha olmaydi (u birinchi turardi). 1–9 dan istalgan 5 ta raqam faqat bitta o'suvchi tartibda yoziladi: C(9, 5) = 126.",
+      "source": "IDC 3"
+    }
+  ]
+}

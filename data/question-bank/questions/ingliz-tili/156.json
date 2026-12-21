@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 156,
+  "topicName": "Gapirish: Asking for and giving opinions; Sport.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which question asks for someone's opinion?",
+      "options": [
+        "Where do you play rugby?",
+        "When is the rugby match?",
+        "Who plays rugby with you?",
+        "What do you think of rugby?"
+      ],
+      "answer": 3,
+      "explanation": "Fikr so'rash: What do you think of...?",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: I think football is boring. B: ___ I love it!",
+      "options": [
+        "I agree.",
+        "I don't agree.",
+        "Me too.",
+        "That's right."
+      ],
+      "answer": 1,
+      "explanation": "B futbolni yaxshi ko'radi, demak A bilan rozi emas: I don't agree.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'In my ___, swimming is the best sport.'",
+      "options": [
+        "think",
+        "believe",
+        "opinion",
+        "agree"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri ibora — In my opinion; think/believe/agree fe'llar, ot emas.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Basketball is really exciting. B: ___ It's my favourite sport.",
+      "options": [
+        "I agree.",
+        "I don't think so.",
+        "I disagree.",
+        "I'm not sure."
+      ],
+      "answer": 0,
+      "explanation": "Basketbol B ning sevimli sporti — demak u rozi: I agree.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is correct?",
+      "options": [
+        "What are you think about tennis?",
+        "What you think about tennis?",
+        "What do you think about tennis?",
+        "What does you think about tennis?"
+      ],
+      "answer": 2,
+      "explanation": "Present simple so'roq gapi: What + do + you + think...?",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do you think golf is interesting? B: ___ I think it's a bit slow.",
+      "options": [
+        "Not really.",
+        "Yes, I agree.",
+        "Me too.",
+        "Of course."
+      ],
+      "answer": 0,
+      "explanation": "B golfni sekin deb hisoblaydi, demak javob salbiy: Not really.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reply gives an opinion AND a reason?",
+      "options": [
+        "I usually go cycling with my dad on Sundays.",
+        "I think cycling is great because it keeps you fit.",
+        "Cycling is a sport that people do in the summer.",
+        "Do you like cycling, or do you prefer running?"
+      ],
+      "answer": 1,
+      "explanation": "Fikr (I think... great) va sabab (because...) faqat shu gapda bor.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reply disagrees politely?",
+      "options": [
+        "You're wrong. That's silly.",
+        "No. Stop talking about it.",
+        "I agree with you completely.",
+        "Sorry, but I don't agree."
+      ],
+      "answer": 3,
+      "explanation": "Muloyim norozilik: Sorry, but I don't agree; qolganlari qo'pol yoki rozilik.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I think volleyball is more fun than tennis. B: ___ I prefer tennis.",
+      "options": [
+        "Yes, I think so too.",
+        "Really? I don't think so.",
+        "That's true, I agree.",
+        "Me too, it's much better."
+      ],
+      "answer": 1,
+      "explanation": "B tennisni afzal ko'radi, demak A ning fikriga qarshi: I don't think so.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I am think rugby is very exciting.",
+        "I thinking rugby is very exciting.",
+        "I think that rugby is very exciting.",
+        "I think rugby very exciting."
+      ],
+      "answer": 2,
+      "explanation": "Think — oddiy fe'l (am kerak emas) va keyingi gapda to be (is) bo'lishi shart.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

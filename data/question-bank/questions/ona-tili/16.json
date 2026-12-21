@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 16,
+  "topicName": "Qo'sh undoshlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi so'zlarning hammasi to'g'ri yozilgan?",
+      "options": [
+        "katta, achiq, sakkiz",
+        "kata, achchiq, sakiz",
+        "katta, achchiq, sakkiz",
+        "katta, achchiq, sakiz"
+      ],
+      "answer": 2,
+      "explanation": "Bu so'zlar o'zak tarkibida qo'sh undosh bilan yoziladi: ka-tt-a, a-chch-iq, sa-kk-iz.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi son qo'sh undoshsiz yoziladi?",
+      "options": [
+        "oltmish",
+        "yetti",
+        "o'ttiz",
+        "to'qqiz"
+      ],
+      "answer": 0,
+      "explanation": "Oltmish bitta t bilan yoziladi; yetti, o'ttiz, to'qqiz so'zlarida qo'sh undosh bor.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda qo'sh undosh o'zak bilan qo'shimcha chegarasida hosil bo'lgan?",
+      "options": [
+        "tilla",
+        "ammo",
+        "issiq",
+        "qo'llar"
+      ],
+      "answer": 3,
+      "explanation": "qo'l + lar: o'zak oxiridagi l va qo'shimcha boshidagi l yonma-yon kelgan; tilla, ammo, issiqda qo'sh undosh o'zakda.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z yozilishidan farqli ravishda qo'sh undosh bilan talaffuz qilinadi?",
+      "options": [
+        "katta",
+        "sotdi",
+        "bordi",
+        "o'qidi"
+      ],
+      "answer": 1,
+      "explanation": "«Sotdi» yozuvda t va d bilan, talaffuzda esa [sotti] tarzida aytiladi; «katta» yozuvda ham qo'sh undoshli.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ikkala so'z ham mavjud bo'lib, qo'sh undosh ularning ma'nosini farqlaydi?",
+      "options": [
+        "kata — katta",
+        "tila — tilla",
+        "achiq — achchiq",
+        "sakiz — sakkiz"
+      ],
+      "answer": 1,
+      "explanation": "«Tila» — so'ra, «tilla» — oltin; boshqa juftliklarda birinchi so'z adabiy tilda mavjud emas (xato yozuv).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bog'» so'ziga «-ga» qo'shimchasi qo'shilgan shaklning to'g'ri yozilishi qaysi?",
+      "options": [
+        "boqqa",
+        "bog'qa",
+        "bokka",
+        "bog'ga"
+      ],
+      "answer": 3,
+      "explanation": "G' bilan tugagan so'zlarga -ga o'zgarmay qo'shiladi: bog'ga; [boqqa] — faqat talaffuz shakli.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda qo'sh undoshli so'z xato yozilgan?",
+      "options": [
+        "Bozordan sakiz kilo olma oldik.",
+        "Ukam yetti yoshga to'ldi.",
+        "Choy juda issiq ekan.",
+        "Opam to'qqizinchi sinfda o'qiydi."
+      ],
+      "answer": 0,
+      "explanation": "«Sakkiz» so'zi qo'sh k bilan yoziladi; boshqa gaplardagi yetti, issiq, to'qqizinchi to'g'ri yozilgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda ikkala so'z ham to'g'ri yozilgan?",
+      "options": [
+        "yo'qga, terakka",
+        "yo'qqa, terakga",
+        "yo'qqa, terakka",
+        "yo'qka, terakqa"
+      ],
+      "answer": 2,
+      "explanation": "Q bilan tugagan so'zga -qa (yo'qqa), k bilan tugagan so'zga -ka (terakka) qo'shiladi va qo'sh undosh hosil bo'ladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z qo'sh undoshsiz yoziladi?",
+      "options": [
+        "jannat",
+        "ikki",
+        "chilla",
+        "chiroyli"
+      ],
+      "answer": 3,
+      "explanation": "Chiroyli so'zida yonma-yon ikki bir xil undosh yo'q; jannat (nn), ikki (kk), chilla (ll).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda qo'sh undosh «ch» harf birikmasining takrori bilan yoziladi?",
+      "options": [
+        "achchiq",
+        "kuchli",
+        "ichki",
+        "pichoq"
+      ],
+      "answer": 0,
+      "explanation": "Achchiq so'zida ch tovushi ikki marta keladi va «chch» tarzida yoziladi.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

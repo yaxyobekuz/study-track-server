@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 141,
+  "topicName": "Gapirish: Describing pictures; Texting.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"___ the picture, I can see two girls in a clothes shop.\"",
+      "options": [
+        "On",
+        "In",
+        "At",
+        "Into"
+      ],
+      "answer": 1,
+      "explanation": "Rasmni tasvirlashda 'In the picture' ishlatiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ the left, there's a woman with a big bag.\"",
+      "options": [
+        "On",
+        "By",
+        "In",
+        "From"
+      ],
+      "answer": 0,
+      "explanation": "Yo'nalish: on the left / on the right.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"In the ___, there are some trees and a car.\"",
+      "options": [
+        "backside",
+        "background",
+        "back room",
+        "behind"
+      ],
+      "answer": 1,
+      "explanation": "Rasmning orqa qismi — in the background.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence correctly describes a picture?",
+      "options": [
+        "The man on the right is wearing a hat.",
+        "The man on the right wears a hat now.",
+        "The man in the right is wearing a hat.",
+        "The man on the right is wear a hat."
+      ],
+      "answer": 0,
+      "explanation": "Rasmda hozir ko'rinayotgan narsa present continuous bilan, joy 'on the right' bilan.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text message: \"C U l8r\" means:",
+      "options": [
+        "Call you later",
+        "See you tomorrow",
+        "See you later",
+        "See you at 8"
+      ],
+      "answer": 2,
+      "explanation": "C = see, U = you, l8r = later.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text message: \"That's gr8!\" — \"gr8\" means:",
+      "options": [
+        "grow",
+        "grade",
+        "greet",
+        "great"
+      ],
+      "answer": 3,
+      "explanation": "gr + 8 (eight) o'qilishi — great.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Thx 4 the gift! Do u want 2 meet 2moro?\" What is the full message?",
+      "options": [
+        "Thanks for the gift! Do you want to meet tomorrow?",
+        "Thanks for the gift! Do you want to meet at two?",
+        "Thanks four the gift! Do you want two meet tomorrow?",
+        "Thanks for the gift! Do you want to meet today?"
+      ],
+      "answer": 0,
+      "explanation": "4 = for, u = you, 2 = to, 2moro = tomorrow.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It ___ a big shop with lots of people in it.\"",
+      "options": [
+        "looks",
+        "looking like",
+        "looks like",
+        "looks alike"
+      ],
+      "answer": 2,
+      "explanation": "Rasmdagi narsa nimaga o'xshashini aytishda 'looks like' + ot ishlatiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What are the people doing in the photo?\"",
+      "options": [
+        "They pay at the cash desk.",
+        "They're pay at the cash desk.",
+        "They paying at the cash desk.",
+        "They're paying at the cash desk."
+      ],
+      "answer": 3,
+      "explanation": "Rasmdagi hozirgi harakat: They're paying.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When is texting language (u, 2moro, gr8) NOT a good idea?",
+      "options": [
+        "In a message to your best friend",
+        "In a chat with your classmates",
+        "In a quick text to your brother",
+        "In an email to your headteacher"
+      ],
+      "answer": 3,
+      "explanation": "SMS qisqartmalari norasmiy; o'qituvchi/direktorga yozishda rasmiy uslub kerak.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

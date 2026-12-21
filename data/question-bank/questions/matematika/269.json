@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 269,
+  "topicName": "To'g'ri chiziq va aylana tenglamasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A(1; 2) va B(3; 8) nuqtalardan o'tuvchi to'g'ri chiziq tenglamasini toping.",
+      "options": [
+        "y = 3x + 1",
+        "y = 3x − 1",
+        "y = −3x + 5",
+        "y = x/3 + 5/3"
+      ],
+      "answer": 1,
+      "explanation": "k = (8 − 2)/(3 − 1) = 3; y − 2 = 3(x − 1), ya'ni y = 3x − 1.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "P(2; −1) nuqtadan o'tib, 3x − y + 5 = 0 to'g'ri chiziqqa parallel bo'lgan to'g'ri chiziq tenglamasini toping.",
+      "options": [
+        "3x − y + 7 = 0",
+        "x + 3y + 1 = 0",
+        "3x + y − 5 = 0",
+        "3x − y − 7 = 0"
+      ],
+      "answer": 3,
+      "explanation": "Parallel chiziq 3x − y + c = 0 ko'rinishda; P ni qo'yamiz: 6 + 1 + c = 0, c = −7.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "M(1; 4) nuqtadan o'tib, 2x + 3y − 6 = 0 to'g'ri chiziqqa perpendikulyar bo'lgan to'g'ri chiziq tenglamasini toping.",
+      "options": [
+        "2x + 3y − 14 = 0",
+        "3x + 2y − 11 = 0",
+        "3x − 2y + 5 = 0",
+        "3x − 2y − 5 = 0"
+      ],
+      "answer": 2,
+      "explanation": "Perpendikulyar chiziq 3x − 2y + c = 0; M ni qo'yamiz: 3 − 8 + c = 0, c = 5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^2 + y^2 − 6x + 4y − 12 = 0 aylananing markazi va radiusini toping.",
+      "options": [
+        "(−3; 2), R = 5",
+        "(3; −2), R = 5",
+        "(3; −2), R = √12",
+        "(3; −2), R = 25"
+      ],
+      "answer": 1,
+      "explanation": "(x − 3)^2 + (y + 2)^2 = 12 + 9 + 4 = 25, markaz (3; −2), R = 5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A(2; 1) nuqtadan 3x + 4y − 20 = 0 to'g'ri chiziqqacha bo'lgan masofani toping.",
+      "options": [
+        "10",
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "d = |3·2 + 4·1 − 20|/√(9 + 16) = 10/5 = 2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Diametrining uchlari A(−1; 3) va B(5; −5) nuqtalarda bo'lgan aylana tenglamasini toping.",
+      "options": [
+        "(x + 2)^2 + (y − 1)^2 = 25",
+        "(x − 2)^2 + (y + 1)^2 = 100",
+        "(x − 2)^2 + (y + 1)^2 = 25",
+        "(x − 2)^2 + (y + 1)^2 = 5"
+      ],
+      "answer": 2,
+      "explanation": "Markaz — AB o'rtasi (2; −1), AB = √(36 + 64) = 10, R = 5, R^2 = 25.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Markazi M(1; 2) nuqtada bo'lib, 4x − 3y + 12 = 0 to'g'ri chiziqqa urinuvchi aylana tenglamasini toping.",
+      "options": [
+        "(x − 1)^2 + (y − 2)^2 = 4",
+        "(x − 1)^2 + (y − 2)^2 = 100",
+        "(x + 1)^2 + (y + 2)^2 = 4",
+        "(x − 1)^2 + (y − 2)^2 = 2"
+      ],
+      "answer": 0,
+      "explanation": "R — markazdan urinmagacha masofa: |4 − 6 + 12|/5 = 2, R^2 = 4.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x + y = 1 to'g'ri chiziq x^2 + y^2 = 25 aylanadan ajratgan vatar uzunligini toping.",
+      "options": [
+        "5√2",
+        "7√2",
+        "7",
+        "4√3"
+      ],
+      "answer": 1,
+      "explanation": "Markazdan chiziqqacha d = 1/√2; vatar = 2√(25 − 1/2) = 2√(49/2) = 7√2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "m ning qanday qiymatlarida y = x + m to'g'ri chiziq x^2 + y^2 = 8 aylanaga urinadi?",
+      "options": [
+        "±2√2",
+        "±8",
+        "±4",
+        "±2"
+      ],
+      "answer": 2,
+      "explanation": "Urinish sharti: |m|/√2 = √8, ya'ni |m| = 4, m = ±4.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x − 3)^2 + (y − 4)^2 = 4 aylananing nuqtalaridan koordinata boshigacha bo'lgan eng katta masofani toping.",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "√29"
+      ],
+      "answer": 0,
+      "explanation": "Markazgacha masofa √(9 + 16) = 5; eng katta masofa 5 + R = 5 + 2 = 7.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 690,
+  "topicName": "Yozish: A formal letter/email of complaint; A monthly budget.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are writing a letter of complaint to a company, but you don't know the name of the person. How should you begin?",
+      "options": [
+        "Hi there,",
+        "Dear friend,",
+        "Dear Sir or Madam,",
+        "Hello Customer Service!"
+      ],
+      "answer": 2,
+      "explanation": "Ism noma'lum bo'lgan rasmiy xat \"Dear Sir or Madam\" bilan boshlanadi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your formal email begins \"Dear Mr Brown,\". How should you end it?",
+      "options": [
+        "Yours sincerely,",
+        "Yours faithfully,",
+        "Lots of love,",
+        "See you soon,"
+      ],
+      "answer": 0,
+      "explanation": "Ism ma'lum bo'lsa — Yours sincerely; Dear Sir or Madam bo'lsa — Yours faithfully.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most suitable first sentence for a letter of complaint?",
+      "options": [
+        "I'm writing 'cause I'm really angry about my headphones.",
+        "Do you remember me? I bought some headphones from you.",
+        "Here's my complaint about your headphones, so listen.",
+        "I am writing to complain about the headphones I bought on 3 May."
+      ],
+      "answer": 3,
+      "explanation": "Shikoyat xatining birinchi gapi rasmiy uslubda xat maqsadini aytadi: \"I am writing to complain about ...\".",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is appropriate for asking for action in a formal letter of complaint?",
+      "options": [
+        "I want my money back right now, OK?",
+        "I would be grateful if you could refund the full amount.",
+        "Can't you just give me a refund?",
+        "You'd better send me the cash."
+      ],
+      "answer": 1,
+      "explanation": "\"I would be grateful if you could ...\" — rasmiy, muloyim so'rov; qolganlari norasmiy va qo'pol.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence should be changed to make the letter fully formal?",
+      "options": [
+        "I do not believe this is acceptable.",
+        "Furthermore, the item was damaged.",
+        "I look forward to hearing from you.",
+        "I don't think this is acceptable."
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy xatda qisqartmalar (don't) ishlatilmaydi: I do not think ...",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a letter of complaint, where should you say what action you expect the company to take?",
+      "options": [
+        "In the greeting, before the reason for writing",
+        "After you explain the details of the problem",
+        "In the very first words, before the date",
+        "After you write \"Yours faithfully\""
+      ],
+      "answer": 1,
+      "explanation": "Reja: xat sababi → muammo tafsilotlari → kutilayotgan chora → yakuniy ibora.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linker: \"The screen was cracked. ____, the charger was missing from the box.\"",
+      "options": [
+        "In addition",
+        "However",
+        "Therefore",
+        "Although"
+      ],
+      "answer": 0,
+      "explanation": "Ikkinchi muammo qo'shilyapti — In addition; However zidlik, Therefore natija bildiradi, Although bu holatda ishlatilmaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which closing sentence is grammatically correct?",
+      "options": [
+        "I look forward to hear from you.",
+        "I am looking forward to hear from you.",
+        "I look forward to hearing from you.",
+        "I look forward hearing from you."
+      ],
+      "answer": 2,
+      "explanation": "Look forward to dagi to — predlog, undan keyin fe'l -ing shaklida keladi: to hearing.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Monthly budget: income £950; rent £400; bills £120; food £180; transport £60. You also want to save 10% of your income. How much is left for leisure?",
+      "options": [
+        "£190",
+        "£95",
+        "£105",
+        "£85"
+      ],
+      "answer": 1,
+      "explanation": "Xarajatlar 400 + 120 + 180 + 60 = 760; jamg'arma 95; 950 − 760 − 95 = £95.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a monthly budget, which of these is a fixed expense?",
+      "options": [
+        "A cinema ticket with friends",
+        "A birthday present for a cousin",
+        "A new jacket in the winter sales",
+        "Rent, which is the same amount every month"
+      ],
+      "answer": 3,
+      "explanation": "Fixed expense — har oy o'zgarmaydigan doimiy xarajat (ijara); qolganlari o'zgaruvchan, ixtiyoriy xarajatlar.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

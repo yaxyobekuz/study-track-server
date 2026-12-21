@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 635,
+  "topicName": "Yozish: An informal email replying to a request for information; A time management plan. | Exam success: Transactional tasks.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most appropriate opening for an informal email to a friend?",
+      "options": [
+        "Dear Sir or Madam,",
+        "To whom it may concern,",
+        "Dear Mr Jackson, I am writing to inform you",
+        "Hi Jack, great to hear from you!"
+      ],
+      "answer": 3,
+      "explanation": "Do'stga xat 'Hi + ism' bilan, samimiy ohangda boshlanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which ending is appropriate for an informal email to a friend?",
+      "options": [
+        "Yours faithfully, Emma Brown",
+        "Write back soon! Love, Emma",
+        "I look forward to hearing from you. Yours sincerely,",
+        "Kind regards, Ms E. Brown"
+      ],
+      "answer": 1,
+      "explanation": "Norasmiy xat 'Write back soon', 'Love' va faqat ism bilan tugaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend asks: 'What's your accommodation like, and is it expensive?' Which reply answers BOTH questions?",
+      "options": [
+        "My room's small but cosy, with a lovely view of the park.",
+        "It's really expensive in London, as you probably know.",
+        "My room's small but cosy, and it's only about £90 a week.",
+        "I'll tell you all about the accommodation another time."
+      ],
+      "answer": 2,
+      "explanation": "Javob xona qandayligini ham, narxini ham aytadi; qolganlari faqat bittasiga javob beradi yoki javob bermaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word or phrase is best for changing the topic in an informal email?",
+      "options": [
+        "Anyway, ...",
+        "Furthermore, ...",
+        "In conclusion, ...",
+        "Consequently, ..."
+      ],
+      "answer": 0,
+      "explanation": "'Anyway' norasmiy xatda mavzuni almashtirish uchun ishlatiladi; qolganlari rasmiy bog'lovchilar.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of an informal email?",
+      "options": [
+        "Contractions such as I'm and it's",
+        "Long passive sentences",
+        "Phrases like 'I would be grateful'",
+        "The reader's title and surname"
+      ],
+      "answer": 0,
+      "explanation": "Qisqartmalar (I'm, it's) norasmiy uslubga xos.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which entry in a time management plan is the most useful?",
+      "options": [
+        "Do some work at some point",
+        "Study everything this week",
+        "Tue 6–7 pm: write the essay introduction",
+        "Relax whenever possible"
+      ],
+      "answer": 2,
+      "explanation": "Foydali rejada aniq vaqt va aniq vazifa ko'rsatiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a transactional writing task, the input email has four notes written by you next to it. What is the most important thing to do?",
+      "options": [
+        "Copy whole sentences from the input to save time",
+        "Respond to every note, using your own words",
+        "Write as much as possible, even beyond the word limit",
+        "Develop only the most interesting note in detail"
+      ],
+      "answer": 1,
+      "explanation": "Transactional topshiriqda barcha nuqtalarga javob berish shart; nusxa ko'chirish va chegaradan oshish ball kamaytiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT appropriate in an informal email to a friend?",
+      "options": [
+        "Guess what? I've just joined the climbing club!",
+        "Let me know when you're free to come and visit.",
+        "Can't wait to see you in the summer!",
+        "I'd be grateful if you could advise me at your earliest convenience."
+      ],
+      "answer": 3,
+      "explanation": "'At your earliest convenience', 'I'd be grateful' — rasmiy uslub, do'stga xatga mos emas.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The task says: 'Write an email of 120–150 words.' A student writes 95 words but covers all the points. What is the most likely result?",
+      "options": [
+        "It gets full marks because all the points are covered",
+        "Length does not matter as only grammar is marked",
+        "Marks may be lost because the answer is too short",
+        "It scores higher because short texts have fewer errors"
+      ],
+      "answer": 2,
+      "explanation": "So'z chegarasidan ancha kam yozish topshiriq talabini bajarmaslik hisoblanadi va ball pasayadi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend writes: 'Could you give me some tips on managing my study time?' Which reply suits an informal email best?",
+      "options": [
+        "If I were you, I'd make a weekly plan and stick to it – it really works!",
+        "You are advised to create a weekly schedule.",
+        "It is recommended that a weekly plan be created.",
+        "Students are generally required to produce a weekly plan."
+      ],
+      "answer": 0,
+      "explanation": "'If I were you, I'd...' — do'stona maslahat; qolganlari rasmiy, shaxssiz uslubda.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

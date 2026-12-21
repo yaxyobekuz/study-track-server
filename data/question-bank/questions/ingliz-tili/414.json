@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 414,
+  "topicName": "O'qish: Is this the most important building in the world? (video); Carbon and water footprints; A formal letter.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Inside a cold mountain on a remote island near the North Pole, scientists keep seeds from all over the world. The idea is simple: if a war or natural disaster destroys the crops in one country, the seeds can be used to grow them again.\"\nWhat is the main idea of the text?",
+      "options": [
+        "Scientists are trying to grow new plants near the North Pole.",
+        "Wars and natural disasters are becoming more common every year.",
+        "A place protects seeds so that crops can be replaced after a disaster.",
+        "Many countries are building their own seed banks in mountains."
+      ],
+      "answer": 2,
+      "explanation": "Matnning asosiy g'oyasi — urug'larni saqlab, falokatdan keyin ekinlarni qayta tiklash.",
+      "source": "Gateway 2nd ed. B1 SB p.71"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"The building is so close to the North Pole that, even if the electricity stops working, the ice around it will keep the temperature below zero.\"\nWhat can we infer?",
+      "options": [
+        "The building often has serious problems with its electricity supply.",
+        "The seeds stay safe without depending completely on electricity.",
+        "The temperature inside the building changes every day.",
+        "The ice around the building is going to melt very soon."
+      ],
+      "answer": 1,
+      "explanation": "Elektr o'chsa ham muz haroratni past saqlaydi — demak urug'lar xavfsizligi faqat elektrga bog'liq emas.",
+      "source": "Gateway 2nd ed. B1 SB p.71"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Any country can leave seeds there, and the service is free of charge.\"\nWhat does \"free of charge\" mean?",
+      "options": [
+        "without asking permission",
+        "only for a short time",
+        "with no rules at all",
+        "without paying any money"
+      ],
+      "answer": 3,
+      "explanation": "\"Free of charge\" — bepul, pul to'lamasdan.",
+      "source": "Gateway 2nd ed. B1 SB p.71"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Your primary carbon footprint comes from things you do directly, like travelling and using electricity. Your secondary footprint comes from the emissions produced when factories make the things you buy.\"\nWhich is part of your SECONDARY carbon footprint?",
+      "options": [
+        "the emissions from the factory that made your trainers",
+        "the petrol your family's car uses on the way to school",
+        "the electricity you use to charge your mobile phone",
+        "the fuel the plane uses when you fly on holiday"
+      ],
+      "answer": 0,
+      "explanation": "Siz sotib olgan narsani ishlab chiqarishdagi chiqindilar — ikkilamchi (secondary) iz; qolganlari bevosita.",
+      "source": "Gateway 2nd ed. B1 SB p.74"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"It takes about 1,300 litres of water to produce a loaf of bread, but about 2,600 litres to produce a 150g steak.\"\nWhich statement is TRUE?",
+      "options": [
+        "A loaf of bread needs more water than a steak.",
+        "A steak needs twice as much water as a loaf of bread.",
+        "A steak needs about ten times more water than bread.",
+        "Bread and steak need roughly the same amount of water to produce."
+      ],
+      "answer": 1,
+      "explanation": "2600 : 1300 = 2 — bifshteks non ishlab chiqarishdan ikki baravar ko'p suv talab qiladi.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the beginning of a letter.\n\"Dear Editor, I am writing in response to the article about plastic bags in last Tuesday's newspaper. I strongly disagree with the writer's view that...\"\nWhy is the person writing?",
+      "options": [
+        "to ask the newspaper for a job as a journalist there",
+        "to complain about the price of the newspaper",
+        "to order more plastic bags for their shop",
+        "to react to an article and give their own opinion"
+      ],
+      "answer": 3,
+      "explanation": "\"In response to the article\" va \"I strongly disagree\" — maqolaga javoban o'z fikrini bildirish.",
+      "source": "Gateway 2nd ed. B1 SB p.79"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract from a letter.\n\"Some people say it is too late to do anything about pollution. However, I believe this is just an excuse for doing nothing.\"\nWhat is the writer's attitude?",
+      "options": [
+        "In agreement that nothing can be done about pollution now",
+        "Unsure whether pollution is a real problem or not",
+        "Critical of people who use \"it's too late\" as a reason not to act",
+        "Worried that people are doing too much about pollution"
+      ],
+      "answer": 2,
+      "explanation": "Muallif \"juda kech\" degan fikrni harakatsizlik uchun bahona deb tanqid qiladi.",
+      "source": "Gateway 2nd ed. B1 SB p.79"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Having many different types of plants will be essential for farming in the future, because some plants will survive changes in the climate better than others.\"\nWhy is variety important, according to the text?",
+      "options": [
+        "Some types may survive climate change when others can't.",
+        "Farmers prefer to grow many different plants at the same time.",
+        "Different plants make food much cheaper to buy.",
+        "There will be fewer types of plants in the future."
+      ],
+      "answer": 0,
+      "explanation": "Matnga ko'ra ba'zi o'simliklar iqlim o'zgarishiga boshqalardan yaxshiroq bardosh beradi — shuning uchun xilma-xillik kerak.",
+      "source": "Gateway 2nd ed. B1 SB p.71"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"The seeds of some plants, such as peas, only survive for 20 to 30 years. But others will last for hundreds of years.\"\nWhat does \"others\" refer to?",
+      "options": [
+        "other types of peas",
+        "other seed banks",
+        "the other scientists at the vault",
+        "the seeds of other plants"
+      ],
+      "answer": 3,
+      "explanation": "\"Others\" — boshqa o'simliklarning urug'lari (other seeds), no'xat urug'iga qarama-qarshi qo'yilgan.",
+      "source": "Gateway 2nd ed. B1 SB p.71"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best heading for this paragraph.\n\"A typical person in the United States uses around 500 litres of water every day. However, over one billion people in the world have less than 6 litres a day.\"",
+      "options": [
+        "How to save water at home",
+        "A world of difference",
+        "Why water is expensive",
+        "Water in the past"
+      ],
+      "answer": 1,
+      "explanation": "Abzats AQSh va dunyoning boshqa qismlari orasidagi katta farqni ko'rsatadi.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    }
+  ]
+}

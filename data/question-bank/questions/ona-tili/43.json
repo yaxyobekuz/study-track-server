@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 43,
+  "topicName": "Ravish tushunchasi va turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ravish so'z turkumiga xos xususiyat qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "harakatning belgisini bildiradi, asosan shakl o'zgartirmaydi, gapda ko'pincha hol bo'ladi",
+        "predmetning belgisini bildiradi, otga bog'lanib, gapda aniqlovchi bo'ladi",
+        "predmetning miqdorini bildiradi, otga bog'lanib, gapda aniqlovchi bo'ladi",
+        "harakatni bildiradi, zamon va shaxs-son qo'shimchalarini olib o'zgaradi"
+      ],
+      "answer": 0,
+      "explanation": "Ravish harakatning belgisini (payti, o'rni, holati) bildiradi, odatda o'zgarmaydi va hol vazifasida keladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat payt ravishlari berilgan?",
+      "options": [
+        "bugun, piyoda, kecha, indin",
+        "hozir, ertaga, kechqurun, endi",
+        "ertalab, ichkari, hozir, bultur",
+        "kunduzi, asta, avval, bugun"
+      ],
+      "answer": 1,
+      "explanation": "Piyoda, asta — holat, ichkari — o'rin ravishi; B qatordagi so'zlarning barchasi qachon? so'rog'iga javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'rin ravishi qatnashgan?",
+      "options": [
+        "Bolalar ertalab kelishdi.",
+        "Bolalar sekin-asta yurishdi.",
+        "Bolalar ichkariga kirishdi.",
+        "Bolalar birdan jim bo'lishdi."
+      ],
+      "answer": 2,
+      "explanation": "'Ichkariga' qayerga? so'rog'iga javob bo'lib, harakatning o'rnini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Biz qishloqqa piyoda bordik' gapidagi 'piyoda' so'zi qaysi turga kiradi?",
+      "options": [
+        "payt ravishi",
+        "o'rin ravishi",
+        "sifat",
+        "holat ravishi"
+      ],
+      "answer": 3,
+      "explanation": "'Piyoda' qanday? qay holda? so'rog'iga javob berib, harakatning bajarilish holatini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'kecha' so'zi ravish vazifasida qo'llangan?",
+      "options": [
+        "Kecha maktabda bayram tadbiri bo'ldi.",
+        "Kecha qorong'i va sokin edi.",
+        "Kechaning yarmida uyg'onib ketdim.",
+        "Oydin kechalarni juda sog'indim."
+      ],
+      "answer": 0,
+      "explanation": "A gapda 'kecha' qachon? so'rog'iga javob beruvchi payt ravishi; boshqalarida 'tun' ma'nosidagi ot (qo'shimcha olgan yoki ega).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ertaga biz tashqarida piyoda sayr qilamiz' gapidagi ravishlar turiga ko'ra qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "ertaga – payt, tashqarida – holat, piyoda – o'rin",
+        "ertaga – payt, tashqarida – o'rin, piyoda – holat",
+        "ertaga – holat, tashqarida – o'rin, piyoda – payt",
+        "ertaga – o'rin, tashqarida – payt, piyoda – holat"
+      ],
+      "answer": 1,
+      "explanation": "Ertaga — qachon?, tashqarida — qayerda?, piyoda — qay holda? so'roqlariga javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'rin ravishlari qaysi so'roqlarga javob bo'ladi?",
+      "options": [
+        "qachon? qachondan beri?",
+        "qanday? qay holda?",
+        "qayerga? qayerda? qayerdan?",
+        "nechanchi? qanchadan?"
+      ],
+      "answer": 2,
+      "explanation": "O'rin ravishlari harakatning o'rnini, yo'nalishini bildiradi: ichkariga, tashqarida, nari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ravish qatnashMAGAN?",
+      "options": [
+        "Ertaga yangi kitob sotib olaman.",
+        "Kitobni sekin-asta varaqladi.",
+        "U kitobni olib nari ketdi.",
+        "Yangi kitob stolda turibdi."
+      ],
+      "answer": 3,
+      "explanation": "D gapda 'yangi' — sifat, 'stolda' — ot, 'turibdi' — fe'l; boshqa gaplarda ertaga, sekin-asta, nari ravishlari bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ravish ishlatilgan?",
+      "options": [
+        "Bola birdan yig'lab yubordi.",
+        "Bola bir kun yig'lab yurdi.",
+        "Bola birinchi bo'lib keldi.",
+        "Bolani bir chetga o'tqazdi."
+      ],
+      "answer": 0,
+      "explanation": "'Birdan' harakatning qay tarzda yuz berganini bildiruvchi ravish; boshqa gaplardagi 'bir', 'birinchi' — son.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'U uyga ___ qaytdi' gapidagi bo'sh joyga payt ravishini qo'ying.",
+      "options": [
+        "sekin-asta",
+        "kechqurun",
+        "piyoda",
+        "ichkari"
+      ],
+      "answer": 1,
+      "explanation": "Payt ravishi qachon? so'rog'iga javob beradi: kechqurun qaytdi; qolganlari holat va o'rin ravishlari.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

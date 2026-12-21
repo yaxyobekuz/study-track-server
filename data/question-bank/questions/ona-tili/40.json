@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 40,
+  "topicName": "Son tushunchasi va sanoq sonlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat sanoq sonlar berilgan?",
+      "options": [
+        "yetti, qirq, ming, to'qson",
+        "besh, olti, birga, sakson",
+        "to'qqiz, yuz, qirqmoq, uch",
+        "ming, oltin, yigirma, ikki"
+      ],
+      "answer": 0,
+      "explanation": "'Birga' — ravish, 'qirqmoq' — fe'l, 'oltin' — ot; A qatordagi barcha so'zlar predmet miqdorini bildiruvchi sanoq sonlardir.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sanoq son bilan bog'liq me'yor buzilgan?",
+      "options": [
+        "Bog'imizda o'n besh tup olma bor.",
+        "Kutubxonaga uch yuz kitoblar keltirildi.",
+        "Musobaqada yigirma bir jamoa qatnashdi.",
+        "Daftarga to'rt misra she'r yozdim."
+      ],
+      "answer": 1,
+      "explanation": "Sanoq son bilan kelgan ot ko'plik qo'shimchasini olmaydi: 'uch yuz kitob' bo'lishi kerak.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2 735 soni so'z bilan qaysi qatorda to'g'ri yozilgan?",
+      "options": [
+        "ikki ming yetti yuz o'ttizbesh",
+        "ikkiming yettiyuz o'ttiz besh",
+        "ikki ming yetti yuz o'ttiz besh",
+        "ikki ming yettiyuz o'ttiz besh"
+      ],
+      "answer": 2,
+      "explanation": "Bir necha so'zdan iborat sonlarning har bir qismi alohida yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha sonlar sodda (bir so'zdan iborat) sanoq sonlar?",
+      "options": [
+        "yetmish, o'n bir, qirq, yuz",
+        "ellik, ming, ikki yuz, olti",
+        "oltmish, to'qqiz, uch ming, sakkiz",
+        "to'qson, ming, sakson, million"
+      ],
+      "answer": 3,
+      "explanation": "'O'n bir', 'ikki yuz', 'uch ming' ikki so'zdan tuzilgan; faqat D qatorda barcha sonlar bitta so'zdan iborat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Sinfimizdagi yigirma sakkiz o'quvchi ekskursiyaga bordi' gapidagi sanoq son qaysi gap bo'lagi vazifasida kelgan?",
+      "options": [
+        "ega",
+        "aniqlovchi",
+        "hol",
+        "to'ldiruvchi"
+      ],
+      "answer": 1,
+      "explanation": "'Yigirma sakkiz' 'o'quvchi' otiga bog'lanib, qancha? so'rog'iga javob beradi — aniqlovchi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sanoq son kesim vazifasida kelgan?",
+      "options": [
+        "To'qqiz o'quvchi sinfda qoldi.",
+        "Uch kun ichida ishni tugatdik.",
+        "Uch karra uch — to'qqiz.",
+        "Ming chaqirim yo'l bosdik."
+      ],
+      "answer": 2,
+      "explanation": "'To'qqiz' gapning kesimi bo'lib kelgan; qolgan gaplarda son otga bog'langan aniqlovchidir.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Son so'z turkumiga xos belgini ko'rsating.",
+      "options": [
+        "Predmetning belgisini bildiradi, qanday? qanaqa? qaysi? so'roqlariga javob bo'ladi",
+        "Harakatning belgisini bildiradi, qachon? qayerda? qanday? so'roqlariga javob bo'ladi",
+        "Predmetning nomini bildiradi, kim? nima? qayer? so'roqlariga javob bo'ladi",
+        "Predmetning miqdori yoki tartibini bildiradi, qancha? nechta? so'roqlariga javob bo'ladi"
+      ],
+      "answer": 3,
+      "explanation": "Son predmetning miqdori yoki tartibini bildiradi; A — sifat, B — ravish, C — ot belgilari.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda katta harflar bilan ajratilgan so'z son so'z turkumiga mansub EMAS?",
+      "options": [
+        "Kechqurun karvon manzilga YETTI.",
+        "Bog'da YETTI tup o'rik bor.",
+        "Ustaxonada YUZ nafar ishchi ishlaydi.",
+        "Biz QIRQ kun yo'l yurdik."
+      ],
+      "answer": 0,
+      "explanation": "A gapdagi 'yetti' — 'yetmoq' fe'lining o'tgan zamon shakli (yetib keldi), son emas; qolganlarida so'z miqdor bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda so'z bilan yozilgan son raqamga mos KELMAYDI?",
+      "options": [
+        "12 012 — o'n ikki ming o'n ikki",
+        "7 070 — yetti ming yetmish",
+        "3 003 — uch ming o'ttiz",
+        "100 100 — yuz ming yuz"
+      ],
+      "answer": 2,
+      "explanation": "'Uch ming o'ttiz' — 3 030; 3 003 esa 'uch ming uch' deb yoziladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda barcha sanoq sonlar to'g'ri yozilgan?",
+      "options": [
+        "oltmish, yetmish, saksan, to'qson",
+        "oltmish, yetmish, sakson, to'qson",
+        "oltimish, yetmish, sakson, to'qson",
+        "oltmish, yetmish, sakson, to'qsan"
+      ],
+      "answer": 1,
+      "explanation": "Adabiy me'yorda: oltmish, yetmish, sakson, to'qson; boshqa qatorlarda bittadan imlo xatosi bor.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

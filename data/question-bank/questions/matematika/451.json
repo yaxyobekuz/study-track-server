@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 451,
+  "topicName": "Ch 3: Rates, Ratios & Unit Conversions",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A car travels at a constant speed of 72 kilometers per hour. What is this speed in meters per second?",
+      "options": [
+        "25",
+        "20",
+        "259.2",
+        "7.2"
+      ],
+      "answer": 1,
+      "explanation": "72 · 1000 / 3600 = 20 m/s.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a class of 36 students, the ratio of boys to girls is 4 to 5. How many girls are in the class?",
+      "options": [
+        "16",
+        "9",
+        "25",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "Jami 4 + 5 = 9 qism, bir qism 36/9 = 4; qizlar 5 · 4 = 20.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A printer prints 45 pages in 3 minutes. At this rate, how many pages will it print in 20 minutes?",
+      "options": [
+        "300",
+        "900",
+        "135",
+        "270"
+      ],
+      "answer": 0,
+      "explanation": "Tezlik 45/3 = 15 bet/min; 15 · 20 = 300.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There are 2.54 centimeters in 1 inch. A board is 15 centimeters long. To the nearest tenth of an inch, how long is the board?",
+      "options": [
+        "6.3 inches",
+        "38.1 inches",
+        "5.9 inches",
+        "5.5 inches"
+      ],
+      "answer": 2,
+      "explanation": "15 / 2,54 ≈ 5,906 → 5,9. (38,1 — noto'g'ri ko'paytirish.)",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On a map, 1 centimeter represents 2.5 kilometers. Two towns are 7.2 centimeters apart on the map. What is the actual distance between the towns?",
+      "options": [
+        "180 km",
+        "2.88 km",
+        "18 km",
+        "9.7 km"
+      ],
+      "answer": 2,
+      "explanation": "7,2 · 2,5 = 18 km.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If a : b = 2 : 3 and b : c = 4 : 5, what is the ratio a : c ?",
+      "options": [
+        "8 : 15",
+        "10 : 12",
+        "3 : 10",
+        "2 : 5"
+      ],
+      "answer": 0,
+      "explanation": "a/c = (a/b)(b/c) = (2/3)(4/5) = 8/15.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "One gallon of paint covers 350 square feet. A wall is 12 feet high and 70 feet long, and it needs 2 coats of paint. If paint is sold only in whole gallons, what is the minimum number of gallons needed?",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Yuz 12 · 70 = 840, ikki qavat 1680 kv. fut; 1680/350 = 4,8 → butun gallon: 5.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A car gets 32 miles per gallon of gasoline, and gasoline costs $3.50 per gallon. What is the cost of the gasoline needed to drive 400 miles?",
+      "options": [
+        "$112.00",
+        "$43.75",
+        "$40.25",
+        "$45.50"
+      ],
+      "answer": 1,
+      "explanation": "400/32 = 12,5 gallon; 12,5 · 3,50 = 43,75 dollar.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The density of a liquid is 1.2 grams per cubic centimeter. What is its density in kilograms per cubic meter? (1 kg = 1,000 g and 1 m = 100 cm)",
+      "options": [
+        "1,200",
+        "12",
+        "120",
+        "12,000"
+      ],
+      "answer": 0,
+      "explanation": "1 m^3 = 100^3 = 1 000 000 sm^3: 1,2 · 1 000 000 / 1000 = 1200 kg/m^3.",
+      "source": "College Panda Math, Ch 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A runner completes 400 meters in 80 seconds. At the same pace, how long will it take her to run 5 kilometers?",
+      "options": [
+        "20 min 0 s",
+        "13 min 20 s",
+        "16 min 40 s",
+        "16 min 4 s"
+      ],
+      "answer": 2,
+      "explanation": "Tezlik 400/80 = 5 m/s; 5000/5 = 1000 s = 16 min 40 s.",
+      "source": "College Panda Math, Ch 3"
+    }
+  ]
+}

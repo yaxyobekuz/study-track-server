@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1039,
+  "topicName": "Yozish: A proposal – 2; Team leadership. | Exam success: Proposal.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the main purpose of the introduction in a proposal?",
+      "options": [
+        "To tell a personal story about the writer",
+        "To state the aim of the proposal",
+        "To list every recommendation in detail",
+        "To thank the reader for their time"
+      ],
+      "answer": 1,
+      "explanation": "Proposalning kirish qismi uning maqsadini bildiradi ('The aim of this proposal is to...').",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which opening sentence is most suitable for a proposal?",
+      "options": [
+        "\"Hi! Here's my idea about the team.\"",
+        "\"I reckon we need a better team leader.\"",
+        "\"The purpose of this proposal is to suggest ways to improve team leadership.\"",
+        "\"Guess what? Our team needs help!\""
+      ],
+      "answer": 2,
+      "explanation": "Proposal rasmiy uslubda yoziladi: 'The purpose of this proposal is to...'.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a proposal but NOT of an informal letter?",
+      "options": [
+        "Clear headings for each section",
+        "Contractions such as 'I'm' and 'don't'",
+        "An opening like 'Dear Tom'",
+        "Questions to the reader about their news"
+      ],
+      "answer": 0,
+      "explanation": "Proposalda har bo'lim sarlavha bilan ajratiladi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct form: \"It is recommended that each team leader ____ a short training course.\"",
+      "options": [
+        "attends",
+        "attend",
+        "attended",
+        "will attend"
+      ],
+      "answer": 1,
+      "explanation": "'It is recommended that' dan keyin subjunctive — fe'lning asosiy shakli (attend).",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is written in the impersonal style suitable for a proposal?",
+      "options": [
+        "\"I think the team leaders are awful.\"",
+        "\"You should really change your managers.\"",
+        "\"We all hate the current system, honestly.\"",
+        "\"It has been suggested that leaders hold weekly meetings.\""
+      ],
+      "answer": 3,
+      "explanation": "Shaxssiz uslub — passiv va 'It has been suggested that...'.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which heading best fits a section that describes the problems a team currently has?",
+      "options": [
+        "Recommendations",
+        "Current situation",
+        "Conclusion",
+        "Introduction"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi muammolar 'Current situation' bo'limida tasvirlanadi; tavsiyalar keyin keladi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the most appropriate formal replacement for \"We need to sort out the problem with team meetings\"?",
+      "options": [
+        "\"We gotta fix the meeting thing.\"",
+        "\"The issue of team meetings needs to be addressed.\"",
+        "\"The meeting problem needs to be sorted out quick.\"",
+        "\"Somebody should deal with meetings, I guess.\""
+      ],
+      "answer": 1,
+      "explanation": "'Sort out' (so'zlashuv) o'rniga rasmiy 'address'; passiv konstruksiya.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A proposal paragraph reads: \"Firstly, leaders should delegate more. ____, they should give regular feedback. ____, this would make the team more productive.\" Choose the best linkers.",
+      "options": [
+        "However / For example",
+        "In contrast / Therefore",
+        "In addition / Overall",
+        "Although / Despite"
+      ],
+      "answer": 2,
+      "explanation": "Ikkinchi tavsiya qo'shiladi (In addition), oxirida umumiy xulosa (Overall).",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which conclusion is appropriate for a proposal on improving team leadership?",
+      "options": [
+        "\"Write back soon and tell me what you think!\"",
+        "\"Anyway, that's all from me for now.\"",
+        "\"In my story, the leader learnt a lesson.\"",
+        "\"Implementing these measures would improve morale.\""
+      ],
+      "answer": 3,
+      "explanation": "Proposal xulosasi tavsiyalar natijasini rasmiy uslubda ta'kidlaydi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an exam proposal you must include all the points in the task. The task asks you to (1) describe current problems, (2) suggest improvements, (3) explain benefits. A student wrote only an introduction, problems and benefits. What is missing?",
+      "options": [
+        "Suggested improvements",
+        "Description of problems",
+        "A title or heading",
+        "Explanation of benefits"
+      ],
+      "answer": 0,
+      "explanation": "Talabadagi 2-band — takomillashtirish takliflari (recommendations) — yozilmagan.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

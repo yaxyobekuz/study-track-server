@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 277,
+  "topicName": "Grammatika: a lot of/much/many; should/shouldn't. | Exam success: Missing sentences.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "How ___ sugar do you put in your tea?",
+      "options": [
+        "many",
+        "a lot",
+        "lot of",
+        "much"
+      ],
+      "answer": 3,
+      "explanation": "Sanalmaydigan ot (sugar) bilan How much.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There aren't ___ eggs in the fridge.",
+      "options": [
+        "many",
+        "much",
+        "a lot",
+        "lots"
+      ],
+      "answer": 0,
+      "explanation": "Inkor gapda sanaladigan ko'plik ot bilan 'many'.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We eat ___ fruit at home - about two kilos a week.",
+      "options": [
+        "many",
+        "a lot of",
+        "a lot",
+        "lot"
+      ],
+      "answer": 1,
+      "explanation": "Darak gapda ko'p miqdor uchun 'a lot of'; fruit sanalmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You ___ drink so many fizzy drinks. They're bad for your teeth.",
+      "options": [
+        "should",
+        "should to",
+        "shouldn't",
+        "shouldn't to"
+      ],
+      "answer": 2,
+      "explanation": "Salbiy maslahat: shouldn't + fe'l (to'siz).",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You look tired. You ___ go to bed early tonight.",
+      "options": [
+        "shouldn't",
+        "should",
+        "should to",
+        "shoulds"
+      ],
+      "answer": 1,
+      "explanation": "Maslahat: should + fe'lning 1-shakli; 'to' va '-s' qo'shilmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is correct?",
+      "options": [
+        "Do I should eat more vegetables?",
+        "Should I to eat more vegetables?",
+        "Should I eat more vegetables?",
+        "Should I eating more vegetables?"
+      ],
+      "answer": 2,
+      "explanation": "So'roq: Should + ega + fe'l (do yordamchisiz).",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"I don't drink much water, I eat a lot of sweets and I should to do more exercise.\"",
+      "options": [
+        "don't drink much water",
+        "eat a lot of sweets",
+        "more exercise",
+        "should to do"
+      ],
+      "answer": 3,
+      "explanation": "should'dan keyin 'to' qo'yilmaydi: I should do.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the missing sentence.\n\"Breakfast is the most important meal of the day. ___ For example, you can have cereal with milk and some fruit. This gives you energy for the morning.\"",
+      "options": [
+        "You should eat something healthy before school.",
+        "You shouldn't eat anything before lunch.",
+        "Dinner is usually at 8 p.m. in my house.",
+        "Fizzy drinks have a lot of sugar in them."
+      ],
+      "answer": 0,
+      "explanation": "'For example' dan keyingi misol sog'lom nonushta haqida - bo'shliqqa shunga oid maslahat kerak.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the missing sentence.\n\"Many teenagers don't drink enough water. ___ It helps your brain work well and you don't feel tired. So always carry a bottle with you.\"",
+      "options": [
+        "Water is boring, so drink cola instead.",
+        "They should drink more fizzy drinks.",
+        "Water is very important for your body.",
+        "Bottles are made of plastic or glass."
+      ],
+      "answer": 2,
+      "explanation": "Keyingi gapdagi 'It' suvga ishora qiladi va foydasini aytadi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a 'Missing sentences' task, which clue helps you most?",
+      "options": [
+        "The total number of words in the text.",
+        "The title of the book the text is from.",
+        "The first letter of each option.",
+        "Words before and after the gap, like 'It' or 'For example'."
+      ],
+      "answer": 3,
+      "explanation": "Bo'shliq atrofidagi bog'lovchi va olmoshlar to'g'ri gapni topishga yordam beradi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

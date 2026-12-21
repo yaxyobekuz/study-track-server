@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 205,
+  "topicName": "Lug'at: The school day; Free-time activities; Places to go in a town.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Between lessons, students have a short ___ to eat a snack and talk to friends.",
+      "options": [
+        "timetable",
+        "break",
+        "uniform",
+        "subject"
+      ],
+      "answer": 1,
+      "explanation": "Darslar orasidagi tanaffus — break.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at your ___ to see what lessons you have on Tuesday.",
+      "options": [
+        "homework",
+        "break",
+        "canteen",
+        "timetable"
+      ],
+      "answer": 3,
+      "explanation": "Dars jadvali — timetable.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ judo on Mondays and ___ chess with my grandad on Sundays.",
+      "options": [
+        "do / play",
+        "play / do",
+        "go / play",
+        "do / go"
+      ],
+      "answer": 0,
+      "explanation": "Sport turlari (judo, karate) — do, o'yinlar (chess, football) — play.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ swimming at the sports centre every Saturday.",
+      "options": [
+        "play",
+        "do",
+        "go",
+        "make"
+      ],
+      "answer": 2,
+      "explanation": "-ing bilan tugaydigan faoliyatlar — go: go swimming.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can borrow books for free at the ___.",
+      "options": [
+        "bookshop",
+        "library",
+        "museum",
+        "shopping centre"
+      ],
+      "answer": 1,
+      "explanation": "Kitobni bepul olib turish mumkin bo'lgan joy — library; bookshop'da kitob sotib olinadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you want to see old paintings and historical objects, you go to a ___.",
+      "options": [
+        "youth club",
+        "skate park",
+        "sports centre",
+        "museum"
+      ],
+      "answer": 3,
+      "explanation": "Eski rasmlar va tarixiy buyumlar — museum'da.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the WRONG verb?",
+      "options": [
+        "My friends and I often do skateboarding.",
+        "My brother plays computer games after school.",
+        "We hang out with friends at the weekend.",
+        "She does gymnastics twice a week."
+      ],
+      "answer": 0,
+      "explanation": "To'g'risi: go skateboarding (-ing faoliyat go bilan).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ella loves films, so on Friday evenings she goes to the ___ with her friends. Her brother loves sport, so he goes to the ___.",
+      "options": [
+        "theatre / library",
+        "sports centre / cinema",
+        "cinema / sports centre",
+        "museum / canteen"
+      ],
+      "answer": 2,
+      "explanation": "Film — cinema, sport — sports centre.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence about a school day.",
+      "options": [
+        "We make five lessons a day and a break at eleven.",
+        "We do five lessons a day and a pause at eleven.",
+        "We have five lessons a day and a breakfast at eleven.",
+        "We have five lessons a day and a break at eleven."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma: have lessons, have a break.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kamila: \"There's nowhere for teenagers to go in my town. We need a ___ where we can meet, play table tennis and do activities in the evening.\"",
+      "options": [
+        "youth club",
+        "train station",
+        "library",
+        "post office"
+      ],
+      "answer": 0,
+      "explanation": "Yoshlar uchrashib, o'yin va mashg'ulotlar qiladigan joy — youth club.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 38,
+  "topicName": "Past Simple: to'g'ri va noto'g'ri fe'llar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Last Saturday we ___ football in the park.",
+      "options": [
+        "play",
+        "played",
+        "plays",
+        "playing"
+      ],
+      "answer": 1,
+      "explanation": "Last Saturday — o'tgan zamon; to'g'ri fe'lga -ed qo'shiladi: played.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ TV last night, then she went to bed.",
+      "options": [
+        "watched",
+        "watches",
+        "watch",
+        "watchs"
+      ],
+      "answer": 0,
+      "explanation": "Last night o'tgan zamonni bildiradi: watch → watched.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Did you ___ your homework last night?",
+      "options": [
+        "did",
+        "done",
+        "do",
+        "doing"
+      ],
+      "answer": 2,
+      "explanation": "Did dan keyin fe'lning asosiy shakli keladi: Did you do...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did Tom go to the party?\nB: No, he ___.",
+      "options": [
+        "doesn't",
+        "wasn't",
+        "don't",
+        "didn't"
+      ],
+      "answer": 3,
+      "explanation": "Did bilan berilgan savolga qisqa javob: No, he didn't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ to the cinema on Friday. We stayed at home.",
+      "options": [
+        "don't go",
+        "didn't went",
+        "not went",
+        "didn't go"
+      ],
+      "answer": 3,
+      "explanation": "Past Simple inkori: didn't + fe'lning asosiy shakli (go).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb is irregular in the Past Simple?",
+      "options": [
+        "watch",
+        "get",
+        "play",
+        "listen"
+      ],
+      "answer": 1,
+      "explanation": "get → got noto'g'ri fe'l; qolganlari -ed oladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Did she watched the film?",
+        "She didn't got a letter.",
+        "Where did you go last summer?",
+        "What you did yesterday?"
+      ],
+      "answer": 2,
+      "explanation": "So'roqda did + asosiy fe'l: Where did you go...? Boshqalarida did bilan o'tgan shakl yoki so'z tartibi xato.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is wrong in this sentence?\n'Yesterday I get up at seven, had breakfast and went to work.'",
+      "options": [
+        "get",
+        "had",
+        "went",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Yesterday — o'tgan zamon, shuning uchun get emas, got bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the question for the answer: 'He arrived at 9 o'clock.'",
+      "options": [
+        "When he arrived?",
+        "When did he arrived?",
+        "When did he arrive?",
+        "When does he arrived?"
+      ],
+      "answer": 2,
+      "explanation": "Past Simple so'roq: When + did + ega + asosiy fe'l (arrive).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair (verb — Past Simple) is correct?",
+      "options": [
+        "stop — stoped",
+        "make — maked",
+        "go — goed",
+        "study — studied"
+      ],
+      "answer": 3,
+      "explanation": "Undosh + y bilan tugasa y → ied: studied; stop → stopped, make → made, go → went.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

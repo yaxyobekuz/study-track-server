@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 513,
+  "topicName": "Erica Meltzer Reading: Ch 2 Text Structure, Function & Purpose",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "For decades, scientists assumed that the deep ocean floor was nearly lifeless, since sunlight cannot reach it. In 1977, however, researchers exploring the Galápagos Rift discovered hydrothermal vents surrounded by dense communities of tube worms, clams, and bacteria. These organisms rely not on sunlight but on chemicals released by the vents.\n\nWhich choice best states the main purpose of the text?",
+      "options": [
+        "To explain in detail why sunlight cannot reach the deep ocean floor",
+        "To describe a discovery that overturned an earlier assumption about the deep ocean",
+        "To compare tube worms with other animals that live in shallow waters",
+        "To argue that governments should spend far more money on deep-sea ocean exploration"
+      ],
+      "answer": 1,
+      "explanation": "Matn eski taxmin → \"however\" → uni rad etgan kashfiyot tuzilishida.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many people believe that goldfish have a memory span of only a few seconds. Experiments suggest otherwise. In several studies, goldfish trained to respond to a sound or to push a lever for food kept performing the behavior for months.\n\nWhich choice best describes the function of the sentence \"Experiments suggest otherwise\" in the text as a whole?",
+      "options": [
+        "It signals that the text will challenge the belief described before it.",
+        "It provides evidence for the belief that goldfish have short memories.",
+        "It summarizes the results of one particular laboratory experiment.",
+        "It introduces a second, unrelated belief that people hold about goldfish."
+      ],
+      "answer": 0,
+      "explanation": "\"otherwise\" — burilish nuqtasi: keng tarqalgan fikrga qarshi dalillar boshlanadi.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The town council proposed replacing the old library with a parking garage. Supporters argued that downtown businesses were losing customers who could not find parking. Opponents countered that the library, built in 1910, was a historic landmark and a vital community resource. Ultimately, the council chose a compromise: the garage would be built on a nearby vacant lot, and the library would be restored.\n\nWhich choice best describes the overall structure of the text?",
+      "options": [
+        "It describes a problem and then explains why every proposed solution to it failed.",
+        "It recounts the history of a library and then argues that it should be torn down.",
+        "It presents a proposal, gives arguments for and against it, and reports how the issue was resolved.",
+        "It compares two towns that responded in different ways to a shortage of parking."
+      ],
+      "answer": 2,
+      "explanation": "Taklif → tarafdorlar → muxoliflar → \"Ultimately\" bilan yechim (murosa).",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The following text is from a short story.\n\nMira had rehearsed the speech so many times that she could recite it in her sleep. Yet when she stepped onto the stage and saw the rows of faces, the first line vanished from her mind. She glanced at her notes, but the words seemed to belong to a stranger.\n\nWhich choice best states the main purpose of the text?",
+      "options": [
+        "To explain the methods a character used to prepare for a speech",
+        "To describe how the audience reacted to a character's speech",
+        "To suggest that a character has always disliked and avoided speaking in front of others",
+        "To portray a character's sudden loss of composure despite careful preparation"
+      ],
+      "answer": 3,
+      "explanation": "\"Yet\" tayyorgarlik va sahnadagi sarosimani zid qo'yadi; tomoshabin reaksiyasi yoki doimiy yoqtirmaslik aytilmagan.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Honeybees communicate the location of food through the \"waggle dance.\" The angle of the dance relative to vertical indicates the direction of the food relative to the sun, and the duration of the waggle indicates distance. Karl von Frisch, who decoded this behavior, shared the 1973 Nobel Prize in Physiology or Medicine.\n\nWhich choice best describes the function of the sentence about Karl von Frisch in the text as a whole?",
+      "options": [
+        "It identifies who interpreted the behavior described and notes how that work was recognized.",
+        "It challenges the explanation of the waggle dance given earlier in the text.",
+        "It provides an additional example of how honeybees locate sources of food.",
+        "It introduces the main claim that the rest of the text goes on to support."
+      ],
+      "answer": 0,
+      "explanation": "Oxirgi gap raqsni kim tushuntirganini va Nobel mukofotini qo'shimcha ma'lumot sifatida beradi.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Electric cars produce no tailpipe emissions, which makes them attractive to cities struggling with air pollution. Admittedly, manufacturing their batteries requires substantial energy and mining. Studies that account for these costs, however, generally find that electric cars produce lower lifetime emissions than gasoline cars in most regions.\n\nWhich choice best describes the function of the sentence beginning \"Admittedly\" in the text as a whole?",
+      "options": [
+        "It presents the main conclusion that the text argues for.",
+        "It offers evidence that electric cars reduce air pollution.",
+        "It acknowledges a drawback that the text then responds to.",
+        "It shifts the discussion to an unrelated environmental issue."
+      ],
+      "answer": 2,
+      "explanation": "\"Admittedly\" — e'tirofni (concession) bildiradi, keyin \"however\" bilan javob beriladi.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Historians have long credited Johannes Gutenberg with inventing movable type in the mid-1400s. Yet movable type had been used in China centuries earlier: around 1040, Bi Sheng created characters from baked clay. Gutenberg's achievement, then, lay less in the idea of movable type itself than in combining metal type, oil-based ink, and a modified screw press into an efficient system.\n\nWhich choice best states the main purpose of the text?",
+      "options": [
+        "To argue that Gutenberg's work had little influence on the history of printing",
+        "To describe in detail the process Bi Sheng used to make clay characters",
+        "To claim that Bi Sheng alone, rather than Gutenberg, deserves credit for inventing the printing press",
+        "To refine a common view of Gutenberg's contribution by clarifying what was new about it"
+      ],
+      "answer": 3,
+      "explanation": "Matn Gutenbergni inkor etmaydi, balki uning hissasini aniqlashtiradi (tizim yaratgan); \"alone\" — haddan oshgan da'vo.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ecologists once hypothesized that a lake's fish were declining because of overfishing. To test this idea, they banned fishing in part of the lake for five years. Fish numbers in the protected area continued to fall at the same rate as elsewhere. The researchers now suspect that rising water temperatures, rather than fishing, are responsible.\n\nWhich choice best describes the overall structure of the text?",
+      "options": [
+        "It presents a hypothesis, describes a test of it, reports results that confirm it, and suggests next steps.",
+        "It presents a hypothesis, describes a test of it, reports results that undermine it, and notes an alternative.",
+        "It describes a problem, proposes two possible solutions, and argues that one is clearly superior.",
+        "It reports a finding and then explains why the finding was later traced to an error in measurement."
+      ],
+      "answer": 1,
+      "explanation": "Baliq soni himoyalangan joyda ham kamaygan — gipoteza tasdiqlanmagan, keyin muqobil sabab (harorat) aytiladi.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Critics sometimes dismiss video games as a passive pastime. But many games demand active problem-solving. In the puzzle game Portal, for instance, players must reason about momentum and spatial relationships to move through each room. Such games may therefore exercise some of the same skills that science classes aim to develop.\n\nWhich choice best describes the function of the sentence about Portal in the text as a whole?",
+      "options": [
+        "It presents the critics' view of video games that the author later rejects.",
+        "It states the main conclusion that the rest of the text builds toward.",
+        "It introduces a qualification that significantly limits the scope of the author's overall argument.",
+        "It offers a specific example supporting the claim that some games require problem-solving."
+      ],
+      "answer": 3,
+      "explanation": "\"for instance\" — oldingi da'voga (o'yinlar faol fikrlashni talab qiladi) aniq misol.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The following text is from a novel.\n\nThe old house had been empty for years, but Elena still found herself stepping around the creaky board in the hallway, as she had as a child sneaking downstairs after bedtime. Her hand reached for a light switch that had been moved during a renovation long ago.\n\nWhich choice best states the main purpose of the text?",
+      "options": [
+        "To explain why the old house had been left empty for so many years",
+        "To show how deeply a character's childhood habits remain ingrained in her",
+        "To describe the renovation of an old house in careful detail",
+        "To suggest that a character still fears being caught sneaking around by her parents"
+      ],
+      "answer": 1,
+      "explanation": "Elena hozir ham bolalikdagidek harakat qiladi — odatlar chuqur o'rnashgan; qo'rquv yoki ta'mir tafsiloti matnda yo'q.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 2"
+    }
+  ]
+}

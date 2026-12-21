@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 192,
+  "topicName": "Grammatika: should/shouldn't; must, have to. | Exam success: Open cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You look really tired. You ___ go to bed early tonight.",
+      "options": [
+        "shouldn't",
+        "mustn't",
+        "should",
+        "don't have to"
+      ],
+      "answer": 2,
+      "explanation": "Maslahat: charchagan odamga erta yotish kerakligini \"should\" bilan aytamiz.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You ___ eat so many sweets. They're bad for your teeth.",
+      "options": [
+        "shouldn't",
+        "should",
+        "have to",
+        "must"
+      ],
+      "answer": 0,
+      "explanation": "Zararli ish haqida maslahat — shouldn't.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In Britain, people ___ drive on the left. It's the law.",
+      "options": [
+        "don't have to",
+        "shouldn't",
+        "has to",
+        "have to"
+      ],
+      "answer": 3,
+      "explanation": "Qonun bo'yicha majburiyat — have to (people — ko'plik, shuning uchun has emas).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomorrow is Sunday, so I ___ get up early. I can stay in bed!",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "have to",
+        "must"
+      ],
+      "answer": 1,
+      "explanation": "Majburiyat yo'q — don't have to; mustn't esa taqiqni bildiradi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Passengers ___ smoke on the plane. It isn't allowed.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "must",
+        "should"
+      ],
+      "answer": 0,
+      "explanation": "Taqiq — mustn't; don't have to faqat majburiyat yo'qligini bildiradi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ you have to wear a uniform at your school?",
+      "options": [
+        "Are",
+        "Must",
+        "Do",
+        "Have"
+      ],
+      "answer": 2,
+      "explanation": "have to savoli do yordamchisi bilan: Do you have to...?",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My sister ___ to study for her exam tonight.",
+      "options": [
+        "have",
+        "has",
+        "must",
+        "should"
+      ],
+      "answer": 1,
+      "explanation": "Uchinchi shaxs birlik: she has to; must va should dan keyin \"to\" ishlatilmaydi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an 'Open cloze' exam task, what do you write in each gap?",
+      "options": [
+        "a whole sentence",
+        "two or three words",
+        "a letter: A, B, C or D",
+        "one word only"
+      ],
+      "answer": 3,
+      "explanation": "Open cloze — variantsiz, har bo'shliqqa faqat BITTA so'z yoziladi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze. Which word fits the gap? \"Visitors ___ to buy a ticket before they go into the museum.\"",
+      "options": [
+        "must",
+        "should",
+        "have",
+        "can"
+      ],
+      "answer": 2,
+      "explanation": "Bo'shliqdan keyin \"to\" bor — faqat \"have to\" mos; must/should/can dan keyin to kelmaydi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence gives ADVICE, not a rule?",
+      "options": [
+        "You should drink more water.",
+        "You must wear a seat belt.",
+        "Students have to arrive at 8.00.",
+        "You mustn't park here."
+      ],
+      "answer": 0,
+      "explanation": "Maslahat — should; must, have to, mustn't qoida va majburiyatni bildiradi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: should/shouldn't; must, have to | Exam success: Open cloze"
+    }
+  ]
+}

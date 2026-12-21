@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 113,
+  "topicName": "Tire",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega va kesim orasiga tire qo'yiladi?",
+      "options": [
+        "Toshkent ( ) O'zbekistonning poytaxti.",
+        "Men ( ) shu maktab o'quvchisiman.",
+        "Bu masala ( ) unchalik oson emas.",
+        "Osmon ( ) tiniq va moviy."
+      ],
+      "answer": 0,
+      "explanation": "Ega ham, kesim ham ot bilan ifodalanib, kesim bog'lamasiz kelgani uchun tire qo'yiladi. Ega olmosh bo'lsa, kesim \"emas\" bilan yoki sifat bilan ifodalansa, tire qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tire xato qo'yilgan?",
+      "options": [
+        "Kitob — bilim manbai.",
+        "Biz — bu yil maktab bitiruvchilarimiz.",
+        "Ikki karra ikki — to'rt.",
+        "O'qish — mening burchim."
+      ],
+      "answer": 1,
+      "explanation": "Ega kishilik olmoshi (biz) bilan ifodalanib, kesim shaxs-son qo'shimchasini (-miz) olganda ega va kesim orasiga tire qo'yilmaydi: \"Biz bu yil maktab bitiruvchilarimiz.\"",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Olma, o'rik, gilos ( ) hammasi bu yil mo'l pishdi.\" Qavs o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "ikki nuqta",
+        "vergul",
+        "tire",
+        "nuqtali vergul"
+      ],
+      "answer": 2,
+      "explanation": "Umumlashtiruvchi so'z (hammasi) uyushiq bo'laklardan keyin kelganda, uyushiq bo'laklardan so'ng tire qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Hamma — ota, ona, bolalar: dasturxon atrofiga yig'ildi.",
+        "Hamma: ota, ona, bolalar, dasturxon atrofiga yig'ildi.",
+        "Hamma, ota, ona, bolalar — dasturxon atrofiga yig'ildi.",
+        "Hamma: ota, ona, bolalar — dasturxon atrofiga yig'ildi."
+      ],
+      "answer": 3,
+      "explanation": "Umumlashtiruvchi so'z uyushiq bo'laklardan oldin kelsa undan keyin ikki nuqta qo'yiladi, gap uyushiq bo'laklardan keyin davom etsa, ulardan so'ng tire qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ukam — u endi sakkiz yoshga to'ldi — juda chiroyli rasm chizadi.\" Gapdagi tirelar qanday vazifada?",
+      "options": [
+        "ega va kesim orasidagi bog'lamani almashtiradi",
+        "gap ichidagi kiritma qurilmani ajratib ko'rsatadi",
+        "uyushiq bo'laklardan keyingi umumlashtiruvchi so'zni ajratadi",
+        "muallif gapini ko'chirma gapdan ajratib turadi"
+      ],
+      "answer": 1,
+      "explanation": "\"U endi sakkiz yoshga to'ldi\" — qo'shimcha izoh beruvchi kiritma gap; u gap ichida ikki tomondan tire bilan ajratilgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tire to'g'ri qo'yilgan?",
+      "options": [
+        "Do'stlik — bu ishonch va sadoqat.",
+        "Do'stlik bu — ishonch va sadoqat.",
+        "Do'stlik, bu — ishonch va sadoqat.",
+        "Do'stlik bu, ishonch va sadoqat."
+      ],
+      "answer": 0,
+      "explanation": "Ega va kesim orasida \"bu\", \"mana\" kabi so'zlar kelsa, tire shu so'zlardan oldin, ya'ni egadan keyin qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega va kesim orasiga tire qo'yilmaydi?",
+      "options": [
+        "Mehnat — baxt kaliti.",
+        "Yolg'on — eng katta illat.",
+        "Bu odam shifokor emas.",
+        "Ikki besh — o'n."
+      ],
+      "answer": 2,
+      "explanation": "Kesim \"emas\" to'liqsiz fe'li bilan inkor shaklida kelganda ega va kesim orasiga tire qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tire tushirib qoldirilgan gap bo'lagi o'rnida kelgan?",
+      "options": [
+        "Navoiy — buyuk shoir va mutafakkir.",
+        "Qalam, daftar, kitob — barchasi tayyor.",
+        "Bahor keldi — dalalar yam-yashil bo'ldi.",
+        "Biz — kinoga, ular esa — teatrga."
+      ],
+      "answer": 3,
+      "explanation": "To'liqsiz gapda takrorlanmagan kesim (bordik, borishdi) tushirib qoldirilgan va uning o'rniga tire qo'yilgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tire to'g'ri qo'yilgan?",
+      "options": [
+        "Kitob o'qish — eng foydali mashg'ulot.",
+        "Kitob — o'qish eng foydali mashg'ulot.",
+        "Kitob o'qish eng foydali — mashg'ulot.",
+        "Kitob o'qish eng — foydali mashg'ulot."
+      ],
+      "answer": 0,
+      "explanation": "Ega harakat nomi birikmasi (kitob o'qish), kesim ot bilan ifodalangan; tire ega bilan kesim chegarasida, egadan keyin qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ega va kesim orasiga tire noto'g'ri qo'yilgan?",
+      "options": [
+        "Ilm o'rganish — ignada quduq qazish.",
+        "Bu kitob — menga juda yoqib qoldi.",
+        "Uning eng katta orzusi — shifokor bo'lish.",
+        "Uch karra besh — o'n besh."
+      ],
+      "answer": 1,
+      "explanation": "\"Yoqib qoldi\" — fe'l kesim; ega va kesim orasidagi tire faqat kesim ot (yoki harakat nomi, son) bilan bog'lamasiz ifodalanganda qo'yiladi. Qolganlarida ega va kesim ot/harakat nomi/son bilan ifodalangan.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

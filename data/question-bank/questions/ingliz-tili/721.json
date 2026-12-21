@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 721,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Natural disasters; Words connected with natural disasters; Prepositional phrases with verbs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The region has had almost no rain for two years, and farmers are suffering because of the ___.",
+      "options": [
+        "flood",
+        "avalanche",
+        "landslide",
+        "drought"
+      ],
+      "answer": 3,
+      "explanation": "Uzoq vaqt yomg'ir yog'masligi — drought (qurg'oqchilik).",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The skiers were buried under tonnes of snow when a(n) ___ swept down the mountain.",
+      "options": [
+        "landslide",
+        "avalanche",
+        "tsunami",
+        "hurricane"
+      ],
+      "answer": 1,
+      "explanation": "Tog'dan qor ko'chishi — avalanche; landslide — tuproq/tosh ko'chishi.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After the earthquake, thousands of residents were ___ from coastal towns in case a tsunami followed.",
+      "options": [
+        "erupted",
+        "collapsed",
+        "evacuated",
+        "flooded"
+      ],
+      "answer": 2,
+      "explanation": "Evacuate — xavfli joydan odamlarni olib chiqmoq.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rescue teams searched through the ___ of the collapsed buildings for survivors.",
+      "options": [
+        "rubble",
+        "drought",
+        "magnitude",
+        "famine"
+      ],
+      "answer": 0,
+      "explanation": "Rubble — qulagan bino vayronalari.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The town still hasn't recovered ___ the floods of last year.",
+      "options": [
+        "of",
+        "with",
+        "on",
+        "from"
+      ],
+      "answer": 3,
+      "explanation": "Recover from — tiklanmoq, o'ziga kelmoq.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After the hurricane, many villages had to depend ___ international aid.",
+      "options": [
+        "on",
+        "of",
+        "from",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Depend on — bog'liq bo'lmoq, tayanmoq.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The floods resulted ___ days of heavy rain and resulted ___ hundreds of people losing their homes.",
+      "options": [
+        "in / from",
+        "from / in",
+        "of / in",
+        "from / of"
+      ],
+      "answer": 1,
+      "explanation": "Result from — sababi; result in — oqibati: yomg'irdan kelib chiqdi, uysiz qolishga olib keldi.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word does NOT describe people affected by a disaster?",
+      "options": [
+        "casualties",
+        "victims",
+        "aftershocks",
+        "survivors"
+      ],
+      "answer": 2,
+      "explanation": "Aftershock — asosiy zilziladan keyingi takroriy silkinish, odam emas.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The government provided the homeless families ___ food and temporary shelter.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "by"
+      ],
+      "answer": 1,
+      "explanation": "Provide somebody WITH something; provide something FOR/TO somebody — bu yerda obyekt odam.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a verb + preposition INCORRECTLY?",
+      "options": [
+        "The walls protected them from the wind.",
+        "Nobody could cope with the heat.",
+        "The rescuers insisted at searching all night.",
+        "They succeeded in reaching the village."
+      ],
+      "answer": 2,
+      "explanation": "To'g'risi: insist ON searching. protect from, cope with, succeed in — to'g'ri.",
+      "source": "Gateway B2 (2nd ed.), Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

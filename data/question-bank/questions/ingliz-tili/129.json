@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 129,
+  "topicName": "Yozish: A questionnaire; A presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which question is correctly written for a technology questionnaire?",
+      "options": [
+        "How often does you use the Internet?",
+        "How often are you use the Internet?",
+        "How often do you use the Internet?",
+        "How often you use the Internet?"
+      ],
+      "answer": 2,
+      "explanation": "Present simple savolida 'you' bilan yordamchi 'do' ishlatiladi: How often do you use...?",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Questionnaire: \"___ do you spend online every day?\"",
+      "options": [
+        "What often",
+        "How long times",
+        "How much time",
+        "How many time"
+      ],
+      "answer": 2,
+      "explanation": "'time' sanalmaydigan ot, shuning uchun 'How much time' ishlatiladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which answer fits the question \"How often do you play computer games?\"",
+      "options": [
+        "On my laptop",
+        "Yes, I do",
+        "With my friends",
+        "Once or twice a week"
+      ],
+      "answer": 3,
+      "explanation": "'How often' savoliga takroriylik bilan javob beriladi: once or twice a week.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best to begin a presentation?",
+      "options": [
+        "Are there any questions about this?",
+        "Today I'm going to talk about our class questionnaire.",
+        "In the end, most students like games.",
+        "Thank you for listening. Goodbye!"
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot mavzuni e'lon qilish bilan boshlanadi: Today I'm going to talk about...",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Presentation: \"Most of the students in our class ___ chatting online.\"",
+      "options": [
+        "loves",
+        "is loving",
+        "loving",
+        "love"
+      ],
+      "answer": 3,
+      "explanation": "'Most of the students' ko'plik, shuning uchun 'love' (+ -ing) ishlatiladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___, I'm going to tell you about our questions. Then I'm going to show you the results.\"",
+      "options": [
+        "In the end",
+        "First",
+        "Last",
+        "Finally"
+      ],
+      "answer": 1,
+      "explanation": "Ketma-ketlik boshida 'First', keyin 'Then', oxirida 'Finally' keladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about giving a presentation is correct?",
+      "options": [
+        "Please speak slowly and clearly.",
+        "Please speaking slowly and clearly.",
+        "Please speak slow and clearing.",
+        "Please slowly speak and clearly."
+      ],
+      "answer": 0,
+      "explanation": "Fe'lni tavsiflash uchun ravish (slowly, clearly) kerak; buyruq mayli fe'lning asosiy shaklida: Please speak...",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Results: 20 out of 25 students can type fast. Which phrase best reports this?",
+      "options": [
+        "Most students",
+        "A few students",
+        "All the students",
+        "Nobody in the class"
+      ],
+      "answer": 0,
+      "explanation": "25 tadan 20 tasi — ko'pchilik, demak 'Most students'; 'All' 25 ta bo'lganda ishlatiladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Questionnaire instructions: \"Please ___ more than one box.\"",
+      "options": [
+        "don't tick",
+        "not tick",
+        "doesn't tick",
+        "no tick"
+      ],
+      "answer": 0,
+      "explanation": "Inkor buyruq: Don't + fe'lning asosiy shakli — Don't tick.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is best to end a presentation?",
+      "options": [
+        "Then we asked ten questions about computers.",
+        "Thank you for listening. Are there any questions?",
+        "Now look at this slide about mobile phones.",
+        "Hello, my name is Ali and this is my topic."
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot tinglovchilarga rahmat aytish va savollarga taklif bilan yakunlanadi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

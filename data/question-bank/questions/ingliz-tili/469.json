@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 469,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Using a computer; The Internet; Collocations with email.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "To save a copy of a file from the Internet onto your computer, you ___ it.",
+      "options": [
+        "upload",
+        "download",
+        "log off",
+        "scroll"
+      ],
+      "answer": 1,
+      "explanation": "Internetdan kompyuterga olish — download; upload — aksincha.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Use the mouse wheel to ___ down the page and read the rest of the article.",
+      "options": [
+        "type",
+        "attach",
+        "crash",
+        "scroll"
+      ],
+      "answer": 3,
+      "explanation": "Sahifani pastga surish — scroll down.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I can't open my email account because I've forgotten my ___.",
+      "options": [
+        "password",
+        "keyboard",
+        "screen",
+        "browser"
+      ],
+      "answer": 0,
+      "explanation": "Hisobga kirish uchun parol — password.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'll ___ you the photos by email this evening.",
+      "options": [
+        "do",
+        "make",
+        "send",
+        "write"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: send somebody an email/photos.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You got a funny email and want your friend to read it too. You ___ it to her.",
+      "options": [
+        "reply",
+        "delete",
+        "forward",
+        "receive"
+      ],
+      "answer": 2,
+      "explanation": "Olingan xatni boshqaga jo'natish — forward; reply jo'natuvchiga javob.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ such as Google helps you find websites by typing key words.",
+      "options": [
+        "search engine",
+        "web page",
+        "password",
+        "hard drive"
+      ],
+      "answer": 0,
+      "explanation": "Kalit so'zlar orqali sayt qidiradigan tizim — search engine.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Don't forget to ___ the file to the email before you press 'Send'.",
+      "options": [
+        "scroll",
+        "delete",
+        "log on",
+        "attach"
+      ],
+      "answer": 3,
+      "explanation": "Faylni xatga biriktirish — attach a file (to an email).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which email collocation is NOT correct?",
+      "options": [
+        "check your emails",
+        "do an email",
+        "reply to an email",
+        "delete an email"
+      ],
+      "answer": 1,
+      "explanation": "Inglizchada 'do an email' deyilmaydi: send/write an email to'g'ri.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My computer suddenly stopped working and I lost all my work. It ___.",
+      "options": [
+        "crashed",
+        "logged on",
+        "uploaded",
+        "printed"
+      ],
+      "answer": 0,
+      "explanation": "Kompyuter birdan ishlamay qolishi — crash.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You ___ your photos to a website, and you ___ when you finish, so nobody else can use your account.",
+      "options": [
+        "download / log on",
+        "upload / log off",
+        "download / log off",
+        "upload / log on"
+      ],
+      "answer": 1,
+      "explanation": "Saytga yuklash — upload; ishni tugatib chiqish — log off.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

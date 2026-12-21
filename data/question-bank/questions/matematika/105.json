@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 105,
+  "topicName": "Funksiya (2-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Funksiyaning qiymatlar sohasini toping: y = x^2 − 4x + 7",
+      "options": [
+        "[7; +∞)",
+        "[2; +∞)",
+        "[3; +∞)",
+        "(−∞; 3]"
+      ],
+      "answer": 2,
+      "explanation": "y = (x − 2)^2 + 3 ≥ 3, x = 2 da y = 3. E(y) = [3; +∞).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagilardan qaysi biri juft funksiya?",
+      "options": [
+        "y = x^4 − 3x^2 + 2",
+        "y = x^2 + x",
+        "y = (x − 1)^2",
+        "y = x^3 + x"
+      ],
+      "answer": 0,
+      "explanation": "f(−x) = (−x)^4 − 3(−x)^2 + 2 = f(x). y = x^3 + x toq, qolgan ikkitasi juft ham, toq ham emas.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) — butun son o'qida aniqlangan toq funksiya va f(3) = 5. f(−3) + f(0) ni toping.",
+      "options": [
+        "5",
+        "−5",
+        "−3",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "Toq funksiya uchun f(−3) = −f(3) = −5 va f(0) = −f(0) ⇒ f(0) = 0. Yig'indi −5.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Funksiyaning qiymatlar sohasini toping: y = 5 − √(x − 1)",
+      "options": [
+        "[5; +∞)",
+        "(−∞; 5]",
+        "[1; +∞)",
+        "(−∞; 1]"
+      ],
+      "answer": 1,
+      "explanation": "√(x − 1) barcha nomanfiy qiymatlarni qabul qiladi, shuning uchun y = 5 − √(x − 1) ≤ 5 va istalgan kichik qiymatga erishadi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Funksiyaning qiymatlar sohasini toping: y = (2x + 1)/(x − 3)",
+      "options": [
+        "y ≠ 3",
+        "y ≠ 2 va y ≠ 3",
+        "y ≠ −1/2",
+        "y ≠ 2"
+      ],
+      "answer": 3,
+      "explanation": "y = 2 + 7/(x − 3); 7/(x − 3) noldan boshqa barcha qiymatlarni qabul qiladi, demak y faqat 2 ga teng bo'lmaydi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = 2x^2 − 8x + 1 funksiyaning o'sish oralig'ini toping.",
+      "options": [
+        "(−∞; 2]",
+        "[4; +∞)",
+        "[2; +∞)",
+        "[−2; +∞)"
+      ],
+      "answer": 2,
+      "explanation": "Parabola tarmoqlari yuqoriga, uchi x0 = 8/(2·2) = 2; funksiya [2; +∞) da o'sadi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = −x^2 + 6x − 5 funksiyaning eng katta qiymatini toping.",
+      "options": [
+        "13",
+        "3",
+        "−5",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Uch x0 = 3, y(3) = −9 + 18 − 5 = 4; tarmoqlar pastga, shuning uchun bu eng katta qiymat.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Funksiyaning qiymatlar sohasini toping: y = |x − 2| + |x + 4|",
+      "options": [
+        "[6; +∞)",
+        "[4; +∞)",
+        "[2; +∞)",
+        "[0; +∞)"
+      ],
+      "answer": 0,
+      "explanation": "|x − 2| + |x + 4| — son o'qida x dan 2 va −4 gacha masofalar yig'indisi; u eng kamida 2 − (−4) = 6 (−4 ≤ x ≤ 2 da). E(y) = [6; +∞).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) — juft funksiya va x ≥ 0 da f(x) = x^2 − 2x. f(−3) ni toping.",
+      "options": [
+        "−15",
+        "−3",
+        "3",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Juft funksiyada f(−3) = f(3) = 9 − 6 = 3. (15 — formulaga to'g'ridan-to'g'ri −3 qo'yishdagi xato.)",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi funksiyalardan qaysi biri (0; +∞) oraliqda o'suvchi?",
+      "options": [
+        "y = x^2 − 1",
+        "y = 1/x",
+        "y = −3x + 2",
+        "y = 4 − x^2"
+      ],
+      "answer": 0,
+      "explanation": "y = x^2 − 1 ning uchi x = 0, x > 0 da o'sadi. −3x + 2 va 1/x kamayuvchi, 4 − x^2 esa x > 0 da kamayadi.",
+      "source": "IDC 2"
+    }
+  ]
+}

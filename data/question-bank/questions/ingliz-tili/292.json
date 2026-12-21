@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 292,
+  "topicName": "Grammatika: Present continuous for future.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"I ____ the dentist at 4 o'clock tomorrow – it's in my diary.\"",
+      "options": [
+        "see",
+        "'m see",
+        "'m seeing",
+        "'m going see"
+      ],
+      "answer": 2,
+      "explanation": "Kundalikka yozilgan aniq kelishuv — Present continuous: I'm seeing.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What ____ you ____ on Saturday evening?\"",
+      "options": [
+        "do / doing",
+        "are / do",
+        "will / doing",
+        "are / doing"
+      ],
+      "answer": 3,
+      "explanation": "Kelajakdagi rejalar haqida so'roq — Present continuous: What are you doing...?",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We ____ to Samarkand next Friday. Dad has already booked the hotel.\"",
+      "options": [
+        "'re driving",
+        "drive",
+        "are going drive",
+        "driving"
+      ],
+      "answer": 0,
+      "explanation": "Mehmonxona band qilingan — aniq kelishuv, Present continuous: We're driving.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Tom ____ to the party on Sunday – he's visiting his aunt.\"",
+      "options": [
+        "doesn't come",
+        "isn't coming",
+        "not coming",
+        "isn't come"
+      ],
+      "answer": 1,
+      "explanation": "Present continuous inkori: is + not + -ing — isn't coming.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence talks about the future?",
+      "options": [
+        "Look! Ali is waiting at the gate.",
+        "I'm reading a great book these days.",
+        "She's talking on the phone right now.",
+        "We're having a barbecue next Sunday."
+      ],
+      "answer": 3,
+      "explanation": "'Next Sunday' kelajakni ko'rsatadi; qolgan gaplar hozirgi paytdagi harakat.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"My cousins are arriving ____.\"",
+      "options": [
+        "in 2010",
+        "tomorrow afternoon",
+        "last night",
+        "usually"
+      ],
+      "answer": 1,
+      "explanation": "Present continuous kelajak ma'nosida kelajak vaqt ifodasi bilan ishlatiladi — tomorrow afternoon.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT natural?",
+      "options": [
+        "It's snowing next week, I think.",
+        "I'm playing tennis with Sara on Monday.",
+        "We're having dinner at Grandma's tonight.",
+        "They're getting married in June."
+      ],
+      "answer": 0,
+      "explanation": "Ob-havoni oldindan kelishib bo'lmaydi, shuning uchun bashorat uchun Present continuous emas, will/going to ishlatiladi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Are you free on Thursday?\"\nB: \"No, sorry. I ____ my grandmother – we arranged it last week.\"",
+      "options": [
+        "will visit",
+        "visit",
+        "'m visiting",
+        "visited"
+      ],
+      "answer": 2,
+      "explanation": "O'tgan hafta kelishilgan reja — Present continuous for future: I'm visiting.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"____ anything this weekend?\"\nB: \"Yes, we're going camping by the lake.\"",
+      "options": [
+        "Are you doing",
+        "Do you do",
+        "Will you doing",
+        "Are you do"
+      ],
+      "answer": 0,
+      "explanation": "Javob Present continuous'da — savol ham shu zamonda: Are you doing anything...?",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "Is your older brother coming with us tomorrow?",
+        "We aren't leaving until 10 am.",
+        "I'm meet my friends at the cinema tonight.",
+        "She's starting her new job next Monday."
+      ],
+      "answer": 2,
+      "explanation": "Present continuous'da fe'l -ing bilan keladi: I'm meeting my friends.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

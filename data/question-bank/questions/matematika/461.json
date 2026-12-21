@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 461,
+  "topicName": "Ch 5: Systems of Equations & Desmos Matrix",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If x + y = 10 and x − y = 4, what is the value of xy ?",
+      "options": [
+        "24",
+        "16",
+        "40",
+        "21"
+      ],
+      "answer": 3,
+      "explanation": "Qo'shsak 2x = 14 → x = 7, y = 3; xy = 21.",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If 2x + 3y = 12 and x − y = 1, what is the value of x + y ?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "x = y + 1 → 2y + 2 + 3y = 12 → y = 2, x = 3; x + y = 5.",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the system 3x − 2y = 7 and kx − 4y = 10, k is a constant. For what value of k does the system have no solution?",
+      "options": [
+        "3",
+        "−6",
+        "6",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Yechim yo'q: 3/k = −2/−4 ≠ 7/10 → k = 6 (7/10 ≠ 1/2, ya'ni chiziqlar parallel).",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A school sold 50 tickets to a play. Adult tickets cost $12 each and student tickets cost $8 each. If the total revenue was $480, how many adult tickets were sold?",
+      "options": [
+        "20",
+        "30",
+        "25",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "a + s = 50, 12a + 8s = 480 → 12a + 400 − 8a = 480 → a = 20. (30 — o'quvchi chiptalari soni.)",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If 4x + y = 13 and 2x + y = 7, what is the value of y ?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "Ayiramiz: 2x = 6 → x = 3; y = 7 − 6 = 1. (3 — bu x.)",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If y = 2x − 1 and 3x + 2y = 19, what is the value of y ?",
+      "options": [
+        "3",
+        "7",
+        "1",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "O'rniga qo'yamiz: 3x + 4x − 2 = 19 → x = 3, y = 5.",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the system 2x + 5y = 8 and 6x + ay = b, a and b are constants. If the system has infinitely many solutions, what is the value of a + b ?",
+      "options": [
+        "39",
+        "23",
+        "29",
+        "45"
+      ],
+      "answer": 0,
+      "explanation": "Ikkinchi tenglama birinchisining 3 barobari: a = 15, b = 24; a + b = 39.",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The system x + y + z = 6, x − y = 1, and y − z = 1 has exactly one solution (x, y, z). What is the value of xyz ?",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "x = y + 1, z = y − 1 → 3y = 6 → y = 2, x = 3, z = 1; xyz = 6. (Desmos'da matritsa rref bilan ham tekshiriladi.)",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If x/2 + y/3 = 4 and x/4 − y/6 = 0, what is the value of y ?",
+      "options": [
+        "4",
+        "3",
+        "8",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "6 va 12 ga ko'paytiramiz: 3x + 2y = 24, 3x − 2y = 0 → 6x = 24 → x = 4, y = 6.",
+      "source": "College Panda Math, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If 2x − 3y = 7 and 5x + 4y = 6, what is the value of 7x + y ?",
+      "options": [
+        "15",
+        "13",
+        "11",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Tenglamalarni qo'shamiz: 7x + y = 7 + 6 = 13 (x = 2, y = −1 bilan ham tekshiriladi).",
+      "source": "College Panda Math, Ch 5"
+    }
+  ]
+}

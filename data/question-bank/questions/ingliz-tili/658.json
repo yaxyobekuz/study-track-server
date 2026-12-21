@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 658,
+  "topicName": "The world around you: Investigating food miles.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In an investigation, the term 'food miles' refers to ____.",
+      "options": [
+        "the number of calories in one portion of food",
+        "the price paid to farmers per kilo of food",
+        "the distance food travels from producer to consumer",
+        "the time food can be stored before it goes off"
+      ],
+      "answer": 2,
+      "explanation": "Food miles — oziq-ovqatning ishlab chiqaruvchidan iste'molchigacha bosib o'tgan masofasi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "One batch of apples travels 18,000 km by ship; another travels 300 km by lorry. How many times further does the first batch travel?",
+      "options": [
+        "6 times",
+        "60 times",
+        "600 times",
+        "54 times"
+      ],
+      "answer": 1,
+      "explanation": "18 000 / 300 = 60.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A label says: 'Produce of Peru. Packed in the UK.' Which statement is true?",
+      "options": [
+        "The food never left Peru.",
+        "The food was grown in Peru.",
+        "The food was grown and packed in Peru.",
+        "The food was grown in the UK."
+      ],
+      "answer": 1,
+      "explanation": "'Produce of' — yetishtirilgan joy; 'Packed in the UK' — qadoqlangan joy, demak mahsulot Buyuk Britaniyaga keltirilgan.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Strawberries on sale in the UK in December are likely to be imported because they are ____ there at that time.",
+      "options": [
+        "out of season",
+        "home-grown",
+        "locally sourced",
+        "in season"
+      ],
+      "answer": 0,
+      "explanation": "Dekabrda Buyuk Britaniyada qulupnay mavsumi emas — out of season, shuning uchun import qilinadi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A worksheet gives this figure: a lorry produces 0.1 kg of CO2 per tonne per kilometre. How much CO2 is produced when a lorry carries 1 tonne of food 2,000 km?",
+      "options": [
+        "2,000 kg",
+        "2 kg",
+        "200 kg",
+        "20 kg"
+      ],
+      "answer": 2,
+      "explanation": "0.1 × 1 × 2000 = 200 kg.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which statement from a student's investigation is a fact rather than an opinion?",
+      "options": [
+        "Our survey found that 12 of the 20 products came from abroad.",
+        "Local food simply tastes much better than imported food.",
+        "Supermarkets should be ashamed of selling imported food.",
+        "Everyone ought to buy local food whenever they can."
+      ],
+      "answer": 0,
+      "explanation": "Tekshiriladigan raqamli ma'lumot — fakt; 'tastes better', 'should', 'ought to' — fikr.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a survey of 20 products, 8 were local, 7 came from other European countries and 5 came from other continents. What percentage of the products were NOT local?",
+      "options": [
+        "35%",
+        "60%",
+        "40%",
+        "25%"
+      ],
+      "answer": 1,
+      "explanation": "Mahalliy bo'lmaganlar: 7 + 5 = 12; 12 / 20 = 60%.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ship: 0.01 kg CO2 per tonne-km; plane: 1 kg CO2 per tonne-km. Product A travels 10,000 km by ship; Product B travels 500 km by plane (1 tonne each). Which conclusion is supported by the data?",
+      "options": [
+        "B causes less than half the transport emissions of product A.",
+        "A and B cause exactly the same amount of transport emissions.",
+        "A causes more transport emissions because it travels further.",
+        "B causes more transport emissions, despite the shorter distance."
+      ],
+      "answer": 3,
+      "explanation": "A: 0.01 × 10 000 = 100 kg; B: 1 × 500 = 500 kg — B ko'proq, masofa qisqa bo'lsa ham.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student claims: 'Local flowers are always better for the environment than imported ones.' Which finding would directly challenge this claim?",
+      "options": [
+        "Many shoppers in the survey said they prefer to buy local flowers.",
+        "The imported flowers had travelled further than the local flowers.",
+        "Local flowers were cheaper than the flowers imported from abroad.",
+        "Local flowers grown in heated greenhouses used more energy than imported ones."
+      ],
+      "answer": 3,
+      "explanation": "Da'vo atrof-muhit haqida — faqat energiya sarfi haqidagi topilma uni rad etadi; narx va xaridor fikri aloqasiz.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A product travels 9,400 km by ship and then 260 km by lorry. Ship: 0.01 kg CO2 per tonne-km; lorry: 0.1 kg CO2 per tonne-km. What are the total transport emissions for 1 tonne?",
+      "options": [
+        "120 kg",
+        "96.6 kg",
+        "26 kg",
+        "966 kg"
+      ],
+      "answer": 0,
+      "explanation": "Kema: 9400 × 0.01 = 94 kg; yuk mashinasi: 260 × 0.1 = 26 kg; jami 120 kg.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

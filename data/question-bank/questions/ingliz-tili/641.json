@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 641,
+  "topicName": "Grammatika: Past simple and past continuous; Past habits.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'I ___ an email to my boss at three o'clock yesterday, when the power suddenly went off.'",
+      "options": [
+        "wrote",
+        "was written",
+        "was writing",
+        "am writing"
+      ],
+      "answer": 2,
+      "explanation": "Davom etayotgan fon harakati — past continuous, uni to'satdan bo'lgan qisqa voqea (went off) bo'ladi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'When I was a child, we ___ live in a small village.'",
+      "options": [
+        "used to",
+        "would",
+        "use to",
+        "were used to"
+      ],
+      "answer": 0,
+      "explanation": "Holat fe'li (live) bilan o'tmishdagi holat uchun 'used to'; 'would' faqat takroriy harakatlar uchun.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My grandfather would have a beard when I was young.",
+        "Every summer my grandfather would take us fishing.",
+        "I would know all my neighbours' names back then.",
+        "We would own a dog called Max when I was ten."
+      ],
+      "answer": 1,
+      "explanation": "'Would' takrorlanuvchi harakat (take us fishing) bilan ishlatiladi; have (egalik), know, own — holat fe'llari.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'While she ___ for the bus, she ___ an old colleague.'",
+      "options": [
+        "waited / was seeing",
+        "was waiting / was seeing",
+        "waited / was waiting",
+        "was waiting / saw"
+      ],
+      "answer": 3,
+      "explanation": "Uzoq fon harakat — past continuous, uni bo'lgan qisqa voqea — past simple.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: '___ you use to work at the bank in the town centre?'",
+      "options": [
+        "Were",
+        "Have",
+        "Do",
+        "Did"
+      ],
+      "answer": 3,
+      "explanation": "'Used to' ning so'roq shakli: Did + subject + use to.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes two actions happening at the same time in the past?",
+      "options": [
+        "When the manager arrived, everyone stood up.",
+        "While I was doing the accounts, my colleague was answering the phone.",
+        "I finished my shift and went straight home.",
+        "She used to work nights at the hospital."
+      ],
+      "answer": 1,
+      "explanation": "Ikkala qismda ham past continuous — bir vaqtda davom etgan ikki harakat.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I didn't used to enjoy meetings.",
+        "She used to work as a waitress.",
+        "We would often stay late at the office.",
+        "He was working when the phone rang."
+      ],
+      "answer": 0,
+      "explanation": "Inkor shaklda 'did' dan keyin infinitive: 'didn't use to'.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Compare: (A) 'When the boss came in, we were having a meeting.' (B) 'When the boss came in, we had a meeting.' Which statement is true?",
+      "options": [
+        "Both A and B mean the meeting started before she arrived",
+        "In A the meeting started only after the boss arrived",
+        "In A the meeting was in progress; in B it started after she arrived",
+        "B is grammatically incorrect and should not be used"
+      ],
+      "answer": 2,
+      "explanation": "Past continuous voqea paytida davom etayotgan harakatni, past simple esa undan keyin boshlangan harakatni bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence can 'used to' be replaced by 'would' without changing the meaning?",
+      "options": [
+        "I used to have very long hair.",
+        "I used to cycle to work every day.",
+        "She used to be really shy.",
+        "They used to own a small shop."
+      ],
+      "answer": 1,
+      "explanation": "'Would' faqat takroriy harakat (cycle) bilan; have, be, own — holat fe'llari.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option: 'It ___ heavily and the wind ___, so we ___ to cancel the outdoor event.'",
+      "options": [
+        "rained / blew / were deciding",
+        "was raining / blew / were deciding",
+        "rained / was blowing / were deciding",
+        "was raining / was blowing / decided"
+      ],
+      "answer": 3,
+      "explanation": "Fon (yomg'ir, shamol) — past continuous, asosiy qisqa voqea (decided) — past simple.",
+      "source": "Gateway 2nd ed. B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

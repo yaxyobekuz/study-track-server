@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 112,
+  "topicName": "So'roq va undov belgilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap oxiriga undov belgisi qo'yiladi?",
+      "options": [
+        "Bu qanday gul",
+        "Uning qanday odam ekanini bilaman",
+        "Voy, qanday chiroyli gul",
+        "Bu qanday gul ekanini so'radim"
+      ],
+      "answer": 2,
+      "explanation": "\"Voy\" undov so'zi va \"qanday chiroyli\" his-hayajonni bildiradi, shuning uchun gap undov gap. Birinchisi so'roq, qolganlari darak gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Vatanini sevmaydigan odam ham bo'ladimi ( )\" Javob talab qilmaydigan bu ritorik so'roq gap oxiriga qaysi belgi qo'yiladi?",
+      "options": [
+        "so'roq belgisi",
+        "nuqta",
+        "ikki nuqta",
+        "nuqtali vergul"
+      ],
+      "answer": 0,
+      "explanation": "Ritorik so'roq gap javob talab qilmasa ham so'roq shaklida tuzilgani uchun oxiriga so'roq belgisi qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Men... men buni bilmagandim, — dedi u titrab.\" Gapdagi ko'p nuqta nimani bildiradi?",
+      "options": [
+        "sanalayotgan narsalarning davomi borligini",
+        "hayajon tufayli nutqning uzilib, ikkilanib aytilishini",
+        "gap oxirida so'roq ma'nosi borligini",
+        "ko'chirma gapning shu yerdan boshlanishini"
+      ],
+      "answer": 1,
+      "explanation": "Ko'p nuqta so'zlovchining hayajonlanib, so'zni takrorlab, to'xtab-to'xtab gapirayotganini, ya'ni nutqning uzilishini ko'rsatadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap oxiriga so'roq va undov belgisi (?!) birga qo'yilishi o'rinli?",
+      "options": [
+        "Ertaga soat nechada kelasan",
+        "Shuncha mehnatim nahotki zoye ketsa",
+        "Kitobni stol ustiga qo'yib qo'y",
+        "U qayerga ketganini hech kim bilmaydi"
+      ],
+      "answer": 1,
+      "explanation": "\"Nahotki\" bilan kelgan gapda ham so'roq, ham kuchli hayajon (taajjub, achinish) bor, shuning uchun \"?!\" qo'yiladi. Boshqalari oddiy so'roq, buyruq va darak gaplar.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'roq belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Sen kelasanmi? yoki men boraymi.",
+        "Sen kelasanmi, yoki men boraymi.",
+        "Sen kelasanmi yoki, men boraymi?",
+        "Sen kelasanmi yoki men boraymi?"
+      ],
+      "answer": 3,
+      "explanation": "\"Yoki\" bilan bog'langan qismlar bitta so'roq gapni tashkil etadi, so'roq belgisi gap oxirida bir marta qo'yiladi; \"yoki\" dan oldin vergul qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ko'p nuqta sanalayotgan narsalarning davomi borligini bildiradi?",
+      "options": [
+        "Bilasanmi... men ertaga ketyapman.",
+        "Savatda olma, nok, behi, anor...",
+        "Kutdim... kutdim... u baribir kelmadi.",
+        "Endi esa... — dedi-yu, u jim bo'lib qoldi."
+      ],
+      "answer": 1,
+      "explanation": "Uyushiq bo'laklar sanalgandan keyingi ko'p nuqta ro'yxatning davom etishini bildiradi. Boshqalarida ko'p nuqta ikkilanish, vaqt o'tishi yoki fikr uzilishini ko'rsatadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"U bu ishni bir kunda (?) tugatibdi.\" Qavs ichidagi so'roq belgisi nimani bildiradi?",
+      "options": [
+        "gapning so'roq gap ekanini",
+        "muallifning hayajonini",
+        "muallifning shubhasini, ishonqiramasligini",
+        "sanashning davom etishini"
+      ],
+      "answer": 2,
+      "explanation": "Gap ichida qavsga olingan so'roq belgisi muallifning aytilgan faktga shubha bilan qarashini bildiradi; gap o'zi darak gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qanday go'zal ( ) Bu rasmni kim chizdi ( )\" Qavslar o'rniga ketma-ket qaysi belgilar qo'yiladi?",
+      "options": [
+        "?, !",
+        "., ?",
+        "!, .",
+        "!, ?"
+      ],
+      "answer": 3,
+      "explanation": "\"Qanday go'zal\" his-hayajonni ifodalovchi undov gap, \"kim\" so'roq olmoshi bilan tuzilgan gap esa so'roq gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap oxiridagi so'roq belgisi faqat so'roq ohangiga tayanadi (so'roq so'zi ham, -mi yuklamasi ham yo'q)?",
+      "options": [
+        "Demak, sen ham biz bilan borasan?",
+        "Sen ham biz bilan borasanmi?",
+        "Sen biz bilan qachon borasan?",
+        "Biz bilan kim boradi?"
+      ],
+      "answer": 0,
+      "explanation": "Bu gapda so'roq olmoshi ham, \"-mi\" yuklamasi ham yo'q, so'roq faqat ohang orqali ifodalangan va shunda ham oxiriga so'roq belgisi qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda so'roq belgisi bilan ko'p nuqta to'g'ri birga yozilgan?",
+      "options": [
+        "Nahotki shu gap rost?...",
+        "Nahotki shu gap rost...?",
+        "Nahotki shu gap rost?..",
+        "Nahotki shu gap rost?."
+      ],
+      "answer": 2,
+      "explanation": "So'roq belgisi ko'p nuqta bilan birga kelganda avval so'roq belgisi, so'ng ikki nuqta yoziladi: \"?..\". Undov belgisi bilan ham shunday: \"!..\".",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

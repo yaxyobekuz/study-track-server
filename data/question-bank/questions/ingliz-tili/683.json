@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 683,
+  "topicName": "Grammatika: Modal verbs of obligation, prohibition and advice – present; Modal verbs of obligation, prohibition and advice – past.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"You ____ wear a uniform at our school — it's optional.\"",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "have to",
+        "must"
+      ],
+      "answer": 1,
+      "explanation": "\"It's optional\" — majburiy emas; zaruriyat yo'qligi don't have to bilan ifodalanadi, mustn't esa taqiqni bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You ____ use your phone during the exam. It's strictly forbidden.\"",
+      "options": [
+        "don't have to",
+        "needn't",
+        "shouldn't have",
+        "mustn't"
+      ],
+      "answer": 3,
+      "explanation": "Taqiq (forbidden) mustn't bilan beriladi; don't have to va needn't faqat zarurat yo'qligini bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You look exhausted. You ____ go to bed earlier.\"",
+      "options": [
+        "should",
+        "had to",
+        "mustn't",
+        "don't have to"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi zamonda maslahat should + fe'l bilan beriladi; had to — o'tgan zamondagi majburiyat.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Yesterday I ____ stay late at work to finish the report.\"",
+      "options": [
+        "must",
+        "must have",
+        "had to",
+        "should"
+      ],
+      "answer": 2,
+      "explanation": "Must ning o'tgan zamondagi majburiyat shakli — had to; must have + V3 taxmin uchun ishlatiladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We ____ so much food for the party — half of it was thrown away.\"",
+      "options": [
+        "didn't need to buy",
+        "mustn't have bought",
+        "needn't have bought",
+        "hadn't to buy"
+      ],
+      "answer": 2,
+      "explanation": "Needn't have + V3 — ish bajarilgan, lekin keraksiz bo'lgan. Didn't need to buy odatda ish qilinmaganini bildiradi, bu yerda esa ovqat sotib olingan.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"You ____ told me it was her birthday! I didn't get her a present.\"",
+      "options": [
+        "should have",
+        "must have",
+        "had better",
+        "ought"
+      ],
+      "answer": 0,
+      "explanation": "Should have + V3 o'tgan zamondagi tanqid/afsus: aytish kerak edi, lekin aytilmadi. Must have — taxmin; had better va ought bu shaklda xato.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You'd better ____ now or you'll miss the bus.\"",
+      "options": [
+        "to leave",
+        "leaving",
+        "left",
+        "leave"
+      ],
+      "answer": 3,
+      "explanation": "Had better ('d better) dan keyin fe'lning to'siz bosh shakli keladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "We mustn't to pay to get in, so we saved some money.",
+        "We didn't have to pay to get in, so we saved some money.",
+        "We didn't must pay to get in, so we saved some money.",
+        "We hadn't to paid to get in, so we saved some money."
+      ],
+      "answer": 1,
+      "explanation": "O'tgan zamonda zarurat yo'qligi didn't have to + fe'l; must ning o'tgan shakli va to bilan qo'llanishi xato.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"All students ____ hand in their projects by Friday. That's the rule.\"",
+      "options": [
+        "have to",
+        "don't have to",
+        "needn't",
+        "shouldn't have"
+      ],
+      "answer": 0,
+      "explanation": "\"That's the rule\" — qoida bo'yicha majburiyat: have to; qolganlari zarurat yo'qligi yoki o'tgan zamon tanqidi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is closest in meaning to \"You ought not to have lent him money\"?",
+      "options": [
+        "You weren't allowed to lend him money, so you didn't.",
+        "It wasn't necessary to lend him money, so you didn't.",
+        "It was a mistake to lend him money, but you did it.",
+        "You will probably lend him money in the future."
+      ],
+      "answer": 2,
+      "explanation": "Ought not to have + V3 — o'tgan zamonda qilingan, lekin qilmaslik kerak bo'lgan ish (tanqid).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 123,
+  "topicName": "Grammatika: The imperative; like, love, hate + gerund. | Exam success: Multiple-choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct imperative for a computer room rule.",
+      "options": [
+        "Not eat near the computers.",
+        "You don't eating near the computers.",
+        "Don't to eat near the computers.",
+        "Don't eat near the computers."
+      ],
+      "answer": 3,
+      "explanation": "Inkor buyruq: Don't + fe'lning sof shakli (Don't eat).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I love ___ photos with my new phone.\"",
+      "options": [
+        "take",
+        "takeing",
+        "taking",
+        "to taking"
+      ],
+      "answer": 2,
+      "explanation": "love dan keyin -ing shakl (gerund); take → taking (oxiridagi -e tushadi).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My brother hates get up early.",
+        "My brother hates getting up early.",
+        "My brother hate getting up early.",
+        "My brother hates to getting up early."
+      ],
+      "answer": 1,
+      "explanation": "hate + -ing; ega he/she bo'lgani uchun hates.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct spelling: \"She likes ___ in the sea.\"",
+      "options": [
+        "swimming",
+        "swiming",
+        "swimmming",
+        "swimeing"
+      ],
+      "answer": 0,
+      "explanation": "Bitta unli + bitta undosh bilan tugagan qisqa fe'lda undosh ikkilanadi: swim → swimming.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend's laptop battery is low. Which imperative is the best advice?",
+      "options": [
+        "Charging it now.",
+        "You charge it now?",
+        "Charges it now.",
+        "Charge it now."
+      ],
+      "answer": 3,
+      "explanation": "Maslahat/ko'rsatma — buyruq mayli: fe'lning sof shakli (Charge it now).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"___ your password to anyone! It's a secret.\"",
+      "options": [
+        "Not tell",
+        "Don't tell",
+        "Doesn't tell",
+        "Don't telling"
+      ],
+      "answer": 1,
+      "explanation": "Inkor buyruq: Don't + tell.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Multiple-choice cloze. Choose the best word for the gap.\n\"I'm Sam. I really like (1) ___ video games, but my mum doesn't. She says: 'Turn off the computer and do your homework!'\"",
+      "options": [
+        "play",
+        "to playing",
+        "playing",
+        "plays"
+      ],
+      "answer": 2,
+      "explanation": "like + -ing (playing) — gerund; boshqa shakllar like dan keyin noto'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "Please to close the door.",
+        "Please close the door.",
+        "Don't forget your keys.",
+        "Be quiet, please."
+      ],
+      "answer": 0,
+      "explanation": "Buyruq gapda fe'l to siz keladi: Please close the door.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Multiple-choice cloze. Choose the best word for the gap.\n\"My grandmother doesn't like computers. She ___ sending emails. She prefers writing letters.\"",
+      "options": [
+        "loves",
+        "hates",
+        "likes",
+        "enjoys"
+      ],
+      "answer": 1,
+      "explanation": "U kompyuterni yoqtirmaydi va xat yozishni afzal ko'radi — demak email yuborishni yomon ko'radi (hates).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence with NO mistakes.",
+      "options": [
+        "Don't worry. I don't mind help you.",
+        "Not worry. I don't mind helping you.",
+        "Don't worrying. I don't mind to help you.",
+        "Don't worry. I don't mind helping you."
+      ],
+      "answer": 3,
+      "explanation": "Don't + sof fe'l (worry); don't mind + -ing (helping).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

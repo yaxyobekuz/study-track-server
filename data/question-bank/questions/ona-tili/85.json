@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 85,
+  "topicName": "Gap tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Gapni so'z birikmasidan farqlaydigan asosiy belgi qaysi?",
+      "options": [
+        "kamida ikki mustaqil so'zning mavjudligi",
+        "tugal fikr va kesimlik belgilarining mavjudligi",
+        "tobe va hokim so'zning mavjudligi",
+        "so'zlarning kelishik qo'shimchasi olishi"
+      ],
+      "answer": 1,
+      "explanation": "Gap nisbatan tugal fikr ifodalaydi va unda zamon, shaxs-son, mayl kabi kesimlik belgilari bo'ladi; so'z birikmasi esa faqat narsani yoki harakatni aniqroq nomlaydi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagilardan qaysi biri gap hisoblanadi?",
+      "options": [
+        "oppoq qorga",
+        "oppoq qorda",
+        "oppoq qorni",
+        "Qor oppoq."
+      ],
+      "answer": 3,
+      "explanation": "'Qor oppoq.' — tugal fikr va hukm ifodalaydi, ega (qor) va kesim (oppoq) bor; oppoq qorga, oppoq qorda, oppoq qorni — kelishikdagi so'z birikmalari.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kechqurun bog'da bolalar quvnoq o'ynashdi' gapining grammatik asosini toping.",
+      "options": [
+        "bolalar o'ynashdi",
+        "bog'da o'ynashdi",
+        "quvnoq o'ynashdi",
+        "kechqurun bolalar"
+      ],
+      "answer": 0,
+      "explanation": "Gapning grammatik asosi ega va kesimdan iborat: kim? — bolalar, nima qilishdi? — o'ynashdi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misol gap emas, balki so'z birikmasi?",
+      "options": [
+        "Deraza ochiq.",
+        "Derazani och.",
+        "ochiq derazadan",
+        "Deraza ochildi."
+      ],
+      "answer": 2,
+      "explanation": "'Ochiq derazadan' — kelishikdagi so'z birikmasi, unda hukm va kesimlik belgisi yo'q; boshqalarida tugal fikr bor.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Do'stimning akasi institutda yaxshi o'qiydi' gapining grammatik asosini toping.",
+      "options": [
+        "akasi o'qiydi",
+        "do'stimning akasi",
+        "do'stim o'qiydi",
+        "yaxshi o'qiydi"
+      ],
+      "answer": 0,
+      "explanation": "Grammatik asos — ega va kesim: kim o'qiydi? — akasi; 'do'stimning' egani aniqlab keladi, 'yaxshi' esa kesimga bog'langan ikkinchi darajali bo'lak.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misolda so'z birikmasi gapga aylantirilgan?",
+      "options": [
+        "katta bino → katta binoda",
+        "katta bino → katta binolar",
+        "katta bino → katta binoning",
+        "katta bino → Bino katta."
+      ],
+      "answer": 3,
+      "explanation": "'Bino katta.' da so'zlar ega va kesim munosabatiga kirdi, hukm ifodalandi; boshqa misollarda faqat birikma shakli o'zgargan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ko'chada sariq barglar shamolda uchib yuribdi' gapining grammatik asosi qaysi?",
+      "options": [
+        "sariq barglar",
+        "barglar uchib",
+        "barglar uchib yuribdi",
+        "ko'chada uchib yuribdi"
+      ],
+      "answer": 2,
+      "explanation": "Ega — barglar, kesim — uchib yuribdi (yetakchi va ko'makchi fe'l birgalikda kesim bo'ladi); sariq — egani aniqlab keladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat gaplar berilgan?",
+      "options": [
+        "sovuq havoda. Bahor keldi. Ukam uxladi.",
+        "Havo sovuq. Bahor keldi. Ukam uxladi.",
+        "Havo sovuq. erta bahorda. Ukam uxladi.",
+        "Havo sovuq. Bahor keldi. uxlagan ukamni."
+      ],
+      "answer": 1,
+      "explanation": "B qatordagi har bir misolda ega va kesim bor, tugal fikr ifodalangan; boshqa qatorlarda bittadan kelishikdagi so'z birikmasi (sovuq havoda, erta bahorda, uxlagan ukamni) aralashgan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Gap haqidagi qaysi fikr noto'g'ri?",
+      "options": [
+        "Gap bir so'zdan ham iborat bo'lishi mumkin",
+        "Gap tugallangan ohang bilan aytiladi",
+        "Gapda kesimlik belgilari ifodalanadi",
+        "Gap doimo kamida ikki so'zdan tuziladi"
+      ],
+      "answer": 3,
+      "explanation": "Gap bir so'zdan ham iborat bo'lishi mumkin (masalan, 'Keldim.'), shuning uchun 'doimo kamida ikki so'z' degan fikr xato.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Yangi kitob' birikmasi va 'Kitob yangi.' gapi o'rtasidagi farq to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Birinchisida hukm bildiriladi, ikkinchisida faqat belgi nomlanadi",
+        "Birinchisida belgi nomlanadi, ikkinchisida belgi haqida hukm bildiriladi",
+        "Ikkalasida ham hukm bildirilib, faqat so'z tartibi farq qiladi",
+        "Ikkalasi ham so'z birikmasi, faqat ohangi farq qiladi"
+      ],
+      "answer": 1,
+      "explanation": "So'z birikmasi (yangi kitob) narsani belgisi bilan nomlaydi; gapda (Kitob yangi.) esa kesim orqali belgi haqida hukm ifodalanadi.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

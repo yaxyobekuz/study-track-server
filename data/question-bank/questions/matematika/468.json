@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 468,
+  "topicName": "Erica Meltzer Grammar: Ch 7 Semicolons, Colons & Dashes",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The bakery on Main Street opens at 5 a.m. every ______ bread usually sells out well before noon.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "day, its",
+        "day its",
+        "day; its",
+        "day; and its"
+      ],
+      "answer": 2,
+      "explanation": "Ikki mustaqil gap nuqtali vergul bilan bog'lanadi. Nuqtali vergul + \"and\" — xato; vergul — comma splice.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To make the traditional pastry, the recipe calls for only three ______ butter, and sugar.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "ingredients: flour,",
+        "ingredients; flour,",
+        "ingredients. Flour,",
+        "ingredients flour,"
+      ],
+      "answer": 0,
+      "explanation": "To'liq gapdan keyin ro'yxat ikki nuqta bilan kiritiladi. Nuqtali vergul keyingi qism to'liq gap bo'lishini talab qiladi; nuqta qo'yilsa \"Flour, butter, and sugar\" fragment bo'ladi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the coach, the team's three priorities for the season ______ safety, consistency, and speed.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "are:",
+        "are;",
+        "are—",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "Ikki nuqta faqat to'liq gapdan keyin qo'yiladi; \"are\" kesimidan keyin to'ldiruvchi bevosita keladi, belgi kerak emas.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Atacama Desert—where some weather stations have never recorded a single drop of ______ is one of the driest places on Earth.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "rain,",
+        "rain—",
+        "rain;",
+        "rain"
+      ],
+      "answer": 1,
+      "explanation": "Tire bilan ochilgan kiritma tire bilan yopilishi kerak; vergul bilan aralashtirilmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The mountain trail was officially closed for ______ hikers continued to use it throughout the winter.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "repairs; nevertheless,",
+        "repairs, nevertheless,",
+        "repairs, nevertheless",
+        "repairs nevertheless,"
+      ],
+      "answer": 0,
+      "explanation": "\"nevertheless\" — o'tish so'zi; ikki mustaqil gapni bog'lash uchun undan oldin nuqtali vergul, keyin vergul qo'yiladi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The orchestra's summer tour included concerts in Paris, ______ Italy; and Vienna, Austria.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "France, Rome,",
+        "France; Rome",
+        "France; Rome,",
+        "France: Rome,"
+      ],
+      "answer": 2,
+      "explanation": "Ro'yxat elementlari ichida vergul bo'lsa (shahar, davlat), elementlar nuqtali vergul bilan ajratiladi; shahar va davlat orasida vergul qoladi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After months of testing, the engineers finally identified the cause of the bridge's ______ gusts of wind that matched the structure's natural frequency of vibration.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "swaying;",
+        "swaying:",
+        "swaying, and",
+        "swaying, it was"
+      ],
+      "answer": 1,
+      "explanation": "Keyingi qism — to'liq gap emas, sababni izohlovchi ot birikma; uni ikki nuqta kiritadi. Nuqtali vergul ikkala tomonda to'liq gap talab qiladi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Although the vaccine had already been tested on thousands of ______ regulators requested additional data before approving it.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "volunteers;",
+        "volunteers:",
+        "volunteers—",
+        "volunteers,"
+      ],
+      "answer": 3,
+      "explanation": "\"Although ...\" — ergash gap, to'liq gap emas; nuqtali vergul yoki ikki nuqta undan keyin qo'yilmaydi. Faqat vergul.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The museum's most popular exhibit is also its ______ a single grain of rice inscribed with a 200-word poem.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "smallest;",
+        "smallest, it is",
+        "smallest—",
+        "smallest, which"
+      ],
+      "answer": 2,
+      "explanation": "Tire to'liq gapdan keyin izohlovchi ot birikmani kiritadi. Nuqtali vergul — keyingi qism to'liq gap emas; \"it is\" — comma splice.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The first draft of the novel was nearly 900 pages ______ the editor cut it to fewer than 500 before publication.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "long, but",
+        "long; but",
+        "long but,",
+        "long, but,"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap vergul + \"but\" bilan bog'lanadi; nuqtali vergul FANBOYS bog'lovchisi bilan birga ishlatilmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 7"
+    }
+  ]
+}

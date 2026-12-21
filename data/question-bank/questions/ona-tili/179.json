@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 179,
+  "topicName": "Takrorlash: orfografiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi qo'shma so'zlar to'g'ri yozilgan?",
+      "options": [
+        "kungaboqar, belbog', qo'lyozma",
+        "kunga boqar, belbog', qo'lyozma",
+        "kungaboqar, bel bog', qo'lyozma",
+        "kungaboqar, belbog', qo'l yozma"
+      ],
+      "answer": 0,
+      "explanation": "Bir tushunchani bildiruvchi qo'shma otlar qo'shib yoziladi: kungaboqar, belbog', qo'lyozma.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda imlo xatosi bor?",
+      "options": [
+        "Ota-onamni juda sog'indim.",
+        "Bozordan non-pon olib keldim.",
+        "Uyimiz 3-qavatda joylashgan.",
+        "Bolalar katta katta qadam tashlashdi."
+      ],
+      "answer": 3,
+      "explanation": "Takroriy so'zlar chiziqcha bilan yoziladi: katta-katta; qolgan gaplar to'g'ri yozilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda jo'nalish kelishigi qo'shimchasi barcha so'zlarda to'g'ri yozilgan?",
+      "options": [
+        "qishloqqa, yurakka, bog'qa",
+        "qishloqqa, yurakka, bog'ga",
+        "qishloqqa, yurakga, bog'qa",
+        "qishloqga, yurakka, bog'ga"
+      ],
+      "answer": 1,
+      "explanation": "q bilan tugagan so'zga -qa, k bilan tugaganiga -ka, g' bilan tugaganiga -ga qo'shiladi: qishloqqa, yurakka, bog'ga.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ajratib yozilishi kerak bo'lgan so'z qo'shib yozilgan?",
+      "options": [
+        "Do'stimbilan kinoga bordik.",
+        "Ukam kitobni o'qib bo'ldi.",
+        "Bu sovg'ani sen uchun oldim.",
+        "Men ham siz bilan boraman."
+      ],
+      "answer": 0,
+      "explanation": "«bilan» ko'makchisi ajratib yoziladi: do'stim bilan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda -mi yuklamasi to'g'ri yozilgan?",
+      "options": [
+        "Kitobni o'qidingmi?",
+        "Kitobni o'qiding mi?",
+        "Kitobni-mi o'qiding?",
+        "Kitobni o'qiding-mi?"
+      ],
+      "answer": 0,
+      "explanation": "-mi so'roq yuklamasi o'zidan oldingi so'zga qo'shib yoziladi: o'qidingmi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi atoqli nomda imlo qoidasiga ko'ra har bir so'z bosh harf bilan yoziladi?",
+      "options": [
+        "Xotira va qadrlash kuni",
+        "Mustaqillik kuni",
+        "Oliy Majlis",
+        "Navro'z bayrami"
+      ],
+      "answer": 2,
+      "explanation": "Oliy davlat organi nomida har bir so'z bosh harf bilan yoziladi (Oliy Majlis); bayram nomlarida faqat birinchi so'z bosh harf bilan yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda imlo xatosi yo'q?",
+      "options": [
+        "Biz uyga kech yetibkeldik.",
+        "Onam bozordan olma sotib oldi.",
+        "Do'stim menga xat yozibberdi.",
+        "Ukam buloqdan suv olibkeldi."
+      ],
+      "answer": 1,
+      "explanation": "Ko'makchi fe'lli birikmalar (sotib oldi, olib keldi, yetib keldik, yozib berdi) ajratib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z imlo qoidasiga ko'ra to'g'ri yozilgan?",
+      "options": [
+        "Ahmat",
+        "maktap",
+        "ketdi",
+        "kitop"
+      ],
+      "answer": 2,
+      "explanation": "So'zlar talaffuzga ko'ra emas, imlo qoidasiga ko'ra yoziladi: kitob, maktab, Ahmad, ketdi (aytilishi [ketti] bo'lsa ham).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda sonlar imlosi to'g'ri?",
+      "options": [
+        "o'nbesh, 7-sinf, XXI asr",
+        "o'n besh, 7sinf, XXI-asr",
+        "o'n besh, 7-sinf, XXI-asr",
+        "o'n besh, 7-sinf, XXI asr"
+      ],
+      "answer": 3,
+      "explanation": "Murakkab sonlar ajratib yoziladi (o'n besh); arab raqamli tartib songa chiziqcha qo'yiladi (7-sinf), rim raqamidan keyin qo'yilmaydi (XXI asr).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda sifatdosh qo'shimchasi noto'g'ri yozilgan?",
+      "options": [
+        "chiqqan",
+        "ekkan",
+        "tikgan",
+        "bergan"
+      ],
+      "answer": 2,
+      "explanation": "k bilan tugagan fe'lga -kan qo'shiladi: tik + kan → tikkan; «tikgan» xato.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

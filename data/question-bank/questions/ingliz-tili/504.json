@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 504,
+  "topicName": "The world around you: Being a responsible tourist.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which action is the most responsible when visiting a national park?",
+      "options": [
+        "Pick some of the wild flowers to take home as a souvenir of your visit.",
+        "Stay on the marked paths and take your rubbish with you.",
+        "Feed the wild animals so that you can take photos.",
+        "Carve your name on a tree to remember the trip."
+      ],
+      "answer": 1,
+      "explanation": "Belgilangan yo'llardan yurish va axlatni olib ketish tabiatga zarar yetkazmaydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to take a photo of an elderly woman at a local market. What should a responsible tourist do?",
+      "options": [
+        "Take it quickly before she notices you.",
+        "Take lots of photos and pay her afterwards.",
+        "Ask her permission first and respect her answer.",
+        "Use the zoom so that she doesn't see you."
+      ],
+      "answer": 2,
+      "explanation": "Odamni suratga olishdan oldin ruxsat so'rash — hurmat belgisi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which choice helps the local economy the most?",
+      "options": [
+        "eating at an international fast-food chain",
+        "bringing all your food with you from home",
+        "eating only in your all-inclusive hotel",
+        "eating in a small café run by a local family"
+      ],
+      "answer": 3,
+      "explanation": "Mahalliy oilaviy kafeda sarflangan pul to'g'ridan-to'g'ri jamiyatda qoladi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before visiting a temple, what is the most responsible thing to do?",
+      "options": [
+        "Find out about the dress code and local customs.",
+        "Wear whatever is most comfortable for the beach.",
+        "Plan to take flash photos inside to share online.",
+        "Go during prayers because it is more interesting."
+      ],
+      "answer": 0,
+      "explanation": "Diniy joyga borishdan oldin kiyinish qoidalari va urf-odatlarni bilish — mas'uliyatli sayyoh odati.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A travel guide says: 'Per passenger, trains produce far less CO2 than planes or cars.' Which way of travelling between two cities 300 km apart is the most environmentally friendly?",
+      "options": [
+        "taking a short flight",
+        "renting a car for one person",
+        "taking the train",
+        "hiring a private helicopter"
+      ],
+      "answer": 2,
+      "explanation": "Qo'llanmada poyezd har bir yo'lovchiga eng kam CO2 chiqarishi aytilgan; qolgan variantlar samolyot yoki mashina.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which souvenir is the most responsible to buy?",
+      "options": [
+        "a piece of coral taken from the sea",
+        "a small statue carved from ivory",
+        "a cheap imported plastic toy",
+        "a handmade bag made by a local artist"
+      ],
+      "answer": 3,
+      "explanation": "Mahalliy hunarmand mahsuloti iqtisodiyotga yordam beradi; marjon va fil suyagi tabiatga zarar, import plastik mahalliy aholiga foyda bermaydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your favourite city is overcrowded in summer and local people are protesting. Which plan is the most responsible?",
+      "options": [
+        "Go in a quieter season and stay somewhere locally owned.",
+        "Visit in August, when the weather is at its best.",
+        "Visit for just one day as part of a large cruise ship tour.",
+        "Stay in a big chain hotel next to the main square."
+      ],
+      "answer": 0,
+      "explanation": "Gavjum bo'lmagan mavsumda borish va mahalliy turar joy tanlash olomon bosimini kamaytiradi va pulni jamiyatda qoldiradi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about responsible tourism is the most accurate?",
+      "options": [
+        "It means that you should never travel abroad at all.",
+        "It means enjoying a place while respecting its people.",
+        "It means only visiting places with no other tourists.",
+        "It means spending as little money locally as possible."
+      ],
+      "answer": 1,
+      "explanation": "Mas'uliyatli turizm — sayohatdan voz kechish emas, balki joy aholisi va tabiatini hurmat qilgan holda sayohat qilish.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A local guide offers to take you to see wild dolphins and promises you can swim with them and touch them. What should you do?",
+      "options": [
+        "Accept, because touching dolphins helps them trust people.",
+        "Accept, but feed them fish so that they come closer.",
+        "Go alone at night so no other tourists disturb them.",
+        "Choose a tour that keeps a safe distance from the animals."
+      ],
+      "answer": 3,
+      "explanation": "Yovvoyi hayvonlarga tegish va boqish ularga zarar; xavfsiz masofa saqlaydigan tur — mas'uliyatli tanlov.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are staying in a village where fresh water is scarce. Which behaviour is the most responsible?",
+      "options": [
+        "Take short showers and don't waste drinking water.",
+        "Ask the hotel to refill the swimming pool more often.",
+        "Leave the tap running while you brush your teeth.",
+        "Ask for clean towels and sheets every single day."
+      ],
+      "answer": 0,
+      "explanation": "Suv tanqis joyda suvni tejash — qisqa dush va isrof qilmaslik — eng mas'uliyatli xulq.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

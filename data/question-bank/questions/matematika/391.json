@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 391,
+  "topicName": "Kombinatorika va ehtimollar nazariyasi. To'plam",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "0, 1, 2, 3, 4, 5 raqamlaridan raqamlari takrorlanmaydigan nechta uch xonali son tuzish mumkin?",
+      "options": [
+        "120",
+        "100",
+        "80",
+        "180"
+      ],
+      "answer": 1,
+      "explanation": "Birinchi raqam 0 bo'lmaydi: 5 usul, keyingilari 5 va 4 usul; 5 · 5 · 4 = 100.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "10 kishilik guruhdan 3 kishilik komissiyani necha usulda tanlash mumkin?",
+      "options": [
+        "210",
+        "720",
+        "30",
+        "120"
+      ],
+      "answer": 3,
+      "explanation": "Tartib muhim emas: C(10, 3) = 10 · 9 · 8 / 6 = 120.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikkita o'yin soqqasi tashlandi. Tushgan ochkolar ko'paytmasi 12 ga teng bo'lish ehtimolini toping.",
+      "options": [
+        "1/9",
+        "1/6",
+        "1/12",
+        "5/36"
+      ],
+      "answer": 0,
+      "explanation": "Qulay hollar: (2;6), (6;2), (3;4), (4;3) — 4 ta; jami 36 hol. P = 4/36 = 1/9.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sinfdagi 40 o'quvchidan 25 tasi ingliz tilini, 18 tasi nemis tilini, 7 tasi ikkala tilni ham biladi. Bu tillardan birortasini ham bilmaydigan o'quvchilar nechta?",
+      "options": [
+        "6",
+        "11",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "|A ∪ B| = 25 + 18 − 7 = 36; 40 − 36 = 4.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qutida 5 ta oq va 3 ta qora shar bor. Tavakkaliga bir yo'la 2 ta shar olindi. Ikkalasi ham oq bo'lish ehtimolini toping.",
+      "options": [
+        "5/28",
+        "5/8",
+        "5/14",
+        "25/64"
+      ],
+      "answer": 2,
+      "explanation": "P = C(5, 2) / C(8, 2) = 10/28 = 5/14.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"BANAN\" so'zidagi harflarning o'rnini almashtirib nechta turli harflar ketma-ketligini hosil qilish mumkin?",
+      "options": [
+        "30",
+        "120",
+        "60",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Takrorli o'rin almashtirish: A va N ikki martadan; 5! / (2! · 2!) = 30.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A = {x ∈ Z | x^2 < 10} va B = {x ∈ N | x ≤ 4} to'plamlar berilgan. A ∪ B to'plam nechta elementdan iborat?",
+      "options": [
+        "11",
+        "7",
+        "4",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "A = {−3; −2; −1; 0; 1; 2; 3}, B = {1; 2; 3; 4}; A ∪ B = {−3; …; 4} — 8 ta element.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "6 kishi dumaloq stol atrofida o'tirmoqchi. Ikki aniq kishi yonma-yon o'tiradigan nechta turli joylashuv bor (aylanish bo'yicha bir xillar bitta deb hisoblanadi)?",
+      "options": [
+        "240",
+        "48",
+        "120",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Ikki kishini bitta blok deb olamiz: 5 ta obyekt aylanada (5 − 1)! = 24 usulda, blok ichida 2 usul; 24 · 2 = 48.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mergan nishonga 0,7 ehtimol bilan tegadi. U 3 marta o'q uzganda nishonga kamida bir marta tegish ehtimolini toping.",
+      "options": [
+        "0,973",
+        "0,441",
+        "0,9",
+        "0,343"
+      ],
+      "answer": 0,
+      "explanation": "Qarama-qarshi hodisa — uch marta ham tegmaslik: 0,3^3 = 0,027. P = 1 − 0,027 = 0,973.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1 dan 100 gacha bo'lgan natural sonlardan tavakkaliga bittasi tanlandi. Uning 3 ga yoki 5 ga bo'linish ehtimolini toping.",
+      "options": [
+        "0,5",
+        "0,53",
+        "0,47",
+        "0,41"
+      ],
+      "answer": 2,
+      "explanation": "3 ga karralilar 33 ta, 5 ga 20 ta, 15 ga 6 ta; 33 + 20 − 6 = 47, P = 47/100.",
+      "source": "IDC_MS"
+    }
+  ]
+}

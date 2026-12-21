@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 62,
+  "topicName": "Takrorlash: Fe'l",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat majhul nisbatdagi fe'llar berilgan?",
+      "options": [
+        "yuvindi, kiyindi, yasandi",
+        "yozishdi, kulishdi, so'zlashdi",
+        "yozildi, o'qildi, aytildi",
+        "yozdirdi, o'qitdi, kuldirdi"
+      ],
+      "answer": 2,
+      "explanation": "-il qo'shimchasi bilan yasalgan yozildi, o'qildi, aytildi — majhul nisbat; boshqalari o'zlik, birgalik va orttirma nisbatlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ravishdosh qatnashgan gapni toping.",
+      "options": [
+        "O'qigan kitobini kutubxonaga qaytardi.",
+        "Kitob o'qish insonni boyitadi.",
+        "Kitob o'qiyotgan bola jim o'tirardi.",
+        "Kitobni o'qib, xulosa chiqardi."
+      ],
+      "answer": 3,
+      "explanation": "O'qib — -ib qo'shimchali ravishdosh; o'qigan, o'qiyotgan — sifatdosh, o'qish — harakat nomi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Yozdirilmadi' fe'lida qaysi shakllar tartib bilan qo'llangan?",
+      "options": [
+        "majhul nisbat, orttirma nisbat, bo'lishsizlik, hozirgi zamon",
+        "orttirma nisbat, majhul nisbat, bo'lishsizlik, o'tgan zamon",
+        "orttirma nisbat, o'zlik nisbat, bo'lishsizlik, o'tgan zamon",
+        "birgalik nisbat, majhul nisbat, bo'lishsizlik, kelasi zamon"
+      ],
+      "answer": 1,
+      "explanation": "yoz + dir (orttirma) + il (majhul) + ma (bo'lishsizlik) + di (o'tgan zamon).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l qo'shma fe'l hisoblanadi?",
+      "options": [
+        "yordamlashmoq",
+        "bormoq-kelmoq",
+        "yordam bermoq",
+        "o'qimoq"
+      ],
+      "answer": 2,
+      "explanation": "Yordam bermoq ikki so'zdan tuzilgan bir harakatni bildiradi — qo'shma fe'l; bormoq-kelmoq juft fe'l, qolganlari sodda.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda harakat nomi ega vazifasida kelgan?",
+      "options": [
+        "Sport bilan shug'ullanish sog'liqni mustahkamlaydi.",
+        "U chizmachilikni o'rganishni xohlaydi.",
+        "Biz dam olish uchun tog'ga chiqdik.",
+        "Uning orzusi — shifokor bo'lish."
+      ],
+      "answer": 0,
+      "explanation": "Shug'ullanish — nima mustahkamlaydi? so'rog'iga javob bo'lib, ega; boshqalarida harakat nomi to'ldiruvchi, hol va kesim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda -ma qo'shimchasi bo'lishsizlik ma'nosini bildiradi?",
+      "options": [
+        "tikma",
+        "qazilma",
+        "yozma",
+        "kelmadi"
+      ],
+      "answer": 3,
+      "explanation": "Kelmadi — kel + ma (bo'lishsizlik) + di; tikma, qazilma, yozma so'zlaridagi -ma esa fe'ldan ot/sifat yasovchi qo'shimcha.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'qidingiz' fe'lidagi shaxs-son qo'shimchasi to'g'ri tahlil qilingan qatorni toping.",
+      "options": [
+        "-ngiz — I shaxs ko'plik",
+        "-ngiz — III shaxs ko'plik",
+        "-ngiz — II shaxs ko'plik",
+        "-ngiz — II shaxs birlik"
+      ],
+      "answer": 2,
+      "explanation": "o'qi + di (o'tgan zamon) + ngiz (II shaxs ko'plik, hurmat).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha fe'llar buyruq-istak maylida?",
+      "options": [
+        "borsam, borsang, borsa",
+        "boray, borgin, borsin",
+        "bormoqchiman, boray, borsin",
+        "bordim, boray, borsin"
+      ],
+      "answer": 1,
+      "explanation": "-ay, -gin, -sin — buyruq-istak mayli qo'shimchalari; -sa shart mayli, -moqchi maqsad, -di o'tgan zamon.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda fe'l hozirgi zamonda qo'llangan?",
+      "options": [
+        "Ukam hozir dars tayyorlayapti.",
+        "Ukam kecha dars tayyorladi.",
+        "Ukam dars tayyorlagan edi.",
+        "Ukam dars tayyorlamoqchi."
+      ],
+      "answer": 0,
+      "explanation": "-yap(ti) — hozirgi zamon qo'shimchasi; qolganlari o'tgan zamon va maqsad shakllari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda ravishdosh, sifatdosh va harakat nomi aynan shu tartibda berilgan?",
+      "options": [
+        "kulgan, kulib, kulish",
+        "kulib, kulgan, kulish",
+        "kulish, kulgan, kulib",
+        "kulib, kulish, kulgan"
+      ],
+      "answer": 1,
+      "explanation": "-ib — ravishdosh, -gan — sifatdosh, -ish — harakat nomi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

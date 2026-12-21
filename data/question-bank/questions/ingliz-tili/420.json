@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 420,
+  "topicName": "Tinglash: Sustainable energy (video); Reducing your carbon and water footprint.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is \"sustainable energy\"?",
+      "options": [
+        "energy that is only produced in very large power stations",
+        "energy from coal and oil that is cheap to produce",
+        "energy from sources that won't run out and do less harm",
+        "energy that people save by staying at home all day"
+      ],
+      "answer": 2,
+      "explanation": "Sustainable energy — tugamaydigan va atrof-muhitga kamroq zarar beradigan manbalardan olinadigan energiya.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what a speaker says.\n\"At one school, special tiles in the corridor turn students' footsteps into electricity. The more students walk on them, the more energy the floor produces.\"\nWhich statement is TRUE?",
+      "options": [
+        "A busy corridor produces more electricity.",
+        "The tiles only work when students run very fast.",
+        "The floor uses a lot of electricity.",
+        "The tiles are in every classroom."
+      ],
+      "answer": 0,
+      "explanation": "\"Qancha ko'p yurishsa, shuncha ko'p energiya\" — gavjum yo'lak ko'proq elektr beradi.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a speaker says.\n\"The inventor got the idea while watching crowds moving through a busy train station. His tiles were then tested at a school in England.\"\nWhich statement is NOT GIVEN?",
+      "options": [
+        "The inventor watched people at a station.",
+        "The tiles were tested at a school.",
+        "The idea came from a school project.",
+        "The tiles are cheap to buy and install."
+      ],
+      "answer": 3,
+      "explanation": "Narx haqida hech narsa aytilmagan (Not Given); g'oya maktab loyihasidan emas, vokzaldan kelgan (False).",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student says: \"We now have two boxes in every classroom — one for paper we recycle and one for paper we can use again for notes.\"\nWhich statement is TRUE?",
+      "options": [
+        "All old paper is thrown away.",
+        "Students can use some old paper again.",
+        "There is one box for the school.",
+        "Students can't recycle paper."
+      ],
+      "answer": 1,
+      "explanation": "Bir quti qayta foydalaniladigan (reuse) qog'oz uchun — eski qog'ozdan yana foydalanish mumkin.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: \"In the past, nobody remembered to switch the lights off at the end of the day. Now one student in each class is responsible for doing it.\"\nWhat can we infer?",
+      "options": [
+        "The school has removed the lights from most classrooms.",
+        "Students now stay at school until late in the evening.",
+        "The school has found a simple way to stop wasting electricity.",
+        "Teachers have always switched off the lights themselves."
+      ],
+      "answer": 2,
+      "explanation": "Har sinfda mas'ul o'quvchi tayinlash — elektr isrofini to'xtatishning oddiy yo'li.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence from a science programme: \"With this technology, people can even ___ electricity by dancing.\"",
+      "options": [
+        "consume",
+        "generate",
+        "recycle",
+        "transport"
+      ],
+      "answer": 1,
+      "explanation": "Raqs orqali elektr ishlab chiqarish — generate (produce).",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a speaker says.\n\"Our school put solar panels on the roof. In summer they produce more electricity than we need, but in winter we still have to buy some.\"\nWhich statement is TRUE?",
+      "options": [
+        "The panels produce enough electricity all year round.",
+        "The school buys more electricity in summer than winter.",
+        "The panels only work during the winter months.",
+        "The school still needs other electricity for part of the year."
+      ],
+      "answer": 3,
+      "explanation": "Qishda baribir elektr sotib olishadi — demak yil bo'yi to'liq mustaqil emas.",
+      "source": "Gateway 2nd ed. B1 SB p.76"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student suggests: \"Turn off the tap while you brush your teeth.\" Which footprint does this idea mainly reduce?",
+      "options": [
+        "your primary water footprint",
+        "your secondary water footprint",
+        "your secondary carbon footprint",
+        "your primary carbon footprint"
+      ],
+      "answer": 0,
+      "explanation": "Tish yuvishda bevosita ishlatilgan suv — primary water footprint.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: \"Making paper uses a lot of water and energy, so when we recycle paper, we help in two ways.\"\nWhat does the student mean?",
+      "options": [
+        "Recycling paper uses much more water than making new paper does.",
+        "Recycling paper reduces both our water and carbon footprints.",
+        "Paper is the only material schools should recycle.",
+        "Energy is more important than water in factories."
+      ],
+      "answer": 1,
+      "explanation": "Qog'oz ishlab chiqarishga suv ham, energiya ham ketadi — qayta ishlash ikkala izni kamaytiradi.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You have to complete sentences with one or two words while listening. What should you do BEFORE you listen?",
+      "options": [
+        "Write long answers so that you don't miss anything.",
+        "Leave the gaps empty until the whole recording has completely finished.",
+        "Try to write down every word the speakers say.",
+        "Read the sentences and predict what kind of word is missing."
+      ],
+      "answer": 3,
+      "explanation": "Oldindan gaplarni o'qib, tushib qolgan so'z turini (son, ot...) taxmin qilish kerak.",
+      "source": "Gateway 2nd ed. B1 SB p.75"
+    }
+  ]
+}

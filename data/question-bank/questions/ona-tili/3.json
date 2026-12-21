@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 3,
+  "topicName": "Ma'no ko'chishi: metafora",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada metafora asosida ma'no ko'chishi yuz bergan?",
+      "options": [
+        "ko'ylak etagi",
+        "baland tog'",
+        "tog' yo'li",
+        "tog' etagi"
+      ],
+      "answer": 3,
+      "explanation": "Kiyim etagiga o'xshashligi uchun tog'ning quyi qismi 'etak' deb atalgan — metafora; 'ko'ylak etagi' da so'z o'z ma'nosida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bu odam – asl tulki' gapida 'tulki' so'zining ma'no ko'chishi nimaga asoslangan?",
+      "options": [
+        "shakl o'xshashligi",
+        "rang o'xshashligi",
+        "xususiyat (ayyorlik) o'xshashligi",
+        "o'rin (joylashuv) o'xshashligi"
+      ],
+      "answer": 2,
+      "explanation": "Odam tulkiga tashqi ko'rinishi emas, ayyorlik xususiyati bilan o'xshatilgan — xususiyat o'xshashligiga asoslangan metafora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi metafora narsalarning tashqi belgisi (shakli va joylashuvi) o'xshashligiga asoslangan?",
+      "options": [
+        "qozonning qulog'i",
+        "tosh yurak",
+        "oltin qo'llar",
+        "shirin so'z"
+      ],
+      "answer": 0,
+      "explanation": "Qozonning tutqichi shakli va yon tomonda joylashuvi bilan quloqqa o'xshaydi — tashqi belgi o'xshashligi; qolganlari (tosh yurak, oltin qo'llar, shirin so'z) xususiyat yoki belgi o'xshashligiga asoslangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi gaplar yangi oy haqida. Qaysi birida o'xshatish emas, balki metafora qo'llangan?",
+      "options": [
+        "Oy o'roqdek egilib turardi.",
+        "Osmonda kumush o'roq ko'rindi.",
+        "Oy o'roq kabi ingichka edi.",
+        "Oy xuddi o'roq singari yaltirardi."
+      ],
+      "answer": 1,
+      "explanation": "Metaforada o'xshatish vositalari (-dek, kabi, singari) bo'lmaydi: oy to'g'ridan-to'g'ri 'kumush o'roq' deb atalgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda metafora qo'llangan?",
+      "options": [
+        "Yigit og'ir toshni ko'tardi.",
+        "Bu odamning yuragi tosh ekan.",
+        "Uning yuragi tez-tez urardi.",
+        "Tosh yo'l chetida yotardi."
+      ],
+      "answer": 1,
+      "explanation": "'Yuragi tosh' — toshning qattiqligi shafqatsizlikka ko'chirilgan, metafora; qolganlarida so'zlar o'z ma'nosida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha birikmalar metafora asosida hosil bo'lgan?",
+      "options": [
+        "igna ko'zi, ko'z yoshi, tog' bag'ri",
+        "qozon qulog'i, quloq og'rig'i, tog' etagi",
+        "arra tishi, tish cho'tkasi, egar qoshi",
+        "igna ko'zi, egar qoshi, tog' etagi"
+      ],
+      "answer": 3,
+      "explanation": "Igna ko'zi, egar qoshi, tog' etagi — barchasi o'xshashlik asosida ko'chgan; boshqa qatorlarda 'ko'z yoshi', 'quloq og'rig'i', 'tish cho'tkasi' o'z ma'nosida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi metaforalardan qaysi biri inson a'zosi nomining jonsiz narsaga ko'chishidan hosil bo'lmagan?",
+      "options": [
+        "sahna yulduzi",
+        "tog' bag'ri",
+        "choynakning burni",
+        "stolning oyog'i"
+      ],
+      "answer": 0,
+      "explanation": "'Sahna yulduzi' da osmon jismi nomi mashhur kishiga ko'chgan; bag'ir, burun, oyoq esa inson a'zolari nomlari bo'lib, tog', choynak, stolga ko'chgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'oltin' so'zi metafora sifatida qo'llangan?",
+      "options": [
+        "Do'kondan oltin uzuk sotib oldi.",
+        "Bu konda oltin qazib olinadi.",
+        "Oltin qo'lli usta eshikni bir kunda yasadi.",
+        "Bozorda oltin narxi oshdi."
+      ],
+      "answer": 2,
+      "explanation": "'Oltin qo'lli' — qimmatli, mohir ma'nosida, oltinning qadri ustaga ko'chirilgan; qolganlarida oltin — metall.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda hayvon nomi kishiga nisbatan metafora sifatida qo'llanib, ijobiy baho ifodalagan?",
+      "options": [
+        "U jangda haqiqiy sher edi.",
+        "Bu bola – quyon, har narsadan qo'rqadi.",
+        "Uning ilondek tili zahar sochadi.",
+        "Bu tulki hammani aldab ketdi."
+      ],
+      "answer": 0,
+      "explanation": "'Sher' — jasur kishi, ijobiy baho beruvchi metafora; 'quyon' va 'tulki' — salbiy baho, 'ilondek' esa -dek bilan qo'llangan o'xshatish.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi gaplarning nechtasida metafora bor? 1) Igna ko'zidan ip o'tkazdi. 2) Changdan ko'zi qizarib ketdi. 3) Bu qizaloq – mening quyoshim. 4) Oy o'roqdek egilib turardi. 5) Uning yuragi tosh ekan.",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "answer": 1,
+      "explanation": "1, 3, 5-gaplarda metafora bor; 2-gapda 'ko'z' o'z ma'nosida, 4-gapda '-dek' bilan o'xshatish qo'llangan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

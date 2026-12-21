@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 9,
+  "topicName": "So'z turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z juft so'z?",
+      "options": [
+        "katta-katta",
+        "belbog'",
+        "bolalar",
+        "ota-ona"
+      ],
+      "answer": 3,
+      "explanation": "Ota-ona — ikki xil, ma'nosi bog'liq so'zning juftlashuvi; katta-katta takroriy, belbog' qo'shma so'z.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda takroriy so'z qatnashgan?",
+      "options": [
+        "Bozordan turli meva-cheva sotib oldik.",
+        "Bolalar qator-qator bo'lib turishdi.",
+        "Dalada kungaboqar gulladi.",
+        "Ukam darsini tayyorladi."
+      ],
+      "answer": 1,
+      "explanation": "«Qator-qator» — bir so'zning aynan takroridan hosil bo'lgan; «meva-cheva» juft so'z.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda qo'shma so'z qatnashgan?",
+      "options": [
+        "Bolalar hovlida o'ynashdi.",
+        "Mehmonlar ayvonda choy ichishdi.",
+        "Bozorda qo'ziqorin sotishyapti.",
+        "Daftarlar stol ustida turibdi."
+      ],
+      "answer": 2,
+      "explanation": "Qo'ziqorin — qo'zi va qorin o'zaklari qo'shilib, yangi narsa nomini bildirgan qo'shma so'z.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Juft so'zni takroriy so'zdan farqlovchi belgi qaysi?",
+      "options": [
+        "juft so'z ikki xil so'zdan, takroriy so'z bir so'z takroridan tuziladi",
+        "juft so'z qo'shib, takroriy so'z esa doim ajratib yoziladi",
+        "takroriy so'z faqat harakat bildiruvchi so'zlardan, juft so'z esa otlardan hosil bo'ladi",
+        "juft so'zning ikkinchi qismi hamisha ma'nosiz bo'ladi"
+      ],
+      "answer": 0,
+      "explanation": "Ota-ona — ikki xil so'z (juft), sekin-sekin — bir so'z takrori (takroriy).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat juft so'zlar berilgan?",
+      "options": [
+        "oq-oq, kecha-kunduz, aka-uka",
+        "katta-kichik, sekin-sekin, el-yurt",
+        "achchiq-chuchuk, kiyim-kechak, oldi-orqa",
+        "tog'-tosh, kunbotar, ota-ona"
+      ],
+      "answer": 2,
+      "explanation": "Boshqa qatorlarda takroriy (oq-oq, sekin-sekin) yoki qo'shma (kunbotar) so'z aralashgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z tuzilishiga ko'ra sodda so'z hisoblanadi?",
+      "options": [
+        "kitobxon",
+        "yer-ko'k",
+        "ko'zoynak",
+        "baland-baland"
+      ],
+      "answer": 0,
+      "explanation": "Kitobxon — bitta o'zak va yasovchi qo'shimchadan iborat sodda yasama so'z; ko'zoynakda ikki o'zak bor (qo'shma).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kecha-kunduz» so'zi tuzilishiga ko'ra qanday so'z?",
+      "options": [
+        "bir so'zning takroridan tuzilgan takroriy so'z",
+        "zid ma'noli so'zlardan tuzilgan juft so'z",
+        "ikki o'zak qo'shilgan qo'shma so'z",
+        "ma'nodosh so'zlardan tuzilgan juft so'z"
+      ],
+      "answer": 1,
+      "explanation": "Kecha va kunduz — qarama-qarshi ma'noli ikki xil so'z, ular juftlashib umumlashgan ma'no beradi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda takroriy so'z qatnashmagan?",
+      "options": [
+        "Kimdir eshikni taq-taq taqillatdi.",
+        "Uyma-uy yurib, hammaga xabar berdik.",
+        "Asta-asta qorong'i tushdi.",
+        "Ko'cha-ko'yda odamlar ko'p edi."
+      ],
+      "answer": 3,
+      "explanation": "«Ko'cha-ko'y» — ikki xil qismdan tuzilgan juft so'z; taq-taq, uyma-uy, asta-asta — takroriy so'zlar.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Belbog'» so'zi qanday tuzilgan?",
+      "options": [
+        "bir o'zakning takrorlanishidan",
+        "ikki o'zakning qo'shilishidan",
+        "o'zak va yasovchi qo'shimchadan",
+        "ikki xil so'zning juftlashuvidan"
+      ],
+      "answer": 1,
+      "explanation": "Belbog' — bel va bog' o'zaklari qo'shilib, bitta yangi ma'no bildirgan qo'shma so'z.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda so'zlar tartib bilan sodda, qo'shma, juft, takroriy so'zlar sifatida berilgan?",
+      "options": [
+        "belbog', bilimdon, ming-ming, o'yin-kulgi",
+        "bilimdon, o'yin-kulgi, belbog', ming-ming",
+        "bilimdon, belbog', o'yin-kulgi, ming-ming",
+        "o'yin-kulgi, belbog', bilimdon, ming-ming"
+      ],
+      "answer": 2,
+      "explanation": "Bilimdon — sodda, belbog' — qo'shma, o'yin-kulgi — juft, ming-ming — takroriy so'z.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

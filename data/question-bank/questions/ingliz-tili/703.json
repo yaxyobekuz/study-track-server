@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 703,
+  "topicName": "Yozish: A for-and-against essay; A healthy eating campaign. | Exam success: For-and-against and opinion essays.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a for-and-against essay, where does the writer usually give their own opinion?",
+      "options": [
+        "In the conclusion",
+        "In the introduction",
+        "In every paragraph",
+        "In the title"
+      ],
+      "answer": 0,
+      "explanation": "For-and-against inshoda ikki tomon xolis beriladi, muallif fikri xulosada aytiladi.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which linker introduces an opposing argument?",
+      "options": [
+        "As well as this,",
+        "In addition to this,",
+        "On the other hand,",
+        "What is more,"
+      ],
+      "answer": 2,
+      "explanation": "On the other hand — qarama-qarshi fikrga o'tish; qolganlari qo'shimcha dalil qo'shadi.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best topic sentence for a paragraph giving arguments FOR making school sport compulsory?",
+      "options": [
+        "On the other hand, some students really hate sport.",
+        "Compulsory sport benefits students in several ways.",
+        "In conclusion, I believe sport is important for us.",
+        "Many people disagree with compulsory sport."
+      ],
+      "answer": 1,
+      "explanation": "'Foyda' paragrafining mavzu gapi tarafdorlik dalillarini e'lon qiladi; qolganlari qarshi paragraf yoki xulosaga xos.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the main difference between an opinion essay and a for-and-against essay?",
+      "options": [
+        "An opinion essay never includes a conclusion.",
+        "A for-and-against essay uses informal language.",
+        "An opinion essay can only give arguments against.",
+        "Only the opinion essay states the writer's view from the start."
+      ],
+      "answer": 3,
+      "explanation": "Opinion essayda fikr kirishdayoq aytiladi; for-and-against da ikki tomon beriladi va fikr oxirida.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a healthy eating campaign leaflet?",
+      "options": [
+        "Imperatives: 'Swap fizzy drinks for water!'",
+        "Long paragraphs with no headings",
+        "A formal greeting like 'Dear Sir or Madam'",
+        "Detailed statistics in long tables"
+      ],
+      "answer": 0,
+      "explanation": "Kampaniya varaqasi buyruq mayli, qisqa shiorlar va sarlavhalardan foydalanadi.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Despite it is expensive, organic food is popular.",
+        "Although being expensive, organic food is popular.",
+        "In spite expensive, organic food is popular.",
+        "Despite being expensive, organic food is popular."
+      ],
+      "answer": 3,
+      "explanation": "Despite dan keyin ot yoki -ing keladi; although dan keyin to'liq gap, 'in spite' esa 'of' talab qiladi.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most appropriate for a for-and-against essay?",
+      "options": [
+        "Loads of people reckon fast food is totally awful, to be honest.",
+        "It is often argued that fast food should be taxed.",
+        "I totally hate burgers, they're gross!",
+        "Fast food is, like, really bad for you."
+      ],
+      "answer": 1,
+      "explanation": "Insho rasmiy, shaxssiz uslubda yoziladi ('It is often argued that ...').",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the parts of a for-and-against essay in order: A) conclusion with opinion, B) arguments against, C) introduction, D) arguments for.",
+      "options": [
+        "C – A – D – B",
+        "D – B – C – A",
+        "C – D – B – A",
+        "A – D – B – C"
+      ],
+      "answer": 2,
+      "explanation": "Kirish → tarafdor dalillar → qarshi dalillar → fikr bilan xulosa.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sports drinks provide energy. ___, they contain a lot of sugar.",
+      "options": [
+        "Moreover",
+        "Therefore",
+        "For example",
+        "However"
+      ],
+      "answer": 3,
+      "explanation": "Keyingi gap foydaga zid kamchilikni aytadi — zidlik bog'lovchisi However.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which introduction suits an OPINION essay on 'Should junk food be banned in schools?'",
+      "options": [
+        "I firmly believe that junk food should be banned in schools.",
+        "This essay will look at arguments for and against a ban.",
+        "Dear Head Teacher, I am writing about the school canteen.",
+        "Ban junk food now! Eat fresh, feel great!"
+      ],
+      "answer": 0,
+      "explanation": "Opinion essay kirishida muallif pozitsiyasi aniq aytiladi; boshqalari for-and-against, xat va kampaniya uslubi.",
+      "source": "Gateway B2, Unit 6 Writing (mavzu nomi asosida)"
+    }
+  ]
+}

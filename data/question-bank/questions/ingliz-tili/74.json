@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 74,
+  "topicName": "Yozish: A personal profile; Presenting statistics.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A personal profile has three paragraphs: (a) hobbies and interests, (b) name, age and where you are from, (c) family. What is the best order?",
+      "options": [
+        "a, b, c",
+        "c, a, b",
+        "a, c, b",
+        "b, c, a"
+      ],
+      "answer": 3,
+      "explanation": "Profil asosiy ma'lumot (ism, yosh, qayerdan) bilan boshlanadi, keyin oila, so'ng qiziqishlar.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which words need a capital letter? \"i'm from brazil and i speak portuguese.\"",
+      "options": [
+        "I'm, Brazil",
+        "I'm, Brazil, I, Portuguese",
+        "Brazil, Portuguese",
+        "I'm, I, Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Ingliz tilida 'I' olmoshi, davlat va til nomlari doim bosh harf bilan yoziladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've got two brothers, ___ I haven't got a sister.",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "or"
+      ],
+      "answer": 2,
+      "explanation": "Qarama-qarshi ma'lumot (bor - yo'q) 'but' bilan bog'lanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "12 out of 24 students in our class play a sport. Which sentence presents this correctly?",
+      "options": [
+        "Half of the students in our class play a sport.",
+        "Most of the students in our class play a sport.",
+        "A quarter of the students in our class play a sport.",
+        "All of the students in our class play a sport."
+      ],
+      "answer": 0,
+      "explanation": "12/24 = 1/2 = half.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best first sentence for a report on a class survey?",
+      "options": [
+        "We asked 25 students in our class about their free time.",
+        "Football is the best sport in the world.",
+        "I think surveys are very boring.",
+        "Thank you very much for reading this."
+      ],
+      "answer": 0,
+      "explanation": "Statistika matni so'rovnoma kimga va nima haqida o'tkazilganini aytish bilan boshlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Shes my sister and shes eleven.",
+        "She'is my sister and she'is eleven.",
+        "She's my sister and she's eleven.",
+        "She s my sister and she s eleven."
+      ],
+      "answer": 2,
+      "explanation": "She is qisqartmasi - she's (apostrof 'i' o'rnida).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which part of this profile needs correcting? \"My name is Tom. I'm 13 years. I'm from Leeds, in England.\"",
+      "options": [
+        "My name is Tom.",
+        "I'm 13 years.",
+        "I'm from Leeds,",
+        "in England."
+      ],
+      "answer": 1,
+      "explanation": "Yosh: I'm 13 yoki I'm 13 years old - 'years' o'zi yolg'iz ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "8 out of 10 students have got a phone, but only 1 in 10 has got a tablet. Which sentence presents this best?",
+      "options": [
+        "Half of the students have got a phone, but few have got a tablet.",
+        "All the students have got a phone, but few have got a tablet.",
+        "Most students have got a tablet, but very few have got a phone.",
+        "Most students have got a phone, but very few have got a tablet."
+      ],
+      "answer": 3,
+      "explanation": "80% - most, 10% - very few.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Join the sentences best: \"My dad is a doctor. My mum is a teacher.\"",
+      "options": [
+        "My dad is a doctor but my mum is a teacher too.",
+        "My dad and my mum is a doctor and a teacher.",
+        "My dad is a doctor and my mum is a teacher.",
+        "My dad is a doctor, my mum is teacher."
+      ],
+      "answer": 2,
+      "explanation": "Ikki ma'lumot 'and' bilan bog'lanadi; boshqalarida grammatik xato bor (is/are, a teacher, too + but).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "We asked 20 students. 15 like pop music. Which sentence is correct?",
+      "options": [
+        "Seventy-five per cent of the students like pop music.",
+        "Fifteen per cent of the students like pop music.",
+        "Twenty per cent of the students like pop music.",
+        "A quarter of the students like pop music."
+      ],
+      "answer": 0,
+      "explanation": "15/20 = 0,75 = 75%.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

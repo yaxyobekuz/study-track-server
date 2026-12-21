@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 133,
+  "topicName": "O'qish: Text message conversation (video); Special offers; A short note – 2. | Exam success: Matching notices and prompt sentences.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Notice: \"SALE – All jackets half price this weekend.\" Which sentence matches?",
+      "options": [
+        "Jackets are free for everyone this weekend.",
+        "Jackets cost double the price at the weekend.",
+        "The shop sells only jackets this weekend.",
+        "On Saturday jackets cost 50% of the normal price."
+      ],
+      "answer": 3,
+      "explanation": "Half price — narxning yarmi, ya'ni 50%.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Notice: \"T-shirts: buy one, get one free.\" Which sentence matches?",
+      "options": [
+        "Two T-shirts cost twice the price.",
+        "You pay for one T-shirt and get two.",
+        "T-shirts are free for everyone today.",
+        "You can buy only one T-shirt here."
+      ],
+      "answer": 1,
+      "explanation": "Bittasini sotib olsangiz, yana bittasi tekin beriladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Notice on a shop door: \"Closed for lunch 1–2 pm.\" Which sentence matches?",
+      "options": [
+        "The shop closes at 2 pm every day.",
+        "The shop sells lunch from one to two.",
+        "You can't go into the shop at half past one.",
+        "The shop opens at one o'clock."
+      ],
+      "answer": 2,
+      "explanation": "Do'kon 13:00 dan 14:00 gacha yopiq, 13:30 ham shu oraliqda.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Hi Mum! I'm at the shopping centre with Lola. Can u pick me up at 6? x\" What does the girl want?",
+      "options": [
+        "To go shopping with her mum later.",
+        "To meet Lola at the centre at six.",
+        "Her mum to drive her home at six.",
+        "Some money from her mum for clothes."
+      ],
+      "answer": 2,
+      "explanation": "'Pick me up' — kelib olib ketish; qiz onasidan soat 6 da olib ketishni so'rayapti.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Note: \"Tom, I'm buying food at the supermarket. Your dinner is in the fridge. Back at 8. Dad\" Which sentence is true?",
+      "options": [
+        "Dad is out at the moment.",
+        "Dad is cooking dinner now.",
+        "Tom must buy food for dinner.",
+        "Tom is at the supermarket now."
+      ],
+      "answer": 0,
+      "explanation": "Dada hozir supermarketda — uyda emas; kechki ovqat allaqachon muzlatkichda.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Notice: \"No food or drink in the changing rooms.\" Which sentence matches?",
+      "options": [
+        "Drinks are free for all customers.",
+        "You can buy food in the changing rooms.",
+        "You can't eat while you try on clothes.",
+        "The changing rooms are closed today."
+      ],
+      "answer": 2,
+      "explanation": "Kiyim kiyib ko'riladigan xonada ovqat yeyish va ichish mumkin emas.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Special offer: \"Trainers – was £60, now £40! Offer ends Sunday.\" Which sentence matches?",
+      "options": [
+        "The low price is only until Sunday.",
+        "The shop closes on Sunday.",
+        "Trainers are £40 all month.",
+        "The trainers cost £20 now."
+      ],
+      "answer": 0,
+      "explanation": "Aksiya yakshanba kuni tugaydi; hozirgi narx £40, chegirma £20.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"A: Are u coming to the party tonight? B: Sorry, I'm studying for my exam.\" What does B tell A?",
+      "options": [
+        "B is shopping for the party.",
+        "B is going to the party late.",
+        "B is taking an exam tonight.",
+        "B isn't going to the party."
+      ],
+      "answer": 3,
+      "explanation": "B uzr so'rab imtihonga tayyorlanayotganini aytadi — ziyofatga bormaydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which notice matches the sentence \"You can get your money back if you have the receipt\"?",
+      "options": [
+        "Receipt printer broken today",
+        "No receipts after 6 pm",
+        "Cash only – no credit cards",
+        "Money back – receipt needed"
+      ],
+      "answer": 3,
+      "explanation": "Pulni qaytarish uchun chek kerakligi aytilgan e'lon mos keladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Meet me outside the bookshop, not the shoe shop. It's next to the bank. C U at 4!\" Where do they meet?",
+      "options": [
+        "Outside the bank at the bookshop",
+        "Outside the bookshop near the bank",
+        "Inside the shoe shop near the bank",
+        "Outside the shoe shop at four"
+      ],
+      "answer": 1,
+      "explanation": "Xabarda 'outside the bookshop' deyilgan va u bank yonida.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

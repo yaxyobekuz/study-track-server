@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 160,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Jobs; Personal qualities; Adjectives to describe jobs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A person who looks after sick people in a hospital is a ___.",
+      "options": [
+        "pilot",
+        "mechanic",
+        "nurse",
+        "waiter"
+      ],
+      "answer": 2,
+      "explanation": "Kasalxonada bemorlarga qaraydigan kishi — nurse (hamshira).",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ repairs cars in a garage.",
+      "options": [
+        "mechanic",
+        "chef",
+        "vet",
+        "farmer"
+      ],
+      "answer": 0,
+      "explanation": "Mashinalarni ta'mirlaydigan kishi — mechanic.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ looks after animals when they are ill.",
+      "options": [
+        "shop assistant",
+        "journalist",
+        "builder",
+        "vet"
+      ],
+      "answer": 3,
+      "explanation": "Kasal hayvonlarni davolaydigan kishi — vet (veterinar).",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teachers need to be ___ because students often ask the same question many times.",
+      "options": [
+        "lazy",
+        "patient",
+        "rude",
+        "shy"
+      ],
+      "answer": 1,
+      "explanation": "Bir savolni ko'p marta tushuntirish uchun sabrli (patient) bo'lish kerak.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Firefighters have a ___ job — they go into burning buildings.",
+      "options": [
+        "boring",
+        "dangerous",
+        "relaxing",
+        "easy"
+      ],
+      "answer": 1,
+      "explanation": "Yonayotgan binoga kirish — xavfli ish: dangerous.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My uncle earns a lot of money. His job is very ___.",
+      "options": [
+        "badly-paid",
+        "boring",
+        "quiet",
+        "well-paid"
+      ],
+      "answer": 3,
+      "explanation": "Ko'p pul topadigan ish — well-paid (yaxshi maoshli).",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A designer needs to be ___ to think of new ideas.",
+      "options": [
+        "creative",
+        "strong",
+        "brave",
+        "punctual"
+      ],
+      "answer": 0,
+      "explanation": "Dizayner yangi g'oyalar o'ylab topadi, shuning uchun eng muhim sifat — creative (ijodkor).",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Pilots must stay ___ when there is a problem — they can't panic.",
+      "options": [
+        "creative",
+        "funny",
+        "calm",
+        "sociable"
+      ],
+      "answer": 2,
+      "explanation": "'can't panic' — vahimaga tushmaslik, ya'ni xotirjam (calm) bo'lish.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which job description is correct?",
+      "options": [
+        "A journalist serves food in a restaurant.",
+        "A journalist builds houses and schools.",
+        "A journalist flies planes to other countries.",
+        "A journalist writes articles for newspapers."
+      ],
+      "answer": 3,
+      "explanation": "Journalist gazeta va jurnallar uchun maqola yozadi; qolganlari waiter, builder, pilot ishlari.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the opposite of 'well-paid'.",
+      "options": [
+        "badly-paid",
+        "highly-paid",
+        "good-paid",
+        "wealthy"
+      ],
+      "answer": 0,
+      "explanation": "well-paid ning zid ma'nolisi — badly-paid; 'good-paid' degan so'z yo'q.",
+      "source": "Gateway A1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

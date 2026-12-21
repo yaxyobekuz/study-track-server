@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1047,
+  "topicName": "Gap-fill / note completion",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Note: \"The museum opens at ____ a.m. on Sundays.\"\nWhat type of answer should you predict?",
+      "options": [
+        "A person's name",
+        "A time (number)",
+        "An adjective",
+        "A place name"
+      ],
+      "answer": 1,
+      "explanation": "'a.m.' dan oldin vaqt (son) keladi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Note: \"Bring a ____ jacket because the evenings are cold.\"\nWhich word class is needed?",
+      "options": [
+        "An adjective",
+        "A verb",
+        "A plural noun",
+        "An adverb"
+      ],
+      "answer": 0,
+      "explanation": "Bo'sh joy 'a' va 'jacket' orasida — otni aniqlovchi sifat kerak (warm).",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"My surname is Bradley — that's B-R-A-D-L-E-Y.\"\nWhat should you write?",
+      "options": [
+        "Bradly",
+        "Bradlie",
+        "Bradley",
+        "Bradlee"
+      ],
+      "answer": 2,
+      "explanation": "Harflab aytilgan imlo: B-R-A-D-L-E-Y; imlo xatosi ball yo'qotadi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"The room number is double four seven.\"\nWhat should you write?",
+      "options": [
+        "47",
+        "4047",
+        "4407",
+        "447"
+      ],
+      "answer": 3,
+      "explanation": "'Double four' — 44, keyin 7: 447.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The instructions say: \"Write NO MORE THAN TWO WORDS.\" You hear: \"You'll need a large plastic bottle.\" Note: \"Equipment: a ____\". Which answer is acceptable?",
+      "options": [
+        "large plastic bottle",
+        "plastic bottle",
+        "you need a bottle",
+        "a large plastic bottle"
+      ],
+      "answer": 1,
+      "explanation": "Ko'pi bilan 2 so'z: 'plastic bottle'; boshqalari 3–4 so'z.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Note: \"Participants must register before the ____ of March.\"\nWhat kind of answer is expected?",
+      "options": [
+        "A day of the week",
+        "A month",
+        "An ordinal number such as 15th",
+        "A year such as 2025"
+      ],
+      "answer": 2,
+      "explanation": "'the ____ of March' — tartib sonli sana (15th) kerak.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"The fee used to be fifty pounds, but this year it's been reduced to fifteen.\"\nNote: \"Current fee: £____\"",
+      "options": [
+        "50",
+        "15",
+        "5",
+        "65"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi narx — 'reduced to fifteen' = 15; 50 — eski narx (fifteen/fifty farqi).",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Note: \"The guide recommends visiting the ____ (plural) in the old town.\"\nYou hear: \"Don't miss the beautiful fountain in the old town.\" Later: \"There are three markets there worth seeing.\" What should you write?",
+      "options": [
+        "fountain",
+        "old town",
+        "beautiful fountains",
+        "markets"
+      ],
+      "answer": 3,
+      "explanation": "Ko'plik ot kerak va eslatmada tavsiya etiladigan narsalar — 'markets'; 'fountain' birlikda.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"The course lasts eight weeks — well, nine if you include the induction week.\" Note: \"Length of course (excluding induction): ____ weeks\"",
+      "options": [
+        "8",
+        "9",
+        "1",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "Induction haftasiz — 8 hafta; 9 induction bilan.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student wrote \"accomodation\" in a gap where the audio said \"accommodation\". What happens?",
+      "options": [
+        "The answer is accepted because the meaning is clear.",
+        "The answer gets half a mark.",
+        "The answer is accepted if written in capitals.",
+        "The answer is marked wrong because of the spelling."
+      ],
+      "answer": 3,
+      "explanation": "Gap-fill javoblarida imlo to'g'ri bo'lishi shart — 'accommodation' (ikki c, ikki m).",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    }
+  ]
+}

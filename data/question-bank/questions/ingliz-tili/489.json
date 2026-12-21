@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 489,
+  "topicName": "Grammatika: State and action verbs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'This soup ___ delicious. Can I have some more?'",
+      "options": [
+        "tastes",
+        "is tasting",
+        "are tasting",
+        "taste"
+      ],
+      "answer": 0,
+      "explanation": "Bu yerda 'taste' sifat/holatni bildiradi (state verb), shuning uchun continuous emas, present simple 'tastes' ishlatiladi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I'm not understanding what the teacher says now.",
+        "I don't understand what the teacher is saying.",
+        "I'm not understanding what is the teacher saying.",
+        "I don't understanding what the teacher is saying."
+      ],
+      "answer": 1,
+      "explanation": "'Understand' — state verb, continuous shaklda kelmaydi; 'say' esa action verb, hozir davom etayotgani uchun 'is saying'.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which sentence is the verb used as an ACTION verb?",
+      "options": [
+        "She has two older brothers.",
+        "This bag belongs to Mark.",
+        "We're having lunch in the garden.",
+        "I think that's a great idea."
+      ],
+      "answer": 2,
+      "explanation": "'Have lunch' — harakat (ovqatlanmoq), shuning uchun continuous bo'la oladi; qolganlarida egalik va fikr (state) ma'nosi bor.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'Be quiet, please! I ___ about my answer.'",
+      "options": [
+        "think",
+        "thinks",
+        "am think",
+        "'m thinking"
+      ],
+      "answer": 3,
+      "explanation": "'Think about' — fikrlash jarayoni (action), hozir davom etmoqda, shuning uchun present continuous.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'Hurry up! We ___ to leave right now.'",
+      "options": [
+        "need",
+        "are needing",
+        "needing",
+        "needs"
+      ],
+      "answer": 0,
+      "explanation": "'Need' — state verb, 'right now' bo'lsa ham present simple ishlatiladi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence contains a MISTAKE?",
+      "options": [
+        "She's looking at the photos right now.",
+        "Are you knowing the answer to question 5?",
+        "He seems tired today.",
+        "They prefer tea to coffee."
+      ],
+      "answer": 1,
+      "explanation": "'Know' — state verb, continuous shaklda ishlatilmaydi: to'g'risi 'Do you know...?'.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair in which BOTH sentences are correct.",
+      "options": [
+        "She has a cold. / She's having a new phone.",
+        "This cake smells great. / The cake is smelling great.",
+        "I think it's a good film. / I'm thinking of going to the cinema.",
+        "I see what you mean. / I'm seeing what you mean."
+      ],
+      "answer": 2,
+      "explanation": "'Think' fikr ma'nosida state, 'think of' (rejalashtirish) ma'nosida action bo'ladi; qolgan juftliklarning har birida bitta gap state ma'nosini noto'g'ri continuousda bergan.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the difference? A: 'The chef is tasting the sauce.' B: 'The sauce tastes salty.'",
+      "options": [
+        "Both describe actions happening right now.",
+        "A describes a quality; B is an action in progress.",
+        "Both are wrong because 'taste' is only a state verb.",
+        "A is an action in progress; B describes a quality."
+      ],
+      "answer": 3,
+      "explanation": "A da oshpaz sousni tatib ko'ryapti (harakat), B da sousning ta'mi haqida (holat) gap boradi.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option: 'Why ___ so rude to everyone today? You're usually so polite.'",
+      "options": [
+        "do you be",
+        "are you being",
+        "you are being",
+        "are you be"
+      ],
+      "answer": 1,
+      "explanation": "'Be' odatda state verb, lekin vaqtinchalik xulq-atvor uchun 'be being' ishlatiladi; savol tartibi 'are you being'.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Right now I am sitting in a café. I am wanting to stay here all day because it has a view of the sea and the coffee smells wonderful.' Which verb form is WRONG?",
+      "options": [
+        "am sitting",
+        "has",
+        "am wanting",
+        "smells"
+      ],
+      "answer": 2,
+      "explanation": "'Want' — state verb, continuousda kelmaydi: 'I want to stay'. Qolganlari to'g'ri.",
+      "source": "Gateway B1+, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

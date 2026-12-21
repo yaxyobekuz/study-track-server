@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 890,
+  "topicName": "O'qish: Translation (video); Note-taking skills; A proposal. | Exam success: Completing tables, summaries or sentences.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"When a European juice company launched its drinks in Asia, it kept its English slogan, 'Squeeze the day'. In English the phrase is a playful version of 'seize the day', but in two markets it was translated word for word and sounded like an instruction to hurt someone. Sales were disappointing for almost a year. Eventually the company hired local copywriters, who replaced the wordplay with a simple message about freshness.\"\nComplete the summary with NO MORE THAN THREE WORDS from the text: \"The slogan was a play on words, but in some markets it was translated ______.\"",
+      "options": [
+        "word for word",
+        "by local copywriters",
+        "with native speakers",
+        "into a simple message"
+      ],
+      "answer": 0,
+      "explanation": "Matnda: \"it was translated word for word\" — muammo so'zma-so'z tarjimada.",
+      "source": "Gateway B2+ SB p.122–123"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Learning colour words seems simple, yet languages divide colours in surprisingly different ways. Some use a single word for both blue and green, while others have only a handful of basic colour terms. In at least one Amazonian language there are no special colour words at all: speakers describe a colour by comparing it with something familiar, saying that an object is 'like blood' or 'like the sky'.\"\nAccording to the text, how do speakers of that Amazonian language talk about colour?",
+      "options": [
+        "They use one word for both blue and green.",
+        "They have only four basic words for colours.",
+        "They compare the colour with a familiar thing.",
+        "They borrow colour words from other languages."
+      ],
+      "answer": 2,
+      "explanation": "Matnda: rang so'zlari yo'q, rangni tanish narsaga qiyoslab aytishadi ('like blood'). A va B boshqa tillar haqida.",
+      "source": "Gateway B2+ SB p.122–123 (mavzu asosida, matn qayta yozilgan)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"When chocolate makers introduced Valentine's Day to Japan in the 1950s, a remark by one company boss was translated badly. As a result, people believed that, by tradition, women give chocolate to men. The custom stuck. Today women give chocolate on 14th February, and a month later, on 'White Day', men return the favour.\"\nWhy do women in Japan give chocolate to men on Valentine's Day?",
+      "options": [
+        "Department stores wanted to sell more chocolate to men.",
+        "A translation error made people think it was a tradition.",
+        "Japanese men traditionally refused to buy chocolate.",
+        "A law passed in the 1950s told women to do this."
+      ],
+      "answer": 1,
+      "explanation": "Matnda: kompaniya rahbarining gapi noto'g'ri tarjima qilingan va odamlar buni an'ana deb o'ylagan.",
+      "source": "Gateway B2+ SB p.122–123 (mavzu asosida, matn qayta yozilgan)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"At international summits, interpreters usually work in soundproof booths at the back of the hall, where delegates rarely notice them.\"\nInstructions: \"Use words from the text. NO MORE THAN TWO WORDS.\"\nGap: \"At summits, interpreters work in ______ at the back of the hall.\"\nWhich answer gets the mark?",
+      "options": [
+        "quiet rooms",
+        "the soundproof booths",
+        "closed cabins",
+        "soundproof booths"
+      ],
+      "answer": 3,
+      "explanation": "Javob matndan va 2 so'zdan oshmasligi kerak: \"soundproof booths\". B — 3 so'z, A va C — matnda yo'q so'zlar.",
+      "source": "Gateway B2+ SB p.122–123 (mavzu asosida, matn qayta yozilgan)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Machine translation has improved enormously in the last decade. Online tools now handle simple messages, such as hotel bookings, with very few errors. However, professional translators point out that software still struggles with humour, idioms and cultural references. A joke that depends on a pun, for instance, usually disappears completely. For this reason, publishers of novels and film studios continue to employ human translators, while many businesses use software for routine emails and then ask a person to check anything important.\"\nComplete the table: \"Type of text: routine business emails → Usually translated by: ______ (then checked by a person)\"",
+      "options": [
+        "software",
+        "human translators",
+        "film studios",
+        "publishers"
+      ],
+      "answer": 0,
+      "explanation": "Matnda bizneslar oddiy xatlar uchun dasturdan foydalanib, keyin muhimlarini odamga tekshirtirishi aytilgan.",
+      "source": "Gateway B2+ SB p.122 (Exam success)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Machine translation has improved enormously in the last decade. Online tools now handle simple messages, such as hotel bookings, with very few errors. However, professional translators point out that software still struggles with humour, idioms and cultural references. A joke that depends on a pun, for instance, usually disappears completely. For this reason, publishers of novels and film studios continue to employ human translators, while many businesses use software for routine emails and then ask a person to check anything important.\"\nWhich summary of the text is the most accurate?",
+      "options": [
+        "Software has now replaced human translators in most industries.",
+        "Software handles routine texts well, but humans are still needed where humour and culture matter.",
+        "Human translators are now only employed to check hotel bookings.",
+        "Film studios have stopped using translation software because of jokes."
+      ],
+      "answer": 1,
+      "explanation": "Matn: dastur oddiy matnlarni yaxshi tarjima qiladi, ammo hazil, idioma va madaniyatga oid joylarda inson kerak.",
+      "source": "Gateway B2+ SB p.122 (Exam success)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"When a letter written in Dzongkha arrived from the King of Bhutan, officials struggled to find anyone who could read it. The first expert they found refused, saying the letter used a royal form of the language that he did not feel worthy to read. Worried that it might contain something serious, the officials kept searching until a second expert translated it: it simply sent greetings and wished the President a happy new year.\"\nWhy were the officials relieved in the end?",
+      "options": [
+        "The first expert agreed to translate it after all.",
+        "The King sent a second copy of the letter in English.",
+        "The letter turned out to contain only kind greetings.",
+        "The letter confirmed that a serious dispute was over."
+      ],
+      "answer": 2,
+      "explanation": "Ikkinchi mutaxassis xatda faqat salom va yangi yil tabrigi borligini aniqladi — jiddiy muammo yo'q edi.",
+      "source": "Gateway B2+ SB p.122–123 (mavzu asosida, matn qayta yozilgan)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"A music company's slogan meant 'chatting about nothing important' in English. Rather than translate it, the company adapted it for each market. Interestingly, Spain and Latin America received different versions, even though both speak Spanish, and the same happened with France and French-speaking Canada.\"\nWhich statement is supported by the text?",
+      "options": [
+        "Even markets that share a language got different versions.",
+        "The slogan was translated word for word for every country.",
+        "All Spanish-speaking markets got exactly the same slogan.",
+        "The company later regretted adapting its slogan abroad."
+      ],
+      "answer": 0,
+      "explanation": "Matnda Ispaniya va Lotin Amerikasi, Fransiya va Kanada (fransuzcha) uchun turli variantlar bo'lgani aytilgan.",
+      "source": "Gateway B2+ SB p.122–123 (mavzu asosida, matn qayta yozilgan)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the sentence: \"A good subtitler has to convey the joke in just a few words, or the audience will miss it.\" What does \"convey\" mean here?",
+      "options": [
+        "hide or disguise",
+        "translate word for word",
+        "misunderstand completely",
+        "communicate or express"
+      ],
+      "answer": 3,
+      "explanation": "\"convey\" = g'oya, hazil yoki tuyg'uni yetkazish, ifodalash.",
+      "source": "Gateway B2+ SB p.122–123"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The instructions say: \"Complete the summary with words from the box.\" A student writes a correct synonym taken from the text instead. What is the most likely result?",
+      "options": [
+        "It is marked correct, because the meaning is exactly the same as the answer in the box.",
+        "It is marked correct if it is spelt correctly.",
+        "It is marked wrong because the answer must come from the list given.",
+        "It gets half a mark because the idea is right."
+      ],
+      "answer": 2,
+      "explanation": "Exam success: ko'rsatmani diqqat bilan o'qing — ba'zan javob berilgan ro'yxatdan tanlanishi shart.",
+      "source": "Gateway B2+ SB p.122 (Exam success)"
+    }
+  ]
+}

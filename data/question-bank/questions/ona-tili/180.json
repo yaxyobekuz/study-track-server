@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 180,
+  "topicName": "Takrorlash: ot, sifat, son",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi otlarning barchasi mavhum ot?",
+      "options": [
+        "daftar, sevinch, aql",
+        "baxt, stol, g'urur",
+        "baxt, quvonch, g'urur",
+        "kitob, qalam, shodlik"
+      ],
+      "answer": 2,
+      "explanation": "Baxt, quvonch, g'urur — sezgi a'zolari bilan bevosita idrok etilmaydigan tushunchalar; stol, daftar, kitob, qalam — aniq otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Akamning do'stidan xat keldi» gapida qaysi kelishik qo'shimchalari qatnashgan?",
+      "options": [
+        "jo'nalish va chiqish",
+        "qaratqich va o'rin-payt",
+        "tushum va chiqish",
+        "qaratqich va chiqish"
+      ],
+      "answer": 3,
+      "explanation": "akam-ning — qaratqich, do'sti-dan — chiqish kelishigi qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kitoblarimizdan» so'zining tarkibi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "kitob + imiz (egalik) + lar (ko'plik) + dan (chiqish kelishigi)",
+        "kitob + lar (ko'plik) + imiz (egalik) + dan (chiqish kelishigi)",
+        "kitob + lar (ko'plik) + imiz (kelishik) + dan (egalik)",
+        "kitob + larimiz (ko'plik) + dan (qaratqich kelishigi)"
+      ],
+      "answer": 1,
+      "explanation": "Tartib: ko'plik (-lar), egalik (-imiz, I shaxs ko'plik), kelishik (-dan, chiqish kelishigi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifat qiyosiy darajada qo'llangan?",
+      "options": [
+        "Bu olma u olmadan shirinroq.",
+        "Bozordan shirin olma oldim.",
+        "Eng shirin olma shu ekan.",
+        "Bog'dagi olmalar shirin."
+      ],
+      "answer": 0,
+      "explanation": "-roq qo'shimchasi sifatning qiyosiy darajasini hosil qiladi: shirinroq; «eng shirin» — orttirma daraja.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi sifatlarning barchasi nisbiy sifat?",
+      "options": [
+        "kuzgi, yaxshi, ilmiy",
+        "oq, aqlli, kuzgi",
+        "shirin, tarixiy, katta",
+        "aqlli, kuzgi, tarixiy"
+      ],
+      "answer": 3,
+      "explanation": "Nisbiy sifatlar belgini boshqa predmetga nisbat orqali bildiradi: aql-li, kuz-gi, tarix-iy; oq, shirin, katta, yaxshi — asliy sifatlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda son turlari to'g'ri ko'rsatilgan?",
+      "options": [
+        "uchinchi — jamlovchi, uchtadan — taqsim, uchov — tartib",
+        "uchinchi — taqsim, uchtadan — tartib, uchov — jamlovchi",
+        "uchinchi — tartib, uchtadan — taqsim, uchov — jamlovchi",
+        "uchinchi — tartib, uchtadan — jamlovchi, uchov — taqsim"
+      ],
+      "answer": 2,
+      "explanation": "-inchi — tartib, -tadan — taqsim, -ov — jamlovchi son qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifat otlashgan?",
+      "options": [
+        "Yaxshining sharofati elga tegadi.",
+        "Bu kitob juda yaxshi ekan.",
+        "Yaxshi bola darsga keldi.",
+        "U darslarini yaxshi o'qiydi."
+      ],
+      "answer": 0,
+      "explanation": "«Yaxshining» — sifat ot o'rnida kelib, kelishik qo'shimchasini olgan, ya'ni otlashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «lola» so'zi atoqli ot sifatida qo'llangan?",
+      "options": [
+        "Dalada qizil lola terdik.",
+        "Bog'da lola ochildi.",
+        "Singlim Lola maktabdan qaytdi.",
+        "Lolalar qip-qizil bo'lib ochildi."
+      ],
+      "answer": 2,
+      "explanation": "Bu gapda Lola — kishi ismi, ya'ni atoqli ot; qolganlarida gul nomi — turdosh ot.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kasr son qo'llangan?",
+      "options": [
+        "Har biriga uchtadan olma berildi.",
+        "Ishning uchdan biri bajarildi.",
+        "Majlisga uch kishi keldi.",
+        "Uchovlon birga yo'lga chiqdik."
+      ],
+      "answer": 1,
+      "explanation": "«uchdan bir» — butunning qismini bildiruvchi kasr son; uchtadan — taqsim, uchovlon — jamlovchi, uch — sanoq son.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ot, sifat va son turkumidagi so'zlarning har biri qatnashgan?",
+      "options": [
+        "Ikki baland terak qulab tushdi.",
+        "Ular ikkovi tez kelishdi.",
+        "Ikkita terak qulab tushdi.",
+        "Baland teraklar qulab tushdi."
+      ],
+      "answer": 0,
+      "explanation": "ikki — son, baland — sifat, terak — ot; boshqa gaplarda bu turkumlardan biri yetishmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

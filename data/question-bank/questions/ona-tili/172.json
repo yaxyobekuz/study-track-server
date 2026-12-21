@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 172,
+  "topicName": "Adabiy turlar: epik",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Epik turning asosiy belgisi qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Shoirning his-tuyg'ulari voqeasiz, kechinma orqali beriladi",
+        "Asar albatta vaznli va qofiyali misralardan tuziladi",
+        "Asar sahnada ijro etish uchun dialog shaklida yoziladi",
+        "Voqealar hikoyachi tilidan syujet asosida bayon qilinadi"
+      ],
+      "answer": 3,
+      "explanation": "Epik asarda voqea hikoya qilinadi, syujet va hikoyachi bo'ladi; sahna-dialog — dramatik, kechinma — lirik turning belgisi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi xususiyatlardan qaysi biri romanga xos?",
+      "options": [
+        "Asar faqat bitta qahramonning bir kunlik kechinmasidan iborat",
+        "Kutilmagan yakun bilan tugaydigan qisqa, keskin syujet bo'ladi",
+        "Ko'p syujet chiziqlari, ko'plab qahramonlar va keng hayot davri qamrab olinadi",
+        "Bir-ikki epizodda qahramon hayotidan kichik lavha beriladi"
+      ],
+      "answer": 2,
+      "explanation": "Roman — yirik epik janr: bir necha syujet chizig'i, ko'p personaj, uzoq davr tasviri; qisqa lavha — hikoya, keskin yakun — novella.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Epik janrlar hajmi va voqelikni qamrab olishi kengayib borishi tartibida to'g'ri joylashtirilgan qatorni toping.",
+      "options": [
+        "hikoya — qissa — roman",
+        "hikoya — roman — qissa",
+        "roman — qissa — hikoya",
+        "qissa — hikoya — roman"
+      ],
+      "answer": 0,
+      "explanation": "Hikoya kichik, qissa o'rta, roman yirik epik janr; demak kengayish tartibi: hikoya — qissa — roman.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Novellaga xos xususiyat qaysi?",
+      "options": [
+        "Voqeasiz, faqat kechinmaga qurilgan she'riy shakl",
+        "Bir necha avlod taqdirini qamrab olgan keng tasvir",
+        "Qisqa, keskin syujet va kutilmagan yakun",
+        "Sahnada ijro etiladigan parda va ko'rinishlar"
+      ],
+      "answer": 2,
+      "explanation": "Novella — kichik epik janr, syujeti keskin, odatda kutilmagan burilish yoki yakun bilan tugaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asarda bitta asosiy qahramonning bir necha yillik hayoti, bir-biriga bog'liq voqealar zanjiri tasvirlangan, lekin romandagidek ko'plab syujet chiziqlari yo'q. Bu qaysi janr?",
+      "options": [
+        "hikoya",
+        "roman",
+        "qissa",
+        "novella"
+      ],
+      "answer": 2,
+      "explanation": "Qissa hikoyadan kengroq (bir necha voqea, uzoqroq davr), romandan torroq (syujet chiziqlari kam) — o'rta epik janr.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda asar va janr to'g'ri moslashtirilgan?",
+      "options": [
+        "«Shum bola» — qissa, «O'g'ri» — hikoya",
+        "«Shum bola» — hikoya, «O'g'ri» — roman",
+        "«Shum bola» — qissa, «O'g'ri» — roman",
+        "«Shum bola» — roman, «O'g'ri» — qissa"
+      ],
+      "answer": 0,
+      "explanation": "G'afur G'ulomning «Shum bola»si — qissa, Abdulla Qahhorning «O'g'ri»si — hikoya.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Epik asar syujeti unsurlarining to'g'ri ketma-ketligi qaysi?",
+      "options": [
+        "tugun — voqea rivoji — ekspozitsiya — kulminatsiya — yechim",
+        "ekspozitsiya — tugun — voqea rivoji — kulminatsiya — yechim",
+        "ekspozitsiya — voqea rivoji — tugun — yechim — kulminatsiya",
+        "tugun — ekspozitsiya — kulminatsiya — voqea rivoji — yechim"
+      ],
+      "answer": 1,
+      "explanation": "Avval sharoit va qahramonlar tanishtiriladi (ekspozitsiya), so'ng ziddiyat boshlanadi (tugun), rivojlanadi, eng yuqori nuqtaga yetadi va hal bo'ladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi janrlar epik turga mansub EMAS?",
+      "options": [
+        "roman, qissa, hikoya",
+        "g'azal, ruboiy, tuyuq",
+        "qissa, ertak, hikoya",
+        "ertak, novella, roman"
+      ],
+      "answer": 1,
+      "explanation": "G'azal, ruboiy, tuyuq — lirik janrlar; qolgan qatorlardagi barcha janrlar epik.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Xona tor va past edi. Burchakda eski sandiq, tokchada xira chiroq, devorda yirtiq gilam osig'liq turardi.» Parchada epik asarning qaysi tasvir vositasi qo'llangan?",
+      "options": [
+        "peyzaj",
+        "portret",
+        "dialog",
+        "interyer"
+      ],
+      "answer": 3,
+      "explanation": "Xona ichidagi buyumlar va muhit tasviri — interyer; tashqi qiyofa — portret, tabiat manzarasi — peyzaj.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi romanlardan qaysi biri tarixiy shaxs hayoti asosida yozilgan tarixiy-biografik roman EMAS?",
+      "options": [
+        "«Kecha va kunduz» (Cho'lpon)",
+        "«Yulduzli tunlar» (Pirimqul Qodirov)",
+        "«Avlodlar dovoni» (Pirimqul Qodirov)",
+        "«Navoiy» (Oybek)"
+      ],
+      "answer": 0,
+      "explanation": "«Navoiy», «Yulduzli tunlar» (Bobur), «Avlodlar dovoni» (Humoyun) tarixiy shaxslarga bag'ishlangan; «Kecha va kunduz» qahramonlari to'qima obrazlar.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

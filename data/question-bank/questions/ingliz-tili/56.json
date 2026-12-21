@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 56,
+  "topicName": "Kelajak rejalar va transport",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Next summer we ___ visit our grandparents in Samarkand.",
+      "options": [
+        "going to",
+        "is going to",
+        "are going to",
+        "are go to"
+      ],
+      "answer": 2,
+      "explanation": "Kelajak reja: subject + am/is/are + going to + fe'l; we bilan are.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What ___ to do this weekend?\nB: I'm going to play tennis.",
+      "options": [
+        "do you go",
+        "you are going",
+        "are you go",
+        "are you going"
+      ],
+      "answer": 3,
+      "explanation": "going to so'rog'i: What + are + you + going to + fe'l?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a comfortable bus for long journeys between cities.",
+      "options": [
+        "coach",
+        "taxi",
+        "tram",
+        "van"
+      ],
+      "answer": 0,
+      "explanation": "Shaharlararo uzoq safar uchun qulay avtobus — coach.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aziz wants to travel from Tashkent to New York quickly. He is going to travel by ___.",
+      "options": [
+        "coach",
+        "plane",
+        "bike",
+        "bus"
+      ],
+      "answer": 1,
+      "explanation": "Okeandan tez o'tishning yagona yo'li — samolyot (plane).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ going to buy a new car this year. It's too expensive.",
+      "options": [
+        "doesn't",
+        "isn't",
+        "not",
+        "aren't"
+      ],
+      "answer": 1,
+      "explanation": "going to inkori: she + isn't + going to.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I go to school ___ bus, but my sister goes ___ foot.",
+      "options": [
+        "by / on",
+        "on / by",
+        "by / by",
+        "in / on"
+      ],
+      "answer": 0,
+      "explanation": "Transport bilan by (by bus), piyoda — on foot.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: They're going to travelling to Tashkent by train tomorrow.",
+      "options": [
+        "They're → They",
+        "by train → with train",
+        "tomorrow → yesterday",
+        "travelling → travel"
+      ],
+      "answer": 3,
+      "explanation": "going to dan keyin fe'lning oddiy shakli keladi: going to travel.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Are you going to fly to London?\nB: No, ___. I'm going to take the train.",
+      "options": [
+        "I don't",
+        "I'm not go",
+        "I'm not",
+        "I amn't"
+      ],
+      "answer": 2,
+      "explanation": "Are you going to...? savoliga qisqa javob: No, I'm not.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "When is your sister going to arrive?",
+        "When your sister is going to arrive?",
+        "When does your sister going to arrive?",
+        "When is your sister going arrive?"
+      ],
+      "answer": 0,
+      "explanation": "So'roq: Wh-word + is + subject + going to + fe'l: When is your sister going to arrive?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence about a future plan.",
+      "options": [
+        "My parents is going to buy a new house.",
+        "My parents are going buy a new house.",
+        "My parents going to buy a new house.",
+        "My parents are going to buy a new house."
+      ],
+      "answer": 3,
+      "explanation": "Ko'plik egasi bilan are + going to + fe'l; to va are tushib qolmasligi kerak.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

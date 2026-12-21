@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 669,
+  "topicName": "Grammatika: Comparative and superlative adjectives and adverbs; Other ways of making comparisons.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"This exam was ___ than the last one.\"",
+      "options": [
+        "much hard",
+        "most harder",
+        "more harder",
+        "much harder"
+      ],
+      "answer": 3,
+      "explanation": "Qiyosiy daraja: hard → harder; kuchaytirish uchun \"much\"; \"more harder\" — ikki marta qiyos (xato).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Could you speak ___? I can't hear you at the back.\"",
+      "options": [
+        "more loud",
+        "most loudly",
+        "more loudly",
+        "loudlier"
+      ],
+      "answer": 2,
+      "explanation": "\"-ly\" bilan tugagan ravishlar \"more\" bilan qiyoslanadi: more loudly.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The ___ you practise, the ___ you'll become.\"",
+      "options": [
+        "more / more good",
+        "more / better",
+        "much / better",
+        "most / best"
+      ],
+      "answer": 1,
+      "explanation": "\"The + qiyosiy ..., the + qiyosiy ...\" qurilmasi: the more ..., the better ...",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"He is by far ___ student in our class.\"",
+      "options": [
+        "the talentedest",
+        "the most talented",
+        "the more talented",
+        "most talented than"
+      ],
+      "answer": 1,
+      "explanation": "\"By far\" orttirma darajani kuchaytiradi: the most talented.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My new phone isn't nearly ___ my old one.\"",
+      "options": [
+        "as reliable as",
+        "as reliable than",
+        "reliable as",
+        "so reliable than"
+      ],
+      "answer": 0,
+      "explanation": "\"not nearly as ... as\" — \"umuman ... emas\"; \"than\" faqat qiyosiy daraja bilan keladi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"It's getting ___ to find a cheap flat in the city centre.\"",
+      "options": [
+        "the harder",
+        "hard and harder",
+        "harder and harder",
+        "more and harder"
+      ],
+      "answer": 2,
+      "explanation": "Tobora o'zgarishni ifodalash: qiyosiy + and + qiyosiy (harder and harder).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Of all the people in our family, my sister drives ___.\"",
+      "options": [
+        "most careful than",
+        "the most carefully",
+        "more carefully",
+        "the most careful"
+      ],
+      "answer": 1,
+      "explanation": "Fe'lni ravish tasvirlaydi (carefully); \"of all\" orttirma darajani talab qiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"This bag is slightly ___ than that one, but it's much stronger.\"",
+      "options": [
+        "heavilier",
+        "heaviest",
+        "heavier",
+        "more heavy"
+      ],
+      "answer": 2,
+      "explanation": "Undosh + y bilan tugagan sifat: heavy → heavier.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "This is the less interesting film I've ever seen.",
+        "This is the most least interesting film I've seen.",
+        "This is the least interestinger film I've ever seen.",
+        "This is the least interesting film I've ever seen."
+      ],
+      "answer": 3,
+      "explanation": "Eng kam darajani bildiruvchi orttirma: the least + sifat; \"most least\" va \"-er\" qo'shish xato.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Your essay is similar ___ mine, but it's twice ___ long.\"",
+      "options": [
+        "to / as",
+        "as / than",
+        "like / more",
+        "with / so"
+      ],
+      "answer": 0,
+      "explanation": "\"similar to\" — turg'un birikma; \"twice as long\" — ikki baravar uzun.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

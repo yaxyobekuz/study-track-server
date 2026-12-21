@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 305,
+  "topicName": "Grammatika: Articles. | Exam success: Open cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I saw ___ old man in the park. ___ man was feeding the birds.",
+      "options": [
+        "a / The",
+        "an / A",
+        "the / A",
+        "an / The"
+      ],
+      "answer": 3,
+      "explanation": "Birinchi marta tilga olinganda an (old unli tovush bilan boshlanadi), ikkinchi marta — the.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "My brother is engineer.",
+        "My brother works as engineer.",
+        "My brother is an engineer.",
+        "My brother is a engineer."
+      ],
+      "answer": 2,
+      "explanation": "Kasbdan oldin a/an kerak; engineer unli tovush bilan boshlangani uchun an.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ moon goes round ___ Earth.",
+      "options": [
+        "A / the",
+        "The / the",
+        "The / an",
+        "– / –"
+      ],
+      "answer": 1,
+      "explanation": "Yagona narsalar (the moon, the Earth) oldidan the ishlatiladi.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I love ___ music, but I don't like ___ music in this café.",
+      "options": [
+        "– / the",
+        "the / –",
+        "– / –",
+        "the / the"
+      ],
+      "answer": 0,
+      "explanation": "Umumiy ma'noda musiqa — artiklsiz; aniq shu kafedagi musiqa — the.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She plays ___ guitar and her brother plays ___ football.",
+      "options": [
+        "– / the",
+        "a / –",
+        "the / –",
+        "the / the"
+      ],
+      "answer": 2,
+      "explanation": "Cholg'u asboblari oldidan the, sport turlari oldidan artikl ishlatilmaydi.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We had ___ lunch at home and then went to ___ cinema.",
+      "options": [
+        "– / the",
+        "a / the",
+        "the / a",
+        "– / –"
+      ],
+      "answer": 0,
+      "explanation": "Ovqatlanish nomlari (lunch) artiklsiz; go to the cinema — barqaror birikma.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: Write ONE word.\n\"Mount Everest is ___ highest mountain in the world.\"",
+      "options": [
+        "a",
+        "an",
+        "most",
+        "the"
+      ],
+      "answer": 3,
+      "explanation": "Orttirma daraja (highest) oldidan doim the ishlatiladi.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: Write ONE word.\n\"My cousin is ___ honest person and everybody trusts him.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+      ],
+      "answer": 1,
+      "explanation": "\"honest\" so'zi unli tovush bilan boshlanadi (h aytilmaydi), shuning uchun \"an\" ishlatiladi.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a MISTAKE with articles?",
+      "options": [
+        "The poverty is a big problem in many countries.",
+        "Life is difficult for the homeless.",
+        "She works at a hospital in London.",
+        "The charity I told you about is called Pet Rescue."
+      ],
+      "answer": 0,
+      "explanation": "Umumiy ma'nodagi mavhum ot (poverty) artiklsiz ishlatiladi: \"Poverty is a big problem\".",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: Write ONE word in each gap.\n\"Ben lives in ___ small village near ___ River Thames.\"",
+      "options": [
+        "the / a",
+        "a / –",
+        "– / the",
+        "a / the"
+      ],
+      "answer": 3,
+      "explanation": "Birinchi marta tilga olingan bitta qishloq — a; daryo nomlari oldidan — the.",
+      "source": "Gateway A2, Unit 8 — Grammar: Articles; Exam success: Open cloze (mavzu nomi asosida)"
+    }
+  ]
+}

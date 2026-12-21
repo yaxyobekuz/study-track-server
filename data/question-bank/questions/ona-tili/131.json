@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 131,
+  "topicName": "Badiiy matn mashqlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Parcha: \"Bobo darvoza oldida uzoq turdi. Ko'chaning oxirida chang ko'tarilsa, ko'zlari yonib ketar, ammo mashina to'xtamay o'tib ketgach, yelkalari yana shalvirab tushardi.\" Boboning holatini aniqlang.",
+      "options": [
+        "Kimnidir intizorlik bilan kutmoqda",
+        "O'tayotgan mashinalardan bezovta",
+        "Changdan ko'zlari og'rib qolgan",
+        "Ko'chani supurib tozalashga hozirlanmoqda"
+      ],
+      "answer": 0,
+      "explanation": "Har chang ko'tarilganda umid (ko'zlari yonadi), mashina o'tib ketsa umidsizlik — kutish holatining belgilari.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shamol derazani sekin chertib, kimnidir chaqirardi.\" Gapda qaysi tasviriy vosita qo'llangan?",
+      "options": [
+        "O'xshatish",
+        "Mubolag'a",
+        "Jonlantirish",
+        "Sifatlash (epitet)"
+      ],
+      "answer": 2,
+      "explanation": "Shamolga insonga xos harakat (chertish, chaqirish) berilgan — bu jonlantirish.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "She'riy parcha: \"Kuz keldi, bog'larda sarg'aydi yaproq, / Qushlar yo'l oldilar iliq diyorga. / Lekin ko'nglimda hamon bahor yashar, / Umid gul ochadi har tong, har sahar.\" Parchaning asosiy g'oyasi qaysi?",
+      "options": [
+        "Lirik qahramon kuzni yomon ko'rib, qushlar bilan ketmoqchi",
+        "Tabiatdagi so'lishga qaramay, qalbda umid saqlanib qolgan",
+        "She'rda faqat kuz manzarasi tasviri berilgan, xolos",
+        "Lirik qahramon bahorni sog'inib, tushkunlikka tushgan"
+      ],
+      "answer": 1,
+      "explanation": "\"Lekin\" so'zi kuz manzarasini qahramon qalbidagi bahor va umidga qarshi qo'yadi — g'oya shu qarama-qarshilikda.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parcha: \"Anvar har kuni kechqurun pulini sanab, daftarchasiga yozib qo'yardi. Do'stlari bekorchi xarajatga chaqirsa, kulib, 'Keyinroq', deb qutulardi.\" Tafsilotlar Anvarning qaysi xislatini ochadi?",
+      "options": [
+        "Isrofgar va beparvo",
+        "Dangasa, ishyoqmas va loqayd",
+        "Sodda va ishonuvchan",
+        "Tejamkor va hisob-kitobli"
+      ],
+      "answer": 3,
+      "explanation": "Pulni hisoblab yozib borish va keraksiz xarajatdan qochish tejamkorlik belgisi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parcha: \"Men o'sha kuni onamga yolg'on gapirganimni hech kimga aytmadim. Lekin uning ko'zlariga qarasam, hamma narsani bilib turgandek tuyulardi.\" Parchada hikoya qanday olib borilgan?",
+      "options": [
+        "Chetdagi kuzatuvchi tilidan, uchinchi shaxsda, tashqi tasvir orqali",
+        "Onaning nuqtai nazaridan, uning o'y-fikrlari orqali",
+        "Voqea ishtirokchisi tilidan, birinchi shaxsda, ichki kechinma orqali",
+        "Faqat qahramonlar dialogi orqali, muallif izohisiz"
+      ],
+      "answer": 2,
+      "explanation": "\"Men\", \"onamga\" — hikoyachi voqea qatnashchisi; uning \"tuyulardi\" kabi ichki his-tuyg'ulari beriladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda mubolag'a qo'llangan?",
+      "options": [
+        "Uning ovozi yetti mahallaga eshitildi.",
+        "Oy osmonda kumush lagandek yarqirardi.",
+        "Daraxtlar shivirlashib nimadir so'zlashardi.",
+        "Mayin shabada yuzimni ohista siladi."
+      ],
+      "answer": 0,
+      "explanation": "Ovozning yetti mahallaga eshitilishi — haddan tashqari bo'rttirish (mubolag'a); qolganlarida o'xshatish va jonlantirish bor.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parcha: \"Ota o'g'lining yirtilgan kitobini indamay oldi, yelimladi va stoliga qo'ydi. Ertasi kuni o'g'il kitobni ehtiyotlab sumkasiga soldi.\" Parchadagi yashirin ma'no qaysi?",
+      "options": [
+        "Ota o'g'lidan qattiq xafa bo'lib, u bilan gaplashmay qo'ygan",
+        "O'g'il kitobni sotib yuborish uchun sumkasiga solgan",
+        "Ota kitobni o'zi o'qish uchun yelimlab olgan",
+        "Otaning so'zsiz ibrati o'g'lida kitobga hurmat uyg'otgan"
+      ],
+      "answer": 3,
+      "explanation": "Ota tanbeh bermay, amali bilan namuna ko'rsatdi; o'g'ilning kitobni \"ehtiyotlab\" olishi o'zgarganini bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hikoyada qahramon qayg'uli xabar oladigan sahnadan oldin \"osmonni qora bulutlar qopladi, shamol uvillay boshladi\" tasviri berilgan. Bu tabiat tasvirining vazifasi nima?",
+      "options": [
+        "Ob-havo haqida aniq ma'lumot berish",
+        "Fojiali voqeaga ruhan tayyorlab, kayfiyat yaratish",
+        "Voqea qaysi faslda bo'lganini isbotlash",
+        "Qahramonning tashqi qiyofasini chizish"
+      ],
+      "answer": 1,
+      "explanation": "Badiiy matnda peyzaj ko'pincha voqea ruhiga hamohang bo'lib, kelayotgan voqeani oldindan sezdiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parcha: \"Saroy zallarida chiroqlar charaqlardi, darvoza tagida esa och bola qaltirab o'tirardi.\" Muallif qaysi vositadan qanday maqsadda foydalangan?",
+      "options": [
+        "O'xshatish — saroyni bolaga o'xshatib, ularni yaqinlashtirgan",
+        "Takrir — bir so'zni takrorlab, ohangdorlik yaratgan",
+        "Tazod — boylik va qashshoqlikni zid qo'yib, tengsizlikni bo'rttirgan",
+        "Jonlantirish — chiroqlarga inson xususiyatini bergan"
+      ],
+      "answer": 2,
+      "explanation": "Ikki zid manzara (charaqlagan saroy va och bola) yonma-yon qo'yilgan — bu tazod, u ijtimoiy farqni keskin ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parcha: \"Ustoz ismini aytib maqtaganda, Lola uyalib boshini egdi-yu, ko'zlari chaqnab ketdi.\" \"Ko'zlari chaqnab ketdi\" ifodasi bu yerda qanday holatni bildiradi?",
+      "options": [
+        "Jahl va g'azab",
+        "Qo'rquv va xavotir",
+        "Charchoq, horg'inlik va befarqlik",
+        "Ichki quvonch va mamnunlik"
+      ],
+      "answer": 3,
+      "explanation": "Kontekstda maqtov va uyalish bor; ko'zlarning chaqnashi ichki quvonchni ifodalaydi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

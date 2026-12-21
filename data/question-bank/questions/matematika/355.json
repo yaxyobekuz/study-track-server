@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 355,
+  "topicName": "Kub",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Kubning diagonali 6 ga teng. Kubning hajmini toping.",
+      "options": [
+        "216",
+        "24√3",
+        "72",
+        "12√3"
+      ],
+      "answer": 1,
+      "explanation": "a√3 = 6, a = 2√3; V = a^3 = 8·3√3 = 24√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kubning to'la sirti 150 ga teng. Kubning diagonalini toping.",
+      "options": [
+        "5√2",
+        "5",
+        "5√3",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "6a^2 = 150, a = 5; diagonal a√3 = 5√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kubning ikkita qo'shni yog'i markazlarini tutashtiruvchi kesma uzunligi 4 ga teng. Kubning hajmini toping.",
+      "options": [
+        "64√2",
+        "256√2",
+        "128√2",
+        "32√2"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shni yoqlar markazlari orasidagi masofa a/√2 = 4, a = 4√2; V = (4√2)^3 = 128√2.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kub diagonali bilan asos tekisligi orasidagi burchak kosinusini toping.",
+      "options": [
+        "√6/3",
+        "√3/3",
+        "√2/2",
+        "1/3"
+      ],
+      "answer": 0,
+      "explanation": "Diagonalning asosdagi proyeksiyasi a√2, diagonal a√3: cosφ = √2/√3 = √6/3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCDA1B1C1D1 kubda A1B va B1C to'g'ri chiziqlar orasidagi burchakni toping.",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "30°"
+      ],
+      "answer": 1,
+      "explanation": "B1C ∥ A1D; A1B, A1D, BD — yoq diagonallari, A1BD muntazam uchburchak, burchak 60°.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCDA1B1C1D1 kubning qirrasi 3 ga teng. A uchdan BD1 diagonalgacha bo'lgan masofani toping.",
+      "options": [
+        "√6",
+        "√3",
+        "3√2/2",
+        "2√2"
+      ],
+      "answer": 0,
+      "explanation": "ABD1 uchburchakda ∠A = 90° (AB ⊥ AD1): masofa = AB·AD1/BD1 = 3·3√2/(3√3) = √6.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kubning har bir qirrasi 20% ga uzaytirildi. Kubning hajmi necha foizga ortadi?",
+      "options": [
+        "60%",
+        "44%",
+        "72,8%",
+        "36%"
+      ],
+      "answer": 2,
+      "explanation": "Yangi hajm (1,2a)^3 = 1,728a^3, ya'ni hajm 72,8% ga ortadi.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kubning barcha qirralari yig'indisi 48 ga teng. Kubning to'la sirtini toping.",
+      "options": [
+        "64",
+        "96",
+        "144",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "12a = 48, a = 4; S = 6a^2 = 96.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qirrasi 5 ga teng ABCDA1B1C1D1 kubning AA1C1C diagonal kesimi yuzini toping.",
+      "options": [
+        "25",
+        "50",
+        "25√3",
+        "25√2"
+      ],
+      "answer": 3,
+      "explanation": "Kesim — tomonlari a va a√2 bo'lgan to'g'ri to'rtburchak: S = 5·5√2 = 25√2.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qirrasi 4 ga teng ABCDA1B1C1D1 kubda AB1D1 uchburchak yuzini toping.",
+      "options": [
+        "4√3",
+        "16√3",
+        "8√2",
+        "8√3"
+      ],
+      "answer": 3,
+      "explanation": "AB1, AD1, B1D1 — yoq diagonallari (4√2), uchburchak muntazam: S = (4√2)^2·√3/4 = 8√3.",
+      "source": "IDC Stereometriya"
+    }
+  ]
+}

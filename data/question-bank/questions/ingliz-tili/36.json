@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 36,
+  "topicName": "Past Simple: noto'g'ri fe'llar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Yesterday my brother ___ a film, and then he ___ a sandwich for me.",
+      "options": [
+        "seen / made",
+        "saw / made",
+        "saw / maked",
+        "see / make"
+      ],
+      "answer": 1,
+      "explanation": "see → saw, make → made; 'seen' va 'maked' noto'g'ri shakllar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last week my mum ___ a new car.",
+      "options": [
+        "buyed",
+        "buys",
+        "brought",
+        "bought"
+      ],
+      "answer": 3,
+      "explanation": "'buy' → 'bought'; 'brought' esa 'bring' (olib kelmoq) ning o'tgan shakli.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ a great time at the party last night.",
+      "options": [
+        "had",
+        "have",
+        "haved",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "'have a great time' iborasi, o'tgan zamonda 'had'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which Past Simple form is regular (with -ed), not irregular?",
+      "options": [
+        "came",
+        "made",
+        "played",
+        "saw"
+      ],
+      "answer": 2,
+      "explanation": "'play' — to'g'ri fe'l (played); came, made, saw — noto'g'ri fe'llar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My grandmother ___ a big cake for my birthday last Sunday.",
+      "options": [
+        "maked",
+        "made",
+        "did",
+        "makes"
+      ],
+      "answer": 1,
+      "explanation": "Tort pishiriladi — 'make a cake'; make → made.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom ___ home at 11 o'clock last night.",
+      "options": [
+        "comed",
+        "come",
+        "comes",
+        "came"
+      ],
+      "answer": 3,
+      "explanation": "come → came; 'last night' o'tmishni bildiradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Last Saturday Anna got up late. She had breakfast and then she went to the shops. She bought a new dress. In the evening her friends came to her house and they made pizza.\" Which sentence is TRUE?",
+      "options": [
+        "She bought a dress in the evening.",
+        "Her friends came in the evening.",
+        "She had breakfast after the shops.",
+        "She made pizza at the shops."
+      ],
+      "answer": 1,
+      "explanation": "Matnda 'In the evening her friends came to her house' deyilgan; ko'ylakni kunduzi do'konda olgan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"Last summer we went to Samarkand and seed a lot of old buildings.\"",
+      "options": [
+        "went",
+        "Last summer",
+        "seed",
+        "old buildings"
+      ],
+      "answer": 2,
+      "explanation": "'see' noto'g'ri fe'l: o'tgan zamonda 'saw', 'seed' emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has ALL verbs in the correct past form?",
+      "options": [
+        "I went home, haved dinner and saw a film.",
+        "I goed home, had dinner and saw a film.",
+        "I went home, had dinner and seen a film.",
+        "I went home, had dinner and saw a film."
+      ],
+      "answer": 3,
+      "explanation": "go → went, have → had, see → saw; 'haved', 'goed', 'seen' bu yerda xato.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yesterday my dad ___ me a new phone and I ___ very happy.",
+      "options": [
+        "bought / was",
+        "buyed / was",
+        "bought / were",
+        "buys / am"
+      ],
+      "answer": 0,
+      "explanation": "buy → bought; 'I' bilan o'tgan zamonda 'was'.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

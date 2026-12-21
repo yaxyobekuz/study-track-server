@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 571,
+  "topicName": "Grammatika: Defining relative clauses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"A goalkeeper is a player ___ tries to stop the ball going into the net.\"",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "explanation": "Odam haqida, ega vazifasidagi nisbiy olmosh — who.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"That's the stadium ___ the final will be played.\"",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Joyni bildiradi va gapda predlog yo'q — where.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Do you know the girl ___ brother won the gold medal?\"",
+      "options": [
+        "who",
+        "who's",
+        "whose",
+        "that"
+      ],
+      "answer": 2,
+      "explanation": "Egalik (uning akasi) — whose.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"This is the new racket ___ I bought last week.\"",
+      "options": [
+        "who",
+        "where",
+        "whose",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "Narsa haqida — which (yoki that).",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'll never forget the day ___ our team won the cup.\"",
+      "options": [
+        "when",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": 0,
+      "explanation": "Vaqtni bildiruvchi ot (the day) dan keyin — when.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which sentence can the relative pronoun be left out?",
+      "options": [
+        "The man who coaches us is from Spain.",
+        "The trainers that I wanted were sold out.",
+        "The team that won the league got a cup.",
+        "The athlete who broke the record is 19."
+      ],
+      "answer": 1,
+      "explanation": "Nisbiy olmosh to'ldiruvchi bo'lsa (I wanted them) tushirib qoldirilishi mumkin; ega bo'lsa — yo'q.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "The ball that we used in the match was new.",
+        "The pool where we swim is heated in winter.",
+        "The coach which trains our team is very strict.",
+        "The player whose boots I borrowed is my cousin."
+      ],
+      "answer": 2,
+      "explanation": "Odam uchun 'which' emas, 'who' yoki 'that' ishlatiladi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "The sport which I'm most interested in it is rugby.",
+        "The sport in that I'm most interested is rugby.",
+        "The sport what I'm most interested in is rugby.",
+        "The sport I'm most interested in is rugby."
+      ],
+      "answer": 3,
+      "explanation": "To'ldiruvchi olmosh tushib qolishi mumkin; 'it' takrorlanmaydi, 'in that' va 'what' xato.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Join the sentences: \"This is the gym. My sister trains there.\"",
+      "options": [
+        "This is the gym where my sister trains.",
+        "This is the gym where my sister trains there.",
+        "This is the gym which my sister trains.",
+        "This is the gym who my sister trains in."
+      ],
+      "answer": 0,
+      "explanation": "'there' o'rniga 'where' keladi va takrorlanmaydi; 'which' bilan predlog (in) kerak bo'lardi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence can 'that' NOT directly replace the relative word?",
+      "options": [
+        "The book which you lent me was great.",
+        "The village where she grew up is tiny.",
+        "The boy who scored the goal is new.",
+        "The bike which was stolen was mine."
+      ],
+      "answer": 1,
+      "explanation": "'where' ni to'g'ridan-to'g'ri 'that' bilan almashtirib bo'lmaydi (faqat '...that she grew up in' deb qayta tuzish kerak).",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    }
+  ]
+}

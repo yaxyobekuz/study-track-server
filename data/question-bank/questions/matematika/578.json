@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 578,
+  "topicName": "Acting for SAT: Module 2 Hard Level Adaptive Section Breakdown",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Early studies suggested that the octopus's color changes were controlled entirely by its eyes. ______ researchers later discovered light-sensitive proteins in the animal's skin, indicating that the skin itself may detect light.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "For example,",
+        "Similarly,",
+        "However,",
+        "Therefore,"
+      ],
+      "answer": 2,
+      "explanation": "Ikkinchi gap birinchi gapdagi taxminga zid dalil keltiradi — qarama-qarshilik o'tishi \"However\" kerak.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The architect Zaha Hadid was known for her sweeping, fluid ______ her design for the Heydar Aliyev Center in Baku, for instance, contains almost no straight lines.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "forms;",
+        "forms,",
+        "forms",
+        "forms, which"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap: ularni nuqtali vergul bog'laydi; vergul yoki hech narsa — comma splice / run-on.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Although the committee's report was praised for its thoroughness, several reviewers found its conclusions ______: the authors had gathered extensive data but declined to state what that data implied for policy.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "inflammatory",
+        "redundant",
+        "erroneous",
+        "equivocal"
+      ],
+      "answer": 3,
+      "explanation": "Mualliflar aniq xulosa aytishdan qochgan — \"equivocal\" (noaniq, ikki ma'noli). Ma'lumot xato yoki keskin degan ishora yo'q.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The migration patterns of the Arctic tern, a seabird that travels roughly 70,000 kilometers each year, ______ been tracked using lightweight geolocators.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has",
+        "have",
+        "is having",
+        "having"
+      ],
+      "answer": 1,
+      "explanation": "Ega — \"patterns\" (ko'plik); oraliq ibora va appozitsiya e'tiborga olinmaydi, shuning uchun \"have\".",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While researching a topic, a student has taken the following notes:\n• The Voynich manuscript is a 15th-century book written in an unknown script.\n• Radiocarbon dating placed its vellum between 1404 and 1438.\n• Cryptographers, linguists, and computer scientists have all attempted to decode it.\n• No one has yet deciphered its text.\n\nThe student wants to emphasize the manuscript's resistance to decipherment. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "The Voynich manuscript, whose vellum dates to between 1404 and 1438, is written in an unknown script.",
+        "The Voynich manuscript is a 15th-century book that cryptographers and linguists have examined closely.",
+        "Although cryptographers, linguists, and computer scientists have tried, no one has deciphered the Voynich text.",
+        "Radiocarbon dating has placed the vellum of the Voynich manuscript in the early fifteenth century."
+      ],
+      "answer": 2,
+      "explanation": "Maqsad — matn ochilmaganini ta'kidlash: faqat shu variant ko'p urinishlar va natija yo'qligini birga aytadi.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many people assume that desert plants survive mainly by storing water. The creosote bush, however, stores very little; instead, its small, resin-coated leaves reduce water loss, and its extensive roots absorb moisture quickly after rare rains.\n\nWhich choice best describes the function of the second sentence in the overall structure of the text?",
+      "options": [
+        "It offers an example that supports the assumption described in the first sentence.",
+        "It presents a case that complicates a common assumption stated in the first sentence.",
+        "It explains why scientists first proposed the assumption in the first sentence.",
+        "It summarizes research showing that most desert plants store large amounts of water."
+      ],
+      "answer": 1,
+      "explanation": "\"However\" va \"stores very little\" — ikkinchi gap umumiy taxminga mos kelmaydigan misol keltiradi.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Trained as a physician before turning to literature, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Anton Chekhov drew on his medical experience to depict illness with clinical precision.",
+        "illness was depicted by Anton Chekhov with clinical precision, drawing on his medical experience.",
+        "Anton Chekhov's stories depict illness with clinical precision, drawing on his medical experience.",
+        "clinical precision marks Chekhov's depictions of illness, which drew on his medical experience."
+      ],
+      "answer": 0,
+      "explanation": "Kirish iborasi (Trained as a physician) shifati darhol shaxsga — \"Anton Chekhov\"ga tegishli bo'lishi kerak (dangling modifier qoidasi).",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Researchers found that honeybee colonies located near diverse wildflower meadows produced more brood than colonies near large single-crop fields, even when both groups had access to similar total quantities of pollen. This finding suggests that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "the total amount of pollen available is the only factor that affects brood production.",
+        "single-crop fields provide honeybees with more pollen than wildflower meadows do.",
+        "honeybees avoid foraging in single-crop fields whenever other options exist.",
+        "the variety of pollen sources, not just their quantity, may influence colony development."
+      ],
+      "answer": 3,
+      "explanation": "Pollen miqdori teng bo'lgani holda natija farq qilgan — demak xilma-xillik ta'sir qilishi mumkin.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "By the time the bridge finally opened to traffic, engineers ______ on its design for more than a decade.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "worked",
+        "had been working",
+        "have worked",
+        "will have worked"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi voqeadan (opened) oldin davom etgan ish — past perfect progressive \"had been working\".",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The novelist's prose is notably ______: she rarely uses two words where one will do, and her chapters seldom exceed a few pages.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "ornate",
+        "whimsical",
+        "economical",
+        "archaic"
+      ],
+      "answer": 2,
+      "explanation": "Ortiqcha so'z ishlatmaslik — \"economical\" (tejamkor, ixcham) uslub; \"ornate\" aksincha bezakli degani.",
+      "source": "Erica Meltzer Verbal, Module 2 (Hard)"
+    }
+  ]
+}

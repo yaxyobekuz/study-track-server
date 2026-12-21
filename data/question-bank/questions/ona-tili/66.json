@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 66,
+  "topicName": "Ko'rsatish olmoshlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat ko'rsatish olmoshlari berilgan?",
+      "options": [
+        "bu, shu, o'sha, ana",
+        "bu, kim, o'sha, mana",
+        "shu, hamma, ana, u",
+        "o'sha, o'z, bu, mana"
+      ],
+      "answer": 0,
+      "explanation": "Kim — so'roq, hamma — belgilash, o'z — o'zlik olmoshi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'rsatish olmoshi kelishik qo'shimchasi bilan to'g'ri yozilgan?",
+      "options": [
+        "Buga qanday javob berasan?",
+        "Shuga qanday javob berasan?",
+        "Bu ga qanday javob berasan?",
+        "Bunga qanday javob berasan?"
+      ],
+      "answer": 3,
+      "explanation": "Bu, shu olmoshlariga jo'nalish qo'shimchasi qo'shilganda n orttiriladi va qo'shib yoziladi: bunga, shunga.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ko'rsatish olmoshi ega vazifasida kelgan?",
+      "options": [
+        "Shu kitobni menga berib tur.",
+        "Shuni hech qachon unutma.",
+        "Shu — mening eng yaqin do'stim.",
+        "Shunda hammasi tushunarli bo'ldi."
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda shu — kim? so'rog'iga javob beruvchi ega; boshqalarida aniqlovchi, to'ldiruvchi, hol.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rasmiy uslubda (hujjatlarda) 'shu' o'rnida ko'proq qo'llanadigan ko'rsatish olmoshi qaysi?",
+      "options": [
+        "ana",
+        "ushbu",
+        "mana",
+        "o'sha"
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy ish uslubida 'Ushbu buyruq...', 'ushbu ariza' kabi ushbu qo'llanadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'bu' olmoshi ko'plik qo'shimchasini olib, ot o'rnida kelgan?",
+      "options": [
+        "Bular — bizning yangi o'quvchilarimiz.",
+        "Bu o'quvchilar yangi kelishgan.",
+        "Bu bizning yangi o'quvchimiz.",
+        "Bunday o'quvchilar kam uchraydi."
+      ],
+      "answer": 0,
+      "explanation": "Bular — bu + lar, mustaqil ot o'rnida kelgan; boshqalarida ko'plik qo'shimchasi olmoshda emas yoki umuman yo'q.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bunday' ko'rsatish olmoshi ko'pincha qaysi so'z turkumi o'rnida qo'llanadi?",
+      "options": [
+        "ot",
+        "sifat",
+        "son",
+        "fe'l"
+      ],
+      "answer": 1,
+      "explanation": "Bunday — qanday? so'rog'iga javob bo'lib, belgi bildiradi, sifat o'rnida keladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'rsatish olmoshi aniqlovchi vazifasida kelgan?",
+      "options": [
+        "Buni bobom ekkan.",
+        "Bu — bobom ekkan daraxt.",
+        "Bu daraxtni bobom ekkan.",
+        "Bobom bunda daraxt ekkan."
+      ],
+      "answer": 2,
+      "explanation": "Bu daraxt — qaysi daraxt? so'rog'iga javob, aniqlovchi; boshqalarida to'ldiruvchi, ega, hol.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi ko'rsatish olmoshlari o'rin-payt kelishigida?",
+      "options": [
+        "bunga, shunga, o'shanga",
+        "bundan, shundan, o'shandan",
+        "buni, shuni, o'shani",
+        "bunda, shunda, o'shanda"
+      ],
+      "answer": 3,
+      "explanation": "-da — o'rin-payt kelishigi; -ga jo'nalish, -dan chiqish, -ni tushum.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ana' va 'mana' olmoshlarining farqi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "ana — yaqindagi, mana — uzoqroqdagi narsani ko'rsatadi",
+        "ana — uzoqroqdagi, mana — yaqindagi narsani ko'rsatadi",
+        "ana — o'tgan, mana — kelasi zamondagi narsani ko'rsatadi",
+        "ana — faqat shaxsni, mana — faqat narsani ko'rsatadi"
+      ],
+      "answer": 1,
+      "explanation": "Mana so'zlovchiga yaqin narsani, ana esa uzoqroqdagi narsani ko'rsatadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ko'rsatish olmoshi oldingi gapdagi butun fikr o'rnida kelgan?",
+      "options": [
+        "Bu bola imtihondan a'lo baho oldi.",
+        "Bu imtihon juda qiyin bo'ldi.",
+        "Ukam imtihondan a'lo baho oldi. Bu hammamizni quvontirdi.",
+        "Bu yerda ertaga imtihon bo'ladi."
+      ],
+      "answer": 2,
+      "explanation": "Bu ikkinchi gapda 'ukamning a'lo baho olgani' degan butun fikrga ishora qiladi; boshqalarida otga bog'langan.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

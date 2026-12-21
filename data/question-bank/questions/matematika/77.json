@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 77,
+  "topicName": "Kvadrat funksiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "y = 2x^2 − 8x + 3 parabola uchining koordinatalarini toping.",
+      "options": [
+        "(2; −5)",
+        "(−2; 27)",
+        "(4; 3)",
+        "(2; 3)"
+      ],
+      "answer": 0,
+      "explanation": "x0 = −b/(2a) = 8/4 = 2, y0 = 8 − 16 + 3 = −5. Uch (2; −5).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = −x^2 + 6x − 5 funksiyaning qiymatlar sohasini toping.",
+      "options": [
+        "[4; +∞)",
+        "(−∞; 4]",
+        "(−∞; −5]",
+        "(−∞; 3]"
+      ],
+      "answer": 1,
+      "explanation": "a < 0, uch x0 = 3 da y = −9 + 18 − 5 = 4 — eng katta qiymat. E(y) = (−∞; 4].",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 + 4x + 9 funksiyaning eng kichik qiymatini toping.",
+      "options": [
+        "9",
+        "−2",
+        "5",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "y = (x + 2)^2 + 5, eng kichik qiymat x = −2 da 5 ga teng.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 + bx + c parabolaning uchi (3; −4) nuqtada. b + c ni toping.",
+      "options": [
+        "11",
+        "1",
+        "−11",
+        "−1"
+      ],
+      "answer": 3,
+      "explanation": "y = (x − 3)^2 − 4 = x^2 − 6x + 5, demak b = −6, c = 5, b + c = −1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = −3x^2 + 12x − 1 parabolaning simmetriya o'qini toping.",
+      "options": [
+        "x = 2",
+        "x = −2",
+        "x = 4",
+        "x = 6"
+      ],
+      "answer": 0,
+      "explanation": "Simmetriya o'qi x = −b/(2a) = −12/(−6) = 2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = −x^2 + 2x + 8 funksiya grafigi OX o'qini qaysi nuqtalarda kesadi?",
+      "options": [
+        "(−4; 0) va (2; 0)",
+        "(4; 0) va (−2; 0)",
+        "(8; 0) va (−1; 0)",
+        "(2; 0) va (4; 0)"
+      ],
+      "answer": 1,
+      "explanation": "−x^2 + 2x + 8 = 0 ⇒ x^2 − 2x − 8 = 0 ⇒ x = 4 yoki x = −2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "m ning qanday qiymatlarida y = x^2 − 2mx + 2m + 3 funksiya grafigi OX o'qiga urinadi?",
+      "options": [
+        "m = 3",
+        "m = −1",
+        "m = 3 yoki m = −1",
+        "m = 1 yoki m = −3"
+      ],
+      "answer": 2,
+      "explanation": "Urinish uchun D/4 = m^2 − 2m − 3 = 0 ⇒ m = 3 yoki m = −1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "60 m uzunlikdagi to'r bilan devorga tutash to'g'ri to'rtburchak shaklidagi maydon uch tomondan o'raladi. Maydonning eng katta yuzini toping (m^2).",
+      "options": [
+        "450",
+        "225",
+        "900",
+        "400"
+      ],
+      "answer": 0,
+      "explanation": "Devorga perpendikulyar tomon x bo'lsa, S = x(60 − 2x) = −2x^2 + 60x; x = 15 da S = 15·30 = 450.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = ax^2 + bx + c parabola (0; 3), (1; 0) va (−1; 8) nuqtalardan o'tadi. Funksiyaning eng kichik qiymatini toping.",
+      "options": [
+        "3",
+        "−4",
+        "1",
+        "−1"
+      ],
+      "answer": 3,
+      "explanation": "c = 3, a + b = −3, a − b = 5 ⇒ a = 1, b = −4. y = x^2 − 4x + 3 = (x − 2)^2 − 1, eng kichik qiymat −1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = −x^2 + 4x + 1 funksiyaning [3; 5] kesmadagi eng katta qiymatini toping.",
+      "options": [
+        "5",
+        "4",
+        "1",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "Uch x0 = 2 kesmaga tegishli emas; [3; 5] da funksiya kamayadi, eng katta qiymat y(3) = −9 + 12 + 1 = 4.",
+      "source": "IDC 2"
+    }
+  ]
+}

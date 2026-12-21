@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 111,
+  "topicName": "Physical well-being: Choosing healthy food.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which breakfast is the healthiest?",
+      "options": [
+        "chocolate biscuits and a glass of cola",
+        "chips and a fizzy drink",
+        "porridge with fruit and milk",
+        "sweets and a piece of cake"
+      ],
+      "answer": 2,
+      "explanation": "Bo'tqa, meva va sut — foydali; qolganlarida shakar va yog' ko'p.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Label: \"Crisps: salt 2 g per bag. Nuts: salt 0.1 g per bag.\"\nWhich snack is better if you want less salt?",
+      "options": [
+        "the crisps",
+        "both are the same",
+        "we can't say",
+        "the nuts"
+      ],
+      "answer": 3,
+      "explanation": "0.1 g < 2 g — yong'oqda tuz kamroq.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doctors say we need ___ fruit and vegetables every day.",
+      "options": [
+        "lots of",
+        "an",
+        "any",
+        "a"
+      ],
+      "answer": 0,
+      "explanation": "Ijobiy gapda ko'p miqdor uchun \"lots of\"; a/an ko'plik bilan kelmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which drink is the best choice when you are thirsty after sport?",
+      "options": [
+        "cola",
+        "water",
+        "coffee",
+        "a milkshake"
+      ],
+      "answer": 1,
+      "explanation": "Sportdan keyin eng foydali ichimlik — suv.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Sam doesn't eat breakfast. At 11 o'clock he is always hungry, so he buys crisps and a fizzy drink.\"\nWhat is the best advice for Sam?",
+      "options": [
+        "Have a healthy breakfast at home, like eggs.",
+        "Buy two bags of crisps and a drink instead of one.",
+        "Drink cola every morning before school.",
+        "Never eat anything before lunch."
+      ],
+      "answer": 0,
+      "explanation": "Muammo — nonushta qilmaslik; uyda foydali nonushta qilish uni hal qiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which food group gives us a lot of protein?",
+      "options": [
+        "apples, oranges and grapes",
+        "sugar, sweets and cake",
+        "lettuce, cucumber and carrots",
+        "fish, eggs and beans"
+      ],
+      "answer": 3,
+      "explanation": "Baliq, tuxum, loviya — oqsilga boy.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Labels (150 g each): \"Yoghurt A: sugar 15 g. Yoghurt B: sugar 5 g.\"\nWhich statement is true?",
+      "options": [
+        "Yoghurt B has three times as much sugar.",
+        "Yoghurt A has three times as much sugar.",
+        "Yoghurt A has 10 g less sugar.",
+        "They have got the same sugar."
+      ],
+      "answer": 1,
+      "explanation": "15 : 5 = 3 — A da shakar uch barobar ko'p (B dan 10 g ortiq).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which advice is healthy AND grammatically correct?",
+      "options": [
+        "Don't eat any fruit, and drink some cola.",
+        "Eat a lots of sweets, and drink some water.",
+        "Don't eat a lot of sweets, and drink some water.",
+        "Don't eat sweets, and don't drinks any water."
+      ],
+      "answer": 2,
+      "explanation": "\"a lots of\" va \"don't drinks\" xato; meva yemaslik foydali emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In my lunchbox there's a sandwich, an apple and ___ water.",
+      "options": [
+        "a",
+        "some",
+        "an",
+        "any"
+      ],
+      "answer": 1,
+      "explanation": "water sanalmaydi, tasdiq gapda — some.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Healthy plate: half fruit and vegetables, a quarter protein, a quarter grains (bread, rice, pasta).\nWhich meal follows this plan?",
+      "options": [
+        "a big salad, some chicken and a little rice",
+        "a very big plate of pasta with lots of cheese on top",
+        "a burger, chips and a cola",
+        "fish and chips with no vegetables"
+      ],
+      "answer": 0,
+      "explanation": "Yarmi sabzavot (salat), chorak oqsil (tovuq), chorak don (guruch).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

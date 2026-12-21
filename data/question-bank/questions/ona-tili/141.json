@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 141,
+  "topicName": "Grammatik to'g'rilik esseda",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega va kesim shaxs-son jihatidan to'g'ri moslashgan?",
+      "options": [
+        "Men va do'stim kutubxonaga bordi.",
+        "Sen va ukang kutubxonaga bordik.",
+        "Biz kutubxonaga bording.",
+        "Men va do'stim kutubxonaga bordik."
+      ],
+      "answer": 3,
+      "explanation": "«Men va do'stim» birgalikda «biz» ma'nosini beradi, shuning uchun kesim I shaxs ko'pligida (bordik) bo'ladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ravishdosh oboroti bilan bog'liq grammatik xato bor?",
+      "options": [
+        "Kitobni o'qib chiqib, u menga juda yoqdi.",
+        "Kitobni o'qib chiqib, men uni do'stimga berdim.",
+        "Darsni tugatib, o'quvchilar hovliga chiqishdi.",
+        "Ishdan qaytib, onam kechki ovqat tayyorladi."
+      ],
+      "answer": 0,
+      "explanation": "Ravishdosh ifodalagan harakatni (o'qib chiqish) gapning egasi bajarishi kerak; bu gapda ega «kitob» bo'lib, u o'qimaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada ortiqcha so'z (pleonazm) qo'llangan?",
+      "options": [
+        "yangi loyiha",
+        "bo'sh vakansiya",
+        "katta muammo",
+        "muhim vazifa"
+      ],
+      "answer": 1,
+      "explanation": "«Vakansiya» so'zining o'zi «bo'sh ish o'rni» degani, shuning uchun «bo'sh» so'zi ortiqcha.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda zamon shakllari izchil qo'llangan?",
+      "options": [
+        "Kecha kutubxonaga bordim va u yerdan ikkita kitob olaman.",
+        "Ertaga kutubxonaga bordim va u yerdan ikkita kitob oldim.",
+        "Kecha kutubxonaga bordim va u yerdan ikkita kitob oldim.",
+        "Kecha kutubxonaga boraman va u yerdan ikkita kitob oldim."
+      ],
+      "answer": 2,
+      "explanation": "«Kecha» o'tgan zamonni talab qiladi va ikki kesim ham o'tgan zamonda (bordim, oldim) bo'lishi kerak.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kelishik qo'shimchasi noto'g'ri qo'llangan?",
+      "options": [
+        "Biz bu masalani haqida uzoq bahslashdik.",
+        "O'quvchilar ustozga minnatdorlik bildirishdi.",
+        "Men bu fikrga to'liq qo'shilmayman.",
+        "Ular muammoni birgalikda hal qilishdi."
+      ],
+      "answer": 0,
+      "explanation": "«Haqida» ko'makchisi bilan ot bosh kelishikda keladi: «bu masala haqida»; «masalani haqida» — xato.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap grammatik jihatdan tugallanmagan, ya'ni kesimi yo'q?",
+      "options": [
+        "Texnologiyalar jadal rivojlanayotgan hozirgi davrda yoshlar kitobni kamroq o'qimoqda.",
+        "Texnologiyalar jadal rivojlanayotgan hozirgi davrda yoshlarning kitobga bo'lgan qiziqishi.",
+        "Hozirgi davrda yoshlarning kitobga bo'lgan qiziqishini oshirish muhim vazifadir.",
+        "Kitobga qiziqish oilada, ota-onaning shaxsiy namunasi orqali shakllanadi."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri javobdagi gap faqat ega guruhidan iborat, unda kesim yo'q — fikr tugallanmagan; esseda bunday «yarim gap»lar ko'p uchraydigan xato.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sabab ma'nosi ikki marta ifodalanib, grammatik ortiqchalik yuzaga kelgan?",
+      "options": [
+        "U ko'p o'qigani uchun imtihondan yaxshi o'tdi.",
+        "U imtihondan yaxshi o'tdi, chunki ko'p o'qigan edi.",
+        "Chunki u ko'p o'qigani uchun imtihondan yaxshi o'tdi.",
+        "U ko'p o'qidi, shuning uchun imtihondan yaxshi o'tdi."
+      ],
+      "answer": 2,
+      "explanation": "Sabab «chunki» bilan ham, «-gani uchun» bilan ham berilgan; ulardan biri yetarli.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bu kitob meni hayotimni o'zgartirdi.» gapining grammatik jihatdan to'g'ri shaklini toping.",
+      "options": [
+        "Bu kitob menga hayotimni o'zgartirdi.",
+        "Bu kitob mendan hayotimni o'zgartirdi.",
+        "Bu kitob meni hayotim o'zgartirdi.",
+        "Bu kitob mening hayotimni o'zgartirdi."
+      ],
+      "answer": 3,
+      "explanation": "Qaratqich vazifasida «mening» kelishi kerak (mening hayotim); «meni» tushum kelishigi — esselarda tez-tez uchraydigan xato.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifat daraja shakli noto'g'ri qo'llangan?",
+      "options": [
+        "Bu yo'l avvalgi yo'ldan ancha qisqaroq.",
+        "Bu loyiha barcha takliflar ichida eng qulayroq yechim edi.",
+        "U sinfdagi eng tirishqoq o'quvchi hisoblanadi.",
+        "Bugun havo kechagidan ancha iliqroq."
+      ],
+      "answer": 1,
+      "explanation": "«Eng» (orttirma daraja) va «-roq» (qiyosiy daraja) bir so'zda birga qo'llanmaydi: «eng qulay» yoki «qulayroq» bo'ladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ikki xil grammatik xato bor?",
+      "options": [
+        "Sinfimizdan beshta o'quvchilar olimpiadada qatnashdi.",
+        "Sinfimizdan beshta o'quvchi olimpiadaga qatnashdi.",
+        "Sinfimizdan beshta o'quvchi olimpiadada qatnashdi.",
+        "Sinfimizdan beshta o'quvchilar olimpiadaga qatnashdi."
+      ],
+      "answer": 3,
+      "explanation": "Sondan keyin ot ko'plik qo'shimchasini olmaydi (beshta o'quvchi), «qatnashmoq» fe'li esa o'rin-payt kelishigini talab qiladi (olimpiadada qatnashdi).",
+      "source": "Mukammal esse"
+    }
+  ]
+}

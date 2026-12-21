@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 34,
+  "topicName": "Ot bo'yicha amaliy mashqlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Sinfdoshlarimizga' so'zining morfemik tarkibi to'g'ri ajratilgan javobni toping.",
+      "options": [
+        "sinf-dosh-lar-imiz-ga",
+        "sinfdosh-la-rimiz-ga",
+        "sinf-dosh-lari-miz-ga",
+        "sin-fdosh-lar-imiz-ga"
+      ],
+      "answer": 0,
+      "explanation": "sinf (o'zak) + -dosh (ot yasovchi) + -lar (ko'plik) + -imiz (egalik) + -ga (jo'nalish kelishigi).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda imlo xatosi bor?",
+      "options": [
+        "Qishlog'imizda bog'lar ko'p.",
+        "Ota onamizni hurmat qilamiz.",
+        "Do'stimga qo'lqop sovg'a qildim.",
+        "Yillar-yillar o'tdi."
+      ],
+      "answer": 1,
+      "explanation": "Juft ot chiziqcha bilan yoziladi: ota-onamizni.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda ham ot yasovchi, ham egalik qo'shimchasi qatnashgan?",
+      "options": [
+        "kitobimiz",
+        "ishchi",
+        "ishchimiz",
+        "bog'lar"
+      ],
+      "answer": 2,
+      "explanation": "ish + -chi (ot yasovchi) + -miz (egalik); kitobimizda yasovchi yo'q, ishchida egalik yo'q, bog'larda faqat ko'plik.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bog'bon ukasi bilan olmazorda daraxtlarni sug'ordi' gapida nechta ot bor?",
+      "options": [
+        "3 ta",
+        "5 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "answer": 3,
+      "explanation": "Otlar: bog'bon, ukasi, olmazorda, daraxtlarni — 4 ta; bilan ko'makchi, sug'ordi fe'l.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi barcha so'zlar to'g'ri yozilgan?",
+      "options": [
+        "toshbaqa, ota-bobo, qishloqqa",
+        "tosh baqa, ota-bobo, qishloqqa",
+        "toshbaqa, otabobo, qishloqqa",
+        "toshbaqa, ota-bobo, qishloqga"
+      ],
+      "answer": 0,
+      "explanation": "Qo'shma ot qo'shib (toshbaqa), juft ot chiziqcha bilan (ota-bobo) yoziladi, q dan keyin -qa qo'shiladi (qishloqqa).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z ham aniq, ham yasama ot?",
+      "options": [
+        "do'stlik",
+        "oshpaz",
+        "daraxt",
+        "aql"
+      ],
+      "answer": 1,
+      "explanation": "Oshpaz (osh + -paz) — yasama, shaxsni bildiruvchi aniq ot; do'stlik yasama, lekin mavhum; daraxt aniq, lekin tub; aql tub va mavhum.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'O'g'limizning' so'zi tahlilida qaysi javob to'g'ri?",
+      "options": [
+        "unli tushgan, II shaxs ko'plik egalik, qaratqich kelishigi",
+        "undosh o'zgargan, I shaxs ko'plik egalik, qaratqich kelishigi",
+        "unli tushgan, I shaxs ko'plik egalik, qaratqich kelishigi",
+        "unli tushgan, I shaxs ko'plik egalik, tushum kelishigi"
+      ],
+      "answer": 2,
+      "explanation": "o'g'il + -imiz → o'g'limiz (i unlisi tushgan), -imiz — I shaxs ko'plik, -ning — qaratqich kelishigi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Akamning sinfdoshi – tilshunos' gapi tahlilida to'g'ri fikrni toping.",
+      "options": [
+        "sinfdoshi – qo'shma ot, ega vazifasida",
+        "akamning – juft ot, aniqlovchi vazifasida",
+        "tilshunos – qo'shma ot, ega vazifasida",
+        "tilshunos – yasama ot, kesim vazifasida"
+      ],
+      "answer": 3,
+      "explanation": "Tilshunos (til + -shunos) yasama ot bo'lib, kesim vazifasida kelgan; sinfdosh ham yasama, akamning esa juft emas.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda otlashgan so'z ega vazifasida kelgan?",
+      "options": [
+        "Yaxshilar doim yordam beradi.",
+        "Yaxshilarga yordam ber.",
+        "Yaxshi bola doim yordam beradi.",
+        "U yaxshilarning do'sti."
+      ],
+      "answer": 0,
+      "explanation": "Yaxshilar — otlashgan sifat, bosh kelishikda, kimlar? so'rog'iga javob beradi — ega; boshqa gaplarda u to'ldiruvchi, aniqlovchi yoki oddiy sifat.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Sizning ukasi bizning maktabga o'qishga keldi' gapidagi xatolarni to'g'rilang: qaysi so'z shakllari to'g'ri?",
+      "options": [
+        "ukang, maktabimizga",
+        "ukangiz, maktabimizga",
+        "ukangiz, maktabingizga",
+        "ukasi, maktabimga"
+      ],
+      "answer": 1,
+      "explanation": "'Sizning' bilan II shaxs ko'plik -ingiz (ukangiz), 'bizning' bilan I shaxs ko'plik -imiz (maktabimizga) mos keladi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

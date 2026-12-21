@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 357,
+  "topicName": "To'g'ri burchakli parallelepiped",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepipedning asos tomonlari 3 va 4, diagonali 13 ga teng. Uning hajmini toping.",
+      "options": [
+        "156",
+        "72",
+        "144",
+        "120"
+      ],
+      "answer": 2,
+      "explanation": "c = √(169 − 9 − 16) = 12; V = 3·4·12 = 144.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepipedning asosi tomoni 4 bo'lgan kvadrat, diagonali 9 ga teng. Hajmini toping.",
+      "options": [
+        "128",
+        "81",
+        "96",
+        "112"
+      ],
+      "answer": 3,
+      "explanation": "h = √(81 − 16 − 16) = 7; V = 16·7 = 112.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepipedning uchta turli yog'ining yuzlari 12, 15 va 20 ga teng. Hajmini toping.",
+      "options": [
+        "47",
+        "3600",
+        "60",
+        "120"
+      ],
+      "answer": 2,
+      "explanation": "ab·bc·ca = (abc)^2 = 12·15·20 = 3600, V = 60.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri burchakli parallelepipedning bir uchidan chiquvchi uchta qirrasi yig'indisi 12 ga, diagonali 5√2 ga teng. To'la sirtini toping.",
+      "options": [
+        "47",
+        "94",
+        "44",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "S = 2(ab + bc + ca) = (a + b + c)^2 − (a^2 + b^2 + c^2) = 144 − 50 = 94.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri burchakli parallelepipedning diagonali bir uchidan chiquvchi ikki qirra bilan 60° va 45° burchak tashkil etadi. Diagonal uchinchi qirra bilan qanday burchak tashkil etadi?",
+      "options": [
+        "45°",
+        "30°",
+        "75°",
+        "60°"
+      ],
+      "answer": 3,
+      "explanation": "cos^2α + cos^2β + cos^2γ = 1: 1/4 + 1/2 + cos^2γ = 1, cosγ = 1/2, γ = 60°.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri burchakli parallelepipedning diagonali 8 ga teng va asos tekisligi bilan 30°, yon yoqlardan biri bilan 45° burchak tashkil etadi. Hajmini toping.",
+      "options": [
+        "64√2",
+        "32√2",
+        "64",
+        "128"
+      ],
+      "answer": 0,
+      "explanation": "h = 8sin30° = 4; yon yoqqa perpendikulyar qirra 8sin45° = 4√2; uchinchi qirra √(64 − 16 − 32) = 4; V = 4·4√2·4 = 64√2.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepiped qirralari 1 : 2 : 3 nisbatda, to'la sirti 88 ga teng. Hajmini toping.",
+      "options": [
+        "24",
+        "48",
+        "96",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "2(2k^2 + 6k^2 + 3k^2) = 22k^2 = 88, k = 2; qirralar 2, 4, 6, V = 48.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepipedning asos tomonlari 3 va 4, balandligi 5√3. Diagonali bilan asos tekisligi orasidagi burchakni toping.",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "answer": 2,
+      "explanation": "Asos diagonali 5, tgφ = 5√3/5 = √3, φ = 60°.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli parallelepipedning asos tomonlari 6 va 8, diagonal kesimining yuzi 120 ga teng. Hajmini toping.",
+      "options": [
+        "480",
+        "576",
+        "720",
+        "960"
+      ],
+      "answer": 1,
+      "explanation": "Asos diagonali 10, h = 120/10 = 12; V = 6·8·12 = 576.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCDA1B1C1D1 to'g'ri burchakli parallelepipedda AB = 2, AD = AA1 = 1. AC va AB1 diagonallar orasidagi burchak kosinusini toping.",
+      "options": [
+        "4/5",
+        "3/5",
+        "1/5",
+        "2/5"
+      ],
+      "answer": 0,
+      "explanation": "A boshida AC(2; 1; 0), AB1(2; 0; 1): cosφ = 4/(√5·√5) = 4/5.",
+      "source": "IDC Stereometriya"
+    }
+  ]
+}

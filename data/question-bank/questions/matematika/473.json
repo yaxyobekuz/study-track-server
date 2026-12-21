@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 473,
+  "topicName": "Erica Meltzer Grammar: Ch 8 Possessive Apostrophes & Nouns",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The town has only one art museum, and the ______ new policy requires all visitors to sign in at the front desk.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "museum's",
+        "museums'",
+        "museums",
+        "museum"
+      ],
+      "answer": 0,
+      "explanation": "Bitta muzey (birlik) va egalik: \"museum's\".",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After the championship game, all twelve ______ uniforms were sent to the laundry at once.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "player's",
+        "players",
+        "players'",
+        "players's"
+      ],
+      "answer": 2,
+      "explanation": "O'n ikki o'yinchi — ko'plik, egalik: -s dan keyin apostrof \"players'\".",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The library recently expanded its ______ section to include more picture books and audiobooks.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "childrens'",
+        "children's",
+        "childrens",
+        "children"
+      ],
+      "answer": 1,
+      "explanation": "\"children\" o'zi ko'plik (s bilan tugamaydi), shuning uchun egalik 's bilan: \"children's\". \"childrens'\" — noto'g'ri.",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Several ______ at the conference presented new research on the effects of ocean acidification on coral reefs.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "scientist's",
+        "scientists'",
+        "scientist",
+        "scientists"
+      ],
+      "answer": 3,
+      "explanation": "Bu yerda egalik yo'q — oddiy ko'plik ega, apostrof kerak emas: \"scientists\".",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Although the museum is small, ______ known for one of the finest collections of Islamic ceramics in Europe.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "its",
+        "its'",
+        "it's",
+        "their"
+      ],
+      "answer": 2,
+      "explanation": "Bu yerda \"it is known\" ma'nosi kerak — qisqartma \"it's\". \"its\" — egalik, \"its'\" umuman mavjud emas.",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ______ were displayed together for the first time in the gallery's main hall.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "artist's paintings",
+        "artists paintings'",
+        "artist's painting's",
+        "artists' painting's"
+      ],
+      "answer": 0,
+      "explanation": "Egalik apostrofi faqat egasida (artist's); \"paintings\" oddiy ko'plik — apostrofsiz.",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lewis and ______ expedition, which lasted from 1804 to 1806, produced the first detailed maps of much of the American Northwest.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Clarks'",
+        "Clarks",
+        "Clark",
+        "Clark's"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy (birgalikdagi) egalikda apostrof faqat oxirgi ismga qo'shiladi: \"Lewis and Clark's\". Clark — bitta shaxs, ko'plik emas.",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jazz musicians Louis Armstrong and Ella Fitzgerald were both ______ whose recordings shaped the sound of twentieth-century American music.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "a performer",
+        "performers",
+        "performer",
+        "the performer"
+      ],
+      "answer": 1,
+      "explanation": "Ot moslashuvi: ikki kishi (ko'plik ega) — ko'plik ot \"performers\" kerak.",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Researchers compared the two ______ results and found that both had overstated the effectiveness of the treatment.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "studies'",
+        "study's",
+        "studies",
+        "studys'"
+      ],
+      "answer": 0,
+      "explanation": "Ikki tadqiqot — ko'plik \"studies\" (y → ies), egalik: \"studies'\".",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The Johnsons have owned the land for six generations, and the ______ farmhouse, built in 1840, is now the oldest building in the county.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Johnson's",
+        "Johnsons",
+        "Johnsons'",
+        "Johnsons's"
+      ],
+      "answer": 2,
+      "explanation": "\"The Johnsons\" — butun oila (ko'plik), egalik -s' bilan: \"the Johnsons'\".",
+      "source": "Erica Meltzer Verbal, Ch 8"
+    }
+  ]
+}

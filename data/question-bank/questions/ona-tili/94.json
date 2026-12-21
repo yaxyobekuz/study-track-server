@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 94,
+  "topicName": "Undalma va kiritma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda undalma qatnashgan?",
+      "options": [
+        "Bahor keldi, dalalar yashnadi.",
+        "Bahor, kel, dalalarni yashnat!",
+        "Bahor — yilning eng go'zal fasli.",
+        "Bahorda dalalar ko'm-ko'k yashnaydi."
+      ],
+      "answer": 1,
+      "explanation": "\"Bahor, kel, dalalarni yashnat!\" gapida nutq bahorga qaratilgan, \"bahor\" vergul bilan ajratilgan va gap bo'laklari bilan bog'lanmagan — undalma; qolganlarida \"bahor\" ega yoki hol.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Anvar, kitobni o'qi.\" va \"Anvar kitobni o'qidi.\" gaplaridagi \"Anvar\" so'zi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Ikkalasida ham ega vazifasida kelgan",
+        "Birinchisida undalma, ikkinchisida ega",
+        "Birinchisida ega, ikkinchisida undalma",
+        "Ikkalasida ham undalma, chunki bosh kelishikda"
+      ],
+      "answer": 1,
+      "explanation": "\"Anvar, kitobni o'qi.\" gapida nutq Anvarga qaratilgan (vergul bilan ajratilgan undalma), \"Anvar kitobni o'qidi.\" gapida esa \"Anvar\" — harakat bajaruvchisi, ega.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Sen bolam, bugun charchading.",
+        "Sen, bolam bugun charchading.",
+        "Sen, bolam, bugun charchading.",
+        "Sen bolam bugun, charchading."
+      ],
+      "answer": 2,
+      "explanation": "Gap o'rtasida kelgan undalma ikki tomondan vergul bilan ajratiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Undalma haqidagi qaysi fikr NOTO'G'RI?",
+      "options": [
+        "Undalma gapning boshida, o'rtasida yoki oxirida kela oladi",
+        "Undalma gap bo'laklari bilan grammatik bog'lanmaydi",
+        "Undalma gapning ikkinchi darajali bo'lagi hisoblanadi",
+        "Undalma o'ziga tobe so'zlar bilan kengayishi mumkin"
+      ],
+      "answer": 2,
+      "explanation": "Undalma gap bo'laklari bilan grammatik aloqaga kirmaydi, shuning uchun gap bo'lagi hisoblanmaydi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kiritma gap qatnashgan?",
+      "options": [
+        "Navoiy (u 1441-yilda tug'ilgan) buyuk shoirdir.",
+        "Alisher Navoiy, buyuk shoir, Hirotda yashab ijod qilgan.",
+        "Afsuski, u bugun darsga kelmadi.",
+        "Bolalar, darsga kech qolmanglar."
+      ],
+      "answer": 0,
+      "explanation": "Qavs ichidagi \"u 1441-yilda tug'ilgan\" — gap mazmuniga qo'shimcha izoh beruvchi kiritma gap.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Toshkent, O'zbekistonning poytaxti, yildan yilga go'zallashmoqda.\" gapidagi vergullar bilan ajratilgan qism nima?",
+      "options": [
+        "Ajratilgan o'rin holi",
+        "Ajratilgan izohlovchi",
+        "Kengaygan undalma",
+        "Kiritma gap"
+      ],
+      "answer": 1,
+      "explanation": "\"O'zbekistonning poytaxti\" \"Toshkent\" so'zini izohlab, unga boshqacha nom beradi — ajratilgan izohlovchi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ajratilgan hol bor?",
+      "options": [
+        "Kecha, kechqurun soat oltida, mehmonlar keldi.",
+        "Onajon, sizni juda sog'indim.",
+        "Samarqand, qadimiy shahar, sayyohlarni o'ziga tortadi.",
+        "U (buni keyin bildim) shaharga ketgan ekan."
+      ],
+      "answer": 0,
+      "explanation": "\"kechqurun soat oltida\" payt holi \"kecha\"ni aniqlashtirib, vergullar bilan ajratilgan — ajratilgan hol.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Undalma bilan kiritma gapning farqi qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Undalma faqat qavsda, kiritma gap faqat vergul bilan ajratiladi",
+        "Kiritma gap ega vazifasida keladi, undalma kesimga bog'lanadi",
+        "Ikkalasi ham gapning bosh bo'laklari hisoblanadi",
+        "Undalma nutq qaratilgan shaxsni, kiritma gap qo'shimcha izohni bildiradi"
+      ],
+      "answer": 3,
+      "explanation": "Undalma — kimga qarab gapirilayotganini, kiritma gap esa asosiy fikrga qo'shimcha izoh, ma'lumotni bildiradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda kengaygan undalma bor?",
+      "options": [
+        "O'quvchilar imtihonga yaxshi tayyorlanishdi.",
+        "Imtihonga, albatta, yaxshi tayyorlaning.",
+        "O'quvchilar, ya'ni bitiruvchilar, imtihon topshirdi.",
+        "Aziz o'quvchilarim, imtihonga yaxshi tayyorlaning."
+      ],
+      "answer": 3,
+      "explanation": "\"Aziz o'quvchilarim\" — undalma (\"o'quvchilarim\") o'ziga tobe so'z (\"aziz\") bilan kengaygan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"U — buni hamma bilardi — sinfdagi eng yaxshi o'quvchi edi.\" gapidagi tirelar orasidagi qism nima?",
+      "options": [
+        "Undalma",
+        "Ajratilgan aniqlovchi",
+        "Kiritma gap",
+        "Uyushiq kesim"
+      ],
+      "answer": 2,
+      "explanation": "\"buni hamma bilardi\" — asosiy fikrga qo'shimcha izoh beruvchi, tire bilan ajratilgan kiritma gap.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

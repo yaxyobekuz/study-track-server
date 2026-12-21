@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 662,
+  "topicName": "Yozish: A story; A presentation about food miles. | Exam success: Stories.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence from a story: \"___ I reached the station, the train had already left.\"",
+      "options": [
+        "During",
+        "Until",
+        "While",
+        "By the time"
+      ],
+      "answer": 3,
+      "explanation": "\"By the time\" + Past simple, keyin Past perfect — bir harakat ikkinchisidan oldin tugaganini ko'rsatadi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best tense for the background of a story: \"The sun ___ and birds were singing when we set off.\"",
+      "options": [
+        "has shone",
+        "is shining",
+        "was shining",
+        "had been shone"
+      ],
+      "answer": 2,
+      "explanation": "Hikoyada fon (vaziyat) tasviri uchun Past continuous ishlatiladi; \"were singing\" bilan ham mos keladi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence from a story: \"We ___ for over an hour when the bus finally arrived.\"",
+      "options": [
+        "had been waiting",
+        "were waiting",
+        "waited",
+        "have been waiting"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi boshqa voqeagacha davom etgan harakat va davomiylik (for over an hour) — Past perfect continuous.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a story, what is the main purpose of the final paragraph?",
+      "options": [
+        "to give arguments for and against an idea",
+        "to list facts and statistics about the topic",
+        "to introduce the main characters and the setting",
+        "to show the outcome and the characters' feelings"
+      ],
+      "answer": 3,
+      "explanation": "Hikoyaning so'nggi qismida voqea yechimi va qahramonlarning his-tuyg'ulari beriladi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Exam success: a story task gives you the opening sentence. What must you do with it?",
+      "options": [
+        "Start with exactly that sentence.",
+        "Put the sentence at the end of the story.",
+        "Use the sentence only as your title.",
+        "Rewrite the sentence in your own words."
+      ],
+      "answer": 0,
+      "explanation": "Agar topshiriqda boshlang'ich gap berilsa, u aynan o'zgarishsiz hikoya boshida ishlatilishi shart.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which linker shows that something happened unexpectedly in a story?",
+      "options": [
+        "Eventually",
+        "Meanwhile",
+        "In the end",
+        "All of a sudden"
+      ],
+      "answer": 3,
+      "explanation": "\"All of a sudden\" — kutilmaganda; \"eventually\" va \"in the end\" — oxir-oqibat, \"meanwhile\" — shu vaqtda.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are giving a presentation about food miles. Which phrase is used to open it?",
+      "options": [
+        "Thank you all very much for listening.",
+        "Moving on to my next point, ...",
+        "Today I'm going to talk about food miles.",
+        "To sum up, food miles really matter."
+      ],
+      "answer": 2,
+      "explanation": "Taqdimot boshida mavzu e'lon qilinadi: \"Today I'm going to talk about ...\".",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In your food miles presentation, which phrase signals that you are moving to a new section?",
+      "options": [
+        "In conclusion, we should buy local.",
+        "Let's now turn to the solutions.",
+        "Are there any questions?",
+        "Good morning, everyone."
+      ],
+      "answer": 1,
+      "explanation": "\"Let's now turn to ...\" — yangi bo'limga o'tishni bildiruvchi signal ibora.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence from a story: \"After hours of searching, we ___ found the hotel.\"",
+      "options": [
+        "lastly",
+        "at first",
+        "eventually",
+        "at the end"
+      ],
+      "answer": 2,
+      "explanation": "\"Eventually\" — uzoq vaqtdan keyin, oxir-oqibat; \"at the end\" fe'l oldidan kelmaydi, \"lastly\" ro'yxatdagi oxirgi bandni bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence from a story is punctuated correctly?",
+      "options": [
+        "\"Hurry up,\" she shouted \"or we'll miss the ferry!\"",
+        "\"Hurry up,\" she shouted, \"or we'll miss the ferry!\"",
+        "\"Hurry up\" she shouted, \"or we'll miss the ferry!\"",
+        "\"Hurry up,\" she shouted, \"Or we'll miss the ferry\"!"
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma gap ichida vergul qo'shtirnoq ichida turadi, muallif so'zidan keyin vergul qo'yiladi, davomi kichik harf bilan boshlanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

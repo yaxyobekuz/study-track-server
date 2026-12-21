@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 25,
+  "topicName": "Daraja va uning xossalari, darajali ifodalar (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (2^5 · 2^7) : (2^3)^3",
+      "options": [
+        "4",
+        "2",
+        "16",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "2^12 : 2^9 = 2^3 = 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (3^4)^2 · 3^3 : 9^5",
+      "options": [
+        "1",
+        "9",
+        "27",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "3^8 · 3^3 = 3^11; 9^5 = 3^10; 3^11 : 3^10 = 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: 25^7 · 8^5 : 10^14",
+      "options": [
+        "10",
+        "2",
+        "5",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "25^7 = 5^14, 8^5 = 2^15; 5^14 · 2^15 = 10^14 · 2, demak javob 2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ifodaning qiymatini toping: (2^10 + 2^9) : (2^8 − 2^6)",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Surat 2^9(2 + 1) = 3 · 2^9, maxraj 2^6(4 − 1) = 3 · 2^6; nisbat 2^3 = 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soddalashtiring: (−a^2)^3 · (−a)^4",
+      "options": [
+        "−a^24",
+        "a^10",
+        "−a^10",
+        "a^24"
+      ],
+      "answer": 2,
+      "explanation": "(−a^2)^3 = −a^6 (toq daraja ishorani saqlaydi), (−a)^4 = a^4; ko'paytma −a^10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi sonlardan eng kattasini toping: 2^60, 3^40, 5^30, 6^20",
+      "options": [
+        "3^40",
+        "5^30",
+        "2^60",
+        "6^20"
+      ],
+      "answer": 1,
+      "explanation": "Hammasini 10-darajaga keltiramiz: 2^60 = 64^10, 3^40 = 81^10, 5^30 = 125^10, 6^20 = 36^10. Eng kattasi 5^30.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "n natural son. Ifodani soddalashtiring: 3^n · 3^(n+1) : 9^n",
+      "options": [
+        "9",
+        "3^n",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "3^n · 3^(n+1) = 3^(2n+1), 9^n = 3^(2n); bo'linma 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "4^15 + 4^15 + 4^15 + 4^15 yig'indisi quyidagilardan qaysi biriga teng?",
+      "options": [
+        "2^32",
+        "4^60",
+        "16^15",
+        "2^30"
+      ],
+      "answer": 0,
+      "explanation": "4 · 4^15 = 4^16 = (2^2)^16 = 2^32.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (−1)^101 + (−1)^100 − (−2)^3",
+      "options": [
+        "8",
+        "−8",
+        "6",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "(−1)^101 = −1, (−1)^100 = 1, (−2)^3 = −8; −1 + 1 + 8 = 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: (5^12 − 5^11) : (5^10 + 4 · 5^10)",
+      "options": [
+        "1",
+        "5",
+        "4",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Surat 5^11(5 − 1) = 4 · 5^11, maxraj 5^10 · 5 = 5^11; nisbat 4.",
+      "source": "IDC 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 578,
+  "topicName": "Yozish: A magazine article; A health campaign.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which title would work best for a magazine article for teenagers about the benefits of sport?",
+      "options": [
+        "Get Moving: Why Sport Makes You Happier",
+        "A Report on Sports Facilities in Our Town",
+        "Dear Sir, I Am Writing About Sport",
+        "Paragraph One: An Introduction to Sport"
+      ],
+      "answer": 0,
+      "explanation": "Jurnal maqolasi sarlavhasi qisqa, qiziqarli va o'quvchini jalb qiluvchi bo'ladi; qolganlari hisobot, xat yoki reja kabi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which opening sentence is the most effective for a magazine article?",
+      "options": [
+        "In this article I am going to write about tiredness.",
+        "Tiredness is a word which has exactly nine letters.",
+        "Have you ever wondered why some people never seem tired?",
+        "The following text contains information about tiredness."
+      ],
+      "answer": 2,
+      "explanation": "O'quvchiga to'g'ridan-to'g'ri savol berish maqolani jonli boshlaydi va qiziqish uyg'otadi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a magazine article for teenagers?",
+      "options": [
+        "Starting with 'Dear Sir or Madam' and a formal greeting",
+        "Speaking to readers directly with 'you' and questions",
+        "Using a completely impersonal style with no opinions",
+        "Ending with 'Yours faithfully' and the writer's full name"
+      ],
+      "answer": 1,
+      "explanation": "Jurnal maqolasida o'quvchiga 'you' orqali murojaat va savollar ishlatiladi; qolganlari rasmiy xat belgilari.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which slogan is most suitable for a school campaign encouraging students to drink more water?",
+      "options": [
+        "Water is a liquid that contains hydrogen.",
+        "Students are informed that water exists.",
+        "Never drink anything at all during lessons.",
+        "Think Drink: Water Keeps Your Brain Awake!"
+      ],
+      "answer": 3,
+      "explanation": "Kampaniya shiori qisqa, esda qoladigan va harakatga undovchi bo'ladi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Health campaign posters often use imperatives. Which sentence is an imperative?",
+      "options": [
+        "Many students take the lift every day.",
+        "The stairs are just next to the lift.",
+        "Take the stairs instead of the lift.",
+        "Taking the stairs is good for you."
+      ],
+      "answer": 2,
+      "explanation": "Buyruq gap fe'lning oddiy shaklidan boshlanadi va egasi bo'lmaydi: Take...",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where should this sentence go in a magazine article about healthy eating: 'So why not start today by swapping one snack for a piece of fruit?'",
+      "options": [
+        "In the final paragraph, as a call to action",
+        "In the title, instead of the article's name",
+        "At the very start, before the topic is introduced",
+        "In the middle of a list of facts about sugar"
+      ],
+      "answer": 0,
+      "explanation": "Bu gap o'quvchini harakatga chaqiradi, shuning uchun u xulosa qismida eng mos keladi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best linker: 'Many teenagers skip breakfast. ___, they often feel tired and find it hard to concentrate in class.'",
+      "options": [
+        "In contrast",
+        "For instance",
+        "Even though",
+        "As a result"
+      ],
+      "answer": 3,
+      "explanation": "Keyingi gap oldingi gapning natijasi: as a result; in contrast — zidlik, for instance — misol.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would be most out of place in a lively magazine article for teenagers?",
+      "options": [
+        "Let's face it — nobody really likes getting up early!",
+        "We hereby request that readers comply with the guidelines below.",
+        "Trust me, a ten-minute walk can change your whole day.",
+        "Imagine having more energy for everything you love."
+      ],
+      "answer": 1,
+      "explanation": "'Hereby request... comply' juda rasmiy, hujjat uslubi; jonli maqolaga mos emas.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student wrote in a health leaflet: 'Sleep is important. Sleep helps your body. Sleep makes you feel better.' What is the best way to improve it?",
+      "options": [
+        "Vary the sentences and join ideas with linkers and examples.",
+        "Repeat the word 'sleep' more often to make it memorable.",
+        "Change every sentence into the passive voice.",
+        "Remove all the facts and keep only a short title."
+      ],
+      "answer": 0,
+      "explanation": "Bir xil qisqa gaplar zerikarli; gaplarni xilma-xil qilish va bog'lovchilar, misollar bilan ulash matnni yaxshilaydi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would make the most PERSUASIVE ending for a health campaign article?",
+      "options": [
+        "That is the end of my article about the human heart.",
+        "There are also many other interesting topics about health.",
+        "Your heart works hard for you — why not return the favour?",
+        "Hearts are organs that are found in many animals."
+      ],
+      "answer": 2,
+      "explanation": "Ritorik savol o'quvchini o'ylashga va harakat qilishga undaydi; qolganlari shunchaki ma'lumot yoki quruq yakun.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

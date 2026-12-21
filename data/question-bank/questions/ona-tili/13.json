@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 13,
+  "topicName": "Tovush va fonema",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Fonemaning asosiy vazifasi nima?",
+      "options": [
+        "so'zni bo'g'inlarga ajratib berish",
+        "so'z va qo'shimchalar ma'nosini farqlash",
+        "gapdagi so'zlarni o'zaro bog'lash",
+        "so'zning qaysi qismiga urg'u tushishini ko'rsatish"
+      ],
+      "answer": 1,
+      "explanation": "Fonema — ma'no farqlovchi eng kichik birlik: tosh — qosh so'zlari bitta fonema bilan farqlanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Nutq tovushlari qanday hosil bo'ladi?",
+      "options": [
+        "yozuvdagi harflarni ovoz chiqarmay o'qishdan",
+        "faqat lablarning bir-biriga tegib ajralishidan",
+        "so'zlarning gapda ma'lum tartibda joylashishidan",
+        "o'pkadan chiqqan havo oqimining nutq a'zolarida o'zgarishidan"
+      ],
+      "answer": 3,
+      "explanation": "Tovush nutq a'zolari (o'pka, bo'g'iz, til, lab va b.) ishtirokida havo oqimidan hosil bo'ladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Choynak» so'zida nechta tovush bor?",
+      "options": [
+        "6 ta",
+        "7 ta",
+        "5 ta",
+        "8 ta"
+      ],
+      "answer": 0,
+      "explanation": "ch-o-y-n-a-k — 6 tovush; «ch» ikki harf bilan yozilsa ham bitta tovushni ifodalaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tovush va harf haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Har bir tovush faqat bitta harf bilan ifodalanadi.",
+        "Tovush yozuvda ko'rinadi, harf esa eshitiladi.",
+        "Tovushni talaffuz qilamiz va eshitamiz, harfni yozamiz va ko'ramiz.",
+        "Fonema va harf bir xil tushunchani bildiradi."
+      ],
+      "answer": 2,
+      "explanation": "Harf — tovushning yozuvdagi belgisi; sh, ch, ng kabi tovushlar ikki harf bilan yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Qor — qir — qur» so'zlari bir-biridan nima bilan farqlanadi?",
+      "options": [
+        "o, i, u unli fonemalari bilan",
+        "q va r undosh fonemalari bilan",
+        "faqat urg'uning o'rni bilan",
+        "harflar sonining har xilligi bilan"
+      ],
+      "answer": 0,
+      "explanation": "Uchala so'zda undoshlar bir xil, faqat unli fonema almashib, ma'no o'zgargan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikdagi so'zlar bir-biridan bitta tovush bilan EMAS, ko'proq tovush bilan farqlanadi?",
+      "options": [
+        "bol — bel",
+        "kul — kun",
+        "sut — so'z",
+        "tog' — tosh"
+      ],
+      "answer": 2,
+      "explanation": "Sut va so'z ikki tovushda farqlanadi (u/o', t/z); qolgan juftliklarda faqat bitta tovush almashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ch» harf birikmasi haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "ikki alohida tovushni ifodalaydi",
+        "faqat so'z boshida qo'llanadi",
+        "unli tovushni ifodalaydi",
+        "ikki harf bilan bitta tovush ifodalanadi"
+      ],
+      "answer": 3,
+      "explanation": "«Ch» — ikki harfdan iborat birikma, lekin u bitta undosh tovushni bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'zlar oxirgi fonemaning almashishi bilan farqlanadi?",
+      "options": [
+        "ko'l — kul — kel",
+        "ko'l — ko'z — ko'p",
+        "tosh — bosh — qosh",
+        "kitob — kitobi — kitobim"
+      ],
+      "answer": 1,
+      "explanation": "Ko'l, ko'z, ko'p so'zlarida faqat oxirgi tovush almashib, har xil ma'no hosil bo'lgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tovush va fonema farqi haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Fonema — til birligi, tovush esa uning nutqdagi aniq ko'rinishi",
+        "Tovush — til birligi, fonema esa uning yozuvdagi aniq belgisi bo'ladi",
+        "Fonema ma'no farqlamaydi, so'z ma'nosini faqat tovush farqlaydi",
+        "Tildagi fonemalar soni nutqdagi tovushlar sonidan doim ko'p bo'ladi"
+      ],
+      "answer": 0,
+      "explanation": "Fonema — ma'no farqlovchi umumlashgan til birligi, tovush esa uning nutqda talaffuz qilinadigan aniq ko'rinishi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda tovushlar soni eng ko'p?",
+      "options": [
+        "shoshilinch",
+        "choynakcha",
+        "chopqichi",
+        "maktablar"
+      ],
+      "answer": 3,
+      "explanation": "maktablar — 9 tovush; shoshilinch — 8, choynakcha — 8, chopqichi — 7 (sh, ch bittadan tovush).",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 151,
+  "topicName": "Grammatika: Past simple affirmative – regular verbs; Past simple affirmative – irregular verbs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "She ___ tennis for two hours yesterday.",
+      "options": [
+        "played",
+        "plaied",
+        "playd",
+        "pleyed"
+      ],
+      "answer": 0,
+      "explanation": "Unli + y bilan tugagan fe'lga shunchaki -ed qo'shiladi: play → played.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the past simple of 'stop'?",
+      "options": [
+        "stoped",
+        "stopt",
+        "stopped",
+        "stopping"
+      ],
+      "answer": 2,
+      "explanation": "Bir bo'g'inli, undosh-unli-undosh bilan tugagan fe'lda oxirgi undosh ikkilanadi: stopped.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the past simple of 'study'?",
+      "options": [
+        "studyed",
+        "studied",
+        "studed",
+        "studid"
+      ],
+      "answer": 1,
+      "explanation": "Undosh + y bilan tugasa, y → i bo'lib -ed qo'shiladi: studied.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ to the stadium by bus last Sunday.",
+      "options": [
+        "goed",
+        "gone",
+        "go",
+        "went"
+      ],
+      "answer": 3,
+      "explanation": "'go' noto'g'ri fe'l: o'tgan zamon shakli went; gone — III shakl.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our team ___ the match 2–1 yesterday.",
+      "options": [
+        "winned",
+        "wan",
+        "win",
+        "won"
+      ],
+      "answer": 3,
+      "explanation": "'win' noto'g'ri fe'l, o'tgan zamon shakli — won.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Last summer my dad ___ me a new bike for my birthday.",
+      "options": [
+        "buyed",
+        "bought",
+        "boughted",
+        "buy"
+      ],
+      "answer": 1,
+      "explanation": "'buy' noto'g'ri fe'l: buy → bought.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which verb is irregular in the past simple?",
+      "options": [
+        "jump",
+        "climb",
+        "swim",
+        "kick"
+      ],
+      "answer": 2,
+      "explanation": "swim → swam (noto'g'ri); jump, climb, kick — -ed qo'shiladigan to'g'ri fe'llar.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Yesterday I saw the match and wrote about it.",
+        "Yesterday I seed the match and wrote about it.",
+        "Yesterday I saw the match and writed about it.",
+        "Yesterday I see the match and wrote about it."
+      ],
+      "answer": 0,
+      "explanation": "see → saw, write → wrote; ikkala fe'l ham noto'g'ri fe'l va o'tgan zamonda bo'lishi kerak.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair shows the past simple of 'carry' and 'run'?",
+      "options": [
+        "carried / runned",
+        "carryed / ran",
+        "carried / ran",
+        "caried / ran"
+      ],
+      "answer": 2,
+      "explanation": "carry → carried (undosh + y → ied, to'g'ri fe'l); run → ran (noto'g'ri fe'l).",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "He came first in the race.",
+        "She catched the ball with one hand.",
+        "They ran ten kilometres.",
+        "We met the new coach."
+      ],
+      "answer": 1,
+      "explanation": "'catch' noto'g'ri fe'l: to'g'risi caught; qolganlari (came, ran, met) to'g'ri.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

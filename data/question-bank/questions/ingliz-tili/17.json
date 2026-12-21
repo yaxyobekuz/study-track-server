@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 17,
+  "topicName": "Sport, ovqat va ichimliklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I ___ tennis with my friends at the weekend.",
+      "options": [
+        "plays",
+        "play",
+        "am play",
+        "playing"
+      ],
+      "answer": 1,
+      "explanation": "Present Simple'da I bilan fe'lning oddiy shakli ishlatiladi: I play.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "We not like coffee.",
+        "We don't like coffee.",
+        "We aren't like coffee.",
+        "We no like coffee."
+      ],
+      "answer": 1,
+      "explanation": "Present Simple inkorida I/you/we/they bilan don't + fe'l ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I play swimming on Sundays.",
+        "I go swim on Sundays.",
+        "I swimming go on Sundays.",
+        "I go swimming on Sundays."
+      ],
+      "answer": 3,
+      "explanation": "-ing bilan tugaydigan sport turlari \"go\" bilan keladi: go swimming; \"play\" — to'pli o'yinlar bilan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mmm! This chocolate cake is ___!",
+      "options": [
+        "delicious",
+        "exciting",
+        "thirsty",
+        "sporty"
+      ],
+      "answer": 0,
+      "explanation": "Ovqatning mazasi haqida \"delicious\" (juda mazali) deyiladi; exciting — hayajonli voqea uchun.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I love football. It's a very ___ game to watch.",
+      "options": [
+        "exciting",
+        "delicious",
+        "hungry",
+        "tasty"
+      ],
+      "answer": 0,
+      "explanation": "O'yin yoki sport haqida \"exciting\" (hayajonli) ishlatiladi; delicious va tasty — ovqat uchun.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do you like tea?\nB: ___",
+      "options": [
+        "Yes, I like.",
+        "Yes, I am.",
+        "Yes, I does.",
+        "Yes, I do."
+      ],
+      "answer": 3,
+      "explanation": "Do bilan boshlangan savolga qisqa javob: Yes, I do. \"I like\" to'ldiruvchisiz ishlatilmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I like very much orange juice.",
+        "I very much orange juice like.",
+        "I like orange very much juice.",
+        "I like orange juice very much."
+      ],
+      "answer": 3,
+      "explanation": "\"Very much\" fe'l va to'ldiruvchidan keyin, gap oxirida keladi: like + orange juice + very much.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list has ONLY drinks?",
+      "options": [
+        "coffee, pizza, beer, milk",
+        "juice, chips, tea, water",
+        "tea, milk, wine, mineral water",
+        "cola, wine, cheese, coffee"
+      ],
+      "answer": 2,
+      "explanation": "Tea, milk, wine, mineral water — hammasi ichimlik; boshqa ro'yxatlarda pizza, chips, cheese — ovqat.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do you like hamburgers?\nB: No, I ___.",
+      "options": [
+        "don't",
+        "doesn't",
+        "not",
+        "am not"
+      ],
+      "answer": 0,
+      "explanation": "I bilan inkor qisqa javob: No, I don't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list shows a food, a drink and a sport, in this order?",
+      "options": [
+        "tennis, pizza, orange juice",
+        "orange juice, pizza, tennis",
+        "pizza, orange juice, tennis",
+        "pizza, tennis, orange juice"
+      ],
+      "answer": 2,
+      "explanation": "Pizza — ovqat, orange juice — ichimlik, tennis — sport; tartib shu bo‘lishi kerak.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

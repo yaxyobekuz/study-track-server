@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 526,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Food and meals; Describing food; Prefixes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Lemons taste ___, so I add honey to my lemon tea.\"",
+      "options": [
+        "bitter",
+        "savoury",
+        "spicy",
+        "sour"
+      ],
+      "answer": 3,
+      "explanation": "Limon ta'mi nordon – 'sour'; bitter – achchiq (qahva kabi), savoury – sho'r/tuzli, spicy – achchiq-ziravorli.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"This bread is four days old and hard – it's ___.\"",
+      "options": [
+        "raw",
+        "stale",
+        "rare",
+        "fresh"
+      ],
+      "answer": 1,
+      "explanation": "Eski va qotib qolgan non – 'stale'; raw – xom, rare – chala pishgan (go'sht), fresh – yangi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Meat that has not been cooked at all is ___.",
+      "options": [
+        "rare",
+        "stale",
+        "raw",
+        "mild"
+      ],
+      "answer": 2,
+      "explanation": "Umuman pishirilmagan – 'raw'; 'rare' esa ozgina pishirilgan go'sht uchun ishlatiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The steak was ___cooked – it was black and very dry.\"",
+      "options": [
+        "over",
+        "under",
+        "pre",
+        "mis"
+      ],
+      "answer": 0,
+      "explanation": "'Over-' – haddan ortiq: qorayib quruq qolgan go'sht 'overcooked'; under- – yetarli emas.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ___understood the recipe and used salt instead of sugar.\"",
+      "options": [
+        "dis",
+        "over",
+        "re",
+        "mis"
+      ],
+      "answer": 3,
+      "explanation": "'Mis-' – noto'g'ri: misunderstand – noto'g'ri tushunmoq.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A meal eaten in the late morning that combines breakfast and lunch is called ___.",
+      "options": [
+        "brunch",
+        "a snack",
+        "a dessert",
+        "a starter"
+      ],
+      "answer": 0,
+      "explanation": "Brunch = breakfast + lunch; snack – yengil tamaddi, dessert – shirinlik, starter – birinchi taom.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a prefix INCORRECTLY?",
+      "options": [
+        "We had to reheat the soup in the microwave.",
+        "The waiter disserved us the wrong dish.",
+        "The chicken was undercooked, so we sent it back.",
+        "The bill was miscalculated, so we paid too much."
+      ],
+      "answer": 1,
+      "explanation": "'Disserve' bu ma'noda ishlatilmaydi – 'served us the wrong dish' bo'lishi kerak; reheat, undercooked, miscalculated to'g'ri.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Curry with lots of chilli is ___, while food with very little flavour is ___.\"",
+      "options": [
+        "mild / spicy",
+        "bland / savoury",
+        "spicy / bland",
+        "sour / mild"
+      ],
+      "answer": 2,
+      "explanation": "Ko'p qalampirli taom – spicy; ta'msiz – bland; mild esa 'yumshoq, achchiq emas' degani.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Many teenagers ___estimate how much sugar is in fizzy drinks – the real amount is much higher than they think.\"",
+      "options": [
+        "over",
+        "under",
+        "pre",
+        "re"
+      ],
+      "answer": 1,
+      "explanation": "Haqiqiy miqdor ular o'ylaganidan ko'p, demak ular kam baholaydi – 'underestimate'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Crisps, cheese and olives are ___ snacks, not sweet ones.\"",
+      "options": [
+        "savoury",
+        "sour",
+        "bitter",
+        "raw"
+      ],
+      "answer": 0,
+      "explanation": "'Savoury' – shirin bo'lmagan, tuzli taom; gapdagi 'not sweet' qarama-qarshiligi aynan shuni talab qiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

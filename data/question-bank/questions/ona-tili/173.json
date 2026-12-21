@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 173,
+  "topicName": "Adabiy turlar: lirik va dramatik",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Lirik turning asosiy xususiyati qaysi?",
+      "options": [
+        "Voqealar keng syujet asosida hikoyachi tilidan bayon etiladi",
+        "Ko'plab personajlar va uzoq davr voqealari tasvirlanadi",
+        "Qahramon kechinmalari markazda turadi",
+        "Asar sahnada aktyorlar ijrosi uchun dialog shaklida yoziladi"
+      ],
+      "answer": 2,
+      "explanation": "Lirikada voqea emas, kechinma, his-tuyg'u ifodasi asosiy; hikoya — epik, sahna-dialog — dramatik turga xos.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dramatik asarni boshqa turlardan ajratib turuvchi belgi qaysi?",
+      "options": [
+        "Voqea sahnada personajlar nutqi orqali beriladi",
+        "Asar faqat nasriy shaklda, boblarga bo'lib yoziladi",
+        "Voqealar muallif-hikoyachi tasviri orqali batafsil bayon qilinadi",
+        "Asosiy o'rinda shoirning shaxsiy kechinmalari turadi"
+      ],
+      "answer": 0,
+      "explanation": "Dramada hikoyachi yo'q, voqea sahnada personajlar dialog va monologi orqali yuzaga chiqadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dramatik asarda qavs ichida berilgan, personaj harakati, holati yoki joyni izohlovchi muallif so'zi nima deyiladi?",
+      "options": [
+        "monolog",
+        "remarka",
+        "prolog",
+        "ekspozitsiya"
+      ],
+      "answer": 1,
+      "explanation": "Remarka — muallifning sahna ko'rsatmasi (harakat, holat, joy-vaqt haqida izoh).",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi ta'rif tragediyaga tegishli?",
+      "options": [
+        "Jiddiy hayotiy ziddiyatni ko'rsatuvchi, ammo fojiaviy yakun shart bo'lmagan dramatik janr",
+        "Lirik qahramonning qayg'uli kechinmalarini ifodalovchi she'riy janr",
+        "Kulgi orqali jamiyat va inson illatlarini fosh etuvchi dramatik janr",
+        "Murosasiz keskin to'qnashuvga asoslanib, ko'pincha bosh qahramon halokati bilan tugaydigan dramatik janr"
+      ],
+      "answer": 3,
+      "explanation": "Tragediya — fojiaviy to'qnashuv va odatda qahramon halokati; kulgi — komediya, jiddiy lekin fojiasiz — drama janri.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi asarlarning barchasi komediya?",
+      "options": [
+        "«Shohi so'zana», «Kelinlar qo'zg'oloni», «Oltin devor»",
+        "«Hamlet», «Kelinlar qo'zg'oloni», «Oltin devor»",
+        "«Shohi so'zana», «Mirzo Ulug'bek», «Oltin devor»",
+        "«Kelinlar qo'zg'oloni», «Mirzo Ulug'bek», «Hamlet»"
+      ],
+      "answer": 0,
+      "explanation": "A. Qahhorning «Shohi so'zana», Said Ahmadning «Kelinlar qo'zg'oloni», E. Vohidovning «Oltin devor»i — komediyalar; «Mirzo Ulug'bek» va «Hamlet» — tragediyalar.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda asar va uning janri to'g'ri moslashtirilgan?",
+      "options": [
+        "Shekspir «Hamlet» — komediya",
+        "Maqsud Shayxzoda «Mirzo Ulug'bek» — tragediya",
+        "Abdulla Qahhor «Shohi so'zana» — tragediya",
+        "Said Ahmad «Kelinlar qo'zg'oloni» — tragediya"
+      ],
+      "answer": 1,
+      "explanation": "«Mirzo Ulug'bek» — tragediya; «Shohi so'zana» va «Kelinlar qo'zg'oloni» — komediya, «Hamlet» — tragediya.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«KARIM (deraza oldiga borib, past ovozda). Tong otyapti... SAIDA. Demak, vaqt oz qoldi.» Parcha qaysi adabiy turga mansub va buni qaysi belgi ko'rsatadi?",
+      "options": [
+        "lirik tur — qahramon kechinmasining ifodasi",
+        "epik tur — hikoyachining voqeani bayon qilishi",
+        "dramatik tur — misralardagi vazn va qofiya",
+        "dramatik tur — personaj nomlari va qavs ichidagi remarka"
+      ],
+      "answer": 3,
+      "explanation": "Personaj nomi bilan boshlanuvchi replikalar va qavs ichidagi sahna izohi (remarka) dramatik asarga xos; parchada vazn-qofiya yo'q.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dramatik asarda bir personajning o'z-o'ziga yoki tomoshabinga qarata aytgan uzun nutqi nima deyiladi?",
+      "options": [
+        "remarka",
+        "replika",
+        "dialog",
+        "monolog"
+      ],
+      "answer": 3,
+      "explanation": "Monolog — bir personajning yakka uzun nutqi; dialog — ikki va undan ortiq kishi suhbati, replika — suhbatdagi bir gap.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lirik va dramatik turlar haqidagi qaysi fikr NOTO'G'RI?",
+      "options": [
+        "Lirik asarda syujet bo'lmasligi, markazda kechinma turishi mumkin",
+        "Dramatik asarda voqealar hikoyachisiz, personajlar nutqi orqali beriladi",
+        "Lirik asarda albatta keng syujet va ko'plab personajlar bo'ladi",
+        "Dramatik asar pardalar va ko'rinishlarga bo'linishi mumkin"
+      ],
+      "answer": 2,
+      "explanation": "Lirikada keng syujet va ko'p personaj shart emas, aksincha kechinma asosiy; qolgan fikrlar to'g'ri.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dramatik asarning nisbatan yirik, tugallangan qismlari nima deb ataladi?",
+      "options": [
+        "misra",
+        "parda",
+        "bob",
+        "band"
+      ],
+      "answer": 1,
+      "explanation": "Drama parda (akt)larga, pardalar esa ko'rinishlarga bo'linadi; bob — epik asar, band va misra — she'r qismlari.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 364,
+  "topicName": "Social skills and citizenship: Thinking about right and wrong.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"In my opinion, it's wrong ___ in an exam.\"",
+      "options": [
+        "cheating",
+        "to cheat",
+        "cheated",
+        "cheats"
+      ],
+      "answer": 1,
+      "explanation": "'It's wrong + to-infinitive' qolipi: it's wrong to cheat.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A friend asks you to lie to the teacher for him. Which reply is the most responsible?",
+      "options": [
+        "Sure, I'll tell the teacher whatever you want me to say.",
+        "Lie to her yourself, it's not my problem.",
+        "Sorry, but I don't feel comfortable lying for you.",
+        "OK, but only if you pay me for it."
+      ],
+      "answer": 2,
+      "explanation": "Muloyim, lekin qat'iy rad etish — mas'uliyatli javob.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you are ___, you tell the truth and you don't steal or cheat.",
+      "options": [
+        "guilty",
+        "innocent",
+        "jealous",
+        "honest"
+      ],
+      "answer": 3,
+      "explanation": "Rost gapiradigan, o'g'irlik qilmaydigan odam — honest.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The court decided he had done nothing wrong. He was ___.",
+      "options": [
+        "innocent",
+        "guilty",
+        "ashamed",
+        "dishonest"
+      ],
+      "answer": 0,
+      "explanation": "Aybsiz deb topilgan — innocent; guilty — aybdor.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What would you do if you found a phone on the bus?\" Which reply gives an opinion WITH a reason?",
+      "options": [
+        "I'd hand it in to the driver, I think.",
+        "I'd hand it in because the owner must be worried.",
+        "Yes, I would. Definitely, I would.",
+        "A phone on the bus? That's interesting."
+      ],
+      "answer": 1,
+      "explanation": "Faqat 'because...' qatnashgan javobda fikr sabab bilan asoslangan.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After I shouted at my little sister, I felt really ___ about it.",
+      "options": [
+        "proud",
+        "innocent",
+        "guilty",
+        "honest"
+      ],
+      "answer": 2,
+      "explanation": "Yomon ish qilgandan keyingi vijdon azobi — feel guilty.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these actions is a crime (it is against the law)?",
+      "options": [
+        "lying to a friend about a gift",
+        "breaking a promise to a friend",
+        "keeping a secret from a friend",
+        "taking a phone that isn't yours"
+      ],
+      "answer": 3,
+      "explanation": "Boshqa odamning telefonini olish o'g'rilik — qonunga zid jinoyat; qolganlari axloqiy masala, jinoyat emas.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence shows someone thinking about the CONSEQUENCES of an action?",
+      "options": [
+        "If I copy his homework, I won't learn it and I could fail.",
+        "Everyone in my class copies homework, so it must be totally fine.",
+        "The teacher never checks, so nobody will know.",
+        "I only copy homework when I'm really tired."
+      ],
+      "answer": 0,
+      "explanation": "Oqibat haqida o'ylash: 'If I copy..., I won't learn and could fail'; qolganlari bahona.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a discussion about shoplifting, which sentence challenges an opinion politely AND adds a new point of view?",
+      "options": [
+        "You're totally wrong, and that's the end of it.",
+        "That's a fair point, but how does the shop owner feel?",
+        "I don't care what you think about shoplifting.",
+        "Yes, I agree with everything you said there."
+      ],
+      "answer": 1,
+      "explanation": "'That's a fair point, but...' — muloyim e'tiroz va do'kon egasi nuqtai nazarini qo'shadi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A classmate admits that he broke the window and offers to pay for it. He is taking ___ for his actions.",
+      "options": [
+        "advantage",
+        "care",
+        "responsibility",
+        "part"
+      ],
+      "answer": 2,
+      "explanation": "'Take responsibility for' — o'z harakati uchun javobgarlikni o'z zimmasiga olmoq.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

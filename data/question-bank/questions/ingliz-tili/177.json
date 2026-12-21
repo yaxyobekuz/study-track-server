@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 177,
+  "topicName": "Grammatika: Comparative adjectives; Superlative adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The Nile is ___ than the Thames.",
+      "options": [
+        "more long",
+        "longer",
+        "longest",
+        "the longer"
+      ],
+      "answer": 1,
+      "explanation": "Qisqa sifat + -er + than: longer than.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mount Everest is ___ mountain in the world.",
+      "options": [
+        "the higher",
+        "highest",
+        "the highest",
+        "the most high"
+      ],
+      "answer": 2,
+      "explanation": "Orttirma daraja: the + sifat + -est.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Today is ___ than yesterday. It's 35°C!",
+      "options": [
+        "hoter",
+        "more hot",
+        "hottest",
+        "hotter"
+      ],
+      "answer": 3,
+      "explanation": "Undosh-unli-undosh bilan tugagan qisqa sifatda oxirgi undosh ikkilanadi: hot → hotter.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A cheetah is ___ animal on land.",
+      "options": [
+        "the fastest",
+        "the faster",
+        "fastest",
+        "the most fast"
+      ],
+      "answer": 0,
+      "explanation": "Orttirma daraja the bilan: the fastest.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This exercise is ___ than the last one.",
+      "options": [
+        "easyer",
+        "more easy",
+        "easier",
+        "easiest"
+      ],
+      "answer": 2,
+      "explanation": "Undosh + y bilan tugagan sifatda y → i: easy → easier.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "For me, snakes are ___ than spiders.",
+      "options": [
+        "dangerouser",
+        "more dangerous",
+        "most dangerous",
+        "the more dangerous"
+      ],
+      "answer": 1,
+      "explanation": "Uzun sifat: more + sifat + than.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My dog is better than your dog.",
+        "My dog is gooder than your dog.",
+        "My dog is more good than your dog.",
+        "My dog is best than your dog."
+      ],
+      "answer": 0,
+      "explanation": "good noto'g'ri sifat: good → better → the best.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "This is the worst film of the year.",
+        "Tom is the more intelligent student in the class.",
+        "Lions are bigger than cats.",
+        "She's the tallest girl in our class."
+      ],
+      "answer": 1,
+      "explanation": "in the class — orttirma daraja kerak: the most intelligent.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The Pacific is ___ ocean in the world, and it is much ___ than the Atlantic.",
+      "options": [
+        "the bigger / biggest",
+        "the biggest / more big",
+        "the biggest / bigger",
+        "the most big / bigger"
+      ],
+      "answer": 2,
+      "explanation": "in the world — orttirma (the biggest); than — qiyosiy (bigger).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Anna is 15, Ben is 13 and Kim is 14. Which sentence is true?",
+      "options": [
+        "Kim is the oldest of the three.",
+        "Anna is younger than Kim.",
+        "Ben is older than Kim.",
+        "Ben is the youngest of the three."
+      ],
+      "answer": 3,
+      "explanation": "13 eng kichik yosh — Ben the youngest.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    }
+  ]
+}

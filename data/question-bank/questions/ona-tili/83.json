@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 83,
+  "topicName": "So'z birikmasi tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'z birikmasi berilgan?",
+      "options": [
+        "o'qib chiqdi",
+        "qiziqarli kitob",
+        "kitob uchun",
+        "kitob va daftar"
+      ],
+      "answer": 1,
+      "explanation": "«Qiziqarli kitob» — ikki mustaqil so'zning tobe bog'lanishi; boshqalarida teng bog'lanish yoki yordamchi so'z bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Daryoda suzmoq» birikmasida bosh (hokim) so'z qaysi?",
+      "options": [
+        "suzmoq",
+        "-da qo'shimchasi",
+        "ikkalasi ham bosh so'z",
+        "daryoda"
+      ],
+      "answer": 0,
+      "explanation": "So'roq bosh so'zdan beriladi: suzmoq (qayerda?) — daryoda; demak bosh so'z — «suzmoq».",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikma so'z birikmasi hisoblanmaydi?",
+      "options": [
+        "shirin olma",
+        "Bola uxladi",
+        "maktabga bormoq",
+        "tez yugurmoq"
+      ],
+      "answer": 1,
+      "explanation": "«Bola uxladi» — ega va kesimdan iborat, fikr tugal: bu gap, so'z birikmasi emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'z birikmasida so'roq qaysi so'zdan qaysi so'zga beriladi?",
+      "options": [
+        "Tobe so'zdan bosh so'zga",
+        "Gapning egasidan kesimiga",
+        "Bosh so'zdan tobe so'zga",
+        "Ikkala tomondan bir xilda"
+      ],
+      "answer": 2,
+      "explanation": "Tobe so'z bosh so'zga bo'ysunadi, shuning uchun so'roq bosh so'zdan tobe so'zga beriladi: kitob (qanday?) — qiziqarli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ukamning yangi velosipedi» birikmasida bosh so'z qaysi?",
+      "options": [
+        "yangi",
+        "ukamning",
+        "ukamning yangi",
+        "velosipedi"
+      ],
+      "answer": 3,
+      "explanation": "«Ukamning» va «yangi» so'zlari «velosipedi»ga tobelanadi: kimning? qanday? velosipedi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Qanday uy?» so'rog'iga javob bo'ladigan tobe so'zli birikma qaysi?",
+      "options": [
+        "uyga kirmoq",
+        "uy qurmoq",
+        "uyning eshigi",
+        "yorug' uy"
+      ],
+      "answer": 3,
+      "explanation": "«Yorug' uy» — bosh so'z «uy», tobe so'z «yorug'» qanday? so'rog'iga javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikma so'z birikmasi bo'la olmaydi, chunki undagi so'zlardan biri mustaqil so'z emas?",
+      "options": [
+        "do'stim bilan",
+        "do'stga yozmoq",
+        "yaqin do'st",
+        "do'stimning kitobi"
+      ],
+      "answer": 0,
+      "explanation": "«Bilan» — ko'makchi (yordamchi so'z); so'z birikmasi kamida ikki mustaqil so'zdan tuziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'z birikmasi qanday hosil bo'ladi?",
+      "options": [
+        "Mustaqil so'z bilan yordamchi so'z birikishidan",
+        "Ikki so'zning teng huquqli bog'lanishidan",
+        "Kamida ikki mustaqil so'zning tobe bog'lanishidan",
+        "Ega bilan kesimning o'zaro bog'lanishidan"
+      ],
+      "answer": 2,
+      "explanation": "So'z birikmasi ikki va undan ortiq mustaqil so'zning tobelanish (hokim–tobe) asosida birikishidan hosil bo'ladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda faqat so'z birikmalari berilgan?",
+      "options": [
+        "toza havo, kitob o'qimoq, maktab hovlisi",
+        "kitob o'qimoq, toza havo, quyosh chiqdi",
+        "maktab hovlisi, olma va nok, kitob o'qimoq",
+        "toza havo, opa-singil, kitob o'qimoq"
+      ],
+      "answer": 0,
+      "explanation": "Opa-singil — juft so'z, olma va nok — teng bog'lanish, quyosh chiqdi — gap; birinchi qatorda hammasi tobe bog'langan so'z birikmasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Sinfimizning eng a'lochi o'quvchisi» birikmasida «o'quvchisi» so'ziga bevosita tobelangan so'zlar qaysilar?",
+      "options": [
+        "sinfimizning, eng",
+        "sinfimizning, a'lochi",
+        "eng, a'lochi",
+        "faqat a'lochi"
+      ],
+      "answer": 1,
+      "explanation": "Kimning? — sinfimizning, qanday? — a'lochi o'quvchisi; «eng» esa «a'lochi» so'ziga tobelanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

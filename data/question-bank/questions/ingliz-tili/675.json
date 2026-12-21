@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 675,
+  "topicName": "Gapirish: Giving a presentation; Talking about illusionists; Giving explanations. | Exam success: Giving presentations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A student is about to start a presentation. Which sentence is suitable for the very beginning?",
+      "options": [
+        "Last but not least, heroes still exist.",
+        "I'd like to begin by saying that heroes still exist.",
+        "To sum up, heroes still exist today.",
+        "What's more, heroes still exist."
+      ],
+      "answer": 1,
+      "explanation": "\"I'd like to begin by saying ...\" — taqdimotni boshlash iborasi; qolganlari qo'shimcha dalil yoki xulosa uchun.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression is used to add another argument in the middle of a presentation?",
+      "options": [
+        "To start with,",
+        "In conclusion,",
+        "I'm going to talk about",
+        "Furthermore,"
+      ],
+      "answer": 3,
+      "explanation": "\"Furthermore\" yangi dalil qo'shadi; \"To start with\" — boshlash, \"In conclusion\" — yakun, \"I'm going to talk about\" — mavzuni e'lon qilish.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the last sentence of a presentation: \"____, heroes and celebrities are not the same thing.\"",
+      "options": [
+        "To sum up",
+        "To start with",
+        "Secondly",
+        "Another thing is that"
+      ],
+      "answer": 0,
+      "explanation": "\"To sum up\" taqdimotni xulosalash uchun ishlatiladi; qolganlari boshlash yoki dalillarni tartiblash iboralari.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the Exam success advice, what should you do with your notes when you give a presentation?",
+      "options": [
+        "Learn them by heart and never look at them",
+        "Read them aloud word for word to avoid errors",
+        "Look at them if needed, but don't just read them aloud",
+        "Give them to the examiner before you begin"
+      ],
+      "answer": 2,
+      "explanation": "Maslahatga ko'ra yozuvlarga qarash mumkin, lekin ularni shunchaki o'qib berish kerak emas va tinglovchilarga qarab turish lozim.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put these parts of a presentation in a logical order.\n1 In conclusion, celebrities can be heroes too.\n2 I'm going to talk about whether heroes exist today.\n3 Firstly, many celebrities help charities.\n4 What's more, some of them risk their careers to defend others.",
+      "options": [
+        "3 – 2 – 4 – 1",
+        "2 – 4 – 1 – 3",
+        "2 – 3 – 4 – 1",
+        "2 – 3 – 1 – 4"
+      ],
+      "answer": 2,
+      "explanation": "Avval mavzu e'lon qilinadi (I'm going to talk about), keyin Firstly va What's more bilan dalillar, oxirida In conclusion bilan xulosa.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a presentation expression in the WRONG place?",
+      "options": [
+        "Last but not least, I'm going to talk about my favourite illusionist.",
+        "To start with, I'd like to explain why I chose this topic.",
+        "Another thing is that he practises for hours every day.",
+        "In short, he is the most talented performer I know."
+      ],
+      "answer": 0,
+      "explanation": "\"Last but not least\" oxirgi dalilni kiritadi, uni mavzuni e'lon qiladigan boshlang'ich gap bilan ishlatib bo'lmaydi.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence about an illusionist: \"During the interview, a pack of cards appeared to ____ above the table before landing in his hand.\"",
+      "options": [
+        "disappear",
+        "distract",
+        "perform",
+        "levitate"
+      ],
+      "answer": 3,
+      "explanation": "\"Levitate\" — havoda muallaq ko'tarilmoq; \"above the table\" va \"landing in his hand\" aynan shuni bildiradi.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A teacher asks: \"Why do you think Dynamo is so successful?\" Which answer actually explains the speaker's opinion?",
+      "options": [
+        "Dynamo is a British illusionist who once walked on water.",
+        "I think it's because people can't explain his tricks, so they feel amazed.",
+        "Yes, I do. I often watch illusionists on TV at weekends.",
+        "I don't know really. Maybe. Can we talk about something else?"
+      ],
+      "answer": 1,
+      "explanation": "\"Why\" savoliga javob sabab ko'rsatishi kerak: \"it's because ...\" fikrni asoslaydi; qolganlari fakt, mos bo'lmagan javob yoki javobdan qochish.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best linker: \"Illusionists rarely explain their tricks. ____, the audience would lose the feeling of mystery.\"",
+      "options": [
+        "Otherwise",
+        "However",
+        "Because",
+        "Although"
+      ],
+      "answer": 0,
+      "explanation": "\"Otherwise\" — \"aks holda\": agar tushuntirsa, sir yo'qoladi. However zid fikr bildiradi, Because va Although alohida gap boshida vergul bilan bunday ishlatilmaydi.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the explanation: \"I believe tricks make adults feel young again. ____ when we watch them, we forget our everyday problems.\"",
+      "options": [
+        "In spite of",
+        "As a result of",
+        "This is because",
+        "Instead of"
+      ],
+      "answer": 2,
+      "explanation": "\"This is because\" + to'liq gap sababni tushuntiradi; qolgan uchtasidan keyin ot yoki -ing shakli keladi, to'liq gap emas.",
+      "source": "Gateway B2 SB p.44–45, p.52"
+    }
+  ]
+}

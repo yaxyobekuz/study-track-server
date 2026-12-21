@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 251,
+  "topicName": "Uchburchakka tashqi chizilgan aylana",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakning katetlari 9 va 12. Unga tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "15",
+        "6",
+        "7,5",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Gipotenuza √(81 + 144) = 15; tashqi aylana markazi gipotenuza o'rtasida, R = 15/2 = 7,5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomoni 6 bo'lgan teng tomonli uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "√3",
+        "2√3",
+        "3√3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "R = a/√3 = a√3/3 = 6√3/3 = 2√3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 13, 14 va 15 bo'lgan uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "65/8",
+        "65/4",
+        "4",
+        "15/2"
+      ],
+      "answer": 0,
+      "explanation": "S = 84 (Geron); R = abc/(4S) = 2730/336 = 65/8.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda BC = 10, ∠A = 30°. Uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "5",
+        "20",
+        "5√3",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Sinuslar teoremasi: BC/sin A = 2R ⇒ R = 10/(2·1/2) = 10.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli uchburchakning asosi 16, yon tomoni 10. Unga tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "5",
+        "25/3",
+        "8",
+        "25/4"
+      ],
+      "answer": 1,
+      "explanation": "Balandlik √(100 − 64) = 6, S = 48; R = abc/(4S) = 10·10·16/192 = 25/3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 5, 6 va 10 bo'lgan uchburchakka tashqi chizilgan aylananing markazi qayerda joylashgan?",
+      "options": [
+        "uchburchak ichida",
+        "eng katta tomon o'rtasida",
+        "uchburchak uchlaridan birida",
+        "uchburchakdan tashqarida"
+      ],
+      "answer": 3,
+      "explanation": "5² + 6² = 61 < 10² = 100, demak uchburchak o'tmas burchakli va tashqi aylana markazi uchburchakdan tashqarida yotadi.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakka tashqi chizilgan aylana radiusi 6,5, katetlaridan biri 5. Uchburchak yuzini toping.",
+      "options": [
+        "60",
+        "32,5",
+        "30",
+        "39"
+      ],
+      "answer": 2,
+      "explanation": "Gipotenuza 2R = 13, ikkinchi katet √(169 − 25) = 12; S = 5·12/2 = 30.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda AB = 6, ∠C = 120°. Uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "2√3",
+        "3",
+        "6",
+        "4√3"
+      ],
+      "answer": 0,
+      "explanation": "AB/sin C = 2R ⇒ R = 6/(2·√3/2) = 6/√3 = 2√3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng tomonli uchburchakka tashqi chizilgan doiraning yuzi 12π. Shu uchburchakka ichki chizilgan doira yuzini toping.",
+      "options": [
+        "6π",
+        "4π",
+        "2π",
+        "3π"
+      ],
+      "answer": 3,
+      "explanation": "Teng tomonli uchburchakda R = 2r, demak yuzlar nisbati 4 : 1: 12π/4 = 3π.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O nuqta ABC o'tkir burchakli uchburchakka tashqi chizilgan aylana markazi va ∠BOC = 140°. ∠BAC ni toping.",
+      "options": [
+        "70°",
+        "140°",
+        "40°",
+        "110°"
+      ],
+      "answer": 0,
+      "explanation": "∠BAC — BC yoyga tiralgan ichki chizilgan burchak, markaziy ∠BOC dan 2 marta kichik: 70°.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

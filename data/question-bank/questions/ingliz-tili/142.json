@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 142,
+  "topicName": "Yozish: A short note – 2; An advert.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Note: \"Sorry, I can't come to the cinema tonight ___ I'm ill.\"",
+      "options": [
+        "and",
+        "so",
+        "because",
+        "but"
+      ],
+      "answer": 2,
+      "explanation": "Sababni bildirish uchun 'because' ishlatiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Note: \"I'm at the shops. ___ you feed the cat, please?\"",
+      "options": [
+        "Can",
+        "Are",
+        "Must",
+        "Do"
+      ],
+      "answer": 0,
+      "explanation": "Iltimos so'rash: Can you ..., please?",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the best order for a short note?",
+      "options": [
+        "message – name – greeting – request",
+        "greeting – message – request – name",
+        "name – request – greeting – message",
+        "request – greeting – name – message"
+      ],
+      "answer": 1,
+      "explanation": "Qisqa xat: murojaat (Hi Ben), xabar, iltimos, oxirida ism.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Advert: \"FOR ___: black bike, two years old, good condition.\"",
+      "options": [
+        "SALE",
+        "SHOP",
+        "SELL",
+        "BUY"
+      ],
+      "answer": 0,
+      "explanation": "E'londa sotiladigan narsa 'For sale' deb yoziladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Advert: \"Only £30! ___ Jo on 07700 900123.\"",
+      "options": [
+        "Calls",
+        "Call",
+        "To call",
+        "Calling"
+      ],
+      "answer": 1,
+      "explanation": "E'londa buyruq mayli ishlatiladi: Call Jo.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is best to describe the item in an advert?",
+      "options": [
+        "It's a blue jacket, size M, in very good condition.",
+        "It's blue jacket, size M, very good condition it is.",
+        "It's a jacket blue, size M, in very good condition.",
+        "It are a blue jacket, size M, in very good condition."
+      ],
+      "answer": 0,
+      "explanation": "Artikl (a), sifat otdan oldin (blue jacket) va 'It's' to'g'ri.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How should Mum end a short note to her son?",
+      "options": [
+        "Hello, Mum",
+        "Hi, Mum",
+        "Dear, Mum",
+        "Love, Mum"
+      ],
+      "answer": 3,
+      "explanation": "Yaqin kishiga qisqa xat 'Love' + ism bilan tugaydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Note: \"Sam, I'm going to the supermarket. Do you want anything? Text me. Kate\" What is the purpose of the note?",
+      "options": [
+        "To invite Sam to a party at the supermarket",
+        "To ask Sam to go to the supermarket for her",
+        "To say where Kate is and offer to buy Sam something",
+        "To say sorry to Sam for being late"
+      ],
+      "answer": 2,
+      "explanation": "Kate qayerga ketayotganini aytadi va Sam'ga biror narsa olib kelishni taklif qiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Advert: \"It's very ___ — only £15!\"",
+      "options": [
+        "rich",
+        "expensive",
+        "costly",
+        "cheap"
+      ],
+      "answer": 3,
+      "explanation": "'Only £15' narx pastligini bildiradi — cheap.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in this advert has a mistake?",
+      "options": [
+        "It's in good condition.",
+        "Please to call me after 6 pm.",
+        "I'm selling my old guitar.",
+        "It costs £40."
+      ],
+      "answer": 1,
+      "explanation": "Buyruq maylida 'to' ishlatilmaydi: Please call me.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

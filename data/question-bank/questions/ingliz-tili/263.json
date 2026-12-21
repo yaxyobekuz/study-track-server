@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 263,
+  "topicName": "Grammatika: Past simple negative; Past simple questions and short answers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "We ___ the museum because it was closed.",
+      "options": [
+        "didn't visited",
+        "not visited",
+        "weren't visit",
+        "didn't visit"
+      ],
+      "answer": 3,
+      "explanation": "Past simple inkori: didn't + fe'lning asosiy shakli.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ you see the new film last night?",
+      "options": [
+        "Were",
+        "Did",
+        "Do",
+        "Was"
+      ],
+      "answer": 1,
+      "explanation": "Oddiy fe'l (see) bilan o'tgan zamon so'rog'i Did bilan yasaladi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did Tom call you yesterday? B: No, he ___.",
+      "options": [
+        "didn't",
+        "wasn't",
+        "doesn't",
+        "not"
+      ],
+      "answer": 0,
+      "explanation": "Did bilan berilgan savolga qisqa javob: No, he didn't.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where ___ you buy that jacket?",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "do you"
+      ],
+      "answer": 2,
+      "explanation": "Maxsus so'roq o'tgan zamonda: Wh- + did + ega + fe'l.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct question: 'What time ___ yesterday?'",
+      "options": [
+        "did the train leave",
+        "did the train left",
+        "the train left",
+        "was the train leave"
+      ],
+      "answer": 0,
+      "explanation": "Did dan keyin fe'l asosiy shaklda: did the train leave.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did your parents enjoy the holiday? B: Yes, they ___.",
+      "options": [
+        "enjoyed",
+        "were",
+        "do",
+        "did"
+      ],
+      "answer": 3,
+      "explanation": "Qisqa ijobiy javob: Yes, they did.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I didn't went to school on Monday because I was ill.",
+        "I wasn't go to school on Monday because I was ill.",
+        "I didn't go to school on Monday because I was ill.",
+        "I not went to school on Monday because I was ill."
+      ],
+      "answer": 2,
+      "explanation": "Inkorda didn't + asosiy shakl (go); 'was ill' — to be ning o'tgan zamoni, to'g'ri.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question matches the answer: 'I went to the cinema with my cousin'?",
+      "options": [
+        "Who you went to the cinema with?",
+        "Who did you go to the cinema with?",
+        "Who did you went to the cinema with?",
+        "Who were you go to the cinema with?"
+      ],
+      "answer": 1,
+      "explanation": "Wh- + did + ega + asosiy fe'l + predlog: Who did you go ... with?",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "___ you tired after the match? ___ you go to bed early?",
+      "options": [
+        "Did / Were",
+        "Were / Were",
+        "Did / Did",
+        "Were / Did"
+      ],
+      "answer": 3,
+      "explanation": "'Tired' sifat — to be (Were); 'go' fe'l — Did.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Make the sentence negative: 'They had lunch at school.'",
+      "options": [
+        "They didn't have lunch at school.",
+        "They hadn't lunch at school.",
+        "They didn't had lunch at school.",
+        "They weren't have lunch at school."
+      ],
+      "answer": 0,
+      "explanation": "Have bu yerda oddiy fe'l: didn't + have.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

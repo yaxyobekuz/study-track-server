@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 140,
+  "topicName": "Bog'lovchi so'zlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh joyga mantiqan mos bog'lovchi vositani tanlang: «Ko'p yillar davomida daraxtlar ayovsiz kesildi. ___, tuproq eroziyasi kuchayib, hosildorlik pasaydi.»",
+      "options": [
+        "Masalan",
+        "Aksincha",
+        "Natijada",
+        "Birinchidan"
+      ],
+      "answer": 2,
+      "explanation": "Keyingi gap avvalgisining oqibatini bildiradi, shuning uchun natija ma'nosidagi «natijada» mos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh joyga mos vositani tanlang: «Internet bilim olishni ancha osonlashtirdi. ___, undagi har bir ma'lumot ham ishonchli emas.»",
+      "options": [
+        "Shuning uchun",
+        "Shuningdek",
+        "Natijada",
+        "Biroq"
+      ],
+      "answer": 3,
+      "explanation": "Keyingi gap avvalgisiga zid fikr bildiradi, zidlikni «biroq» ifodalaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh joyga mos vositani tanlang: «Sport tanani chiniqtiradi. ___, u insonda intizom va sabr-toqatni ham tarbiyalaydi.»",
+      "options": [
+        "Bundan tashqari",
+        "Aksincha",
+        "Shunga qaramay",
+        "Xulosa qilib aytganda"
+      ],
+      "answer": 0,
+      "explanation": "Keyingi gap avvalgisiga yangi, bir yo'nalishdagi fikr qo'shadi — bu qo'shish vazifasi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat natija yoki oqibatni bildiruvchi bog'lovchi vositalar berilgan?",
+      "options": [
+        "biroq, ammo, aksincha",
+        "natijada, shu sababli, shuning uchun",
+        "masalan, jumladan, chunonchi",
+        "birinchidan, ikkinchidan, nihoyat"
+      ],
+      "answer": 1,
+      "explanation": "«Natijada, shu sababli, shuning uchun» oqibatni bildiradi; boshqa qatorlar zidlik, misol va sanash vositalari.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kirish so'z vazifasidagi bog'lovchi vosita tinish belgisi bilan to'g'ri ajratilgan?",
+      "options": [
+        "Birinchidan kitob, o'qish so'z boyligini oshiradi.",
+        "Birinchidan kitob o'qish, so'z boyligini oshiradi.",
+        "Birinchidan kitob o'qish so'z boyligini, oshiradi.",
+        "Birinchidan, kitob o'qish so'z boyligini oshiradi."
+      ],
+      "answer": 3,
+      "explanation": "Gap boshidagi kirish so'z («birinchidan») undan keyin qo'yiladigan vergul bilan ajratiladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh joyga mos vositani tanlang: «Ko'plab kasblar avtomatlashtirilmoqda. ___, banklarda kassirlar ishining bir qismini bankomatlar bajarmoqda.»",
+      "options": [
+        "Masalan",
+        "Biroq",
+        "Nihoyat",
+        "Aksincha"
+      ],
+      "answer": 0,
+      "explanation": "Keyingi gap avvalgi fikrga aniq misol bo'lib keladi, shuning uchun «masalan» mos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «aksincha» so'zi mantiqan to'g'ri qo'llangan?",
+      "options": [
+        "Sport sog'liqni mustahkamlaydi; aksincha, u kayfiyatni ham ko'taradi.",
+        "Dangasalik insonni orqaga tortadi; aksincha, mehnatsevarlik uni yuksaltiradi.",
+        "Kuz bo'yi yomg'ir ko'p yog'di; aksincha, daryolarda suv ancha ko'paydi.",
+        "U imtihonga ko'p tayyorlandi; aksincha, imtihondan a'lo baho oldi."
+      ],
+      "answer": 1,
+      "explanation": "«Aksincha» qarama-qarshi fikrni bog'laydi: dangasalik — mehnatsevarlik. Qolgan gaplarda ikkinchi qism zid emas, balki qo'shimcha yoki natija.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bog'lovchi vosita mantiqiy xato bilan qo'llangan?",
+      "options": [
+        "Havo birdan sovib ketdi, shuning uchun issiq kiyindik.",
+        "U imtihonga yaxshi tayyorlandi, natijada yuqori ball oldi.",
+        "Kun juda issiq edi, shunga qaramay, biz soya-salqin joy izladik.",
+        "U biroz betob edi, biroq darsga o'z vaqtida keldi."
+      ],
+      "answer": 2,
+      "explanation": "«Shunga qaramay» kutilmagan natijani bildiradi, issiqda soya izlash esa kutilgan holat — bu yerda «shuning uchun» kerak edi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Gaplardan bog'lovchi vositalarga tayanib mantiqiy paragraf tuzing.\n1) Natijada u nafaqat bilim, balki o'ziga ishonch ham orttirdi.\n2) Birinchidan, Aziz har kuni reja asosida shug'ullandi.\n3) Ikkinchidan, u tushunmagan mavzularini ustozidan so'rashdan uyalmadi.\n4) Aziz olimpiadaga tayyorgarlikni bir yil oldin boshladi.",
+      "options": [
+        "4-2-3-1",
+        "2-3-4-1",
+        "4-1-2-3",
+        "2-4-3-1"
+      ],
+      "answer": 0,
+      "explanation": "Avval umumiy holat (4), so'ng sanash vositalari bilan dalillar (2, 3), oxirida «natijada» bilan oqibat (1).",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: «Telefon foydali. Shuningdek, u zararli ham. Shuningdek, bolalar unga bog'lanib qoladi. Shuningdek, ko'z charchaydi.» Ushbu matndagi asosiy uslubiy xato qaysi?",
+      "options": [
+        "Matnda birorta ham bog'lovchi vosita qo'llanmagani asosiy xato",
+        "Gaplar haddan tashqari uzun va murakkab qurilgani asosiy xato",
+        "Bitta vosita takrorlanib, zid fikr ham qo'shish vositasi bilan kiritilgan",
+        "Har bir gapda ega tushib qolgani matnni tushunarsiz qilgan"
+      ],
+      "answer": 2,
+      "explanation": "«Shuningdek» uch marta takrorlangan va zid fikr («zararli ham») qo'shish vositasi bilan berilgan; bu yerda «biroq» kabi zidlov vositasi kerak edi.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

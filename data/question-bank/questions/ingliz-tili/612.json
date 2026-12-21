@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 612,
+  "topicName": "Grammatika: Indeterminate pronouns: some-, any-, no-, every-; so and such.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I'm really hungry, but there's ___ in the fridge.",
+      "options": [
+        "anything",
+        "nothing",
+        "everything",
+        "anyone"
+      ],
+      "answer": 1,
+      "explanation": "Ijobiy fe'l (there's) bilan inkor ma'nosi uchun nothing ishlatiladi; anything inkor fe'l talab qiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Has ___ seen my keys? I can't find them.",
+      "options": [
+        "anybody",
+        "nobody",
+        "nowhere",
+        "anything"
+      ],
+      "answer": 0,
+      "explanation": "So'roq gapda odam haqida — anybody; nobody inkor, nowhere joy, anything narsa.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The film was ___ boring that I fell asleep.",
+      "options": [
+        "such",
+        "so",
+        "such a",
+        "too"
+      ],
+      "answer": 1,
+      "explanation": "so + sifat + that; such esa ot birikmasi bilan ishlatiladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It was ___ lovely weather that we had lunch in the garden.",
+      "options": [
+        "so",
+        "such a",
+        "such",
+        "so a"
+      ],
+      "answer": 2,
+      "explanation": "weather sanalmaydigan ot: such + (sifat) + sanalmaydigan ot, 'a' qo'yilmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ in my class likes the new teacher — all 25 students think she's great.",
+      "options": [
+        "Anyone",
+        "No one",
+        "Someone",
+        "Everyone"
+      ],
+      "answer": 3,
+      "explanation": "Hamma 25 o'quvchi — everyone; u birlik fe'l (likes) bilan keladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've looked ___ for my phone — in every room of the house — but I can't find it.",
+      "options": [
+        "anywhere",
+        "somewhere",
+        "nowhere",
+        "everywhere"
+      ],
+      "answer": 3,
+      "explanation": "'in every room' — hamma joy, ya'ni everywhere; anywhere ijobiy gapda bu ma'noni bermaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I didn't say nothing to her.",
+        "Nobody have called today.",
+        "Everyone has finished their homework.",
+        "There isn't nobody at home."
+      ],
+      "answer": 2,
+      "explanation": "every-/no- olmoshlari birlik fe'l oladi; ingliz tilida ikki inkor (didn't ... nothing) ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The questions were so difficult that nobody passed. → They were ___ that nobody passed.",
+      "options": [
+        "such difficult questions",
+        "so difficult questions",
+        "such a difficult questions",
+        "so much difficult questions"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plikdagi ot birikmasi bilan such + sifat + ot (a'siz).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There were ___ people at the concert that we couldn't see the stage.",
+      "options": [
+        "such many",
+        "so many",
+        "so much",
+        "such much"
+      ],
+      "answer": 1,
+      "explanation": "Sanaladigan ko'plik ot bilan so many ishlatiladi; 'such many' noto'g'ri.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'such' correctly?",
+      "options": [
+        "It was such an exciting match that we stayed until the end.",
+        "The match was such exciting that we stayed until the end.",
+        "It was such exciting match that we stayed until the end.",
+        "It was so an exciting match that we stayed until the end."
+      ],
+      "answer": 0,
+      "explanation": "such + a/an + sifat + birlik ot: such an exciting match.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

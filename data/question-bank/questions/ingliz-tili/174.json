@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 174,
+  "topicName": "Lug'at: Animals and insects; Parts of the body; Geographical features.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "An insect with beautiful coloured wings that was once a caterpillar is a ___.",
+      "options": [
+        "bee",
+        "spider",
+        "butterfly",
+        "ant"
+      ],
+      "answer": 2,
+      "explanation": "Butterfly (kapalak) qurtdan (caterpillar) rivojlanadi va rangli qanotlari bor.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these is NOT an insect?",
+      "options": [
+        "ant",
+        "spider",
+        "bee",
+        "fly"
+      ],
+      "answer": 1,
+      "explanation": "Hasharotning 6 oyog'i bor, o'rgimchakning esa 8 oyog'i bor — u hasharot emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A very large area of dry land with sand and very little rain is a ___.",
+      "options": [
+        "desert",
+        "forest",
+        "lake",
+        "valley"
+      ],
+      "answer": 0,
+      "explanation": "Desert — qumli, yomg'ir kam bo'ladigan cho'l.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The low land between two mountains, often with a river, is a ___.",
+      "options": [
+        "coast",
+        "valley",
+        "island",
+        "desert"
+      ],
+      "answer": 1,
+      "explanation": "Valley — ikki tog' orasidagi past yer, vodiy.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You have ten of these on your feet.",
+      "options": [
+        "fingers",
+        "knees",
+        "toes",
+        "ankles"
+      ],
+      "answer": 2,
+      "explanation": "Oyoq barmoqlari — toes; qo'l barmoqlari — fingers.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is the odd one out?",
+      "options": [
+        "river",
+        "lake",
+        "ocean",
+        "mountain"
+      ],
+      "answer": 3,
+      "explanation": "River, lake, ocean — suv havzalari; mountain — tog'.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair is NOT correct?",
+      "options": [
+        "bird – beak",
+        "snake – wing",
+        "fish – fin",
+        "cat – paw"
+      ],
+      "answer": 1,
+      "explanation": "Ilonning qanoti yo'q: snake – wing noto'g'ri juftlik. Boshqalari to'g'ri: bird – beak (tumshuq), fish – fin (suzgich), cat – paw (panja).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which plural forms are correct?",
+      "options": [
+        "one foot – two foots, one tooth – two teeth",
+        "one foot – two feet, one tooth – two tooths",
+        "one foot – two feet, one tooth – two teeth",
+        "one foot – two feets, one tooth – two teeths"
+      ],
+      "answer": 2,
+      "explanation": "foot va tooth noto'g'ri ko'plik oladi: feet, teeth.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An ___ is land with water all around it, and the ___ is where the land meets the sea.",
+      "options": [
+        "coast / island",
+        "lake / beach",
+        "valley / coast",
+        "island / coast"
+      ],
+      "answer": 3,
+      "explanation": "Island — orol; coast — qirg'oq (quruqlik dengiz bilan uchrashgan joy).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which description is correct?",
+      "options": [
+        "A waterfall is where a river falls from a high place.",
+        "A forest is a big area of water with a lot of trees.",
+        "A volcano is a very cold, flat place with ice and snow.",
+        "A lake is a very small river in the middle of a city."
+      ],
+      "answer": 0,
+      "explanation": "Waterfall — sharshara: daryo baland joydan tushadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 9"
+    }
+  ]
+}

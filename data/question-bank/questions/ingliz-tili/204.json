@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 204,
+  "topicName": "Starter unit (SB p6): Lug'at — Classroom objects; Colours; Countries and nationalities; Days, months and ordinal numbers; The family; Basic descriptions. Grammatika — to be; Subject pronouns and possessive adjectives; have got; Possessive 's; Demonstrative pronouns. Gapirish — The alphabet and spelling; Classroom expressions; Saying hello; Telling the time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ahmed is from Egypt, so he's ___. Maria and Luis are from Mexico, so they're ___.",
+      "options": [
+        "Egyptish / Mexican",
+        "Egyptian / Mexicish",
+        "Egyptian / Mexican",
+        "Egypt / Mexico"
+      ],
+      "answer": 2,
+      "explanation": "Millat nomlari: Egypt → Egyptian, Mexico → Mexican.",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "medium",
+      "text": "December is the ___ month of the year.",
+      "options": [
+        "twelve",
+        "twelfth",
+        "twelveth",
+        "twentieth"
+      ],
+      "answer": 1,
+      "explanation": "Tartib son: twelve → twelfth (v → f, +th).",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My dad's sister is my ___, and her children are my ___.",
+      "options": [
+        "niece / cousins",
+        "aunt / nephews",
+        "uncle / cousins",
+        "aunt / cousins"
+      ],
+      "answer": 3,
+      "explanation": "Otaning opasi/singlisi — aunt, uning bolalari — cousins.",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This is Tom and Lily. ___ are twins. ___ birthday is in May.",
+      "options": [
+        "They / Their",
+        "Their / They",
+        "There / Their",
+        "They / There"
+      ],
+      "answer": 0,
+      "explanation": "Ega olmoshi — They, egalik sifati — Their (There — \"u yerda\").",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ your brother ___ a mobile phone?\"",
+      "options": [
+        "Have / got",
+        "Does / got",
+        "Has / got",
+        "Has / get"
+      ],
+      "answer": 2,
+      "explanation": "have got savoli: Has + he/she (your brother) + got...?",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(holding a pen) \"___ is my pen.\" (pointing at books on a shelf far away) \"___ are my books.\"",
+      "options": [
+        "That / These",
+        "This / Those",
+        "These / Those",
+        "This / That"
+      ],
+      "answer": 1,
+      "explanation": "Yaqindagi birlik — this, uzoqdagi ko'plik — those.",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My parent's car is red and my brothers bike is blue.",
+        "My parents car is red and my brother bike's is blue.",
+        "My parents's car is red and my brother's bike is blue.",
+        "My parents' car is red and my brother's bike is blue."
+      ],
+      "answer": 3,
+      "explanation": "-s bilan tugagan ko'plikka faqat apostrof (parents'), birlikka 's (brother's).",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The train leaves at 16:45. Which sentence is correct?",
+      "options": [
+        "It leaves at a quarter to five.",
+        "It leaves at a quarter past four.",
+        "It leaves at a quarter past five.",
+        "It leaves at half past four."
+      ],
+      "answer": 0,
+      "explanation": "16:45 — beshga chorak qoldi: a quarter to five.",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You don't understand a word. What do you say to the teacher?",
+      "options": [
+        "What means 'wardrobe'?",
+        "What is mean 'wardrobe'?",
+        "What does 'wardrobe' mean?",
+        "How do you say 'wardrobe' mean?"
+      ],
+      "answer": 2,
+      "explanation": "Sinf iborasi: What does + so'z + mean? (does yordamchi fe'li kerak).",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with a mistake.",
+      "options": [
+        "My cousins aren't tall, but they've got blue eyes.",
+        "My sister has got long hair and she has 15 years old.",
+        "Is your teacher friendly? — Yes, she is.",
+        "Those boys are my brother's friends."
+      ],
+      "answer": 1,
+      "explanation": "Yosh \"be\" bilan aytiladi: she is 15 (years old), \"has\" emas.",
+      "source": "Gateway A2 Scope & Sequence, Starter unit"
+    }
+  ]
+}

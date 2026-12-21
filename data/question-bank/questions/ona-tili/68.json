@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 68,
+  "topicName": "Bo'lishsizlik va so'roq olmoshlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat bo'lishsizlik olmoshlari berilgan?",
+      "options": [
+        "hech kim, kim, hech nima",
+        "hech narsa, hamma, hech qanday",
+        "hech kim, hech nima, hech qaysi",
+        "hech qaysi, har kim, hech nima"
+      ],
+      "answer": 2,
+      "explanation": "Kim — so'roq, hamma va har kim — belgilash olmoshlari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'lishsizlik olmoshi qatnashgan gapda kesim qanday shaklda bo'ladi?",
+      "options": [
+        "bo'lishli shaklda: Hech kim keldi.",
+        "bo'lishsiz shaklda: Hech kim kelmadi.",
+        "bo'lishli buyruq shaklida: Hech kim kelsin.",
+        "harakat nomi shaklida: Hech kim kelish."
+      ],
+      "answer": 1,
+      "explanation": "Bo'lishsizlik olmoshi bo'lishsiz kesim bilan qo'llanadi: hech kim kelmadi, hech narsa demadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda so'roq olmoshi so'roq ma'nosida qo'llanmagan?",
+      "options": [
+        "Kim mehnat qilsa, o'sha rohat ko'radi.",
+        "Kim eshikni taqillatdi?",
+        "Bu kitobni kimdan olding?",
+        "Ertaga qayerga borasan?"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi gapda kim savol bermaydi, umumiy shaxsni bildiradi; boshqalarida so'roq ma'nosi bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'roq olmoshi tartib son o'rnida qo'llanadi?",
+      "options": [
+        "nechta",
+        "nechanchi",
+        "qancha",
+        "qayer"
+      ],
+      "answer": 1,
+      "explanation": "Nechanchi tartibni so'raydi (nechanchi sinf? — beshinchi); nechta, qancha — miqdorni so'raydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda olmosh turi noto'g'ri ko'rsatilgan?",
+      "options": [
+        "Hech kim kelmadi. — bo'lishsizlik olmoshi",
+        "Kim keldi? — so'roq olmoshi",
+        "Qayerga bording? — bo'lishsizlik olmoshi",
+        "Qanday kitob? — so'roq olmoshi"
+      ],
+      "answer": 2,
+      "explanation": "Qayerga — so'roq olmoshi, bo'lishsizlik emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'nima' so'zi bo'lishsizlik olmoshi tarkibida kelgan?",
+      "options": [
+        "U nima dedi?",
+        "Nima desang, shu bo'ladi.",
+        "Qo'lingdagi nima?",
+        "U hech nima demadi."
+      ],
+      "answer": 3,
+      "explanation": "Hech nima — bo'lishsizlik olmoshi; boshqalarida nima so'roq olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'roq olmoshi o'rinni so'raydi va kelishik qo'shimchalarini oladi?",
+      "options": [
+        "qanday",
+        "qayer",
+        "nechta",
+        "kim"
+      ],
+      "answer": 1,
+      "explanation": "Qayer o'rin so'raydi: qayerga, qayerda, qayerdan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bo'lishsizlik olmoshi to'ldiruvchi vazifasida kelgan?",
+      "options": [
+        "Hech kim u yerda ko'rinmadi.",
+        "U yerda hech qanday xato topilmadi.",
+        "Men u yerda hech kimni ko'rmadim.",
+        "U yerda hech kimning kitobi yo'qolmadi."
+      ],
+      "answer": 2,
+      "explanation": "Hech kimni — kimni? so'rog'iga javob, to'ldiruvchi; boshqalarida ega va aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Kim' va 'nima' so'roq olmoshlarining farqi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "kim — shaxsni, nima — narsa-buyumni so'raydi",
+        "kim — narsa-buyumni, nima — shaxsni so'raydi",
+        "kim — belgini, nima — miqdorni so'raydi",
+        "kim — o'rinni, nima — paytni so'raydi"
+      ],
+      "answer": 0,
+      "explanation": "Kim shaxsga, nima narsa-buyum va hodisaga nisbatan qo'llanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda so'roq olmoshi sifat o'rnida (belgini so'rab) kelgan?",
+      "options": [
+        "Qancha pul to'lading?",
+        "Kim bilan birga bording?",
+        "Qayerdan sotib olding?",
+        "Qanday ko'ylak sotib olding?"
+      ],
+      "answer": 3,
+      "explanation": "Qanday ko'ylak — belgini so'raydi, sifat o'rnida; qancha — miqdor, kim — shaxs, qayerdan — o'rin.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

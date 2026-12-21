@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 397,
+  "topicName": "Eng kichik va eng katta qiymat topishga oid masalalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 − 6x + 11 funksiyaning eng kichik qiymatini toping.",
+      "options": [
+        "2",
+        "11",
+        "3",
+        "−7"
+      ],
+      "answer": 0,
+      "explanation": "y = (x − 3)^2 + 2, eng kichik qiymat x = 3 da 2 ga teng.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x^3 − 3x funksiyaning [0; 2] kesmadagi eng katta qiymatini toping.",
+      "options": [
+        "−2",
+        "0",
+        "2",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "f'(x) = 3x^2 − 3 = 0 → x = 1. f(0) = 0, f(1) = −2, f(2) = 2; eng kattasi 2.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Perimetri 40 sm bo'lgan to'g'ri to'rtburchaklar ichida eng katta yuzaga egasining yuzini toping (sm^2).",
+      "options": [
+        "80",
+        "100",
+        "400",
+        "96"
+      ],
+      "answer": 1,
+      "explanation": "S = x(20 − x), eng katta qiymat x = 10 da: 10 · 10 = 100 (kvadrat).",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = 3sin x − 4cos x + 1 funksiyaning eng katta qiymatini toping.",
+      "options": [
+        "8",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "a sin x + b cos x ning eng kattasi √(a^2 + b^2) = 5; 5 + 1 = 6.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x > 0 bo'lganda x + 9/x ifodaning eng kichik qiymatini toping.",
+      "options": [
+        "10",
+        "6",
+        "3",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Koshi tengsizligi: x + 9/x ≥ 2√9 = 6, tenglik x = 3 da.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = 2x^3 − 3x^2 − 12x + 1 funksiyaning minimum nuqtasidagi qiymatini toping.",
+      "options": [
+        "2",
+        "8",
+        "−20",
+        "−19"
+      ],
+      "answer": 3,
+      "explanation": "f'(x) = 6(x^2 − x − 2) = 0 → x = −1 (max), x = 2 (min); f(2) = 16 − 12 − 24 + 1 = −19.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomoni 12 sm bo'lgan kvadrat shaklidagi tunukaning burchaklaridan bir xil kvadratchalar qirqib olinib, ustki qismi ochiq quti yasaldi. Qutining eng katta hajmini toping (sm^3).",
+      "options": [
+        "128",
+        "144",
+        "100",
+        "108"
+      ],
+      "answer": 0,
+      "explanation": "V(x) = x(12 − 2x)^2, V'(x) = 0 → x = 2 (x = 6 yaroqsiz); V(2) = 2 · 64 = 128.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = x^2 − 4x + 5 funksiyaning [−1; 3] kesmadagi eng katta va eng kichik qiymatlari yig'indisini toping.",
+      "options": [
+        "12",
+        "3",
+        "11",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Uch x = 2: y = 1 (eng kichik); y(−1) = 10, y(3) = 2, eng kattasi 10. 10 + 1 = 11.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x^2 + y^2 = 8 bo'lsa, x + y ning eng katta qiymatini toping.",
+      "options": [
+        "8",
+        "2",
+        "2√2",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "(x + y)^2 ≤ 2(x^2 + y^2) = 16, demak x + y ≤ 4; tenglik x = y = 2 da.",
+      "source": "IDC_MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = x^2 parabolaning A(3; 0) nuqtaga eng yaqin nuqtasigacha bo'lgan masofani toping.",
+      "options": [
+        "√6",
+        "√5",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "d^2 = (x − 3)^2 + x^4; hosila 4x^3 + 2x − 6 = 0 → x = 1. d^2 = 4 + 1 = 5, d = √5.",
+      "source": "IDC_MS"
+    }
+  ]
+}

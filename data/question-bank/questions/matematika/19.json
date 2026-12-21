@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 19,
+  "topicName": "Nisbat, proporsiya, qism va foiz",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sonning 35% i 84 ga teng. Shu sonning 3/8 qismini toping.",
+      "options": [
+        "31,5",
+        "90",
+        "105",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "Son: 84 : 0,35 = 240; 240 · 3/8 = 90.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Proporsiyaning noma'lum hadini toping: 2,4 : x = 0,8 : 1,5",
+      "options": [
+        "0,5",
+        "1,28",
+        "4,5",
+        "2,25"
+      ],
+      "answer": 2,
+      "explanation": "Proporsiyaning asosiy xossasi: 0,8x = 2,4 · 1,5 = 3,6; x = 4,5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "120 sonini 2 : 3 : 7 nisbatda bo'lingan uch qismga ajrating. Eng katta qism nechaga teng?",
+      "options": [
+        "70",
+        "30",
+        "84",
+        "60"
+      ],
+      "answer": 0,
+      "explanation": "2 + 3 + 7 = 12 qism, bir qism 120 : 12 = 10; eng katta qism 7 · 10 = 70.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mahsulot narxi avval 20% ga oshirildi, so'ngra yangi narx 20% ga kamaytirildi. Dastlabki narxga nisbatan narx qanday o'zgardi?",
+      "options": [
+        "2% ga kamaydi",
+        "o'zgarmadi",
+        "4% ga oshdi",
+        "4% ga kamaydi"
+      ],
+      "answer": 3,
+      "explanation": "1,2 · 0,8 = 0,96, ya'ni narx dastlabkisining 96% i — 4% ga kamaygan.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a : b = 3 : 4 va b : c = 6 : 5 bo'lsa, a : c nisbatni toping.",
+      "options": [
+        "10 : 9",
+        "9 : 10",
+        "3 : 5",
+        "9 : 20"
+      ],
+      "answer": 1,
+      "explanation": "a/c = (a/b)·(b/c) = 3/4 · 6/5 = 18/20 = 9/10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "200 g eritmada 15% tuz bor. Eritmaga 50 g suv qo'shildi. Yangi eritmadagi tuz necha foiz?",
+      "options": [
+        "15%",
+        "10%",
+        "12%",
+        "13,5%"
+      ],
+      "answer": 2,
+      "explanation": "Tuz: 200 · 0,15 = 30 g; yangi massa 250 g; 30/250 = 0,12 = 12%.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ishchilar soni 25% ga kamaytirildi, har bir ishchining unumdorligi o'zgarmadi. Shu ishni bajarish uchun ketadigan vaqt necha foizga ortadi?",
+      "options": [
+        "25%",
+        "33 1/3 %",
+        "20%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Vaqt ishchilar soniga teskari proporsional: 1 : 0,75 = 4/3, ya'ni vaqt 1/3 ga, 33 1/3 % ga ortadi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Xarita masshtabi 1 : 25 000. Xaritada ikki qishloq orasidagi masofa 6,4 sm. Haqiqiy masofa qancha?",
+      "options": [
+        "0,16 km",
+        "16 km",
+        "1,6 km",
+        "160 km"
+      ],
+      "answer": 2,
+      "explanation": "6,4 · 25 000 = 160 000 sm = 1600 m = 1,6 km.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bankka yillik 10% murakkab foiz hisobidan 5 000 000 so'm qo'yildi. 2 yildan keyin hisobda qancha pul bo'ladi?",
+      "options": [
+        "6 050 000 so'm",
+        "6 000 000 so'm",
+        "6 100 000 so'm",
+        "5 500 000 so'm"
+      ],
+      "answer": 0,
+      "explanation": "Har yili summa 1,1 marta ortadi: 5 000 000 · 1,1 · 1,1 = 6 050 000.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A sonning 40% i B sonning 60% iga teng (A, B > 0). A son B sondan necha foiz katta?",
+      "options": [
+        "150%",
+        "20%",
+        "33 1/3 %",
+        "50%"
+      ],
+      "answer": 3,
+      "explanation": "0,4A = 0,6B ⇒ A = 1,5B, ya'ni A son B dan 50% katta.",
+      "source": "IDC 1"
+    }
+  ]
+}

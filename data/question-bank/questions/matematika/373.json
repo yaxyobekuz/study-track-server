@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 373,
+  "topicName": "Shar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sharning katta doirasi yuzi 49π ga teng. Sharning hajmini toping.",
+      "options": [
+        "1372π/9",
+        "343π",
+        "196π",
+        "1372π/3"
+      ],
+      "answer": 3,
+      "explanation": "πR² = 49π dan R = 7; V = (4/3)π·343 = 1372π/3.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sfera sirtining yuzi 100π ga teng. Shu sfera bilan chegaralangan sharning hajmini toping.",
+      "options": [
+        "500π/3",
+        "125π/3",
+        "500π",
+        "100π/3"
+      ],
+      "answer": 0,
+      "explanation": "4πR² = 100π dan R = 5; V = (4/3)π·125 = 500π/3.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 13 ga teng shar markazidan 5 masofada o'tuvchi tekislik bilan kesildi. Kesim yuzini toping.",
+      "options": [
+        "24π",
+        "169π",
+        "144π",
+        "12π"
+      ],
+      "answer": 2,
+      "explanation": "Kesim — doira, radiusi √(13² − 5²) = 12; yuzi 144π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Shar radiusi 3 marta orttirilsa, uning hajmi necha marta ortadi?",
+      "options": [
+        "9",
+        "27",
+        "3",
+        "81"
+      ],
+      "answer": 1,
+      "explanation": "Hajm R³ ga proporsional: 3³ = 27 marta ortadi.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki shar hajmlarining nisbati 8 : 27 ga teng. Ularning sirtlari yuzlarining nisbatini toping.",
+      "options": [
+        "4 : 9",
+        "2 : 3",
+        "8 : 27",
+        "16 : 81"
+      ],
+      "answer": 0,
+      "explanation": "Radiuslar nisbati ∛(8/27) = 2/3, sirtlar nisbati (2/3)² = 4/9.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sharning hajmi 36π ga teng. Uning sirti yuzini toping.",
+      "options": [
+        "9π",
+        "18π",
+        "36π",
+        "108π"
+      ],
+      "answer": 2,
+      "explanation": "(4/3)πR³ = 36π dan R³ = 27, R = 3; S = 4π·9 = 36π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 10 bo'lgan shar markazning bir tomonida joylashgan ikki parallel tekislik bilan kesildi. Kesimlarning radiuslari 6 va 8 ga teng. Tekisliklar orasidagi masofani toping.",
+      "options": [
+        "14",
+        "4",
+        "10",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Markazdan masofalar √(100 − 36) = 8 va √(100 − 64) = 6; bir tomonda bo'lgani uchun 8 − 6 = 2.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 6 bo'lgan shardan balandligi 3 ga teng shar segmenti kesib olindi. Segmentning hajmini toping.",
+      "options": [
+        "36π",
+        "45π",
+        "54π",
+        "81π"
+      ],
+      "answer": 1,
+      "explanation": "V = πh²(R − h/3) = π·9·(6 − 1) = 45π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 6, 8 va 10 bo'lgan uchburchakning uchlari radiusi 13 ga teng sfera sirtida yotadi. Sfera markazidan uchburchak tekisligigacha bo'lgan masofani toping.",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "√194"
+      ],
+      "answer": 2,
+      "explanation": "Uchburchak to'g'ri burchakli, tashqi chizilgan aylana radiusi 10/2 = 5; masofa √(13² − 5²) = 12.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 6 ga teng metall shar eritilib, asos radiusi ham 6 ga teng silindr quyildi. Silindrning balandligini toping.",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Hajmlar teng: (4/3)π·6³ = π·6²·h, bundan h = 4·6/3 = 8.",
+      "source": "IDC STEREOMETRIYA"
+    }
+  ]
+}

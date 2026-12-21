@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 372,
+  "topicName": "Lug'at: Countries, nationalities and languages; Learning a language; Negative prefixes un-, in-, im-, ir-, il-.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "People from the Netherlands are ___, and their language is ___.",
+      "options": [
+        "Netherlandic / Dutch",
+        "Dutch / Dutch",
+        "Dutch / Netherlandish",
+        "Hollandese / Dutch"
+      ],
+      "answer": 1,
+      "explanation": "Niderlandiya: millati ham, tili ham — Dutch.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In Brazil, most people speak ___.",
+      "options": [
+        "Spanish",
+        "Brazilian",
+        "Portuguese",
+        "Latin"
+      ],
+      "answer": 2,
+      "explanation": "Braziliyaning rasmiy tili — portugal tili (Portuguese).",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which country – nationality pair is correct?",
+      "options": [
+        "Switzerland – Switzish",
+        "Wales – Walesh",
+        "Greece – Greekish",
+        "Switzerland – Swiss"
+      ],
+      "answer": 3,
+      "explanation": "Switzerland – Swiss; Wales – Welsh, Greece – Greek.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you ___ a language, you learn it naturally by hearing it, without studying.",
+      "options": [
+        "pick up",
+        "look up",
+        "make up",
+        "give up"
+      ],
+      "answer": 0,
+      "explanation": "'Pick up a language' — tilni tabiiy ravishda, eshitib o'rganmoq.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I didn't know the meaning of the word, so I ___ in a dictionary.",
+      "options": [
+        "looked up it",
+        "looked it up",
+        "picked it up",
+        "looked it for"
+      ],
+      "answer": 1,
+      "explanation": "'Look up' ajraladigan phrasal verb: olmosh o'rtada keladi — looked it up.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Her mum is Mexican and her dad is American, so she grew up speaking Spanish and English. She's ___.",
+      "options": [
+        "native",
+        "foreign",
+        "bilingual",
+        "monolingual"
+      ],
+      "answer": 2,
+      "explanation": "Ikki tilda ona tili darajasida gapiradigan — bilingual.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It's ___ to learn a language in just one week.\"",
+      "options": [
+        "unpossible",
+        "inpossible",
+        "ilpossible",
+        "impossible"
+      ],
+      "answer": 3,
+      "explanation": "'p' harfi oldidan im- qo'shimchasi: impossible.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word has the WRONG negative prefix?",
+      "options": [
+        "unlegal",
+        "irregular",
+        "impatient",
+        "informal"
+      ],
+      "answer": 0,
+      "explanation": "'l' bilan boshlangan so'zga il- qo'shiladi: illegal.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Leaving your little brother alone at home all day is very ___.",
+      "options": [
+        "unresponsible",
+        "irresponsible",
+        "inresponsible",
+        "imresponsible"
+      ],
+      "answer": 1,
+      "explanation": "'r' bilan boshlangan so'zga ir- qo'shiladi: irresponsible.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of negative adjectives is spelt correctly?",
+      "options": [
+        "unlogical, irrelevant",
+        "illogical, unrelevant",
+        "illogical, irrelevant",
+        "inlogical, inrelevant"
+      ],
+      "answer": 2,
+      "explanation": "logical → illogical (il- + l), relevant → irrelevant (ir- + r).",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

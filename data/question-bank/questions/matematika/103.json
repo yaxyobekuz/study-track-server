@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 103,
+  "topicName": "Funksiya (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x^2 − 3x + 1 bo'lsa, f(−2) ni toping.",
+      "options": [
+        "−9",
+        "3",
+        "−1",
+        "11"
+      ],
+      "answer": 3,
+      "explanation": "f(−2) = (−2)^2 − 3·(−2) + 1 = 4 + 6 + 1 = 11.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Funksiyaning aniqlanish sohasini toping: y = √(6 − 2x)",
+      "options": [
+        "(−∞; 3]",
+        "[3; +∞)",
+        "(−∞; 3)",
+        "(−∞; −3]"
+      ],
+      "answer": 0,
+      "explanation": "6 − 2x ≥ 0 ⇒ x ≤ 3, ya'ni (−∞; 3].",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Funksiyaning aniqlanish sohasini toping: y = (x + 1)/(x^2 − 4)",
+      "options": [
+        "x ≠ −2 va x ≠ 2",
+        "x ≠ −2, x ≠ −1, x ≠ 2",
+        "x ≠ −1",
+        "x ≠ 2"
+      ],
+      "answer": 0,
+      "explanation": "Maxraj nolga teng bo'lmasligi kerak: x^2 − 4 ≠ 0 ⇒ x ≠ ±2; surat sohaga ta'sir qilmaydi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = 2x − 5 bo'lsa, f(f(3)) ni toping.",
+      "options": [
+        "−1",
+        "−3",
+        "1",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "f(3) = 1, f(1) = 2 − 5 = −3.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x + 1) = x^2 + 3x bo'lsa, f(x) ni toping.",
+      "options": [
+        "x^2 + 5x + 4",
+        "x^2 + 3x − 1",
+        "x^2 + x − 2",
+        "x^2 − x − 2"
+      ],
+      "answer": 2,
+      "explanation": "t = x + 1, x = t − 1: f(t) = (t − 1)^2 + 3(t − 1) = t^2 + t − 2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = √(x + 3) + 1/√(5 − x) funksiyaning aniqlanish sohasiga nechta butun son tegishli?",
+      "options": [
+        "7",
+        "10",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "x + 3 ≥ 0 va 5 − x > 0 ⇒ −3 ≤ x < 5; butun sonlar −3, −2, ..., 4 — jami 8 ta (5 kirmaydi).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = (3x − 1)/(x + 2) bo'lsa, f(a) = 2 tenglik a ning qaysi qiymatida bajariladi?",
+      "options": [
+        "5",
+        "1",
+        "−5",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "3a − 1 = 2(a + 2) ⇒ 3a − 1 = 2a + 4, a = 5 (a = 5 da maxraj 7 ≠ 0).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Funksiyaning aniqlanish sohasini toping: y = √(x^2 − 5x + 6) / (x − 4)",
+      "options": [
+        "(−∞; 2) ∪ (3; 4) ∪ (4; +∞)",
+        "(−∞; 2] ∪ [3; +∞)",
+        "(−∞; 2] ∪ [3; 4) ∪ (4; +∞)",
+        "[2; 3] ∪ (4; +∞)"
+      ],
+      "answer": 2,
+      "explanation": "(x − 2)(x − 3) ≥ 0 ⇒ x ≤ 2 yoki x ≥ 3; bundan tashqari x ≠ 4. Chegaralar 2 va 3 kiradi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Barcha x uchun 2f(x) − f(−x) = 3x + 1 bo'lsa, f(2) ni toping.",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "x ni −x ga almashtirsak 2f(−x) − f(x) = −3x + 1. Sistemadan 3f(x) = 3x + 3, f(x) = x + 1, f(2) = 3.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi nuqta y = x^2 − 2x funksiya grafigiga tegishli?",
+      "options": [
+        "(−1; −3)",
+        "(3; 3)",
+        "(1; 1)",
+        "(2; 4)"
+      ],
+      "answer": 1,
+      "explanation": "x = 3 da y = 9 − 6 = 3. Boshqalari: y(−1) = 3, y(2) = 0, y(1) = −1.",
+      "source": "IDC 2"
+    }
+  ]
+}

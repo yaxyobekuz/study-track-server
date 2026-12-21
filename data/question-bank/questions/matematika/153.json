@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 153,
+  "topicName": "Teskari trigonometrik funksiyalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: arcsin(1/2) + arccos(−√2/2)",
+      "options": [
+        "5π/12",
+        "7π/12",
+        "11π/12",
+        "π"
+      ],
+      "answer": 2,
+      "explanation": "arcsin(1/2) = π/6, arccos(−√2/2) = π − π/4 = 3π/4; yig'indi 11π/12.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: arctg(−√3) + arcctg(√3)",
+      "options": [
+        "π/2",
+        "−π/2",
+        "π/6",
+        "−π/6"
+      ],
+      "answer": 3,
+      "explanation": "arctg(−√3) = −π/3, arcctg(√3) = π/6; yig'indi −π/6.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: sin(arccos(3/5))",
+      "options": [
+        "4/5",
+        "3/5",
+        "−4/5",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "arccos(3/5) = φ ∈ [0; π], cosφ = 3/5 ⇒ sinφ = √(1 − 9/25) = 4/5 (sinφ ≥ 0).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: tg(arcsin(−5/13))",
+      "options": [
+        "5/12",
+        "−5/12",
+        "−12/5",
+        "−5/13"
+      ],
+      "answer": 1,
+      "explanation": "φ = arcsin(−5/13) ∈ [−π/2; 0), sinφ = −5/13, cosφ = 12/13 > 0; tgφ = −5/12.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: arcsin(sin(5π/6))",
+      "options": [
+        "π/6",
+        "5π/6",
+        "−π/6",
+        "π/3"
+      ],
+      "answer": 0,
+      "explanation": "sin(5π/6) = 1/2, arcsin(1/2) = π/6 (arcsin qiymati [−π/2; π/2] da bo'ladi).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: arccos(cos(4π/3))",
+      "options": [
+        "4π/3",
+        "−2π/3",
+        "2π/3",
+        "π/3"
+      ],
+      "answer": 2,
+      "explanation": "cos(4π/3) = −1/2, arccos(−1/2) = 2π/3 (arccos qiymati [0; π] da bo'ladi).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = arcsin(2x − 1) funksiyaning aniqlanish sohasini toping.",
+      "options": [
+        "[−1; 1]",
+        "[0; 1]",
+        "[0; 2]",
+        "[−1; 0]"
+      ],
+      "answer": 1,
+      "explanation": "−1 ≤ 2x − 1 ≤ 1 ⇒ 0 ≤ 2x ≤ 2 ⇒ 0 ≤ x ≤ 1.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: arcsin(1/3) + arccos(1/3) + arctg3 + arcctg3",
+      "options": [
+        "π/2",
+        "0",
+        "π/4",
+        "π"
+      ],
+      "answer": 3,
+      "explanation": "arcsin x + arccos x = π/2 va arctg x + arcctg x = π/2; yig'indi π.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: sin(arctg 2)",
+      "options": [
+        "√5/5",
+        "2/3",
+        "2√5/5",
+        "√5/2"
+      ],
+      "answer": 2,
+      "explanation": "φ = arctg2 ∈ (0; π/2), tgφ = 2 ⇒ cos²φ = 1/(1 + 4) = 1/5, sinφ = tgφ·cosφ = 2/√5 = 2√5/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi ifodalardan qaysi biri ma'noga ega emas?",
+      "options": [
+        "arccos√2",
+        "arcsin(π/4)",
+        "arctg5",
+        "arcctg(−10)"
+      ],
+      "answer": 0,
+      "explanation": "arccos faqat [−1; 1] da aniqlangan, √2 > 1. π/4 ≈ 0,785 ∈ [−1; 1], arctg va arcctg esa barcha sonlarda aniqlangan.",
+      "source": "IDC 3"
+    }
+  ]
+}

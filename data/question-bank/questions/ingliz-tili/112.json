@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 112,
+  "topicName": "Tinglash: Following a recipe (video); A teenager's diet.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the part of a cooking video.\n\"For this pancake recipe we need some flour, two eggs, some milk and a little sugar. We don't need any butter today.\"\nWhich statement is TRUE?",
+      "options": [
+        "The recipe uses eggs but no butter.",
+        "The recipe uses butter and two eggs.",
+        "The recipe needs a lot of sugar.",
+        "There isn't any milk in the recipe."
+      ],
+      "answer": 0,
+      "explanation": "Matnda: two eggs bor, \"We don't need any butter\" — demak sariyog' kerak emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen to the order of the recipe steps (text).\n\"First, we put the flour in a bowl. Then we add the eggs and the milk. After that, we mix everything. Finally, we cook the pancakes in a hot pan.\"\nWhat do they do just before they cook the pancakes?",
+      "options": [
+        "They add the eggs.",
+        "They mix everything.",
+        "They put the flour in a bowl.",
+        "They add the sugar."
+      ],
+      "answer": 1,
+      "explanation": "\"After that, we mix everything. Finally, we cook...\" — pishirishdan oldingi qadam aralashtirish.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a recipe video the cook says: \"Now we need ___ cheese and ___ tomato.\" Choose the correct words.",
+      "options": [
+        "a / some",
+        "an / some",
+        "some / a",
+        "any / an"
+      ],
+      "answer": 2,
+      "explanation": "cheese sanalmaydigan ot — some; tomato birlikda sanaladigan, undosh tovush bilan boshlanadi — a.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what a teenager says about his diet.\n\"I usually have cereal for breakfast. At school I have a sandwich and an apple for lunch. I don't eat many sweets, but I drink a lot of fizzy drinks.\"\nWhat is the unhealthy part of his diet?",
+      "options": [
+        "The cereal",
+        "The apple",
+        "The sandwich",
+        "The fizzy drinks"
+      ],
+      "answer": 3,
+      "explanation": "U ko'p gazli ichimlik ichadi (a lot of fizzy drinks) — bu ratsionning zararli qismi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which food word is UNCOUNTABLE, so you cannot say \"two ___s\"?",
+      "options": [
+        "carrot",
+        "onion",
+        "rice",
+        "biscuit"
+      ],
+      "answer": 2,
+      "explanation": "rice (guruch) sanalmaydigan ot; carrot, onion, biscuit sanaladi (two carrots).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A teenager talks about her diet: \"I'm a vegetarian, so I never eat ___.\" Which word completes the sentence logically?",
+      "options": [
+        "chicken",
+        "beans",
+        "pasta",
+        "yoghurt"
+      ],
+      "answer": 0,
+      "explanation": "Vegetarian go'sht yemaydi; chicken — go'sht, qolganlari vegetarianlar yeydigan ovqat.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the dialogue from a cooking video.\nA: Is there any sugar in the cupboard?\nB: No, there isn't, but there are some eggs in the fridge.\nWhich statement is TRUE?",
+      "options": [
+        "They have sugar but no eggs.",
+        "There are some eggs in the cupboard.",
+        "There is some sugar in the fridge.",
+        "They have eggs but no sugar."
+      ],
+      "answer": 3,
+      "explanation": "B: shakar yo'q (No, there isn't), tuxum esa muzlatgichda bor — joy ham muhim.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A doctor talks about a teenager's diet: \"Rosa eats a lot of fruit and vegetables, and she drinks a lot of water. But she doesn't have breakfast, and that's a problem.\"\nWhat does the doctor think Rosa should change?",
+      "options": [
+        "She should eat fewer vegetables.",
+        "She should start having breakfast.",
+        "She should drink less water.",
+        "She should stop eating fruit."
+      ],
+      "answer": 1,
+      "explanation": "Muammo — u nonushta qilmaydi; meva, sabzavot va suv haqida ijobiy gapirilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence with NO mistake.",
+      "options": [
+        "There aren't any bananas, but there is some bread.",
+        "There isn't any bananas, but there are some bread.",
+        "There aren't some bananas, but there is any bread.",
+        "There isn't a bananas, but there is a bread."
+      ],
+      "answer": 0,
+      "explanation": "bananas ko'plik — aren't any; bread sanalmaydi — is some.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the recipe notes.\n\"Fruit salad for four people: two bananas, an apple, some grapes and some orange juice. No sugar!\"\nA student says: \"There is some sugar and there are two apples in the salad.\" How many mistakes are in the student's sentence?",
+      "options": [
+        "No mistakes",
+        "One mistake",
+        "Two mistakes",
+        "Three mistakes"
+      ],
+      "answer": 2,
+      "explanation": "Shakar yo'q (No sugar) va olma bitta (an apple) — ikki xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

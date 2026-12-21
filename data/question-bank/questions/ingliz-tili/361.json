@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 361,
+  "topicName": "Grammatika: Past simple.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Yesterday the police ___ the thief near the station.",
+      "options": [
+        "caught",
+        "catched",
+        "catch",
+        "caughted"
+      ],
+      "answer": 0,
+      "explanation": "'Catch' noto'g'ri fe'l: catch – caught – caught.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ the window – it was already broken when she arrived.",
+      "options": [
+        "didn't broke",
+        "didn't break",
+        "not broke",
+        "doesn't broke"
+      ],
+      "answer": 1,
+      "explanation": "Past simple inkori: didn't + fe'lning asosiy shakli (break).",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ there anyone at home when the burglars came in?",
+      "options": [
+        "Did there be",
+        "Were there",
+        "Was there",
+        "Was it"
+      ],
+      "answer": 2,
+      "explanation": "'there + be' o'tgan zamonda 'was there anyone' bo'ladi; 'be' fe'liga did kerak emas, 'anyone' birlik.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which verb is the -ed ending pronounced /ɪd/?",
+      "options": [
+        "stopped",
+        "robbed",
+        "watched",
+        "arrested"
+      ],
+      "answer": 3,
+      "explanation": "/t/ yoki /d/ bilan tugagan fe'llarda -ed /ɪd/ o'qiladi: arrest → arrested.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which set of past simple forms is spelt correctly?",
+      "options": [
+        "stopped, studied, planned",
+        "stoped, studied, planed",
+        "stopped, studyed, planned",
+        "stopped, studied, planed"
+      ],
+      "answer": 0,
+      "explanation": "Qisqa bo'g'inli fe'lda oxirgi undosh ikkilanadi (stop → stopped, plan → planned), undoshdan keyingi -y → -ied.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The burglary happened ___.",
+      "options": [
+        "since Monday",
+        "two days ago",
+        "for two days",
+        "already"
+      ],
+      "answer": 1,
+      "explanation": "Past simple aniq o'tgan vaqt bilan ishlatiladi: 'two days ago'.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Where you went last night?",
+        "Where did you went last night?",
+        "Where did you go last night?",
+        "Where went you last night?"
+      ],
+      "answer": 2,
+      "explanation": "Did dan keyin fe'l asosiy shaklda: 'did you go'.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Who ___ the money from the till?\" – \"Tom did.\"",
+      "options": [
+        "did took",
+        "was took",
+        "taked",
+        "took"
+      ],
+      "answer": 3,
+      "explanation": "Ega haqidagi savol (subject question)da 'did' ishlatilmaydi: 'Who took...?'.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ___ (not / hear) anything because I ___ (be) asleep.",
+      "options": [
+        "didn't hear / was",
+        "didn't heard / was",
+        "not heard / were",
+        "didn't hear / were"
+      ],
+      "answer": 0,
+      "explanation": "Inkor: didn't + hear; 'I' bilan be ning o'tgan shakli — was.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list contains only correct past simple forms?",
+      "options": [
+        "bought, thinked, caught, taught",
+        "bought, thought, caught, taught",
+        "buyed, thought, caught, teached",
+        "bought, thought, catched, taught"
+      ],
+      "answer": 1,
+      "explanation": "buy–bought, think–thought, catch–caught, teach–taught — barchasi noto'g'ri fe'llar.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

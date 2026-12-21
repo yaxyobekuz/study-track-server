@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 700,
+  "topicName": "Tinglash: Teenagers and sport (video); Good nutrition.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read what a coach says. \"Most of the girls in my team started playing at primary school, but a lot of them gave up at around fourteen. They told me they felt self-conscious and didn't have time because of exams.\" Which statement is true?",
+      "options": [
+        "All the girls started playing at secondary school.",
+        "Exams were one reason some girls stopped playing.",
+        "The girls gave up because the coach was too strict.",
+        "Most girls play more sport at fourteen than at ten."
+      ],
+      "answer": 1,
+      "explanation": "Murabbiy imtihonlar tufayli vaqt yo'qligini sabablardan biri sifatida aytadi.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what a player says. \"I train four times a week, but I never train on the day before a match — I just rest.\" Which statement is true?",
+      "options": [
+        "He trains every day of the week.",
+        "He rests for four days every week.",
+        "He plays a match four times a week.",
+        "He doesn't train on the day before a match."
+      ],
+      "answer": 3,
+      "explanation": "'I never train on the day before a match' — o'yindan oldingi kun dam oladi.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what a nutritionist says. \"Athletes need to stay ___ — drink water before, during and after exercise.\" Choose the missing word.",
+      "options": [
+        "hydrated",
+        "dehydrated",
+        "starved",
+        "exhausted"
+      ],
+      "answer": 0,
+      "explanation": "Suv ichish organizmni suvsizlanmagan (hydrated) holda saqlaydi.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a dietitian says. \"A banana before training is a great idea because it gives you quick energy. Some people prefer energy bars, but they are often full of sugar.\" Which statement can be concluded from the text?",
+      "options": [
+        "Energy bars contain no useful energy at all.",
+        "Bananas should be eaten after training, not before.",
+        "She prefers bananas to many energy bars.",
+        "She eats a banana before every training session."
+      ],
+      "answer": 2,
+      "explanation": "Banan maqtaladi, energiya batonchiklari shakar ko'pligi uchun tanqid qilinadi; uning o'zi nima yeyishi aytilmagan.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the interview. \"Interviewer: So you've been playing tennis since you were six? Teen: That's right. I joined a club when I was nine and started competing three years after that.\" How old was she when she started competing?",
+      "options": [
+        "9",
+        "6",
+        "15",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Klubga 9 yoshda kirgan, musobaqalarni 3 yildan keyin boshlagan: 9 + 3 = 12.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a doctor says. \"The guidelines say young people need an hour of activity every day — and that's the minimum, not the maximum.\" Complete the note: Teenagers should do at least ___ minutes of physical activity a day.",
+      "options": [
+        "60",
+        "30",
+        "90",
+        "120"
+      ],
+      "answer": 0,
+      "explanation": "Bir soat = 60 daqiqa va bu minimum, demak 'at least 60'.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what a coach says. \"Breakfast isn't the most important meal for everyone, but if you're training in the morning, skipping it is a bad idea.\" What does the coach believe?",
+      "options": [
+        "Breakfast is the most important meal for everybody.",
+        "Nobody should eat anything before training.",
+        "Morning exercisers shouldn't skip breakfast.",
+        "Morning training is better than evening training."
+      ],
+      "answer": 2,
+      "explanation": "Ertalab mashq qiladiganlar nonushtani tashlamasligi kerak; nonushta hamma uchun eng muhim degan fikr inkor etilgan.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To avoid an injury, always ___ before you start running.",
+      "options": [
+        "cool down",
+        "warm up",
+        "work out",
+        "give up"
+      ],
+      "answer": 1,
+      "explanation": "Mashqdan oldin badan qizdiriladi (warm up); cool down — mashqdan keyin.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read what an athlete says. \"I used to think I had to cut out carbs to lose weight. Actually, I was eating too little and kept feeling exhausted in training.\" Which statement is true?",
+      "options": [
+        "His earlier belief about carbohydrates was wrong.",
+        "He still avoids carbohydrates completely.",
+        "He felt exhausted because he trained too much.",
+        "He lost a lot of weight by cutting out carbs."
+      ],
+      "answer": 0,
+      "explanation": "'Used to think ... Actually' — avvalgi fikri noto'g'ri bo'lgan; charchoq sababi kam ovqatlanish, vazn haqida aytilmagan.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read what a teenager says. \"Team sports aren't for everyone. My sister hated football at school, but now she loves climbing because she can go at her own pace.\" Why does the sister enjoy climbing?",
+      "options": [
+        "She is better at it than at football.",
+        "Her school friends go climbing with her.",
+        "It is a team sport like football.",
+        "She can decide how fast she progresses."
+      ],
+      "answer": 3,
+      "explanation": "'At her own pace' — o'z sur'atida, ya'ni qanchalik tez rivojlanishini o'zi belgilaydi.",
+      "source": "Gateway B2, Unit 6 Listening (mavzu nomi asosida)"
+    }
+  ]
+}

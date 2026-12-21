@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 171,
+  "topicName": "Hosilaning geometrik va mexanik ma'nosi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "y = x^3 − 2x funksiya grafigiga abssissasi x0 = 1 nuqtada o'tkazilgan urinma Ox o'qining musbat yo'nalishi bilan qanday burchak hosil qiladi?",
+      "options": [
+        "π/3",
+        "π/4",
+        "π/6",
+        "3π/4"
+      ],
+      "answer": 1,
+      "explanation": "Urinma burchak koeffitsiyenti k = y'(1) = 3 − 2 = 1 = tg α → α = π/4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 − 3x + 2 funksiya grafigiga x0 = 3 nuqtada o'tkazilgan urinma tenglamasini toping.",
+      "options": [
+        "y = 3x + 2",
+        "y = 3x − 9",
+        "y = 3x − 7",
+        "y = 2x − 4"
+      ],
+      "answer": 2,
+      "explanation": "y(3) = 2, y'(x) = 2x − 3, y'(3) = 3. Urinma: y = 2 + 3(x − 3) = 3x − 7.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Moddiy nuqta s(t) = t^3 − 6t^2 + 9t (m) qonun bo'yicha harakatlanmoqda. t = 4 s dagi tezligini toping.",
+      "options": [
+        "4 m/s",
+        "12 m/s",
+        "33 m/s",
+        "9 m/s"
+      ],
+      "answer": 3,
+      "explanation": "v(t) = s'(t) = 3t^2 − 12t + 9, v(4) = 48 − 48 + 9 = 9 m/s.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Moddiy nuqta s(t) = 2t^3 − 3t^2 + 4 (m) qonun bo'yicha harakatlanmoqda. t = 2 s dagi tezlanishini toping.",
+      "options": [
+        "18 m/s^2",
+        "12 m/s^2",
+        "24 m/s^2",
+        "8 m/s^2"
+      ],
+      "answer": 0,
+      "explanation": "v(t) = 6t^2 − 6t, a(t) = v'(t) = 12t − 6, a(2) = 18 m/s^2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x^2 − 4x + 1 parabolaning qaysi nuqtasida o'tkazilgan urinma y = 2x + 5 to'g'ri chiziqqa parallel bo'ladi?",
+      "options": [
+        "(1; −2)",
+        "(3; 2)",
+        "(3; −2)",
+        "(2; −3)"
+      ],
+      "answer": 2,
+      "explanation": "Parallel bo'lishi uchun y'(x0) = 2: 2x0 − 4 = 2 → x0 = 3, y(3) = 9 − 12 + 1 = −2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Moddiy nuqta s(t) = t^3 − 9t^2 + 24t (m) qonun bo'yicha harakatlanmoqda. Qaysi paytlarda nuqta to'xtaydi (tezligi nolga teng)?",
+      "options": [
+        "t = 3 s",
+        "t = 4 s va t = 6 s",
+        "t = 1 s va t = 8 s",
+        "t = 2 s va t = 4 s"
+      ],
+      "answer": 3,
+      "explanation": "v(t) = 3t^2 − 18t + 24 = 3(t − 2)(t − 4) = 0 → t = 2 yoki t = 4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(1; −3) nuqtadan y = x^2 parabolaga ikkita urinma o'tkazilgan. Ularning burchak koeffitsiyentlari yig'indisini toping.",
+      "options": [
+        "4",
+        "2",
+        "−4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Urinish nuqtasi (a; a^2), urinma y = 2a·x − a^2. (1; −3) dan o'tishi: −3 = 2a − a^2 → a = 3 yoki a = −1; k = 6 va −2, yig'indi 4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = √x funksiya grafigiga x0 = 4 nuqtada o'tkazilgan urinma va koordinata o'qlari bilan chegaralangan uchburchak yuzini toping.",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "y'(4) = 1/4, urinma y = 2 + (x − 4)/4 = x/4 + 1. U o'qlarni (−4; 0) va (0; 1) da kesadi, yuz = 4·1/2 = 2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Moddiy nuqta s(t) = −t^3 + 6t^2 + 5t (m) qonun bo'yicha harakatlanmoqda. Uning eng katta tezligini toping.",
+      "options": [
+        "21 m/s",
+        "5 m/s",
+        "12 m/s",
+        "17 m/s"
+      ],
+      "answer": 3,
+      "explanation": "v(t) = −3t^2 + 12t + 5, v'(t) = a(t) = −6t + 12 = 0 → t = 2; v(2) = −12 + 24 + 5 = 17 m/s.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = kx to'g'ri chiziq y = x^2 + 4 parabolaga urinadi. k ning musbat qiymatini toping.",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Urinish nuqtasi x0: k = 2x0 va kx0 = x0^2 + 4 → 2x0^2 = x0^2 + 4 → x0 = ±2; musbat k = 4.",
+      "source": "IDC 3"
+    }
+  ]
+}

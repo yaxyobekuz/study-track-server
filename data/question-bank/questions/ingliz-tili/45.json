@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 45,
+  "topicName": "Can/can't",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My little sister is five. She ___ read, but she can draw.",
+      "options": [
+        "can't",
+        "can",
+        "doesn't",
+        "isn't"
+      ],
+      "answer": 0,
+      "explanation": "but qarama-qarshilik bildiradi: o'qiy olmaydi, lekin rasm chiza oladi — can't read.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Can you drive?\nB: No, I ___.",
+      "options": [
+        "don't",
+        "can",
+        "can't",
+        "not"
+      ],
+      "answer": 2,
+      "explanation": "Can bilan savolga inkor qisqa javob: No, I can't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "She cans swim.",
+        "She can to swim.",
+        "She can swims.",
+        "She can swim."
+      ],
+      "answer": 3,
+      "explanation": "can barcha shaxslarda o'zgarmaydi va undan keyin to'siz asosiy fe'l keladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ your brother play the guitar?\nB: Yes, he can.",
+      "options": [
+        "Does",
+        "Can",
+        "Is",
+        "Do"
+      ],
+      "answer": 1,
+      "explanation": "Javob 'Yes, he can' — savol Can bilan tuziladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Fish ___ swim, but they ___ walk.",
+      "options": [
+        "can't / can",
+        "can / can",
+        "can / can't",
+        "can't / can't"
+      ],
+      "answer": 2,
+      "explanation": "Baliq suza oladi, lekin yura olmaydi: can swim, can't walk.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I can speak English ___ I can't speak Chinese.",
+      "options": [
+        "and",
+        "but",
+        "because",
+        "so"
+      ],
+      "answer": 1,
+      "explanation": "Qobiliyat va qobiliyatsizlik qarama-qarshi — but.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Do you can cook?",
+        "Can you to cook?",
+        "You can cook?",
+        "Can you cook?"
+      ],
+      "answer": 3,
+      "explanation": "So'roqda can egadan oldin keladi, do va to ishlatilmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Ben is good at sport. He can ski and swim, but he can't play tennis. He can't draw at all.'\nWhich is true?",
+      "options": [
+        "Ben can swim.",
+        "Ben can play tennis.",
+        "Ben can't ski.",
+        "Ben can draw well."
+      ],
+      "answer": 0,
+      "explanation": "Matnda: He can ski and swim.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is wrong in this sentence?\n'My father can drives a car but he can't ride a bike.'",
+      "options": [
+        "can",
+        "drives",
+        "can't",
+        "ride"
+      ],
+      "answer": 1,
+      "explanation": "can dan keyin fe'l -s olmaydi: can drive.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Can your parents speak French?\nB: ___",
+      "options": [
+        "Yes, they do.",
+        "Yes, he can.",
+        "Yes, they are.",
+        "Yes, they can."
+      ],
+      "answer": 3,
+      "explanation": "Ega your parents → they; can savoliga can bilan javob: Yes, they can.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

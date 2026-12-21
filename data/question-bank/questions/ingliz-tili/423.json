@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 423,
+  "topicName": "Yozish: A formal letter; A video or a poster. | Exam success: Writing in exam conditions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You start a formal letter with \"Dear Sir or Madam,\". How should you finish it?",
+      "options": [
+        "Yours sincerely,",
+        "Yours faithfully,",
+        "Best wishes,",
+        "Love,"
+      ],
+      "answer": 1,
+      "explanation": "Qabul qiluvchining ismi noma'lum bo'lsa (Dear Sir or Madam), Yours faithfully bilan yakunlanadi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which opening and closing are correctly matched in a formal letter?",
+      "options": [
+        "Dear Sir or Madam, … Yours sincerely,",
+        "Dear Ms Johnson, … Yours faithfully,",
+        "Hi Ms Johnson, … Yours faithfully,",
+        "Dear Ms Johnson, … Yours sincerely,"
+      ],
+      "answer": 3,
+      "explanation": "Ism ma'lum bo'lsa (Dear Ms Johnson) — Yours sincerely; ism noma'lum bo'lsa — Yours faithfully.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most suitable first sentence for a formal letter to the town council?",
+      "options": [
+        "I am writing to complain about the litter in Green Park.",
+        "I'm writing 'cause the park is really dirty!",
+        "Just a quick note about the park, OK?",
+        "Guess what? The park is a total mess."
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy xatda maqsad \"I am writing to...\" bilan, qisqartmasiz va jargonsiz bayon qilinadi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct formal closing sentence.",
+      "options": [
+        "I look forward to hear from you.",
+        "Write back soon, bye!",
+        "I look forward to hearing from you.",
+        "Hope to hear from you really soon, mate!"
+      ],
+      "answer": 2,
+      "explanation": "look forward to dan keyin -ing shakl keladi: to hearing; qolganlari norasmiy.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rewrite this sentence in a formal style: \"There are loads of cars outside the school every morning.\"",
+      "options": [
+        "There are tons of cars parked outside the school every morning.",
+        "Loads of cars are parked outside the school every morning.",
+        "There's lots of cars outside the school every morning.",
+        "A large number of cars are parked outside the school every morning."
+      ],
+      "answer": 3,
+      "explanation": "\"loads of\", \"tons of\", \"there's lots of\" — so'zlashuv uslubi; rasmiy muqobil — a large number of.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are making a poster for a school recycling campaign. What is the most important feature?",
+      "options": [
+        "Long paragraphs with detailed arguments",
+        "A short, eye-catching title and key information",
+        "A formal greeting and \"Yours faithfully\" at the end",
+        "A full list of every recycling law"
+      ],
+      "answer": 1,
+      "explanation": "Poster qisqa, ko'zga tashlanadigan sarlavha va asosiy ma'lumotdan iborat bo'lishi kerak.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the most logical order of paragraphs in a formal letter to a newspaper about air pollution?",
+      "options": [
+        "reason for writing → the problem → suggested solutions → request for action",
+        "suggested solutions → reason for writing → request for action → the problem",
+        "the problem → request for action → reason for writing → suggested solutions",
+        "request for action → suggested solutions → the problem → reason for writing"
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy xat: avval maqsad, keyin muammo, so'ng yechimlar va oxirida harakatga chaqiriq.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an exam you have 40 minutes to write a formal letter of about 150 words. What is the best plan?",
+      "options": [
+        "Start writing at once and never check",
+        "About 30 minutes planning and only 10 minutes writing",
+        "About 5 minutes planning, 30 writing and 5 checking",
+        "Write 300 words to show more vocabulary"
+      ],
+      "answer": 2,
+      "explanation": "Imtihon sharoitida vaqtni rejalash, yozish va tekshirishga taqsimlash kerak; so'z limitiga rioya qilinadi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While checking your letter, you find one sentence with a grammar mistake. Which one?",
+      "options": [
+        "I would be grateful if you could reply soon.",
+        "I am writing for complain about the noise.",
+        "I am writing to suggest some improvements.",
+        "I look forward to receiving your answer."
+      ],
+      "answer": 1,
+      "explanation": "Maqsad infinitiv bilan ifodalanadi: I am writing to complain (for complain — xato).",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best formal linker: \"The bus service is unreliable. ________, the tickets are too expensive.\"",
+      "options": [
+        "Plus",
+        "On the other hand",
+        "And also",
+        "Furthermore"
+      ],
+      "answer": 3,
+      "explanation": "Furthermore — rasmiy qo'shimcha fikr bog'lovchisi; Plus va And also — so'zlashuv uslubi; On the other hand — qarama-qarshilik uchun.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

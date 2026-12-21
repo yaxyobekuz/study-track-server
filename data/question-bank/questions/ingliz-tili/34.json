@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 34,
+  "topicName": "Yillarni aytish; was/were born",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "How do you say the year 1995?",
+      "options": [
+        "nineteen ninety-five",
+        "one thousand nine ninety-five",
+        "nineteen nine five",
+        "one nine nine five"
+      ],
+      "answer": 0,
+      "explanation": "1900-yillar ikki juft son bilan aytiladi: 19 | 95 — nineteen ninety-five.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you say the year 2008?",
+      "options": [
+        "twenty eight",
+        "two hundred and eight",
+        "two thousand and eight",
+        "twenty zero eight"
+      ],
+      "answer": 2,
+      "explanation": "2000–2009 yillar 'two thousand and ...' deb aytiladi: two thousand and eight.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My grandfather ___ born in 1950, and my grandmother and her sister ___ born in 1952.",
+      "options": [
+        "were / was",
+        "was / were",
+        "was / was",
+        "were / were"
+      ],
+      "answer": 1,
+      "explanation": "'My grandfather' birlik — was; 'my grandmother and her sister' ko'plik — were.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My parents ___ born in Bukhara.",
+      "options": [
+        "was",
+        "is",
+        "were",
+        "be"
+      ],
+      "answer": 2,
+      "explanation": "Ko'plik egasi (my parents) bilan 'were born'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where ___ your grandmother born? B: She ___ born in Fergana.",
+      "options": [
+        "were / was",
+        "is / was",
+        "was / were",
+        "was / was"
+      ],
+      "answer": 3,
+      "explanation": "'your grandmother' va 'she' — birlik, ikkalasida ham 'was'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: When were you born? B: ___",
+      "options": [
+        "In 2009.",
+        "In Tashkent.",
+        "Yes, I was.",
+        "I'm fifteen."
+      ],
+      "answer": 0,
+      "explanation": "'When' — qachon, shuning uchun yil bilan javob: In 2009.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which year is said correctly?",
+      "options": [
+        "1906 – nineteen sixty",
+        "2015 – twenty fifteen thousand",
+        "1870 – one eight seventy",
+        "1870 – eighteen seventy"
+      ],
+      "answer": 3,
+      "explanation": "1870 = 18 | 70 — eighteen seventy; boshqa variantlarda raqamlar noto'g'ri o'qilgan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"My brother and I was born in 2012, but my sister was born in 2015.\"",
+      "options": [
+        "My brother and I was born",
+        "in 2012",
+        "my sister was born",
+        "in 2015"
+      ],
+      "answer": 0,
+      "explanation": "'My brother and I' = we (ko'plik), shuning uchun 'were born'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Shakespeare is born in fifteen sixty-four.",
+        "Shakespeare was born in fifteen sixty-four.",
+        "Shakespeare were born in one thousand five sixty-four.",
+        "Shakespeare born in fifteen sixty-four."
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi tug'ilish: was born; 1564 — fifteen sixty-four.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct question about your friend's parents.",
+      "options": [
+        "Where was your parents born?",
+        "Where your parents were born?",
+        "Where were your parents born?",
+        "Where are your parents born?"
+      ],
+      "answer": 2,
+      "explanation": "So'roqda 'were' egadan oldin keladi, ko'plik (parents) bilan 'were'.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

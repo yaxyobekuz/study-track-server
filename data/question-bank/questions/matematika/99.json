@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 99,
+  "topicName": "Matnli masalalar (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Oralig'i 360 km bo'lgan ikki shahardan bir vaqtda bir-biriga qarab 70 km/soat va 50 km/soat tezlikda ikki avtomobil yo'lga chiqdi. Ular necha soatdan keyin uchrashadi?",
+      "options": [
+        "3 soat",
+        "2,5 soat",
+        "4 soat",
+        "3,6 soat"
+      ],
+      "answer": 0,
+      "explanation": "Yaqinlashish tezligi 70 + 50 = 120 km/soat; t = 360/120 = 3 soat.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qayiqning turg'un suvdagi tezligi 18 km/soat, daryo oqimi tezligi 2 km/soat. Qayiq oqim bo'yicha 64 km yurib, ortga qaytdi. Butun yo'lga qancha vaqt ketgan?",
+      "options": [
+        "6,4 soat",
+        "7 soat",
+        "7,2 soat",
+        "8 soat"
+      ],
+      "answer": 2,
+      "explanation": "Oqim bo'yicha 64/20 = 3,2 soat, oqimga qarshi 64/16 = 4 soat; jami 7,2 soat.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Birinchi usta ishni 6 kunda, ikkinchisi 12 kunda bajaradi. Ikkalasi birgalikda bu ishni necha kunda bajaradi?",
+      "options": [
+        "9 kun",
+        "4,5 kun",
+        "3 kun",
+        "4 kun"
+      ],
+      "answer": 3,
+      "explanation": "Birgalikdagi unumdorlik 1/6 + 1/12 = 3/12 = 1/4, demak ish 4 kunda bajariladi.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Birinchi quvur hovuzni 4 soatda to'ldiradi, ikkinchisi to'la hovuzni 6 soatda bo'shatadi. Bo'sh hovuzda ikkala quvur ochilsa, hovuz necha soatda to'ladi?",
+      "options": [
+        "10 soat",
+        "2,4 soat",
+        "12 soat",
+        "2 soat"
+      ],
+      "answer": 2,
+      "explanation": "Bir soatda hovuzning 1/4 − 1/6 = 1/12 qismi to'ladi, demak 12 soat.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Poyezd yo'l chetidagi ustun yonidan 9 sekundda, uzunligi 360 m bo'lgan ko'prikdan 27 sekundda o'tdi. Poyezdning uzunligini toping.",
+      "options": [
+        "240 m",
+        "180 m",
+        "120 m",
+        "160 m"
+      ],
+      "answer": 1,
+      "explanation": "Ko'prikdan o'tishda poyezd qo'shimcha 360 m ni 27 − 9 = 18 s da yuradi: v = 20 m/s. Uzunlik 20 · 9 = 180 m.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki xonali sonning raqamlari yig'indisi 11 ga teng. Raqamlari o'rni almashtirilsa, son 27 ga ortadi. Shu sonni toping.",
+      "options": [
+        "38",
+        "47",
+        "74",
+        "56"
+      ],
+      "answer": 1,
+      "explanation": "9(b − a) = 27 ⇒ b − a = 3, a + b = 11 ⇒ a = 4, b = 7. Son 47 (74 − 47 = 27).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sayyoh A dan B ga 5 km/soat tezlikda borsa, 6 km/soat tezlikda borgandagidan 1 soat ko'p vaqt sarflaydi. A va B orasidagi masofani toping.",
+      "options": [
+        "25 km",
+        "11 km",
+        "36 km",
+        "30 km"
+      ],
+      "answer": 3,
+      "explanation": "s/5 − s/6 = 1 ⇒ s/30 = 1, s = 30 km.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki ishchi birgalikda ishni 8 kunda bajaradi. Birinchisi yolg'iz o'zi bu ishni ikkinchisidan 12 kun tezroq bajaradi. Birinchi ishchi ishni yolg'iz necha kunda bajaradi?",
+      "options": [
+        "12 kun",
+        "20 kun",
+        "24 kun",
+        "16 kun"
+      ],
+      "answer": 0,
+      "explanation": "1/x + 1/(x + 12) = 1/8 ⇒ x^2 − 4x − 96 = 0, x = 12 (ikkinchisi 24 kunda).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Avtomobil yo'lning birinchi yarmini 60 km/soat, ikkinchi yarmini 40 km/soat tezlikda bosib o'tdi. Butun yo'ldagi o'rtacha tezlikni toping.",
+      "options": [
+        "50 km/soat",
+        "45 km/soat",
+        "48 km/soat",
+        "52 km/soat"
+      ],
+      "answer": 2,
+      "explanation": "Yo'l 2s bo'lsa, vaqt s/60 + s/40 = s/24; o'rtacha tezlik 2s : (s/24) = 48 km/soat (50 emas — vaqtlar teng emas).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ketma-ket keluvchi ikki musbat juft sonning ko'paytmasi 168 ga teng. Shu sonlar yig'indisini toping.",
+      "options": [
+        "28",
+        "24",
+        "30",
+        "26"
+      ],
+      "answer": 3,
+      "explanation": "n(n + 2) = 168 ⇒ n^2 + 2n − 168 = 0, n = 12; sonlar 12 va 14, yig'indisi 26.",
+      "source": "IDC 2"
+    }
+  ]
+}

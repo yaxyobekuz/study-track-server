@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 100,
+  "topicName": "Bo'lsa/esa bog'lovchili qo'shma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda \"esa\" qo'shma gap qismlarini bog'lagan?",
+      "options": [
+        "Akam shifokor, opam esa o'qituvchi.",
+        "Men esa bugun ham shu yerda qolaman.",
+        "Sen kelsang, birga boramiz.",
+        "Akam va opam o'qituvchi."
+      ],
+      "answer": 0,
+      "explanation": "\"esa\" ikki predikativ qismni bog'lab, ularni chog'ishtirgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bo'lsa\", \"esa\" qo'shma gapning ikkinchi qismida qayerda keladi?",
+      "options": [
+        "Ikkinchi qismning eng boshida, vergul bilan",
+        "Ikkinchi qism ichida, qiyoslanayotgan bo'lakdan (ko'pincha egadan) keyin",
+        "Birinchi qismning oxirida, kesimdan keyin",
+        "Faqat gap oxirida, nuqtadan oldin"
+      ],
+      "answer": 1,
+      "explanation": "Masalan: \"Men o'qidim, ukam esa yozdi\" — \"esa\" ikkinchi qismning egasidan keyin kelgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Men kitob o'qidim ukam, esa rasm chizdi.",
+        "Men kitob o'qidim, esa ukam rasm chizdi.",
+        "Men kitob o'qidim, ukam esa rasm chizdi.",
+        "Men kitob o'qidim ukam esa, rasm chizdi."
+      ],
+      "answer": 2,
+      "explanation": "Vergul ikkinchi qism boshidan oldin qo'yiladi, \"esa\" esa shu qismdagi egadan keyin keladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda \"bo'lsa\" fe'l emas, bog'lovchi vazifasida kelgan?",
+      "options": [
+        "Vaqtim bo'lsa, ertaga senga albatta yordam beraman.",
+        "Kitobing bo'lsa, menga berib tur.",
+        "Otam ishga ketdi, onam bo'lsa bozorga chiqdi.",
+        "Havo yaxshi bo'lsa, sayrga chiqamiz."
+      ],
+      "answer": 2,
+      "explanation": "\"Otam ishga ketdi, onam bo'lsa bozorga chiqdi\" gapida \"bo'lsa\" qismlarni chog'ishtirib bog'lagan; qolganlarida u \"bo'lmoq\" fe'lining shart shakli bo'lib, kesim tarkibida kelgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shahar shovqinli, qishloq esa sokin.\" gapida qismlar orasida qanday munosabat bor?",
+      "options": [
+        "Voqealarning ketma-ketligi",
+        "Tanlov (ayirish)",
+        "Sabab va natija",
+        "Chog'ishtirish (qiyoslash)"
+      ],
+      "answer": 3,
+      "explanation": "Shahar va qishloq belgilari qiyoslanib, bir-biriga qarshi qo'yilgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qish sovuq. Yoz issiq.\" gaplari \"bo'lsa\" yordamida qaysi variantda to'g'ri birlashtirilgan?",
+      "options": [
+        "Qish sovuq, yoz bo'lsa issiq.",
+        "Qish sovuq, bo'lsa yoz issiq.",
+        "Qish bo'lsa sovuq yoz issiq.",
+        "Qish sovuq bo'lsa, yoz issiq."
+      ],
+      "answer": 0,
+      "explanation": "\"bo'lsa\" chog'ishtirilayotgan ega (\"yoz\") dan keyin keladi: \"Qish sovuq, yoz bo'lsa issiq\"; \"Qish sovuq bo'lsa, yoz issiq\" gapida esa \"bo'lsa\" shart ma'nosini bergan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bo'lsa\", \"esa\" yordamida tuzilgan qo'shma gap qaysi turga kiradi?",
+      "options": [
+        "Ergashgan qo'shma gap",
+        "Bog'lovchisiz qo'shma gap",
+        "Bog'langan qo'shma gap",
+        "Uyushiq kesimli oddiy gap"
+      ],
+      "answer": 2,
+      "explanation": "\"bo'lsa\", \"esa\" zidlov bog'lovchisi vazifasida kelib, teng huquqli qismlarni bog'laydi — bog'langan qo'shma gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda \"esa\" qo'shma gap qismlarini bog'lamagan?",
+      "options": [
+        "Kecha yomg'ir yog'di, bugun esa quyosh charaqlaydi.",
+        "Ukam esa bu gapga ishonmadi.",
+        "Men maktabga bordim, singlim esa bog'chaga ketdi.",
+        "Bolalar o'ynashdi, kattalar esa suhbatlashishdi."
+      ],
+      "answer": 1,
+      "explanation": "Bu gapda bitta ega-kesim markazi bor, \"esa\" oddiy gapda ta'kid-chog'ishtirish uchun kelgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi XATO qo'yilgan?",
+      "options": [
+        "Bahorda bog'lar gullaydi, kuzda esa mevalar pishadi.",
+        "Otam qishloqda yashaydi, akam bo'lsa shaharda yashaydi.",
+        "Men rasm chizdim, ukam esa uni bo'yadi.",
+        "Bahorda bog'lar gullaydi kuzda, esa mevalar pishadi."
+      ],
+      "answer": 3,
+      "explanation": "Vergul \"kuzda\" dan oldin qo'yilishi kerak: \"..., kuzda esa mevalar pishadi\".",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kunduzi havo issiq, kechasi esa salqin.\" gapida \"esa\" qaysi so'zdan keyin kelgan va u birinchi qismdagi qaysi so'z bilan qiyoslanmoqda?",
+      "options": [
+        "kechasi; kunduzi",
+        "salqin; issiq",
+        "havo; kechasi",
+        "kunduzi; salqin"
+      ],
+      "answer": 0,
+      "explanation": "\"esa\" \"kechasi\" so'zidan keyin kelib, uni birinchi qismdagi \"kunduzi\" bilan chog'ishtiradi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

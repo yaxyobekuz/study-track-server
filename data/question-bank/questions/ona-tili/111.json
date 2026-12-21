@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 111,
+  "topicName": "Nuqta va vergul",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vergul xato qo'yilgan?",
+      "options": [
+        "Olma, va nok bu yil erta pishdi.",
+        "Olma, nok, uzum bu yil erta pishdi.",
+        "Ham olma, ham nok bu yil erta pishdi.",
+        "Olma pishdi, nok esa hali xom."
+      ],
+      "answer": 0,
+      "explanation": "Ikki uyushiq bo'lak yakka \"va\" bog'lovchisi bilan bog'langanda ular orasiga vergul qo'yilmaydi; takroriy \"ham...ham\" bilan esa vergul qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda undalma vergul bilan to'g'ri ajratilgan?",
+      "options": [
+        "Bu yil aziz o'quvchilar, siz maktabni bitirasiz.",
+        "Bu yil, aziz o'quvchilar, siz maktabni bitirasiz.",
+        "Bu yil, aziz o'quvchilar siz maktabni bitirasiz.",
+        "Bu yil aziz, o'quvchilar, siz maktabni bitirasiz."
+      ],
+      "answer": 1,
+      "explanation": "Gap o'rtasida kelgan undalma ikki tomondan vergul bilan ajratiladi; \"aziz\" undalmaning tarkibiy qismi, undan ajratilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kirish so'z vergul bilan to'g'ri ajratilgan?",
+      "options": [
+        "Afsuski poyezd, allaqachon jo'nab ketgan edi.",
+        "Poyezd afsuski, allaqachon jo'nab ketgan edi.",
+        "Afsuski, poyezd allaqachon jo'nab ketgan edi.",
+        "Poyezd, afsuski allaqachon jo'nab ketgan edi."
+      ],
+      "answer": 2,
+      "explanation": "Kirish so'z gap boshida kelsa undan keyin, gap o'rtasida kelsa ikki tomondan vergul qo'yiladi; boshqa variantlarda vergul faqat bir tomonda yoki noto'g'ri o'rinda.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap oxiriga so'roq belgisi emas, nuqta qo'yiladi?",
+      "options": [
+        "Bu kitobni kim yozgan",
+        "Kim kelganini hali bilmayman",
+        "Ertaga soat nechada uchrashamiz",
+        "Qachon shaharga qaytasan"
+      ],
+      "answer": 1,
+      "explanation": "Gapda \"kim\" so'roq olmoshi bo'lsa ham, u bilmaslik haqidagi xabarni bildiruvchi darak gap, shuning uchun oxiriga nuqta qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda uyushiq aniqlovchilar vergul bilan to'g'ri ajratilgan?",
+      "options": [
+        "Keng yorug', shinam xonada o'tirdik.",
+        "Keng, yorug' shinam, xonada o'tirdik.",
+        "Keng, yorug', shinam, xonada o'tirdik.",
+        "Keng, yorug', shinam xonada o'tirdik."
+      ],
+      "answer": 3,
+      "explanation": "Uyushiq aniqlovchilar o'zaro vergul bilan ajratiladi, lekin oxirgisi bilan aniqlanmish (xonada) orasiga vergul qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "U na kitob na, daftar olib kelibdi.",
+        "U, na kitob, na daftar olib kelibdi.",
+        "U na kitob, na daftar olib kelibdi.",
+        "U na kitob na daftar, olib kelibdi."
+      ],
+      "answer": 2,
+      "explanation": "Takroriy \"na...na\" inkor bog'lovchisi bilan bog'langan uyushiq bo'laklar orasiga vergul qo'yiladi, birinchi \"na\" dan oldin vergul qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vergul tushib qolgan?",
+      "options": [
+        "Bog' unchalik katta emas ammo juda serhosil edi.",
+        "Bog' katta va juda serhosil edi.",
+        "Bog'da olma, o'rik, gilos bor edi.",
+        "Bog'imiz, bolalar, juda serhosil."
+      ],
+      "answer": 0,
+      "explanation": "Uyushiq bo'laklar \"ammo, lekin, biroq\" bog'lovchilari bilan bog'langanda bog'lovchidan oldin vergul qo'yiladi: \"katta emas, ammo serhosil\".",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda vergul noto'g'ri qo'yilgan?",
+      "options": [
+        "Darsni tayyorlab bo'lgach, u sayrga chiqdi.",
+        "Eshikni ochib, ukam ichkariga kirdi.",
+        "Kitobni o'qib bo'lib, u uxlashga yotdi.",
+        "U, kulib javob berdi."
+      ],
+      "answer": 3,
+      "explanation": "Yakka ravishdosh (kulib) kengaymagan hol bo'lib, vergul bilan ajratilmaydi; ega (u) bilan kesim orasiga ham vergul qo'yilmaydi. Ravishdosh oborotlar (-gach, -ib bo'lib, ochib) esa verguldan oldin keladi va to'g'ri ajratilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vergul qo'shma gap qismlarini ajratib kelgan?",
+      "options": [
+        "Do'konda kitob, daftar, ruchka sotilardi.",
+        "Bolalar kulishdi, o'ynashdi, qo'shiq aytishdi.",
+        "Shamol esdi, daraxtlar chayqaldi.",
+        "Opa, bu kitob sizniki."
+      ],
+      "answer": 2,
+      "explanation": "\"Shamol esdi\" va \"daraxtlar chayqaldi\" — o'z egasi va kesimiga ega ikki qism. Qolganlarida vergul uyushiq bo'laklarni yoki undalmani ajratgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'liq to'g'ri qo'yilgan?",
+      "options": [
+        "Ha do'stim, sen haqsan.",
+        "Ha, do'stim sen haqsan.",
+        "Ha do'stim sen, haqsan.",
+        "Ha, do'stim, sen haqsan."
+      ],
+      "answer": 3,
+      "explanation": "Tasdiq so'zi \"ha\" vergul bilan ajratiladi, undalma \"do'stim\" ham ikki tomondan vergul bilan ajratiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

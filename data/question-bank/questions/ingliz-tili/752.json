@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 752,
+  "topicName": "Grammatika: Future activities in the past; Mixed conditionals.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"We ___ leave when the phone rang, so we missed the bus.\"",
+      "options": [
+        "are about to",
+        "were about to",
+        "will be about to",
+        "have been about to"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishda bajarilay deb turgan ish 'was/were about to' bilan ifodalanadi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"She was going to study journalism, but in the end she ___ law.\"",
+      "options": [
+        "is choosing",
+        "will choose",
+        "has been choosing",
+        "chose"
+      ],
+      "answer": 3,
+      "explanation": "'was going to' — amalga oshmagan reja; haqiqatda bo'lgan voqea Past Simple: chose.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The president was to give a speech at noon, but it was cancelled.\" What does this mean?",
+      "options": [
+        "A speech had been planned, but it didn't happen.",
+        "The president gave the speech at noon as planned.",
+        "The president refused to give any speech.",
+        "The speech was given later than planned."
+      ],
+      "answer": 0,
+      "explanation": "'was to + fe'l' — o'tmishdagi rejalashtirilgan voqea; 'but it was cancelled' u bo'lmaganini ko'rsatadi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"He promised that he ___ send me the photos the next day.\"",
+      "options": [
+        "will",
+        "is going to",
+        "would",
+        "was about"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdan qaraganda kelajak 'would' bilan beriladi: promised that he would send.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The match was due ___ at 7 p.m., but heavy rain delayed it.\"",
+      "options": [
+        "starting",
+        "start",
+        "to have start",
+        "to start"
+      ],
+      "answer": 3,
+      "explanation": "'be due to + fe'l' — belgilangan vaqtda bo'lishi kerak edi: was due to start.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"If I had brought my charger, my phone ___ dead now.\"",
+      "options": [
+        "wouldn't have been",
+        "wouldn't be",
+        "won't be",
+        "isn't"
+      ],
+      "answer": 1,
+      "explanation": "Aralash shart: o'tmishdagi shart (had brought) + hozirgi natija (now) → would(n't) + fe'l.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"If I didn't speak Spanish, I wouldn't have got the job in Madrid.\" What does this mean?",
+      "options": [
+        "I speak Spanish, and that's why I got the job.",
+        "I don't speak Spanish, so I didn't get the job.",
+        "I spoke Spanish in the past but not now.",
+        "I will get the job if I learn Spanish."
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi holat (gapiradi) o'tmishdagi natijaga (ishga olindi) sabab bo'lgan — aralash shart, ma'nosi teskari.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I didn't study medicine, so I'm not a doctor now.\" → \"If I ___ medicine, I ___ a doctor now.\"",
+      "options": [
+        "studied / would be",
+        "had studied / would have been",
+        "had studied / would be",
+        "would study / had been"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi shart — Past Perfect, hozirgi natija — would + fe'l (aralash shart).",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is a correct mixed conditional?",
+      "options": [
+        "If he took the map, we wouldn't have been lost now.",
+        "If he had taken the map, we wouldn't be lost now.",
+        "If he had taken the map, we won't be lost now.",
+        "If he would have taken the map, we wouldn't be lost now."
+      ],
+      "answer": 1,
+      "explanation": "Shart qismida Past Perfect, natija qismida hozirga oid 'wouldn't be'; 'if' qismida 'would' ishlatilmaydi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"When I saw him at the station, he was on the point of ___ the train.\"",
+      "options": [
+        "to get on",
+        "get on",
+        "got on",
+        "getting on"
+      ],
+      "answer": 3,
+      "explanation": "'be on the point of + -ing' — biror ishni endi qilmoqchi bo'lib turmoq.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

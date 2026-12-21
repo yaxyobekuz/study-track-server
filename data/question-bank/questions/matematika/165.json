@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 165,
+  "topicName": "Hosila. Sodda funksiyalar hosilasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x^3 − 4x^2 + 5x − 7 bo'lsa, f'(2) ni toping.",
+      "options": [
+        "−3",
+        "5",
+        "1",
+        "−1"
+      ],
+      "answer": 2,
+      "explanation": "f'(x) = 3x^2 − 8x + 5, f'(2) = 12 − 16 + 5 = 1.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x√x bo'lsa, f'(4) ni toping.",
+      "options": [
+        "6",
+        "2",
+        "3/4",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "x√x = x^(3/2), f'(x) = (3/2)√x, f'(4) = (3/2)·2 = 3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = (x^2 + 1)/(x − 1) bo'lsa, f'(2) ni toping.",
+      "options": [
+        "−1",
+        "1",
+        "4",
+        "−5"
+      ],
+      "answer": 0,
+      "explanation": "Bo'linma hosilasi: f'(x) = (2x(x − 1) − (x^2 + 1))/(x − 1)^2 = (x^2 − 2x − 1)/(x − 1)^2, f'(2) = −1.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x^2·sin x bo'lsa, f'(π) ni toping.",
+      "options": [
+        "π^2",
+        "−π^2",
+        "2π",
+        "−2π"
+      ],
+      "answer": 1,
+      "explanation": "f'(x) = 2x·sin x + x^2·cos x, f'(π) = 0 + π^2·(−1) = −π^2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = x·ln x bo'lsa, f'(e) ni toping.",
+      "options": [
+        "1",
+        "e",
+        "e + 1",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "f'(x) = ln x + x·(1/x) = ln x + 1, f'(e) = 1 + 1 = 2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hosila ta'rifidan foydalanib hisoblang: lim (h→0) ((2 + h)^3 − 8)/h.",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Bu f(x) = x^3 ning x = 2 dagi hosilasi: f'(2) = 3·2^2 = 12.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = sin x·cos x bo'lsa, f'(π/6) ni toping.",
+      "options": [
+        "√3/2",
+        "1/2",
+        "1",
+        "√3/4"
+      ],
+      "answer": 1,
+      "explanation": "Ko'paytma hosilasi: f'(x) = cos^2 x − sin^2 x, f'(π/6) = 3/4 − 1/4 = 1/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = x^3/3 − x^2 − 3x bo'lsa, f'(x) < 0 tengsizlikni yeching.",
+      "options": [
+        "(−3; 1)",
+        "(−∞; −1) ∪ (3; +∞)",
+        "(−1; 3)",
+        "(1; 3)"
+      ],
+      "answer": 2,
+      "explanation": "f'(x) = x^2 − 2x − 3 = (x + 1)(x − 3) < 0 → −1 < x < 3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = e^x·(x^2 − 2x) bo'lsa, f'(x) = 0 tenglama ildizlari ko'paytmasini toping.",
+      "options": [
+        "−2",
+        "0",
+        "2",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "f'(x) = e^x(x^2 − 2x) + e^x(2x − 2) = e^x(x^2 − 2). x^2 − 2 = 0 → ildizlar ±√2, ko'paytma −2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = (x − 1)/(x + 1) bo'lsa, f'(x) = 1/8 tenglama ildizlari ko'paytmasini toping.",
+      "options": [
+        "15",
+        "−2",
+        "−3",
+        "−15"
+      ],
+      "answer": 3,
+      "explanation": "f'(x) = 2/(x + 1)^2 = 1/8 → (x + 1)^2 = 16 → x = 3 yoki x = −5, ko'paytma −15.",
+      "source": "IDC 3"
+    }
+  ]
+}

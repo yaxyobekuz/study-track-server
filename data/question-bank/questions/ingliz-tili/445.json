@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 445,
+  "topicName": "Grammatika: Gerunds and infinitives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"My brother enjoys ___ computer games with his friends.\"",
+      "options": [
+        "playing",
+        "to play",
+        "play",
+        "to playing"
+      ],
+      "answer": 0,
+      "explanation": "'Enjoy' dan keyin gerund (-ing) keladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"We decided ___ a surprise party for Ana's birthday.\"",
+      "options": [
+        "organising",
+        "to organise",
+        "organise",
+        "to organising"
+      ],
+      "answer": 1,
+      "explanation": "'Decide' dan keyin infinitive (to + fe'l).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"___ new friends is easier when you share a hobby.\"",
+      "options": [
+        "Make",
+        "To making",
+        "Making",
+        "Made"
+      ],
+      "answer": 2,
+      "explanation": "Gap egasi vazifasidagi fe'l — gerund: 'Making new friends...'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"She's really good at ___ new students feel welcome.\"",
+      "options": [
+        "to make",
+        "make",
+        "made",
+        "making"
+      ],
+      "answer": 3,
+      "explanation": "Predlogdan ('at') keyin gerund keladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I went to the library ___ a book about friendship.\"",
+      "options": [
+        "for borrow",
+        "to borrow",
+        "borrowing",
+        "for to borrow"
+      ],
+      "answer": 1,
+      "explanation": "Maqsad infinitive bilan ifodalanadi: 'to borrow' (olish uchun).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Do you mind ___ the window? It's really cold in here.\"",
+      "options": [
+        "to close",
+        "close",
+        "closing",
+        "closed"
+      ],
+      "answer": 2,
+      "explanation": "'Mind' dan keyin gerund: 'Do you mind closing...?'",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "He refused to apologise to his friend.",
+        "He avoided to answer my question.",
+        "She suggested to meet after school.",
+        "They agreed meeting at the café."
+      ],
+      "answer": 0,
+      "explanation": "'Refuse' + infinitive to'g'ri; 'avoid' va 'suggest' gerund oladi, 'agree' — infinitive.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"On the way home, we stopped ___ some snacks because we were really hungry.\"",
+      "options": [
+        "buying",
+        "buy",
+        "to buying",
+        "to buy"
+      ],
+      "answer": 3,
+      "explanation": "'Stop to do' — biror narsa qilish uchun to'xtamoq; 'stop doing' — qilishni bas qilmoq, kontekstga zid.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"Remember ___ the door when you leave the flat tomorrow.\"",
+      "options": [
+        "locking",
+        "lock",
+        "to lock",
+        "to locking"
+      ],
+      "answer": 2,
+      "explanation": "Kelajakda bajarilishi kerak bo'lgan ish — 'remember to do'; 'remember doing' — o'tmishni eslash.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a MISTAKE?",
+      "options": [
+        "I can't stand waiting in long queues.",
+        "I'm looking forward to see you next week.",
+        "She managed to finish the project on time.",
+        "It's important to listen to your friends."
+      ],
+      "answer": 1,
+      "explanation": "'Look forward to' da 'to' predlog, undan keyin gerund: 'to seeing'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

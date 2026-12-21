@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 50,
+  "topicName": "Fe'l nisbatlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'timli fe'l qatnashgan?",
+      "options": [
+        "Ukam ertakni oxirigacha tingladi.",
+        "Ukam bog'da uxlab qoldi.",
+        "Ukam maktabga yolg'iz bordi.",
+        "Ukam ertalab erta uyg'ondi."
+      ],
+      "answer": 0,
+      "explanation": "'Tingladi' tushum kelishigidagi vositasiz to'ldiruvchini (ertakni) talab qiladi — o'timli fe'l.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat orttirma nisbatdagi fe'llar berilgan?",
+      "options": [
+        "yozdirdi, yozildi, yurgizdi",
+        "yozdirdi, o'qitdi, yurgizdi",
+        "o'qitdi, kiyindi, yurgizdi",
+        "yozishdi, o'qitdi, yurgizdi"
+      ],
+      "answer": 1,
+      "explanation": "-dir, -t, -giz — orttirma nisbat qo'shimchalari; yozildi — majhul, kiyindi — o'zlik, yozishdi — birgalik.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda majhul nisbatdagi fe'l qatnashgan?",
+      "options": [
+        "Ishchilar maktab binosini qurishdi.",
+        "Usta maktab binosini qurdirdi.",
+        "Yangi maktab binosi qurildi.",
+        "Ishchilar maktab binosini qurdi."
+      ],
+      "answer": 2,
+      "explanation": "Qur + -il: harakat bajaruvchisi ko'rsatilmay, ish obyekti egaga aylangan — majhul nisbat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Kuldi' fe'li orttirma nisbatga qo'yilsa, qanday o'zgarish yuz beradi?",
+      "options": [
+        "o'timli fe'l o'timsizga aylanadi: kuldirildi",
+        "o'timliligi o'zgarmay qoladi: kulishdi",
+        "o'timsiz fe'l majhulga aylanadi: kulindi",
+        "o'timsiz fe'l o'timliga aylanadi: (bolani) kuldirdi"
+      ],
+      "answer": 3,
+      "explanation": "Kul- o'timsiz; -dir orttirma qo'shimchasi bilan 'kuldir-' vositasiz to'ldiruvchi talab qiladi (bolani kuldirdi).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ishchilar devorni bo'yadi' → 'Devor bo'yaldi' o'zgarishida nima yuz bergan?",
+      "options": [
+        "o'timli fe'l majhul nisbatda o'timsizga aylangan, to'ldiruvchi ega bo'lgan",
+        "o'timsiz fe'l orttirma nisbatda o'timliga aylangan, ega to'ldiruvchi bo'lgan",
+        "o'timli fe'l birgalik nisbatda o'timsizga aylangan, to'ldiruvchi ega bo'lgan",
+        "o'timli fe'l majhul nisbatda o'timliligini saqlagan, to'ldiruvchi o'zgarmagan"
+      ],
+      "answer": 0,
+      "explanation": "Bo'ya + -l (majhul): fe'l o'timsiz bo'ladi, 'devorni' to'ldiruvchisi 'devor' egasiga aylanadi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l birgalik nisbatida?",
+      "options": [
+        "quchoqladi",
+        "quchoqlashdi",
+        "quchoqlandi",
+        "quchoqlatdi"
+      ],
+      "answer": 1,
+      "explanation": "-sh qo'shimchasi harakatning bir necha shaxs tomonidan birgalikda bajarilishini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Yozdirildi' fe'lida qaysi nisbat qo'shimchalari bor?",
+      "options": [
+        "-dir (birgalik) va -il (majhul)",
+        "-dir (orttirma) va -il (o'zlik)",
+        "-dir (orttirma) va -il (majhul)",
+        "-di (orttirma) va -ril (majhul)"
+      ],
+      "answer": 2,
+      "explanation": "Yoz + -dir (orttirma) + -il (majhul) + -di (o'tgan zamon): bir fe'lda ikki nisbat qo'shimchasi kelgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Orttirma nisbat qo'shimchasi qaysi qatorda to'g'ri tanlangan?",
+      "options": [
+        "o'qi + -dir → o'qidir, ich + -ir → ichir",
+        "o'qi + -t → o'qit, ich + -giz → ichgiz",
+        "o'qi + -tir → o'qitir, ich + -dir → ichdir",
+        "o'qi + -t → o'qit, ich + -ir → ichir"
+      ],
+      "answer": 3,
+      "explanation": "Unli bilan tugagan o'qi- ga -t, ich- ga -ir qo'shiladi: o'qitdi, ichirdi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda orttirma nisbat asli o'timli bo'lgan fe'ldan hosil qilingan?",
+      "options": [
+        "Ona qiziga ko'ylak tikdirdi.",
+        "Ona chaqaloqni uxlatdi.",
+        "Hazil hammani kuldirdi.",
+        "Shamol varaqlarni uchirdi."
+      ],
+      "answer": 0,
+      "explanation": "Tikmoq asli o'timli (ko'ylak tikdi); uxla-, kul-, uch- esa o'timsiz fe'llar bo'lib, orttirma nisbatda o'timli bo'lgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat o'timsiz fe'llar berilgan?",
+      "options": [
+        "kuldi, o'qidi, keldi",
+        "yozdi, uxladi, keldi",
+        "kuldi, uxladi, keldi",
+        "kuldi, uxladi, ko'rdi"
+      ],
+      "answer": 2,
+      "explanation": "O'qidi, yozdi, ko'rdi vositasiz to'ldiruvchi talab qiladi (o'timli); kuldi, uxladi, keldi — o'timsiz.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

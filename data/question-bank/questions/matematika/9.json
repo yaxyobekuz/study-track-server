@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 9,
+  "topicName": "Qoldiqli bo'lish. Oxirgi raqam",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "7^2026 sonining oxirgi raqamini toping.",
+      "options": [
+        "7",
+        "9",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "7 ning darajalari oxirgi raqami 7, 9, 3, 1 takrorlanadi (davr 4). 2026 ni 4 ga bo'lganda qoldiq 2 ⇒ oxirgi raqam 9.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2^100 sonini 7 ga bo'lgandagi qoldiqni toping.",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "2^3 = 8 ni 7 ga bo'lganda qoldiq 1. 2^100 = (2^3)^33·2 ⇒ qoldiq 1·2 = 2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a sonini 9 ga bo'lganda qoldiq 7 ga teng. 5a sonini 9 ga bo'lgandagi qoldiqni toping.",
+      "options": [
+        "7",
+        "5",
+        "35",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "5a ning qoldig'i 5·7 = 35 ning qoldig'i bilan bir xil: 35 = 9·3 + 8 ⇒ qoldiq 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'lishda bo'luvchi 17, bo'linma 23 ga teng, qoldiq esa mumkin bo'lgan eng katta qiymatga ega. Bo'linuvchini toping.",
+      "options": [
+        "391",
+        "408",
+        "407",
+        "414"
+      ],
+      "answer": 2,
+      "explanation": "Eng katta qoldiq 17 − 1 = 16. Bo'linuvchi 17·23 + 16 = 391 + 16 = 407.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "3^2027 + 7^2027 yig'indining oxirgi raqamini toping.",
+      "options": [
+        "0",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "2027 ni 4 ga bo'lganda qoldiq 3: 3^2027 oxiri 7, 7^2027 oxiri 3. 7 + 3 = 10 ⇒ oxirgi raqam 0.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "4 ga, 5 ga va 6 ga bo'lganda har safar 3 qoldiq beradigan eng kichik uch xonali sonni toping.",
+      "options": [
+        "183",
+        "120",
+        "103",
+        "123"
+      ],
+      "answer": 3,
+      "explanation": "Son 3 ga kamaytirilsa EKUK(4; 5; 6) = 60 ga bo'linadi: 60k + 3. Uch xonalilarning eng kichigi 123.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2 + 2^2 + 2^3 + ... + 2^99 yig'indining oxirgi raqamini toping.",
+      "options": [
+        "6",
+        "4",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "2 ning darajalari oxiri 2, 4, 8, 6 takrorlanadi (to'rttasi yig'indisi 20, oxiri 0). 99 = 4·24 + 3: 24 ta to'liq davr oxiri 0 beradi, qolgan 2^97, 2^98, 2^99 oxirlari 2 + 4 + 8 = 14 ⇒ oxirgi raqam 4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "n sonini 12 ga bo'lganda qoldiq 7 ga teng. n ni 4 ga bo'lgandagi va 3 ga bo'lgandagi qoldiqlar yig'indisini toping.",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "n = 12k + 7; 12k qism 4 ga ham, 3 ga ham bo'linadi. 7 ni 4 ga bo'lganda qoldiq 3, 3 ga bo'lganda 1; yig'indi 4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "n = 1, 2, ..., 100 qiymatlardan nechtasida 3^n sonining oxirgi raqami 7 ga teng bo'ladi?",
+      "options": [
+        "24",
+        "25",
+        "26",
+        "33"
+      ],
+      "answer": 1,
+      "explanation": "3 ning darajalari oxiri 3, 9, 7, 1 (davr 4); 7 n = 3, 7, 11, ..., 99 da chiqadi — 25 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Natural sonni 13 ga bo'lganda bo'linma qoldiqqa teng chiqdi. Shunday sonlarning eng kattasini toping.",
+      "options": [
+        "169",
+        "182",
+        "156",
+        "168"
+      ],
+      "answer": 3,
+      "explanation": "Son = 13r + r = 14r, qoldiq r ≤ 12. Eng kattasi 14·12 = 168.",
+      "source": "IDC 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 37,
+  "topicName": "Ko'paytuvchilarga ajratish (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: 6x^3y − 9x^2y^2",
+      "options": [
+        "3xy(2x^2 − 3y)",
+        "3x^2y(2x − 3y^2)",
+        "3x^2y(2x − 3y)",
+        "6x^2y(x − 3y)"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy ko'paytuvchi 3x^2y: 6x^3y : 3x^2y = 2x, 9x^2y^2 : 3x^2y = 3y.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Guruhlash usuli bilan ko'paytuvchilarga ajrating: ax − ay + 3x − 3y",
+      "options": [
+        "(x + y)(a − 3)",
+        "(x − y)(a + 3)",
+        "(x − y)(a − 3)",
+        "(a − y)(x + 3)"
+      ],
+      "answer": 1,
+      "explanation": "a(x − y) + 3(x − y) = (x − y)(a + 3).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: 49a^2 − 16b^2",
+      "options": [
+        "(7a − 4b)^2",
+        "(4b − 7a)(4b + 7a)",
+        "(7a − 8b)(7a + 2b)",
+        "(7a − 4b)(7a + 4b)"
+      ],
+      "answer": 3,
+      "explanation": "Kvadratlar ayirmasi: (7a)^2 − (4b)^2 = (7a − 4b)(7a + 4b).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodaning qiymatini hisoblang: 73^2 − 27^2",
+      "options": [
+        "4900",
+        "2116",
+        "4500",
+        "4600"
+      ],
+      "answer": 3,
+      "explanation": "73^2 − 27^2 = (73 − 27)(73 + 27) = 46 · 100 = 4600.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: 4x^2 − 12xy + 9y^2",
+      "options": [
+        "(2x + 3y)^2",
+        "(2x − 3y)^2",
+        "(4x − 3y)^2",
+        "(2x − 3y)(2x + 3y)"
+      ],
+      "answer": 1,
+      "explanation": "4x^2 − 12xy + 9y^2 = (2x)^2 − 2·2x·3y + (3y)^2 = (2x − 3y)^2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: 8a^3 − 27",
+      "options": [
+        "(2a − 3)(4a^2 − 6a + 9)",
+        "(2a − 3)(4a^2 + 6a + 9)",
+        "(2a − 3)(4a^2 + 12a + 9)",
+        "(2a + 3)(4a^2 − 6a + 9)"
+      ],
+      "answer": 1,
+      "explanation": "Kublar ayirmasi: (2a)^3 − 3^3 = (2a − 3)(4a^2 + 6a + 9).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x^4 − 16 ifodani ko'paytuvchilarga to'liq ajrating.",
+      "options": [
+        "(x − 2)^2(x + 2)^2",
+        "(x − 2)(x + 2)(x^2 + 2)",
+        "(x − 2)(x + 2)(x^2 + 4)",
+        "(x − 4)(x + 4)(x^2 + 1)"
+      ],
+      "answer": 2,
+      "explanation": "x^4 − 16 = (x^2 − 4)(x^2 + 4) = (x − 2)(x + 2)(x^2 + 4); x^2 + 4 boshqa ajralmaydi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a + b = 7, a − b = 3 va ab = 10 bo'lsa, a^3b − ab^3 ning qiymatini toping.",
+      "options": [
+        "210",
+        "70",
+        "21",
+        "300"
+      ],
+      "answer": 0,
+      "explanation": "a^3b − ab^3 = ab(a − b)(a + b) = 10 · 3 · 7 = 210.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'paytuvchilarga ajrating: x^3 − 2x^2 − 9x + 18",
+      "options": [
+        "(x − 2)(x − 3)(x + 3)",
+        "(x + 2)(x − 3)(x + 3)",
+        "(x − 2)(x − 3)^2",
+        "(x − 2)(x^2 + 9)"
+      ],
+      "answer": 0,
+      "explanation": "x^2(x − 2) − 9(x − 2) = (x − 2)(x^2 − 9) = (x − 2)(x − 3)(x + 3).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'paytuvchilarga ajrating: a^2 − b^2 − 2b − 1",
+      "options": [
+        "(a − b + 1)(a + b − 1)",
+        "(a − b − 1)(a + b − 1)",
+        "(a − b − 1)(a + b + 1)",
+        "(a − b + 1)(a + b + 1)"
+      ],
+      "answer": 2,
+      "explanation": "a^2 − (b^2 + 2b + 1) = a^2 − (b + 1)^2 = (a − b − 1)(a + b + 1).",
+      "source": "IDC 1"
+    }
+  ]
+}

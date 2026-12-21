@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 387,
+  "topicName": "Funksiyalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "f(x) = √(x + 2)/(x − 3) funksiyaning aniqlanish sohasini toping.",
+      "options": [
+        "[−2; +∞)",
+        "[−2; 3) ∪ (3; +∞)",
+        "(−2; 3) ∪ (3; +∞)",
+        "(3; +∞)"
+      ],
+      "answer": 1,
+      "explanation": "x + 2 ≥ 0 dan x ≥ −2, maxraj x − 3 ≠ 0 dan x ≠ 3: [−2; 3) ∪ (3; +∞).",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = 2x − 1 va g(x) = x² + 1 bo'lsa, f(g(2)) ni toping.",
+      "options": [
+        "10",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "g(2) = 5, f(5) = 2·5 − 1 = 9.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "f(x) = (2x + 1)/(x − 3) funksiyaga teskari funksiyani toping.",
+      "options": [
+        "(3x + 1)/(x − 2)",
+        "(x − 3)/(2x + 1)",
+        "(3x − 1)/(x + 2)",
+        "(x + 1)/(2x − 3)"
+      ],
+      "answer": 0,
+      "explanation": "y = (2x + 1)/(x − 3) dan xy − 3y = 2x + 1, x(y − 2) = 3y + 1, x = (3y + 1)/(y − 2); o'zgaruvchilarni almashtiramiz.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = x² − 4x + 7 funksiyaning qiymatlar sohasini toping.",
+      "options": [
+        "[2; +∞)",
+        "[7; +∞)",
+        "[3; +∞)",
+        "(−∞; 3]"
+      ],
+      "answer": 2,
+      "explanation": "y = (x − 2)² + 3 ≥ 3, demak E(y) = [3; +∞).",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi funksiyalardan qaysi biri juft?",
+      "options": [
+        "f(x) = x³ + x²",
+        "f(x) = x⁴ − 3x²",
+        "f(x) = x·|x|",
+        "f(x) = (x + 1)²"
+      ],
+      "answer": 1,
+      "explanation": "f(−x) = (−x)⁴ − 3(−x)² = x⁴ − 3x² = f(x); qolganlarida f(−x) ≠ f(x).",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = sin 2x + cos 3x funksiyaning eng kichik musbat davrini toping.",
+      "options": [
+        "π",
+        "2π/3",
+        "6π",
+        "2π"
+      ],
+      "answer": 3,
+      "explanation": "sin 2x davri π, cos 3x davri 2π/3; ularning eng kichik umumiy karralisi 2π.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x + 1) = x² + 3x bo'lsa, f(x) ni toping.",
+      "options": [
+        "x² + 3x + 4",
+        "x² + 5x + 4",
+        "x² + x − 2",
+        "x² + x"
+      ],
+      "answer": 2,
+      "explanation": "x + 1 = t, x = t − 1: f(t) = (t − 1)² + 3(t − 1) = t² + t − 2.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = 3 sin x − 4 cos x + 1 funksiyaning qiymatlar sohasini toping.",
+      "options": [
+        "[−4; 6]",
+        "[−6; 6]",
+        "[−6; 8]",
+        "[−2; 4]"
+      ],
+      "answer": 0,
+      "explanation": "3 sin x − 4 cos x = 5 sin(x − φ) ∈ [−5; 5], bunga 1 qo'shsak [−4; 6].",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Barcha x uchun 2f(x) + f(−x) = 3x + 1 tenglik bajariladi. f(1) ni toping.",
+      "options": [
+        "4",
+        "3",
+        "8/3",
+        "10/3"
+      ],
+      "answer": 3,
+      "explanation": "x = 1 da 2f(1) + f(−1) = 4, x = −1 da 2f(−1) + f(1) = −2; sistemadan 3f(1) = 10, f(1) = 10/3.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = |x² − 4| va y = 3 funksiyalar grafiklari nechta nuqtada kesishadi?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "x² − 4 = 3 dan x = ±√7, x² − 4 = −3 dan x = ±1 — jami 4 ta nuqta.",
+      "source": "IDC MS"
+    }
+  ]
+}

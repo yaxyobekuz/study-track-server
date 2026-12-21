@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 77,
+  "topicName": "Vazifadosh ko'makchilar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Vazifadosh ko'makchilar sof ko'makchilardan nimasi bilan farq qiladi?",
+      "options": [
+        "Mustaqil so'z sifatida ham, ko'makchi sifatida ham qo'llanadi",
+        "So'zga qo'shimcha sifatida qo'shib yoziladi",
+        "Faqat bosh kelishikdagi so'zni boshqaradi",
+        "Hech qachon mustaqil ma'noga ega bo'lmagan"
+      ],
+      "answer": 0,
+      "explanation": "Vazifadosh ko'makchilar ot, fe'l, ravishdan o'sib chiqqan, shuning uchun ular o'z asl turkumi vazifasida ham qo'llana oladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «keyin» so'zi ko'makchi vazifasida kelgan?",
+      "options": [
+        "Darsdan keyin futbol o'ynadik.",
+        "Avval o'yla, keyin gapir.",
+        "Keyin hammasini tushunib yetdim.",
+        "Keyin u uyiga qaytdi."
+      ],
+      "answer": 0,
+      "explanation": "«Darsdan keyin» — chiqish kelishigidagi so'zni boshqarib, ko'makchi bo'lib kelgan; qolganlarida «keyin» mustaqil ravish (qachon?).",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vazifadosh ko'makchi sabab ma'nosini ifodalagan?",
+      "options": [
+        "Daraxt ostida dam oldik.",
+        "Qattiq yomg'ir sababli o'yin qoldirildi.",
+        "Darsdan so'ng uyga qaytdik.",
+        "Ertadan boshlab ta'til boshlanadi."
+      ],
+      "answer": 1,
+      "explanation": "«Sababli» — sabab ma'nosini bildiradi; so'ng va boshlab — payt, ostida — o'rin ma'nosida.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «qarab» so'zi ko'makchi vazifasida kelgan?",
+      "options": [
+        "Bola onasiga qarab jilmaydi.",
+        "Biz osmonga qarab yulduzlarni sanadik.",
+        "Natijalarga qarab g'oliblar aniqlanadi.",
+        "U derazadan tashqariga qarab turdi."
+      ],
+      "answer": 2,
+      "explanation": "«Natijalarga qarab» — «natijalarga ko'ra» ma'nosida ko'makchi; qolgan gaplarda «qarab» — «ko'z tashlab» ma'nosidagi fe'l.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Boshlab» ko'makchisi oldidagi so'z qaysi kelishikda bo'ladi?",
+      "options": [
+        "Bosh kelishikda",
+        "Chiqish kelishigida",
+        "O'rin-payt kelishigida",
+        "Jo'nalish kelishigida"
+      ],
+      "answer": 1,
+      "explanation": "«Boshlab» chiqish kelishigidagi so'zni boshqaradi: ertadan boshlab, bugundan boshlab.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada vazifadosh ko'makchi to'g'ri boshqaruv bilan qo'llangan?",
+      "options": [
+        "qiyinchiliklarga qaramay",
+        "qiyinchiliklardan qaramay",
+        "qiyinchiliklarda qaramay",
+        "qiyinchiliklarni qaramay"
+      ],
+      "answer": 0,
+      "explanation": "«Qaramay» jo'nalish kelishigidagi so'z bilan keladi: qiyinchiliklarga qaramay.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat vazifadosh ko'makchilar berilgan?",
+      "options": [
+        "bilan, keyin, qarab, uchun",
+        "uchun, bilan, kabi, qaramay",
+        "kabi, so'ng, singari, boshlab",
+        "keyin, so'ng, qarab, boshlab"
+      ],
+      "answer": 3,
+      "explanation": "Keyin, so'ng (ravishdan), qarab, boshlab (fe'ldan) — vazifadosh ko'makchilar; bilan, uchun, kabi, singari — sof ko'makchilar.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Uzoq mashg'ulotlar natijasida jamoa g'alaba qozondi» gapida «natijasida» ko'makchisi qanday munosabatni ifodalagan?",
+      "options": [
+        "Payt munosabatini",
+        "O'xshatish munosabatini",
+        "Sabab munosabatini",
+        "O'rin munosabatini"
+      ],
+      "answer": 2,
+      "explanation": "G'alaba mashg'ulotlardan kelib chiqqan: «natijasida» ko'makchisi «mashg'ulotlar»ni g'alabaning sababi sifatida bog'laydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'makchi payt ma'nosini ifodalagan?",
+      "options": [
+        "Shamol sababli eshik yopilib qoldi.",
+        "Tushlikdan so'ng majlis davom etdi.",
+        "Ustoz orqali xabar yubordik.",
+        "Daraxt ostida soya bor edi."
+      ],
+      "answer": 1,
+      "explanation": "«Tushlikdan so'ng» — qachon? so'rog'iga javob, payt ma'nosi; sababli — sabab, orqali — vosita, ostida — o'rin.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ham sof, ham vazifadosh ko'makchi qatnashgan?",
+      "options": [
+        "Darsdan keyin kutubxonaga bordim.",
+        "Do'stim bilan kutubxonaga bordim.",
+        "Ertalab do'stimni kutubxonada ko'rdim.",
+        "Darsdan keyin do'stim bilan kutubxonaga bordim."
+      ],
+      "answer": 3,
+      "explanation": "«Keyin» — vazifadosh, «bilan» — sof ko'makchi; boshqa gaplarda faqat bittasi bor yoki ko'makchi yo'q.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

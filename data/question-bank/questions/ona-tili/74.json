@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 74,
+  "topicName": "Inkor bog'lovchilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda inkor bog'lovchisi qo'llangan?",
+      "options": [
+        "Goh qor yog'di, goh yomg'ir.",
+        "Na qor yog'di, na yomg'ir.",
+        "Ham qor yog'di, ham yomg'ir.",
+        "Qor yog'di, biroq yomg'ir yog'madi."
+      ],
+      "answer": 1,
+      "explanation": "«Na...na» — inkor bog'lovchisi; goh...goh — ayiruv, ham...ham — biriktiruv, biroq — zidlov.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap adabiy til me'yoriga mos tuzilgan?",
+      "options": [
+        "Na u keldi, na ukasi.",
+        "Na u kelmadi, na ukasi.",
+        "Na u keldi na, ukasi.",
+        "Na u kelmadi, na ukasi kelmadi."
+      ],
+      "answer": 0,
+      "explanation": "«Na...na» bilan kesim bo'lishli shaklda keladi, inkor ma'nosini bog'lovchining o'zi beradi; vergul ikkinchi «na» dan oldin qo'yiladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Na...na» bog'lovchisi gapga qanday ma'no qo'shadi?",
+      "options": [
+        "Sanalganlarning galma-gal bo'lishini bildiradi",
+        "Sanalganlardan faqat bittasi bo'lishini bildiradi",
+        "Sanalganlarni bir-biriga zid qo'yadi",
+        "Sanalgan narsa yoki harakatlarning hammasini inkor qiladi"
+      ],
+      "answer": 3,
+      "explanation": "Inkor bog'lovchisi uyushiq bo'laklar yoki gaplar ifodalagan narsa-harakatlarning barchasini inkor qiladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Bog'da, na olma na o'rik qolgan edi.",
+        "Bog'da na olma na, o'rik qolgan edi.",
+        "Bog'da na olma, na o'rik qolgan edi.",
+        "Bog'da na, olma na o'rik qolgan edi."
+      ],
+      "answer": 2,
+      "explanation": "Takroriy «na...na» bilan bog'langan uyushiq bo'laklarda vergul ikkinchi «na» dan oldin qo'yiladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ham Anvar, ham Salim musobaqaga bormadi» gapi mazmunini inkor bog'lovchisi bilan to'g'ri ifodalagan variantni toping.",
+      "options": [
+        "Anvar ham, Salim ham musobaqaga bordi.",
+        "Na Anvar, na Salim musobaqaga bordi.",
+        "Na Anvar, na Salim musobaqaga bormadi.",
+        "Yo Anvar, yo Salim musobaqaga bordi."
+      ],
+      "answer": 1,
+      "explanation": "«Na...na» qo'llanganda kesim bo'lishli shaklga o'tadi: «bordi»; «bormadi» bilan qo'sh inkor hosil bo'lib, me'yor buziladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Inkor bog'lovchisi gapda qanday qo'llanadi?",
+      "options": [
+        "Fe'lga qo'shimcha sifatida qo'shilib",
+        "Yakka holda, faqat gap oxirida",
+        "Bir marta, faqat ikki gap orasida",
+        "Takroriy holda, har bir uyushiq bo'lak oldidan"
+      ],
+      "answer": 3,
+      "explanation": "«Na» bog'lovchisi takrorlanib, inkor qilinayotgan har bir bo'lak yoki gap oldidan keladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda inkor ma'nosi bog'lovchi orqali emas, fe'lning bo'lishsiz shakli orqali ifodalangan?",
+      "options": [
+        "Na akam to'yga bordi, na opam.",
+        "To'yga na akam bordi, na opam.",
+        "Ham akam, ham opam to'yga bormadi.",
+        "Na akam, na opam to'yga bordi."
+      ],
+      "answer": 2,
+      "explanation": "«Ham akam, ham opam to'yga bormadi» gapida «ham...ham» — biriktiruv bog'lovchisi, inkorni «-ma» qo'shimchali «bormadi» fe'li beradi; qolganlarida inkor «na...na» orqali ifodalangan.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh o'ringa mazmunga mos bog'lovchini qo'ying: «Uyda ... non qolgan edi, ... un. Shuning uchun bozorga chiqdik.»",
+      "options": [
+        "na – na",
+        "goh – goh",
+        "ham – ham",
+        "yo – yo"
+      ],
+      "answer": 0,
+      "explanation": "Bozorga chiqish sababi — uyda non ham, un ham yo'qligi; buni inkor bog'lovchisi «na...na» ifodalaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda inkor bog'lovchisi uyushiq kesimlarni bog'lagan?",
+      "options": [
+        "Bemor na yeydi, na ichadi.",
+        "Na ota, na ona bunga rozi bo'ldi.",
+        "U na qishda, na yozda dam oldi.",
+        "Do'kondan na kitob, na daftar oldi."
+      ],
+      "answer": 0,
+      "explanation": "«Yeydi» va «ichadi» — uyushiq kesimlar; boshqa gaplarda «na...na» uyushiq ega, hol va to'ldiruvchilarni bog'lagan.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Na kitob o'qidi, na dars qildi» gapining ma'nodosh variantini toping.",
+      "options": [
+        "Yo kitob o'qidi, yo dars qildi.",
+        "Kitob ham o'qimadi, dars ham qilmadi.",
+        "Kitob ham o'qidi, dars ham qildi.",
+        "Kitob o'qidi, ammo dars qilmadi."
+      ],
+      "answer": 1,
+      "explanation": "«Na...na» ikkala harakatni ham inkor qiladi, demak ikkalasi ham bajarilmagan.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 283,
+  "topicName": "Yozish: An invitation; A poster. | Exam success: Formal and informal style.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which opening is right for an informal invitation to your friend Sam?",
+      "options": [
+        "Dear Sir or Madam,",
+        "To whom it may concern,",
+        "Dear Mr Sam,",
+        "Hi Sam,"
+      ],
+      "answer": 3,
+      "explanation": "Do'stga norasmiy xatda Hi + ism ishlatiladi; qolganlari rasmiy yoki noto'g'ri.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your invitation to the head teacher begins \"Dear Mrs Brown,\". Which ending is the most suitable?",
+      "options": [
+        "Yours sincerely,",
+        "See you all very soon!",
+        "Lots of love,",
+        "Bye for now,"
+      ],
+      "answer": 0,
+      "explanation": "Ism bilan boshlangan rasmiy xat Yours sincerely bilan tugaydi; qolganlari norasmiy.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which information must every invitation include?",
+      "options": [
+        "the history of the school building",
+        "the date, time and place of the event",
+        "the price of every dish on the menu",
+        "the names of all the other guests invited"
+      ],
+      "answer": 1,
+      "explanation": "Taklifnomada eng asosiy ma'lumot — tadbir qachon va qayerda bo'lishi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is written in a formal style?",
+      "options": [
+        "Hey, our school concert's on Friday evening – come along with us!",
+        "Don't miss our concert, guys!",
+        "We would be delighted if you could attend our concert.",
+        "Wanna come to our concert?"
+      ],
+      "answer": 2,
+      "explanation": "Rasmiy uslubda to'liq shakllar va muloyim iboralar (We would be delighted...) ishlatiladi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the most important feature of a good poster?",
+      "options": [
+        "a short, eye-catching title and key information",
+        "long paragraphs with lots and lots of small details",
+        "a formal greeting and a signature at the end",
+        "personal news about the writer's family"
+      ],
+      "answer": 0,
+      "explanation": "Plakat tez o'qiladi: qisqa, ko'zga tashlanadigan sarlavha va asosiy ma'lumot bo'ladi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend invited you to a party. Which reply is BOTH informal AND accepts the invitation?",
+      "options": [
+        "I regret that I am unable to attend.",
+        "I accept your kind invitation with pleasure.",
+        "Sorry, I can't come – I'm busy then.",
+        "Thanks for inviting me – I'd love to come!"
+      ],
+      "answer": 3,
+      "explanation": "Qolgan javoblar yo rasmiy, yo taklifni rad etadi; faqat shu javob norasmiy va rozilik bildiradi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best informal version of the formal sentence \"Please let us know if you are able to attend.\"?",
+      "options": [
+        "Kindly confirm your attendance.",
+        "Inform us of your attendance.",
+        "Let me know if you can come.",
+        "Let me know if you can to come."
+      ],
+      "answer": 2,
+      "explanation": "Norasmiy uslubda oddiy so'zlar: let me know, can come; 'can to come' grammatik xato.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read part of a formal invitation.\n\"Dear Mr Jones, We would like to invite you to our school's Healthy Food Day on 15th May. Lots of cool stuff to eat! We hope you can join us. Yours sincerely, Anna Smith\"\nWhich part is NOT suitable for the style?",
+      "options": [
+        "We would like to invite you",
+        "Lots of cool stuff to eat!",
+        "We hope you can join us.",
+        "Yours sincerely,"
+      ],
+      "answer": 1,
+      "explanation": "'Cool stuff' — norasmiy so'zlashuv iborasi, rasmiy taklifnomaga mos emas.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of informal writing but NOT of formal writing?",
+      "options": [
+        "full forms like I am and do not",
+        "contractions like I'm and don't",
+        "phrases like We would be grateful",
+        "titles like Mr and Mrs"
+      ],
+      "answer": 1,
+      "explanation": "Qisqartmalar (I'm, don't) norasmiy uslubga xos; rasmiy yozuvda to'liq shakl ishlatiladi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are making a poster for a school food fair. Which line follows poster style best?",
+      "options": [
+        "We are writing to inform you about some drinks.",
+        "I think maybe there are drinks on some day.",
+        "Dear students, please read this long letter.",
+        "Free fruit smoothies – Friday, 2 pm, School Hall!"
+      ],
+      "answer": 3,
+      "explanation": "Plakatda qisqa, aniq ma'lumot (nima, qachon, qayerda) beriladi; xat uslubi yoki noaniqlik mos emas.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

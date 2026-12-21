@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 108,
+  "topicName": "O'zlashtirma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Men kutubxonaga boraman\", — dedi Zarina. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Zarina men kutubxonaga borishimni aytdi.",
+        "Zarina kutubxonaga borishini aytdi.",
+        "Zarina kutubxonaga borishimni aytdi.",
+        "Zarina kutubxonaga boraman, dedi."
+      ],
+      "answer": 1,
+      "explanation": "O'zlashtirmada I shaxs III shaxsga o'tadi, kesim harakat nomi + III shaxs egaligi + tushum kelishigi (-ishini) shakliga kiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kitobni o'qib bo'ldingmi?\" — so'radi ustoz mendan. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Ustoz mendan kitobni o'qib bo'lganini so'radi.",
+        "Ustoz mendan kitobni o'qib bo'ldingmi so'radi.",
+        "Ustoz menga kitobni o'qib bo'lishini buyurdi.",
+        "Ustoz mendan kitobni o'qib bo'lganimni so'radi."
+      ],
+      "answer": 3,
+      "explanation": "So'roq ko'chirma gapdagi II shaxs (\"sen\") so'zlovchi — menga tegishli bo'lgani uchun I shaxs egaligiga (-ganimni) o'tadi; \"-ganini\" ustozning o'zini bildirib qo'yadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Onam: \"Non olib kel\", — dedi menga. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Onam menga non olib kelishimni aytdi.",
+        "Onam menga non olib kelishini aytdi.",
+        "Onam menga non olib kelganimni aytdi.",
+        "Onam menga non olib kel deganini aytdi."
+      ],
+      "answer": 0,
+      "explanation": "Buyruq \"menga\" qaratilgan, shuning uchun harakat nomi I shaxs egaligi bilan (-ishimni) keladi; \"-ganimni\" o'tgan zamon ma'nosini berib, buyruqni xabarga aylantiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Do'stim, menga yordam ber!\" — dedi Sardor. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Sardor do'stim, menga yordam ber, deb so'radi.",
+        "Sardor do'stidan unga yordam berishimni so'radi.",
+        "Sardor do'stidan yordam berishini so'radi.",
+        "Sardor do'stiga yordam berganini aytdi."
+      ],
+      "answer": 2,
+      "explanation": "O'zlashtirmada undalma (do'stim) gap bo'lagiga — to'ldiruvchiga (do'stidan) aylanadi, undov ohangi yo'qoladi, buyruq kesim \"-ishini so'radi\" shakliga o'tadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ko'chirma gap o'zlashtirma gapga to'g'ri aylantirilgan?",
+      "options": [
+        "\"Men shifokor bo'laman\", — dedi singlim. → Singlim shifokor bo'lishini aytdi.",
+        "\"Sen haqsan\", — dedi otam menga. → Otam menga haq ekanini aytdi.",
+        "\"Biz g'olib bo'ldik!\" — dedi sportchilar. → Sportchilar g'olib bo'lganimizni aytishdi.",
+        "\"Siz qachon qaytasiz?\" — so'radi o'g'lim mendan. → O'g'lim mendan qachon qaytishini so'radi."
+      ],
+      "answer": 0,
+      "explanation": "Singlimning I shaxsdagi gapi III shaxsga (bo'lishini) to'g'ri o'tgan. Qolganlarida shaxs xato: \"haq ekanimni\", \"bo'lganlarini\", \"qaytishimni\" bo'lishi kerak edi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'chirma gap o'zlashtirma gapga aylantirilganda uning kesimi odatda qanday shaklga o'tadi?",
+      "options": [
+        "o'zgarishsiz qoladi, faqat qo'shtirnoq olib tashlanadi",
+        "buyruq-istak maylidagi shaklga o'tib, ko'plik oladi",
+        "harakat nomi yoki sifatdosh shakliga o'tib, egalik va tushum kelishigini oladi",
+        "ravishdosh shakliga o'tib, muallif gapidagi fe'lga qo'shiladi"
+      ],
+      "answer": 2,
+      "explanation": "O'zlashtirmada kesim -ish, -gan, -masligi kabi shakllar orqali egalik va tushum kelishigini olib (kelishini, ko'rganini), muallif gapidagi fe'lga to'ldiruvchi bo'ladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Men bu filmni ko'rganman\", — dedi Jasur. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Jasur bu filmni ko'rishini aytdi.",
+        "Jasur bu filmni ko'rganini aytdi.",
+        "Jasur bu filmni ko'rganimni aytdi.",
+        "Jasur bu filmni ko'rishimni aytdi."
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirmadagi o'tgan zamon \"-gan\" sifatdoshi orqali saqlanadi, I shaxs III shaxsga o'tadi: ko'rganini. \"Ko'rishini\" kelasi zamon ma'nosini beradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Men bu gapga ishonmayman\", — dedi buvim. O'zlashtirma shaklda ma'noni to'liq saqlagan variantni toping.",
+      "options": [
+        "Buvim bu gapga ishonmaganini aytdi.",
+        "Buvim bu gapga ishonishini aytdi.",
+        "Buvim bu gapga ishonmasligimni aytdi.",
+        "Buvim bu gapga ishonmasligini aytdi."
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi-kelasi zamondagi inkor kesim \"-maslik\" shakli bilan beriladi va III shaxsga o'tadi: ishonmasligini. \"Ishonmaganini\" o'tgan zamon ma'nosini beradi, \"ishonishini\" inkorni yo'qotadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Qayerga ketyapsan?\" — so'radi akam mendan. Gapning o'zlashtirma shakli qaysi?",
+      "options": [
+        "Akam mendan qayerga ketayotganini so'radi.",
+        "Akam mendan qayerga ketayotganimni so'radi.",
+        "Akam menga qayerga ketayotganimni aytdi.",
+        "Akam mendan qayerga ketyapsanmi, so'radi."
+      ],
+      "answer": 1,
+      "explanation": "Savol menga qaratilgan, shuning uchun kesim I shaxs egaligi bilan (-ayotganimni) keladi; so'roq mazmuni \"so'radi\" fe'li bilan saqlanadi, \"aytdi\" uni xabarga aylantirib qo'yadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap o'zlashtirma gap hisoblanadi?",
+      "options": [
+        "Dilnoza: \"Imtihonga tayyorman\", — dedi.",
+        "\"Imtihonga tayyormisan?\" — so'radi Dilnoza.",
+        "Dilnoza imtihonga tayyor ekanini aytdi.",
+        "— Imtihonga tayyorman, — dedi Dilnoza."
+      ],
+      "answer": 2,
+      "explanation": "O'zlashtirma gapda o'zganing nutqi muallif tilidan, qo'shtirnoqsiz, III shaxsda beriladi (tayyor ekanini). Qolganlari ko'chirma gap yoki dialog.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

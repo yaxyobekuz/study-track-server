@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 598,
+  "topicName": "Grammatika: Modal verbs of speculation and deduction – present and past.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Ali's light is on and his car is outside. He ___ be at home.\"",
+      "options": [
+        "can't",
+        "should",
+        "must",
+        "mustn't"
+      ],
+      "answer": 2,
+      "explanation": "Dalillarga asoslangan qat'iy xulosa (ishonch) — must be.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"That ___ be Sara at the door – she's in London this week.\"",
+      "options": [
+        "can't",
+        "must",
+        "mustn't",
+        "should"
+      ],
+      "answer": 0,
+      "explanation": "Imkonsizlikka ishonch — can't be; mustn't — taqiq ma'nosida, taxmin uchun ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I'm not sure where Tom is. He ___ be in the library, or perhaps in the gym.\"",
+      "options": [
+        "must",
+        "might",
+        "can't",
+        "has to"
+      ],
+      "answer": 1,
+      "explanation": "Ishonch yo'q, bir nechta ehtimol bor — might be.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The streets are wet this morning. It ___ last night.\"",
+      "options": [
+        "must rain",
+        "can't have rained",
+        "should rain",
+        "must have rained"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi voqea haqida qat'iy xulosa — must have + V3.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"He ___ you – he was wearing headphones.\"",
+      "options": [
+        "mustn't have heard",
+        "must have heard",
+        "can't have heard",
+        "can't hear"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishda imkonsiz deb hisoblangan harakat — can't have + V3; mustn't have xulosa uchun ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence means \"Perhaps they took the wrong bus\"?",
+      "options": [
+        "They must take the wrong bus.",
+        "They may have taken the wrong bus.",
+        "They can't have taken the wrong bus.",
+        "They had to take the wrong bus."
+      ],
+      "answer": 1,
+      "explanation": "Perhaps — ehtimol; o'tmish uchun may/might have + V3.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She can't be tired – she slept for ten hours.",
+        "He could have left already.",
+        "They might be watching TV now.",
+        "She mustn't be tired – she slept for ten hours."
+      ],
+      "answer": 3,
+      "explanation": "Inkor xulosa uchun can't ishlatiladi; mustn't — taqiq bildiradi, shuning uchun bu gap xato.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"Don't phone Jack now – it's 3 a.m. He ___.\"",
+      "options": [
+        "must be sleeping",
+        "must have slept",
+        "can't be sleeping",
+        "must sleep"
+      ],
+      "answer": 0,
+      "explanation": "Ayni paytda davom etayotgan harakat haqida xulosa — must be + -ing.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is closest in meaning to \"I'm sure she didn't steal the money\"?",
+      "options": [
+        "She can't have stolen the money.",
+        "She mustn't have stolen the money.",
+        "She may not have stolen the money.",
+        "She couldn't steal the money."
+      ],
+      "answer": 0,
+      "explanation": "O'tmish uchun salbiy ishonch — can't have + V3; may not have — faqat ehtimol.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"I don't know why Kate isn't answering. She ___ her phone at home, or she ___ be in a meeting.\"",
+      "options": [
+        "must leave / can't",
+        "can't have left / must",
+        "might have left / could",
+        "might leave / could have"
+      ],
+      "answer": 2,
+      "explanation": "Ishonch yo'q: o'tmish uchun might have left, hozir uchun could be; must/can't qat'iy ishonchni bildiradi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

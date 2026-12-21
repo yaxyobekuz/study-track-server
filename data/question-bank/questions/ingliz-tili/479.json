@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 479,
+  "topicName": "Yozish: Text messages; Preparing a presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What does 'C U L8R' mean in a text message?",
+      "options": [
+        "Call you later",
+        "See you last",
+        "Catch up later",
+        "See you later"
+      ],
+      "answer": 3,
+      "explanation": "C = see, U = you, L8R = later.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most natural text message to a friend?",
+      "options": [
+        "I regret to inform you I cannot attend.",
+        "Dear Sir, I will not come tonight.",
+        "Can't come 2nite. Sorry! Talk 2moro?",
+        "Please find attached my apologies."
+      ],
+      "answer": 2,
+      "explanation": "Do'stga SMS — qisqa, norasmiy uslub va qisqartmalar.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'BTW, the film starts at 8.' What does 'BTW' mean?",
+      "options": [
+        "before the weekend",
+        "by the way",
+        "back to work",
+        "be there with"
+      ],
+      "answer": 1,
+      "explanation": "BTW = by the way (aytgancha).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which full sentence has the same meaning as 'Running late. Be there in 10.'?",
+      "options": [
+        "I'm running late. I'll be there in ten minutes.",
+        "Run, it's late. Go there at ten o'clock.",
+        "I was late. I was there at ten o'clock.",
+        "Stop running. Be there before ten."
+      ],
+      "answer": 0,
+      "explanation": "SMS'da ega va yordamchi fe'l tushiriladi: (I'm) running late, (I'll) be there.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to begin a presentation?",
+      "options": [
+        "So, that's all from me. Are there any questions at all?",
+        "Finally, I'd like to say a big thank you for listening.",
+        "Good morning. Today I'm going to talk about online safety.",
+        "Secondly, let's look more closely at strong passwords."
+      ],
+      "answer": 2,
+      "explanation": "Kirish: salomlashish va mavzuni e'lon qilish.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase signals moving to a new point in a presentation?",
+      "options": [
+        "To sum up, ...",
+        "Moving on to my next point, ...",
+        "Thank you for listening.",
+        "Good afternoon, everyone."
+      ],
+      "answer": 1,
+      "explanation": "'Moving on to...' — keyingi fikrga o'tish iborasi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the presentation phrases in a logical order:\na) To sum up, ...\nb) First, let's look at ...\nc) Today I'm going to talk about ...\nd) Next, ...",
+      "options": [
+        "c, b, d, a",
+        "b, c, d, a",
+        "c, d, b, a",
+        "a, b, d, c"
+      ],
+      "answer": 0,
+      "explanation": "Kirish (c) → birinchi fikr (b) → keyingi (d) → xulosa (a).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best advice for preparing a presentation?",
+      "options": [
+        "Write every word and read it aloud from paper.",
+        "Put long paragraphs of text on every slide.",
+        "Don't look at the audience so you stay calm.",
+        "Put key points on cards and practise speaking."
+      ],
+      "answer": 3,
+      "explanation": "Qisqa tayanch fikrlar va mashq — tabiiy nutq; o'qib berish va uzun slaydlar xato.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What does this text message mean? 'Thx 4 ur help 2day!'",
+      "options": [
+        "Thanks for you're help to day!",
+        "Thanks for your help today!",
+        "Text for your help today!",
+        "Thanks, four of you helped today!"
+      ],
+      "answer": 1,
+      "explanation": "Thx = thanks, 4 = for, ur = your, 2day = today.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When is text-message style NOT appropriate?",
+      "options": [
+        "in a message to your best friend",
+        "in a quick note to your brother",
+        "in an email applying for a job",
+        "in a group chat with classmates"
+      ],
+      "answer": 2,
+      "explanation": "Rasmiy yozishmada (ishga ariza) qisqartmalar ishlatilmaydi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

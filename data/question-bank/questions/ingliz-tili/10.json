@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 10,
+  "topicName": "Oila a'zolari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tom is my mother's son, but he isn't me. He's my ___.",
+      "options": [
+        "son",
+        "father",
+        "husband",
+        "brother"
+      ],
+      "answer": 3,
+      "explanation": "Your mother's other son is your brother.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My mother's mother is my ___.",
+      "options": [
+        "aunt",
+        "grandmother",
+        "sister",
+        "daughter"
+      ],
+      "answer": 1,
+      "explanation": "Onamning onasi — buvim (grandmother).",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We are the Smiths. ___ house is in London.",
+      "options": [
+        "Their",
+        "We",
+        "Our",
+        "Your"
+      ],
+      "answer": 2,
+      "explanation": "\"We\" ga mos egalik olmoshi \"our\".",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"This is the car of my father.\" Which sentence is correct English?",
+      "options": [
+        "This is my father's car.",
+        "This is my fathers car.",
+        "This is my car's father.",
+        "This is the father's my car."
+      ],
+      "answer": 0,
+      "explanation": "Egalik ot + 's bilan ifodalanadi: my father's car.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jack and Jill are married. Jill is Jack's ___.",
+      "options": [
+        "wife",
+        "husband",
+        "sister",
+        "daughter"
+      ],
+      "answer": 0,
+      "explanation": "Turmush qurgan juftlikda ayol — wife (xotin).",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ann and Bill are students. ___ teacher is Mr Green.",
+      "options": [
+        "They're",
+        "There",
+        "Their",
+        "Her"
+      ],
+      "answer": 2,
+      "explanation": "Ikki kishi (they) ga mos egalik olmoshi \"their\"; \"they're\" = they are.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does 's mean IS?",
+      "options": [
+        "Maria's brother is ten.",
+        "This is Maria's bag.",
+        "Maria's son is a doctor.",
+        "Maria's from Mexico."
+      ],
+      "answer": 3,
+      "explanation": "\"Maria's from Mexico\" = Maria is from Mexico; qolganlarida 's egalikni bildiradi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sarah is Tom's wife. Their children are Ben and Lily. Who is Tom to Lily?",
+      "options": [
+        "her brother",
+        "her father",
+        "her husband",
+        "her son"
+      ],
+      "answer": 1,
+      "explanation": "Tom — Sarahning eri va bolalarning otasi, demak Lilyning otasi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct phrase: \"This is ___.\"",
+      "options": [
+        "Johns sister",
+        "John sister",
+        "Johns' sister",
+        "John's sister"
+      ],
+      "answer": 3,
+      "explanation": "Birlikdagi otga egalik 's qo'shiladi: John's sister.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"This is Mr and Mrs Lee's house.\" → \"This is ___ house.\"",
+      "options": [
+        "his",
+        "their",
+        "they're",
+        "our"
+      ],
+      "answer": 1,
+      "explanation": "Mr va Mrs Lee — ikki kishi, so'zlovchi ular emas: their house.",
+      "source": "New Headway Beginner, Unit 4"
+    }
+  ]
+}

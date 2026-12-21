@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 135,
+  "topicName": "Esse tushunchasi va tuzilmasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Esse kirishi: \"1) Bugun deyarli har bir xonadonda kompyuter bor. 2) Ba'zilar uni faqat o'yin vositasi deb biladi. 3) Menimcha, kompyuter to'g'ri foydalanilsa, eng yaxshi ustozga aylana oladi.\" Qaysi gap essening tezisi (asosiy fikri)?",
+      "options": [
+        "1-gap",
+        "2-gap",
+        "Kirishda tezis berilmagan",
+        "3-gap"
+      ],
+      "answer": 3,
+      "explanation": "3-gap muallifning asoslanishi kerak bo'lgan aniq pozitsiyasini bildiradi; 1-gap — umumiy fakt, 2-gap — boshqalarning fikri.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse asosiy qismidagi bitta paragrafning to'g'ri tuzilishi qaysi?",
+      "options": [
+        "Misol → yakunlovchi gap → mavzu gapi → dalil",
+        "Mavzu gapi → dalil va misol → izoh → yakunlovchi gap",
+        "Yakunlovchi gap → mavzu gapi → misol → dalil",
+        "Mavzu gapisiz bir necha misolning ketma-ket sanalishi"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf asosiy fikrni bildiruvchi mavzu gapi bilan boshlanadi, so'ng dalil-misol va izoh keladi, oxirida fikr yakunlanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraf: \"1) Kitob o'qish insonning so'z boyligini oshiradi. 2) Masalan, muntazam kitob o'qiydiganlar nutqida sinonimlar ko'proq uchraydi. 3) Futbol esa jismoniy chiniqishning eng yaxshi usulidir. 4) Demak, boy nutq uchun kitob o'qish zarur.\" Qaysi gap paragraf yaxlitligini buzgan?",
+      "options": [
+        "1-gap",
+        "2-gap",
+        "3-gap",
+        "4-gap"
+      ],
+      "answer": 2,
+      "explanation": "Paragraf kitob o'qish va nutq haqida; futbol haqidagi 3-gap mavzudan chetga chiqadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esseni bayondan farqlaydigan asosiy jihat qaysi?",
+      "options": [
+        "Esseda muallifning shaxsiy fikri va uni asoslash markazda turadi",
+        "Esseda berilgan matn mazmuni o'zgarishsiz qayta hikoya qilinadi",
+        "Esse faqat rasmiy hujjat qolipida yozilishi shart",
+        "Esseda muallifning nuqtai nazari bo'lmasligi kerak"
+      ],
+      "answer": 0,
+      "explanation": "Bayon tayyor matnni qayta so'zlab berish; esse esa muallifning mavzuga munosabati va dalillangan fikri.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Taxminan 300 so'zdan iborat esseda qismlar hajmining eng maqbul taqsimoti qaysi?",
+      "options": [
+        "kirish ~150, asosiy qism ~100, xulosa ~50 so'z",
+        "kirish ~50, asosiy qism ~200, xulosa ~50 so'z",
+        "kirish ~50, asosiy qism ~50, xulosa ~200 so'z",
+        "kirish ~100, asosiy qism ~100, xulosa ~100 so'z"
+      ],
+      "answer": 1,
+      "explanation": "Essening asosiy hajmi fikr dalillanadigan asosiy qismga to'g'ri keladi; kirish va xulosa qisqa bo'ladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi gaplardan qaysi biri esse xulosasiga mos keladi?",
+      "options": [
+        "Birinchidan, mehnat insonni jismonan chiniqtiradi.",
+        "Mehnat haqida ko'plab maqollar bor, keling, shulardan boshlaylik.",
+        "Masalan, qo'shnimiz har tongda bog'ida ishlaydi.",
+        "Xullas, mehnatsevarlik insonni har qanday cho'qqiga olib chiqadi."
+      ],
+      "answer": 3,
+      "explanation": "\"Xullas\" bilan boshlanib, fikrni umumlashtiruvchi gap xulosaga xos; qolganlari asosiy qism, kirish va misolga mos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mavzu: \"Ijtimoiy tarmoqlar: foyda yoki zarar?\" Qaysi gap aniq va dalillar bilan asoslashga yaroqli tezis bo'la oladi?",
+      "options": [
+        "Ijtimoiy tarmoqlar haqida hozir juda ko'p gapiriladi.",
+        "Men ham ijtimoiy tarmoqlarda har kuni bir necha soat o'tiraman.",
+        "To'g'ri foydalanilsa ijtimoiy tarmoqlar bilim manbai, nazoratsiz bo'lsa vaqt o'g'risi.",
+        "Ijtimoiy tarmoqlar internet orqali ishlaydigan dasturlardir."
+      ],
+      "answer": 2,
+      "explanation": "Tezis munozarali, aniq pozitsiyani bildirishi va keyin isbotlanishi kerak; qolganlari umumiy gap, shaxsiy xabar yoki shunchaki fakt.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Asosiy qismdan parcha: \"1) Sport salomatlikni mustahkamlaydi. 2) Masalan, muntazam yuguradiganlar kamroq shamollaydi. 3) Kitob o'qish esa xotirani kuchaytiradi. 4) Kitobxon odam o'qiganlarini uzoq eslab qoladi.\" Yangi xatboshini qaysi gapdan boshlash kerak?",
+      "options": [
+        "3-gapdan",
+        "2-gapdan",
+        "4-gapdan",
+        "Hammasi bitta xatboshida qoladi"
+      ],
+      "answer": 0,
+      "explanation": "Har xatboshi bitta fikrga bag'ishlanadi: 1–2-gaplar sport haqida, 3-gapdan yangi fikr (kitob o'qish) boshlanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Esse qismlarini to'g'ri tartibda joylashtiring: A) Demak, kitob — umrbod hamroh. B) Kitobni insonning eng yaqin do'sti deyishadi va men bu fikrga qo'shilaman. C) Birinchidan, kitob bizga bilim beradi... D) Ikkinchidan, kitob inson qalbini tarbiyalaydi...",
+      "options": [
+        "C – B – D – A",
+        "B – D – C – A",
+        "A – B – C – D",
+        "B – C – D – A"
+      ],
+      "answer": 3,
+      "explanation": "B — tezisli kirish, C va D — \"birinchidan\", \"ikkinchidan\" tartibidagi asosiy qism, A — \"Demak\" bilan xulosa.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap paragraf uchun mavzu gapi bo'la oladi?",
+      "options": [
+        "Masalan, akam har kuni ertalab yuguradi.",
+        "Bu haqda avval ham ko'p yozilgan edi.",
+        "Sport inson salomatligini mustahkamlaydi.",
+        "Shuning uchun men ham sport zaliga boraman."
+      ],
+      "answer": 2,
+      "explanation": "Mavzu gapi paragrafning umumiy asosiy fikrini bildiradi; qolganlari misol, bog'liqsiz gap yoki natija.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

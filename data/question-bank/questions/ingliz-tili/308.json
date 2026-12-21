@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 308,
+  "topicName": "Tinglash: News stories (video); Helping a charity.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Last Saturday, 300 students from Oxford ran 5 kilometres in the rain. They raised £6,000 for a children's hospital. The organiser, Ben Hall, said: 'It was cold, but everybody finished the race.'\"\nWhich statement is FALSE according to the text?",
+      "options": [
+        "The students ran 5 kilometres.",
+        "The students were from Oxford.",
+        "The students ran in good weather.",
+        "The race was last Saturday."
+      ],
+      "answer": 2,
+      "explanation": "Matnda talabalar yomg'irda yugurgani aytilgan, demak \"good weather\" haqidagi gap noto'g'ri.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"Last Saturday, 300 students from Oxford ran 5 kilometres in the rain. They raised £6,000 for a children's hospital. The organiser, Ben Hall, said: 'It was cold, but everybody finished the race.'\"\nWhich statement is TRUE according to the text?",
+      "options": [
+        "The money is for a children's hospital.",
+        "The students raised £5,000.",
+        "The race was 10 kilometres long.",
+        "Only 30 students ran in the race."
+      ],
+      "answer": 0,
+      "explanation": "Matnda: \"They raised £6,000 for a children's hospital\"; boshqa raqamlar matnga zid.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Last Saturday, 300 students from Oxford ran 5 kilometres in the rain. They raised £6,000 for a children's hospital. The organiser, Ben Hall, said: 'It was cold, but everybody finished the race.'\"\nWhich statement is NOT GIVEN in the text (we can't know if it is true or false)?",
+      "options": [
+        "Everybody finished the race.",
+        "It was cold during the race.",
+        "The race was in the rain.",
+        "Ben Hall ran the race too."
+      ],
+      "answer": 3,
+      "explanation": "Ben Hall tashkilotchi; uning o'zi yugurgan-yugurmagani matnda aytilmagan. Qolganlari matnda bor.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"Last Saturday, 300 students from Oxford ran 5 kilometres in the rain. They raised £6,000 for a children's hospital. The organiser, Ben Hall, said: 'It was cold, but everybody finished the race.'\"\nWhat did Ben Hall say about the race?",
+      "options": [
+        "The weather was bad, so some runners stopped.",
+        "The weather was bad, but all the runners finished.",
+        "It was warm, and all the runners finished.",
+        "It was cold, so the race was cancelled."
+      ],
+      "answer": 1,
+      "explanation": "Ben Hall: \"It was cold, but everybody finished the race.\"",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Text: \"A big storm hit the town of Fairhill on Monday night. Strong winds broke many windows, but nobody was hurt. Schools were closed on Tuesday and Wednesday, and they are going to open again on Thursday.\"\nWhen did the storm hit Fairhill?",
+      "options": [
+        "on Monday night",
+        "on Tuesday morning",
+        "on Thursday night",
+        "on Monday morning"
+      ],
+      "answer": 0,
+      "explanation": "Matnda: \"A big storm hit the town of Fairhill on Monday night.\"",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"A big storm hit the town of Fairhill on Monday night. Strong winds broke many windows, but nobody was hurt. Schools were closed on Tuesday and Wednesday, and they are going to open again on Thursday.\"\nHow many school days are the schools closed?",
+      "options": [
+        "one day",
+        "three days",
+        "two days",
+        "four days"
+      ],
+      "answer": 2,
+      "explanation": "Maktablar seshanba va chorshanba kunlari yopiq edi, payshanba kuni ochiladi — ikki kun.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text: \"A big storm hit the town of Fairhill on Monday night. Strong winds broke many windows, but nobody was hurt. Schools were closed on Tuesday and Wednesday, and they are going to open again on Thursday.\"\nWhich statement is NOT GIVEN in the text?",
+      "options": [
+        "Nobody was hurt in the storm.",
+        "The storm also damaged some cars.",
+        "The wind broke many windows.",
+        "Schools are going to open on Thursday."
+      ],
+      "answer": 1,
+      "explanation": "Mashinalar haqida matnda hech narsa aytilmagan; qolgan uchtasi matnda bor.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A news reporter begins a story. Which sentence sounds most like the start of a news story?",
+      "options": [
+        "Hi, I'm going to tell you a funny story about my cat.",
+        "Once upon a time there was a little house in a forest.",
+        "Dear Sir or Madam, I am writing to complain about the news.",
+        "Firefighters saved a family from a burning house in Leeds last night."
+      ],
+      "answer": 3,
+      "explanation": "Yangilik odatda kim, nima, qayerda, qachon degan faktlar bilan boshlanadi.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a news story you hear: \"The charity collected over 2,000 toys for poor children.\" What does \"over\" mean here?",
+      "options": [
+        "less than",
+        "exactly",
+        "more than",
+        "above the children"
+      ],
+      "answer": 2,
+      "explanation": "Over sondan oldin \"ko'proq\" ma'nosini beradi: 2000 dan ortiq.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A volunteer says: \"We need people to help us at the weekend. Can you give us a hand?\" What does \"give us a hand\" mean?",
+      "options": [
+        "help us",
+        "shake hands with us",
+        "give us money",
+        "clap for us"
+      ],
+      "answer": 0,
+      "explanation": "Give someone a hand — kimgadir yordam berish.",
+      "source": "Gateway A2, Unit 8 — Listening: News stories; Helping a charity (mavzu nomi asosida)"
+    }
+  ]
+}

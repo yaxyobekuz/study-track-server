@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 252,
+  "topicName": "Autonomy and enterprise: Developing a product.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A ___ is the first model of a new product that you make to test your idea.",
+      "options": [
+        "prototype",
+        "receipt",
+        "slogan",
+        "customer"
+      ],
+      "answer": 0,
+      "explanation": "Prototype — g'oyani sinash uchun yasalgan birinchi namuna.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The people who you want to buy your product are your ___.",
+      "options": [
+        "suppliers",
+        "competitors",
+        "target market",
+        "employees"
+      ],
+      "answer": 2,
+      "explanation": "Target market — mahsulot mo'ljallangan xaridorlar guruhi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to develop a new product. What is usually the best FIRST step?",
+      "options": [
+        "Start a big advertising campaign",
+        "Find a problem that people have",
+        "Decide the price in the shops",
+        "Sell the product to your friends"
+      ],
+      "answer": 1,
+      "explanation": "Mahsulot yaratish odamlarning muammosi/ehtiyojini aniqlashdan boshlanadi; reklama va sotish keyin keladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Other companies that sell similar products are your ___.",
+      "options": [
+        "customers",
+        "partners",
+        "investors",
+        "competitors"
+      ],
+      "answer": 3,
+      "explanation": "Competitors — xuddi shunday mahsulot sotadigan raqib kompaniyalar.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After testing the prototype, the team asked users for ___ so they could improve it.",
+      "options": [
+        "profit",
+        "feedback",
+        "a budget",
+        "a logo"
+      ],
+      "answer": 1,
+      "explanation": "Feedback — foydalanuvchilarning fikri; mahsulotni yaxshilash uchun so'raladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Light, cheap and easy to carry!' — this short, memorable phrase in an advert is a ___.",
+      "options": [
+        "slogan",
+        "survey",
+        "prototype",
+        "receipt"
+      ],
+      "answer": 0,
+      "explanation": "Slogan — reklamadagi qisqa, esda qoladigan ibora.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the most logical order for developing a product.",
+      "options": [
+        "make a prototype → launch the product → research the market → test it and get feedback",
+        "launch the product → research the market → make a prototype → test it and get feedback",
+        "test it and get feedback → research the market → launch the product → make a prototype",
+        "research the market → make a prototype → test it and get feedback → launch the product"
+      ],
+      "answer": 3,
+      "explanation": "Avval bozor o'rganiladi, keyin namuna yasaladi, sinov va fikrlar olinadi, oxirida mahsulot chiqariladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your team designed a new water bottle. Testers said it leaks. What is the best next step?",
+      "options": [
+        "Start selling it before the holidays",
+        "Make the price higher to get more money",
+        "Change the design and test it again",
+        "Make more bottles of the same design"
+      ],
+      "answer": 2,
+      "explanation": "Sinovda muammo chiqsa, dizayn o'zgartirilib qayta sinaladi — bu mahsulot ishlab chiqish jarayonining mantig'i.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A company sells 100 bags for €1,000. It spent €700 making them. The extra €300 is the ___.",
+      "options": [
+        "profit",
+        "price",
+        "budget",
+        "salary"
+      ],
+      "answer": 0,
+      "explanation": "Profit — daromaddan xarajatlar chiqarilgandan keyin qolgan pul (1,000 − 700 = 300).",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which survey question gives the most useful market research information?",
+      "options": [
+        "Do you like our company and our team?",
+        "How much would you pay for a bike lock that opens with your phone?",
+        "Is our new product the best in the world?",
+        "What is your favourite colour of all time?"
+      ],
+      "answer": 1,
+      "explanation": "Bozor tadqiqoti xaridor ehtiyoji va to'lashga tayyorligini aniqlaydi; boshqa savollar mahsulot haqida foydali ma'lumot bermaydi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

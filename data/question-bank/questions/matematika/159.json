@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 159,
+  "topicName": "Trigonometrik tenglamalar (2-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "sin^2 x − 3sin x·cos x + 2cos^2 x = 0 tenglamani yeching.",
+      "options": [
+        "π/4 + πn; arctg 2 + πn",
+        "−π/4 + πn; −arctg 2 + πn",
+        "π/4 + πn; arctg (1/2) + πn",
+        "π/4 + 2πn; arctg 2 + 2πn"
+      ],
+      "answer": 0,
+      "explanation": "Bir jinsli tenglama: cos^2 x ga bo'lib, tg^2 x − 3tg x + 2 = 0 → tg x = 1 yoki tg x = 2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2cos^2 x + 5sin x − 4 = 0 tenglamani yeching.",
+      "options": [
+        "(−1)^n·π/3 + πn",
+        "(−1)^n·π/6 + πn",
+        "±π/6 + 2πn",
+        "(−1)^n·π/6 + 2πn"
+      ],
+      "answer": 1,
+      "explanation": "cos^2 x = 1 − sin^2 x: 2sin^2 x − 5sin x + 2 = 0 → sin x = 1/2 (sin x = 2 yaramaydi).",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin 2x = cos x tenglamaning [0; 2π] kesmadagi ildizlari nechta?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "cos x(2sin x − 1) = 0: cos x = 0 → π/2, 3π/2; sin x = 1/2 → π/6, 5π/6. Jami 4 ta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin x + √3·cos x = 1 tenglamaning [0; 2π] kesmadagi ildizlari yig'indisini toping.",
+      "options": [
+        "2π",
+        "5π/3",
+        "8π/3",
+        "7π/3"
+      ],
+      "answer": 3,
+      "explanation": "2sin(x + π/3) = 1 → x + π/3 = π/6 + 2πn yoki 5π/6 + 2πn. Kesmada x = π/2 va 11π/6, yig'indi 7π/3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "cos 3x + cos x = 0 tenglamaning [0; π] kesmadagi ildizlari nechta?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "2cos 2x·cos x = 0: cos 2x = 0 → π/4, 3π/4; cos x = 0 → π/2. Jami 3 ta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin^4 x − cos^4 x = 1/2 tenglamani yeching.",
+      "options": [
+        "±π/6 + πn",
+        "±π/3 + 2πn",
+        "±π/3 + πn",
+        "±2π/3 + πn"
+      ],
+      "answer": 2,
+      "explanation": "sin^4 x − cos^4 x = sin^2 x − cos^2 x = −cos 2x. cos 2x = −1/2 → 2x = ±2π/3 + 2πn → x = ±π/3 + πn.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sin x + cos x = 1 + sin 2x tenglamaning [0; 2π) oraliqdagi ildizlari nechta?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "t = sin x + cos x desak, sin 2x = t^2 − 1 va t = t^2 → t = 0 (x = 3π/4, 7π/4) yoki t = 1 (x = 0, π/2). Jami 4 ta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sin 5x + sin x = sin 3x tenglamaning eng kichik musbat ildizini toping.",
+      "options": [
+        "π/6",
+        "π/3",
+        "π/9",
+        "π/12"
+      ],
+      "answer": 0,
+      "explanation": "2sin 3x·cos 2x = sin 3x → sin 3x(2cos 2x − 1) = 0: x = πn/3 yoki x = ±π/6 + πn. Eng kichik musbati π/6.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a parametrning nechta butun qiymatida 3sin x + 4cos x = a tenglama yechimga ega?",
+      "options": [
+        "10",
+        "15",
+        "11",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "3sin x + 4cos x = 5sin(x + φ), qiymatlar sohasi [−5; 5]. Butun a: −5, ..., 5 — 11 ta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "cos^2 x + cos^2 2x + cos^2 3x = 3/2 tenglamaning [0; π/2] kesmadagi ildizlari nechta?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Daraja pasaytirish: cos 2x + cos 4x + cos 6x = 0 → cos 4x(2cos 2x + 1) = 0. Kesmada x = π/8, 3π/8 va π/3.",
+      "source": "IDC 3"
+    }
+  ]
+}

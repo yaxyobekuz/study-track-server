@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 507,
+  "topicName": "Gapirish: Asking for information; Talking about travel; Discussing life in the past. | Exam success: Exchanging information.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "At a station you want to know the time of the next train to Oxford. Which question is correct and polite?",
+      "options": [
+        "Could you tell me when does the next train to Oxford leave?",
+        "Could you tell me when leaves the next train to Oxford?",
+        "When the next train to Oxford leaves, please tell me?",
+        "Could you tell me when the next train to Oxford leaves?"
+      ],
+      "answer": 3,
+      "explanation": "Bilvosita savolda (Could you tell me…) darak gap tartibi ishlatiladi: when + ega + fe'l, \"does\" qo'shilmaydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At a hotel: \"Do you know ___ breakfast is included in the price?\"",
+      "options": [
+        "if",
+        "that",
+        "does",
+        "what"
+      ],
+      "answer": 0,
+      "explanation": "Ha/yo'q savolini bilvosita so'raganda \"if\" (yoki whether) ishlatiladi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Grandpa is talking about life in the past: \"When I was young, we ___ walk five kilometres to school every day.\"",
+      "options": [
+        "were used to",
+        "would",
+        "use to",
+        "had to be"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi takroriy harakat uchun \"would + fe'l\" ishlatiladi; \"were used to walk\" va \"use to\" xato.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about life in the past is INCORRECT?",
+      "options": [
+        "People would travel by horse and cart.",
+        "My grandmother used to live on a farm.",
+        "My grandmother would live on a farm.",
+        "We didn't use to have a TV at home."
+      ],
+      "answer": 2,
+      "explanation": "\"Would\" holat fe'llari (live, have, know) bilan o'tmish odatini bildirmaydi — bu yerda \"used to\" kerak.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an exam task your partner says: \"I went to Spain last summer.\" Which response best keeps the conversation going?",
+      "options": [
+        "Spain is a country in southern Europe.",
+        "Did you? I don't really like travelling.",
+        "Really? What was the best part of the trip?",
+        "OK. Now it's my turn to speak, I think."
+      ],
+      "answer": 2,
+      "explanation": "Ma'lumot almashishda qiziqish bildirib, qo'shimcha savol berish suhbatni davom ettiradi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't hear the price that the receptionist said. What do you say?",
+      "options": [
+        "Sorry, could you say me the price?",
+        "Excuse me, what you said the price?",
+        "Pardon, can you to repeat it, please?",
+        "Sorry, could you repeat that, please?"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri shakl: could you repeat that; \"say me\", \"can you to\" va so'z tartibi xato.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question asks about someone's preferred way of travelling?",
+      "options": [
+        "Do you prefer going by train or by coach?",
+        "How long did the train journey take?",
+        "Where did you stay during your holiday?",
+        "Have you got your boarding pass with you?"
+      ],
+      "answer": 0,
+      "explanation": "\"Prefer … or …\" — qaysi transport turini afzal ko'rishni so'raydi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"How do you usually travel to school?\" Which answer is best in an exchanging-information task?",
+      "options": [
+        "Bus.",
+        "By bus, because it stops right outside my house.",
+        "I usually travel to school, yes.",
+        "Yes, I usually do travel there."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi javob savolga aniq javob beradi va sabab/tafsilot qo'shadi; bir so'zli javob yetarli emas.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct indirect question for: \"Where is the youth hostel?\"",
+      "options": [
+        "Can you tell me where the youth hostel is?",
+        "Can you tell me where is the youth hostel?",
+        "Can you tell me where the youth hostel is it?",
+        "Can you tell me where does the youth hostel be?"
+      ],
+      "answer": 0,
+      "explanation": "Bilvosita savolda \"be\" fe'li egadan keyin keladi: where the youth hostel is.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most appropriate way to ask a hotel receptionist for information?",
+      "options": [
+        "Tell me a good restaurant near here now.",
+        "Could you recommend a good restaurant nearby?",
+        "Give me the name of a restaurant, OK?",
+        "You know any good restaurant round here?"
+      ],
+      "answer": 1,
+      "explanation": "Begona odamga murojaatda \"Could you…?\" kabi xushmuomala so'rov mos keladi; buyruq shakli qo'pol.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

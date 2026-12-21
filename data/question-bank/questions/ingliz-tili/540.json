@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 540,
+  "topicName": "Lug'at: School and university subjects; Words connected with studying; Noun suffixes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Students who study ___ learn how to design buildings and plan the way they look.",
+      "options": [
+        "architecture",
+        "economics",
+        "philosophy",
+        "psychology"
+      ],
+      "answer": 0,
+      "explanation": "Architecture — binolarni loyihalash fani; qolganlari iqtisod, falsafa va psixologiya.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you don't pass an exam the first time, you can usually ___ it in the summer.",
+      "options": [
+        "revise",
+        "retake",
+        "cheat",
+        "hand in"
+      ],
+      "answer": 1,
+      "explanation": "Retake an exam — imtihonni qayta topshirish; revise — takrorlash, hand in — topshirib berish (ish).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our teacher told us to ___ our essays by Friday; anything later will lose marks.",
+      "options": [
+        "give up",
+        "take after",
+        "hand in",
+        "fill up"
+      ],
+      "answer": 2,
+      "explanation": "Hand in — o'qituvchiga yozma ishni topshirish; muddat haqida gap ketmoqda.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ of the new library took two years. (CONSTRUCT)",
+      "options": [
+        "constructment",
+        "constructness",
+        "constructity",
+        "construction"
+      ],
+      "answer": 3,
+      "explanation": "Construct fe'lidan ot -ion qo'shimchasi bilan yasaladi: construction.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She showed great ___ when she kept studying after failing twice. (DETERMINE)",
+      "options": [
+        "determinement",
+        "determination",
+        "determinity",
+        "determinance"
+      ],
+      "answer": 1,
+      "explanation": "Determine → determination (-ation); boshqa qo'shimchalar bu so'z bilan ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You need to ___ for your test tonight — go over your notes carefully.",
+      "options": [
+        "revise",
+        "enrol",
+        "graduate",
+        "cheat"
+      ],
+      "answer": 0,
+      "explanation": "Revise (for a test) — imtihonga tayyorlanib, o'tilganni takrorlash.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which verb does NOT form a noun with the suffix -ment?",
+      "options": [
+        "improve",
+        "achieve",
+        "develop",
+        "decide"
+      ],
+      "answer": 3,
+      "explanation": "Improvement, achievement, development; decide esa decision (-ion) ot hosil qiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the study vocabulary correctly?",
+      "options": [
+        "He passed his exam, so now he must retake it in June.",
+        "Our tutor enrolled our essays and returned them with grades.",
+        "After three years at university, she graduated with a degree in Law.",
+        "Students who cheat in exams are usually given a scholarship."
+      ],
+      "answer": 2,
+      "explanation": "Graduate with a degree — diplom bilan bitirish; passed bo'lsa retake kerak emas, enrol essay bo'lmaydi, cheat uchun stipendiya berilmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "There is a big ___ between studying a subject at school and at university. (DIFFER)",
+      "options": [
+        "difference",
+        "differation",
+        "differition",
+        "differment"
+      ],
+      "answer": 0,
+      "explanation": "Differ → difference (-ence); boshqa shakllar standart ingliz tilida ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of suffixes BOTH form nouns for people?",
+      "options": [
+        "-ness / -ity",
+        "-er / -ist",
+        "-ment / -ion",
+        "-ance / -ship"
+      ],
+      "answer": 1,
+      "explanation": "-er (teacher) va -ist (scientist) shaxs bildiradi; -ness, -ity, -ment, -ion, -ance, -ship mavhum ot yasaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

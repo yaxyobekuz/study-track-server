@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 427,
+  "topicName": "Review test (Units 4–6): Health watch, TV addicts, Planet Earth — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I've known my best friend ________ 2019.",
+      "options": [
+        "for",
+        "ago",
+        "since",
+        "during"
+      ],
+      "answer": 2,
+      "explanation": "since — boshlanish nuqtasi (2019) bilan; for — davomiylik bilan ishlatiladi.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ________ to the doctor's last week, but I ________ my test results yet.",
+      "options": [
+        "went / haven't got",
+        "have been / haven't got",
+        "went / didn't get",
+        "have gone / didn't get"
+      ],
+      "answer": 0,
+      "explanation": "last week — Past Simple; yet — Present Perfect (inkor).",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This documentary was so ________ that I fell asleep halfway through.",
+      "options": [
+        "bored",
+        "bore",
+        "boredom",
+        "boring"
+      ],
+      "answer": 3,
+      "explanation": "-ing sifat narsaning xususiyatini bildiradi (boring film); -ed — odamning his-tuyg'usini (I was bored).",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This game show isn't as ________ the quiz show we watched yesterday.",
+      "options": [
+        "funnier than",
+        "funny as",
+        "funny than",
+        "funniest as"
+      ],
+      "answer": 1,
+      "explanation": "(not) as + sifat + as qurilmasida sifat oddiy darajada bo'ladi.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Nobody went into the sea. The water was only 12°C — it was ________ to swim.",
+      "options": [
+        "cold enough",
+        "enough cold",
+        "too cold",
+        "too much cold"
+      ],
+      "answer": 2,
+      "explanation": "too + sifat — me'yordan ortiq, shuning uchun suzib bo'lmaydi; enough sifatdan keyin keladi va bu yerda ma'no mos emas.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've got a ________ throat, so it hurts when I swallow.",
+      "options": [
+        "sick",
+        "ill",
+        "painful head",
+        "sore"
+      ],
+      "answer": 3,
+      "explanation": "Tomoq og'rig'i — a sore throat.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word means \"a large area of dry land with very little rain\"?",
+      "options": [
+        "desert",
+        "valley",
+        "coast",
+        "rainforest"
+      ],
+      "answer": 0,
+      "explanation": "desert — cho'l; valley — vodiy, coast — qirg'oq, rainforest — tropik o'rmon.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the sentence \"It's getting dark, let's go home\", the verb get means:",
+      "options": [
+        "receive",
+        "become",
+        "arrive",
+        "buy"
+      ],
+      "answer": 1,
+      "explanation": "get + sifat = become (holatning o'zgarishi).",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If it ________ tomorrow, we ________ the picnic.",
+      "options": [
+        "will rain / will cancel",
+        "will rain / cancel",
+        "rained / will cancel",
+        "rains / will cancel"
+      ],
+      "answer": 3,
+      "explanation": "First conditional: if qismida Present Simple, natijada will + fe'l.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"The phone's ringing.\"\nB: \"OK, I ________ answer it.\"",
+      "options": [
+        "am answering to",
+        "answered",
+        "'ll",
+        "will to"
+      ],
+      "answer": 2,
+      "explanation": "Gapirish paytida qabul qilingan to'satdan qaror uchun 'll (will) + fe'l ishlatiladi; qolgan variantlar grammatik xato.",
+      "source": "Gateway B1, Units 4–6 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 249,
+  "topicName": "Grammatika: Past simple of to be; Past simple of can.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Yesterday my parents ___ at home all day.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "been"
+      ],
+      "answer": 1,
+      "explanation": "'My parents' ko'plik, o'tgan zamonda to be ko'plik shakli — were.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When I was five, I ___ swim, but I couldn't ride a bike.",
+      "options": [
+        "could",
+        "can",
+        "was",
+        "couldn't"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi qobiliyat could bilan ifodalanadi; 'but' zid ma'noni ko'rsatadi, shuning uchun inkor emas.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ your brother at the concert last night?",
+      "options": [
+        "Were",
+        "Did",
+        "Was",
+        "Is"
+      ],
+      "answer": 2,
+      "explanation": "'Your brother' birlik, 'last night' o'tgan zamon — so'roq gapda Was egadan oldin keladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The museum was closed, so we ___ see the paintings.",
+      "options": [
+        "can't",
+        "weren't",
+        "didn't can",
+        "couldn't"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi imkonsizlik — couldn't + fe'lning asosiy shakli.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Were you in London last summer? B: Yes, I ___.",
+      "options": [
+        "were",
+        "did",
+        "was",
+        "am"
+      ],
+      "answer": 2,
+      "explanation": "Qisqa javobda 'I' bilan o'tgan zamon to be — was.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ a lot of tourists in the city centre last weekend.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "'A lot of tourists' ko'plik, o'tgan zamon — there were.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My grandfather could spoke three languages when he was young.",
+        "My grandfather could to speak three languages when he was young.",
+        "My grandfather was can speak three languages when he was young.",
+        "My grandfather could speak three languages when he was young."
+      ],
+      "answer": 3,
+      "explanation": "Could dan keyin fe'l 'to'siz va asosiy shaklda keladi; 'was can' degan shakl yo'q.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ___ find my keys this morning, so I ___ late for school.",
+      "options": [
+        "couldn't / was",
+        "can't / was",
+        "couldn't / were",
+        "wasn't / could"
+      ],
+      "answer": 0,
+      "explanation": "Ikkala harakat ham bugun ertalab — o'tgan zamon: couldn't find va 'I' bilan was.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Where was you and your sister at 8 o'clock?",
+        "Where were you and your sister at 8 o'clock?",
+        "Where you were and your sister at 8 o'clock?",
+        "Where did you and your sister were at 8 o'clock?"
+      ],
+      "answer": 1,
+      "explanation": "'You and your sister' ko'plik — were; so'roqda were egadan oldin turadi, did ishlatilmaydi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Could you read when you were four? B: No, I ___. But my sister ___ — she was a very clever child.",
+      "options": [
+        "wasn't / was",
+        "didn't / did",
+        "couldn't / could",
+        "can't / can"
+      ],
+      "answer": 2,
+      "explanation": "Could bilan berilgan savolga qisqa javob ham could/couldn't bilan beriladi; gap o'tmish haqida.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

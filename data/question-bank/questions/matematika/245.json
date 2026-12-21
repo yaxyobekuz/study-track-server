@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 245,
+  "topicName": "Vatar, urinma va kesuvchining xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Aylananing AB va CD vatarlari M nuqtada kesishadi. AM = 4, MB = 9, CM = 3 bo'lsa, MD ni toping.",
+      "options": [
+        "6",
+        "2",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Kesishuvchi vatarlar xossasi: AM·MB = CM·MD ⇒ 36 = 3·MD ⇒ MD = 12.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylanadan tashqaridagi nuqtadan uzunligi 12 bo'lgan urinma va kesuvchi o'tkazilgan. Kesuvchining tashqi qismi 8 ga teng. Butun kesuvchi uzunligini toping.",
+      "options": [
+        "10",
+        "18",
+        "16",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Urinma² = butun kesuvchi · tashqi qism: 144 = 8·x ⇒ x = 18.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 13 bo'lgan aylananing vatari markazdan 5 masofada joylashgan. Vatar uzunligini toping.",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Markazdan tushirilgan perpendikulyar vatarni teng ikkiga bo'ladi: yarmi √(13² − 5²) = 12, vatar 24.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 8 bo'lgan aylana markazidan 17 masofadagi nuqtadan aylanaga urinma o'tkazilgan. Urinma kesmasi uzunligini toping.",
+      "options": [
+        "15",
+        "9",
+        "25",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Radius urinmaga perpendikulyar: √(17² − 8²) = √225 = 15.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanadan tashqaridagi P nuqtadan ikki kesuvchi o'tkazilgan: birinchisi aylanani A va B nuqtalarda (PA = 4, AB = 5), ikkinchisi C va D nuqtalarda (PC = 3) kesadi. CD ni toping.",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "PA·PB = PC·PD: 4·9 = 3·PD ⇒ PD = 12, CD = 12 − 3 = 9.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 10 bo'lgan aylanada uzunligi 16 bo'lgan vatar o'tkazilgan. Vatar o'rtasidan kichik yoy o'rtasigacha bo'lgan masofani toping.",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "Markazdan vatargacha √(100 − 64) = 6; izlangan masofa 10 − 6 = 4.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylanadan tashqaridagi P nuqtadan PA va PB urinmalar o'tkazilgan (A, B — urinish nuqtalari). ∠APB = 60°, PA = 9 bo'lsa, AB vatar uzunligini toping.",
+      "options": [
+        "9",
+        "9√3",
+        "18",
+        "9√2"
+      ],
+      "answer": 0,
+      "explanation": "PA = PB, ∠APB = 60° bo'lgani uchun PAB teng tomonli: AB = 9.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "AB — aylana diametri, CD vatar AB ga perpendikulyar va uni M nuqtada kesadi. AM = 2, MB = 18 bo'lsa, CD ni toping.",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Diametr vatarni teng ikkiga bo'ladi: CM² = AM·MB = 36 ⇒ CM = 6, CD = 12.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 6 bo'lgan aylanaga tashqaridagi P nuqtadan urinma va markazdan o'tuvchi kesuvchi o'tkazilgan. Kesuvchining tashqi qismi 4 ga teng. Urinma kesmasi uzunligini toping.",
+      "options": [
+        "2√6",
+        "10",
+        "8",
+        "4√3"
+      ],
+      "answer": 2,
+      "explanation": "Butun kesuvchi 4 + 12 = 16; urinma² = 4·16 = 64 ⇒ urinma = 8.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 25 bo'lgan aylanada uzunliklari 14 va 48 bo'lgan ikki parallel vatar markazning turli tomonida joylashgan. Vatarlar orasidagi masofani toping.",
+      "options": [
+        "17",
+        "31",
+        "24",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Markazdan masofalar: √(625 − 49) = 24 va √(625 − 576) = 7; turli tomonda bo'lgani uchun 24 + 7 = 31.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

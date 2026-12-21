@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 538,
+  "topicName": "Erica Meltzer Reading: Ch 6 Command of Evidence - Quantitative Data",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A table shows teenagers' average daily screen time: 4.2 hours in 2015, 5.1 hours in 2018, and 7.3 hours in 2021. A researcher claims that screen time increased more between 2018 and 2021 than between 2015 and 2018.\n\nWhich choice most effectively uses data from the table to support the researcher's claim?",
+      "options": [
+        "Screen time was 4.2 hours in 2015 and had reached 7.3 hours by 2021.",
+        "Screen time rose by 0.9 hours from 2018 to 2021 but by 2.2 hours from 2015 to 2018.",
+        "Screen time in 2018 was 5.1 hours, which was higher than the 4.2 hours that was recorded in 2015.",
+        "Screen time rose by 2.2 hours from 2018 to 2021 but by only 0.9 hours from 2015 to 2018."
+      ],
+      "answer": 3,
+      "explanation": "7.3 − 5.1 = 2.2 va 5.1 − 4.2 = 0.9: ikki oraliqni solishtiradi. 0.9 va 2.2 ni almashtirib yozish — tipik xato.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A table shows average corn yields in a field trial: no fertilizer, 120 bushels per acre; fertilizer A, 145; fertilizer B, 150; fertilizer C, 138. A student concludes that fertilizer B was the most effective of the three fertilizers tested.\n\nWhich choice most effectively uses data from the table to support the student's conclusion?",
+      "options": [
+        "Fields with no fertilizer yielded 120 bushels per acre, less than fields treated with fertilizer C.",
+        "Fields treated with fertilizer B yielded 150 bushels per acre, more than those treated with A (145) or C (138).",
+        "Fields treated with fertilizer A yielded 145 bushels per acre, more than untreated fields did.",
+        "Fields treated with fertilizer C yielded 138 bushels per acre, 18 more bushels than the fields that received no fertilizer."
+      ],
+      "answer": 1,
+      "explanation": "Xulosa — B uchala o'g'itdan yaxshi; buni faqat B ni A va C bilan solishtirish isbotlaydi.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A graph shows the percentage of households with internet access in a country. Urban households: 60% in 2010 and 92% in 2020. Rural households: 25% in 2010 and 70% in 2020. A report claims that the gap between urban and rural access narrowed over the decade.\n\nWhich choice most effectively uses data from the graph to support the claim?",
+      "options": [
+        "The gap fell from 35 percentage points in 2010 to 22 percentage points in 2020.",
+        "Rural access rose from 25% to 70%, an increase of 45 percentage points.",
+        "Urban access was higher than rural access in both 2010 and 2020.",
+        "Urban access rose from 60% to 92% over the decade, reaching nearly all urban households."
+      ],
+      "answer": 0,
+      "explanation": "Da'vo \"gap\" haqida: 60 − 25 = 35 va 92 − 70 = 22 — farqning qisqarganini bevosita ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A survey asked adults which reading format they prefer. Among respondents aged 18–29, 35% preferred print and 65% preferred digital. Among respondents aged 60 and older, 72% preferred print and 28% preferred digital. The survey suggests that a preference for print is more common among older readers: ______\n\nWhich choice most effectively uses data from the survey to complete the statement?",
+      "options": [
+        "65% of respondents aged 18–29 said that they preferred digital formats to printed books and magazines.",
+        "28% of respondents aged 60 and older said that they preferred digital formats.",
+        "72% of respondents aged 60 and older preferred print, compared with 35% of those aged 18–29.",
+        "most respondents in both age groups said that they preferred print."
+      ],
+      "answer": 2,
+      "explanation": "Ikki yosh guruhini \"print\" bo'yicha solishtiradi (72% va 35%). \"Most respondents in both groups preferred print\" noto'g'ri: yoshlarda ko'pchilik digital tanlagan.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A table shows songbird counts at three sites in 2019 and 2023: Site A, 48 and 30; Site B, 52 and 55; Site C, 40 and 22. Sites A and C are next to a highway built in 2020, while Site B is far from it. An ecologist claims that bird counts declined only at the sites near the highway.\n\nWhich choice most effectively uses data from the table to support the ecologist's claim?",
+      "options": [
+        "Counts fell from 48 to 30 at Site A and from 40 to 22 at Site C but rose from 52 to 55 at Site B.",
+        "Counts at Site B rose from 52 in 2019 to 55 in 2023.",
+        "Counts fell at all three sites between 2019 and 2023.",
+        "Site C had the lowest songbird count of the three sites in both 2019 and 2023, according to the table."
+      ],
+      "answer": 0,
+      "explanation": "Da'vo ikki qismli: yaqin joylarda kamaygan, uzoqda kamaymagan. Faqat to'g'ri javob uchala joyni ko'rsatadi; \"fell at all three sites\" esa noto'g'ri.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an experiment, a student timed a chemical reaction at three temperatures: 50 seconds at 20°C, 32 seconds at 30°C, and 21 seconds at 40°C. The student claims that the reaction time decreased steadily as temperature increased.\n\nWhich choice most effectively uses data from the experiment to support the claim?",
+      "options": [
+        "The reaction took 21 seconds at 40°C, the highest temperature that was tested.",
+        "The reaction took 18 fewer seconds at 30°C than it took at 20°C.",
+        "The reaction took 50 seconds at 20°C, 32 seconds at 30°C, and 21 seconds at 40°C.",
+        "The reaction took longer at 30°C than it took at 40°C."
+      ],
+      "answer": 2,
+      "explanation": "\"Steadily decreased\" — uchala nuqtadagi kamayishni ko'rsatish kerak; qolganlari faqat bitta yoki ikkita qiymat.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A study grouped students by average nightly sleep and recorded their average test scores: fewer than 6 hours, 68; 6–7 hours, 75; 7–8 hours, 84; more than 8 hours, 82. The researchers claim that scores rose with sleep only up to a point.\n\nWhich choice most effectively uses data from the study to support the researchers' claim?",
+      "options": [
+        "Students who slept more than 8 hours had the highest average score, 84.",
+        "Scores rose from 68 to 84 as sleep increased to 7–8 hours, then dipped slightly to 82 beyond 8 hours.",
+        "Scores rose steadily from 68 to 82 as sleep increased across all four groups.",
+        "Students who slept fewer than 6 hours a night scored, on average, 16 points below those who slept 7–8 hours."
+      ],
+      "answer": 1,
+      "explanation": "\"Up to a point\" — o'sish va keyin pasayish kerak: 68 → 84, so'ng 82. \"Highest score 84\" va \"rose steadily\" ma'lumotni noto'g'ri o'qigan, \"16 points\" esa pasayishni ko'rsatmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A botanist hypothesized that a certain plant species grows taller in shade than in full sun. The average heights she recorded were 42 cm in full sun, 47 cm in partial shade, and 39 cm in full shade.\n\nWhich choice best describes data that weaken the botanist's hypothesis?",
+      "options": [
+        "Plants in partial shade averaged 47 cm, taller than the plants grown in full sun.",
+        "Plants in full sun averaged 42 cm, the middle value of the three conditions.",
+        "Plants in partial shade averaged 47 cm, 8 cm taller than plants in full shade.",
+        "Plants in full shade averaged 39 cm, shorter than the 42 cm averaged by plants in full sun."
+      ],
+      "answer": 3,
+      "explanation": "Gipotezaga zid: to'liq soyada (39 sm) quyoshdagidan (42 sm) pastroq. Qisman soyadagi 47 sm esa gipotezani qo'llaydi.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A table shows annual visitors to two museums. Museum A: 200,000 in 2019 and 260,000 in 2023. Museum B: 50,000 in 2019 and 80,000 in 2023. A journalist claims that although Museum A gained more visitors, Museum B grew faster in percentage terms.\n\nWhich choice most effectively uses data from the table to support the journalist's claim?",
+      "options": [
+        "Museum A gained 60,000 visitors (a 30% increase), while Museum B gained 30,000 (a 37.5% increase).",
+        "Museum B gained 30,000 visitors, more than Museum A gained in both absolute and percentage terms.",
+        "Museum A gained 60,000 visitors (a 30% increase), while Museum B gained 30,000 (a 60% increase).",
+        "Museum A had 260,000 visitors in 2023, more than three times as many as Museum B had."
+      ],
+      "answer": 2,
+      "explanation": "A: 60 000/200 000 = 30%; B: 30 000/50 000 = 60%. 37,5% — boshlang'ich emas, 2023-yilgi qiymatga bo'lingan xato.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A city surveyed 400 residents about a proposed park: 180 supported the plan, 140 opposed it, and 80 were undecided. A council member claims that the plan had the support of a plurality, but not a majority, of respondents.\n\nWhich choice most effectively uses data from the survey to support the council member's claim?",
+      "options": [
+        "180 of 400 residents (45%) supported the plan, more than any other response but fewer than half.",
+        "180 of 400 residents (45%) supported the plan, a clear majority of all respondents.",
+        "140 residents opposed the plan, which was 40 fewer than the number who supported it.",
+        "80 residents, or 20% of those surveyed, were still undecided about the plan."
+      ],
+      "answer": 0,
+      "explanation": "180/400 = 45%: eng ko'p javob (plurality), lekin 50% dan kam (majority emas). 45% ni \"majority\" deyish xato.",
+      "source": "Erica Meltzer Verbal, Ch 6"
+    }
+  ]
+}

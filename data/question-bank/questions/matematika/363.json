@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 363,
+  "topicName": "Prizma",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Muntazam uchburchakli prizmaning asos tomoni 6, balandligi 5. Hajmini toping.",
+      "options": [
+        "90√3",
+        "15√3",
+        "45√3",
+        "45"
+      ],
+      "answer": 2,
+      "explanation": "S_asos = 36√3/4 = 9√3; V = 9√3·5 = 45√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam oltiburchakli prizmaning asos tomoni 2, balandligi 5. To'la sirtini toping.",
+      "options": [
+        "60 + 6√3",
+        "30 + 12√3",
+        "60 + 12√3",
+        "60 + 24√3"
+      ],
+      "answer": 2,
+      "explanation": "S_yon = 6·2·5 = 60, S_asos = 6·(4√3/4) = 6√3; S = 60 + 2·6√3 = 60 + 12√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri prizmaning asosi katetlari 6 va 8 bo'lgan to'g'ri burchakli uchburchak, yon sirti 120 ga teng. Hajmini toping.",
+      "options": [
+        "240",
+        "96",
+        "120",
+        "144"
+      ],
+      "answer": 2,
+      "explanation": "Gipotenuza 10, perimetr 24, h = 120/24 = 5; V = 24·5 = 120.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam to'rtburchakli prizmaning diagonali 12 ga teng va asos tekisligi bilan 30° burchak tashkil etadi. Hajmini toping.",
+      "options": [
+        "162",
+        "108√3",
+        "216",
+        "324"
+      ],
+      "answer": 3,
+      "explanation": "h = 12sin30° = 6, asos diagonali 12cos30° = 6√3, a^2 = (6√3)^2/2 = 54; V = 54·6 = 324.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam uchburchakli prizmaning asos tomoni 6, yon yog'ining diagonali 10 ga teng. Prizma hajmini toping.",
+      "options": [
+        "48√3",
+        "72√3",
+        "144√3",
+        "36√3"
+      ],
+      "answer": 1,
+      "explanation": "Yon yoq — to'g'ri to'rtburchak: h = √(100 − 36) = 8; V = (36√3/4)·8 = 72√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Prizmaning qirralari soni 30 ta. Uning yoqlari sonini toping.",
+      "options": [
+        "12",
+        "10",
+        "20",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "n burchakli prizmada 3n qirra: n = 10; yoqlar soni n + 2 = 12.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Barcha qirralari teng bo'lgan ABCA1B1C1 muntazam uchburchakli prizmada AB1 va BC1 to'g'ri chiziqlar orasidagi burchak kosinusini toping.",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "1/3"
+      ],
+      "answer": 1,
+      "explanation": "Qirra 1 bo'lsin: AB1 = AB + AA1, BC1 = BC + BB1; AB1·BC1 = AB·BC + 1 = −1/2 + 1 = 1/2, |AB1| = |BC1| = √2, cosφ = 1/4.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCA1B1C1 muntazam uchburchakli prizmaning asos tomoni 6, balandligi 4. AB qirra va C1 uch orqali o'tgan kesim yuzini toping.",
+      "options": [
+        "6√43",
+        "3√43",
+        "3√35",
+        "9√3"
+      ],
+      "answer": 1,
+      "explanation": "C dan AB gacha 3√3, C1 dan AB gacha √(27 + 16) = √43; S = (1/2)·6·√43 = 3√43.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri prizmaning asosi tomoni 5 bo'lgan romb, prizmaning diagonallari 10 va 8√2. Prizma hajmini toping.",
+      "options": [
+        "96",
+        "384",
+        "240",
+        "192"
+      ],
+      "answer": 3,
+      "explanation": "d1^2 + d2^2 = 4·25 = 100, 100 + 2h^2 = 100 + 128 dan h = 8; asos diagonallari 6 va 8, S = 24, V = 24·8 = 192.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muntazam oltiburchakli prizmaning asos tomoni 2, katta diagonali 5. Prizmaning kichik diagonalini toping.",
+      "options": [
+        "√21",
+        "√13",
+        "2√5",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Asosning katta diagonali 4, h = √(25 − 16) = 3; kichik diagonali 2√3, prizmaniki √(12 + 9) = √21.",
+      "source": "IDC Stereometriya"
+    }
+  ]
+}

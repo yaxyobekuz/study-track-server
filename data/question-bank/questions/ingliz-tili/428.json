@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 428,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Jobs and work; Personal qualities; Compound adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which person designs buildings?",
+      "options": [
+        "an electrician",
+        "a plumber",
+        "a receptionist",
+        "an architect"
+      ],
+      "answer": 3,
+      "explanation": "architect — binolarni loyihalovchi mutaxassis.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Nadia works at night one week and during the day the next week. She works in ________.",
+      "options": [
+        "overtime",
+        "shifts",
+        "salary",
+        "wages"
+      ],
+      "answer": 1,
+      "explanation": "work in shifts — navbatma-navbat (kunduzgi/tungi smena) ishlash.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doctors and nurses need to be ________: they must stay calm and not get annoyed when people are slow or difficult.",
+      "options": [
+        "patient",
+        "ambitious",
+        "bossy",
+        "creative"
+      ],
+      "answer": 0,
+      "explanation": "patient — sabrli, asabiylashmaydigan.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which compound adjective describes \"a job that pays a lot of money\"?",
+      "options": [
+        "good-paid",
+        "big-paid",
+        "well-paid",
+        "much-paid"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shma sifat: well + past participle — well-paid (badly-paid — kam maosh).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone who works about 20 hours a week has a ________ job.",
+      "options": [
+        "full-time",
+        "part-time",
+        "self-employed",
+        "overtime"
+      ],
+      "answer": 1,
+      "explanation": "Haftada kam soat ishlash — part-time; full-time odatda 35–40 soat.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Factory workers are often paid weekly ________, while managers usually receive an annual ________.",
+      "options": [
+        "salary / wages",
+        "fees / pension",
+        "pension / wages",
+        "wages / salary"
+      ],
+      "answer": 3,
+      "explanation": "wages — haftalik/soatbay to'lov; salary — yillik belgilangan maosh.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"You can always count on Tom. He never lets people down.\" Tom is ________.",
+      "options": [
+        "flexible",
+        "ambitious",
+        "reliable",
+        "sensitive"
+      ],
+      "answer": 2,
+      "explanation": "reliable — ishonchli; count on, never lets people down shuni bildiradi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My aunt never gets stressed and accepts things calmly. She is very ________.",
+      "options": [
+        "easy-going",
+        "good-looking",
+        "well-known",
+        "bad-tempered"
+      ],
+      "answer": 0,
+      "explanation": "easy-going — bosiq, xotirjam; qolganlari tashqi ko'rinish, mashhurlik yoki jahldorlikni bildiradi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which collocation is NOT correct?",
+      "options": [
+        "earn a salary",
+        "work overtime",
+        "apply for a job",
+        "do a living"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma earn/make a living; \"do a living\" xato.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She believes in her own abilities and isn't afraid to speak in meetings. She's ________.",
+      "options": [
+        "open-minded",
+        "self-confident",
+        "well-paid",
+        "part-time"
+      ],
+      "answer": 1,
+      "explanation": "self-confident — o'ziga ishongan.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

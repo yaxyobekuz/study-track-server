@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 54,
+  "topicName": "Sifatdosh",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sifatdosh qo'llangan?",
+      "options": [
+        "Akam ukasiga uzun xat yozdi.",
+        "Yozilgan xat stolda qoldi.",
+        "Xat yozish oson emas.",
+        "U xatni yozib bo'ldi."
+      ],
+      "answer": 1,
+      "explanation": "'Yozilgan' — -gan qo'shimchali sifatdosh, 'xat' otini belgi jihatdan aniqlaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi sifatdosh hozir davom etayotgan harakatni bildiradi?",
+      "options": [
+        "o'qigan bola",
+        "o'qiydigan bola",
+        "o'qiyotgan bola",
+        "o'qimagan bola"
+      ],
+      "answer": 2,
+      "explanation": "-yotgan sifatdoshi hozirgi zamonda davom etayotgan harakat-belgini bildiradi; -gan o'tgan, -digan kelasi (odatiy) harakatni.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Gullagan bog' ko'zni quvontirardi' gapida sifatdosh qaysi gap bo'lagi?",
+      "options": [
+        "otlashgan ega",
+        "kesim",
+        "hol",
+        "aniqlovchi"
+      ],
+      "answer": 3,
+      "explanation": "'Qanday bog'?' — 'gullagan'; sifatdosh otdan oldin kelib, aniqlovchi bo'lgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifatdosh otlashib, ega vazifasida kelgan?",
+      "options": [
+        "Kelganlar zalga kirib o'tirishdi.",
+        "Kelgan mehmonlar zalga o'tirishdi.",
+        "Mehmonlar kechqurun kelgan edi.",
+        "Kelgan kuni hammasini aytib berdi."
+      ],
+      "answer": 0,
+      "explanation": "'Kelganlar' ko'plik qo'shimchasini olib otlashgan va 'kim o'tirishdi?' so'rog'iga javob bo'lgan; qolganlarida aniqlovchi yoki kesim tarkibida.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlar bo'lishsiz shakldagi sifatdosh?",
+      "options": [
+        "ko'rilmagan, aytmadi, bilmay",
+        "ko'rmaslik, aytilmagan, bilmaganlar",
+        "ko'rilmagan, aytilmaydigan, bilmagan",
+        "ko'rmagan, aytmay, bilmaslik"
+      ],
+      "answer": 2,
+      "explanation": "Uchala so'zda -ma + sifatdosh qo'shimchasi (-gan, -ydigan) bor; aytmadi, bilmay, ko'rmaslik — boshqa shakllar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi sifatdosh imlo jihatdan to'g'ri yozilgan?",
+      "options": [
+        "ishlaadigan",
+        "ishlaydigan",
+        "ishlayadigan",
+        "ishladigan"
+      ],
+      "answer": 1,
+      "explanation": "Unli bilan tugagan o'zakka -ydigan qo'shiladi: ishla + ydigan = ishlaydigan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bog'da gul tergan qizlar qo'shiq aytishdi' gapida 'gul' so'zi qaysi so'zga tobelanib kelgan?",
+      "options": [
+        "tergan",
+        "qizlar",
+        "aytishdi",
+        "bog'da"
+      ],
+      "answer": 0,
+      "explanation": "Sifatdosh fe'llik xususiyatini saqlaydi: 'nimani tergan?' — 'gul'; ya'ni 'gul' sifatdoshga bog'langan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat sifatdoshlar berilgan?",
+      "options": [
+        "keltirgan, borib, yozilayotgan",
+        "kelgan, boradigan, yozayotgan",
+        "kelishish, borgan, yozayotgan",
+        "kelgach, borilgan, yozdirayotgan"
+      ],
+      "answer": 1,
+      "explanation": "-gan, -digan, -yotgan — sifatdosh qo'shimchalari; borib, kelgach — ravishdosh, kelishish — harakat nomi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z fe'ldan yasalgan sifat bo'lib, sifatdosh hisoblanmaydi?",
+      "options": [
+        "tirishgan",
+        "tirishayotgan",
+        "tirishqoq",
+        "tirishadigan"
+      ],
+      "answer": 2,
+      "explanation": "-qoq yasovchi qo'shimcha doimiy belgi bildiruvchi sifat yasaydi; -gan, -yotgan, -adigan — sifatdosh qo'shimchalari.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bola rasm chizyapti' gapini sifatdoshli birikmaga aylantiring (zamon ma'nosi saqlansin).",
+      "options": [
+        "rasm chizgan bola",
+        "rasm chizadigan bola",
+        "rasm chizib bo'lgan bola",
+        "rasm chizayotgan bola"
+      ],
+      "answer": 3,
+      "explanation": "Hozir davom etayotgan harakat -ayotgan sifatdoshi bilan beriladi: chiz + ayotgan.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

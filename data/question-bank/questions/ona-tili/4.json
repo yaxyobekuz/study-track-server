@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 4,
+  "topicName": "Ma'no ko'chishi: metonimiya, sinekdoxa",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda metonimiya qo'llangan?",
+      "options": [
+        "Butun maktab bayramga chiqdi.",
+        "Fermada qirq tuyoq qo'y bor.",
+        "Igna ko'zidan ip o'tkazdi.",
+        "Maktab hovlisi juda keng."
+      ],
+      "answer": 0,
+      "explanation": "'Maktab' deganda undagi o'quvchi va o'qituvchilar nazarda tutilgan — joy va odamlar aloqadorligi, metonimiya; 'qirq tuyoq' — sinekdoxa, 'igna ko'zi' — metafora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sinekdoxa qo'llangan?",
+      "options": [
+        "Choynak qaynab ketdi.",
+        "Sinf darsdan keyin qoldi.",
+        "Bobomning yuz bosh qo'yi bor.",
+        "Tog' etagida qishloq bor."
+      ],
+      "answer": 2,
+      "explanation": "'Yuz bosh qo'y' — qism (bosh) orqali butun (qo'y) ifodalangan, sinekdoxa; choynak va sinf — metonimiya, tog' etagi — metafora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi javobda birinchi gapda metonimiya, ikkinchi gapda sinekdoxa qo'llangan?",
+      "options": [
+        "Zavodga malakali qo'l kerak. / Stadion hayajonga tushdi.",
+        "Stadion hayajonga tushdi. / Zavodga malakali qo'l kerak.",
+        "Stadion hayajonga tushdi. / U Cho'lponni o'qidi.",
+        "Choynakning burni sindi. / Zavodga malakali qo'l kerak."
+      ],
+      "answer": 1,
+      "explanation": "'Stadion' — undagi tomoshabinlar (joy va odamlar aloqadorligi, metonimiya); 'qo'l' — ishchi (qism orqali butun, sinekdoxa). C da ikkalasi metonimiya, D da birinchisi metafora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Navoiyni sevib o'qiyman' gapida qanday ma'no ko'chishi yuz bergan?",
+      "options": [
+        "metafora",
+        "sinekdoxa",
+        "o'xshatish",
+        "metonimiya"
+      ],
+      "answer": 3,
+      "explanation": "Muallif nomi uning asarlari o'rnida qo'llangan — muallif va asar aloqadorligiga asoslangan metonimiya.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha birikmalarda metonimiya bor?",
+      "options": [
+        "zal olqishladi, bir piyola ichdi, Qodiriyni o'qidi",
+        "zal olqishladi, yuz bosh qo'y, Qodiriyni o'qidi",
+        "bir piyola ichdi, igna ko'zi, sinf jim bo'ldi",
+        "qirq tuyoq qo'y, yuz bosh mol, bir piyola ichdi"
+      ],
+      "answer": 0,
+      "explanation": "Zal (odamlar), piyola (ichidagi choy), Qodiriy (asarlari) — hammasi aloqadorlik asosida; boshqa qatorlarda sinekdoxa (bosh, tuyoq) yoki metafora (igna ko'zi) aralashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Mehmon ikki kosa ichdi' gapidagi ma'no ko'chishi nimaga asoslangan?",
+      "options": [
+        "shakl o'xshashligi",
+        "idish va undagi narsa aloqadorligi",
+        "qism va butun o'rtasidagi munosabat",
+        "rang o'xshashligi"
+      ],
+      "answer": 1,
+      "explanation": "'Kosa' deganda idish emas, undagi ichimlik nazarda tutilgan — idish va ichidagi narsa aloqadorligi (metonimiya).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi gaplarning nechtasida sinekdoxa bor? 1) Podada ellik tuyoq qoramol bor. 2) Butun shahar uxlab yotardi. 3) Igna ko'zidan ip o'tkazdi. 4) Choyxona gurillab kulib yubordi. 5) Fermada ikki yuz bosh qo'y boqiladi.",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 1,
+      "explanation": "1 (tuyoq) va 5 (bosh) — qism orqali butun, sinekdoxa; 2 va 4 — metonimiya, 3 — metafora.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Butun qishloq to'yga yig'ildi' gapidagi 'qishloq' so'zi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "Qishloq hududini bildiradi, o'z ma'nosida qo'llangan",
+        "Qishloqning bir qismini bildiradi, sinekdoxa",
+        "Qishloqqa o'xshash joyni bildiradi, metafora",
+        "Qishloq aholisini bildiradi, metonimiya"
+      ],
+      "answer": 3,
+      "explanation": "To'yga hudud emas, qishloq aholisi yig'ilgan — joy va odamlar aloqadorligiga asoslangan metonimiya.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi ko'chim turi qolganlaridan farq qiladi?",
+      "options": [
+        "Ali Navoiyni yod oldi.",
+        "Mehmon dasturxon boshida ikki piyola ichdi.",
+        "Cho'ponning qirq tuyoq qo'yi bor.",
+        "Zal qizg'in olqishladi."
+      ],
+      "answer": 2,
+      "explanation": "'Qirq tuyoq' — qism orqali butun, sinekdoxa; qolganlari (muallif–asar, idish–ichidagi narsa, joy–odamlar) metonimiya.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ertalab butun sinf maktab hovlisiga chiqdi' gapidagi qaysi so'z metonimiya asosida qo'llangan?",
+      "options": [
+        "sinf",
+        "ertalab",
+        "maktab",
+        "hovlisiga"
+      ],
+      "answer": 0,
+      "explanation": "'Sinf' — xona emas, undagi o'quvchilar ma'nosida: joy va odamlar aloqadorligi; 'maktab hovlisi' da so'zlar o'z ma'nosida.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

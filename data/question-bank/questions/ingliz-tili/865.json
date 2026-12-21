@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 865,
+  "topicName": "Grammatika: Making and modifying comparisons. | Exam success: Sentence transformations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"There are far ______ young people in the village now, and ______ less money for the local shops.\"",
+      "options": [
+        "less / much",
+        "fewer / much",
+        "fewer / many",
+        "less / many"
+      ],
+      "answer": 1,
+      "explanation": "\"People\" sanaladigan — \"far fewer\"; \"money\" sanalmaydigan — \"much less\". \"Many less\" va \"less people\" xato.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"The ______ you practise, the ______ you'll feel on stage.\"",
+      "options": [
+        "more / more confident",
+        "more / most confident",
+        "most / more confident",
+        "much / more confident"
+      ],
+      "answer": 0,
+      "explanation": "\"The + comparative, the + comparative\" tuzilmasi: The more..., the more confident...",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"For me, kayaking is ______ the most exciting sport I've ever tried.\"",
+      "options": [
+        "far more",
+        "by far",
+        "much more",
+        "a great deal"
+      ],
+      "answer": 1,
+      "explanation": "Superlativni kuchaytirish uchun \"by far\" ishlatiladi; \"far more / much more / a great deal\" oddiy qiyosiy daraja bilan.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"Surfing isn't nearly ______ difficult ______ it looks.\"",
+      "options": [
+        "so / than",
+        "more / than",
+        "as / than",
+        "as / as"
+      ],
+      "answer": 3,
+      "explanation": "\"Not nearly as ... as\" tuzilmasi; \"as\" dan keyin \"than\" kelmaydi.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"My new phone has the same camera ______ my old one, but its screen is twice ______ big.\"",
+      "options": [
+        "like / as",
+        "as / so",
+        "as / as",
+        "than / as"
+      ],
+      "answer": 2,
+      "explanation": "\"The same ... as\" va karra qiyoslash \"twice as big (as)\" — ikkala bo'shliqda ham \"as\".",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"With all the new flats being built, the city centre is getting ______ every year.\"",
+      "options": [
+        "more and more crowded",
+        "more crowded and crowded",
+        "crowdeder and crowdeder",
+        "most and most crowded"
+      ],
+      "answer": 0,
+      "explanation": "Uzun sifatlarda davomli o'zgarish \"more and more + adjective\" bilan ifodalanadi.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the second sentence so that it has a similar meaning to the first, using the word NEARLY.\n\"Running is much more tiring than walking.\"\n\"Walking ______ running.\"",
+      "options": [
+        "is nearly as tiring as",
+        "is not nearly as tiring as",
+        "is not as nearly tiring as",
+        "is nearly not as tiring as"
+      ],
+      "answer": 1,
+      "explanation": "Yurish ancha kam charchatadi: \"not nearly as ... as\" — so'z tartibi aynan shunday.",
+      "source": "Gateway B2+ SB p.98 (Exam success)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the second sentence so that it has a similar meaning to the first, using the word FAR.\n\"I've never seen such an exciting match.\"\n\"This is ______ I've ever seen.\"",
+      "options": [
+        "far the most exciting match",
+        "the far most exciting match",
+        "by far the most exciting match",
+        "by far more exciting match"
+      ],
+      "answer": 2,
+      "explanation": "Superlativ oldidan \"by far\" qo'yiladi: by far the most exciting match.",
+      "source": "Gateway B2+ SB p.98 (Exam success)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "He's considerably taller than his older brother.",
+        "She's easily the best player in the team.",
+        "This test is a great deal more difficult than the last one.",
+        "This flat is very more expensive than I expected."
+      ],
+      "answer": 3,
+      "explanation": "Qiyosiy darajani \"very\" bilan kuchaytirib bo'lmaydi; \"much/far/a lot more expensive\" bo'lishi kerak.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the second sentence so that it has a similar meaning to the first.\n\"As the price of a product goes up, fewer people buy it.\"\n\"The higher the price, ______ people buy the product.\"",
+      "options": [
+        "the fewer",
+        "the less",
+        "fewer",
+        "less"
+      ],
+      "answer": 0,
+      "explanation": "Ikkinchi qismda ham \"the\" kerak, \"people\" sanaladigani uchun \"fewer\": the fewer.",
+      "source": "Gateway B2+ SB p.98 (Exam success)"
+    }
+  ]
+}

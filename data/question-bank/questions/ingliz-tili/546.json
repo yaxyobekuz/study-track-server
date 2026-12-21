@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 546,
+  "topicName": "ICT: Get the best from the Web.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You want results that contain the exact phrase green school in the city. What should you type?",
+      "options": [
+        "\"green school in the city\"",
+        "green+school+in+the+city?",
+        "green school OR city",
+        "-green school city"
+      ],
+      "answer": 0,
+      "explanation": "Qo'shtirnoq qidiruv tizimiga aynan shu iborani izlashni buyuradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are searching for information about the jaguar (the animal) but keep getting car adverts. Which search is most useful?",
+      "options": [
+        "jaguar car",
+        "jaguar animal -car",
+        "\"jaguar car\"",
+        "jaguar OR car"
+      ],
+      "answer": 1,
+      "explanation": "Minus belgisi keraksiz so'zni (car) natijalardan chiqarib tashlaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which keywords are best for a project on how much sleep teenagers need?",
+      "options": [
+        "I want to know about sleep please",
+        "sleep",
+        "teenagers sleep hours recommended",
+        "teenagers"
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi qidiruv — aniq kalit so'zlar; bitta umumiy so'z yoki to'liq gap kam foydali.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A website address ends in .gov. This usually means the site belongs to ___.",
+      "options": [
+        "a private online shop",
+        "a personal blogger or writer",
+        "a local sports club",
+        "a government organisation"
+      ],
+      "answer": 3,
+      "explanation": ".gov domeni davlat tashkilotlariga tegishli.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why is it important to check when a web page was last updated?",
+      "options": [
+        "Older pages always load much more slowly than new ones",
+        "The information may have changed since then",
+        "Search engines only show brand-new pages",
+        "The date tells you how old the author is"
+      ],
+      "answer": 1,
+      "explanation": "Eskirgan sahifadagi ma'lumot (statistika va h.k.) hozir noto'g'ri bo'lishi mumkin.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The top search results are marked 'Ad' or 'Sponsored'. What does this mean?",
+      "options": [
+        "Someone paid for them to appear there",
+        "They are the most accurate results",
+        "They were checked and approved by school teachers",
+        "They never contain false information"
+      ],
+      "answer": 0,
+      "explanation": "'Ad/Sponsored' — reklama, ya'ni pul to'langan natija, sifat kafolati emas.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You need information about volcanoes only from the BBC website. Which search is best?",
+      "options": [
+        "volcanoes bbc.co.uk only",
+        "\"site bbc\" volcanoes",
+        "volcanoes -bbc.co.uk",
+        "volcanoes site:bbc.co.uk"
+      ],
+      "answer": 3,
+      "explanation": "site: operatori natijalarni bitta sayt bilan cheklaydi; minus esa aksincha uni chiqarib tashlaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two websites give different figures for the population of a city. What is the most sensible action?",
+      "options": [
+        "Choose whichever figure is the larger one, just to be on the safe side",
+        "Use the site that appears first in the results",
+        "Check an official source, such as the national statistics office",
+        "Work out the average of the two figures"
+      ],
+      "answer": 2,
+      "explanation": "Ziddiyatli ma'lumotni rasmiy, vakolatli manba orqali tekshirish kerak.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the clearest sign that a web page may NOT be objective?",
+      "options": [
+        "It is a company's page praising its own product",
+        "It includes a lot of links to other useful websites",
+        "It shows a publication date at the top",
+        "It uses clear headings and short paragraphs"
+      ],
+      "answer": 0,
+      "explanation": "O'z mahsulotini maqtayotgan kompaniya xolis emas; havolalar, sana va tuzilma bias belgisi emas.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your search for healthy food gives two billion results. What is the best way to improve it?",
+      "options": [
+        "Look carefully through every single result on the first ten pages",
+        "Add specific words, like 'healthy breakfast for teenagers'",
+        "Use fewer words, for example just 'food'",
+        "Type the same words again in capital letters"
+      ],
+      "answer": 1,
+      "explanation": "Aniqroq kalit so'zlar natijalarni toraytiradi; katta harflar natijani o'zgartirmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

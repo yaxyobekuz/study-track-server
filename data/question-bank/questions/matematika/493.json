@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 493,
+  "topicName": "Erica Meltzer Grammar: Ch 11 Verb Tense & Sequence of Tenses",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "When the archaeologists finally reached the burial chamber, they discovered that thieves ______ it centuries earlier.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have looted",
+        "loot",
+        "were looting",
+        "had looted"
+      ],
+      "answer": 3,
+      "explanation": "O'g'irlik kashfiyotdan (o'tgan zamon) oldin bo'lgan — undan oldingi harakat uchun Past Perfect: had looted.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Since its founding in 1971, the organization ______ emergency medical care to people in more than seventy countries.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "provided",
+        "has provided",
+        "had provided",
+        "will provide"
+      ],
+      "answer": 1,
+      "explanation": "\"Since 1971\" — o'tmishda boshlanib hozirgacha davom etayotgan harakat: Present Perfect.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the novel, the protagonist returns to her hometown after twenty years and ______ that the family farm has been sold.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "discovered",
+        "had discovered",
+        "discovers",
+        "has been discovering"
+      ],
+      "answer": 2,
+      "explanation": "Gapdagi fe'llar hozirgi zamonda (returns, has been sold); zamon izchilligi uchun \"discovers\".",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "hard",
+      "text": "By the time the new stadium opens next spring, construction crews ______ on it for nearly four years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "will have been working",
+        "have been working",
+        "had been working",
+        "were working"
+      ],
+      "answer": 0,
+      "explanation": "Kelajakdagi nuqtagacha (next spring) davom etgan harakat: Future Perfect Continuous.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before she became the first woman to win the Fields Medal in 2014, Maryam Mirzakhani ______ several major results on the geometry of curved surfaces.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has already published",
+        "already publishes",
+        "had already published",
+        "will have published"
+      ],
+      "answer": 2,
+      "explanation": "Natijalar 2014 yildagi mukofotdan oldin chop etilgan — o'tmishdagi voqeadan oldingi harakat: Past Perfect.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If the city council ______ the proposal last year, the new library would already be open today.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "had approved",
+        "approved",
+        "has approved",
+        "would have approved"
+      ],
+      "answer": 0,
+      "explanation": "Aralash shart gap: o'tmishdagi real bo'lmagan shart (last year) → if + Past Perfect, natija hozir → would be.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In 1859, Charles Darwin published On the Origin of Species. The book ______ an immediate sensation: its first printing of about 1,250 copies sold out quickly.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "causes",
+        "caused",
+        "has caused",
+        "had caused"
+      ],
+      "answer": 1,
+      "explanation": "Matn o'tgan zamonda hikoya qiladi va voqea nashrdan KEYIN bo'lgan; \"had caused\" nashrdan oldingi harakatni bildiradi, shuning uchun Past Simple.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Even today, each spring the river ______ its banks, depositing rich silt across the surrounding fields.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "overflowed",
+        "had overflowed",
+        "has overflowed",
+        "overflows"
+      ],
+      "answer": 3,
+      "explanation": "\"Even today, each spring\" — hozirgi takrorlanuvchi odat: Present Simple.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Until the coelacanth was found off the coast of South Africa in 1938, scientists ______ that the fish had died out about 66 million years ago.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have believed",
+        "had believed",
+        "believe",
+        "will believe"
+      ],
+      "answer": 1,
+      "explanation": "1938 yildagi kashfiyotgacha davom etgan ishonch — o'tmishdagi nuqtadan oldingi holat: Past Perfect.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The research team ______ its findings in a peer-reviewed journal last month, and other laboratories are now attempting to replicate the results.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has published",
+        "had published",
+        "published",
+        "publishes"
+      ],
+      "answer": 2,
+      "explanation": "\"last month\" — aniq o'tgan vaqt; Present Perfect bunday ifoda bilan ishlatilmaydi, shuning uchun Past Simple.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 893,
+  "topicName": "Grammatika: Whatever, wherever, whoever, etc.. | Exam success: Open cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word.\n\"You can sit ___ you like — none of the seats are reserved.\"",
+      "options": [
+        "whatever",
+        "whoever",
+        "wherever",
+        "however"
+      ],
+      "answer": 2,
+      "explanation": "Joy farq qilmaydi — \"wherever\".",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word.\n\"___ hard I try, I can't pronounce this word properly.\"",
+      "options": [
+        "However",
+        "Whatever",
+        "Whenever",
+        "Whichever"
+      ],
+      "answer": 0,
+      "explanation": "\"However + sifat/ravish\" = qanchalik ... bo'lmasin.",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word.\n\"___ wins the competition will receive a full scholarship.\"",
+      "options": [
+        "Whatever",
+        "Whoever",
+        "Wherever",
+        "However"
+      ],
+      "answer": 1,
+      "explanation": "Kim bo'lishi farq qilmaydi — \"whoever\" (odam).",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word.\n\"Take ___ of the two dictionaries you prefer — I don't need either of them.\"",
+      "options": [
+        "whatever",
+        "whoever",
+        "however",
+        "whichever"
+      ],
+      "answer": 3,
+      "explanation": "Cheklangan tanlovdan (ikkitadan) qaysi biri bo'lsa ham — \"whichever\".",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word.\n\"Call me ___ you need help — day or night.\"",
+      "options": [
+        "whenever",
+        "whatever",
+        "however",
+        "whoever"
+      ],
+      "answer": 0,
+      "explanation": "Vaqt farq qilmaydi (day or night) — \"whenever\".",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does this sentence mean?\n\"Whatever you decide, I'll support you.\"",
+      "options": [
+        "I'll support you only if you decide something sensible.",
+        "I'd like to know what you have decided.",
+        "It doesn't matter what you decide — I'll support you.",
+        "I'll support you as soon as you decide."
+      ],
+      "answer": 2,
+      "explanation": "\"Whatever\" = nima bo'lishidan qat'i nazar, farqi yo'q.",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "However you are tired, you must finish the essay.",
+        "However tired you are, you must finish the essay.",
+        "However are you tired, you must finish the essay.",
+        "However much tired you are, you must finish the essay."
+      ],
+      "answer": 1,
+      "explanation": "\"However\"dan keyin darhol sifat keladi, so'ng ega va fe'l: However tired you are.",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She believes whatever he tells her.",
+        "Wherever you travel, you'll find people who speak English.",
+        "Whoever told you that was mistaken.",
+        "Whatever expensive it is, I'm going to buy it."
+      ],
+      "answer": 3,
+      "explanation": "Sifat bilan \"however\" ishlatiladi: However expensive it is ...",
+      "source": "Gateway B2+ SB p.128, p.132"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: think of ONE word for the gap.\n\"Fewer and fewer students write by hand nowadays, ___ means that some of them find long written exams exhausting.\"",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "this"
+      ],
+      "answer": 0,
+      "explanation": "Butun oldingi gapga ishora qiluvchi qo'shimcha nisbiy gap — \", which\"; \"that\" vergul bilan ishlatilmaydi, \"this\" ikki gapni bog'lay olmaydi.",
+      "source": "Gateway B2+ SB p.125 (Exam success: Open cloze)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Open cloze: use ONE word only.\n\"___ you do, don't mention the surprise party to Sam — it's meant to be a secret!\"",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever",
+        "Wherever"
+      ],
+      "answer": 1,
+      "explanation": "\"Whatever you do, don't ...\" — nima qilsang ham (qat'iy ogohlantirish); \"do\" ning to'ldiruvchisi narsa, shuning uchun \"whatever\". However/whoever/wherever bu yerda ma'no bermaydi.",
+      "source": "Gateway B2+ SB p.128, p.132"
+    }
+  ]
+}

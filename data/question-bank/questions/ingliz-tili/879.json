@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 879,
+  "topicName": "Grammatika: Prepositions in relative clauses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the more formal version of this sentence?\n\"This is the hotel which we stayed in.\"",
+      "options": [
+        "This is the hotel in which we stayed.",
+        "This is the hotel in that we stayed.",
+        "This is the hotel in where we stayed.",
+        "This is the hotel which in we stayed."
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy uslubda predlog nisbiy olmosh oldiga o'tadi: \"in which\". Predlogdan keyin \"that\" ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"The manager, ___ I sent my CV, never replied.\"",
+      "options": [
+        "to who",
+        "to whom",
+        "to that",
+        "whom to"
+      ],
+      "answer": 1,
+      "explanation": "Predlogdan keyin \"who\" \"whom\"ga aylanadi: \"to whom\".",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"I have three brothers, two of ___ are doctors.\"",
+      "options": [
+        "them",
+        "who",
+        "whom",
+        "which"
+      ],
+      "answer": 2,
+      "explanation": "Odamlar haqida \"two of whom\" — nisbiy olmoshli ot birikmasi; \"them\" ikki gapni bog'lay olmaydi.",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"The interview may be cancelled, in ___ case we will contact you by email.\"",
+      "options": [
+        "what",
+        "that",
+        "whose",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "\"in which case\" — nisbiy olmoshli ravishdosh birikma (= agar shunday bo'lsa).",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Anna is the colleague ___ husband I went to university.\"",
+      "options": [
+        "with whose",
+        "whose with",
+        "with who's",
+        "with whom"
+      ],
+      "answer": 0,
+      "explanation": "Egalik \"whose\" otga bog'lanadi, predlog esa butun birikma oldida turadi: \"with whose husband\".",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"The meeting lasted until 7 p.m., at ___ point everyone was exhausted.\"",
+      "options": [
+        "where",
+        "which",
+        "what",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "\"at which point\" — vaqtni bildiruvchi nisbiy birikma (= o'sha paytda).",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "The company for which I worked has closed.",
+        "The company which I worked for has closed.",
+        "The company that I worked for has closed.",
+        "The company for that I worked has closed."
+      ],
+      "answer": 3,
+      "explanation": "Predlogdan keyin \"that\" ishlatib bo'lmaydi; qolgan uchtasi to'g'ri (rasmiy va norasmiy variantlar).",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Join the sentences correctly.\n\"I applied for several jobs. The last of them was in a bank.\"",
+      "options": [
+        "I applied for several jobs, the last of which was in a bank.",
+        "I applied for several jobs, the last of them which was in a bank.",
+        "I applied for several jobs, which the last was in a bank.",
+        "I applied for several jobs, the last of whom was in a bank."
+      ],
+      "answer": 0,
+      "explanation": "Narsalar (jobs) uchun \"the last of which\"; \"whom\" faqat odamlar uchun.",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "The professor from who I learnt the most has retired.",
+        "The professor from whom I learnt the most has retired.",
+        "The professor whom from I learnt the most has retired.",
+        "The professor from that I learnt the most has retired."
+      ],
+      "answer": 1,
+      "explanation": "Predlog olmosh oldida kelganda \"whom\" ishlatiladi; \"from that\" mumkin emas.",
+      "source": "Gateway B2+ SB p.119, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence that is both correct and the most formal, suitable for a covering letter.",
+      "options": [
+        "Ms Patel is the supervisor who I reported to during my internship.",
+        "Ms Patel is the supervisor to who I reported during my internship.",
+        "Ms Patel is the supervisor to whom I reported during my internship.",
+        "Ms Patel is the supervisor whom I reported to her during my internship."
+      ],
+      "answer": 2,
+      "explanation": "A to'g'ri, lekin norasmiy; eng rasmiysi — predlog oldinda va \"whom\": \"to whom I reported\".",
+      "source": "Gateway B2+ SB p.119, p.120"
+    }
+  ]
+}

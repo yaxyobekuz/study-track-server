@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 735,
+  "topicName": "Lug'at: Everyday technology; Verbs connected with technology; Phrasal verbs connected with technology and computers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My phone battery is almost dead. Have you got a ___ I can borrow?",
+      "options": [
+        "socket",
+        "keyboard",
+        "speaker",
+        "charger"
+      ],
+      "answer": 3,
+      "explanation": "Telefonni quvvatlash uchun charger (zaryadlovchi) kerak; socket — devordagi rozetka.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I can't watch the video on the bus because I left my ___ at home, and I don't want to disturb people.",
+      "options": [
+        "webcam",
+        "memory stick",
+        "earphones",
+        "remote control"
+      ],
+      "answer": 2,
+      "explanation": "Boshqalarni bezovta qilmay tinglash uchun earphones kerak.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before you update the operating system, make sure you ___ all your files in case something goes wrong.",
+      "options": [
+        "log off",
+        "plug in",
+        "print out",
+        "back up"
+      ],
+      "answer": 3,
+      "explanation": "Back up — fayllarning zaxira nusxasini olmoq.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've downloaded the program, but I haven't ___ it on my laptop yet.",
+      "options": [
+        "uploaded",
+        "installed",
+        "browsed",
+        "streamed"
+      ],
+      "answer": 1,
+      "explanation": "Dasturni yuklab olgandan keyin uni o'rnatish — install.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To make the text bigger on a touchscreen, you can put two fingers on it and ___.",
+      "options": [
+        "zoom out",
+        "zoom in",
+        "log in",
+        "shut down"
+      ],
+      "answer": 1,
+      "explanation": "Zoom in — kattalashtirish; zoom out — kichraytirish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ the video to the school website so that her classmates could watch it.",
+      "options": [
+        "downloaded",
+        "uploaded",
+        "installed",
+        "charged"
+      ],
+      "answer": 1,
+      "explanation": "Saytga joylash — upload; download — saytdan o'z qurilmangizga olish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Don't forget to log off when you finish.",
+        "Could you print out it for me, please?",
+        "I need to back my files before the trip.",
+        "Please shut the computer before you go."
+      ],
+      "answer": 0,
+      "explanation": "Olmosh phrasal verb o'rtasida turadi (print it out); 'back up', 'shut down' da yuklama tushib qolmasligi kerak.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The screen froze completely, so I held down the power button to ___ the computer.",
+      "options": [
+        "log in",
+        "scroll down",
+        "set up",
+        "shut down"
+      ],
+      "answer": 3,
+      "explanation": "Quvvat tugmasini bosib turish kompyuterni o'chiradi — shut down.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It took me an hour to set up my new printer.\" Here 'set up' means ___.",
+      "options": [
+        "prepare it so that it is ready to use",
+        "repair it after it stopped working",
+        "throw it away and buy another",
+        "turn it off for the night"
+      ],
+      "answer": 0,
+      "explanation": "Set up (texnika) — ishlatishga tayyorlab sozlamoq.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You can ___ films directly from the internet and watch them without saving the file on your device.",
+      "options": [
+        "upload",
+        "delete",
+        "stream",
+        "install"
+      ],
+      "answer": 2,
+      "explanation": "Stream — faylni saqlamasdan internetdan to'g'ridan-to'g'ri ko'rish/tinglash.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Vocabulary: everyday technology, verbs, phrasal verbs"
+    }
+  ]
+}

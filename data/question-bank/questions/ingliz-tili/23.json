@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 23,
+  "topicName": "Present Simple: so'roq va inkor",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "___ your sister like fish?",
+      "options": [
+        "Do",
+        "Is",
+        "Has",
+        "Does"
+      ],
+      "answer": 3,
+      "explanation": "He/she/it bilan Present Simple so'rog'i: Does + ega + fe'l: Does your sister like...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "He ___ meat. He's a vegetarian.",
+      "options": [
+        "doesn't eat",
+        "don't eat",
+        "doesn't eats",
+        "isn't eat"
+      ],
+      "answer": 0,
+      "explanation": "He bilan inkor: doesn't + fe'lning oddiy shakli (eat, -s yo'q).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Does your brother cook?\nB: No, he ___.",
+      "options": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not cook"
+      ],
+      "answer": 2,
+      "explanation": "Does bilan so'roqqa qisqa inkor javob: No, he doesn't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is correct?",
+      "options": [
+        "Does he listens to the radio?",
+        "Do he listen to the radio?",
+        "Does he listen to the radio?",
+        "Is he listen to the radio?"
+      ],
+      "answer": 2,
+      "explanation": "Does dan keyin fe'l -s olmaydi: Does he listen...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question has the answer \"In a restaurant\"?",
+      "options": [
+        "Where does she work?",
+        "Where does she works?",
+        "Where she works?",
+        "Where do she work?"
+      ],
+      "answer": 0,
+      "explanation": "So'roq so'zi + does + ega + fe'lning oddiy shakli: Where does she work?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "John is a vegetarian. Which meal is good for him?",
+      "options": [
+        "chicken with chips and salad",
+        "pasta with tomatoes and cheese",
+        "a ham and tomato sandwich",
+        "fish with rice and vegetables"
+      ],
+      "answer": 1,
+      "explanation": "Vegetarian go'sht va baliq yemaydi; pasta, pomidor va pishloqda go'sht yo'q.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My parents ___ TV in the morning, and my brother ___ it at night.",
+      "options": [
+        "doesn't watch / don't watch",
+        "don't watch / doesn't watch",
+        "don't watches / doesn't watch",
+        "don't watch / don't watch"
+      ],
+      "answer": 1,
+      "explanation": "They (my parents) — don't, he (my brother) — doesn't; ikkalasida ham fe'l oddiy shaklda.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What does he do?\" means:",
+      "options": [
+        "What is he doing now?",
+        "What is his job?",
+        "What does he like?",
+        "What does he cook?"
+      ],
+      "answer": 1,
+      "explanation": "\"What does he do?\" — kasbi haqida savol.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Does Anna like cooking?\nB: Yes, she ___. She ___ Italian food every weekend.",
+      "options": [
+        "do / cook",
+        "does / cook",
+        "is / cooks",
+        "does / cooks"
+      ],
+      "answer": 3,
+      "explanation": "Qisqa javob: Yes, she does; tasdiq gapda she bilan fe'l -s oladi: she cooks.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She doesn't have a car.",
+        "She doesn't has a car.",
+        "She don't have a car.",
+        "She not has a car."
+      ],
+      "answer": 0,
+      "explanation": "Doesn't dan keyin fe'l oddiy shaklda: doesn't have.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

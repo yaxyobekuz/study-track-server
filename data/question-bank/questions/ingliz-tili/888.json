@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 888,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Marketing campaign, One life, live it, Career openings — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"The actress managed to avoid ___ by the journalists waiting outside.\"",
+      "options": [
+        "to be photographed",
+        "being photographed",
+        "photographed",
+        "having photographed"
+      ],
+      "answer": 1,
+      "explanation": "\"avoid\"dan keyin gerund keladi; majhul nisbatda — being + past participle.",
+      "source": "Gateway B2+ SB p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "We are having our kitchen redesigned next week.",
+        "We are having redesigned our kitchen next week.",
+        "We are getting our kitchen redesign next week.",
+        "We are having our kitchen redesigning next week."
+      ],
+      "answer": 0,
+      "explanation": "Kauzativ: have + object + past participle (have our kitchen redesigned).",
+      "source": "Gateway B2+ SB p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"___ of my friends has a part-time job, so we never meet at weekends.\"",
+      "options": [
+        "Every",
+        "All",
+        "Each",
+        "Most"
+      ],
+      "answer": 2,
+      "explanation": "\"Each of\" + ko'plikdagi ot + birlikdagi fe'l (has); \"every of\" mumkin emas, \"all/most of\" ko'plik fe'l talab qiladi.",
+      "source": "Gateway B2+ SB p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"___ the report, she emailed it to her manager.\"",
+      "options": [
+        "Finished",
+        "Being finished",
+        "To have finished",
+        "Having finished"
+      ],
+      "answer": 3,
+      "explanation": "Avval tugagan harakat uchun perfect participle: Having + past participle.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"The more you practise, ___.\"",
+      "options": [
+        "the more confident you'll feel",
+        "more confident you'll feel",
+        "the most confident you'll feel",
+        "the more confident will you feel"
+      ],
+      "answer": 0,
+      "explanation": "Qo'sh qiyosiy: The + comparative ..., the + comparative + ega + fe'l.",
+      "source": "Gateway B2+ SB p.106"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct compound adjective.\n\"The last five minutes of the final were absolutely ___ — nobody in the stadium could sit still.\"",
+      "options": [
+        "eye-catching",
+        "nail-biting",
+        "heartwarming",
+        "soul-destroying"
+      ],
+      "answer": 1,
+      "explanation": "\"nail-biting\" = juda hayajonli, asabni tarang qiladigan.",
+      "source": "Gateway B2+ SB p.142"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Active: \"The company offered Maria a promotion.\" Which is the correct and more common passive form?",
+      "options": [
+        "A promotion was offered Maria.",
+        "Maria was offered to a promotion.",
+        "Maria was offered a promotion.",
+        "Maria offered a promotion."
+      ],
+      "answer": 2,
+      "explanation": "Ikki to'ldiruvchili fe'llarda odatda shaxs ega bo'ladi: Maria was offered a promotion. (A promotion was offered TO Maria ham mumkin, lekin \"to\"siz emas.)",
+      "source": "Gateway B2+ SB p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She's the only applicant with whom I'd happily work.",
+        "She's an only applicant with whom I'd happily work.",
+        "She's the only applicant with that I'd happily work.",
+        "She's the only applicant with who I'd happily work."
+      ],
+      "answer": 0,
+      "explanation": "\"only\" oldidan \"the\"; predlogdan keyin odam uchun \"whom\", \"that\" emas.",
+      "source": "Gateway B2+ SB p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pair.\n\"After graduating, she ___ a career in journalism, but soon ___ a series of setbacks.\"",
+      "options": [
+        "undertook / gained",
+        "took up / weighed up",
+        "gained / paid",
+        "embarked on / suffered"
+      ],
+      "answer": 3,
+      "explanation": "Kollokatsiyalar: embark on a career, suffer a setback.",
+      "source": "Gateway B2+ SB p.113, p.143"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "This course is very more useful than the last one.",
+        "This course is far more useful than the last one.",
+        "This course is nearly more useful than the last one.",
+        "This course is a great deal the most useful one."
+      ],
+      "answer": 1,
+      "explanation": "\"far\" oddiy qiyosiy darajani kuchaytiradi; \"very\" qiyosiy daraja bilan ishlatilmaydi, \"nearly\" — (not) as ... as bilan, \"a great deal\" orttirma bilan emas.",
+      "source": "Gateway B2+ SB p.106"
+    }
+  ]
+}

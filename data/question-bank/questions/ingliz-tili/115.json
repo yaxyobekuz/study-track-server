@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 115,
+  "topicName": "Yozish: A description of a place; An eating diary.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best sentence to start a description of a place.",
+      "options": [
+        "My favourite place it is kitchen of grandparents.",
+        "There is my favourite place the kitchen.",
+        "Kitchen is my grandparents favourite place my.",
+        "My favourite place is my grandparents' kitchen."
+      ],
+      "answer": 3,
+      "explanation": "Tavsif mavzuni aniq va to'g'ri grammatika bilan boshlaydi: \"My favourite place is...\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the description: \"In my bedroom ___ a big bed and ___ two posters on the wall.\"",
+      "options": [
+        "there are / there is",
+        "there is / there is",
+        "there is / there are",
+        "it is / they are"
+      ],
+      "answer": 2,
+      "explanation": "a big bed — birlik (there is), two posters — ko'plik (there are).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence from an eating diary is correct?",
+      "options": [
+        "In breakfast I usually have toast and a egg.",
+        "For breakfast I usually have toast and an egg.",
+        "For breakfast I have usually toast and egg.",
+        "At breakfast usually I have a toast and egg."
+      ],
+      "answer": 1,
+      "explanation": "\"For breakfast\", chastota ravishi fe'ldan oldin (usually have), \"an egg\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the description with the best linking word.\n\"The living room is small, ___ it is very comfortable.\"",
+      "options": [
+        "but",
+        "and",
+        "because",
+        "or"
+      ],
+      "answer": 0,
+      "explanation": "Kichik — kamchilik, qulay — ijobiy; qarama-qarshilik uchun \"but\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which detail is NOT suitable for an eating diary?",
+      "options": [
+        "On Monday I have pasta for dinner.",
+        "At 11 o'clock I eat a banana.",
+        "I drink two glasses of water a day.",
+        "My bedroom has blue walls."
+      ],
+      "answer": 3,
+      "explanation": "Ovqatlanish kundaligi nima yeyish/ichishni yozadi; xona devorlari bunga aloqasiz.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct preposition for a description.\n\"There is a lamp ___ the desk, and my bag is ___ the chair.\"",
+      "options": [
+        "in / at",
+        "on / under",
+        "at / in",
+        "under / at"
+      ],
+      "answer": 1,
+      "explanation": "Lampa stol ustida (on), sumka stul tagida (under) — joy predloglari.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the eating diary paragraph. Which sentence has a mistake?\n(1) I usually have cereal for breakfast. (2) At lunch I eat a sandwich. (3) I don't eat some sweets. (4) In the evening I drink some milk.",
+      "options": [
+        "Sentence 1",
+        "Sentence 2",
+        "Sentence 3",
+        "Sentence 4"
+      ],
+      "answer": 2,
+      "explanation": "Inkor gapda \"some\" emas, \"any\" ishlatiladi: I don't eat any sweets.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student writes: \"My town is great. There is a park. There is a cinema. There is a market.\" What is the best way to improve this description?",
+      "options": [
+        "Join ideas with linking words and add adjectives.",
+        "Write every sentence with \"There is\".",
+        "Remove all the places from the text.",
+        "Write the text without any punctuation."
+      ],
+      "answer": 0,
+      "explanation": "Takrorlanuvchi qisqa gaplarni and/but bilan bog'lash va sifatlar qo'shish matnni yaxshilaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which paragraph plan is the most logical for a description of a place?",
+      "options": [
+        "Say why you like it → say goodbye → name the place",
+        "Name the place → describe what there is in it → say why you like it",
+        "Describe your breakfast → name the place → describe your family",
+        "Describe what there is in it → name the place → describe your breakfast"
+      ],
+      "answer": 1,
+      "explanation": "Joy nomi → undagi narsalar tavsifi → nega yoqishi — tavsifning mantiqiy tuzilishi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence with NO mistake for an eating diary.",
+      "options": [
+        "I don't have some coffee, but I have any juice.",
+        "I don't have a coffee any, but I have juice some.",
+        "I haven't any coffees, but I have a juices.",
+        "I don't have any coffee, but I have some juice."
+      ],
+      "answer": 3,
+      "explanation": "Inkorda any, darak gapda some; coffee va juice sanalmaydi — ko'plik qo'shimchasisiz.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

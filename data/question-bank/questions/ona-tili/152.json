@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 152,
+  "topicName": "Navoiy: Xamsa va lirikasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Xamsa\" ning birinchi dostoni va uning xarakteri to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Farhod va Shirin — falsafiy-ta'limiy doston",
+        "Hayrat ul-abror — falsafiy-ta'limiy doston",
+        "Hayrat ul-abror — qahramonlik-ishqiy doston",
+        "Saddi Iskandariy — ishqiy-romantik doston"
+      ],
+      "answer": 1,
+      "explanation": "\"Xamsa\" \"Hayrat ul-abror\" bilan boshlanadi; u axloqiy-falsafiy masalalarga bag'ishlangan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Navoiy \"Xamsa\" sini qachon yozgan va u adabiyot tarixida qanday o'rin tutadi?",
+      "options": [
+        "1469–1472-yillarda; fors tilidagi birinchi xamsa",
+        "1483–1485-yillarda; fors tilidagi birinchi xamsa",
+        "1490–1499-yillarda; turkiy tildagi ikkinchi xamsa",
+        "1483–1485-yillarda; turkiy tildagi birinchi xamsa"
+      ],
+      "answer": 3,
+      "explanation": "Navoiy \"Xamsa\"ni taxminan ikki yilda (1483–1485) yaratgan; bu turkiy tildagi birinchi to'liq xamsadir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Xamsachilik an'anasiga asos solgan shoir kim?",
+      "options": [
+        "Xusrav Dehlaviy",
+        "Abdurahmon Jomiy",
+        "Abulqosim Firdavsiy",
+        "Nizomiy Ganjaviy"
+      ],
+      "answer": 3,
+      "explanation": "Besh dostondan iborat xamsa an'anasini Nizomiy Ganjaviy boshlagan; Xusrav Dehlaviy va boshqalar uni davom ettirgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Farhod va Shirin\" dostonida Farhodning kelib chiqishi qanday?",
+      "options": [
+        "Arman malikasining o'g'li",
+        "Chin xoqonining o'g'li",
+        "Eron shohining o'g'li",
+        "Oddiy toshyo'nar ustaning o'g'li"
+      ],
+      "answer": 1,
+      "explanation": "Navoiy talqinida Farhod — Chin xoqonining o'g'li, shahzoda; Shirin esa Arman malikasi Mehinbonuning jiyani.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sab'ai sayyor\" dostoni nomining ma'nosi va voqealar qurilishi to'g'ri berilgan javobni toping.",
+      "options": [
+        "\"Yetti sayyoh\" — Bahrom uchun yetti qasrda yetti musofir hikoya so'zlaydi",
+        "\"Yetti iqlim\" — Iskandar yetti mamlakatni birin-ketin zabt etadi",
+        "\"Yetti qal'a\" — Farhod yo'lidagi yetti to'siqni birma-bir yengadi",
+        "\"Yetti oshiq\" — Majnun yetti do'sti bilan sahroda kezib yuradi"
+      ],
+      "answer": 0,
+      "explanation": "\"Sab'ai sayyor\" — \"Yetti sayyoh\"; Bahromga yetti qasrda yetti musofir hikoya aytib beradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Navoiy g'azallarida \"may\", \"soqiy\", \"mayxona\" kabi obrazlar ko'pincha qanday ma'noda keladi?",
+      "options": [
+        "Faqat aysh-ishrat va ichkilikni targ'ib qiluvchi to'g'ri ma'noda",
+        "Faqat saroy bazmlarini tasvirlovchi tarixiy-hujjatli ma'noda",
+        "Ilohiy ishq va ma'rifatga ishora qiluvchi ramziy-tasavvufiy ma'noda",
+        "Shoir hayotidagi aniq shaxslar va joylarning nomi sifatida"
+      ],
+      "answer": 2,
+      "explanation": "Mumtoz lirikada may — ilohiy ishq/ma'rifat, soqiy — murshid, mayxona — ma'rifat maskani ramzi bo'lib keladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Farhodning halokatiga bevosita sabab bo'lgan voqea qaysi?",
+      "options": [
+        "Xusrav bilan yakkama-yakka olishuvda yengilib, og'ir yaralanishi",
+        "Xusrav yuborgan kampir Shirin o'ldi, degan yolg'on xabarni yetkazishi",
+        "Arman qal'asini qamal qilish paytida dushman o'qidan yaralanishi",
+        "Shopurning xiyonati tufayli tog'da yolg'iz qolib, och qolishi"
+      ],
+      "answer": 1,
+      "explanation": "Xusrav hiyla bilan kampir orqali Shirin vafot etdi, degan yolg'on xabar yuboradi; Farhod buni eshitib jon beradi. Shopur esa uning sodiq do'sti.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Saddi Iskandariy\" dostonining nomi va asosiy g'oyasi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "\"Iskandar qasri\" — hukmdorning dabdabali hayotini madh etish",
+        "\"Iskandar qilichi\" — bosqinchilik urushlarini ulug'lash",
+        "\"Iskandar devori\" — adolatli, ma'rifatli hukmdor obrazi",
+        "\"Iskandar maktubi\" — oshiqning mahbubaga yo'llagan nolasi"
+      ],
+      "answer": 2,
+      "explanation": "\"Sadd\" — devor; Iskandar xalqni Ya'juj-Ma'judan himoya qilish uchun devor qurdiradi, u ideal adolatli shoh timsoli.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Layli va Majnun\" dostonida Majnunga yordam berish uchun Layli qabilasiga qarshi jang qilgan qahramon kim?",
+      "options": [
+        "Navfal",
+        "Ibn Salom",
+        "Shopur",
+        "Bahrom"
+      ],
+      "answer": 0,
+      "explanation": "Navfal Majnunga yordam berish uchun Layli qabilasi bilan jang qiladi; Ibn Salom esa Laylini majburan nikohlab olgan kishi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Hayrat ul-abror\" ning tuzilishi haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Muqaddima boblaridan so'ng 20 maqolat keladi, har maqolatdan keyin hikoyat beriladi",
+        "Yetti qismdan iborat, har qismda bir musofir o'z hikoyasini so'zlab beradi",
+        "Qirq bobdan iborat bo'lib, har bob bitta ruboiy bilan yakunlanadi",
+        "Faqat g'azallardan tuzilgan, to'rt devonga bo'lingan lirik to'plam"
+      ],
+      "answer": 0,
+      "explanation": "\"Hayrat ul-abror\" 20 maqolatdan iborat, har maqolat mavzusini hikoyat yakunlaydi; yetti musofir — \"Sab'ai sayyor\"ga xos.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

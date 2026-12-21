@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 91,
+  "topicName": "Aniqlovchi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Ko'k osmonda oppoq bulutlar suzadi' gapidagi aniqlovchini toping.",
+      "options": [
+        "bulutlar",
+        "suzadi",
+        "osmonda",
+        "oppoq"
+      ],
+      "answer": 3,
+      "explanation": "Oppoq — qanday? so'rog'iga javob berib, 'bulutlar' so'zining belgisini bildiradi; bu aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda aniqlovchi son bilan ifodalangan?",
+      "options": [
+        "Sinfimizda yigirma besh o'quvchi bor.",
+        "Sinfimizda o'quvchilar ko'p.",
+        "O'quvchilar yigirmatadan bo'lindi.",
+        "O'quvchilar darsdan so'ng uyga qaytishdi."
+      ],
+      "answer": 0,
+      "explanation": "Yigirma besh — necha? so'rog'iga javob berib, 'o'quvchi' so'zini aniqlaydi; B da 'ko'p' kesim, C da 'yigirmatadan' hol, D da son yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Daraxtning barglari sarg'aydi' gapida aniqlovchi qaysi so'z va qaysi so'roqqa javob beradi?",
+      "options": [
+        "barglari — nimasi?",
+        "daraxtning — nimaning?",
+        "daraxtning — nimani?",
+        "sarg'aydi — nima qildi?"
+      ],
+      "answer": 1,
+      "explanation": "Qaratqich kelishigidagi 'daraxtning' — nimaning? so'rog'iga javob beruvchi qaratuvchi aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda aniqlovchi sifatdosh bilan ifodalangan?",
+      "options": [
+        "Xat yozib bo'lindi.",
+        "Xatni stol ustiga qo'ydim.",
+        "Yozilgan xat stol ustida qoldi.",
+        "Xat yozish qiyin emas."
+      ],
+      "answer": 2,
+      "explanation": "Yozilgan — sifatdosh, qanday? so'rog'iga javob berib 'xat' so'zini aniqlab kelgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bu kitobni menga do'stim berdi' gapidagi 'bu' so'zi qaysi bo'lak?",
+      "options": [
+        "olmosh bilan ifodalangan ega",
+        "olmosh bilan ifodalangan to'ldiruvchi",
+        "olmosh bilan ifodalangan aniqlovchi",
+        "olmosh bilan ifodalangan kesim"
+      ],
+      "answer": 2,
+      "explanation": "Bu — ko'rsatish olmoshi, qaysi? so'rog'iga javob berib 'kitobni' so'zini aniqlab keladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda aniqlovchi yo'q?",
+      "options": [
+        "Ukam kecha maktabdan qaytdi.",
+        "Ukamning do'sti kecha keldi.",
+        "Kichik ukam maktabdan qaytdi.",
+        "Ukam do'konda ikki kitob oldi."
+      ],
+      "answer": 0,
+      "explanation": "A gapda ukam — ega, kecha va maktabdan — hollar, qaytdi — kesim, aniqlovchi yo'q; B da ukamning (kimning?), C da kichik (qanday?), D da ikki (necha?) aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bizning katta bog'imizda ikki tup olma bor' gapida nechta aniqlovchi bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "4 ta",
+        "3 ta"
+      ],
+      "answer": 3,
+      "explanation": "Bizning (kimning?), katta (qanday?), ikki tup (necha?) — 3 ta aniqlovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'oltin' so'zi aniqlovchi vazifasida kelgan?",
+      "options": [
+        "Oltin bu yil qimmatlashdi.",
+        "Akam onamga oltin uzuk sovg'a qildi.",
+        "Bu uzuk — sof oltin.",
+        "Usta oltindan uzuk yasadi."
+      ],
+      "answer": 1,
+      "explanation": "Oltin uzuk — 'qanday uzuk?' so'rog'iga javob beradi, aniqlovchi; boshqa gaplarda u ega, kesim va to'ldiruvchi vazifasida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ajratilgan aniqlovchi (izohlovchi) bor?",
+      "options": [
+        "Ustozimiz, tajribali pedagog, bizga maslahat berdi.",
+        "Tajribali ustozimiz bizga maslahat berdi.",
+        "Ustozimiz bizga tajribali odamdek maslahat berdi.",
+        "Ustozimiz tajribali bo'lgani uchun maslahat berdi."
+      ],
+      "answer": 0,
+      "explanation": "'Tajribali pedagog' ustozimiz so'zini izohlab, ikki tomondan vergul bilan ajratilgan — ajratilgan aniqlovchi (izohlovchi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Navoiy buyuk shoir, va mutafakkir ko'plab dostonlar yaratgan.",
+        "Navoiy, buyuk shoir va mutafakkir ko'plab dostonlar, yaratgan.",
+        "Navoiy, buyuk shoir va mutafakkir, ko'plab dostonlar yaratgan.",
+        "Navoiy buyuk, shoir va mutafakkir, ko'plab dostonlar yaratgan."
+      ],
+      "answer": 2,
+      "explanation": "Ajratilgan aniqlovchi (buyuk shoir va mutafakkir) izohlanayotgan so'zdan keyin kelib, ikki tomondan vergul bilan ajratiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

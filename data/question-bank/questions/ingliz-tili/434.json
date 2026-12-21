@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 434,
+  "topicName": "The world of work: Assessing your transferable skills.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ali planned his football team's training timetable, booked the pitch and sent reminders to every player. Which skill does this show?",
+      "options": [
+        "artistic skills",
+        "foreign language skills",
+        "technical repair skills",
+        "organisational skills"
+      ],
+      "answer": 3,
+      "explanation": "Jadval tuzish, joy band qilish va eslatmalar — tashkilotchilik ko'nikmasi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What are transferable skills?",
+      "options": [
+        "skills that are useful for only one specific job",
+        "skills you can use in many different jobs and situations",
+        "certificates that you get from university",
+        "skills that you lose when you change jobs"
+      ],
+      "answer": 1,
+      "explanation": "Transferable skills — bir sohadan boshqasiga o'tkazsa bo'ladigan ko'nikmalar.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Lola looks after her two young cousins every weekend while their parents work. This shows that she is ________.",
+      "options": [
+        "ambitious",
+        "competitive",
+        "responsible",
+        "shy"
+      ],
+      "answer": 2,
+      "explanation": "Bolalarga qarash — mas'uliyatlilik (responsible).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these is NOT a transferable skill?",
+      "options": [
+        "repairing one specific model of car engine",
+        "working well in a team",
+        "communicating clearly",
+        "managing your time"
+      ],
+      "answer": 0,
+      "explanation": "Muayyan dvigatelni ta'mirlash — tor texnik ko'nikma; qolganlari ko'p sohada kerak.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives the best evidence of teamwork on a CV?",
+      "options": [
+        "I am a really good team player.",
+        "I planned a charity event with four classmates; we raised $300.",
+        "I like working in teams very much.",
+        "Teamwork is important in every job."
+      ],
+      "answer": 1,
+      "explanation": "CV da ko'nikma aniq misol va natija bilan isbotlanadi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The class printer stopped working before a deadline, so Jasur found another printer in the library and showed everyone how to send files there. Which skill did he show?",
+      "options": [
+        "public speaking",
+        "creativity in art",
+        "leadership of a sports team",
+        "problem-solving"
+      ],
+      "answer": 3,
+      "explanation": "Muammoga tezda yechim topish — problem-solving.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Madina moved to a new school in the middle of the year and quickly got used to the new rules, teachers and classmates. Which skill does this show best?",
+      "options": [
+        "adaptability",
+        "leadership",
+        "time management",
+        "persuasion"
+      ],
+      "answer": 0,
+      "explanation": "Yangi sharoitga tez moslashish — adaptability.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "As class captain, Bekzod divides tasks, makes final decisions and motivates others when they are tired. Which skill is this?",
+      "options": [
+        "IT skills",
+        "patience with animals",
+        "leadership",
+        "time management"
+      ],
+      "answer": 2,
+      "explanation": "Vazifalarni taqsimlash, qaror qabul qilish va ilhomlantirish — yetakchilik.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question best helps you assess your time-management skills?",
+      "options": [
+        "Do I enjoy doing maths problems?",
+        "How many friends do I have at school?",
+        "Am I good at drawing people?",
+        "Do I usually finish my homework before the deadline?"
+      ],
+      "answer": 3,
+      "explanation": "Vaqtni boshqarish muddatlarga rioya qilish orqali baholanadi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Giving a clear presentation to the whole school mainly shows your ________ skills.",
+      "options": [
+        "numeracy",
+        "communication",
+        "problem-solving",
+        "driving"
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot qilish — muloqot (communication) ko'nikmasi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

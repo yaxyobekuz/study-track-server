@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 76,
+  "topicName": "Sof ko'makchilar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat sof ko'makchilar berilgan?",
+      "options": [
+        "kabi, qarab, oldin, singari",
+        "uchun, qaramay, boshlab, bilan",
+        "bilan, keyin, ostida, uchun",
+        "bilan, uchun, kabi, singari"
+      ],
+      "answer": 3,
+      "explanation": "Bilan, uchun, kabi, singari — faqat ko'makchi vazifasida qo'llanadigan sof ko'makchilar; keyin, ostida, qarab, qaramay, boshlab — vazifadosh.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sof ko'makchi qatnashgan?",
+      "options": [
+        "Darsdan keyin kutubxonaga bordik.",
+        "Bu sovg'ani onam uchun oldim.",
+        "Qiyinchiliklarga qaramay ishni bitirdik.",
+        "Stol ustida kitob turibdi."
+      ],
+      "answer": 1,
+      "explanation": "«Uchun» — sof ko'makchi; keyin, ustida, qaramay — boshqa turkumlardan o'sib chiqqan vazifadosh ko'makchilar.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sof ko'makchilarning asosiy xususiyati qaysi?",
+      "options": [
+        "Mustaqil lug'aviy ma'noga ega emas, faqat ko'makchi vazifasida keladi",
+        "Faqat jo'nalish kelishigidagi so'zni boshqaradi",
+        "Gapda mustaqil bo'lak vazifasini bajaradi",
+        "Ot yoki fe'ldan o'sib chiqqan, asl ma'nosida ham qo'llanadi"
+      ],
+      "answer": 0,
+      "explanation": "Sof ko'makchilar faqat ko'makchi vazifasida qo'llanadi va mustaqil ma'noga ega emas; ular bosh kelishik bilan ham, jo'nalish kelishigi bilan ham keladi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kabi» ko'makchisi bilan qo'llangan ot qaysi kelishikda bo'ladi? (Masalan: «lola kabi qizil»)",
+      "options": [
+        "Chiqish kelishigida",
+        "Bosh kelishikda",
+        "Tushum kelishigida",
+        "Jo'nalish kelishigida"
+      ],
+      "answer": 1,
+      "explanation": "«Kabi» — sof ko'makchi, bosh kelishikdagi otni boshqaradi: lola kabi, tog' kabi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikmada ko'makchi jo'nalish kelishigidagi so'zni boshqargan?",
+      "options": [
+        "do'stim bilan",
+        "vatan uchun",
+        "bahor singari",
+        "shaharga tomon"
+      ],
+      "answer": 3,
+      "explanation": "«Tomon» jo'nalish kelishigidagi so'z bilan keladi: shaharga tomon; bilan, uchun, singari — bosh kelishikdagi so'z bilan.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «bilan» ko'makchisi vosita (qurol) ma'nosini ifodalagan?",
+      "options": [
+        "U xatni qalam bilan yozdi.",
+        "Buvim bilan bog'da o'tirdik.",
+        "Do'stim bilan suhbatlashdim.",
+        "Akam bilan bozorga bordik."
+      ],
+      "answer": 0,
+      "explanation": "«Qalam bilan yozdi» — harakat qalam vositasida bajarilgan; qolganlarida «bilan» birgalik ma'nosini bildiradi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «uchun» ko'makchisi maqsad ma'nosini ifodalagan?",
+      "options": [
+        "Yomg'ir yoqqani uchun o'yin to'xtadi.",
+        "Bilim olish uchun kutubxonaga bordi.",
+        "Shovqin qilgani uchun xonadan chiqarildi.",
+        "Kech qolgani uchun tanbeh oldi."
+      ],
+      "answer": 1,
+      "explanation": "«Bilim olish uchun» — harakatning maqsadi; qolgan gaplarda «uchun» sabab ma'nosida (nima sababdan?).",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'makchi gapda qanday vazifani bajaradi?",
+      "options": [
+        "Mustaqil so'zni boshqa so'zga bog'lab, ular orasidagi munosabatni bildiradi",
+        "Gap bo'laklari yoki gaplarni teng huquqli qilib bog'laydi",
+        "So'zlovchining his-hayajonini ifodalaydi",
+        "So'z yoki gapga qo'shimcha ma'no tusi, ta'kid beradi"
+      ],
+      "answer": 0,
+      "explanation": "Ko'makchi o'zidan oldingi mustaqil so'zni boshqa so'zga bog'lab, payt, maqsad, sabab kabi munosabatlarni ifodalaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «bilan» ko'makchi emas, bog'lovchi vazifasida kelgan?",
+      "options": [
+        "U pichoq bilan non kesdi.",
+        "Ota o'g'li bilan dalaga ketdi.",
+        "Ota bilan o'g'il dalaga ketdi.",
+        "Biz poyezd bilan sayohat qildik."
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda «bilan» «va» ma'nosida uyushiq egalarni teng bog'lagan («Ota va o'g'il»), demak bog'lovchi; qolganlarida u vosita yoki birgalik ma'nosidagi ko'makchi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada «qadar» ko'makchisi to'g'ri boshqaruv bilan qo'llangan?",
+      "options": [
+        "kechning qadar",
+        "kechdan qadar",
+        "kechga qadar",
+        "kechni qadar"
+      ],
+      "answer": 2,
+      "explanation": "«Qadar» jo'nalish kelishigidagi so'zni boshqaradi: kechga qadar, tongga qadar.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

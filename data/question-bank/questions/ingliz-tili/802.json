@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 802,
+  "topicName": "Yozish: A review; A memory test. | Exam success: Reviews.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"It's a ______ thriller – I couldn't stop watching until I found out who the killer was.\"",
+      "options": [
+        "flawed",
+        "low-budget",
+        "gripping",
+        "disjointed"
+      ],
+      "answer": 2,
+      "explanation": "\"Gripping\" — shunchalik qiziqarliki, oxirigacha ko'rmasdan to'xtab bo'lmaydi.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The film completely ______ – it earned less than half of what it cost to make.\"",
+      "options": [
+        "bombed",
+        "grossed",
+        "unfolded",
+        "hit the big screen"
+      ],
+      "answer": 0,
+      "explanation": "\"(The film) bombed\" — film tijoriy jihatdan muvaffaqiyatsiz bo'ldi.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes the plot in the tense normally used in a review?",
+      "options": [
+        "In the film, a young scientist discovers that she can read minds.",
+        "In the film, a young scientist had discovered that she can read minds.",
+        "In the film, a young scientist was discovering that she can read minds.",
+        "In the film, a young scientist has been discovering that she can read minds."
+      ],
+      "answer": 0,
+      "explanation": "Sharhda syujet Present Simple da tasvirlanadi (\"When you describe the plot, use the present simple\").",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A film review follows the four-paragraph plan recommended in the lesson. In which paragraph does this sentence belong?\n'If you enjoy slow, thoughtful dramas, don't miss it – but action fans may find it rather dull.'",
+      "options": [
+        "Paragraph 1 – general information",
+        "Paragraph 2 – the basic plot",
+        "Paragraph 3 – what you liked or didn't like",
+        "Paragraph 4 – your recommendation"
+      ],
+      "answer": 3,
+      "explanation": "Gap o'quvchiga kim filmni ko'rishi/ko'rmasligi kerakligini aytadi — bu tavsiya (4-paragraf). 3-paragrafda esa muallifning o'zi nimani yoqtirgani misollar bilan beriladi.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "hard",
+      "text": "According to the Exam success advice, which sentence would be the best in a review?",
+      "options": [
+        "The acting was good and the film was nice.",
+        "I liked it a lot because it was a really great film.",
+        "The special effects are mind-blowing: the final chase through a collapsing city had the whole audience holding its breath.",
+        "Everyone should see this film because it is a film about life."
+      ],
+      "answer": 2,
+      "explanation": "Maslahat: fikrni aniq bildirish va uni misollar bilan asoslash kerak — faqat C variantida aniq misol bor.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The story is rather ______ – it jumps from one place and time to another with no clear connection.\"",
+      "options": [
+        "light-hearted",
+        "disjointed",
+        "thought-provoking",
+        "up-and-coming"
+      ],
+      "answer": 1,
+      "explanation": "\"Disjointed\" — qismlari bir-biriga bog'lanmagan, uzuq-yuluq.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of adjectives are BOTH negative when used to describe a film?",
+      "options": [
+        "flawed and far-fetched",
+        "gripping and intriguing",
+        "moving and memorable",
+        "disappointing and mesmerising"
+      ],
+      "answer": 0,
+      "explanation": "Flawed (kamchilikli) va far-fetched (ishonib bo'lmaydigan) — ikkalasi ham salbiy; D variantida \"mesmerising\" ijobiy.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Critics ______ the sequel, calling it a lazy copy of the original.\"",
+      "options": [
+        "grossed",
+        "delivered",
+        "unfolded",
+        "panned"
+      ],
+      "answer": 3,
+      "explanation": "\"Critics panned the film\" — tanqidchilar filmni qattiq tanqid qildi.",
+      "source": "Gateway B2+ SB p.41"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence is the word with a prefix used CORRECTLY?",
+      "options": [
+        "Because the actor was miscast, he was perfect for the role.",
+        "The plot is so unpredictable that I guessed the ending in five minutes.",
+        "Once they are stranded on the island, the two rivals slowly become inseparable.",
+        "The film is overblown, with very few special effects and a simple story."
+      ],
+      "answer": 2,
+      "explanation": "Inseparable — ajralmas; boshqalarida ma'no zid: miscast — rolga noto'g'ri tanlangan, unpredictable — oldindan bilib bo'lmaydigan, overblown — haddan tashqari bo'rttirilgan.",
+      "source": "Gateway B2+ SB p.40"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The film ______, earning over $900 million around the world.\"",
+      "options": [
+        "got a lukewarm reception",
+        "was a box-office smash",
+        "was a box-office flop",
+        "bombed"
+      ],
+      "answer": 1,
+      "explanation": "\"A box-office smash\" — katta tijoriy muvaffaqiyat; flop va bombed — muvaffaqiyatsizlik.",
+      "source": "Gateway B2+ SB p.41"
+    }
+  ]
+}

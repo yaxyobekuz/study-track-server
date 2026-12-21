@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 241,
+  "topicName": "Gapirish: Asking for information; Dangerous sports; You and sports. | Exam success: Information exchange.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You want to know when the swimming pool opens. Which question is correct and polite?",
+      "options": [
+        "Could you tell me what time does the pool open?",
+        "Could you tell me what time the pool opens?",
+        "Tell me the time of the pool now.",
+        "When the pool opens, please?"
+      ],
+      "answer": 1,
+      "explanation": "Could you tell me … dan keyin so'z tartibi darak gapdagidek: what time the pool opens.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: How much does a lesson cost?\nB: ___",
+      "options": [
+        "It's at the sports centre.",
+        "On Mondays and Fridays.",
+        "It's £8 an hour.",
+        "For about two hours."
+      ],
+      "answer": 2,
+      "explanation": "How much — narx haqida savol, javob summa bo'lishi kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "B: \"It lasts about an hour and a half.\" What was A's question?",
+      "options": [
+        "How often is the training?",
+        "What time does training start?",
+        "How far is the gym from here?",
+        "How long is the training session?"
+      ],
+      "answer": 3,
+      "explanation": "It lasts … — davomiylik, shuning uchun How long? savoliga javob.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "B: \"Twice a week, on Tuesdays and Fridays.\" What was A's question?",
+      "options": [
+        "How often do you train?",
+        "How long do you train?",
+        "Where do you train?",
+        "Who do you train with?"
+      ],
+      "answer": 0,
+      "explanation": "Twice a week — takroriylik: How often?",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are talking about dangerous sports. Which phrase is correct for giving your opinion?",
+      "options": [
+        "In my opinion, skydiving are too dangerous.",
+        "On my opinion, skydiving is too dangerous.",
+        "In my opinion, skydiving is too dangerous.",
+        "I am agree skydiving is too dangerous."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri ibora In my opinion; skydiving birlik — is; 'I am agree' xato (I agree).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't hear the price. What do you say?",
+      "options": [
+        "What you said?",
+        "Repeat it now!",
+        "Sorry, could you repeating that?",
+        "Sorry, could you repeat that, please?"
+      ],
+      "answer": 3,
+      "explanation": "Xushmuomala qayta so'rash: Sorry, could you repeat that, please? (could + fe'lning sof shakli).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Information exchange. Your partner asks: \"What time does the climbing course start?\" Your card says: Climbing course — starts 10 am, Saturdays. What is the best answer?",
+      "options": [
+        "It starts at ten o'clock on Saturdays.",
+        "It starts on ten o'clock at Saturdays.",
+        "Yes, it does. It starts.",
+        "It's on Saturday at the sports centre."
+      ],
+      "answer": 0,
+      "explanation": "Vaqt bilan at, hafta kunlari bilan on; savol vaqt haqida, joy haqida emas.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is NOT correct?",
+      "options": [
+        "Do I need to bring my own equipment?",
+        "How much costs a lesson?",
+        "Is there a discount for students?",
+        "What time does it finish?"
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri shakl: How much does a lesson cost? — present simple so'roqda does yordamchi fe'li kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do you like extreme sports?\nB: ___ (Choose the best answer for a speaking exam.)",
+      "options": [
+        "Yes.",
+        "No, I don't like.",
+        "I am liking it very much.",
+        "Not really. I prefer team sports like basketball — they're fun and safer."
+      ],
+      "answer": 3,
+      "explanation": "Imtihonda javobni sabab bilan kengaytirish kerak; 'I don't like' to'ldiruvchisiz, 'am liking' esa xato.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Why do people do dangerous sports like cliff-diving?\nB: ___",
+      "options": [
+        "Because it's very boring and safe.",
+        "Because they can't swim at all.",
+        "I think they enjoy the excitement.",
+        "Yes, they do it every day."
+      ],
+      "answer": 2,
+      "explanation": "Why savoliga mantiqiy sabab kerak: hayajon (excitement); 'Yes, they do' why ga javob emas.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Speaking)"
+    }
+  ]
+}

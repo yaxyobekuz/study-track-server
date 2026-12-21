@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 601,
+  "topicName": "Citizenship: Considering social issues.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "People who work without pay to help their community are called ___.",
+      "options": [
+        "employees",
+        "candidates",
+        "volunteers",
+        "residents"
+      ],
+      "answer": 2,
+      "explanation": "Volunteer — haq olmasdan ixtiyoriy yordam beruvchi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Collecting signatures to ask the council to build a safe cycle lane is called starting a ___.",
+      "options": [
+        "petition",
+        "manifesto",
+        "referendum",
+        "debate"
+      ],
+      "answer": 0,
+      "explanation": "Petition — talab bilan rasmiylarga yuboriladigan imzolar to'plami.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your group wants to tackle a social issue in your area. What is the most useful first step?",
+      "options": [
+        "Choose a solution before discussing the problem",
+        "Find out more about the problem and who it affects",
+        "Post angry comments about the council online",
+        "Wait until somebody else starts a project first"
+      ],
+      "answer": 1,
+      "explanation": "Ijtimoiy muammoni hal qilishdan oldin uni o'rganish va kimga ta'sir qilishini aniqlash kerak.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The aim of the campaign is to ___ awareness of loneliness among elderly people.\"",
+      "options": [
+        "rise",
+        "arise",
+        "reach",
+        "raise"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma — raise awareness; rise o'timsiz fe'l, to'ldiruvchi olmaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which action deals most directly with the problem of litter in a local park?",
+      "options": [
+        "starting a new football team for local children",
+        "writing a poem about the beauty of the park",
+        "asking people to walk their dogs in the park",
+        "organising a clean-up and asking for more bins"
+      ],
+      "answer": 3,
+      "explanation": "Axlat muammosiga bevosita yechim — tozalash va qo'shimcha axlat qutilari.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Unemployment\" describes a situation in which ___.",
+      "options": [
+        "people work far too many hours every week",
+        "workers earn more money than they need",
+        "people who want to work cannot find a job",
+        "people choose not to work at all"
+      ],
+      "answer": 2,
+      "explanation": "Unemployment — ishlashni xohlagan, lekin ish topa olmagan odamlar holati.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives the most balanced view of a social issue?",
+      "options": [
+        "A curfew might reduce crime, but it could be unfair to young people who do nothing wrong.",
+        "A curfew is the only solution and anyone who disagrees is wrong.",
+        "Young people cause all the crime, so they should stay at home.",
+        "Crime is not a problem at all, so the council should do nothing."
+      ],
+      "answer": 0,
+      "explanation": "Muvozanatli fikr ikkala tomonni — foyda va kamchilikni — ko'rsatadi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these is a CAUSE of homelessness rather than an effect of it?",
+      "options": [
+        "sleeping in parks or shop doorways at night",
+        "losing a job and being unable to pay the rent",
+        "having poor health because of the cold",
+        "finding it hard to get a job without an address"
+      ],
+      "answer": 1,
+      "explanation": "Ishdan ayrilib ijara to'lay olmaslik uysizlikka olib keladi; qolganlari uysizlik oqibatlari.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is most appropriate in a letter to the local council about a social issue?",
+      "options": [
+        "Hey guys, you really need to sort out the old people thing.",
+        "You never do anything, so we are not going to ask nicely.",
+        "Old people are bored, which is totally your fault, obviously.",
+        "We would like to suggest a weekly club for elderly residents."
+      ],
+      "answer": 3,
+      "explanation": "Kengashga xat rasmiy va konstruktiv bo'lishi kerak: \"We would like to propose...\"",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your class can fund only one community project. Which argument is the strongest reason for choosing a project?",
+      "options": [
+        "It is the easiest project, so we won't need to plan.",
+        "Our best friend suggested it first, so it must be good.",
+        "It helps the most people and can continue after we finish.",
+        "It will make our class famous on social media quickly."
+      ],
+      "answer": 2,
+      "explanation": "Eng kuchli dalil — loyihaning ko'p odamga foydasi va uzoq muddatli ta'siri.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

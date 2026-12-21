@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 368,
+  "topicName": "Yozish: A blog post; A questionnaire. | Exam success: Knowing evaluation criteria.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which title is best for a blog post about finding a lost dog?",
+      "options": [
+        "The day I became a pet detective!",
+        "Report No. 47: animal recovery",
+        "Dear Sir, about my dog",
+        "Conclusion: the dog problem"
+      ],
+      "answer": 0,
+      "explanation": "Blog sarlavhasi qiziqarli va shaxsiy bo'ladi; qolganlari rasmiy hisobot yoki xat uslubi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence fits a blog post best?",
+      "options": [
+        "The following report describes a recent incident.",
+        "Have you ever found something valuable? Well, I have!",
+        "I am writing to complain about your service.",
+        "Yours faithfully, Thomas Green, Manager"
+      ],
+      "answer": 1,
+      "explanation": "Blog o'quvchiga savol bilan murojaat qiladi, norasmiy ohangda.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is grammatically correct in a questionnaire about honesty?",
+      "options": [
+        "How often you tell lies?",
+        "How often tell you lies?",
+        "How often do you tell lies?",
+        "How often do you telling lies?"
+      ],
+      "answer": 2,
+      "explanation": "So'roq gap: 'How often do you + fe'l': 'How often do you tell lies?'. Boshqa variantlarda yordamchi fe'l yoki tartib xato.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Exam success: examiners check 'task achievement'. What does this mean?",
+      "options": [
+        "You write as many words as you possibly can.",
+        "You use only very long and complex sentences.",
+        "Your handwriting is neat and beautiful.",
+        "You include all the points the task asks for."
+      ],
+      "answer": 3,
+      "explanation": "Task achievement — topshiriqdagi barcha bandlar bajarilganmi, shuni baholaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Last weekend I ___ my bike outside the library, and when I came back it was gone.\"",
+      "options": [
+        "left",
+        "leave",
+        "leaved",
+        "was leave"
+      ],
+      "answer": 0,
+      "explanation": "Blogda o'tgan voqea past simple bilan: leave – left.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Someone stole my bike. ___, a kind neighbour lent me hers, so I wasn't late for school.\"",
+      "options": [
+        "Unfortunately",
+        "Luckily",
+        "Because",
+        "Although"
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi natija bildiriladi — 'Luckily'; 'Unfortunately' ma'noga zid.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success: to improve the 'range of vocabulary' mark, which version of \"The thief was bad. He took a thing.\" is best?",
+      "options": [
+        "The thief was very, very bad. He took a thing.",
+        "The thief was bad. He took a bad thing from me.",
+        "The thief was ruthless. He snatched my phone.",
+        "The thief, bad. He took one thing from me."
+      ],
+      "answer": 2,
+      "explanation": "Aniq va xilma-xil so'zlar ('ruthless', 'snatched') lug'at boyligini ko'rsatadi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which set of answer options is best for the questionnaire item \"How often do you see people break rules at school?\"",
+      "options": [
+        "Yes / No / Maybe / I don't know",
+        "Good / Bad / Very bad / Terrible",
+        "Monday / Tuesday / Friday / Sunday",
+        "Never / Sometimes / Often / Always"
+      ],
+      "answer": 3,
+      "explanation": "'How often' savoliga chastota so'zlari mos keladi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Task: a blog post of 80–100 words with THREE points. A student writes 98 words, covers two points, and makes no grammar mistakes. What is the main problem?",
+      "options": [
+        "One required point is missing.",
+        "The blog post is too short.",
+        "There are too many points.",
+        "The grammar is too simple."
+      ],
+      "answer": 0,
+      "explanation": "So'z soni mos, grammatika to'g'ri, lekin bitta majburiy band yo'q — task achievement pasayadi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would lose marks for 'accuracy'?",
+      "options": [
+        "I didn't see the thief's face.",
+        "I didn't saw the thief's face.",
+        "Nobody saw the thief's face.",
+        "The thief hid his face from me."
+      ],
+      "answer": 1,
+      "explanation": "'Didn't' dan keyin fe'l asosiy shaklda bo'lishi kerak: didn't see.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

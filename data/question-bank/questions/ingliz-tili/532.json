@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 532,
+  "topicName": "Physical well-being: Preparing food.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the most important thing to do before you start preparing food?",
+      "options": [
+        "Put all the ingredients in the fridge.",
+        "Turn the oven on to the highest heat.",
+        "Taste every ingredient with your fingers.",
+        "Wash your hands with soap and warm water."
+      ],
+      "answer": 3,
+      "explanation": "Gigiyena qoidasi: ovqat tayyorlashdan oldin qo'lni sovun bilan yuvish kerak.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ the onion into very small pieces with a sharp knife.\"",
+      "options": [
+        "Peel",
+        "Chop",
+        "Grate",
+        "Stir"
+      ],
+      "answer": 1,
+      "explanation": "Pichoq bilan mayda bo'laklarga to'g'rash – chop; peel – po'stini artish, grate – qirg'ichdan o'tkazish, stir – aralashtirish.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You use a ___ to remove the skin from a potato.",
+      "options": [
+        "grater",
+        "whisk",
+        "peeler",
+        "colander"
+      ],
+      "answer": 2,
+      "explanation": "Peeler – po'st artgich; grater – qirg'ich, whisk – ko'pirtirgich, colander – suzgich.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ the eggs quickly with a fork until the yolks and whites are mixed.\"",
+      "options": [
+        "Beat",
+        "Slice",
+        "Roast",
+        "Drain"
+      ],
+      "answer": 0,
+      "explanation": "Tuxumni vilka bilan tez aralashtirish – beat; slice – yupqa kesish, roast – pechda qovurish, drain – suvini to'kish.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why should you use a different chopping board for raw meat and for vegetables?",
+      "options": [
+        "to make the vegetables taste sweeter",
+        "because meat needs a bigger board",
+        "so the knife stays sharp for longer",
+        "to stop bacteria spreading from the meat"
+      ],
+      "answer": 3,
+      "explanation": "Xom go'shtdagi bakteriyalar sabzavotlarga o'tmasligi uchun alohida taxta ishlatiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ some cheese and sprinkle it over the hot pasta.\"",
+      "options": [
+        "Grate",
+        "Peel",
+        "Boil",
+        "Whisk"
+      ],
+      "answer": 0,
+      "explanation": "Pishloqni qirg'ichdan o'tkazib sepiladi – grate.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of kitchen advice is UNSAFE?",
+      "options": [
+        "Keep raw meat on the bottom shelf of the fridge.",
+        "Leave cooked rice out overnight and eat it cold the next day.",
+        "Turn pan handles away from the edge of the cooker.",
+        "Wipe up any liquid you spill on the floor immediately."
+      ],
+      "answer": 1,
+      "explanation": "Pishgan guruchni xona haroratida tun bo'yi qoldirish bakteriya ko'payishiga olib keladi; qolganlari xavfsizlik qoidalari.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Bring the soup to the boil, then ___ for twenty minutes so it cooks gently.\"",
+      "options": [
+        "turn up the heat and fry it",
+        "put it in the oven to roast",
+        "reduce the heat and simmer it",
+        "put it in the freezer to cool"
+      ],
+      "answer": 2,
+      "explanation": "Qaynagandan keyin olovni pasaytirib sekin qaynatish – simmer; 'gently' shuni talab qiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which cooking method usually adds the LEAST fat to food?",
+      "options": [
+        "deep-frying",
+        "steaming",
+        "frying in butter",
+        "roasting in oil"
+      ],
+      "answer": 1,
+      "explanation": "Bug'da pishirishda yog' ishlatilmaydi; qolgan usullarda yog'/moy qo'shiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which order of steps is the most logical for making scrambled eggs?",
+      "options": [
+        "crack the eggs into a bowl → beat them → pour into a hot pan → stir gently until cooked",
+        "pour into a hot pan → crack the eggs into a bowl → stir gently → beat them",
+        "beat them → crack the eggs into a bowl → stir gently → pour into a hot pan",
+        "stir gently → pour into a hot pan → beat them → crack the eggs into a bowl"
+      ],
+      "answer": 0,
+      "explanation": "Avval tuxum chaqiladi, aralashtiriladi, keyin issiq tovaga quyilib, pishguncha sekin aralashtiriladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

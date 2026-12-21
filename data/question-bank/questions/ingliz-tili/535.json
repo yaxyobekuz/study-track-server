@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 535,
+  "topicName": "Gapirish: Negotiating; World food problems; Future predictions. | Exam success: Negotiating.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used to make a suggestion in a discussion?",
+      "options": [
+        "I see what you mean, but it's expensive.",
+        "Exactly, that's just what I think.",
+        "Why don't we start a school food bank?",
+        "So, we've agreed on the food bank."
+      ],
+      "answer": 2,
+      "explanation": "'Why don't we ...?' – taklif kiritish iborasi; qolganlari e'tiroz, rozilik va xulosa uchun.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most polite way to disagree with your partner?",
+      "options": [
+        "That's a good point, but I'm not sure it would work.",
+        "No. That idea is completely wrong, and it would never work.",
+        "You don't know what you're talking about.",
+        "Whatever. Let's just do my idea."
+      ],
+      "answer": 0,
+      "explanation": "Xushmuomala e'tiroz: avval sherik fikrini tan olib, keyin 'but' bilan o'z shubhasini aytish.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used to reach a final decision at the end of a negotiation?",
+      "options": [
+        "What do you think about the garden?",
+        "Another possibility is a cookery club.",
+        "I'm not sure I agree with you there.",
+        "So, shall we go for the vegetable garden, then?"
+      ],
+      "answer": 3,
+      "explanation": "'So, shall we go for ..., then?' – muhokamani yakunlab, qarorga kelish iborasi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"When people don't get enough healthy food for a long time, they can suffer from ___.\"",
+      "options": [
+        "obesity",
+        "malnutrition",
+        "an allergy",
+        "a diet"
+      ],
+      "answer": 1,
+      "explanation": "Uzoq vaqt yetarli to'yimli ovqat yemaslik – malnutrition (to'yib ovqatlanmaslik).",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence expresses the LEAST certainty about the future?",
+      "options": [
+        "Food prices will definitely fall next year.",
+        "Food prices might fall, but I'm not sure.",
+        "I'm certain that food prices will fall.",
+        "Food prices are bound to fall soon."
+      ],
+      "answer": 1,
+      "explanation": "'Might' va 'I'm not sure' – past ishonch; definitely, certain, bound to – kuchli ishonch.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase invites your partner to give their opinion?",
+      "options": [
+        "Let me finish what I'm saying.",
+        "I'd like to start by saying this.",
+        "That's exactly my point.",
+        "What's your view on this idea?"
+      ],
+      "answer": 3,
+      "explanation": "'What's your view on ...?' – sherigingizning fikrini so'rash iborasi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an exam negotiating task with a partner, what is the best strategy?",
+      "options": [
+        "Discuss the options, react to your partner's ideas and try to agree.",
+        "Talk for as long as possible and don't let your partner speak.",
+        "Agree immediately with the very first suggestion your partner makes.",
+        "Describe each picture in detail without giving any opinion."
+      ],
+      "answer": 0,
+      "explanation": "Negotiating topshirig'ida variantlarni muhokama qilish, sherikka javob berish va birgalikda qarorga kelish baholanadi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best response for B.\nA: I think we should spend the money on new cookers.\nB: ___\nA: OK, so maybe we could do both – buy one cooker and start a small garden.",
+      "options": [
+        "Yes, I completely agree – cookers are the best option.",
+        "Great, let's decide on cookers, then.",
+        "Mm, I'm not so sure. Wouldn't a garden help more students?",
+        "Sorry, could you speak a bit louder, please? I can't hear you."
+      ],
+      "answer": 2,
+      "explanation": "A ning keyingi murosa taklifi B boshqa variant (garden) taklif qilganini ko'rsatadi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is used to offer a compromise?",
+      "options": [
+        "That's out of the question.",
+        "I totally disagree with that.",
+        "You're absolutely right.",
+        "What if we combined both ideas?"
+      ],
+      "answer": 3,
+      "explanation": "'What if we combined both ideas?' – ikki fikrni birlashtirib murosa taklif qilish.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which response disagrees politely AND gives a reason?",
+      "options": [
+        "I see your point, but a garden would take months to grow anything.",
+        "I don't agree with you at all about the garden idea.",
+        "That's a terrible idea, to be honest, and I won't support it.",
+        "Yes, and it would be quite cheap, too."
+      ],
+      "answer": 0,
+      "explanation": "Faqat shu javobda xushmuomala e'tiroz ('I see your point, but') va sabab bor; oxirgisi rozilik.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

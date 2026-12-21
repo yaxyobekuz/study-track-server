@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 453,
+  "topicName": "Erica Meltzer Grammar: Ch 4 Sentence Structure & Clause Linkage",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The Great Barrier Reef, which stretches for more than 2,300 kilometers along the northeastern coast of Australia, ______ visible from space.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "is",
+        "being",
+        "that is",
+        "and is"
+      ],
+      "answer": 0,
+      "explanation": "Asosiy ega \"The Great Barrier Reef\" ga kesim kerak; \"which ...\" qo'shimcha ergash gap. \"being\" va \"that is\" gapni to'liqsiz (fragment) qiladi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Although the bridge was completed in ______ still carries more than 100,000 vehicles every day.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "1937. It",
+        "1937, and it",
+        "1937, it",
+        "1937 and it"
+      ],
+      "answer": 2,
+      "explanation": "\"Although ...\" ergash gap, undan keyin vergul va mustaqil bosh gap keladi. Nuqta qo'yilsa, \"Although ...\" qismi fragment bo'ladi; \"and\" ortiqcha bog'lovchi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The research team collected water samples from twelve lakes in northern Canada. ______ that the average temperature of the lakes had risen measurably over two decades.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Finding",
+        "They found",
+        "Having found",
+        "Which found"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi gapga ega va kesim kerak: \"They found\". Boshqa variantlar egasiz, to'liqsiz gap (fragment) hosil qiladi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Octavia Butler's novel Kindred, ______ in 1979, follows a modern woman who is repeatedly pulled back in time to a plantation in the antebellum South.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it was published",
+        "was published",
+        "and it was published",
+        "published"
+      ],
+      "answer": 3,
+      "explanation": "Vergullar orasida qisqartirilgan sifatdoshli ibora (\"published in 1979\") bo'lishi kerak; to'liq gap yoki yana bir kesim qo'shilsa, gap tuzilishi buziladi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The first public library in the city opened in 1895 ______ a local merchant donated both the land and his personal collection of books.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "because of",
+        "due to",
+        "because",
+        "despite"
+      ],
+      "answer": 2,
+      "explanation": "Keyin to'liq gap (ega + kesim) keladi, shuning uchun bog'lovchi \"because\" kerak. \"because of\", \"due to\", \"despite\" — predlog, ulardan keyin faqat ot keladi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many desert plants store water in thick, waxy ______ allows them to survive for months without rain.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "leaves, a trait that",
+        "leaves, this trait",
+        "leaves, it",
+        "leaves, they"
+      ],
+      "answer": 0,
+      "explanation": "\"a trait that ...\" — avvalgi gapni izohlovchi ot + ergash gap, gap bitta bo'lib qoladi. Qolganlari ikki mustaqil gapni faqat vergul bilan bog'laydi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The documentary, which follows three generations of a fishing family on the coast of Maine and traces the slow decline of the industry that once sustained their town, ______ three national awards in 2021.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "earning",
+        "having earned",
+        "which earned",
+        "earned"
+      ],
+      "answer": 3,
+      "explanation": "Uzun ergash gap (\"which ... town\") tugagach, ega \"The documentary\" ga asosiy kesim kerak: \"earned\". Boshqa variantlarda gap kesimsiz qoladi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Because the city council, after months of heated debate, finally approved funding for the new light-rail ______ construction is expected to begin next spring.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "line.",
+        "line,",
+        "line, so",
+        "line, and"
+      ],
+      "answer": 1,
+      "explanation": "\"Because ...\" ergash gapdan keyin faqat vergul kerak. \"so\" yoki \"and\" qo'shilsa, ikki bog'lovchi (because + so) xatosi; nuqta qo'yilsa — fragment.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The idea that a single gene could strongly influence an animal's lifespan ______ gained support from recent experiments on roundworms.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has",
+        "having",
+        "which has",
+        "that has"
+      ],
+      "answer": 0,
+      "explanation": "Ega \"The idea\", \"that a single gene ... lifespan\" esa uning ichidagi ergash gap. Asosiy kesim sifatida \"has gained\" kerak; \"that has\"/\"which has\" gapni kesimsiz qoldiradi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When it was first proposed in 1912, Alfred Wegener's theory of continental drift was rejected by most ______ could not explain what force might move entire continents.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "geologists, they",
+        "geologists, and who",
+        "geologists, who",
+        "geologists, which"
+      ],
+      "answer": 2,
+      "explanation": "\"who\" ergash gapni \"geologists\" ga bog'laydi. \"they\" — vergul bilan ikki mustaqil gap; \"which\" odamlarga ishlatilmaydi; \"and who\" ortiqcha bog'lovchi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    }
+  ]
+}

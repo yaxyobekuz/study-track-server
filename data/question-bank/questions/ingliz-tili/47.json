@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 47,
+  "topicName": "Internet haqida matn va texnika muammolari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I ___ emails to my friends every day.",
+      "options": [
+        "send",
+        "make",
+        "do",
+        "write on"
+      ],
+      "answer": 0,
+      "explanation": "Birikma (verb + noun): send emails.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb goes with 'the internet'? '___ the internet'",
+      "options": [
+        "swim",
+        "surf",
+        "drive",
+        "walk"
+      ],
+      "answer": 1,
+      "explanation": "Birikma: surf the internet — internetni kezish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the opposite of 'fast' in 'a fast computer'?",
+      "options": [
+        "quick",
+        "old",
+        "slow",
+        "late"
+      ],
+      "answer": 2,
+      "explanation": "fast ning antonimi — slow; quick sinonim.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: My printer doesn't work.\nB: Is it ___? Check the button.",
+      "options": [
+        "switched in",
+        "switched at",
+        "switched up",
+        "switched on"
+      ],
+      "answer": 3,
+      "explanation": "Texnik muammo: Is it switched on? — yoqilganmi?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair are opposites?",
+      "options": [
+        "cheap — expensive",
+        "easy — simple",
+        "big — large",
+        "new — modern"
+      ],
+      "answer": 0,
+      "explanation": "cheap (arzon) va expensive (qimmat) — antonimlar; boshqalari sinonimga yaqin.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Can I ___ this file from the internet?",
+      "options": [
+        "surf",
+        "chat",
+        "download",
+        "click"
+      ],
+      "answer": 2,
+      "explanation": "Internetdan faylni yuklab olish — download a file.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Today millions of people use the internet every day. They send emails, chat with friends and buy things online. But some people think the internet is bad for children because they spend too much time in front of a screen.'\nWhat is the main idea?",
+      "options": [
+        "Everybody thinks the internet is bad for all people.",
+        "People use the internet a lot, but it has some problems.",
+        "Children buy most things online and send many emails.",
+        "Emails and chats are now more popular than the internet."
+      ],
+      "answer": 1,
+      "explanation": "Matn internetning keng ishlatilishi va bir muammosi haqida.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which verb + noun collocation is NOT correct?",
+      "options": [
+        "send a message",
+        "make a website",
+        "do a password",
+        "play a computer game"
+      ],
+      "answer": 2,
+      "explanation": "Parol bilan do ishlatilmaydi (type/enter a password).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is the opposite of 'boring' in 'a boring website'?",
+      "options": [
+        "interested",
+        "bored",
+        "tired",
+        "interesting"
+      ],
+      "answer": 3,
+      "explanation": "boring ning antonimi — interesting; interested odam his-tuyg'usini bildiradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I can't open my emails.\nB: Did you type the right password?\nA: ___",
+      "options": [
+        "Yes, I typed.",
+        "Yes, I did, but it doesn't work.",
+        "Yes, I do, but it didn't work.",
+        "Yes, I was, but it doesn't work."
+      ],
+      "answer": 1,
+      "explanation": "Did bilan savolga Yes, I did; muammo hozir davom etyapti — it doesn't work.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

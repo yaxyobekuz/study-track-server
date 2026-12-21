@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 438,
+  "topicName": "Yozish: A letter of application and CV; A description of transferable skills.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are writing a letter of application but you do not know the name of the person who will read it. Which greeting is most appropriate?",
+      "options": [
+        "Dear Sir or Madam,",
+        "Hi there,",
+        "Dear Friend,",
+        "To my future boss,"
+      ],
+      "answer": 0,
+      "explanation": "Ismi noma'lum qabul qiluvchiga rasmiy xatda 'Dear Sir or Madam,' yoziladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your letter of application begins \"Dear Mr Thompson,\". Which ending is correct?",
+      "options": [
+        "Yours faithfully,",
+        "Yours sincerely,",
+        "Lots of love,",
+        "See you soon, mate,"
+      ],
+      "answer": 1,
+      "explanation": "Ism bilan murojaat qilingan ('Dear Mr Thompson') rasmiy xat 'Yours sincerely' bilan tugaydi; 'Yours faithfully' — 'Dear Sir or Madam' uchun.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What should the first paragraph of a letter of application normally do?",
+      "options": [
+        "Describe your hobbies and free-time activities in detail",
+        "Ask how much money the job pays per hour",
+        "Say which job you are applying for and where you saw it",
+        "List every mark you got at school last year"
+      ],
+      "answer": 2,
+      "explanation": "Birinchi paragrafda xat maqsadi — qaysi lavozimga va e'lon qayerda ko'rilgani aytiladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best opening for a formal letter of application?",
+      "options": [
+        "I'm writing 'cause I really want that camp job you put online.",
+        "Me and my friend want to apply for the job of camp assistant.",
+        "I am writing for applying to the job of assistant in your camp.",
+        "I would like to apply for the position of camp assistant advertised on your website."
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy uslub, to'g'ri grammatika: 'I would like to apply for the position of...'. Qolganlari og'zaki yoki grammatik xato.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In your CV, under which heading would you put: \"Fluent in Spanish; can use video-editing software\"?",
+      "options": [
+        "Personal details",
+        "Skills",
+        "Work experience",
+        "References"
+      ],
+      "answer": 1,
+      "explanation": "Til bilish va dasturlardan foydalanish — ko'nikmalar (Skills) bo'limiga yoziladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the description of a transferable skill: \"Volunteering at the animal shelter made me more ___ — I learnt to stay calm and wait for frightened animals to trust me.\"",
+      "options": [
+        "punctual",
+        "ambitious",
+        "patient",
+        "creative"
+      ],
+      "answer": 2,
+      "explanation": "Xotirjam turib kutish — 'patient' (sabrli) sifatini bildiradi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives the strongest EVIDENCE of a transferable skill in a letter of application?",
+      "options": [
+        "As class rep, I presented students' ideas to the head teacher every month.",
+        "I am a very good communicator and I like people a lot.",
+        "Everyone says I am great with people of all ages.",
+        "Communication is very important in every job today."
+      ],
+      "answer": 0,
+      "explanation": "Kuchli dalil — aniq tajriba misoli; qolganlari faqat da'vo yoki umumiy fikr.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put these paragraphs of a letter of application in the best order:\nA) my experience, qualities and skills\nB) the job I am applying for and why I am writing\nC) my availability for an interview and a polite ending",
+      "options": [
+        "A – B – C",
+        "C – B – A",
+        "B – C – A",
+        "B – A – C"
+      ],
+      "answer": 3,
+      "explanation": "Avval xat maqsadi (B), keyin tajriba va ko'nikmalar (A), oxirida suhbatga tayyorlik va xayrlashuv (C).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence from a letter of application: \"If I ___ the job, I would make sure every child in the group felt safe and included.\"",
+      "options": [
+        "get",
+        "will get",
+        "got",
+        "would get"
+      ],
+      "answer": 2,
+      "explanation": "Second conditional: if + past simple, ... would + fe'l. Shuning uchun 'got'.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would be INAPPROPRIATE in a formal letter of application?",
+      "options": [
+        "I have two years' experience of working with young children.",
+        "I've got loads of experience with kids, so I'd be awesome at this job.",
+        "I am available for an interview at any time next week.",
+        "Please find attached a copy of my CV for your information."
+      ],
+      "answer": 1,
+      "explanation": "'loads of', 'kids', 'awesome' — norasmiy so'zlar; ariza xatida rasmiy uslub kerak.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

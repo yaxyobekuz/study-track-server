@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 476,
+  "topicName": "Tinglash: Wikipedia (video); Internet security.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'Wikipedia was launched in 2001 by Jimmy Wales and Larry Sanger. Today its articles are written by volunteers, not paid journalists.'\nWhich statement is true?",
+      "options": [
+        "Volunteers write the articles.",
+        "Journalists are paid to write it.",
+        "It was launched in 2011.",
+        "Larry Sanger writes it alone."
+      ],
+      "answer": 0,
+      "explanation": "Maqolalarni ko'ngillilar (volunteers) yozadi, pullik jurnalistlar emas.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'Wikipedia doesn't show adverts. It's run by a non-profit organisation and depends on donations from its users.'\nHow is Wikipedia mainly paid for?",
+      "options": [
+        "by advertising",
+        "by donations",
+        "by selling articles",
+        "by charging users"
+      ],
+      "answer": 1,
+      "explanation": "Reklama yo'q; foydalanuvchilar xayriyasi (donations) hisobiga ishlaydi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'Because anyone can edit an article, mistakes sometimes appear, but other users usually correct them quickly.'\nWhat does the speaker suggest?",
+      "options": [
+        "Wikipedia never contains errors.",
+        "Only experts can edit articles.",
+        "Errors don't usually stay long.",
+        "Mistakes are never corrected."
+      ],
+      "answer": 2,
+      "explanation": "Xatolar paydo bo'ladi, lekin tez tuzatiladi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'Hackers often guess passwords using common words, so I always mix letters, numbers and symbols.'\nWhy does the speaker mix characters?",
+      "options": [
+        "to remember it more easily",
+        "because a website forces him",
+        "to share it safely with friends",
+        "to make it harder to guess"
+      ],
+      "answer": 3,
+      "explanation": "Sabab 'so' dan oldin aytilgan: xakerlar oddiy so'zlarni taxmin qiladi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'I nearly lost all my files last year, so now I back up everything to an external hard drive every Friday.'\nHow often does the speaker back up files?",
+      "options": [
+        "every day",
+        "once a week",
+        "once a year",
+        "only after losing files"
+      ],
+      "answer": 1,
+      "explanation": "Every Friday — haftada bir marta.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: 'My antivirus updates automatically, but I still never open attachments from people I don't know.'\nWhat does the speaker avoid doing?",
+      "options": [
+        "updating the antivirus",
+        "sending emails to friends",
+        "opening unknown attachments",
+        "deleting old files"
+      ],
+      "answer": 2,
+      "explanation": "U notanishlardan kelgan ilovalarni ochmaydi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: 'Wikipedia is available in over 300 languages, although the English version has the most articles.'\nWhich of these do we NOT learn from the speaker?",
+      "options": [
+        "that English has the most articles",
+        "that there are 300+ language versions",
+        "that other versions are smaller",
+        "which version is second largest"
+      ],
+      "answer": 3,
+      "explanation": "Ikkinchi o'rindagi til haqida hech narsa aytilmagan — Not Given.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: 'Teachers often tell students not to use Wikipedia, but I think it's a good place to start research, as long as you check the sources at the bottom of the article.'\nWhat is the speaker's opinion?",
+      "options": [
+        "It's useful if you check its sources.",
+        "Students should never use it.",
+        "It is better than any book.",
+        "Teachers are right to ban it."
+      ],
+      "answer": 0,
+      "explanation": "'as long as you check the sources' — manbalarni tekshirsangiz foydali.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: 'The email looked like it came from my bank, but the address was strange and there were spelling mistakes, so I didn't click anything.'\nWhat made the speaker suspicious?",
+      "options": [
+        "the bank's logo and colours",
+        "a phone call from the bank",
+        "the address and the mistakes",
+        "a warning from a friend"
+      ],
+      "answer": 2,
+      "explanation": "G'alati manzil va imlo xatolari shubha uyg'otgan.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: 'People say public Wi-Fi is fine for anything. Well, that's not quite true.'\nWhat is the speaker doing?",
+      "options": [
+        "agreeing completely with others",
+        "politely disagreeing with a view",
+        "explaining how to connect",
+        "asking for the Wi-Fi password"
+      ],
+      "answer": 1,
+      "explanation": "'Well, that's not quite true' — muloyim e'tiroz bildirish iborasi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

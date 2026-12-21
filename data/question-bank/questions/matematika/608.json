@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 608,
+  "topicName": "Test Day Psychology, Anxiety Management & Final Score Maximization",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "On the Digital SAT, incorrect answers are not penalized. A student has 30 seconds left in a Reading and Writing module and two unanswered questions. What is the best strategy?",
+      "options": [
+        "Leave both blank to avoid losing points.",
+        "Use the time to recheck an earlier answer instead.",
+        "Answer the easier question and leave the other blank.",
+        "Select an answer for both questions before time runs out."
+      ],
+      "answer": 3,
+      "explanation": "Noto'g'ri javob uchun ball ayrilmaydi, bo'sh savol esa doim 0 — har savolga javob belgilang.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Each Reading and Writing module of the Digital SAT has 27 questions and a 32-minute time limit. On average, about how many seconds are available per question?",
+      "options": [
+        "About 60",
+        "About 85",
+        "About 71",
+        "About 45"
+      ],
+      "answer": 2,
+      "explanation": "32 · 60 = 1920 s; 1920/27 ≈ 71 soniya.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student narrows a reading question to two choices. One restates the passage's idea but adds the word \"always\"; the other is more modestly worded and fully supported by the text. Which should the student choose?",
+      "options": [
+        "The modest choice, since extreme wording often goes beyond the text",
+        "The \"always\" choice, since stronger claims are usually correct",
+        "Either choice, since both restate the main idea of the passage",
+        "The \"always\" choice, since it repeats more words from the passage"
+      ],
+      "answer": 0,
+      "explanation": "Meltzer qoidasi: \"always/never\" kabi keskin so'zlar ko'pincha matn dalilidan oshib ketadi.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The company announced that ______ quarterly earnings had exceeded analysts' expectations.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it's",
+        "its",
+        "their",
+        "its'"
+      ],
+      "answer": 1,
+      "explanation": "\"The company\" — birlik; egalik \"its\" (it's = it is, its' — mavjud emas).",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "hard",
+      "text": "During the Digital SAT, a student notices that Module 2 of the Reading and Writing section feels much harder than Module 1. What does this most likely indicate?",
+      "options": [
+        "The student did poorly on Module 1 and was routed to an easier module.",
+        "The test is malfunctioning, so the student should stop and restart it.",
+        "The student did well on Module 1 and was routed to the harder second module.",
+        "Module 2 questions do not count toward the student's final score."
+      ],
+      "answer": 2,
+      "explanation": "Test adaptiv: 1-modul yaxshi bajarilsa, 2-modul qiyinroq beriladi — bu yaxshi belgi, vahima kerak emas.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The first draft of the essay was disorganized and repetitive. ______ the final version, revised over several weeks, was praised for its clarity.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "By contrast,",
+        "Similarly,",
+        "Therefore,",
+        "For instance,"
+      ],
+      "answer": 0,
+      "explanation": "Qoralama va yakuniy variant qarama-qarshi qo'yilgan — \"By contrast\".",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The lead author, along with her two graduate assistants, ______ to present the findings at the conference next month.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "plan",
+        "plans",
+        "are planning",
+        "have planned"
+      ],
+      "answer": 1,
+      "explanation": "\"Along with ...\" egani ko'plikka aylantirmaydi; ega — \"The lead author\" (birlik): \"plans\".",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A Digital SAT Math module has 22 questions and a 35-minute time limit. A student spends 4 minutes on a single question. This is about how many times the average time available per question?",
+      "options": [
+        "About 4 times",
+        "About 1.5 times",
+        "About 6 times",
+        "About 2.5 times"
+      ],
+      "answer": 3,
+      "explanation": "O'rtacha 35/22 ≈ 1.59 min; 4/1.59 ≈ 2.5 — bunday savolni belgilab, keyinga o'tish kerak.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The negotiators hoped to ______ the dispute before it escalated into a full strike.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "diffuse",
+        "defuse",
+        "refuse",
+        "infuse"
+      ],
+      "answer": 1,
+      "explanation": "\"Defuse\" — keskinlikni yumshatish; \"diffuse\" — tarqatish (tez-tez adashtiriladigan juftlik).",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student's error log shows that most missed Reading and Writing questions involved choosing an answer that was true according to general knowledge but not stated in the passage. Which adjustment would best address this pattern?",
+      "options": [
+        "Rely more heavily on outside knowledge of the topic.",
+        "Read only the question and skip the passage itself.",
+        "Confirm that each chosen answer is directly supported by the text.",
+        "Choose the answer with the most sophisticated vocabulary."
+      ],
+      "answer": 2,
+      "explanation": "SAT javobi faqat matn dalili bilan tasdiqlanadi; tashqi bilim — tipik tuzoq.",
+      "source": "Erica Meltzer Verbal, Test Day Strategy"
+    }
+  ]
+}

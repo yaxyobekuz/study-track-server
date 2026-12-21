@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 566,
+  "topicName": "3-Chorak Geometry, Trig & Meltzer Review",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a 30°-60°-90° triangle, the hypotenuse has length 14. What is the length of the side opposite the 60° angle?",
+      "options": [
+        "7",
+        "14√3",
+        "7√3",
+        "7√2"
+      ],
+      "answer": 2,
+      "explanation": "30-60-90 da tomonlar x : x√3 : 2x; 2x = 14, x = 7, 60° qarshisidagi tomon 7√3.",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A circle has radius 9. What is the length of an arc of the circle intercepted by a central angle of 2π/3 radians?",
+      "options": [
+        "6π",
+        "27π",
+        "3π",
+        "18π"
+      ],
+      "answer": 0,
+      "explanation": "Yoy uzunligi s = rθ = 9 · 2π/3 = 6π (27π — sektor yuzi).",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the value of cos(3π/4)?",
+      "options": [
+        "√2/2",
+        "−1/2",
+        "−√3/2",
+        "−√2/2"
+      ],
+      "answer": 3,
+      "explanation": "3π/4 = 135°, II chorak; bazaviy burchak 45°, kosinus manfiy: −√2/2.",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The expedition's findings were published in ______ they revealed that the glacier had retreated nearly two kilometers in fifty years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "1911,",
+        "1911;",
+        "1911",
+        "1911, and,"
+      ],
+      "answer": 1,
+      "explanation": "Ikkita mustaqil gap (\"findings were published\" va \"they revealed\") nuqtali vergul bilan ajratiladi; faqat vergul — comma splice.",
+      "source": "Erica Meltzer Verbal, Grammar Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The museum's new wing will house three permanent ______ textiles, ceramics, and early photographs.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "collections;",
+        "collections, which",
+        "collections that",
+        "collections:"
+      ],
+      "answer": 3,
+      "explanation": "To'liq gapdan keyin ro'yxat ikki nuqta bilan kiritiladi; nuqtali vergul ortidan to'liq gap kelishi kerak.",
+      "source": "Erica Meltzer Verbal, Grammar Review"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the xy-plane, the graph of x^2 + y^2 − 4y = 12 is a circle. What is the diameter of the circle?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "2√3"
+      ],
+      "answer": 1,
+      "explanation": "x^2 + (y − 2)^2 = 12 + 4 = 16, r = 4, diametr 8.",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If sin θ = −1/2 and π < θ < 3π/2, what is the value of tan θ?",
+      "options": [
+        "√3/3",
+        "−√3/3",
+        "√3",
+        "−√3"
+      ],
+      "answer": 0,
+      "explanation": "θ = 7π/6 (III chorak), tan θ = sin/cos = (−1/2)/(−√3/2) = 1/√3 = √3/3; III chorakda tangens musbat.",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A square is inscribed in a circle of radius 5. What is the area of the square?",
+      "options": [
+        "25",
+        "100",
+        "50",
+        "25√2"
+      ],
+      "answer": 2,
+      "explanation": "Kvadrat diagonali = diametr = 10; tomoni 10/√2 = 5√2, yuzasi 50.",
+      "source": "College Panda Math, Ch 20–23 Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unlike the novel's first edition, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the author's daughter wrote a preface for the second edition.",
+        "a preface by the author's daughter appears in the second edition.",
+        "the second edition includes a preface by the author's daughter.",
+        "there is a preface written by the author's daughter in the second."
+      ],
+      "answer": 2,
+      "explanation": "Birinchi nashr faqat ikkinchi nashr bilan solishtiriladi, shuning uchun vergul ortidan \"the second edition\" turishi kerak.",
+      "source": "Erica Meltzer Verbal, Grammar Review"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The bridge's chief designer—an engineer who had never before worked on a suspension ______ completed the project two months ahead of schedule.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "structure,",
+        "structure",
+        "structure;",
+        "structure—"
+      ],
+      "answer": 3,
+      "explanation": "Qo'shimcha bo'lak tire bilan boshlangan, shuning uchun u ham tire bilan yopiladi.",
+      "source": "Erica Meltzer Verbal, Grammar Review"
+    }
+  ]
+}

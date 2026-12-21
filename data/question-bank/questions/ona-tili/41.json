@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 41,
+  "topicName": "Tartib, taqsim, jamlovchi sonlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda tartib son qo'shimchasi noto'g'ri qo'shilgan?",
+      "options": [
+        "oltiinchi",
+        "to'rtinchi",
+        "yettinchi",
+        "o'ninchi"
+      ],
+      "answer": 0,
+      "explanation": "Unli bilan tugagan songa -nchi qo'shiladi: olti + -nchi = oltinchi; 'oltiinchi' xato.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Arab raqami bilan yozilgan tartib son qaysi qatorda to'g'ri berilgan?",
+      "options": [
+        "5-nchi sinf",
+        "5-sinf",
+        "5 inchi sinf",
+        "5nchi sinf"
+      ],
+      "answer": 1,
+      "explanation": "Tartib son arab raqami bilan yozilganda -nchi o'rniga chiziqcha qo'yiladi: 5-sinf.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda tartib sonlarning yozilishida xato yo'q?",
+      "options": [
+        "XXI-asr, 8-mart, 3-mavzu",
+        "XXI asr, 8-nchi mart, 3-mavzu",
+        "XXI asr, 8-mart, 3-mavzu",
+        "XXI asr, 8-mart, 3 mavzu"
+      ],
+      "answer": 2,
+      "explanation": "Rim raqamidan keyin chiziqcha va qo'shimcha qo'yilmaydi, arab raqamidan keyin esa chiziqcha qo'yiladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda taqsim son qatnashgan?",
+      "options": [
+        "Ikkinchi qavatda kutubxona bor.",
+        "Ikkovlari maktabga birga ketishdi.",
+        "Ikki do'st uzoq suhbatlashdi.",
+        "Bolalarga ikkitadan olma berildi."
+      ],
+      "answer": 3,
+      "explanation": "'Ikkitadan' -tadan qo'shimchasi bilan hosil bo'lib, predmetning teng bo'linishini bildiradi — taqsim son.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jamlovchi son hosil qiluvchi qo'shimchalar qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "-tadan, -ala",
+        "-inchi, -ov",
+        "-ov, -ala",
+        "-ta, -ov"
+      ],
+      "answer": 2,
+      "explanation": "Jamlovchi sonlar -ov (ikkov, uchov) va -ala (ikkala, uchala) qo'shimchalari bilan hosil bo'ladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda tartib, taqsim va jamlovchi sonlar aynan shu ketma-ketlikda berilgan?",
+      "options": [
+        "beshtadan, to'rtinchi, ikkala",
+        "to'rtinchi, ikkala, beshtadan",
+        "ikkala, beshtadan, to'rtinchi",
+        "to'rtinchi, beshtadan, ikkala"
+      ],
+      "answer": 3,
+      "explanation": "To'rtinchi — tartib (-inchi), beshtadan — taqsim (-tadan), ikkala — jamlovchi (-ala).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Oltovimiz' so'zining tarkibi qaysi qatorda to'g'ri ko'rsatilgan?",
+      "options": [
+        "olti + -ov (jamlovchi son) + -imiz (egalik)",
+        "olti + -ov (taqsim son) + -imiz (egalik)",
+        "olti + -ovi (tartib son) + -miz (egalik)",
+        "olti + -ov (jamlovchi son) + -imiz (kelishik)"
+      ],
+      "answer": 0,
+      "explanation": "Olti + -ov = oltov (jamlovchi son), unga I shaxs ko'plik egalik qo'shimchasi -imiz qo'shilgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Taqsim son qanday ma'noni bildiradi?",
+      "options": [
+        "predmetlarning sanoqdagi o'rnini",
+        "predmetlarning teng miqdorda bo'linishini",
+        "predmetlarni bir butun guruh sifatida",
+        "predmetning taxminiy miqdorini"
+      ],
+      "answer": 1,
+      "explanation": "Taqsim son (beshtadan, o'ntadan) miqdorning teng bo'lib berilishini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -dan qo'shimchasi taqsim son tarkibida kelgan?",
+      "options": [
+        "Har bir o'quvchiga beshtadan qalam tarqatildi.",
+        "Beshinchi sinfdan uch o'quvchi keldi.",
+        "Uchovidan biri bayramga qolmadi.",
+        "Ikki kundan beri yomg'ir yog'yapti."
+      ],
+      "answer": 0,
+      "explanation": "'Beshtadan'da -tadan taqsim son qo'shimchasi; boshqa gaplarda -dan chiqish kelishigi qo'shimchasi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda jamlovchi son egalik qo'shimchasi bilan kelib, ega vazifasini bajargan?",
+      "options": [
+        "Ikkala qo'lida ham sumka bor edi.",
+        "Ikkinchisi sinfdan chiqib ketdi.",
+        "Ikkitadan olmani savatga soldik.",
+        "Ikkalasi ham imtihondan yaxshi o'tdi."
+      ],
+      "answer": 3,
+      "explanation": "'Ikkalasi' — jamlovchi son + egalik, gapda ega; 'ikkala qo'li'da aniqlovchi, 'ikkinchisi' esa tartib son.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

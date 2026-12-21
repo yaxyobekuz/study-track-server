@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 116,
+  "topicName": "Qo'shma gapdagi tinish belgilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi bog'langan qo'shma gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Kun isib ketdi, ammo shamol hamon sovuq edi.",
+        "Kun isib ketdi ammo, shamol hamon sovuq edi.",
+        "Kun isib ketdi; ammo, shamol hamon sovuq edi.",
+        "Kun isib ketdi: ammo shamol hamon sovuq edi."
+      ],
+      "answer": 0,
+      "explanation": "Zidlov bog'lovchisi (ammo, lekin, biroq) bilan bog'langan qo'shma gap qismlari orasida vergul bog'lovchidan oldin qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qo'shma gapda vergul ortiqcha qo'yilgan?",
+      "options": [
+        "Qo'ng'iroq chalindi, biroq o'qituvchi kechikdi.",
+        "Qo'ng'iroq chalindi, va o'quvchilar sinfga kirishdi.",
+        "Goh yomg'ir yog'adi, goh quyosh charaqlaydi.",
+        "Qo'ng'iroq chalindi, lekin hech kim o'rnidan turmadi."
+      ],
+      "answer": 1,
+      "explanation": "Qismlari «va» biriktiruv bog'lovchisi bilan bog'langan qo'shma gapda qismlar orasiga vergul qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi ergash gapli qo'shma gapda vergul to'g'ri qo'yilgan?",
+      "options": [
+        "Agar, ertaga havo ochiq bo'lsa tog'ga chiqamiz.",
+        "Agar ertaga havo ochiq, bo'lsa tog'ga chiqamiz.",
+        "Agar ertaga havo ochiq bo'lsa, tog'ga chiqamiz.",
+        "Agar ertaga havo ochiq bo'lsa tog'ga, chiqamiz."
+      ],
+      "answer": 2,
+      "explanation": "Shart ergash gap bosh gapdan vergul bilan ajratiladi: vergul ergash gap kesimi (bo'lsa) dan keyin qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "-ki bog'lovchisi yordamida tuzilgan qaysi qo'shma gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Shuni unutmagin, ki vaqt qaytib kelmaydi.",
+        "Shuni unutmaginki vaqt, qaytib kelmaydi.",
+        "Shuni, unutmaginki vaqt qaytib kelmaydi.",
+        "Shuni unutmaginki, vaqt qaytib kelmaydi."
+      ],
+      "answer": 3,
+      "explanation": "-ki bosh gap kesimiga qo'shib yoziladi, vergul esa -ki dan keyin, ergash gap oldidan qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi bog'lovchisiz qo'shma gapda ikki nuqta to'g'ri qo'llangan?",
+      "options": [
+        "Quyosh botdi: va atrofga qorong'i tushdi.",
+        "Hamma xursand edi: imtihonlar muvaffaqiyatli tugadi.",
+        "Kim ko'p o'qisa: u ko'p biladi.",
+        "Kitobni o'qidim: ammo oxirini tushunmadim."
+      ],
+      "answer": 1,
+      "explanation": "Bog'lovchisiz qo'shma gapda ikkinchi qism birinchisining sababini yoki izohini bildirsa, ikki nuqta qo'yiladi; bog'lovchi yoki nisbiy so'z bor gaplarda ikki nuqta qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi to'siqsiz ergash gapli qo'shma gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Garchi, charchagan bo'lsa ham u ishni oxiriga yetkazdi.",
+        "Garchi charchagan bo'lsa, ham u ishni oxiriga yetkazdi.",
+        "Garchi charchagan bo'lsa ham, u ishni oxiriga yetkazdi.",
+        "Garchi charchagan bo'lsa ham u, ishni oxiriga yetkazdi."
+      ],
+      "answer": 2,
+      "explanation": "To'siqsiz ergash gap (garchi ... bo'lsa ham) bosh gapdan vergul bilan ajratiladi; vergul ergash gap kesimidan, ya'ni «bo'lsa ham» dan keyin qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi murakkab qo'shma gapda tinish belgilari to'liq to'g'ri qo'yilgan?",
+      "options": [
+        "Qor erisa daryolar to'lib oqadi, lekin, bu yil qor kam yog'di.",
+        "Qor erisa, daryolar to'lib oqadi lekin bu yil qor kam yog'di.",
+        "Qor, erisa daryolar to'lib oqadi; lekin bu yil qor kam yog'di.",
+        "Qor erisa, daryolar to'lib oqadi, lekin bu yil qor kam yog'di."
+      ],
+      "answer": 3,
+      "explanation": "Shart ergash gap (Qor erisa) vergul bilan ajratiladi, zidlov bog'lovchisi «lekin» dan oldin ham vergul qo'yiladi, undan keyin esa qo'yilmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kim vaqtini qadrlasa (1) u ko'p narsaga ulguradi (2) chunki uning har daqiqasi rejalashtirilgan.» Raqamlar o'rniga qaysi belgilar qo'yiladi?",
+      "options": [
+        "(1) vergul; (2) vergul",
+        "(1) tire; (2) vergul",
+        "(1) vergul; (2) nuqtali vergul",
+        "(1) belgi qo'yilmaydi; (2) vergul"
+      ],
+      "answer": 0,
+      "explanation": "Nisbiy so'zli ergash gap (Kim ... qadrlasa) bosh gapdan vergul bilan ajratiladi; «chunki» bilan boshlangan sabab ergash gap oldidan ham vergul qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qo'shma gapda tinish belgisi xato qo'yilgan?",
+      "options": [
+        "Dam shamol esadi, dam tinchlanadi.",
+        "Kitobni o'qib chiqdim, lekin mazmunini to'liq tushunmadim.",
+        "Yo sen kel yo, men boray.",
+        "Ma'lum bo'ldiki, yig'ilish ertaga o'tkaziladi."
+      ],
+      "answer": 2,
+      "explanation": "Takroriy bog'lovchi (yo ... yo) bilan bog'langan qismlarda vergul ikkinchi bog'lovchidan oldin qo'yiladi: «Yo sen kel, yo men boray.»",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi bog'lovchisiz qo'shma gapda qismlar orasiga ikki nuqta emas, vergul qo'yilishi kerak?",
+      "options": [
+        "Bir narsani angladim ( ) mehnatsiz baraka yo'q.",
+        "Shamol turdi ( ) daraxtlar chayqaldi ( ) barglar to'kildi.",
+        "Onam xavotirda edi ( ) akam hali qaytmagan edi.",
+        "Natija ma'lum bo'ldi ( ) jamoamiz g'olib chiqdi."
+      ],
+      "answer": 1,
+      "explanation": "Ketma-ket sodir bo'lgan voqealar sanalganda qismlar vergul bilan ajratiladi; qolgan gaplarda ikkinchi qism birinchisini izohlaydi yoki sababini bildiradi, shuning uchun ikki nuqta qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

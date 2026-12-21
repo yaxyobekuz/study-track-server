@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 155,
+  "topicName": "Trigonometrik funksiyalar va ularning xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "y = 3 − 2sin x funksiyaning qiymatlar sohasini toping.",
+      "options": [
+        "[1; 5]",
+        "[−1; 5]",
+        "[1; 3]",
+        "[−5; −1]"
+      ],
+      "answer": 0,
+      "explanation": "−1 ≤ sin x ≤ 1 ⇒ −2 ≤ −2sin x ≤ 2 ⇒ 1 ≤ 3 − 2sin x ≤ 5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = sin2x + cos3x funksiyaning eng kichik musbat davrini toping.",
+      "options": [
+        "π",
+        "2π",
+        "6π",
+        "π/3"
+      ],
+      "answer": 1,
+      "explanation": "sin2x ning davri π, cos3x niki 2π/3; ularning eng kichik umumiy karralisi 2π.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi funksiyalardan qaysi biri toq?",
+      "options": [
+        "y = x·sin x",
+        "y = cos x + x²",
+        "y = x²·sin x",
+        "y = sin x·tg x"
+      ],
+      "answer": 2,
+      "explanation": "f(−x) = (−x)²·sin(−x) = −x²·sin x = −f(x). Qolganlari juft funksiyalar.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = tg2x funksiyaning aniqlanish sohasini toping (k ∈ Z).",
+      "options": [
+        "x ≠ π/2 + πk",
+        "x ≠ π/4 + πk",
+        "x ≠ πk/2",
+        "x ≠ π/4 + πk/2"
+      ],
+      "answer": 3,
+      "explanation": "2x ≠ π/2 + πk ⇒ x ≠ π/4 + πk/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = sin²x − 4sin x funksiyaning qiymatlar sohasini toping.",
+      "options": [
+        "[−4; 5]",
+        "[−3; 5]",
+        "[−3; 4]",
+        "[−5; 3]"
+      ],
+      "answer": 1,
+      "explanation": "t = sin x ∈ [−1; 1], y = t² − 4t; parabola uchi t = 2 da, shuning uchun [−1; 1] da kamayadi: y(1) = −3, y(−1) = 5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = 3sin x + 4cos x funksiyaning eng katta qiymatini toping.",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "3sin x + 4cos x = 5sin(x + φ), bunda cosφ = 3/5, sinφ = 4/5; eng katta qiymat 5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi tasdiqlardan qaysi biri to'g'ri?",
+      "options": [
+        "y = sin x funksiya [0; π] da o'sadi",
+        "y = tg x ning eng kichik musbat davri 2π",
+        "y = cos x toq funksiya",
+        "y = cos x funksiya [0; π] da kamayadi"
+      ],
+      "answer": 3,
+      "explanation": "cos x [0; π] da 1 dan −1 gacha kamayadi; sin x [π/2; π] da kamayadi, tg x davri π, cos x esa juft.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sin1, sin2, sin3 sonlarini o'sish tartibida joylashtiring (burchaklar radianda).",
+      "options": [
+        "sin1 < sin2 < sin3",
+        "sin3 < sin2 < sin1",
+        "sin3 < sin1 < sin2",
+        "sin1 < sin3 < sin2"
+      ],
+      "answer": 2,
+      "explanation": "sin2 = sin(π − 2) ≈ sin1,14, sin3 = sin(π − 3) ≈ sin0,14; [0; π/2] da sinus o'suvchi va 0,14 < 1 < 1,14, demak sin3 < sin1 < sin2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = 6sin x·cos x + 2 funksiyaning qiymatlar sohasida nechta butun son bor?",
+      "options": [
+        "7 ta",
+        "6 ta",
+        "8 ta",
+        "5 ta"
+      ],
+      "answer": 0,
+      "explanation": "y = 3sin2x + 2, qiymatlar sohasi [−1; 5]; undagi butun sonlar: −1, 0, 1, 2, 3, 4, 5 — 7 ta.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = tg(x/3) funksiyaning eng kichik musbat davrini toping.",
+      "options": [
+        "6π",
+        "π/3",
+        "3π",
+        "2π/3"
+      ],
+      "answer": 2,
+      "explanation": "tg kx ning davri π/|k|: π : (1/3) = 3π.",
+      "source": "IDC 3"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 461,
+  "topicName": "Art and culture: Enjoying fiction.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The ___ of a novel is the time and place where the story happens.",
+      "options": [
+        "setting",
+        "plot",
+        "blurb",
+        "chapter"
+      ],
+      "answer": 0,
+      "explanation": "setting — voqea sodir bo'ladigan joy va vaqt.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to know what a novel is about before you buy it, so you read the short description on the back cover. This is called the ___.",
+      "options": [
+        "index",
+        "glossary",
+        "blurb",
+        "contents"
+      ],
+      "answer": 2,
+      "explanation": "Orqa muqovadagi qisqa reklama tavsifi — blurb; index/glossary asosan ilmiy kitoblarda.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A novel set in the future, with robots and travel to other planets, belongs to which genre?",
+      "options": [
+        "biography",
+        "science fiction",
+        "historical fiction",
+        "travel guide"
+      ],
+      "answer": 1,
+      "explanation": "Kelajak, robotlar va kosmik sayohat — science fiction belgilari.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I was fifteen when I first saw the house on the hill.\" The story is told by one of the characters, using 'I'. This is a ___ narrator.",
+      "options": [
+        "third-person",
+        "background",
+        "second-hand",
+        "first-person"
+      ],
+      "answer": 3,
+      "explanation": "Hikoyani 'I' orqali qahramonning o'zi aytsa — first-person narrator.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Reading novels lets you see the world through a character's eyes, which can develop your ___ – the ability to understand other people's feelings.",
+      "options": [
+        "memory",
+        "patience",
+        "vocabulary",
+        "empathy"
+      ],
+      "answer": 3,
+      "explanation": "Boshqalarning his-tuyg'ularini tushunish qobiliyati — empathy.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The most exciting moment near the end of a story, when the main problem is finally decided, is the ___.",
+      "options": [
+        "prologue",
+        "climax",
+        "blurb",
+        "setting"
+      ],
+      "answer": 1,
+      "explanation": "Asosiy muammo hal bo'ladigan eng keskin nuqta — climax.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"The novel opens on a foggy morning in 1890s London. Inspector Hale is called to a house where a famous painting has disappeared.\" Which two things does this opening establish?",
+      "options": [
+        "the setting and the first problem",
+        "the climax and the resolution",
+        "the narrator and the moral lesson",
+        "the genre and the author's name"
+      ],
+      "answer": 0,
+      "explanation": "1890-yillar London va tuman — setting; rasmning yo'qolishi — birinchi muammo. Climax va yechim keyinroq keladi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence comes from a book REVIEW, not from a blurb?",
+      "options": [
+        "The ending felt rushed, and some characters were not developed.",
+        "Can Ella escape from the island before it's too late?",
+        "A thrilling new adventure from the author of Dark Waters.",
+        "Meet Max – he's twelve, clever and about to discover a secret."
+      ],
+      "answer": 0,
+      "explanation": "Taqrizda baho va tanqid bo'ladi; blurb esa faqat qiziqtirib, kitobni sotishga qaratilgan.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sara saves every penny because she dreams of visiting her father, who lives abroad.\" What drives Sara's actions in this story?",
+      "options": [
+        "her love of collecting money",
+        "her wish to see her father again",
+        "her fear of travelling abroad",
+        "her plan to buy a new house"
+      ],
+      "answer": 1,
+      "explanation": "'because she dreams of visiting her father' — qahramon motivatsiyasi otasini ko'rish istagi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"I almost gave up after chapter one, but then Zara found the missing letter, and I just had to know who had written it.\" What made the reader continue?",
+      "options": [
+        "a wish to compare the book with the film",
+        "a recommendation from a favourite teacher",
+        "curiosity about an unsolved mystery",
+        "the short length of each chapter"
+      ],
+      "answer": 2,
+      "explanation": "'I just had to know who had written it' — o'quvchi sirni bilgisi kelgani uchun o'qishni davom ettirgan.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 195,
+  "topicName": "Burchaklar va masofalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qo'shni burchaklardan biri ikkinchisidan 4 marta katta. Katta burchakni toping.",
+      "options": [
+        "144°",
+        "36°",
+        "72°",
+        "135°"
+      ],
+      "answer": 0,
+      "explanation": "x + 4x = 180°, x = 36°, katta burchak 4·36° = 144°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qo'shni burchaklarning ayirmasi 40° ga teng. Ulardan kattasini toping.",
+      "options": [
+        "70°",
+        "140°",
+        "110°",
+        "100°"
+      ],
+      "answer": 2,
+      "explanation": "x + y = 180°, x − y = 40°, bundan x = (180° + 40°)/2 = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki to'g'ri chiziq kesishganda hosil bo'lgan to'rtta burchakdan uchtasining yig'indisi 250°. To'rtinchi burchakni toping.",
+      "options": [
+        "70°",
+        "110°",
+        "125°",
+        "140°"
+      ],
+      "answer": 1,
+      "explanation": "To'rtta burchak yig'indisi 360°, demak to'rtinchisi 360° − 250° = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "∠AOB = 130°, OC nur shu burchak ichidan o'tadi. ∠AOC va ∠COB burchaklar bissektrisalari orasidagi burchakni toping.",
+      "options": [
+        "90°",
+        "130°",
+        "45°",
+        "65°"
+      ],
+      "answer": 3,
+      "explanation": "Bissektrisalar orasidagi burchak ∠AOC/2 + ∠COB/2 = ∠AOB/2 = 65° (OC qayerdan o'tishiga bog'liq emas).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Soat 3:40 ni ko'rsatganda soat va minut millari orasidagi (kichik) burchakni toping.",
+      "options": [
+        "140°",
+        "120°",
+        "150°",
+        "130°"
+      ],
+      "answer": 3,
+      "explanation": "Minut mili 40·6° = 240°, soat mili 3·30° + 40·0,5° = 110° da; farq 130°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki vertikal burchakning yig'indisi 140°. Ulardan biriga qo'shni bo'lgan burchakni toping.",
+      "options": [
+        "70°",
+        "110°",
+        "140°",
+        "40°"
+      ],
+      "answer": 1,
+      "explanation": "Vertikal burchaklar teng: har biri 70°; qo'shni burchak 180° − 70° = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bir nuqtadan chiqqan uchta nur tekislikni uchta burchakka ajratadi, ularning nisbati 2 : 3 : 4. Eng katta burchakni toping.",
+      "options": [
+        "80°",
+        "120°",
+        "160°",
+        "140°"
+      ],
+      "answer": 2,
+      "explanation": "Burchaklar yig'indisi 360°: 9 qism = 360°, 1 qism = 40°, eng kattasi 4·40° = 160°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Burchakning bissektrisasi uning tomoni bilan 35° li burchak hosil qiladi. Berilgan burchakka qo'shni burchakni toping.",
+      "options": [
+        "110°",
+        "145°",
+        "70°",
+        "55°"
+      ],
+      "answer": 0,
+      "explanation": "Berilgan burchak 2·35° = 70°, unga qo'shni burchak 180° − 70° = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Burchakning bissektrisasi bilan uning bir tomonining davomi orasidagi burchak 130°. Berilgan burchakni toping.",
+      "options": [
+        "100°",
+        "50°",
+        "80°",
+        "130°"
+      ],
+      "answer": 0,
+      "explanation": "Bissektrisa tomon bilan α/2, tomon davomi bilan 180° − α/2 burchak hosil qiladi: 180° − α/2 = 130°, α = 100°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A nuqtadan a to'g'ri chiziqqacha bo'lgan masofa 5 sm. A nuqtadan a to'g'ri chiziqqa o'tkazilgan og'maning uzunligi quyidagilardan qaysi biri bo'lishi mumkin?",
+      "options": [
+        "5 sm",
+        "4 sm",
+        "2,5 sm",
+        "7 sm"
+      ],
+      "answer": 3,
+      "explanation": "Nuqtadan to'g'ri chiziqqacha masofa — perpendikulyar uzunligi, u har qanday og'madan qisqa; og'ma 5 sm dan uzun bo'ladi.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

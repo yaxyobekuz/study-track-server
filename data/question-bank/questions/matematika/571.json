@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 571,
+  "topicName": "Ch 24-25: Statistics & Standard Deviation",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The mean of five numbers is 12. When a sixth number is added, the mean of the six numbers becomes 13. What is the sixth number?",
+      "options": [
+        "13",
+        "25",
+        "14",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "Yig'indi 5 · 12 = 60 dan 6 · 13 = 78 ga o'sdi; oltinchi son 78 − 60 = 18.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the median of the data set 3, 8, 1, 9, 4, 7, 12, 6?",
+      "options": [
+        "6",
+        "6.5",
+        "7",
+        "6.25"
+      ],
+      "answer": 1,
+      "explanation": "Tartiblaymiz: 1, 3, 4, 6, 7, 8, 9, 12; o'rtadagi ikki son (6 + 7)/2 = 6.5 (6.25 — o'rta arifmetik).",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following data sets has the greatest standard deviation?",
+      "options": [
+        "10, 10, 10, 10",
+        "8, 9, 11, 12",
+        "1, 5, 15, 19",
+        "6, 8, 12, 14"
+      ],
+      "answer": 2,
+      "explanation": "To'rt to'plamning o'rtachasi 10; 1, 5, 15, 19 qiymatlari o'rtachadan eng uzoq tarqalgan.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A data set has a mean of 40 and a standard deviation of 6. If 5 is added to each value in the data set, what are the mean and standard deviation of the new data set?",
+      "options": [
+        "Mean 45, standard deviation 6",
+        "Mean 45, standard deviation 11",
+        "Mean 40, standard deviation 6",
+        "Mean 45, standard deviation 30"
+      ],
+      "answer": 0,
+      "explanation": "Har qiymatga son qo'shilsa o'rtacha shunchaga siljiydi, tarqoqlik (standart chetlanish) o'zgarmaydi.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The data set 12, 15, 15, 18, 20, 95 contains an outlier. If the value 95 is removed, which statement is true?",
+      "options": [
+        "The mean decreases by more than the median does.",
+        "The median decreases by more than the mean does.",
+        "The mean and the median decrease by the same amount.",
+        "The mean decreases, but the median does not change."
+      ],
+      "answer": 0,
+      "explanation": "O'rtacha ≈ 29.17 dan 16 ga (≈ 13.17), mediana 16.5 dan 15 ga (1.5) tushadi.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a quiz, 4 students scored 1 point, 6 students scored 2 points, 7 students scored 3 points, and 3 students scored 4 points. What is the median score?",
+      "options": [
+        "2",
+        "3",
+        "2.5",
+        "2.45"
+      ],
+      "answer": 2,
+      "explanation": "20 ta qiymat: 10- va 11-qiymatlar 2 va 3 (to'plangan chastota 4, 10, 17), mediana 2.5; 2.45 — o'rtacha.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A data set has a mean of 20 and a standard deviation of 4. Each value in the data set is multiplied by 3, and then 2 is subtracted from each result. What are the mean and standard deviation of the new data set?",
+      "options": [
+        "Mean 58, standard deviation 10",
+        "Mean 58, standard deviation 12",
+        "Mean 60, standard deviation 12",
+        "Mean 58, standard deviation 4"
+      ],
+      "answer": 1,
+      "explanation": "O'rtacha 3 · 20 − 2 = 58; standart chetlanish faqat ko'paytmaga bog'liq: 3 · 4 = 12.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Class A has 20 students with a mean test score of 80, and Class B has 30 students with a mean test score of 70. What is the mean test score of all 50 students combined?",
+      "options": [
+        "75",
+        "76",
+        "72",
+        "74"
+      ],
+      "answer": 3,
+      "explanation": "(20 · 80 + 30 · 70)/50 = 3700/50 = 74; 75 — vaznlarsiz o'rtacha (xato).",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A data set consists of the seven integers 3, 5, 8, 10, 12, 15, and x. If the mean of the data set is equal to its median, what is the sum of all possible values of x?",
+      "options": [
+        "17",
+        "3",
+        "25",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "x ≤ 8 da mediana 8: (53 + x)/7 = 8, x = 3; x ≥ 10 da mediana 10: x = 17; 8 < x < 10 da butun yechim yo'q. Yig'indi 20.",
+      "source": "College Panda Math, Ch 24–25"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A data set of 10 values has a mean of 6 and a standard deviation greater than 0. One value equal to 6 is removed from the data set. Which statement about the remaining 9 values is true?",
+      "options": [
+        "The mean stays the same, and the standard deviation decreases.",
+        "The mean stays the same, and the standard deviation increases.",
+        "The mean and the standard deviation both stay the same.",
+        "The mean decreases, and the standard deviation increases."
+      ],
+      "answer": 1,
+      "explanation": "O'rtachaga teng qiymat olinsa o'rtacha o'zgarmaydi; kvadratik chetlanishlar yig'indisi o'zgarmay, qiymatlar soni kamaygani uchun standart chetlanish oshadi.",
+      "source": "College Panda Math, Ch 24–25"
+    }
+  ]
+}

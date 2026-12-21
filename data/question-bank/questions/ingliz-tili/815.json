@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 815,
+  "topicName": "Gapirish: Talking about statistics; Scientific research; Changing the past. | Exam success: Talking about statistics.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A chart shows that 73% of boys find engineering jobs interesting. Which description is accurate?",
+      "options": [
+        "Just under three quarters of boys",
+        "Just over three quarters of boys",
+        "Roughly half of the boys",
+        "A small minority of boys"
+      ],
+      "answer": 0,
+      "explanation": "73% — 75% (three quarters) dan biroz kam: just under three quarters.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The percentage of people who agreed with a statement went from 12% in 2000 to 27% in 2014. Which verb best describes this change?",
+      "options": [
+        "trebled",
+        "more than doubled",
+        "halved",
+        "levelled off"
+      ],
+      "answer": 1,
+      "explanation": "27 / 12 ≈ 2.25 — ikki baravardan ko'p, lekin uch baravar (36%) emas.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Over five years, the number of visitors went up, then down, then up again, without a clear trend. Which word describes this?",
+      "options": [
+        "plummeted",
+        "stabilised",
+        "fluctuated",
+        "rocketed"
+      ],
+      "answer": 2,
+      "explanation": "Fluctuate — tartibsiz ko'tarilib-tushish.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which type of chart is best for showing how 100 per cent of answers is divided into \"yes\", \"no\" and \"don't know\"?",
+      "options": [
+        "a line graph",
+        "a bar chart comparing years",
+        "a timeline",
+        "a pie chart"
+      ],
+      "answer": 3,
+      "explanation": "Pie chart — jami 100% ni qismlarga bo'lib ko'rsatadi.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"A considerable ______ of money has been spent on the project, and a large ______ of scientists support it.\"",
+      "options": [
+        "number / amount",
+        "amount / number",
+        "number / number",
+        "amount / amount"
+      ],
+      "answer": 1,
+      "explanation": "Money — sanalmaydigan (amount), scientists — sanaladigan (number).",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a stimulus-based discussion about statistics, what is the best strategy?",
+      "options": [
+        "Read out every single figure in the chart in the order it appears.",
+        "Describe the colours, labels and layout of the chart in detail.",
+        "Pick the key figures and react to them, giving reasons.",
+        "Avoid giving opinions and simply repeat the most surprising numbers."
+      ],
+      "answer": 2,
+      "explanation": "Exam success: eng muhim statistikani tanlang va shaxsiy munosabatingizni asoslab bering.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Survey – where people get their news: TV: adults 45%, teens 30%; online news sites: adults 18%, teens 36%; podcasts: adults 5%, teens 15%.\nWhich statement is accurate?",
+      "options": [
+        "Twice as many adults as teenagers get their news from TV.",
+        "Teenagers use online news sites only slightly more often than adults do.",
+        "The majority of teenagers in the survey get their news from TV.",
+        "Teenagers are three times as likely as adults to use podcasts."
+      ],
+      "answer": 3,
+      "explanation": "15 / 5 = 3. TV: 45/30 = 1.5; onlayn: 36/18 = 2 (slightly emas); TV o'smirlarda 30% (majority emas).",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Data: 12% (2000), 13% (2008), 19% (2011). Which sentence describes the trend correctly?",
+      "options": [
+        "The figure stayed roughly the same until 2008 and then rose significantly.",
+        "The figure rose sharply until 2008 and then levelled off.",
+        "The figure fluctuated dramatically throughout the period.",
+        "The figure fell slightly until 2008 and then doubled."
+      ],
+      "answer": 0,
+      "explanation": "12→13 — deyarli o'zgarmagan; 13→19 — sezilarli o'sish (ikki baravar emas).",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your partner asks: \"If you could change one thing in the past, what would it be?\" Which answer is grammatically correct?",
+      "options": [
+        "If I can go back in time, I would have stopped people cutting down the rainforests.",
+        "If I went back in time, I will stop people cutting down the rainforests.",
+        "If I could go back in time, I'd stop people cutting down the rainforests.",
+        "If I would go back in time, I'd stop people cutting down the rainforests."
+      ],
+      "answer": 2,
+      "explanation": "Xayoliy vaziyat: If + could/past simple, would + infinitive; \"if\" qismida \"would\" ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.50–51"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which response best follows the advice to react personally to a statistic and justify it?",
+      "options": [
+        "The figure is 27%. In 2011 it was 30%, and in 2008 it was 26%, so it changed a bit.",
+        "Only 27%? That surprises me, as most research I've read aims to cure diseases.",
+        "That's a line graph with two lines on it, and it shows data from several years.",
+        "Statistics like these are boring, so I don't really have any opinion about them."
+      ],
+      "answer": 1,
+      "explanation": "Shaxsiy munosabat (surprising) va uni asoslash (because...) — imtihon tavsiyasi.",
+      "source": "Gateway B2+ SB p.50–51"
+    }
+  ]
+}

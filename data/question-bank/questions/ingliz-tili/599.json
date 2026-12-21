@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 599,
+  "topicName": "Grammatika: Third conditional. | Exam success: Word formation cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"If we ___ the map, we wouldn't have got lost.\"",
+      "options": [
+        "had taken",
+        "took",
+        "would have taken",
+        "have taken"
+      ],
+      "answer": 0,
+      "explanation": "3-tur shartda if qismida past perfect ishlatiladi: if we had taken.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"If she had studied harder, she ___ the exam last week.\"",
+      "options": [
+        "would pass",
+        "would have passed",
+        "had passed",
+        "will have passed"
+      ],
+      "answer": 1,
+      "explanation": "Natija qismi: would have + V3 — o'tmishdagi ro'y bermagan natija.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"If I hadn't missed the bus, I wouldn't have been late.\" What actually happened?",
+      "options": [
+        "I caught the bus and I was on time.",
+        "I missed the bus but I was on time.",
+        "I missed the bus and I was late.",
+        "I caught the bus but I was late."
+      ],
+      "answer": 2,
+      "explanation": "3-tur shart haqiqatning teskarisini aytadi: aslida avtobusdan qoldim va kechikdim.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"He didn't know her number, so he didn't call her.\" Which sentence means the same?",
+      "options": [
+        "If he knew her number, he would call her.",
+        "If he had known her number, he wouldn't have called her.",
+        "If he knows her number, he will call her.",
+        "If he had known her number, he would have called her."
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi haqiqiy bo'lmagan holat — 3-tur shart; ikkala inkor tasdiqqa aylanadi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Word formation cloze: \"The election results were a big ___ (DISAPPOINT) for the party.\"",
+      "options": [
+        "disappointing",
+        "disappointment",
+        "disappointed",
+        "disappointness"
+      ],
+      "answer": 1,
+      "explanation": "\"a big\" dan keyin ot kerak: disappoint + -ment.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Word formation cloze: \"It was ___ (RESPONSIBLE) of him to leave the young children alone.\"",
+      "options": [
+        "unresponsible",
+        "responsibility",
+        "responsibly",
+        "irresponsible"
+      ],
+      "answer": 3,
+      "explanation": "Ma'no salbiy, sifat kerak; responsible ning inkori ir- old qo'shimchasi bilan: irresponsible.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "If you would have told me, I would have helped you.",
+        "If you told me, I would have helped you yesterday.",
+        "If you had told me, I would have helped you.",
+        "If you had told me, I would helped you."
+      ],
+      "answer": 2,
+      "explanation": "If qismida past perfect, natijada would have + V3; if qismida would ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In \"If I'd known, I'd have come\", the two contractions 'd stand for ___.",
+      "options": [
+        "had ... would",
+        "would ... had",
+        "would ... would",
+        "had ... had"
+      ],
+      "answer": 0,
+      "explanation": "If qismidagi 'd = had (past perfect), natijadagi 'd + have = would have.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Word formation cloze: \"Most experts think the plan is completely ___ (REAL); it will never work.\"",
+      "options": [
+        "realist",
+        "unrealistic",
+        "unrealistically",
+        "realisation"
+      ],
+      "answer": 1,
+      "explanation": "\"is completely ___\" dan keyin sifat kerak; REAL dan inkor sifat — unrealistic (haqiqatga to'g'ri kelmaydigan).",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"If the weather had been better, we ___ to the beach – but we're not sure.\"",
+      "options": [
+        "would go",
+        "might go",
+        "had gone",
+        "might have gone"
+      ],
+      "answer": 3,
+      "explanation": "Natija ishonchsiz bo'lsa 3-tur shartda would o'rniga might have + V3 ishlatiladi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

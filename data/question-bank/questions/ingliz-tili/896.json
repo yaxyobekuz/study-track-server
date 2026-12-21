@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 896,
+  "topicName": "Tinglash: Creating subtitles (video); A lecture. | Exam success: Completing sentences and notes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Exam task: complete the sentence using NO MORE THAN THREE WORDS.\n'Viewers can find it impossible to keep up with ____ on the screen.'\nWhich answer would be marked wrong even if the meaning is right?",
+      "options": [
+        "the words",
+        "the spoken words",
+        "all the words that appear",
+        "words"
+      ],
+      "answer": 2,
+      "explanation": "\"All the words that appear\" — 5 ta so'z, ya'ni so'z chegarasidan (3 ta) oshib ketgan.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Before films had sound, the dialogue was shown on 'intertitles' — cards of printed text that appeared between scenes. Subtitles as we know them came later.\"\nComplete (max. THREE words): 'In silent films, the dialogue appeared on cards of ____ between scenes.'",
+      "options": [
+        "printed text",
+        "intertitles",
+        "subtitles",
+        "silent films"
+      ],
+      "answer": 0,
+      "explanation": "Bo'shliq 'cards of ...' dan keyin kartalar nimadan iboratligini so'raydi — 'printed text'; 'intertitles' kartalarning nomi, 'cards of intertitles' ortiqcha takror.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"In France a subtitler is known as an 'adapter', because rather than simply translating, they have to adapt the script so that it fits on the screen.\"\nComplete using the words you hear: 'A French subtitler doesn't just translate; he or she has to ____ the script.'",
+      "options": [
+        "translate",
+        "adapt",
+        "shorten",
+        "record"
+      ],
+      "answer": 1,
+      "explanation": "Eshitilgan so'z — 'adapt the script'; 'translate' — 'rather than simply translating' bilan inkor qilingan, 'shorten' esa yozuvda aytilmagan.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The speaker says: \"Platforms like Viki let people translate subtitles collaboratively.\" Exam success reminds you that spelling counts. Which answer gets the mark?",
+      "options": [
+        "colaboratively",
+        "collaborativly",
+        "collaboratevely",
+        "collaboratively"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri imlo: collaboratively (ll, -ative-, -ly).",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a lecture you hear: \"The next seminar will be on Thursday at ten — no, sorry, I've just checked, it's half past eleven — in Room 4.\"\nNotes: 'Next seminar: Thursday, ____, Room 4'",
+      "options": [
+        "11.30",
+        "10.00",
+        "10.30",
+        "11.00"
+      ],
+      "answer": 0,
+      "explanation": "Ma'ruzachi o'zini tuzatgan: 'ten' emas, 'half past eleven' (11.30). Tinglashda tuzatishga e'tibor berish kerak.",
+      "source": "Gateway B2+ SB p.127–128"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the gap with words from the recording so that the sentence is grammatically correct.\nYou hear: \"...it's impossible to keep up with the words.\"\n'Many viewers are unable to ____ with the words on screen.'",
+      "options": [
+        "keeping up",
+        "keep up",
+        "kept up",
+        "keep up them"
+      ],
+      "answer": 1,
+      "explanation": "'unable to' dan keyin fe'lning bosh shakli keladi: unable to keep up.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"People often assume subtitling began with television, but the first foreign-language subtitles were actually shown in cinemas in the late 1920s.\"\nComplete: 'The first foreign-language subtitles were seen in ____ rather than at home.'",
+      "options": [
+        "television",
+        "silent films",
+        "cinemas",
+        "the late 1920s"
+      ],
+      "answer": 2,
+      "explanation": "'Television' — chalg'ituvchi (noto'g'ri taxmin sifatida aytilgan); 'rather than at home' joyni so'raydi — cinemas.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"The average viewer reads only about twelve characters a second, while actors can easily speak twice that fast.\"\nComplete (max. THREE words): 'The average viewer reads about ____ a second.'",
+      "options": [
+        "twenty-four characters",
+        "twice that fast",
+        "twelve words",
+        "twelve characters"
+      ],
+      "answer": 3,
+      "explanation": "Savol tomoshabin haqida: 'twelve characters'. 24 aytilmagan, 'twice that fast' aktyorlar haqida, 'words' emas 'characters'.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Some volunteers translate because they feel the official subtitles aren't accurate enough, and they want to improve them.\"\nComplete: 'Some volunteers believe the official subtitles are not ____ enough.'",
+      "options": [
+        "improved",
+        "official",
+        "translated",
+        "accurate"
+      ],
+      "answer": 3,
+      "explanation": "Gap 'not ... enough' sifat talab qiladi va eshitilgan so'z 'accurate'.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which strategy is most useful BEFORE you listen to a sentence- or note-completion task?",
+      "options": [
+        "Read the gaps and predict what kind of word or number is missing.",
+        "Plan to write the answers in your own words to save space.",
+        "Decide to write as many words as possible in each gap.",
+        "Focus only on numbers, since most gaps are usually dates."
+      ],
+      "answer": 0,
+      "explanation": "Tinglashdan oldin bo'shliqlarni o'qib, qanday so'z turi (son, ot, fe'l) kerakligini taxmin qilish eng foydali strategiya.",
+      "source": "Gateway B2+ SB p.128"
+    }
+  ]
+}

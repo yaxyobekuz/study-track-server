@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 549,
+  "topicName": "Gapirish: A presentation; Talking about school projects; Asking about conditions. | Exam success: Giving a presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is best for beginning a presentation?",
+      "options": [
+        "So that's everything I wanted to say about our garden today.",
+        "Today I'm going to talk about our school garden project.",
+        "To sum up, the garden was a great success.",
+        "Moving on to my next point, the costs."
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot boshida mavzu e'lon qilinadi: Today I'm going to talk about...",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to go to the next part of your presentation. What do you say?",
+      "options": [
+        "Now let's move on to the costs.",
+        "First of all, let me introduce myself.",
+        "In conclusion, thank you for listening.",
+        "Sorry, could you repeat the question?"
+      ],
+      "answer": 0,
+      "explanation": "Move on to — keyingi qismga o'tish iborasi (signposting).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is best for concluding a presentation?",
+      "options": [
+        "Let me start by explaining the problem.",
+        "My first point is about saving water.",
+        "Have a look at this first slide, please.",
+        "To sum up, the project helped us save energy."
+      ],
+      "answer": 3,
+      "explanation": "To sum up — yakunlash iborasi; qolganlari boshlanish yoki asosiy qism uchun.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teacher: 'You can join the science project.' Student (asking about a condition): '___'",
+      "options": [
+        "We worked in groups last time.",
+        "I'd rather work in a group.",
+        "Do we have to work in groups?",
+        "Groups are useful for projects."
+      ],
+      "answer": 2,
+      "explanation": "Shart haqida so'rash — savol shakli: Do we have to...?",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teacher: 'You can enter the competition as long as your project is finished by May.' What does 'as long as' mean here?",
+      "options": [
+        "only if",
+        "even though",
+        "because",
+        "until"
+      ],
+      "answer": 0,
+      "explanation": "As long as — faqat shu shart bajarilsa (only if).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'What was your school project about?' Choose the best answer.",
+      "options": [
+        "It was about on Monday afternoon, in the big school library.",
+        "We investigated how much plastic our school throws away.",
+        "Yes, I liked the project very much.",
+        "We will be finished it next week."
+      ],
+      "answer": 1,
+      "explanation": "Savol loyiha mazmuni haqida; to'g'ri javob mavzuni aytadi va grammatik to'g'ri.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "During your presentation, someone asks a question you can't answer. What is the best response?",
+      "options": [
+        "That question is wrong, so I won't answer it.",
+        "I don't know. Next question, please.",
+        "Good question. I'm not sure, but I'll find out for you.",
+        "Please don't ask questions during my talk."
+      ],
+      "answer": 2,
+      "explanation": "Bilmagan savolga muloyim tan olib, keyin javob berishni va'da qilish eng to'g'ri strategiya.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which advice is most useful for giving a presentation in a speaking exam?",
+      "options": [
+        "Read your notes aloud without looking up at all",
+        "Speak as fast as you can to include more ideas",
+        "Memorise a long text at home and repeat it word for word",
+        "Organise your ideas clearly and use signposting phrases"
+      ],
+      "answer": 3,
+      "explanation": "Imtihonda aniq tuzilma va bog'lovchi iboralar (firstly, moving on, to sum up) baholanadi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question asks about a condition rather than a simple fact?",
+      "options": [
+        "When is the deadline for the project?",
+        "Who is marking the projects this year?",
+        "How many pages did your project have?",
+        "What happens if we miss the deadline?"
+      ],
+      "answer": 3,
+      "explanation": "'What happens if...?' — shart va uning oqibati haqida so'raydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which opening sentence is the most effective way to involve the audience?",
+      "options": [
+        "Have you ever wondered how much energy your school uses?",
+        "You must listen to me very carefully now.",
+        "I think you don't know anything about energy.",
+        "Energy is used by schools, as you all know."
+      ],
+      "answer": 0,
+      "explanation": "Tinglovchilarga savol berish ularni jalb qiladi; qolganlari buyruq yoki qo'pol.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1049,
+  "topicName": "Matching headings",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"Many people believe breakfast is essential. However, recent studies suggest that skipping it has little effect on weight for most adults.\"\nChoose the best heading.",
+      "options": [
+        "Popular breakfast recipes",
+        "Questioning a common belief about breakfast",
+        "Why adults gain weight",
+        "The history of breakfast"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf keng tarqalgan fikrni (nonushta muhim) shubha ostiga oladi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"The first bicycles had no pedals. Riders pushed themselves along with their feet. Pedals were only added in the 1860s.\"\nChoose the best heading.",
+      "options": [
+        "Early bicycle design",
+        "Cycling as a sport today",
+        "The dangers of cycling",
+        "How to ride a bicycle safely"
+      ],
+      "answer": 0,
+      "explanation": "Paragraf ilk velosipedlar tuzilishi haqida.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"Remote work saves commuting time. Yet many employees report feeling isolated and find it hard to separate work from home life.\"\nChoose the best heading.",
+      "options": [
+        "The cost of commuting",
+        "How to find a remote job",
+        "The downsides of working from home",
+        "Why offices are closing"
+      ],
+      "answer": 2,
+      "explanation": "'Yet' dan keyingi asosiy fikr — uydan ishlashning salbiy tomonlari.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a matching headings task there are 8 headings and 6 paragraphs. What does this mean?",
+      "options": [
+        "Two paragraphs need two headings each.",
+        "Each heading must be used once.",
+        "Some headings can be used twice.",
+        "Two headings will not be used."
+      ],
+      "answer": 3,
+      "explanation": "Ortiqcha 2 ta sarlavha (distraktor) ishlatilmaydi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"Honeybees communicate through a 'waggle dance'. The angle and length of the dance tell other bees where food is located.\"\nChoose the best heading.",
+      "options": [
+        "How bees share directions to food",
+        "Why bees produce honey",
+        "The decline of bee populations",
+        "Dangers facing honeybees"
+      ],
+      "answer": 0,
+      "explanation": "Raqs orqali oziq joyini bildirish — asosiy g'oya.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"Some parents worry that video games harm children. Researchers, though, have found that certain games improve problem-solving and hand-eye coordination.\"\nChoose the best heading.",
+      "options": [
+        "Children's favourite games",
+        "The benefits some games can bring",
+        "Why parents dislike technology",
+        "How to limit screen time"
+      ],
+      "answer": 1,
+      "explanation": "'though' dan keyin asosiy fikr — ba'zi o'yinlarning foydasi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraph: \"Plastic was once praised as a miracle material: cheap, light and durable. Ironically, durability is now the problem, as plastic waste can survive for centuries.\"\nWhich heading is a TRAP because it matches only part of the paragraph?",
+      "options": [
+        "A strength that became a weakness",
+        "Why plastic waste lasts so long",
+        "The advantages of plastic",
+        "An unexpected environmental problem"
+      ],
+      "answer": 2,
+      "explanation": "'The advantages of plastic' faqat birinchi gapga mos; asosiy g'oya — afzallik muammoga aylangani.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraph: \"Although the city has built new cycle lanes, the number of cyclists has hardly changed. Experts point to the lack of safe bike parking as the main reason.\"\nChoose the best heading.",
+      "options": [
+        "A successful cycling policy",
+        "The history of cycle lanes",
+        "Cyclists demand more lanes",
+        "Why a cycling project has not worked"
+      ],
+      "answer": 3,
+      "explanation": "Yo'laklar qurilgan, lekin natija yo'q va sababi tushuntiriladi — loyiha nega ishlamagani.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraph: \"Sleep was long thought to be a passive state. Brain scans, however, reveal that during sleep the brain actively sorts and stores memories.\"\nWhich heading fits best?",
+      "options": [
+        "How much sleep adults need",
+        "Sleep as an active process for memory",
+        "The dangers of brain scans",
+        "Why people dream at night"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf uyquni faol jarayon (xotirani saralash) deb ko'rsatadi.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraph: \"Supermarkets place sweets near checkouts on purpose. Shoppers waiting in queues, especially children, are more likely to make unplanned purchases.\"\nChoose the best heading.",
+      "options": [
+        "Store layout designed to encourage impulse buying",
+        "Why children love sweets",
+        "Long queues in supermarkets",
+        "Healthy eating for families"
+      ],
+      "answer": 0,
+      "explanation": "Asosiy g'oya — rejalashtirilmagan xaridni rag'batlantiruvchi joylashuv; boshqalari faqat kalit so'zga mos.",
+      "source": "CEFR Multilevel prep (mavzu mazmuni asosida)"
+    }
+  ]
+}

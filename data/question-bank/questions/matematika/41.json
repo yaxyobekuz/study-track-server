@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 41,
+  "topicName": "Algebraik kasrlar (1-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Kasrni qisqartiring: (x^2 − 9)/(x^2 + 3x)",
+      "options": [
+        "(x − 3)/x",
+        "(x + 3)/x",
+        "x − 3",
+        "(x − 3)/(x + 3)"
+      ],
+      "answer": 0,
+      "explanation": "(x − 3)(x + 3) / (x(x + 3)) = (x − 3)/x.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "(x + 2)/(x^2 − 4x) kasrning aniqlanish sohasini toping.",
+      "options": [
+        "x ≠ 4",
+        "x ≠ −2",
+        "x ≠ 0 va x ≠ 4",
+        "x ≠ 0 va x ≠ −4"
+      ],
+      "answer": 2,
+      "explanation": "Maxraj nolga teng bo'lmasligi kerak: x(x − 4) ≠ 0, ya'ni x ≠ 0 va x ≠ 4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kasrni qisqartiring: (a^2 − 2ab + b^2)/(b^2 − a^2)",
+      "options": [
+        "(a − b)/(a + b)",
+        "(b − a)/(a + b)",
+        "(a + b)/(b − a)",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "(a − b)^2 / ((b − a)(b + a)) = −(a − b)/(a + b) = (b − a)/(a + b).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x = 6 bo'lganda (x^2 − 4x + 4)/(x^2 − 4) kasrning qiymatini toping.",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "Kasr (x − 2)^2/((x − 2)(x + 2)) = (x − 2)/(x + 2) ga teng; x = 6 da 4/8 = 1/2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x ning qanday qiymatida (x^2 − 1)/(x + 1) kasr nolga teng bo'ladi?",
+      "options": [
+        "−1",
+        "1 va −1",
+        "1",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Surat nol: x = ±1, lekin x = −1 da maxraj nol, shuning uchun faqat x = 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kasrni qisqartiring: (6x^2y^3)/(9xy^5)",
+      "options": [
+        "2x/(3y)",
+        "3x/(2y^2)",
+        "2/(3xy^2)",
+        "2x/(3y^2)"
+      ],
+      "answer": 3,
+      "explanation": "6/9 = 2/3, x^2/x = x, y^3/y^5 = 1/y^2; natija 2x/(3y^2).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kasrni qisqartiring: (x^3 − 27)/(x^2 − 9)",
+      "options": [
+        "(x^2 + 3x + 9)/(x + 3)",
+        "(x^2 − 3x + 9)/(x + 3)",
+        "(x^2 + 3x + 9)/(x − 3)",
+        "(x^2 + 9)/(x + 3)"
+      ],
+      "answer": 0,
+      "explanation": "(x − 3)(x^2 + 3x + 9) / ((x − 3)(x + 3)) = (x^2 + 3x + 9)/(x + 3).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a/b = 3 bo'lsa, (a^2 − ab)/(ab + b^2) kasrning qiymatini toping.",
+      "options": [
+        "2/3",
+        "3/2",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Surat va maxrajni b^2 ga bo'lamiz: (9 − 3)/(3 + 1) = 6/4 = 3/2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kasrni qisqartiring: (ax − ay + bx − by)/(x^2 − y^2)",
+      "options": [
+        "(a − b)/(x + y)",
+        "(a + b)/(x − y)",
+        "(a + b)/(x + y)",
+        "(a + b)/(x + y)^2"
+      ],
+      "answer": 2,
+      "explanation": "Surat a(x − y) + b(x − y) = (x − y)(a + b), maxraj (x − y)(x + y); natija (a + b)/(x + y).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "(x^2 + kx + 6)/(x + 2) kasr qisqartirilgach x + 3 ga teng bo'lsa (x ≠ −2), k ni toping.",
+      "options": [
+        "6",
+        "3",
+        "−5",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "x^2 + kx + 6 = (x + 2)(x + 3) = x^2 + 5x + 6 bo'lishi kerak, demak k = 5.",
+      "source": "IDC 1"
+    }
+  ]
+}

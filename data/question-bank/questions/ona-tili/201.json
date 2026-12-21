@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 201,
+  "topicName": "FINAL TEST 1 (45 savol, 150 daqiqa)",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda imlo xatosi bor?",
+      "options": [
+        "taassurot, ta'sir, mo'jiza",
+        "mutaassir, mas'uliyat, jur'at",
+        "san'at, sun'iy, in'om",
+        "ta'sir, taasurot, she'riyat"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri shakli \"taassurot\" (ikki a bilan); \"taasurot\" shakli xato.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda talaffuzda jarangli undosh jarangsizlashadi, lekin bu yozuvda aks etmaydi?",
+      "options": [
+        "kitob",
+        "kitobi",
+        "bola",
+        "qalam"
+      ],
+      "answer": 0,
+      "explanation": "So'z oxiridagi b talaffuzda p kabi aytiladi: kitob [kitop]; \"kitobi\"da b unlidan oldin kelgani uchun o'zgarmaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Tarvuzi qo'ltig'idan tushdi\" iborasining ma'nosini toping.",
+      "options": [
+        "juda xursand bo'ldi",
+        "qattiq qo'rqib ketdi",
+        "umidi puchga chiqib, hafsalasi pir bo'ldi",
+        "ishni tez bitirdi"
+      ],
+      "answer": 2,
+      "explanation": "Bu frazeologizm kutgan narsasi bo'lmay, ruhi tushib ketganini bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifatdosh otlashib (ot o'rnida) kelgan?",
+      "options": [
+        "O'qigan kitobim juda qiziq edi.",
+        "O'qiganlar ko'p narsani biladi.",
+        "Kitobni o'qib bo'ldim.",
+        "O'qish menga yoqadi."
+      ],
+      "answer": 1,
+      "explanation": "\"O'qiganlar\" — sifatdosh ko'plik qo'shimchasini olib, ega vazifasida otlashgan; \"o'qigan kitobim\"da esa aniqlovchi, \"o'qib\" — ravishdosh, \"o'qish\" — harakat nomi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Gapning kesimi qaysi so'z turkumi bilan ifodalangan: \"Mening orzuim — shifokor.\"",
+      "options": [
+        "ot",
+        "sifat",
+        "fe'l",
+        "olmosh"
+      ],
+      "answer": 0,
+      "explanation": "Kesim \"shifokor\" — ot bilan ifodalangan; ega bilan ot-kesim orasida tire qo'yilgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vergul noto'g'ri qo'yilgan?",
+      "options": [
+        "Afsuski, u kelmadi.",
+        "Menimcha, bu to'g'ri qaror.",
+        "Shubhasiz, mehnat insonni ulug'laydi.",
+        "U, kecha kutubxonaga bordi."
+      ],
+      "answer": 3,
+      "explanation": "Kirish so'zlar vergul bilan ajratiladi; \"U, kecha...\" gapida ega bilan hol o'rtasiga vergul qo'yish asossiz.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"Qishloq kutubxonasiga yangi kitoblar keltirilgach, kitobxonlar soni ikki oyda ikki baravar oshdi. Ilgari kutubxonaga asosan keksalar kelardi, endi esa o'quvchilar ham navbat kutadi.\" Matndan qaysi xulosa kelib chiqadi?",
+      "options": [
+        "Keksalar kutubxonaga kelmay qo'ygan.",
+        "Kutubxonadagi kitoblar soni ikki baravar ko'paydi.",
+        "Yangi kitoblar yoshlarni ham kutubxonaga jalb qilgan.",
+        "Kitobxonlar soni har oy ikki baravar oshgan."
+      ],
+      "answer": 2,
+      "explanation": "\"Endi o'quvchilar ham\" — yoshlar qo'shilganini bildiradi; ikki baravar oshgani kitoblar emas, kitobxonlar va ikki oyda.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi asar Abdulla Qodiriy qalamiga mansub?",
+      "options": [
+        "\"Kecha va kunduz\"",
+        "\"Mehrobdan chayon\"",
+        "\"Navoiy\"",
+        "\"Sinchalak\""
+      ],
+      "answer": 1,
+      "explanation": "\"Mehrobdan chayon\" — Qodiriy romani; \"Kecha va kunduz\" — Cho'lpon, \"Navoiy\" — Oybek, \"Sinchalak\" — Abdulla Qahhor asari.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi doston Alisher Navoiyning \"Xamsa\"siga kirmaydi?",
+      "options": [
+        "\"Sab'ai sayyor\"",
+        "\"Saddi Iskandariy\"",
+        "\"Lison ut-tayr\"",
+        "\"Hayrat ul-abror\""
+      ],
+      "answer": 2,
+      "explanation": "\"Lison ut-tayr\" Navoiyning alohida dostoni; \"Xamsa\": Hayrat ul-abror, Farhod va Shirin, Layli va Majnun, Sab'ai sayyor, Saddi Iskandariy.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap ergashgan qo'shma gap?",
+      "options": [
+        "Agar kun botsa, havo soviydi.",
+        "Kun botdi, lekin havo hali iliq.",
+        "Kun botdi: havo soviy boshladi.",
+        "Kun botdi va havo soviy boshladi."
+      ],
+      "answer": 0,
+      "explanation": "\"Agar ... -sa\" bilan tuzilgan shart ergash gap bosh gapga tobe; qolganlari bog'langan va bog'lovchisiz qo'shma gaplar.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

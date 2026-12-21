@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 605,
+  "topicName": "Yozish: A story; A manifesto.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most effective first sentence for a story?",
+      "options": [
+        "This story is about some things that happened to me.",
+        "The phone rang at midnight, and I knew something was wrong.",
+        "I am going to write a story about my last holiday.",
+        "Once there was a day, and it was a normal day."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi hikoya boshlanishi o'quvchini darhol qiziqtiradi va voqea ichiga olib kiradi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the story: \"By the time the police arrived, the thief ___.\"",
+      "options": [
+        "had escaped",
+        "escapes",
+        "has escaped",
+        "was escape"
+      ],
+      "answer": 0,
+      "explanation": "By the time + past simple bilan avvalroq tugagan harakat past perfect bilan beriladi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the story: \"I waited at the station for hours. ___, at about ten o'clock, the train arrived.\"",
+      "options": [
+        "Firstly",
+        "In conclusion",
+        "Moreover",
+        "Eventually"
+      ],
+      "answer": 3,
+      "explanation": "Eventually — uzoq kutishdan keyin, nihoyat; boshqalari ro'yxat yoki xulosa bog'lovchilari.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"She opened the letter ___, afraid of what it might say.\"",
+      "options": [
+        "nervous",
+        "nervousness",
+        "nervously",
+        "nerve"
+      ],
+      "answer": 2,
+      "explanation": "Fe'lni (opened) ravish tasvirlaydi: nervous + -ly.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Writing a manifesto: \"If I am elected, I ___ more after-school clubs.\"",
+      "options": [
+        "will introduce",
+        "would have introduced",
+        "introduced",
+        "had introduced"
+      ],
+      "answer": 0,
+      "explanation": "Saylansam (real kelajak) — 1-tur shart: If + present, will + V.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What should the opening paragraph of a manifesto do?",
+      "options": [
+        "list every problem the school had in the past",
+        "describe the candidate's favourite hobbies in detail",
+        "criticise the other candidates as strongly as possible",
+        "introduce the candidate and say why they are standing"
+      ],
+      "answer": 3,
+      "explanation": "Manifesto avval nomzodni tanishtiradi va nima uchun saylovda qatnashayotganini aytadi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is punctuated correctly?",
+      "options": [
+        "\"Run\"! shouted Tom.",
+        "\"Run!\" shouted Tom.",
+        "\"Run!\", shouted Tom.",
+        "\"Run! shouted Tom.\""
+      ],
+      "answer": 1,
+      "explanation": "Undov belgisi qo'shtirnoq ichida bo'ladi, undan keyin vergul qo'yilmaydi va \"shouted\" kichik harf bilan yoziladi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is a call to action, that is, it tells the voters to do something?",
+      "options": [
+        "The other candidates have no good ideas for our school.",
+        "I suppose you could vote for me if you have nothing better.",
+        "Vote for me, and together we will make our school greener.",
+        "Voting is happening on Friday in the school hall at nine."
+      ],
+      "answer": 2,
+      "explanation": "Call to action — buyruq shaklidagi \"Vote for me\"; qolganlari darak gaplar.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the opening of a story: \"The sun ___ and the birds ___ when we set off on our journey.\"",
+      "options": [
+        "was shining / were singing",
+        "shone / have sung",
+        "had shone / sang",
+        "is shining / are singing"
+      ],
+      "answer": 0,
+      "explanation": "Hikoyada fon tasviri past continuous bilan beriladi; asosiy voqea (set off) — past simple.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which promise includes both a number and a fixed deadline?",
+      "options": [
+        "I will make absolutely everything at school better.",
+        "I will improve the canteen as soon as possible.",
+        "I will cancel all exams and homework forever.",
+        "I will ask for three new water fountains by June."
+      ],
+      "answer": 3,
+      "explanation": "Faqat oxirgi variantda raqam (three) va aniq muddat (by June) bor.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

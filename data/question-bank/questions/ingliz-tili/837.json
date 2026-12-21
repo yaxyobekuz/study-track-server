@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 837,
+  "topicName": "Grammatika: Impersonal reporting structures. | Exam success: Multiple choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "People say that the castle is haunted. Which sentence has the same meaning?",
+      "options": [
+        "The castle is said being haunted.",
+        "The castle says to be haunted.",
+        "The castle is said to be haunted.",
+        "The castle is saying to be haunted."
+      ],
+      "answer": 2,
+      "explanation": "Pattern B: subject + be + past participle + to-infinitive.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"It is believed that the thief ______ the country last night.\"",
+      "options": [
+        "left",
+        "to have left",
+        "to leave",
+        "having left"
+      ],
+      "answer": 0,
+      "explanation": "Pattern A: It + be + past participle + that + to'liq gap (ega + fe'l): ... that the thief left ...",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "People think the painting was stolen in 1990. Which sentence has the same meaning?",
+      "options": [
+        "The painting is thought to be stolen in 1990.",
+        "The painting is thought to have stolen in 1990.",
+        "The painting is thought being stolen in 1990.",
+        "The painting is thought to have been stolen in 1990."
+      ],
+      "answer": 3,
+      "explanation": "Harakat o'tgan zamonda va majhul: to have been + past participle.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At the time, people believed that the earth was flat. Which sentence has the same meaning?",
+      "options": [
+        "At the time, the earth is believed to be flat.",
+        "At the time, the earth was believed to be flat.",
+        "At the time, the earth was believing to be flat.",
+        "At the time, the earth was believed being flat."
+      ],
+      "answer": 1,
+      "explanation": "Fikr o'tmishda bildirilgan (was believed) va holat o'sha paytga to'g'ri keladi — to be.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is CORRECT?",
+      "options": [
+        "It reports that the singer is planning a world tour.",
+        "The singer is reported that she is planning a world tour.",
+        "It is reported the singer to be planning a world tour.",
+        "It is reported that the singer is planning a world tour."
+      ],
+      "answer": 3,
+      "explanation": "Pattern A: It + is + reported + that + gap; boshqa variantlar ikki andozani aralashtirgan.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "They say the president is staying at a secret location. Which sentence has the same meaning?",
+      "options": [
+        "The president is said to have stayed at a secret location.",
+        "The president is said to be staying at a secret location.",
+        "The president is said to stay at a secret location.",
+        "The president is said staying at a secret location."
+      ],
+      "answer": 1,
+      "explanation": "Hozir davom etayotgan harakat — continuous infinitive: to be staying.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Multiple choice cloze. Choose the word that best fits the gap.\n\"The building is ______ to be worth more than £10 million.\"",
+      "options": [
+        "estimated",
+        "guessed",
+        "counted",
+        "measured"
+      ],
+      "answer": 0,
+      "explanation": "\"Be estimated to be worth\" — taxminan baholanmoq; boshqa fe'llar bu andozada ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Multiple choice cloze. Choose the option that best fits the gap.\n\"The festival is expected ______ more than 100,000 visitors this year.\"",
+      "options": [
+        "attracting",
+        "that it attracts",
+        "to attract",
+        "to have attracted"
+      ],
+      "answer": 2,
+      "explanation": "Pattern B: be expected + to-infinitive; kelajakdagi harakat bo'lgani uchun oddiy \"to attract\".",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "It has been suggested that the house took years to build.",
+        "The house is suggested to have taken years to build.",
+        "He is known to have visited the house twice.",
+        "It is said that the garden is completely indoors."
+      ],
+      "answer": 1,
+      "explanation": "\"Suggest\" faqat \"It is/has been suggested that ...\" andozasida ishlatiladi; \"subject + is suggested + to\" xato.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "They say that the old house has a secret tunnel. Rewrite the sentence starting with IT.",
+      "options": [
+        "It says that the old house has a secret tunnel.",
+        "It is said the old house to have a secret tunnel.",
+        "It is saying that the old house has a secret tunnel.",
+        "It is said that the old house has a secret tunnel."
+      ],
+      "answer": 3,
+      "explanation": "Pattern A: It + is + said + that + gap.",
+      "source": "Gateway B2+ SB p.73, 76, 80"
+    }
+  ]
+}

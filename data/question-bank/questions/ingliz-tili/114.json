@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 114,
+  "topicName": "Gapirish: Making and replying to offers; Studying abroad.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are a guest at your host family's house. Your host mother says: \"Would you like some more soup?\" You are full. What is the most polite reply?",
+      "options": [
+        "No, I wouldn't.",
+        "Yes, I'd like.",
+        "No, thanks. I'm fine.",
+        "I don't want any more soup."
+      ],
+      "answer": 2,
+      "explanation": "Taklifni xushmuomalalik bilan rad etish: \"No, thanks. I'm fine.\" \"I don't want it\" qo'pol eshitiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is an OFFER?",
+      "options": [
+        "Would you like a sandwich?",
+        "Do you like sandwiches?",
+        "Where is the sandwich?",
+        "Is there a sandwich in your bag?"
+      ],
+      "answer": 0,
+      "explanation": "\"Would you like...?\" — taklif; \"Do you like...?\" esa yoqtirish haqida so'raydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Would you like a cup of tea?\nB: ___ Thank you very much.",
+      "options": [
+        "Yes, I like.",
+        "Yes, I would like it tea.",
+        "Yes, I do.",
+        "Yes, please."
+      ],
+      "answer": 3,
+      "explanation": "Taklifga rozilik: \"Yes, please.\" \"Yes, I do\" — Do you...? savoliga javob.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct offer.",
+      "options": [
+        "Would you like much biscuits?",
+        "Would you like some biscuits?",
+        "Would you like a biscuits?",
+        "Would you like an biscuits, please?"
+      ],
+      "answer": 1,
+      "explanation": "Taklifda ko'plik sanaladigan otdan oldin some ishlatiladi (Would you like some biscuits?); a/an va much biscuits bilan bo'lmaydi; any taklifda kam ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student is studying abroad. His host father asks: \"Do you want a drink?\" Which reply is correct AND polite?",
+      "options": [
+        "Yes, please. Some water, please.",
+        "Yes, give me water, quickly.",
+        "Yes, I want a water now.",
+        "Yes, I'd like water, thank."
+      ],
+      "answer": 0,
+      "explanation": "\"Yes, please\" + aniqlik kiritish (Some water, please) — to'g'ri va xushmuomala.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the dialogue.\nA: What would you like to eat?\nB: ___",
+      "options": [
+        "I like pasta, please.",
+        "I would pasta, please.",
+        "Yes, I'd like it some, please.",
+        "I'd like some pasta, please."
+      ],
+      "answer": 3,
+      "explanation": "\"What would you like...?\" savoliga \"I'd like + ot\" bilan javob beriladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reply does NOT fit the offer \"Would you like some cake?\"",
+      "options": [
+        "Yes, please. It looks delicious.",
+        "Yes, I do. Thanks.",
+        "No, thanks. I'm not hungry.",
+        "Just a small piece, please."
+      ],
+      "answer": 1,
+      "explanation": "\"Would you like...?\" ga \"Yes, I do\" bilan javob berilmaydi — bu \"Do you...?\" savoliga javob.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with a mistake.",
+      "options": [
+        "Would you like some orange juice?",
+        "Would you like an orange?",
+        "Would you like a orange juice?",
+        "Would you like some oranges?"
+      ],
+      "answer": 2,
+      "explanation": "juice sanalmaydi, shuning uchun \"a orange juice\" noto'g'ri (some juice yoki a glass of juice).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the dialogue in the correct order.\n1) No, thanks. But I'd love some water.\n2) Here you are.\n3) Would you like some coffee?\n4) Thank you!",
+      "options": [
+        "3 – 2 – 1 – 4",
+        "1 – 3 – 2 – 4",
+        "3 – 1 – 2 – 4",
+        "3 – 1 – 4 – 2"
+      ],
+      "answer": 2,
+      "explanation": "Taklif (3) → rad etib boshqa narsa so'rash (1) → berish (2) → minnatdorchilik (4).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair shows the DIFFERENCE between the two questions correctly?\n(a) Would you like an apple?  (b) Do you like apples?",
+      "options": [
+        "(a) is an offer now; (b) asks about your general taste.",
+        "(a) asks about your general taste; (b) is an offer now.",
+        "Both questions are offers.",
+        "Both questions ask about your general taste."
+      ],
+      "answer": 0,
+      "explanation": "\"Would you like\" — hozirgi taklif; \"Do you like\" — umumiy yoqtirish haqida savol.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

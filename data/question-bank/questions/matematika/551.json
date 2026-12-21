@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 551,
+  "topicName": "Ch 21: Circles, Sector Area & Radians",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is equal to 210° in radians?",
+      "options": [
+        "5π/6",
+        "7π/6",
+        "7π/3",
+        "6π/7"
+      ],
+      "answer": 1,
+      "explanation": "210·π/180 = 7π/6.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An angle measures 3π/4 radians. What is its measure in degrees?",
+      "options": [
+        "270°",
+        "45°",
+        "120°",
+        "135°"
+      ],
+      "answer": 3,
+      "explanation": "(3π/4)·(180/π) = 135°.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A circle has radius 9. What is the length of an arc intercepted by a central angle of 80°?",
+      "options": [
+        "4π",
+        "8π",
+        "2π",
+        "18π"
+      ],
+      "answer": 0,
+      "explanation": "Yoy = 2π·9·(80/360) = 4π.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A circle has radius 6. What is the area of a sector with a central angle of 120°?",
+      "options": [
+        "4π",
+        "24π",
+        "12π",
+        "6π"
+      ],
+      "answer": 2,
+      "explanation": "Yuza = π·36·(120/360) = 12π. 4π — yoy uzunligi bilan adashtirish.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a circle of radius 5, a central angle measures 2.4 radians. What is the length of the intercepted arc?",
+      "options": [
+        "6",
+        "24",
+        "7.4",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Radianda yoy uzunligi s = rθ = 5·2.4 = 12.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An inscribed angle of a circle intercepts an arc of 110°. What is the measure of the inscribed angle?",
+      "options": [
+        "110°",
+        "55°",
+        "220°",
+        "70°"
+      ],
+      "answer": 1,
+      "explanation": "Ichki chizilgan burchak tortilgan yoyning yarmiga teng: 110°/2 = 55°.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A sector of a circle with radius 6 has an area of 15π. What is the central angle of the sector, in degrees?",
+      "options": [
+        "75°",
+        "300°",
+        "150°",
+        "120°"
+      ],
+      "answer": 2,
+      "explanation": "Butun doira yuzasi 36π; 15π/36π = 5/12; 360°·5/12 = 150°.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A sector of a circle has an arc length of 6π and an area of 27π. What is the central angle of the sector, in radians?",
+      "options": [
+        "2π/3",
+        "π/3",
+        "3π/2",
+        "4π/9"
+      ],
+      "answer": 0,
+      "explanation": "Sektor yuzasi = (1/2)·r·s → 27π = 3π·r, r = 9; θ = s/r = 6π/9 = 2π/3.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Line PT is tangent to a circle with center O at point T. If the radius of the circle is 5 and PT = 12, what is the distance PO?",
+      "options": [
+        "17",
+        "13",
+        "7",
+        "√119"
+      ],
+      "answer": 1,
+      "explanation": "Urinma radiusga perpendikulyar: PO = √(5^2 + 12^2) = 13.",
+      "source": "College Panda Math, Ch 21"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A circle has an area of 49π. A minor arc of the circle has length 7π/3. What is the measure of the central angle that intercepts this arc?",
+      "options": [
+        "30°",
+        "120°",
+        "45°",
+        "60°"
+      ],
+      "answer": 3,
+      "explanation": "r = 7; θ = s/r = (7π/3)/7 = π/3 radian = 60°.",
+      "source": "College Panda Math, Ch 21"
+    }
+  ]
+}

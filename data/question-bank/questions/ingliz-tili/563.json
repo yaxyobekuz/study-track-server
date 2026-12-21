@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 563,
+  "topicName": "Yozish: A for-and-against essay; Ideas for a prize ceremony.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a for-and-against essay, where does the writer normally give a personal opinion?",
+      "options": [
+        "in the conclusion",
+        "in the opening sentence",
+        "in every paragraph",
+        "in the title"
+      ],
+      "answer": 0,
+      "explanation": "For-and-against essayda dalillar xolis beriladi, shaxsiy fikr xulosada aytiladi.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which linker introduces an OPPOSITE argument?",
+      "options": [
+        "Furthermore",
+        "On the other hand",
+        "In addition to this",
+        "For example"
+      ],
+      "answer": 1,
+      "explanation": "'On the other hand' qarama-qarshi fikrni kiritadi; qolganlari qo'shimcha yoki misol.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Robots can do dangerous jobs. ___, they can work 24 hours a day without getting tired.\"",
+      "options": [
+        "However",
+        "In conclusion",
+        "In addition",
+        "Despite this"
+      ],
+      "answer": 2,
+      "explanation": "Keyingi gap yana bir afzallikni qo'shadi — 'In addition'.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the most suitable style for a for-and-against essay?",
+      "options": [
+        "I reckon inventions are totally awesome, you know, mate!",
+        "Inventions? Yeah, they're pretty cool, aren't they?",
+        "Everybody knows inventions are the best thing ever.",
+        "It is often argued that inventions make life easier."
+      ],
+      "answer": 3,
+      "explanation": "Essay rasmiy, shaxssiz uslubda yoziladi: 'It is often argued that...'.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"___ the high cost, many people still buy the latest smartphones.\"",
+      "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Because"
+      ],
+      "answer": 0,
+      "explanation": "'Despite' dan keyin ot (the high cost) keladi; 'Although' dan keyin to'liq gap kerak.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the main purpose of the introduction in a for-and-against essay?",
+      "options": [
+        "to give a long list of all the arguments against it",
+        "to present the topic in a general, neutral way",
+        "to tell a personal story about the topic",
+        "to summarise all the arguments already given"
+      ],
+      "answer": 1,
+      "explanation": "Kirish mavzuni umumiy va xolis tarzda tanishtiradi.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Essay title: 'Should our school hold a prize ceremony for the best student invention?' Which paragraph plan is most suitable?",
+      "options": [
+        "Opinion – arguments for – opinion again – conclusion",
+        "Story about an invention – arguments for – conclusion",
+        "Introduction – arguments for – arguments against – conclusion",
+        "Arguments against – introduction – arguments for – ending"
+      ],
+      "answer": 2,
+      "explanation": "For-and-against essayning standart tuzilishi: kirish, 'for', 'against', fikr bilan xulosa.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the linker correctly?",
+      "options": [
+        "Despite prizes really motivate students, they can also cause stress.",
+        "However prizes motivate students, they can also cause stress.",
+        "In spite of prizes motivate students, they can cause stress.",
+        "Although prizes motivate students, they can also cause stress."
+      ],
+      "answer": 3,
+      "explanation": "'Although' + to'liq gap; 'Despite/In spite of' dan keyin ot yoki -ing kerak, 'However' bunday bog'lamaydi.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best topic sentence for the 'against' paragraph?",
+      "options": [
+        "On the other hand, a prize ceremony also has several drawbacks.",
+        "To begin with, a ceremony encourages students to work harder.",
+        "In conclusion, I believe the ceremony is a very good idea.",
+        "For example, last year's winner built a small robot."
+      ],
+      "answer": 0,
+      "explanation": "'Against' paragrafi kamchiliklarni kirituvchi gap bilan boshlanadi.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best conclusion for the essay about a prize ceremony?",
+      "options": [
+        "To sum up, there are many other arguments that I haven't mentioned yet.",
+        "To sum up, despite some disadvantages, I believe the benefits are greater.",
+        "To sum up, a prize ceremony is an event where people get prizes.",
+        "To sum up, the ceremony costs money and it can also take a long time."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi xulosa ikki tomonni muvozanatlab, asosli shaxsiy fikr beradi.",
+      "source": "Gateway B1+, Unit 6 Writing (mavzu nomi asosida)"
+    }
+  ]
+}

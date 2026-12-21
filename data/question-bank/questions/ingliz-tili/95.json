@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 95,
+  "topicName": "Grammatika: wh- questions; Adverbs of frequency.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ do you get up?\nB: At seven o'clock.",
+      "options": [
+        "What time",
+        "Where",
+        "Who",
+        "How often"
+      ],
+      "answer": 0,
+      "explanation": "Aniq soat so'ralganda \"What time\" ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where ___ your grandparents live?",
+      "options": [
+        "does",
+        "are",
+        "is",
+        "do"
+      ],
+      "answer": 3,
+      "explanation": "\"Grandparents\" ko'plik (they) — so'roqda \"do\"; \"live\" bilan \"are\" ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ late for school. (never)",
+      "options": [
+        "never am",
+        "am never",
+        "never be",
+        "am not never"
+      ],
+      "answer": 1,
+      "explanation": "Chastota ravishi \"be\" fe'lidan keyin keladi: I am never late.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ breakfast. (always)",
+      "options": [
+        "has always",
+        "always has",
+        "always have",
+        "is always has"
+      ],
+      "answer": 1,
+      "explanation": "Chastota ravishi asosiy fe'ldan oldin keladi; she bilan \"has\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ do you go swimming?\nB: Twice a week.",
+      "options": [
+        "How much",
+        "How many",
+        "What time",
+        "How often"
+      ],
+      "answer": 3,
+      "explanation": "Qanchalik tez-tez — \"How often\"; javob \"twice a week\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which list goes from 100% to 0%?",
+      "options": [
+        "always, usually, often, sometimes, hardly ever, never",
+        "always, often, usually, sometimes, never, hardly ever",
+        "usually, always, sometimes, often, hardly ever, never",
+        "always, usually, sometimes, often, never, hardly ever"
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri tartib: always > usually > often > sometimes > hardly ever > never.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "What your brother does at weekends?",
+        "What does your brother does at weekends?",
+        "What does your brother do at weekends?",
+        "What do your brother do at weekends?"
+      ],
+      "answer": 2,
+      "explanation": "Tartib: so'roq so'zi + does + ega + asosiy fe'l (do).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "He often plays chess after school.",
+        "They are sometimes late for class.",
+        "I hardly ever watch TV at night.",
+        "We usually are tired on Mondays."
+      ],
+      "answer": 3,
+      "explanation": "\"Be\" bilan ravish fe'ldan keyin: We are usually tired.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Answer: \"My mum works in a hospital.\" Which is the correct question?",
+      "options": [
+        "Where does your mum work?",
+        "Where does your mum works?",
+        "Where your mum works?",
+        "What does your mum work?"
+      ],
+      "answer": 0,
+      "explanation": "Joy so'raladi — Where; does dan keyin fe'l asosiy shaklda (work).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Dina plays tennis from Monday to Friday, but not at weekends. Which sentence is TRUE?",
+      "options": [
+        "She never plays tennis.",
+        "She hardly ever plays tennis.",
+        "She usually plays tennis.",
+        "She always plays tennis at weekends."
+      ],
+      "answer": 2,
+      "explanation": "Haftaning 7 kunidan 5 tasida o'ynaydi — usually; dam olish kunlari o'ynamaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

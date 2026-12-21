@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 699,
+  "topicName": "Physical well-being: Understanding nutrition.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which nutrient is the body's main source of energy and is found in bread, rice and pasta?",
+      "options": [
+        "saturated fats",
+        "vitamins",
+        "carbohydrates",
+        "minerals and salts"
+      ],
+      "answer": 2,
+      "explanation": "Non, guruch va makaron uglevodlarga boy — ular asosiy energiya manbai.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does the body mainly need protein for?",
+      "options": [
+        "to build and repair muscles and tissues",
+        "to help food move through the gut",
+        "to give quick energy before sleep",
+        "to keep the body cool in summer"
+      ],
+      "answer": 0,
+      "explanation": "Oqsil mushak va to'qimalarni qurish va tiklash uchun kerak; ovqat hazmiga kletchatka yordam beradi.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A teenager who doesn't eat dairy products wants to get enough calcium for strong bones. Which choice would help most?",
+      "options": [
+        "cucumber",
+        "white rice",
+        "apple juice",
+        "fortified soya milk"
+      ],
+      "answer": 3,
+      "explanation": "Kalsiy bilan boyitilgan (fortified) soya suti sut mahsulotlari o'rnini bosadi; qolganlarida kalsiy juda kam.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A food label says a 30 g serving of cereal contains 9 g of sugar. How much sugar is in 100 g of the cereal?",
+      "options": [
+        "27 g",
+        "30 g",
+        "9 g",
+        "3 g"
+      ],
+      "answer": 1,
+      "explanation": "9 ÷ 30 × 100 = 30 g.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On UK 'traffic light' food labels, what does a RED colour for salt mean?",
+      "options": [
+        "The food contains no salt at all.",
+        "The food has a medium amount of salt.",
+        "It is high in salt — eat it only occasionally.",
+        "The salt in the food comes from natural sources."
+      ],
+      "answer": 2,
+      "explanation": "Qizil — yuqori miqdor, sariq (amber) — o'rtacha, yashil — past miqdorni bildiradi.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which nutrient helps digestion and is found in wholegrain bread, beans and vegetables?",
+      "options": [
+        "fat",
+        "fibre",
+        "sugar",
+        "salt"
+      ],
+      "answer": 1,
+      "explanation": "Kletchatka (fibre) ovqat hazm qilishga yordam beradi va to'liq donli mahsulotlarda bo'ladi.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of these is a healthier food swap?",
+      "options": [
+        "Choosing wholemeal bread instead of white bread",
+        "Choosing juice with added sugar instead of water",
+        "Frying vegetables instead of steaming them",
+        "Replacing breakfast with an energy drink"
+      ],
+      "answer": 0,
+      "explanation": "To'liq donli non kletchatkaga boyroq; qolgan almashtirishlar shakar yoki yog'ni oshiradi.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yoghurt A contains 4.5 g of fat per 100 g. One 150 g pot of Yoghurt B contains 2 g of fat. Which has less fat per 100 g?",
+      "options": [
+        "A, 4.5 g per 100 g",
+        "B, about 3 g per 100 g",
+        "They contain the same amount",
+        "B, about 1.3 g per 100 g"
+      ],
+      "answer": 3,
+      "explanation": "B: 2 ÷ 150 × 100 ≈ 1,3 g, bu A dagi 4,5 g dan kam.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which vitamin, found in oranges, kiwis and peppers, helps the immune system and healing?",
+      "options": [
+        "vitamin D",
+        "vitamin C",
+        "vitamin B12",
+        "vitamin K"
+      ],
+      "answer": 1,
+      "explanation": "Apelsin, kivi va qalampir C vitaminiga boy; D vitamini asosan quyosh nuri va baliqdan olinadi.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about fats is correct?",
+      "options": [
+        "All fats are bad for you and should be removed completely from your diet.",
+        "Saturated fats are mainly found in fish and avocados.",
+        "Unsaturated fats, such as olive oil, are healthier than saturated fats.",
+        "Butter is one of the best sources of unsaturated fat."
+      ],
+      "answer": 2,
+      "explanation": "To'yinmagan yog'lar (yong'oq, zaytun moyi) foydaliroq; sariyog' to'yingan yog'ga boy, yog'lar umuman kerak.",
+      "source": "Gateway B2, Unit 6 Life skills (mavzu nomi asosida)"
+    }
+  ]
+}

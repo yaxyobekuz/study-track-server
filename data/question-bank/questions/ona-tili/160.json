@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 160,
+  "topicName": "She'riy san'atlar II",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Yor oldida yuzim yer, / Ko'ngil g'am-u alam yer» misralarida qofiyadagi «yer» so'zi orqali qaysi san'at hosil qilingan?",
+      "options": [
+        "Tajnis",
+        "Tazod",
+        "Irsoli masal",
+        "Husni ta'lil"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi «yer» — zamin, ikkinchisi — «yemoq» fe'li: shakldosh (omonim) so'zlar qofiyada kelib tajnis hosil qilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kecha-kunduz o'yladim, achchiq-chuchuk so'yladim» misrasida qaysi san'at qo'llangan?",
+      "options": [
+        "Tajnis",
+        "Tazod",
+        "Husni ta'lil",
+        "Sifatlash"
+      ],
+      "answer": 1,
+      "explanation": "Kecha — kunduz, achchiq — chuchuk zid ma'noli so'zlar; ularni qarama-qarshi qo'yish tazod san'atidir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misrada irsoli masal san'ati qo'llangan?",
+      "options": [
+        "Ko'zlaring yulduzdek charaqlar tunda",
+        "Yor yuzin ko'rgach, uyalib qizardi gul",
+        "Sabr qilgil, ey ko'ngil, sabrning tagi sariq oltin",
+        "Bahor keldi, bog'lar yashnab ketdi"
+      ],
+      "answer": 2,
+      "explanation": "Misrada «Sabrning tagi sariq oltin» xalq maqoli fikrni dalillash uchun keltirilgan — bu irsoli masal.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bulut yig'lar sening hajringda, yorim, / Shu bois yomg'ir yog'ar har bahor» misralarida qaysi san'at bor?",
+      "options": [
+        "Tazod",
+        "Irsoli masal",
+        "Tajnis",
+        "Husni ta'lil"
+      ],
+      "answer": 3,
+      "explanation": "Yomg'ir yog'ishining tabiiy sababi o'rniga shoir go'zal, xayoliy sabab (bulutning hajrdan yig'lashi) ko'rsatgan — husni ta'lil.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada sifat badiiy tasvir vositasi — sifatlash (epitet) vazifasida kelgan?",
+      "options": [
+        "yog'och qoshiq",
+        "temir darvoza",
+        "oltin kuz",
+        "uch qavatli uy"
+      ],
+      "answer": 2,
+      "explanation": "«Oltin kuz»da sifat ko'chma ma'noda kuzning go'zalligi va rangini obrazli ifodalaydi; qolganlarida sifat narsaning oddiy belgisini bildiradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misrada tazod san'ati qo'llangan?",
+      "options": [
+        "Do'st achchiq gapirar, dushman shirin so'zlar",
+        "Bahor keldi, bog'larda gullar ochilib yashnadi",
+        "Oy yuzingni ko'rib ko'nglim yayradi",
+        "Ko'zimdan oqqan yosh daryo bo'ldi"
+      ],
+      "answer": 0,
+      "explanation": "Do'st — dushman, achchiq — shirin zid ma'noli so'zlar qarama-qarshi qo'yilgan — tazod.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikdagi so'zlar qofiyada kelib tajnis hosil qila oladi?",
+      "options": [
+        "oq — qora",
+        "ko'z — yuz",
+        "gul (chechak) — gul (chechak)",
+        "ot (hayvon) — ot (kishi ismi)"
+      ],
+      "answer": 3,
+      "explanation": "Tajnis uchun so'zlar shakli bir xil, ma'nosi har xil bo'lishi kerak; «oq — qora» tazod, «ko'z — yuz» oddiy qofiya, bir ma'noli so'z takrori tajnis emas.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi misrada husni ta'lil bor, lekin u tashbih, tazod yoki mubolag'a emas?",
+      "options": [
+        "Yuzing oydek yorug', so'zing shakardek",
+        "Lola bag'ri qora — yor yuzin ko'rib rashkdan kuygani uchun",
+        "Kecha-kunduz yo'l yurdim, yorni topmadim",
+        "Ko'z yoshim to'kilib, daryolar bo'ldi"
+      ],
+      "answer": 1,
+      "explanation": "Lola bag'ridagi qora dog'ning tabiiy sababi o'rniga xayoliy sabab (rashkdan kuyish) keltirilgan; qolganlari tashbih, tazod va mubolag'a.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Shoir mehnatga undab, misraga «Ko'z qo'rqoq, qo'l botir» maqolini kiritgan. Maqolning shu tarzda keltirilishi qaysi san'atni hosil qiladi?",
+      "options": [
+        "Tazod — «ko'z» va «qo'l» zid ma'noli so'zlar",
+        "Tajnis — misradagi so'zlar shakldosh",
+        "Irsoli masal — xalq maqoli fikrni dalillash uchun keltirilgan",
+        "Husni ta'lil — hodisaga xayoliy sabab berilgan"
+      ],
+      "answer": 2,
+      "explanation": "Tayyor maqol yoki hikmatli so'zni she'rga kiritish irsoli masal; «ko'z» va «qo'l» zid ma'noli emas, shakldosh ham emas.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi misrada sifatlash bor, ammo tashbih yo'q?",
+      "options": [
+        "Sho'x shamol sochlarimni silab o'tdi",
+        "Yuzing guldek ochildi bu sahar chog'ida, yorim",
+        "Ko'zlari yulduzdek charaqlaydi",
+        "Lablari g'unchadek nozik va qizil"
+      ],
+      "answer": 0,
+      "explanation": "«Sho'x shamol» — sifatlash; qolgan misralarda -dek qo'shimchasi bilan o'xshatish (tashbih) qilingan.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

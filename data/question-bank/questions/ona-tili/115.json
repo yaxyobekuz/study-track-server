@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 115,
+  "topicName": "Qavs va qo'shtirnoq",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda qo'shtirnoq to'g'ri ishlatilgan?",
+      "options": [
+        "Abdulla Qodiriyning \"O'tkan kunlar romanini\" o'qidim.",
+        "Abdulla Qodiriyning \"O'tkan kunlar\" romanini o'qidim.",
+        "\"Abdulla Qodiriyning\" O'tkan kunlar romanini o'qidim.",
+        "Abdulla Qodiriyning O'tkan kunlar \"romanini\" o'qidim."
+      ],
+      "answer": 1,
+      "explanation": "Asar nomi qo'shtirnoqqa olinadi, undan keyingi turdosh so'z (romanini) qo'shtirnoqdan tashqarida qoladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Biz Ma'rifat gazetasiga obuna bo'ldik.\" Gapdagi qaysi qism qo'shtirnoqqa olinishi kerak?",
+      "options": [
+        "Ma'rifat gazetasiga",
+        "gazetasiga obuna",
+        "Ma'rifat",
+        "obuna bo'ldik"
+      ],
+      "answer": 2,
+      "explanation": "Gazetaning nomi (Ma'rifat) qo'shtirnoqqa olinadi; \"gazetasi\" turdosh ot bo'lgani uchun qo'shtirnoqdan tashqarida yoziladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Alisher Navoiy 1441–1501 o'zbek mumtoz adabiyotining yirik vakilidir.\" Gapdagi qaysi qismni qavsga olish kerak?",
+      "options": [
+        "1441–1501",
+        "Alisher Navoiy",
+        "o'zbek mumtoz adabiyotining",
+        "yirik vakilidir"
+      ],
+      "answer": 0,
+      "explanation": "Shoirning tug'ilgan va vafot etgan yillari gapga qo'shimcha ma'lumot sifatida qavs ichida beriladi; qolgan qismlar gap bo'laklari.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qo'shtirnoq nomni emas, kinoyani bildiradi?",
+      "options": [
+        "\"Alpomish\" dostoni xalq og'zaki ijodining namunasidir.",
+        "Ukam \"Bahor\" ansamblining konsertiga bordi.",
+        "Bu \"aqlli\" maslahatingdan keyin ishimiz chippakka chiqdi.",
+        "Biz \"Lochin\" sport klubiga a'zo bo'ldik."
+      ],
+      "answer": 2,
+      "explanation": "\"Aqlli\" so'zi teskari, kinoyaviy ma'noda ishlatilgan (maslahat aslida yomon bo'lgan), shuning uchun qo'shtirnoqqa olingan; qolganlarida qo'shtirnoq nomni ajratadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda nomlar qo'shtirnoq bilan to'g'ri yozilgan?",
+      "options": [
+        "\"Navro'z sanatoriysi\", Paxtakor \"stadioni\"",
+        "Navro'z \"sanatoriysi\", \"Paxtakor stadioni\"",
+        "\"Navro'z sanatoriysi\", \"Paxtakor stadioni\"",
+        "\"Navro'z\" sanatoriysi, \"Paxtakor\" stadioni"
+      ],
+      "answer": 3,
+      "explanation": "Muassasa va inshootlarning shartli nomi qo'shtirnoqqa olinadi, ularning turini bildiruvchi so'z (sanatoriysi, stadioni) esa qo'shtirnoqdan tashqarida yoziladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qavs noto'g'ri ishlatilgan?",
+      "options": [
+        "Men (ertaga) maktabga boraman.",
+        "Ibn Sino (980–1037) buyuk tabib bo'lgan.",
+        "Qo'llanmada (5-bet) misollar keltirilgan.",
+        "Ukam (u hali besh yoshda) kitob o'qishni o'rgandi."
+      ],
+      "answer": 0,
+      "explanation": "\"Ertaga\" gapning zaruriy bo'lagi — payt holi, qo'shimcha izoh emas, shuning uchun qavsga olinmaydi; qolganlarida qavs ichida qo'shimcha ma'lumot berilgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dramatik asarda qahramon nutqidan oldin berilgan muallif izohi (remarka) odatda qaysi belgi ichida yoziladi: \"Otabek ( o'ylanib ) Bu ishni ertaga hal qilamiz.\"",
+      "options": [
+        "qo'shtirnoq",
+        "qavs",
+        "tire",
+        "ikki nuqta"
+      ],
+      "answer": 1,
+      "explanation": "Dramatik asarlarda qahramonning holati, harakatini ko'rsatuvchi muallif izohlari — remarkalar qavs ichida beriladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Mening do'stim (u bilan bolalikdan birga o'sganmiz) bugun shaharga ko'chib ketdi.\" Qavsdagi qism qanday vazifa bajaradi?",
+      "options": [
+        "egani izohlovchi aniqlovchi bo'lib, u bilan grammatik bog'langan",
+        "ko'chirma gap bo'lib, o'zganing nutqini aynan beradi",
+        "kiritma gap bo'lib, qo'shimcha izoh beradi va gap bo'laklari bilan bog'lanmaydi",
+        "kinoya ma'nosidagi so'zni ajratib ko'rsatadi"
+      ],
+      "answer": 2,
+      "explanation": "Qavs ichidagi qism alohida kiritma gap: u gapga qo'shimcha ma'lumot qo'shadi, olib tashlansa ham asosiy gap mazmuni va tuzilishi buzilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda qo'shtirnoq ortiqcha ishlatilgan?",
+      "options": [
+        "\"Alpomish\" dostoni ko'p tillarga tarjima qilingan.",
+        "Biz \"Toshkent\" shahrida yashaymiz.",
+        "\"Paxtakor\" jamoasi kecha g'alaba qozondi.",
+        "Ukam \"Bilimdonlar\" ko'rik-tanlovida qatnashdi."
+      ],
+      "answer": 1,
+      "explanation": "Shahar, daryo, mamlakat kabi geografik nomlar qo'shtirnoqqa olinmaydi; asar, jamoa, tanlov kabi shartli nomlar esa qo'shtirnoqda yoziladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qavs va qo'shtirnoq to'g'ri ishlatilgan?",
+      "options": [
+        "Cho'lpon \"(asl ismi Abdulhamid Sulaymon o'g'li Yunusov)\" Kecha va kunduz romanini yozgan.",
+        "\"Cho'lpon\" (asl ismi Abdulhamid Sulaymon o'g'li Yunusov) Kecha va kunduz \"romanini\" yozgan.",
+        "Cho'lpon, asl ismi (Abdulhamid Sulaymon o'g'li Yunusov), \"Kecha va kunduz romanini\" yozgan.",
+        "Cho'lpon (asl ismi Abdulhamid Sulaymon o'g'li Yunusov) \"Kecha va kunduz\" romanini yozgan."
+      ],
+      "answer": 3,
+      "explanation": "Qo'shimcha ma'lumot (asl ismi) qavsga, asar nomi qo'shtirnoqqa olinadi; turdosh so'z \"romanini\" qo'shtirnoqdan tashqarida qoladi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

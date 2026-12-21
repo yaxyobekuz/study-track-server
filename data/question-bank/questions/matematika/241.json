@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 241,
+  "topicName": "Aylana va doira",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Aylana uzunligi 18π sm. Shu aylana bilan chegaralangan doira yuzini toping.",
+      "options": [
+        "324π sm²",
+        "162π sm²",
+        "81π sm²",
+        "9π sm²"
+      ],
+      "answer": 2,
+      "explanation": "2πr = 18π ⇒ r = 9; S = πr² = 81π sm².",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doiraning yuzi 49π sm². Uni chegaralovchi aylana uzunligini toping.",
+      "options": [
+        "14π sm",
+        "7π sm",
+        "28π sm",
+        "49π sm"
+      ],
+      "answer": 0,
+      "explanation": "πr² = 49π ⇒ r = 7; C = 2πr = 14π sm.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 12 sm bo'lgan aylanada 150° li yoyning uzunligini toping.",
+      "options": [
+        "5π sm",
+        "20π sm",
+        "15π sm",
+        "10π sm"
+      ],
+      "answer": 3,
+      "explanation": "l = πr·α/180° = π·12·150/180 = 10π sm.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 6 sm, markaziy burchagi 120° bo'lgan doiraviy sektor yuzini toping.",
+      "options": [
+        "24π sm²",
+        "12π sm²",
+        "6π sm²",
+        "4π sm²"
+      ],
+      "answer": 1,
+      "explanation": "S = πr²·α/360° = 36π·120/360 = 12π sm².",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Markazi umumiy bo'lgan ikki aylananing radiuslari 10 sm va 6 sm. Ular orasidagi halqaning yuzini toping.",
+      "options": [
+        "64π sm²",
+        "16π sm²",
+        "136π sm²",
+        "32π sm²"
+      ],
+      "answer": 0,
+      "explanation": "S = π(R² − r²) = π(100 − 36) = 64π sm².",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Doiraning radiusi 20% ga orttirilsa, uning yuzi necha foizga ortadi?",
+      "options": [
+        "20%",
+        "40%",
+        "44%",
+        "48%"
+      ],
+      "answer": 2,
+      "explanation": "Yangi radius 1,2r, yuz π(1,2r)² = 1,44πr², ya'ni 44% ga ortadi.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Doiraviy sektor yoyining uzunligi 4π sm, radiusi 6 sm. Sektor yuzini toping.",
+      "options": [
+        "24π sm²",
+        "12π sm²",
+        "6π sm²",
+        "8π sm²"
+      ],
+      "answer": 1,
+      "explanation": "S = l·r/2 = 4π·6/2 = 12π sm² (markaziy burchak 120°).",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki doira yuzlarining nisbati 9 : 16. Ularni chegaralovchi aylanalar uzunliklarining nisbatini toping.",
+      "options": [
+        "9 : 16",
+        "81 : 256",
+        "4 : 3",
+        "3 : 4"
+      ],
+      "answer": 3,
+      "explanation": "Yuzlar nisbati radiuslar kvadratlari nisbatiga teng: r₁ : r₂ = 3 : 4; uzunliklar radiuslarga proporsional, demak 3 : 4.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 6 sm bo'lgan doirada markaziy burchagi 90° bo'lgan kichik yoy va uning vatari bilan chegaralangan doira segmentining yuzini toping.",
+      "options": [
+        "(9π − 36) sm²",
+        "(36π − 18) sm²",
+        "(18π − 18) sm²",
+        "(9π − 18) sm²"
+      ],
+      "answer": 3,
+      "explanation": "Segment = sektor − uchburchak: 36π/4 − 6·6/2 = 9π − 18 sm².",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 0,35 m bo'lgan g'ildirak 1,1 km yo'lda necha marta aylanadi? (π ≈ 22/7)",
+      "options": [
+        "1000",
+        "500",
+        "250",
+        "5000"
+      ],
+      "answer": 1,
+      "explanation": "Bir aylanishda C = 2·(22/7)·0,35 = 2,2 m o'tiladi; 1100 : 2,2 = 500 marta.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

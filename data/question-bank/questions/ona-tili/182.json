@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 182,
+  "topicName": "Takrorlash: olmosh, yordamchi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda olmosh turlari to'g'ri ko'rsatilgan?",
+      "options": [
+        "men — o'zlik, o'z — kishilik, bu — ko'rsatish",
+        "men — kishilik, o'z — o'zlik, bu — belgilash",
+        "men — kishilik, o'z — belgilash, bu — ko'rsatish",
+        "men — kishilik, o'z — o'zlik, bu — ko'rsatish"
+      ],
+      "answer": 3,
+      "explanation": "men — kishilik, o'z — o'zlik, bu — ko'rsatish olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Hech kim bu savolga javob bermadi» gapidagi olmosh qaysi turga kiradi?",
+      "options": [
+        "belgilash olmoshi",
+        "bo'lishsizlik olmoshi",
+        "so'roq olmoshi",
+        "ko'rsatish olmoshi"
+      ],
+      "answer": 1,
+      "explanation": "«hech kim» — inkor ma'nosini bildiruvchi bo'lishsizlik olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda belgilash olmoshi qatnashmagan?",
+      "options": [
+        "Barcha kitoblar shu yerda.",
+        "Har bir o'quvchi javob berdi.",
+        "Hamma darsga keldi.",
+        "Kim darsga kelmadi?"
+      ],
+      "answer": 3,
+      "explanation": "hamma, har, barcha — belgilash olmoshlari; «kim» — so'roq olmoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ayiruv bog'lovchisi qo'llangan?",
+      "options": [
+        "Men va ukam birga keldik.",
+        "Uzoq kutdim, ammo u kelmadi.",
+        "Choy yoki qahva ichasizmi?",
+        "Kech qoldi, chunki yomg'ir yog'di."
+      ],
+      "answer": 2,
+      "explanation": "«yoki» — ayiruv bog'lovchisi; va — biriktiruv, chunki — ergashtiruvchi, ammo — zidlov bog'lovchisi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda inkor bog'lovchisi qo'llangan?",
+      "options": [
+        "U ham keldi, ukasi ham keldi.",
+        "Goh yomg'ir yog'adi, goh qor.",
+        "Na u keldi, na xabar yubordi.",
+        "Agar kelsang, birga boramiz."
+      ],
+      "answer": 2,
+      "explanation": "«na... na» — takroriy inkor bog'lovchisi; goh... goh — ayiruv, ham... ham — biriktiruv, agar — ergashtiruvchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi ko'makchilarning barchasi sof ko'makchi?",
+      "options": [
+        "bilan, haqida, kabi",
+        "uchun, natijasida, bilan",
+        "kabi, sababli, uchun",
+        "bilan, uchun, kabi"
+      ],
+      "answer": 3,
+      "explanation": "bilan, uchun, kabi — sof ko'makchilar; haqida, natijasida, sababli — mustaqil so'zlardan o'sib chiqqan vazifadosh ko'makchilar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ukam uyga kelgandir» gapidagi -dir yuklamasi qanday ma'no qo'shgan?",
+      "options": [
+        "gumon",
+        "inkor",
+        "so'roq",
+        "kuchaytiruv"
+      ],
+      "answer": 0,
+      "explanation": "-dir yuklamasi taxmin, gumon ma'nosini ifodalaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda modal so'z qo'llangan?",
+      "options": [
+        "Devordagi soat chiq-chiq qiladi.",
+        "Ehtimol, ertaga yomg'ir yog'adi.",
+        "Eh, qanday go'zal manzara!",
+        "Bu ishni faqat sen bajarding."
+      ],
+      "answer": 1,
+      "explanation": "«ehtimol» — so'zlovchining fikrga munosabatini bildiruvchi modal so'z; eh — undov, chiq-chiq — taqlid, faqat — yuklama.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda kishilik olmoshlari kelishik qo'shimchalari bilan to'g'ri yozilgan?",
+      "options": [
+        "menga, unga, ularni",
+        "menni, unga, ularni",
+        "menga, uga, ularni",
+        "mendan, uga, uning"
+      ],
+      "answer": 0,
+      "explanation": "u olmoshiga jo'nalish qo'shimchasi qo'shilganda n orttiriladi (unga); tushum kelishigida «meni» shakli to'g'ri.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ergashtiruvchi bog'lovchi va u ifodalagan ma'no to'g'ri ko'rsatilgan?",
+      "options": [
+        "go'yo — natija",
+        "agar — sabab",
+        "garchi — to'siqsizlik",
+        "chunki — shart"
+      ],
+      "answer": 2,
+      "explanation": "garchi — to'siqsizlik, chunki — sabab, agar — shart, go'yo — o'xshatish ma'nosini ifodalaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 138,
+  "topicName": "Asosiy qism: dalil keltirish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Kitob o'qish insonning so'z boyligini oshiradi» degan fikrni asoslash uchun qaysi dalil eng aniq va ishonchli?",
+      "options": [
+        "7-sinfdan boshlab har oy bitta roman o'qidim va insho yozganimda sinonim tanlash ancha osonlashdi.",
+        "Kitob o'qish juda foydali, buni hamma yaxshi biladi va tan oladi.",
+        "Kitob o'qimaydigan odamlar ko'payib bormoqda, bu esa juda achinarli hol.",
+        "Kitoblar qadimdan inson hayotida muhim o'rin tutib kelgan."
+      ],
+      "answer": 0,
+      "explanation": "Bu dalil aniq hayotiy tajribaga tayanadi va bevosita tezisni (so'z boyligining oshishini) tasdiqlaydi; qolganlari umumiy gap yoki tezisdan chetga chiqqan.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi dalilda «shoshilinch umumlashtirish» xatosiga yo'l qo'yilgan?",
+      "options": [
+        "Ekranga uzoq qarash ko'zni charchatadi, shuning uchun har soatda tanaffus qilish tavsiya etiladi.",
+        "Qo'shnimizning o'g'li telefon tufayli yomon o'qiydi, demak, telefon hamma bolalarni dangasa qiladi.",
+        "Sinfimizda dars vaqtida telefon o'ynagan o'quvchilar mavzuni kechroq tushunganini ustoz ham ta'kidladi.",
+        "Telefonni me'yorida ishlatgan o'quvchi undan lug'at va video darslar uchun foydalana oladi."
+      ],
+      "answer": 1,
+      "explanation": "Bitta qo'shni bolasining misolidan «hamma bolalar» haqida xulosa chiqarilgan — bu asossiz umumlashtirish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Asosiy qism paragrafi gaplarining eng mantiqiy tartibini belgilang.\n1) Masalan, har kuni ertalab yugurishni odat qilgan o'smir sovuq kunlarda ham o'zini yengib, mashg'ulotni tashlamaydi.\n2) Sport insonning irodasini chiniqtiradi.\n3) Demak, sport faqat jismoniy emas, ma'naviy tarbiya vositasi hamdir.\n4) Chunki muntazam mashg'ulot o'zini majburlashga, mag'lubiyatga chidashga o'rgatadi.",
+      "options": [
+        "1-2-4-3",
+        "2-1-3-4",
+        "2-4-1-3",
+        "4-2-1-3"
+      ],
+      "answer": 2,
+      "explanation": "Avval fikr (2), so'ng uning sababi/izohi (4), keyin aniq misol (1) va oxirida kichik xulosa (3) keladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tezis: «Jamoat transportini rivojlantirish shahar havosini tozalaydi.» Qaysi dalil bu tezisni qo'llab-quvvatlamaydi?",
+      "options": [
+        "Bitta avtobus o'nlab yengil avtomobil o'rnini bosib, chiqindi gaz miqdorini kamaytiradi.",
+        "Metro elektr bilan ishlaydi va ko'chaga tutun chiqarmaydi.",
+        "Shaxsiy mashinalar kamaysa, tirbandlikda to'xtab-yurishdan chiqadigan tutun ham kamayadi.",
+        "Avtobus chiptasi narxi ko'p oilalar uchun qulay va arzon."
+      ],
+      "answer": 3,
+      "explanation": "Chipta narxi haqidagi gap rost bo'lsa-da, havo tozaligiga aloqador emas — u tezisni asoslamaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esseda mashhur shaxs fikrini (iqtibosni) dalil sifatida keltirishning to'g'ri usuli qaysi?",
+      "options": [
+        "Iqtibosni hech qanday izohsiz paragraf oxiriga qo'yib qo'yish",
+        "Muallifini ko'rsatib, iqtibosni tezis bilan bog'lab izohlash",
+        "Bir paragrafga bir nechta iqtibosni ketma-ket terib chiqish",
+        "Muallifini ko'rsatmay, iqtibosni o'z fikringiz sifatida berish"
+      ],
+      "answer": 1,
+      "explanation": "Iqtibos o'z-o'zidan dalil bo'lmaydi: u muallifi bilan keltirilib, tezisga qanday aloqasi borligi izohlanganda ishonchli dalilga aylanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hayotiy tajriba esseda qachon samarali dalil bo'ladi?",
+      "options": [
+        "Tajriba iloji boricha uzun va barcha mayda tafsilotlari bilan hikoya qilinganda",
+        "Tajriba tezisga aloqasi bo'lmasa ham qiziqarli va kulgili bo'lganda",
+        "Tajriba aniq tafsilot bilan berilib, undan tezisga mos xulosa chiqarilganda",
+        "Tajriba izohsiz, faqat «menimcha» so'zi bilan boshlab berilganda"
+      ],
+      "answer": 2,
+      "explanation": "Shaxsiy misol aniq bo'lishi va tezisga bog'lab izohlanishi kerak; uzun hikoya yoki aloqasiz voqea dalil vazifasini bajarmaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezis: «Masofaviy ta'lim an'anaviy ta'limni to'liq almashtira olmaydi.» Qaysi qatorda qarshi fikr to'g'ri tan olinib, so'ng asosli rad etilgan?",
+      "options": [
+        "Masofaviy ta'limni yoqlaydiganlar zamonni umuman tushunmaydigan, yuzaki fikrlaydigan odamlardir.",
+        "Ba'zilar masofaviy ta'lim qulay, deydi va ular, albatta, haq, chunki qulaylik eng muhim narsa.",
+        "Masofaviy ta'lim haqida turli fikrlar bor, har kim o'zicha haq, shuning uchun bahslashish shart emas.",
+        "Ba'zilar masofaviy ta'lim vaqtni tejaydi, deydi. To'g'ri, ammo amaliy mashg'ulot va jonli muloqotni ekran to'liq o'rnini bosmaydi."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri variantda qarshi fikr tan olinadi va aniq sabab bilan rad etiladi; qolganlarida shaxsga hujum, tezisni inkor etish yoki noaniq xulosa bor.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragrafdagi qaysi gap dalil emas, balki «doiraviy» (o'zini o'zi isbotlovchi) gap hisoblanadi?\n(1) Mehnat insonni ulug'laydi. (2) Masalan, bobom qirq yil bog'bonlik qilgan va qishloqdagi hamma uni hurmat bilan tilga oladi. (3) Mehnat qilgan odam ulug'lanadi, chunki mehnat ulug'lik keltiradi. (4) Bu misol halol mehnat obro' keltirishini ko'rsatadi.",
+      "options": [
+        "3-gap",
+        "1-gap",
+        "2-gap",
+        "4-gap"
+      ],
+      "answer": 0,
+      "explanation": "3-gapda sabab sifatida tezisning o'zi qayta aytilgan (mehnat ulug'laydi, chunki ulug'lik keltiradi) — bu yangi dalil bermaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Statistik ma'lumotni dalil sifatida ishlatishda qaysi holat esse ishonchliligini pasaytiradi?",
+      "options": [
+        "Raqamni keltirib, uning tezisga qanday aloqasi borligini qisqa va aniq qilib izohlab berish",
+        "Ma'lumot olingan tashkilot nomi va yilini qisqacha ko'rsatib o'tish",
+        "Manbasi noma'lum, tekshirib bo'lmaydigan raqam keltirish («olimlar 90 foiz deyishgan»)",
+        "Bitta aniq raqamni hayotiy misol bilan to'ldirib, xulosa chiqarish"
+      ],
+      "answer": 2,
+      "explanation": "Manbasiz, noaniq raqam o'quvchida ishonch uyg'otmaydi; raqam manbasi va tezisga aloqasi bilan berilganda kuchli dalil bo'ladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezis: «Kasb tanlashda qiziqish maoshdan muhimroq.» Qaysi dalillar to'plami tezisni eng kuchli asoslaydi?",
+      "options": [
+        "Mantiqiy sabab, aniq shaxs misoli va teskari tanlov oqibati",
+        "Sabab-oqibat izohisiz, ketma-ket keltirilgan uchta turli maqol",
+        "O'z fikrini uch xil so'z bilan qayta-qayta takrorlash",
+        "Yuqori maoshning ahamiyati haqidagi ikki misol va bitta iqtibos"
+      ],
+      "answer": 0,
+      "explanation": "Turli xil dalillar (mantiq, misol, qarshi holat oqibati) birgalikda tezisni har tomonlama asoslaydi; oxirgi variant esa tezisga zid.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

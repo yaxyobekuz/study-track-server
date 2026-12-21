@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 702,
+  "topicName": "Gapirish: Negotiating and collaborating – 2; Talking about health; Discussing sports.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a collaborative task, which phrase makes a suggestion?",
+      "options": [
+        "You must choose the cycling club, no discussion.",
+        "The cycling club. That's it.",
+        "I don't care what we choose.",
+        "Why don't we choose the cycling club?"
+      ],
+      "answer": 3,
+      "explanation": "'Why don't we ...?' — taklif kiritish iborasi; 'must' buyruq, qolganlari muloqotni to'xtatadi.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression is used to disagree politely?",
+      "options": [
+        "That's a great idea, so let's go with it.",
+        "I see your point, but I'm not so sure.",
+        "You're completely wrong about that.",
+        "Exactly, I couldn't agree more."
+      ],
+      "answer": 1,
+      "explanation": "Avval sherik fikrini tan olib, keyin 'but' bilan e'tiroz bildirish — muloyim norozilik.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used to reach a final decision?",
+      "options": [
+        "What do you think about the gym?",
+        "Another possibility is a yoga class.",
+        "So, shall we go for the pool, then?",
+        "Let's start with the first option."
+      ],
+      "answer": 2,
+      "explanation": "'So, shall we go for ..., then?' — muhokamani yakunlab, qaror qabul qilish iborasi.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: I think a running club is the best option for teenagers. B: ___ It's free and you can do it anywhere.",
+      "options": [
+        "I couldn't agree more.",
+        "I'm afraid I disagree.",
+        "That's not how I see it.",
+        "I'm not so sure about that."
+      ],
+      "answer": 0,
+      "explanation": "B keyin running club foydasiga dalil keltiradi, demak u to'liq rozi.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: You look awful! What's the matter? B: ___",
+      "options": [
+        "I'm as fit as a fiddle today.",
+        "I've got a terrible sore throat.",
+        "Yes, I'd love to come.",
+        "Not at all, go ahead."
+      ],
+      "answer": 1,
+      "explanation": "'What's the matter?' savoliga simptom aytiladi; qolganlari taklif yoki ruxsatga javob.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question asks your partner for their opinion?",
+      "options": [
+        "Let's move on to the next one.",
+        "I'd say this one is the best.",
+        "Shall we decide, then?",
+        "What's your view on this?"
+      ],
+      "answer": 3,
+      "explanation": "'What's your view on ...?' sherik fikrini so'raydi; qolganlari o'tish, o'z fikri yoki qaror iboralari.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses play/go/do correctly?",
+      "options": [
+        "She goes swimming and does judo.",
+        "He plays karate and goes tennis.",
+        "We do football and play skiing.",
+        "They go yoga and do basketball."
+      ],
+      "answer": 0,
+      "explanation": "-ing sport turlari bilan go, yakkakurash va yoga bilan do, to'pli o'yinlar bilan play ishlatiladi.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase adds another argument to support your point?",
+      "options": [
+        "Sorry, could you say that again?",
+        "Well, I suppose you're right.",
+        "What's more, it's much cheaper than the gym.",
+        "Let's leave that one for now."
+      ],
+      "answer": 2,
+      "explanation": "'What's more' — yangi dalil qo'shish iborasi; boshqalari qayta so'rash, yon berish yoki o'tish.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A wants a football tournament; B wants a dance class. Which sentence offers a compromise?",
+      "options": [
+        "Football is boring, so let's just do the dance class instead.",
+        "We'll do football because I said so.",
+        "How about a tournament in spring and dance in autumn?",
+        "Let's not organise anything this year."
+      ],
+      "answer": 2,
+      "explanation": "Murosa — ikkala tomon istagini qisman qondiruvchi taklif.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: How are you feeling today? B: Much better, thanks. ___",
+      "options": [
+        "I'm still at death's door.",
+        "The doctor says I'm on the mend.",
+        "I've taken a turn for the worse.",
+        "I'm feeling really run-down."
+      ],
+      "answer": 1,
+      "explanation": "'Much better' bilan faqat 'on the mend' (sog'ayib kelyapman) mos; qolganlari ahvol yomonligini bildiradi.",
+      "source": "Gateway B2, Unit 6 Speaking (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 318,
+  "topicName": "Grammatika: Present perfect; Present perfect with ever and never.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"My brother ___ to Japan three times. He loves it there.\"",
+      "options": [
+        "have been",
+        "is been",
+        "has been",
+        "has go"
+      ],
+      "answer": 2,
+      "explanation": "\"My brother\" — uchinchi shaxs birlik, shuning uchun has + been (V3); \"three times\" tajribani bildiradi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question: \"Have you ever ___ sushi?\"",
+      "options": [
+        "eaten",
+        "ate",
+        "eat",
+        "eating"
+      ],
+      "answer": 0,
+      "explanation": "Present perfect: have + V3. \"eat\" ning uchinchi shakli — eaten; \"ate\" — past simple.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I have seen never a whale.",
+        "I haven't never seen a whale.",
+        "I has never seen a whale.",
+        "I have never seen a whale."
+      ],
+      "answer": 3,
+      "explanation": "\"never\" have va V3 orasida turadi va o'zi inkor ma'nosini beradi, shuning uchun haven't bilan birga ishlatilmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question: \"___ your parents ever ___ a marathon?\"",
+      "options": [
+        "Has / run",
+        "Have / run",
+        "Have / ran",
+        "Are / run"
+      ],
+      "answer": 1,
+      "explanation": "\"your parents\" — ko'plik, shuning uchun Have; run ning V3 shakli ham run.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct short answer: \"Has Kate ever worn a uniform at work?\" — \"No, she ___.\"",
+      "options": [
+        "hasn't",
+        "didn't",
+        "isn't",
+        "haven't"
+      ],
+      "answer": 0,
+      "explanation": "Present perfect savoliga qisqa javob o'sha yordamchi fe'l bilan beriladi: Has...? — No, she hasn't.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"We have ___ new trainers for the school trip.\"",
+      "options": [
+        "buyed",
+        "brought",
+        "bought",
+        "buy"
+      ],
+      "answer": 2,
+      "explanation": "buy noto'g'ri fe'l: buy – bought – bought. \"brought\" esa bring (olib kelmoq) fe'lining shakli.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Where's Tom?\" — \"He ___ to the shopping centre. He'll be back at six.\" Choose the best option.",
+      "options": [
+        "has been",
+        "has gone",
+        "have gone",
+        "was gone"
+      ],
+      "answer": 1,
+      "explanation": "has gone — u ketgan va hali qaytmagan; has been — borib kelgan degani. Tom hozir yo'q, demak has gone.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "She has never tried on a designer dress.",
+        "They have visited that shop twice.",
+        "I've never had a credit card.",
+        "Have you ever went to a street market?"
+      ],
+      "answer": 3,
+      "explanation": "Present perfectda V3 kerak: go – went – gone, shuning uchun \"Have you ever gone/been\" bo'lishi kerak, \"went\" xato.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means the same as \"I have not ever bought clothes online\"?",
+      "options": [
+        "I have ever bought clothes online.",
+        "I haven't never bought clothes online.",
+        "I have never bought clothes online.",
+        "I never bought clothes online yesterday."
+      ],
+      "answer": 2,
+      "explanation": "have not ever = have never. \"ever\" tasdiq gapda bunday ishlatilmaydi, ikki inkor esa xato.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Have you ever been to London?\" Choose the best reply for B.",
+      "options": [
+        "Yes, I have. I've been there twice.",
+        "Yes, I did. I've been there twice.",
+        "Yes, I have. I've went there twice.",
+        "Yes, I've. I've been there twice."
+      ],
+      "answer": 0,
+      "explanation": "Qisqa javob \"Yes, I have\" (qisqartirilmaydi), keyin to'g'ri V3 — been.",
+      "source": "Gateway 2nd ed. A2, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

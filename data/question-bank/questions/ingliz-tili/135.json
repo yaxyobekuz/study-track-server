@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 135,
+  "topicName": "Grammatika: Present continuous – affirmative and negative; Present continuous – questions and short answers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Look! The children ___ in the garden.\"",
+      "options": [
+        "playing",
+        "are playing",
+        "is playing",
+        "are plaing"
+      ],
+      "answer": 1,
+      "explanation": "Ko'plik ega bilan 'are' + fe'l-ing: are playing.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"She is ___ a letter to her friend.\"",
+      "options": [
+        "writeing",
+        "writes",
+        "writting",
+        "writing"
+      ],
+      "answer": 3,
+      "explanation": "-e bilan tugagan fe'lda e tushib qoladi: write → writing.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is spelled correctly?",
+      "options": [
+        "They're swimming in the sea.",
+        "They're swiming in the sea.",
+        "They swimming in the sea.",
+        "They're swimeing in the sea."
+      ],
+      "answer": 0,
+      "explanation": "Qisqa unli + undosh bilan tugagan fe'lda undosh ikkilanadi: swim → swimming; 'are' ham kerak.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ___ TV at the moment. I'm reading a book.\"",
+      "options": [
+        "don't watching",
+        "isn't watching",
+        "'m not watching",
+        "not am watching"
+      ],
+      "answer": 2,
+      "explanation": "Inkor: am + not + fe'l-ing → I'm not watching.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ your brother wearing a jacket today?\"",
+      "options": [
+        "Does",
+        "Are",
+        "Do",
+        "Is"
+      ],
+      "answer": 3,
+      "explanation": "Present continuous savolida 'be' oldinga chiqadi; 'your brother' birlik → Is.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Are you listening to music?\" — \"No, ___.\"",
+      "options": [
+        "I'm not",
+        "I don't",
+        "I not",
+        "I amn't"
+      ],
+      "answer": 0,
+      "explanation": "Qisqa javobda 'be' takrorlanadi: No, I'm not.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"What ___ Tom and Ella ___ now?\" — \"They're making a cake.\"",
+      "options": [
+        "do / do",
+        "are / doing",
+        "are / do",
+        "is / doing"
+      ],
+      "answer": 1,
+      "explanation": "Ko'plik ega: What are they doing? — be + -ing.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "My dad is cooking dinner.",
+        "We aren't shopping today.",
+        "He isn't sit near the window.",
+        "Is it raining now?"
+      ],
+      "answer": 2,
+      "explanation": "Present continuous'da fe'l -ing oladi: He isn't sitting.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Is your mum working today?\" — \"Yes, ___.\"",
+      "options": [
+        "she working",
+        "she's",
+        "she does",
+        "she is"
+      ],
+      "answer": 3,
+      "explanation": "Ijobiy qisqa javobda qisqartma ishlatilmaydi: Yes, she is.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Why ___? It's very sunny today!\"",
+      "options": [
+        "are you wearing a coat",
+        "you are wearing a coat",
+        "are you wear a coat",
+        "do you wearing a coat"
+      ],
+      "answer": 0,
+      "explanation": "Savolda tartib: Why + are + you + fe'l-ing.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

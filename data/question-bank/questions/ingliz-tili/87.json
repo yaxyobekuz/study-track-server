@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 87,
+  "topicName": "Yozish: An informal email; A study planner.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to start an informal email to your friend Jake?",
+      "options": [
+        "Dear Sir,",
+        "To whom it may concern,",
+        "Hi Jake,",
+        "Dear Mr Jake,"
+      ],
+      "answer": 2,
+      "explanation": "Do'stga norasmiy xat \"Hi + ism\" bilan boshlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to end an informal email to a friend?",
+      "options": [
+        "See you soon, Dilshod",
+        "Yours faithfully, Dilshod",
+        "Best regards, Mr Dilshod",
+        "I remain, sir, Dilshod"
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy xat \"See you soon / Love / Bye\" bilan tugaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the best style for an informal email?",
+      "options": [
+        "I am writing to inform you about my school.",
+        "Please find attached the school information.",
+        "I would like to request information.",
+        "I'm really happy at my new school!"
+      ],
+      "answer": 3,
+      "explanation": "Norasmiy xatda qisqartmalar (I'm) va his-tuyg'u ifodasi (!) ishlatiladi; qolganlari rasmiy.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My new school is big ___ modern. I love it!",
+      "options": [
+        "but",
+        "and",
+        "because",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Ikkita ijobiy, o'xshash fikr \"and\" bilan bog'lanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I like my new classmates, ___ the homework is very difficult.",
+      "options": [
+        "and",
+        "but",
+        "so",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Ijobiy va salbiy fikr qarama-qarshi — \"but\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an informal email about your new school, what usually comes in the first paragraph?",
+      "options": [
+        "a long list of all your school subjects",
+        "your name and \"Write back soon!\"",
+        "the address and phone number of the school",
+        "a greeting and a question like \"How are you?\""
+      ],
+      "answer": 3,
+      "explanation": "Birinchi paragrafda salomlashish va hol-ahvol so'rash bo'ladi; \"Write back soon\" oxirida.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in an informal email has a mistake?",
+      "options": [
+        "Thanks for you email.",
+        "Write back soon!",
+        "How are things with you?",
+        "Love, Malika"
+      ],
+      "answer": 0,
+      "explanation": "Egalik olmoshi kerak: Thanks for your email.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which study planner is the most realistic?",
+      "options": [
+        "Mon: study all subjects for 8 hours",
+        "Mon–Sun: maths and English from 3 pm to 11 pm",
+        "Mon: maths 1 hour; Tue: English 1 hour; Wed: free",
+        "Sunday night: all the week's homework"
+      ],
+      "answer": 2,
+      "explanation": "Real reja ishni kunlarga bo'ladi va dam olishga ham vaqt qoldiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence does NOT belong in an informal email to a friend about your school?",
+      "options": [
+        "My favourite subject is art.",
+        "Our teachers are really nice.",
+        "What's your new school like?",
+        "I look forward to receiving your reply, Sir."
+      ],
+      "answer": 3,
+      "explanation": "Bu jumla rasmiy uslubda va \"Sir\" murojaati do'stga yozilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses \"because\" correctly?",
+      "options": [
+        "I love Fridays because we've got PE.",
+        "I love Fridays because of we've got PE.",
+        "Because I love Fridays, so we've got PE.",
+        "I love Fridays because PE is on Friday too and."
+      ],
+      "answer": 0,
+      "explanation": "\"Because\" sababni bildiradi va undan keyin to'liq gap keladi; \"because of\" dan keyin gap kelmaydi, \"because\" va \"so\" birga ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

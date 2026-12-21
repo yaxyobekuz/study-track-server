@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 567,
+  "topicName": "Review test (Units 4–6): Feed your mind, Lifelong learning, Pure science — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Look at those dark clouds! It ___ rain.\"",
+      "options": [
+        "will be",
+        "is going to",
+        "is raining to",
+        "rains"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi dalilga (qora bulutlar) asoslangan bashorat — be going to.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'm sure that by 2035 scientists ___ a cure for this disease.\"",
+      "options": [
+        "will be finding",
+        "are finding",
+        "will have found",
+        "find"
+      ],
+      "answer": 2,
+      "explanation": "'by 2035' — kelajakdagi muayyan vaqtgacha tugallangan harakat: Future perfect.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You ___ wear a uniform at our school — it's optional.\"",
+      "options": [
+        "mustn't",
+        "have to",
+        "shouldn't to",
+        "don't have to"
+      ],
+      "answer": 3,
+      "explanation": "'optional' — majburiyat yo'q: don't have to; 'mustn't' taqiqni bildiradi.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"If I ___ more free time, I would learn Japanese.\"",
+      "options": [
+        "had",
+        "have",
+        "would have",
+        "will have"
+      ],
+      "answer": 0,
+      "explanation": "Second conditional: If + past simple, would + infinitive.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Her ___ to study medicine surprised her parents.\"",
+      "options": [
+        "decide",
+        "decision",
+        "decisive",
+        "decided"
+      ],
+      "answer": 1,
+      "explanation": "Bo'sh joyga ot kerak: decide + -sion suffiksi = decision.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'm thinking about ___ a robotics course next term.\"",
+      "options": [
+        "to do",
+        "do",
+        "doing",
+        "to doing"
+      ],
+      "answer": 2,
+      "explanation": "Predlog (about) dan keyin gerund keladi: doing.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My brother is really keen ___ science, but he's terrible ___ maths.\"",
+      "options": [
+        "in / at",
+        "on / in",
+        "at / on",
+        "on / at"
+      ],
+      "answer": 3,
+      "explanation": "Barqaror birikmalar: keen on, terrible at.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The old sports hall ___ next month, so PE lessons will move to the park.\"",
+      "options": [
+        "is going to be demolished",
+        "is going to demolish",
+        "will demolish",
+        "is demolishing"
+      ],
+      "answer": 0,
+      "explanation": "Bino o'zi buzmaydi, uni buzishadi — passiv: is going to be demolished.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We ___ take the exam yesterday because the teacher was ill, so we could relax.\"",
+      "options": [
+        "mustn't",
+        "didn't have to",
+        "needn't to",
+        "hadn't to"
+      ],
+      "answer": 1,
+      "explanation": "O'tgan zamonda majburiyat yo'qligi: didn't have to; 'mustn't' ning o'tgan shakli yo'q.",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"This chicken is ___cooked — it's still pink inside, so put it back in the oven.\"",
+      "options": [
+        "over",
+        "pre",
+        "under",
+        "dis"
+      ],
+      "answer": 2,
+      "explanation": "Yetarlicha pishmagan — prefiks 'under-' (undercooked).",
+      "source": "Gateway B1+, Units 4–6 (mavzu nomi asosida)"
+    }
+  ]
+}

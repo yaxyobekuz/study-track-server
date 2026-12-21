@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 852,
+  "topicName": "Grammatika: Causatives; Determiners and quantifiers. | Exam success: Word-formation cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"I don't cut my hair myself – I ______ at the hairdresser's every month.\"",
+      "options": [
+        "have cut it",
+        "have it cutting",
+        "have it cut",
+        "cut it had"
+      ],
+      "answer": 2,
+      "explanation": "Causative: have + object + past participle (have it cut) — ishni boshqa odam bajaradi.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"My laptop broke, so I got my cousin ______ it.\"",
+      "options": [
+        "to fix",
+        "fix",
+        "fixed",
+        "fixing"
+      ],
+      "answer": 0,
+      "explanation": "Get + agent + to-infinitive: got my cousin to fix it.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Before the trip, she had the mechanic ______ the brakes.\"",
+      "options": [
+        "to check",
+        "check",
+        "checked",
+        "checking"
+      ],
+      "answer": 1,
+      "explanation": "Have + agent + infinitive without to: had the mechanic check.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"We ______ our kitchen redecorated at the moment, so we're eating out every night.\"",
+      "options": [
+        "have",
+        "had",
+        "were having",
+        "are having"
+      ],
+      "answer": 3,
+      "explanation": "\"At the moment\" sababli have fe'li Present continuousda: are having + object + V3.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"______ student in the class has to give a presentation this term.\"",
+      "options": [
+        "Every",
+        "All",
+        "Most",
+        "A number of"
+      ],
+      "answer": 0,
+      "explanation": "Every + birlikdagi sanaladigan ot + birlikdagi fe'l (has); all/most/a number of bu yerda ko'plik talab qiladi.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Every of the students in our class has got a locker.",
+        "Each of the students has their own locker.",
+        "None the students has a locker.",
+        "All of students have a locker."
+      ],
+      "answer": 1,
+      "explanation": "Each of + ko'plik ot to'g'ri; \"every of\" bo'lmaydi (every one of), \"none of the\", \"all (of) the students\" bo'lishi kerak.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"There's ______ milk left in the fridge – we need to buy some.\"",
+      "options": [
+        "none",
+        "no",
+        "every",
+        "each"
+      ],
+      "answer": 1,
+      "explanation": "No ot bilan (sanalmaydigan ham) ishlatiladi; none esa ot bilan birga kelmaydi.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"A large number of customers ______ complained about the new advert.\"",
+      "options": [
+        "has",
+        "is",
+        "have",
+        "was"
+      ],
+      "answer": 2,
+      "explanation": "A (large) number of + ko'plik ot + ko'plik fe'l: have complained.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Use the word in capitals to complete the gap (word-formation cloze).\n\"The manager spoke ______ about the new product at the launch.\" (ENTHUSIASM)",
+      "options": [
+        "enthusiastic",
+        "enthusiasm",
+        "enthusiastical",
+        "enthusiastically"
+      ],
+      "answer": 3,
+      "explanation": "Fe'lni (spoke) aniqlash uchun ravish kerak: enthusiasm → enthusiastic → enthusiastically.",
+      "source": "Gateway B2+ SB p.87"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Use the word in capitals to complete the gap (word-formation cloze).\n\"Over the last decade there have been several important ______ in consumer research.\" (DISCOVER)",
+      "options": [
+        "discoveries",
+        "discovery",
+        "discovers",
+        "discovered"
+      ],
+      "answer": 0,
+      "explanation": "\"Several\" ko'plik ot talab qiladi: discover → discovery → discoveries (Exam success: ko'plikni tekshiring).",
+      "source": "Gateway B2+ SB p.87"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 43,
+  "topicName": "Algebraik kasrlar (2-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ayirmani soddalashtiring: 1/(x − 2) − 1/(x + 2)",
+      "options": [
+        "2x/(x^2 − 4)",
+        "4/(x^2 − 4)",
+        "−4/(x^2 − 4)",
+        "2/(x^2 − 4)"
+      ],
+      "answer": 1,
+      "explanation": "Umumiy maxraj x^2 − 4: ((x + 2) − (x − 2))/(x^2 − 4) = 4/(x^2 − 4).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soddalashtiring: a/(a − b) + b/(b − a)",
+      "options": [
+        "1",
+        "−1",
+        "(a + b)/(a − b)",
+        "2ab/(a − b)"
+      ],
+      "answer": 0,
+      "explanation": "b/(b − a) = −b/(a − b), demak (a − b)/(a − b) = 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytmani soddalashtiring: (x^2 − 4)/(3x) · (6x^2)/(x + 2)",
+      "options": [
+        "2x(x + 2)",
+        "2(x − 2)",
+        "2x(x − 2)",
+        "3x(x − 2)"
+      ],
+      "answer": 2,
+      "explanation": "(x − 2)(x + 2)·6x^2 / (3x(x + 2)) = 2x(x − 2).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'linmani soddalashtiring: (a^2 − 9)/(a^2 + a) : (a − 3)/(a + 1)",
+      "options": [
+        "(a − 3)/a",
+        "(a + 3)/(a + 1)",
+        "a/(a + 3)",
+        "(a + 3)/a"
+      ],
+      "answer": 3,
+      "explanation": "(a − 3)(a + 3)/(a(a + 1)) · (a + 1)/(a − 3) = (a + 3)/a.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yig'indini soddalashtiring: 2/(x^2 − 1) + 1/(x + 1)",
+      "options": [
+        "1/(x + 1)",
+        "3/(x^2 − 1)",
+        "1/(x − 1)",
+        "(x + 3)/(x^2 − 1)"
+      ],
+      "answer": 2,
+      "explanation": "(2 + (x − 1))/(x^2 − 1) = (x + 1)/((x − 1)(x + 1)) = 1/(x − 1).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a = 3, b = 2 bo'lganda (1/a + 1/b) : (1/a − 1/b) ifodaning qiymatini toping.",
+      "options": [
+        "5",
+        "1/5",
+        "−1/5",
+        "−5"
+      ],
+      "answer": 3,
+      "explanation": "Ifoda (b + a)/(b − a) ga teng: (2 + 3)/(2 − 3) = −5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Soddalashtiring: (x/(x − y) − y/(x + y)) · (x^2 − y^2)/(x^2 + y^2)",
+      "options": [
+        "x − y",
+        "1",
+        "−1",
+        "(x^2 − y^2)/(x^2 + y^2)"
+      ],
+      "answer": 1,
+      "explanation": "Qavs ichi (x^2 + xy − xy + y^2)/(x^2 − y^2) = (x^2 + y^2)/(x^2 − y^2); ko'paytma 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Soddalashtiring: 1/(x(x + 1)) + 1/((x + 1)(x + 2)) + 1/((x + 2)(x + 3))",
+      "options": [
+        "1/(x(x + 3))",
+        "3/(x(x + 3))",
+        "3/(x + 3)",
+        "3/((x + 1)(x + 3))"
+      ],
+      "answer": 1,
+      "explanation": "1/(n(n + 1)) = 1/n − 1/(n + 1): yig'indi 1/x − 1/(x + 3) = 3/(x(x + 3)).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Soddalashtiring: (a − 4/a) : (1 + 2/a)",
+      "options": [
+        "a + 2",
+        "(a − 2)/a",
+        "a − 2",
+        "a(a − 2)"
+      ],
+      "answer": 2,
+      "explanation": "(a^2 − 4)/a · a/(a + 2) = (a − 2)(a + 2)/(a + 2) = a − 2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x + 1/x = 5 bo'lsa, x^2 + 1/x^2 ning qiymatini toping.",
+      "options": [
+        "23",
+        "25",
+        "27",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "(x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25, demak x^2 + 1/x^2 = 23.",
+      "source": "IDC 1"
+    }
+  ]
+}

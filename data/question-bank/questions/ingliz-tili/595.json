@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 595,
+  "topicName": "Lug'at: Nations; State and politics; Adjective suffixes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"People from the Netherlands are ___.\"",
+      "options": [
+        "Netherlandish",
+        "Dutch",
+        "Danish",
+        "Hollandian"
+      ],
+      "answer": 1,
+      "explanation": "Niderlandiya aholisi — Dutch; Danish — Daniya.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which country – nationality pair is WRONG?",
+      "options": [
+        "Wales – Welsh",
+        "Greece – Greek",
+        "Peru – Peruvian",
+        "Switzerland – Swedish"
+      ],
+      "answer": 3,
+      "explanation": "Shveytsariya — Swiss; Swedish — Shvetsiyaga tegishli.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"In a general election, citizens ___ for the party they want to form the government.\"",
+      "options": [
+        "vote",
+        "elect",
+        "campaign",
+        "govern"
+      ],
+      "answer": 0,
+      "explanation": "\"Vote for\" — biror partiyaga ovoz bermoq; \"elect\" dan keyin \"for\" kelmaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who tries to get elected, for example as mayor, is a ___.",
+      "options": [
+        "voter",
+        "citizen",
+        "candidate",
+        "monarch"
+      ],
+      "answer": 2,
+      "explanation": "Saylovda qatnashib, saylanishga intilgan shaxs — candidate.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct adjective: \"The volunteers were very ___ during the floods; they saved many lives.\"",
+      "options": [
+        "helpless",
+        "helpful",
+        "helpfulness",
+        "unhelped"
+      ],
+      "answer": 1,
+      "explanation": "-ful qo'shimchasi \"ega\" ma'nosini beradi: helpful — foydali; helpless — ojiz.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The president's speech was very ___: it changed the way many people thought.\"",
+      "options": [
+        "influencive",
+        "influenceful",
+        "influencous",
+        "influential"
+      ],
+      "answer": 3,
+      "explanation": "influence + -ial → influential (ta'sirli); boshqa shakllar mavjud emas.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about the UK is correct?",
+      "options": [
+        "The Prime Minister leads the government, while the monarch is head of state.",
+        "The monarch is elected by the people every five years.",
+        "Members of Parliament are chosen by the monarch, not voters.",
+        "In a democracy, only the government has the right to vote."
+      ],
+      "answer": 0,
+      "explanation": "Buyuk Britaniyada hukumatni Bosh vazir boshqaradi, monarx — davlat boshlig'i; monarx saylanmaydi, deputatlarni xalq saylaydi.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"After the earthquake, many families were ___ and had to sleep in tents.\"",
+      "options": [
+        "homely",
+        "homeful",
+        "homeless",
+        "housive"
+      ],
+      "answer": 2,
+      "explanation": "-less \"-siz\" ma'nosini beradi: homeless — uysiz; homely — shinam/oddiy degan boshqa so'z.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "The Swisses are famous for making watches.",
+        "The Switzerlands are famous for making watches.",
+        "Swiss people is famous for making watches.",
+        "The Swiss are famous for making watches."
+      ],
+      "answer": 3,
+      "explanation": "-ss/-sh bilan tugaydigan millat nomlari xalqni bildirganda \"the\" bilan, ko'plik qo'shimchasiz ishlatiladi: the Swiss are.",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"In 1990 the country held its first free and ___ elections.\"",
+      "options": [
+        "democratic",
+        "democracy",
+        "democrat",
+        "democratical"
+      ],
+      "answer": 0,
+      "explanation": "Ot oldidan sifat kerak: democracy → democratic (-ic qo'shimchasi).",
+      "source": "Gateway B1+, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

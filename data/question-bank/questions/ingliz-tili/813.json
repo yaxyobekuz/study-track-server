@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 813,
+  "topicName": "Tinglash: Extinct animals (video); Discussing an article.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the extract from a podcast.\n\"People always ask me about cloning dinosaurs. The trouble is that DNA breaks down over time, and dinosaur remains are millions of years old. Unless an animal was frozen quickly and stayed frozen, we simply don't have usable DNA.\"\nWhich statement is TRUE according to the extract?",
+      "options": [
+        "Scientists have already found usable dinosaur DNA in the ice.",
+        "DNA does not change at all, even over millions of years.",
+        "The speaker expects dinosaurs to be cloned quite soon.",
+        "Quick, lasting freezing can preserve usable DNA."
+      ],
+      "answer": 3,
+      "explanation": "Matnda faqat tez muzlab, muzlagan holda qolgan hayvonda DNK saqlanishi aytilgan.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract again.\n\"People always ask me about cloning dinosaurs. The trouble is that DNA breaks down over time, and dinosaur remains are millions of years old. Unless an animal was frozen quickly and stayed frozen, we simply don't have usable DNA.\"\nWhich statement is NOT GIVEN in the extract?",
+      "options": [
+        "Some dinosaurs died in very cold regions.",
+        "DNA breaks down over time.",
+        "Dinosaur remains are millions of years old.",
+        "Usable dinosaur DNA is not currently available."
+      ],
+      "answer": 0,
+      "explanation": "Dinozavrlarning sovuq hududlarda o'lgani haqida matnda hech narsa yo'q — Not Given.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The Harvard team isn't trying to clone a mammoth directly. Instead, they're inserting genes from mammoth DNA into elephant cells, hoping to create an elephant that can survive extreme cold.\"\nWhich statement is FALSE according to the extract?",
+      "options": [
+        "The team is working with elephant cells.",
+        "The team is recreating a complete mammoth from scratch.",
+        "The aim is an animal that can survive extreme cold.",
+        "Genes from mammoth DNA are being used."
+      ],
+      "answer": 1,
+      "explanation": "Matnda jamoa mamontni to'g'ridan-to'g'ri klonlamayotgani aytilgan — bayonot matnga zid.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Supporters' main argument is environmental. Large herds trampling the snow would keep the ground colder, so less carbon would escape from the frozen soil. Tourism might be a bonus, but that's not why scientists are interested.\"\nWhat is the main reason given for bringing back mammoths?",
+      "options": [
+        "To attract more tourists to the Arctic",
+        "To provide food for people in the Arctic",
+        "To reduce the carbon escaping from frozen soil",
+        "To protect elephants from extinction"
+      ],
+      "answer": 2,
+      "explanation": "Asosiy dalil ekologik: muzlagan tuproqdan kamroq uglerod chiqishi. Turizm — asosiy sabab emas.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The passenger pigeon died out in 1914. Researchers now hope to bring it back by editing the genes of its closest living relative, the band-tailed pigeon, using DNA taken from museum specimens.\"\nWhich statement is NOT GIVEN?",
+      "options": [
+        "The project has received government funding.",
+        "The passenger pigeon is extinct.",
+        "Museum specimens are a source of DNA for the project.",
+        "A different species of pigeon is involved in the project."
+      ],
+      "answer": 0,
+      "explanation": "Moliyalash haqida matnda ma'lumot yo'q; qolganlari matnda tasdiqlangan.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The passenger pigeon has been ______ since 1914, when the last bird died in a zoo.\"",
+      "options": [
+        "endangered",
+        "extinct",
+        "vulnerable",
+        "prevalent"
+      ],
+      "answer": 1,
+      "explanation": "Oxirgi vakili o'lgan tur — extinct; endangered/vulnerable hali yashayotgan turlar uchun.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A science journalist is discussing an article: \"It keeps saying 'research suggests', but it never tells us which research or where it was published.\"\nWhich point about reading an article is she making?",
+      "options": [
+        "The news outlet that published it",
+        "Correlation and causation",
+        "The references to scientific research",
+        "The quotes from ordinary readers"
+      ],
+      "answer": 2,
+      "explanation": "U maqolada tadqiqotga aniq havola yo'qligini tanqid qilmoqda.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"So the article says chocolate makes you clever.\"\nB: \"Well, it shows that the two things go together, but that's not the same as one causing the other.\"\nWhich point is B making?",
+      "options": [
+        "The context and purpose",
+        "The source and quotes",
+        "The news outlet",
+        "Correlation and causation"
+      ],
+      "answer": 3,
+      "explanation": "B ikki narsaning birga kelishi (correlation) sabab (causation) emasligini aytmoqda.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Journalist: \"The piece was published on a website run by a chocolate manufacturer. That doesn't automatically make it false, but we should ask why it was written and who benefits.\"\nWhich statement best reflects the journalist's view?",
+      "options": [
+        "The article must be false because of the website that published it.",
+        "The purpose behind the article should be questioned.",
+        "Articles written by companies are always reliable sources.",
+        "Readers should avoid reading articles like this one completely."
+      ],
+      "answer": 1,
+      "explanation": "Jurnalist maqolani yolg'on demaydi, faqat maqsad va manfaatni so'roq qilishni tavsiya qiladi.",
+      "source": "Gateway B2+ SB p.48–50"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Professor: \"Critics say every dollar spent on de-extinction is a dollar taken away from protecting endangered species. I don't see it that way – the genetic tools we're developing could also help species that are still alive.\"\nWhich statement best describes the professor's opinion?",
+      "options": [
+        "De-extinction technology can also help endangered species.",
+        "Money should go to de-extinction projects instead of living species.",
+        "Protecting species that are still alive is mostly a waste of money.",
+        "The critics are right about how research money is being spent."
+      ],
+      "answer": 0,
+      "explanation": "Professor tanqidchilarga qo'shilmaydi: texnologiya yo'qolib borayotgan turlarga ham yordam beradi.",
+      "source": "Gateway B2+ SB p.48–50"
+    }
+  ]
+}

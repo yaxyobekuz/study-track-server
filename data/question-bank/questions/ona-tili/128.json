@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 128,
+  "topicName": "Jadval va diagramma o'qish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Jadval: maktab kutubxonasidan olingan kitoblar soni — sentabr: 120, oktabr: 150, noyabr: 135, dekabr: 180. Qaysi oyda oldingi oyga nisbatan eng katta o'sish bo'lgan?",
+      "options": [
+        "Oktabr",
+        "Dekabr",
+        "Noyabr",
+        "Sentabr"
+      ],
+      "answer": 1,
+      "explanation": "Oktabrda +30, noyabrda −15, dekabrda +45; eng katta o'sish dekabrda.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doiraviy diagramma: sinfdagi 30 o'quvchining sevimli fani — matematika 40%, ona tili 30%, ingliz tili 20%, tarix 10%. Matematikani tanlagan o'quvchilar tarixni tanlaganlardan necha nafar ko'p?",
+      "options": [
+        "30 nafar",
+        "12 nafar",
+        "3 nafar",
+        "9 nafar"
+      ],
+      "answer": 3,
+      "explanation": "Matematika: 30 · 0,4 = 12, tarix: 30 · 0,1 = 3 nafar; farq 12 − 3 = 9 nafar (30 — foizlar farqi, o'quvchi soni emas).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Grafik: shahar aholisi 2000-yilda 24 mln, 2010-yilda 28 mln, 2020-yilda 34 mln bo'lgan. Grafik asosida qaysi xulosa to'g'ri?",
+      "options": [
+        "Ikkinchi o'n yillikdagi o'sish birinchisidan 2 mln ko'p",
+        "Aholi 20 yil ichida ikki baravar ko'paygan",
+        "2000–2010-yillarda aholi 6 mln ga oshgan",
+        "Har o'n yilda aholi bir xil miqdorda oshgan"
+      ],
+      "answer": 0,
+      "explanation": "2000–2010: +4 mln, 2010–2020: +6 mln; farq 2 mln. 24 dan 34 ga o'sish ikki baravar emas.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jadval: haftaning to'rt kunidagi havo harorati — dushanba 18°, seshanba 22°, chorshanba 20°, payshanba 16°. Shu to'rt kunning o'rtacha harorati nechaga teng?",
+      "options": [
+        "20°",
+        "18°",
+        "19°",
+        "21°"
+      ],
+      "answer": 2,
+      "explanation": "(18 + 22 + 20 + 16) : 4 = 76 : 4 = 19°.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jadval: do'konda sotilgan mahsulot (dona) — olma: yanvar 200, fevral 250; nok: yanvar 100, fevral 150. Jadvalga ko'ra qaysi fikr to'g'ri?",
+      "options": [
+        "Olma savdosi foiz hisobida nokdan ko'proq o'sgan",
+        "Ikkala mahsulot savdosi bir xil foizga oshgan",
+        "Fevralda nok olmadan ko'proq sotilgan",
+        "Nok savdosi foiz hisobida olmanikidan ko'proq o'sgan"
+      ],
+      "answer": 3,
+      "explanation": "Ikkalasi 50 donaga oshgan, lekin olma 25% (50/200), nok 50% (50/100) o'sgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Infografika: bir oilaning kunlik suv sarfi 200 litr; uning 35% i dushga, 25% i hojatxonaga, 20% i kir yuvishga, 10% i ovqat tayyorlashga, 10% i boshqa ehtiyojlarga ketadi. Kir yuvishga kuniga necha litr suv sarflanadi?",
+      "options": [
+        "20 litr",
+        "40 litr",
+        "35 litr",
+        "50 litr"
+      ],
+      "answer": 1,
+      "explanation": "200 ning 20 foizi: 200 · 0,2 = 40 litr.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jadval: sport to'garaklari a'zolari — futbol 45, kurash 30, shaxmat 25 nafar (har o'quvchi faqat bitta to'garakda). Qaysi xulosani jadvaldan chiqarib BO'LMAYDI?",
+      "options": [
+        "Futbolchilar boshqa to'garakdagilarga qaraganda yaxshiroq o'qiydi",
+        "Futbolchilar jami a'zolarning 45 foizini tashkil qiladi",
+        "Kurashchilar shaxmatchilardan 5 nafar ko'p",
+        "Futbolchilar kurash va shaxmatdagilar yig'indisidan kam"
+      ],
+      "answer": 0,
+      "explanation": "Jadvalda o'zlashtirish haqida ma'lumot yo'q; qolgan uchtasi sonlardan hisoblanadi (jami 100, 30 − 25 = 5, 45 < 55).",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Chiziqli grafik: o'quvchining 100 metrga yugurish natijasi (sekund) 1–4-haftalarda: 15, 14, 14, 12. Grafikka ko'ra qaysi fikr to'g'ri?",
+      "options": [
+        "Natija har hafta yomonlashib borgan",
+        "Eng katta yaxshilanish 2-haftada kuzatilgan",
+        "3-haftada natija o'zgarmagan, 4-haftada eng ko'p yaxshilangan",
+        "4-haftada natija 3-haftaga nisbatan 3 sekund yaxshilangan"
+      ],
+      "answer": 2,
+      "explanation": "Vaqt kamaysa natija yaxshilanadi: 2-haftada −1, 3-haftada 0, 4-haftada −2 sekund — eng katta yaxshilanish 4-haftada.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jadval: imtihon natijalari — \"5\" bahoni 6 nafar, \"4\" ni 10 nafar, \"3\" ni 8 nafar, \"2\" ni 1 nafar o'quvchi olgan. Sinfning o'rtacha bahosi nechaga teng?",
+      "options": [
+        "3,50",
+        "3,84",
+        "4,00",
+        "3,96"
+      ],
+      "answer": 1,
+      "explanation": "(5·6 + 4·10 + 3·8 + 2·1) : 25 = 96 : 25 = 3,84.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doiraviy diagrammadagi sektorning markaziy burchagi 90° ga teng. Bu sektor umumiy miqdorning qancha qismini ko'rsatadi?",
+      "options": [
+        "90 foizini",
+        "9 foizini",
+        "50 foizini",
+        "25 foizini"
+      ],
+      "answer": 3,
+      "explanation": "To'liq doira 360°; 90 : 360 = 1/4, ya'ni 25%.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

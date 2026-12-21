@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 97,
+  "topicName": "Personal well-being: Attitudes to TV.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Tom watches TV for five hours every day. He often feels tired and he doesn't do his homework.\"\nWhat is the best advice for Tom?",
+      "options": [
+        "Watch TV in bed every night.",
+        "Never do your homework at home.",
+        "Watch less TV and do your homework first.",
+        "Watch even more TV every evening after dinner."
+      ],
+      "answer": 2,
+      "explanation": "Tom juda ko'p TV ko'radi va charchaydi — TV vaqtini kamaytirib, avval uy vazifasini qilish sog'lom odat.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes a healthy attitude to TV?",
+      "options": [
+        "I choose one or two programmes and then switch it off.",
+        "I always fall asleep in front of the TV at night.",
+        "I watch TV all day long at the weekend.",
+        "I never turn off the TV, even when I study."
+      ],
+      "answer": 0,
+      "explanation": "Ko'rsatuvni tanlab, keyin TV ni o'chirish — me'yorida ko'rish; qolganlari ortiqcha ekran vaqti.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria ___ TV in the morning because she hasn't got time before school.",
+      "options": [
+        "watches never",
+        "never watch",
+        "doesn't never watch",
+        "never watches"
+      ],
+      "answer": 3,
+      "explanation": "Chastota ravishi asosiy fe'ldan oldin turadi, he/she bilan fe'lga -es qo'shiladi; never bilan inkor (doesn't) ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Survey question: \"___ do you watch TV?\" — \"About two hours a day.\"",
+      "options": [
+        "What time",
+        "How many hours a day",
+        "Where",
+        "Who with"
+      ],
+      "answer": 1,
+      "explanation": "Javob davomiylik (two hours a day) haqida, shuning uchun \"How many hours a day\" so'raladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Class TV survey: 20 students answered. 12 students watch TV every day. 5 students watch TV only at the weekend. 3 students never watch TV.\nWhich statement is true?",
+      "options": [
+        "Half of the students never watch TV.",
+        "Most students in the class watch TV every day.",
+        "Five students watch TV every day.",
+        "All the students in the class watch TV at the weekend."
+      ],
+      "answer": 1,
+      "explanation": "20 tadan 12 tasi har kuni ko'radi — bu ko'pchilik; 3 kishi umuman ko'rmaydi, shuning uchun \"all\" noto'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Doctors say teenagers need less screen time.\"\nWhat does \"screen time\" mean?",
+      "options": [
+        "the time when your favourite TV programme starts",
+        "the time you spend at the cinema",
+        "time spent looking at TVs, phones or computers",
+        "the number of hours you sleep at night"
+      ],
+      "answer": 2,
+      "explanation": "Screen time — TV, telefon, kompyuter ekraniga qarab o'tkazilgan vaqt.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"I don't watch TV much on weekdays. I usually do sport after school. At the weekend I sometimes watch a film with my family.\" (Jack)\nWhich question does Jack's text NOT answer?",
+      "options": [
+        "What is Jack's favourite TV programme?",
+        "What does Jack usually do after school?",
+        "When does Jack watch films?",
+        "Who does Jack watch films with?"
+      ],
+      "answer": 0,
+      "explanation": "Matnda sport, dam olish kunlari va oila haqida bor, lekin sevimli ko'rsatuvi aytilmagan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake(s): \"My sister watch TV every evening, but she doesn't watches it in the morning.\"",
+      "options": [
+        "only watch → watches",
+        "only doesn't watches → doesn't watch",
+        "every evening → in every evening",
+        "watch → watches and doesn't watches → doesn't watch"
+      ],
+      "answer": 3,
+      "explanation": "Tasdiqda she bilan watches, inkorda doesn't dan keyin fe'l asl shaklda (watch) bo'ladi — ikkala xato tuzatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do you often watch TV during meals?\nB: ___",
+      "options": [
+        "No, I'm not. We usually talk at dinner.",
+        "Yes, I don't. I never watch it then.",
+        "No, I don't. We usually talk at dinner.",
+        "No, I doesn't. We talk at dinner."
+      ],
+      "answer": 2,
+      "explanation": "\"Do you...?\" savoliga qisqa javob \"No, I don't\"; \"I'm not\" va \"I doesn't\" xato, \"Yes, I don't\" mantiqsiz.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Anna's mum says: \"You can watch TV for one hour after you finish your homework.\" Anna finishes her homework at 7 pm.\nWhich plan follows her mum's rule?",
+      "options": [
+        "Anna watches TV from 5 pm to 7 pm.",
+        "Anna watches TV from 7 pm to 8 pm.",
+        "Anna watches TV from 7 pm to 9 pm.",
+        "Anna watches TV during homework at 6 pm."
+      ],
+      "answer": 1,
+      "explanation": "Qoida: uy vazifasidan KEYIN va faqat BIR soat — 7 dan 8 gacha.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

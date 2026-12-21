@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 19,
+  "topicName": "Tillar va millatlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "People in Brazil speak ___.",
+      "options": [
+        "Brazilian",
+        "Portuguese",
+        "Spanish",
+        "Brazil"
+      ],
+      "answer": 1,
+      "explanation": "Braziliyada rasmiy til — portugal tili (Portuguese); Brazilian — millat, til emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Akiko is from Japan. She's ___.",
+      "options": [
+        "Japan",
+        "Japanish",
+        "Japanian",
+        "Japanese"
+      ],
+      "answer": 3,
+      "explanation": "Japan — mamlakat, Japanese — millat/sifat va til.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do you speak French?\nB: Yes, I ___.",
+      "options": [
+        "speak",
+        "am",
+        "do",
+        "does"
+      ],
+      "answer": 2,
+      "explanation": "Do bilan so'roqqa qisqa javob: Yes, I do.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I like Italian food.",
+        "I like food Italian.",
+        "I like Italy food.",
+        "I like Italians foods."
+      ],
+      "answer": 0,
+      "explanation": "Ingliz tilida sifat otdan oldin keladi va o'zgarmaydi: Italian food.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which country – nationality pair is correct?",
+      "options": [
+        "Turkey – Turkian",
+        "Wales – Walish",
+        "Switzerland – Swiss",
+        "Thailand – Thailandese"
+      ],
+      "answer": 2,
+      "explanation": "Switzerland — Swiss; to'g'ri shakllar: Turkish, Welsh, Thai.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___ do you speak?\nB: English and a little Spanish.",
+      "options": [
+        "What languages",
+        "Where languages",
+        "How languages",
+        "Which language you"
+      ],
+      "answer": 0,
+      "explanation": "Tillar haqida so'raganda: What languages do you speak?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "They are come from Russia.",
+        "They comes from Russia.",
+        "They from Russia come.",
+        "They come from Russia."
+      ],
+      "answer": 3,
+      "explanation": "They bilan Present Simple: they come from; \"are come\" — be va fe'lni aralashtirish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do your parents speak English?\nB: No, they ___.",
+      "options": [
+        "doesn't",
+        "don't",
+        "aren't",
+        "not"
+      ],
+      "answer": 1,
+      "explanation": "Do bilan so'roqqa they uchun qisqa inkor javob: No, they don't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where are you from?\nB: I'm from Poland.\nA: So you speak ___?",
+      "options": [
+        "Poland",
+        "Polish",
+        "Polandish",
+        "Pole"
+      ],
+      "answer": 1,
+      "explanation": "Poland — mamlakat, Pole — polyak odam (ot); til nomi — Polish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In Argentina people speak ___, and in Austria they speak ___.",
+      "options": [
+        "Spanish / German",
+        "Argentinian / Austrian",
+        "Spanish / Austrian",
+        "Portuguese / German"
+      ],
+      "answer": 0,
+      "explanation": "Argentinada ispan tili, Avstriyada nemis tili; Argentinian va Austrian — millat nomlari.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

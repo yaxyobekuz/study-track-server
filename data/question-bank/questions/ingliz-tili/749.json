@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 749,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: News sections; News headlines; Collocations connected with the news.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "An article giving the newspaper's own opinion on an important issue appears in the ___.",
+      "options": [
+        "editorial",
+        "obituary",
+        "horoscope",
+        "classified ads"
+      ],
+      "answer": 0,
+      "explanation": "Gazetaning o'z pozitsiyasini bildiruvchi maqola 'editorial' (bosh maqola) deyiladi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which section would you find an article about the life of a famous actor who has just died?",
+      "options": [
+        "the editorial",
+        "the gossip column",
+        "the obituaries",
+        "the business section"
+      ],
+      "answer": 2,
+      "explanation": "Vafot etgan inson hayoti haqidagi maqola 'obituary' bo'limida chiqadi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Headline: \"GOVERNMENT TO AXE 500 JOBS\". What does 'axe' mean here?",
+      "options": [
+        "create",
+        "cut",
+        "advertise",
+        "protect"
+      ],
+      "answer": 1,
+      "explanation": "Sarlavha tilida 'axe' — qisqartirmoq, yo'q qilmoq (cut).",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Headline: \"POLICE PROBE STADIUM BLAZE\". What does it mean?",
+      "options": [
+        "Police have stopped a protest at the stadium.",
+        "Police are guarding the stadium after a fight.",
+        "Police have praised firefighters at the stadium.",
+        "Police are investigating a fire at the stadium."
+      ],
+      "answer": 3,
+      "explanation": "Sarlavhada 'probe' — tergov qilmoq, 'blaze' — katta yong'in.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Headline: \"MINISTER VOWS TO CURB PRICE RISES\". What does it mean?",
+      "options": [
+        "The minister has denied that prices are rising.",
+        "The minister has resigned over price rises.",
+        "The minister has promised to limit price rises.",
+        "The minister has predicted that prices will rise."
+      ],
+      "answer": 2,
+      "explanation": "'vow' — va'da bermoq, 'curb' — cheklamoq, jilovlamoq.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The scandal ___ the headlines across the country.\"",
+      "options": [
+        "hit",
+        "did",
+        "took",
+        "got"
+      ],
+      "answer": 0,
+      "explanation": "Turg'un birikma: 'hit the headlines' — gazetalarning bosh sahifasiga chiqmoq.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"I'm sorry to be the one to ___ the news, but the concert has been cancelled.\"",
+      "options": [
+        "crack",
+        "split",
+        "burst",
+        "break"
+      ],
+      "answer": 3,
+      "explanation": "'break the news' — yomon xabarni birinchi bo'lib yetkazmoq.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Headline: \"STAR QUITS SHOW\". What does it most likely mean?",
+      "options": [
+        "A star will leave the show next year.",
+        "A star has left the show.",
+        "A star always leaves shows early.",
+        "A star is thinking of leaving the show."
+      ],
+      "answer": 1,
+      "explanation": "Sarlavhalarda Present Simple yaqinda yuz bergan voqea uchun ishlatiladi; kelajak 'to + fe'l' bilan beriladi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which headline means \"The number of tourists has increased sharply\"?",
+      "options": [
+        "TOURIST NUMBERS PLUNGE",
+        "TOURISTS QUIZZED",
+        "TOURIST NUMBERS SOAR",
+        "TOURIST BID FAILS"
+      ],
+      "answer": 2,
+      "explanation": "'soar' — keskin oshmoq; 'plunge' — keskin tushmoq, 'quiz' — so'roq qilmoq, 'bid' — urinish.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"A reporter was sent to ___ the story of the floods.\"",
+      "options": [
+        "cover",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer": 0,
+      "explanation": "'cover a story' — voqeani yoritmoq (jurnalistika birikmasi).",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

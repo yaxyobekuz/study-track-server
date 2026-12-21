@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 33,
+  "topicName": "O'z shahrim va yo'l ko'rsatish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You need some aspirin for a headache. Where do you go?",
+      "options": [
+        "to the chemist's",
+        "to the post office",
+        "to the bank",
+        "to the library"
+      ],
+      "answer": 0,
+      "explanation": "Dori-darmon dorixonada (chemist's) sotiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to send a letter to your friend in London. Where do you go?",
+      "options": [
+        "to the bank",
+        "to the post office",
+        "to the bus station",
+        "to the park"
+      ],
+      "answer": 1,
+      "explanation": "Xat pochta bo'limidan (post office) jo'natiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Excuse me, is there a bank near here? B: Yes. Go ___ on, then turn left.",
+      "options": [
+        "right",
+        "next",
+        "straight",
+        "turn"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri yurish iborasi — 'Go straight on'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Excuse me, ___ B: Yes, there's one in Station Road, next to the bank.",
+      "options": [
+        "are there a supermarket near here?",
+        "where is supermarket?",
+        "is a supermarket there near?",
+        "is there a supermarket near here?"
+      ],
+      "answer": 3,
+      "explanation": "Biror joy bor-yo'qligini so'rash: Is there a ... near here? — javob 'there's one' ham mos.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which instruction means 'don't turn – walk along the same road'?",
+      "options": [
+        "Go straight on.",
+        "Turn left.",
+        "Turn right.",
+        "Go back."
+      ],
+      "answer": 0,
+      "explanation": "'Go straight on' — burilmasdan to'g'ri yuring.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best to start a paragraph about your hometown?",
+      "options": [
+        "Turn right and go straight on.",
+        "My hometown is Samarkand in Uzbekistan.",
+        "Can I have a return ticket?",
+        "There are two beds in my room."
+      ],
+      "answer": 1,
+      "explanation": "Tug'ilgan shahar haqidagi matn shahar nomi va joylashuvi bilan boshlanadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are at the station. \"Go straight on, then turn right. The museum is on the left, next to the park.\" Which sentence is TRUE?",
+      "options": [
+        "The museum is next to the station.",
+        "The park is next to the museum.",
+        "The museum is on the right.",
+        "You turn left after you go straight on."
+      ],
+      "answer": 1,
+      "explanation": "'The museum is ... next to the park' — demak park ham muzey yonida; muzey chap tomonda, burilish o'ngga.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"Go straight on and turn on the right. The bank is on the left.\"",
+      "options": [
+        "turn on the right",
+        "Go straight on",
+        "The bank is",
+        "on the left"
+      ],
+      "answer": 0,
+      "explanation": "Burilish 'turn right' deyiladi, 'turn on the right' emas; 'on the left' esa joyni bildiradi va to'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"I live in a small town by the sea. There isn't a cinema, but there are two good restaurants and a big park.\" Which sentence is TRUE about the town?",
+      "options": [
+        "It has a cinema.",
+        "It's a big city.",
+        "It has a park.",
+        "It's in the mountains."
+      ],
+      "answer": 2,
+      "explanation": "Matnda 'a big park' bor; kinoteatr yo'q, shahar kichik va dengiz bo'yida.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A tourist asks: \"Excuse me, where's the railway station?\" Which answer is NOT correct English?",
+      "options": [
+        "Turn left, then go straight on.",
+        "Go straight on, it's on the right.",
+        "It's next to the bus station.",
+        "Go right on straight and turn."
+      ],
+      "answer": 3,
+      "explanation": "So'z tartibi buzilgan: to'g'risi 'Go straight on and turn right'.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

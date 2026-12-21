@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 151,
+  "topicName": "Alisher Navoiy: hayoti",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Alisher Navoiyning tug'ilgan va vafot etgan yili hamda joyi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "1441-yil Hirotda tug'ilib, 1501-yil Hirotda vafot etgan",
+        "1441-yil Samarqandda tug'ilib, 1501-yil Hirotda vafot etgan",
+        "1483-yil Andijonda tug'ilib, 1530-yil Agrada vafot etgan",
+        "1441-yil Hirotda tug'ilib, 1501-yil Mashhadda vafot etgan"
+      ],
+      "answer": 0,
+      "explanation": "Navoiy 1441-yil 9-fevralda Hirotda tug'ilgan va 1501-yil 3-yanvarda shu shaharda vafot etgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Alisher Navoiy taxalluslari va ular qo'llangan til to'g'ri juftlangan javobni belgilang.",
+      "options": [
+        "Turkiy she'rlarida — Foniy, forsiy she'rlarida — Navoiy",
+        "Turkiy she'rlarida — Navoiy, forsiy she'rlarida — Jomiy",
+        "Turkiy she'rlarida — Navoiy, forsiy she'rlarida — Foniy",
+        "Turkiy she'rlarida — Lutfiy, forsiy she'rlarida — Foniy"
+      ],
+      "answer": 2,
+      "explanation": "Navoiy turkiy she'rlarini \"Navoiy\", forsiy she'rlarini \"Foniy\" taxallusi bilan yozgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Muhokamat ul-lug'atayn\" asarining asosiy maqsadi nima edi?",
+      "options": [
+        "Arab tili grammatikasini turkiy o'quvchilarga qoidalar bilan o'rgatish",
+        "Aruz vazni bahrlari va qoidalarini batafsil tushuntirish",
+        "Turkiy tilning fors tilidan kam emasligini, boyligini dalillash",
+        "Hirotdagi zamondosh shoirlar haqida ma'lumot berish"
+      ],
+      "answer": 2,
+      "explanation": "\"Muhokamat ul-lug'atayn\" (\"Ikki til muhokamasi\", 1499) turkiy va fors tillarini qiyoslab, turkiy tilning boyligini isbotlaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Navoiy zamondosh va o'zidan oldingi shoirlar haqida ma'lumot bergan tazkira asari qaysi?",
+      "options": [
+        "Majolis un-nafois",
+        "Mezon ul-avzon",
+        "Muhokamat ul-lug'atayn",
+        "Lison ut-tayr"
+      ],
+      "answer": 0,
+      "explanation": "\"Majolis un-nafois\" — turkiy adabiyotdagi birinchi tazkiralardan, unda yuzlab shoirlar haqida ma'lumot berilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Husayn Boyqaro bilan Navoiy munosabati haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "U Navoiyning otasi bo'lib, o'g'liga saroyda alohida tarbiya bergan hukmdor edi",
+        "Bolalikdagi do'sti; taxtga chiqqach Navoiyni muhrdor, keyin vazir qilgan",
+        "U Navoiyning ustozi bo'lib, unga aruz va she'r ilmini muntazam o'rgatgan",
+        "U Navoiyni yoshligida Hirotdan surgun qilib, umrining oxirigacha qaytarmagan"
+      ],
+      "answer": 1,
+      "explanation": "Navoiy va Husayn Boyqaro bolalikdagi do'st edilar; 1469-yil Husayn Boyqaro taxtga o'tirgach, Navoiy muhrdor, keyin vazir bo'lgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Navoiy Hirotda qurdirgan inshootlar to'g'ri berilgan qatorni aniqlang.",
+      "options": [
+        "Ulug'bek madrasasi, Bibixonim masjidi, Ko'ksaroy qasri",
+        "Ixlosiya madrasasi, Xalosiya xonaqohi, Shifoiya shifoxonasi",
+        "Sherdor madrasasi, Tillakori masjidi, Registon maydoni",
+        "Mir Arab madrasasi, Kalon masjidi, Buxoro arki"
+      ],
+      "answer": 1,
+      "explanation": "Navoiy o'z mablag'i hisobidan Hirotda Ixlosiya madrasasi, Xalosiya xonaqohi va Shifoiya shifoxonasini qurdirgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Xazoyin ul-maoniy\" ning birinchi devoni va unga mos umr davri to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Favoyid ul-kibar — bolalik",
+        "Navodir ush-shabob — bolalik",
+        "Badoyi' ul-vasat — yigitlik",
+        "G'aroyib us-sig'ar — bolalik"
+      ],
+      "answer": 3,
+      "explanation": "To'rt devon: G'aroyib us-sig'ar (bolalik), Navodir ush-shabob (yigitlik), Badoyi' ul-vasat (o'rta yosh), Favoyid ul-kibar (keksalik).",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Navoiy \"Xamsat ul-mutahayyirin\" asarini kimga bag'ishlagan?",
+      "options": [
+        "Ustozi va do'sti Abdurahmon Jomiyga",
+        "Do'sti va hukmdor Husayn Boyqaroga",
+        "Keksa shoir Mavlono Lutfiyga",
+        "Pahlavon Muhammadga"
+      ],
+      "answer": 0,
+      "explanation": "\"Xamsat ul-mutahayyirin\" Jomiyga bag'ishlangan; Pahlavon Muhammad haqida esa Navoiy alohida \"Holoti Pahlavon Muhammad\"ni yozgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Navoiy asari va uning mazmuni to'g'ri juftlangan qatorni toping.",
+      "options": [
+        "Majolis un-nafois — turkiy va fors tillarini qiyoslash",
+        "Mezon ul-avzon — aruz vazni haqidagi risola",
+        "Lison ut-tayr — shoirlar haqida ma'lumot beruvchi tazkira",
+        "Muhokamat ul-lug'atayn — avliyolar hayoti bayoni"
+      ],
+      "answer": 1,
+      "explanation": "\"Mezon ul-avzon\" aruz nazariyasiga bag'ishlangan; qolgan juftliklarda asarlar mazmuni almashtirilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Navoiy turkiy tilning boyligini isbotlash uchun \"Muhokamat ul-lug'atayn\" da qanday dalil keltirgan?",
+      "options": [
+        "Turkiy tilda arab tilidagidan ko'proq kelishik qo'shimchasi borligini ko'rsatgan",
+        "Turkiy she'rlar fors she'rlaridan doimo qisqa va ravon bo'lishini isbotlagan",
+        "Fors tilidagi barcha so'zlar turkiy tildan kelib chiqqanini da'vo qilgan",
+        "Fors tilida muqobili bo'lmagan, nozik ma'no farqli yuzta turkiy fe'lni sanab o'tgan"
+      ],
+      "answer": 3,
+      "explanation": "Navoiy fors tilida aynan muqobili yo'q yuzta turkiy fe'lni (masalan, yig'lashning turli ko'rinishlari) misol qilgan.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 51,
+  "topicName": "Bo'lishli va bo'lishsiz shakllar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat bo'lishsiz shakldagi fe'llar berilgan?",
+      "options": [
+        "keldi, o'qimadi, yozdim",
+        "kelmadi, aytma, yozmadim",
+        "kelmadi, bevafo, yozmadim",
+        "o'qimadi, keldi, yozmadik"
+      ],
+      "answer": 1,
+      "explanation": "kelmadi, aytma, yozmadim — uchalasi -ma qo'shimchali bo'lishsiz fe'l; 'bevafo' esa be- bilan yasalgan sifat, boshqa qatorlarda bo'lishli fe'l bor.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Mehmonlar hali kelishmadi' gapidagi fe'lni bo'lishli shaklga o'tkazing.",
+      "options": [
+        "kelishmaydi",
+        "keldishdi",
+        "kelishdi",
+        "kelmadi"
+      ],
+      "answer": 2,
+      "explanation": "Bo'lishli shakl hosil qilish uchun faqat -ma qo'shimchasi tushiriladi: keli-sh-(ma)-di → kelishdi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi -ma qo'shimchasi bo'lishsizlik (inkor) ma'nosini bildiradi?",
+      "options": [
+        "Onam nonushtaga suzma tayyorladi.",
+        "Bosma kitoblar soni ko'paydi.",
+        "Qovurma juda mazali chiqibdi.",
+        "Bu gapni hech kimga aytma."
+      ],
+      "answer": 3,
+      "explanation": "'Aytma' — 'aytmoq' fe'lining bo'lishsiz shakli; suzma, bosma, qovurma so'zlarida -ma fe'ldan yangi so'z yasagan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda inkor ma'nosi fe'lga qo'shilgan -ma qo'shimchasi bilan emas, alohida so'z bilan ifodalangan?",
+      "options": [
+        "Men bu kitobni hali o'qimadim.",
+        "Men bu kitobni hali o'qiganim yo'q.",
+        "Ukam darsga hech kechikmadi.",
+        "Ular safardan hali qaytmadi."
+      ],
+      "answer": 1,
+      "explanation": "Bu gapda inkorni 'yo'q' so'zi beradi, fe'l esa bo'lishli shaklda; qolganlarida inkor -ma qo'shimchasi bilan berilgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zdagi inkor ma'nosi fe'lning bo'lishsiz shakli hisoblanadi?",
+      "options": [
+        "nomaqbul",
+        "befarq",
+        "uxlamadi",
+        "noaniq"
+      ],
+      "answer": 2,
+      "explanation": "'Uxlamadi' fe'l bo'lib, -ma qo'shimchasini olgan; no-, be- old qo'shimchalari esa sifat yasaydi, fe'lning bo'lishsiz shakli emas.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Men ertaga ishga boraman' gapidagi fe'lning bo'lishsiz shakli qaysi?",
+      "options": [
+        "bormaman",
+        "boramayman",
+        "bormadiman",
+        "bormayman"
+      ],
+      "answer": 3,
+      "explanation": "-ma qo'shimchasi o'zakdan keyin qo'shiladi va keyingi -a qo'shimchasi -y ga aylanadi: bor-ma-y-man.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda fe'l bo'lishsiz shaklda bo'lsa ham, gapning umumiy mazmuni tasdiq ma'nosini beradi?",
+      "options": [
+        "Bu voqeani kim eslamaydi?",
+        "Ukam bugun maktabga bormadi.",
+        "Biz u yerda hech kimni ko'rmadik.",
+        "Opam xatga javob yozmadi."
+      ],
+      "answer": 0,
+      "explanation": "Ritorik so'roq gapda 'kim eslamaydi?' — 'hamma eslaydi' degan tasdiq ma'nosini beradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bo'lishli va bo'lishsiz fe'l birga qo'llangan?",
+      "options": [
+        "Biz kitob o'qidik va insho yozdik.",
+        "Ular kelmadi va qo'ng'iroq qilmadi.",
+        "U keldi, lekin hech narsa demadi.",
+        "Bolalar o'ynadi, kuldi, quvnadi."
+      ],
+      "answer": 2,
+      "explanation": "'Keldi' bo'lishli, 'demadi' esa -ma qo'shimchali bo'lishsiz fe'l.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'De' fe'lining bo'lishsiz shakli qaysi qatorda to'g'ri yozilgan?",
+      "options": [
+        "dimadi",
+        "demadi",
+        "deymadi",
+        "demmadi"
+      ],
+      "answer": 1,
+      "explanation": "-ma qo'shimchasi o'zak o'zgarmagan holda qo'shiladi: de + ma + di = demadi; 'dimadi' — so'zlashuvdagi talaffuz.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda bo'lishsiz shakllar to'g'ri hosil qilingan: 'yaxshilandi, kuchaydi, ko'rishdi'?",
+      "options": [
+        "yaxshilanmadi, kuchaymadi, ko'rishmadi",
+        "yaxshilanmadi, kuchmaydi, ko'rishmadi",
+        "yaxshimalandi, kuchaymadi, ko'rmashdi",
+        "yaxshilanmadi, kuchaymadi, ko'rmashdi"
+      ],
+      "answer": 0,
+      "explanation": "-ma qo'shimchasi so'z yasovchi va nisbat qo'shimchalaridan keyin, zamon qo'shimchasidan oldin keladi: ko'r-ish-ma-di.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

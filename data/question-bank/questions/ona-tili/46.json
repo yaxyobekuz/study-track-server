@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 46,
+  "topicName": "Amaliy mashqlar",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "'Ikkinchilardan' so'zi tahlili qaysi qatorda to'g'ri?",
+      "options": [
+        "tartib son, otlashgan: ko'plik + chiqish kelishigi qo'shimchasi",
+        "taqsim son, otlashgan: ko'plik + chiqish kelishigi qo'shimchasi",
+        "sifat, otlashgan: ko'plik + chiqish kelishigi qo'shimchasi",
+        "tartib son, otlashgan: ko'plik + o'rin-payt kelishigi qo'shimchasi"
+      ],
+      "answer": 0,
+      "explanation": "Ikki + -nchi (tartib son) + -lar (ko'plik) + -dan (chiqish kelishigi); kelishik olgani otlashganini ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapdagi xato to'g'ri aniqlangan va tuzatilgan?",
+      "options": [
+        "'Beshta daftar oldim' — 'beshta daftarlar oldim' bo'lishi kerak",
+        "'3-nchi qavatga chiqdik' — '3-qavatga chiqdik' bo'lishi kerak",
+        "'XXI asrda yashaymiz' — 'XXI-asrda yashaymiz' bo'lishi kerak",
+        "'Ikkovimiz bordik' — 'ikkovlarimiz bordik' bo'lishi kerak"
+      ],
+      "answer": 1,
+      "explanation": "Arab raqamidan keyin chiziqcha qo'yilib, -nchi yozilmaydi; boshqa 'tuzatishlar' to'g'ri gapni buzadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bu juda qiziqarli kitob' gapidagi 'juda' so'zi haqida qaysi fikr to'g'ri?",
+      "options": [
+        "'kitob' otiga bog'lanib, predmet miqdorini bildirgan",
+        "'qiziqarli' sifatiga bog'lanib, payt ma'nosini bildirgan",
+        "'qiziqarli' sifatiga bog'lanib, belgining darajasini kuchaytirgan",
+        "'kitob' otiga bog'lanib, predmet belgisini bildirgan"
+      ],
+      "answer": 2,
+      "explanation": "'Juda' — miqdor-daraja ravishi, sifat oldida kelib belgini kuchaytiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikmada sifat darajasini ifodalashda xato bor?",
+      "options": [
+        "eng baland tog'",
+        "balandroq tog'",
+        "juda baland tog'",
+        "eng balandroq tog'"
+      ],
+      "answer": 3,
+      "explanation": "'Eng' va '-roq' bir so'zda birga ishlatilmaydi: 'eng baland' yoki 'balandroq' bo'lishi kerak.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sana to'g'ri yozilgan?",
+      "options": [
+        "Majlis 1991-yil 31-avgustda bo'lib o'tdi.",
+        "Majlis 1991 yil 31 avgustda bo'lib o'tdi.",
+        "Majlis 1991-yilning 31-nchi avgustida bo'lib o'tdi.",
+        "Majlis 1991-nchi yil 31-avgustda bo'lib o'tdi."
+      ],
+      "answer": 0,
+      "explanation": "Yil va kun arab raqami bilan yozilganda tartib son chiziqcha bilan beriladi, -nchi yozilmaydi: 1991-yil 31-avgust.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Bugun biz uchta katta sumkani ataylab uyda qoldirdik' gapida nechta ravish bor?",
+      "options": [
+        "1 ta",
+        "3 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "answer": 2,
+      "explanation": "Ravishlar: bugun (payt), ataylab (maqsad); uchta — son, katta — sifat, uyda — ot.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zning yasalishi to'g'ri tahlil qilingan?",
+      "options": [
+        "aqlli: aql + -li (ravish yasovchi)",
+        "beshinchi: besh + -inchi (sifat hosil qiluvchi)",
+        "tasodifan: tasodif + -an (ot yasovchi)",
+        "mardlarcha: mard + -larcha (ravish yasovchi)"
+      ],
+      "answer": 3,
+      "explanation": "-larcha ravish yasaydi; -li sifat yasaydi, -inchi tartib son hosil qiladi, -an esa ravish yasovchi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda son bilan bog'liq me'yor buzilgan?",
+      "options": [
+        "Ikkala o'quvchilar ham imtihonga keldi.",
+        "Ikkala o'quvchi ham imtihonga keldi.",
+        "Ikkalasi ham imtihonga vaqtida keldi.",
+        "Ikki o'quvchi imtihonga kechikib keldi."
+      ],
+      "answer": 0,
+      "explanation": "Jamlovchi son bilan kelgan ot ko'plik qo'shimchasini olmaydi: 'ikkala o'quvchi'.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matnda nechta xato bor? 'Beshinchi sinfda o'ttizbesh o'quvchi bor. Ularga ikkitadan kitob berildi. 3-nchi qatorda ikkala qizlar o'tiradi.'",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "1 ta"
+      ],
+      "answer": 1,
+      "explanation": "Xatolar: 'o'ttizbesh' (o'ttiz besh), '3-nchi' (3-), 'ikkala qizlar' (ikkala qiz); 'beshinchi' va 'ikkitadan' to'g'ri.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'U ukasini ataylab chaqirmadi' gapidagi 'ataylab' so'zini qaysi so'z bilan almashtirsa, ma'no saqlanadi?",
+      "options": [
+        "noiloj",
+        "tasodifan",
+        "jo'rttaga",
+        "birdan"
+      ],
+      "answer": 2,
+      "explanation": "'Ataylab' va 'jo'rttaga' — ma'nodosh maqsad ravishlari (qasddan).",
+      "source": "TESTLAYN"
+    }
+  ]
+}

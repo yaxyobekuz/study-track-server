@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 125,
+  "topicName": "Matn uslubini aniqlash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Fotosintez — yashil o'simliklarda yorug'lik energiyasi hisobiga karbonat angidrid va suvdan organik moddalar hosil bo'lish jarayonidir.» Bu matn qaysi uslubga mansub?",
+      "options": [
+        "Badiiy uslub",
+        "Publitsistik uslub",
+        "Ilmiy uslub",
+        "Rasmiy uslub"
+      ],
+      "answer": 2,
+      "explanation": "Atamalar (fotosintez, organik moddalar) va aniq ta'rif berilishi ilmiy uslubga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Men, Karimov Anvar, 2026-yil 15–20-dekabr kunlari oilaviy sharoitim tufayli darslarga qatnasha olmaganim sababli, ushbu kunlarni sababli deb hisoblashingizni so'rayman.» Bu matn qaysi uslubga mansub?",
+      "options": [
+        "Ilmiy uslub",
+        "Rasmiy uslub",
+        "Badiiy uslub",
+        "Publitsistik uslub"
+      ],
+      "answer": 1,
+      "explanation": "Ariza shakli, qolip iboralar («...ni so'rayman»), aniq sana va ism-familiya rasmiy uslubga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Tong otdi. Qishloq ustiga oltin nur to'kilib, tuman sekin-asta tarqala boshladi; qayerdadir xo'roz qichqirdi.» Bu matn qaysi uslubga mansub?",
+      "options": [
+        "Ilmiy uslub",
+        "Rasmiy uslub",
+        "Publitsistik uslub",
+        "Badiiy uslub"
+      ],
+      "answer": 3,
+      "explanation": "Obrazli tasvir («oltin nur to'kilib») va manzara chizilishi badiiy uslubga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bugun yoshlarimiz oldida ulkan imkoniyatlar ochilmoqda. Biroq bu imkoniyatlardan to'g'ri foydalanish — har birimizning burchimiz! Jamiyat taraqqiyoti aynan bizga bog'liq.» Bu matn qaysi uslubga mansub?",
+      "options": [
+        "Publitsistik uslub",
+        "Ilmiy uslub",
+        "Rasmiy uslub",
+        "Badiiy uslub"
+      ],
+      "answer": 0,
+      "explanation": "Ijtimoiy masalaning ko'tarilishi, ommaga murojaat va hissiy undov publitsistik uslubga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi xususiyatlar rasmiy uslubga xos?",
+      "options": [
+        "Ko'chma ma'noli so'zlar, o'xshatish va jonlantirish",
+        "Qolip iboralar, aniq rekvizitlar (sana, imzo), obrazli ifodaning yo'qligi",
+        "Ritorik so'roqlar, ommaga murojaat va hissiy baho",
+        "Atamalar, ta'riflar, isbot va mantiqiy xulosa"
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy hujjatlarda qat'iy shakl, qolip iboralar va aniq ma'lumotlar bo'ladi; boshqa variantlar badiiy, publitsistik va ilmiy uslubga xos.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zlar guruhi ko'proq ilmiy uslubga xos?",
+      "options": [
+        "gipoteza, tahlil, tasnif, xulosa",
+        "ariza, buyruq, ma'lumotnoma, ilova",
+        "ko'ngil, oydin kecha, mungli, ohista",
+        "aziz yurtdoshlar, dolzarb, befarq bo'lmaylik"
+      ],
+      "answer": 0,
+      "explanation": "Ilmiy tadqiqot jarayonini bildiruvchi atamalar ilmiy uslubga xos; qolganlari rasmiy, badiiy va publitsistik uslub so'zlari.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Orol fojiasi — asrimizning eng achchiq saboqlaridan biri. Qachongacha tabiatga befarq qaraymiz? Bugun harakat qilmasak, ertaga kech bo'ladi!» Bu matn qaysi uslubga mansub?",
+      "options": [
+        "Badiiy uslub",
+        "Ilmiy uslub",
+        "Rasmiy uslub",
+        "Publitsistik uslub"
+      ],
+      "answer": 3,
+      "explanation": "Hissiylik bo'lsa ham, matn badiiy obraz yaratmaydi: dolzarb ijtimoiy muammo, ritorik so'roq va jamoatchilikka chaqiriq publitsistik uslubni ko'rsatadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Metallar haqidagi ilmiy matnga qaysi gap uslub jihatidan mos kelmaydi?",
+      "options": [
+        "Metallar issiqlik va elektr tokini yaxshi o'tkazadi.",
+        "Mis elektr tokini yaxshi o'tkazuvchi metall hisoblanadi.",
+        "Voy, temir degani shunaqangi mo'jizaki, ko'rib dovdirab qolasiz!",
+        "Temir namlik ta'sirida oksidlanib, zanglaydi."
+      ],
+      "answer": 2,
+      "explanation": "Ilmiy uslub xolis va aniq bo'ladi; undov, so'zlashuvga xos so'zlar (voy, shunaqangi, dovdirab) unga mos emas.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi janr–uslub juftligi to'g'ri?",
+      "options": [
+        "Tushuntirish xati — rasmiy uslub",
+        "Hikoya — publitsistik uslub",
+        "Darslikdagi ta'rif — badiiy uslub",
+        "Ishonchnoma — ilmiy uslub"
+      ],
+      "answer": 0,
+      "explanation": "Tushuntirish xati rasmiy hujjat turi; hikoya badiiy, darslik ta'rifi ilmiy, ishonchnoma esa rasmiy uslubga tegishli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Shamol daraxtlarga nimalarnidir shivirlar, barglar esa unga javoban titrab qo'yardi.» Bu gap qaysi uslubga xos va buni qaysi vosita ko'rsatadi?",
+      "options": [
+        "Publitsistik uslub — ritorik murojaat qo'llangan",
+        "Ilmiy uslub — tabiat hodisasi tushuntirilgan",
+        "Rasmiy uslub — voqea aniq qayd etilgan",
+        "Badiiy uslub — jonlantirish qo'llangan"
+      ],
+      "answer": 3,
+      "explanation": "Shamolning «shivirlashi», barglarning «javob berishi» — jonlantirish, bu badiiy uslubning tasviriy vositasi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

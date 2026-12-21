@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 782,
+  "topicName": "Grammatika: Modal verbs – speculation, deduction, possibility and probability. | Exam success: Multiple-choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"There are three empty pizza boxes on the kitchen table. The kids ______ hungry!\"",
+      "options": [
+        "can't have been",
+        "needn't have been",
+        "might not be",
+        "must have been"
+      ],
+      "answer": 3,
+      "explanation": "O'tmish haqida dalilga (bo'sh qutilar) asoslangan deyarli aniq xulosa — must have been.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"She ______ be at home — I've just seen her at the gym.\"",
+      "options": [
+        "can't",
+        "may",
+        "must",
+        "mustn't"
+      ],
+      "answer": 0,
+      "explanation": "Deyarli aniq inkor xulosa — can't; bu ma'noda mustn't ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"I'm not sure where Aziz is. He ______ be in the library, or perhaps he's gone home.\"",
+      "options": [
+        "might",
+        "can't",
+        "must",
+        "should have"
+      ],
+      "answer": 0,
+      "explanation": "50% ehtimol — might/may/could; \"I'm not sure\" va \"or perhaps\" ishonchsizlikni bildiradi.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"The streets are all wet this morning. It ______ during the night.\"",
+      "options": [
+        "should have rained",
+        "can't have rained",
+        "must rain",
+        "must have rained"
+      ],
+      "answer": 3,
+      "explanation": "O'tmish haqidagi dalilga asoslangan xulosa — must have + past participle.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"He hasn't replied, but he often forgets to check his phone, so he ______ the message.\"",
+      "options": [
+        "mayn't have seen",
+        "may not have seen",
+        "could have not seen",
+        "must have seen"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi 50% ehtimol (inkor) — may not have seen; mayn't ishlatilmaydi, could have not — noto'g'ri tartib, must have seen kontekstga zid.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the word that best fits the gap.\n\"Nobody knows exactly why the cyclist fell. He ______ well have been going too fast on the wet road.\"",
+      "options": [
+        "must",
+        "can't",
+        "may",
+        "should"
+      ],
+      "answer": 2,
+      "explanation": "\"well\" faqat may/might/could dan keyin kuchli ehtimolni bildiradi; variantlarda faqat \"may\" mos.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Lola can have left already — her coat's gone.",
+        "He may well have missed the bus.",
+        "She can't to be serious about quitting.",
+        "You must have be exhausted after the trip."
+      ],
+      "answer": 1,
+      "explanation": "may well have + past participle — kuchli ehtimol, to'g'ri; to'g'risi: must/may have left, can't be, must have been.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means \"I'm almost certain he didn't take the car\"?",
+      "options": [
+        "He might not have taken the car.",
+        "He can't have taken the car.",
+        "He didn't need to take the car.",
+        "He must have taken the car."
+      ],
+      "answer": 1,
+      "explanation": "O'tmish haqida deyarli aniq inkor xulosa — can't have + past participle; might not have — faqat 50%, must have — teskari ma'no.",
+      "source": "Gateway B2+ SB p.25, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair that best completes the multiple-choice cloze.\n\"Experts believe the crash ______ have been avoided if the driver had ______ more care.\"",
+      "options": [
+        "should … made",
+        "must … made",
+        "could … taken",
+        "can … done"
+      ],
+      "answer": 2,
+      "explanation": "Shartli o'tmish imkoniyati — could have been avoided; kollokatsiya — take care.",
+      "source": "Gateway B2+ SB p.21"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair that best completes the multiple-choice cloze.\n\"Many people doubted whether the old bus was ______ of climbing the mountain pass, but the driver ______ an attempt anyway.\"",
+      "options": [
+        "capable … made",
+        "able … did",
+        "possible … made",
+        "capable … took"
+      ],
+      "answer": 0,
+      "explanation": "Grammatika: capable of (able to, possible — of bilan kelmaydi); kollokatsiya: make an attempt.",
+      "source": "Gateway B2+ SB p.21"
+    }
+  ]
+}

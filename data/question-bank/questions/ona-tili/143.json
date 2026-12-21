@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 143,
+  "topicName": "Amaliy esse: ijtimoiy mavzu",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Mehr-oqibat — jamiyat tayanchi» mavzusidagi esse uchun eng aniq va bahsli tezis qaysi?",
+      "options": [
+        "Mehr-oqibat haqida bugun juda ko'p gapiriladi, kitob va maqolalar yoziladi.",
+        "Qo'shnichilik va qarindoshlik rishtalarini asrash jamiyatda befarqlikni kamaytiradi.",
+        "Ushbu esseda men mehr-oqibat va uning ahamiyati haqida batafsil yozib o'taman.",
+        "Dunyoda turli xalqlar yashaydi va ularning har birida o'ziga xos urf-odatlar mavjud."
+      ],
+      "answer": 1,
+      "explanation": "Tezis aniq fikr bo'lib, uni dalillash mumkin bo'lishi kerak; qolganlari umumiy gap, reja e'loni yoki mavzudan chetga chiqish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Qariyalarga e'tibor» mavzusidagi paragrafda qaysi gap mavzudan chetga chiqqan?",
+      "options": [
+        "Ko'plab qariyalar farzandlari uzoqda bo'lgani uchun yolg'izlikdan aziyat chekadi.",
+        "Mahalla yoshlari har hafta yolg'iz keksalar xabarini olib turishi mumkin.",
+        "Zamonaviy smartfonlar kamerasining sifati yildan yilga oshmoqda.",
+        "Qariyalar tajribasi yoshlar uchun bebaho hayot maktabidir."
+      ],
+      "answer": 2,
+      "explanation": "Smartfon kamerasi haqidagi gap paragraf mavzusiga (qariyalarga e'tibor) aloqador emas.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ko'ngillilik (volontyorlik) yoshlarni mas'uliyatli qiladi» tezisiga eng mos hayotiy misol qaysi?",
+      "options": [
+        "Ko'ngillilik dunyoning ko'plab mamlakatlarida keng tarqalgan harakatdir.",
+        "Ko'ngilli bo'lish uchun maxsus tashkilotlarga ariza topshiriladi.",
+        "Ba'zi yoshlar ko'ngillilikni vaqt o'g'irlovchi mashg'ulot deb hisoblaydi.",
+        "Mahallamizdagi Dilnoza ikki yil kutubxonada ko'ngilli bo'lib, so'ng kitob tarqatish tadbirini o'zi tashkil qila boshladi."
+      ],
+      "answer": 3,
+      "explanation": "Misolda ko'ngillilik orqali mas'uliyat oshgani (tadbirni o'zi tashkil etishi) aniq ko'rsatilgan.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi tezis muammoli ijtimoiy esse uchun eng mos?",
+      "options": [
+        "Ko'chalardagi chiqindi muammosini faqat jarima bilan emas, aholining ekologik madaniyatini oshirish orqali hal qilish mumkin.",
+        "Chiqindi — bu ishlatilgan va keraksiz bo'lib qolgan narsalardir.",
+        "Shahar ko'chalari ba'zan juda iflos bo'lib qoladi.",
+        "Men toza va ozoda shaharlarni juda yaxshi ko'raman."
+      ],
+      "answer": 0,
+      "explanation": "Muammoli esse tezisi muammoni va uning yechim yo'lini ko'rsatadi; qolganlari ta'rif, kuzatish yoki shaxsiy xohish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ijtimoiy tarmoqlarning oilaviy muloqotga ta'siri» mavzusidagi muhokama essesining asosiy qismi qanday tuzilishi kerak?",
+      "options": [
+        "Faqat salbiy ta'sirlarni sanab, qarshi fikrni umuman tilga olmaslik",
+        "Har bir paragrafda boshqa-boshqa ijtimoiy muammoga o'tib ketish",
+        "Ijobiy va salbiy ta'sirlarni alohida paragraflarda dalillab, so'ng o'z pozitsiyasini bildirish",
+        "Tarmoqlar ro'yxatini, ularning foydalanuvchilar sonini va ochilgan yillarini batafsil keltirib chiqish"
+      ],
+      "answer": 2,
+      "explanation": "Muhokama essesi masalani ikki tomonlama ko'rib chiqadi va oxirida muallif o'z pozitsiyasini asoslaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ijtimoiy mavzudagi essega qaysi gap uslub jihatidan mos emas?",
+      "options": [
+        "Befarqlik jamiyatdagi ko'plab muammolarning ildizi hisoblanadi.",
+        "Atrofimizdagi muammolarga loqayd qarash ularni yanada chuqurlashtiradi.",
+        "Har bir fuqaroning faolligi jamiyat taraqqiyotiga hissa qo'shadi.",
+        "Bunaqa befarq odamlarni ko'rsam, rosa jahlim chiqib ketadi-da."
+      ],
+      "answer": 3,
+      "explanation": "Esse adabiy til me'yorlarida yoziladi; «bunaqa», «rosa», «-da» so'zlashuv uslubiga xos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraf: «Bugungi kunda ajrimlar soni ortmoqda. Buning sababi — yoshlarning hammasi mas'uliyatsiz. Shuning uchun nikohdan oldin oila psixologiyasi kurslarini o'tkazish kerak.» Paragrafning asosiy mantiqiy kamchiligi nimada?",
+      "options": [
+        "Sabab sifatida asossiz umumlashma keltirilib, hech qanday dalil berilmagan",
+        "Paragrafda taklif berilgani xato, taklif faqat kirishda beriladi",
+        "Paragraf hech qanday bog'lovchi vositasiz yozilgani uning asosiy xatosidir",
+        "Ko'tarilgan muammo jamiyat hayotiga umuman aloqador emas"
+      ],
+      "answer": 0,
+      "explanation": "«Yoshlarning hammasi mas'uliyatsiz» — dalilsiz va haddan tashqari umumlashtirilgan da'vo; taklif esa shu zaif sababga tayangan.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezis: «Mahalla obodonlik ishlarida (hasharda) har bir oila qatnashishi kerak.» Qarshi fikr: «Ko'pchilik band, vaqti yo'q.» Qarshi fikrga eng asosli javob qaysi?",
+      "options": [
+        "Vaqti yo'qligi shunchaki bahona, bunday odamlar mahalla uchun umuman kerak emas va ularni tanqid qilish lozim.",
+        "Hashar dam olish kuniga belgilanib, vazifalar har kimning imkoniyatiga qarab taqsimlansa bo'ladi.",
+        "Haqiqatan ham band odamlar qatnashmasa bo'ladi, bu ularning shaxsiy ishi.",
+        "Hashar qadimdan bor an'ana, shuning uchun bu haqda bahslashish ortiqcha."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri javob qarshi fikrni hisobga olib, tezisni saqlagan holda amaliy yechim beradi; boshqalari haqorat, tezisdan voz kechish yoki dalilsiz an'anaga tayanish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ijtimoiy esse rejasining mantiqiy tartibini belgilang.\n1) Muammo sabablari: ota-onalarning bandligi, ekran oldida o'tkaziladigan vaqt.\n2) Kirish: oilada kattalar va bolalar o'rtasidagi muloqot kamaymoqda.\n3) Yechim takliflari: oilaviy kechki suhbatlar, birgalikdagi mashg'ulotlar.\n4) Xulosa: oila muloqoti — jamiyat sog'lomligining garovi.",
+      "options": [
+        "1-2-3-4",
+        "2-3-1-4",
+        "4-2-1-3",
+        "2-1-3-4"
+      ],
+      "answer": 3,
+      "explanation": "Muammoli esse: muammo bayoni (2) → sabablar (1) → yechimlar (3) → xulosa (4).",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ekologik madaniyat» mavzusidagi ijtimoiy esse uchun eng muvaffaqiyatli xulosa qaysi?",
+      "options": [
+        "Bundan tashqari, shovqin ham ekologiyaga katta zarar keltiradi va bu alohida muammo.",
+        "Demak, toza muhit har birimizning kundalik odatimizdan boshlanadi: chiqindini saralash — ilk qadam.",
+        "Ekologiya haqida ko'p gapirish mumkin, lekin hozircha shu bilan cheklanaman.",
+        "Ekologiyani faqat davlat o'ylashi kerak, oddiy odamlarning bunga hech qanday aloqasi yo'q va bo'lmaydi ham."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi xulosa tezisni umumlashtirib, aniq taklif bilan yakunlaydi; boshqalari yangi dalil, bo'sh gap yoki tezisga zid fikr.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

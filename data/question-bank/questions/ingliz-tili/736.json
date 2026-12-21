@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 736,
+  "topicName": "O'qish: Gen Z: A generation of 'screenagers' (video); Students and technology; A report.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Generation Z – people born roughly between the late 1990s and the early 2010s – are often called 'screenagers'. Many got their first smartphone before the age of twelve. Critics worry that constant screen time harms concentration and sleep. However, researchers point out that Gen Z also use technology to learn new skills, organise campaigns and keep in touch with friends far away.\" What is the main idea of the text?",
+      "options": [
+        "Gen Z sleep less than any other generation in history.",
+        "Smartphones should be banned for children under twelve.",
+        "Researchers disagree about when Gen Z was born.",
+        "Technology has both negative and positive effects on Gen Z."
+      ],
+      "answer": 3,
+      "explanation": "Matnda tanqidchilar salbiy ta'sirni, tadqiqotchilar ijobiy ta'sirni aytadi — asosiy fikr ikki tomonlama.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Generation Z are often called 'screenagers' because they have grown up surrounded by phones, tablets and laptops.\" The word 'screenagers' most likely refers to ___.",
+      "options": [
+        "teenagers who spend a lot of time on screens",
+        "people whose job is to repair screens",
+        "adults who refuse to use technology",
+        "teenagers who work in cinemas"
+      ],
+      "answer": 0,
+      "explanation": "Screen + teenager birikmasi; kontekstda ekranlar qurshovida o'sgan o'smirlar.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Critics say that smartphones are ruining teenagers' ability to concentrate. However, researchers point out that the same teenagers use their phones to learn languages, code and edit videos.\" What does the writer suggest about the critics' view?",
+      "options": [
+        "It is completely correct.",
+        "It is based on many years of research.",
+        "It does not show the whole picture.",
+        "It is shared by all researchers."
+      ],
+      "answer": 2,
+      "explanation": "'However, researchers point out...' tanqidchilar fikri bir tomonlama ekanini ko'rsatadi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"At Hillside School, students use tablets in most lessons. Teachers say homework is handed in on time more often because it is submitted online. However, some students admit they are easily distracted by games and messages in class. The school has now introduced a rule: tablets must be in 'study mode', which blocks social media, during lessons.\" Why was the new rule introduced?",
+      "options": [
+        "Homework was often handed in late.",
+        "Teachers didn't know how to use tablets.",
+        "The tablets were too expensive to repair.",
+        "Students were getting distracted during lessons."
+      ],
+      "answer": 3,
+      "explanation": "Qoida o'yin va xabarlar chalg'itgani uchun kiritilgan; uy vazifasi aksincha o'z vaqtida topshirilmoqda.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"At Hillside School, students use tablets in most lessons and submit homework online. Some students admit they are distracted by messages, so tablets must now be in 'study mode', which blocks social media, during lessons.\" Which statement is NOT supported by the text?",
+      "options": [
+        "Homework is now submitted online.",
+        "Students may no longer use tablets in lessons.",
+        "Some students find messages distracting.",
+        "Social media is blocked in study mode."
+      ],
+      "answer": 1,
+      "explanation": "Planshetlar taqiqlanmagan — faqat 'study mode' da ishlatiladi; qolgan bayonotlar matnda bor.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read this extract from a report: \"Introduction: The aim of this report is to describe how Year 11 students use technology for homework. Findings: Most students (82%) use a laptop or tablet; only a few use printed books. Recommendations: We suggest that the library should offer more e-books.\" What is the purpose of the 'Recommendations' section?",
+      "options": [
+        "To present the survey results",
+        "To explain the aim of the report",
+        "To describe the writer's feelings",
+        "To suggest what should be done"
+      ],
+      "answer": 3,
+      "explanation": "Recommendations — tavsiyalar: nima qilish kerakligini taklif qiladi ('We suggest...').",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Findings: Most Year 11 students (82%) use a laptop or tablet for homework; only a few use printed books. Recommendations: We suggest that the library should offer more e-books.\" According to the report, which statement is true?",
+      "options": [
+        "Most Year 11 students use printed books.",
+        "Most Year 11 students use a laptop or tablet.",
+        "The library already has plenty of e-books.",
+        "The report was written by the head teacher."
+      ],
+      "answer": 1,
+      "explanation": "82% — ko'pchilik; kutubxonaga ko'proq e-kitob taklif qilingan, muallif haqida ma'lumot yo'q.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: Ana: \"I learnt to code by watching online tutorials – school never taught me that.\" Ben: \"I switch my phone off at 9 p.m., otherwise I can't sleep.\" Chloe: \"Social media helps me keep in touch with my cousins in Canada.\" Who mentions a NEGATIVE effect of technology?",
+      "options": [
+        "Ana",
+        "Chloe",
+        "Ben",
+        "Ana and Chloe"
+      ],
+      "answer": 2,
+      "explanation": "Ben telefon uyquga xalaqit berishini aytadi; Ana va Chloe faqat foydali tomonini aytadi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Many parents believe that teenagers are addicted to their phones. Yet a recent study found that most teenagers can put their phones away without difficulty when they need to concentrate. The researchers concluded that the word 'addiction' is often an exaggeration.\" In the text, 'exaggeration' means a description that ___.",
+      "options": [
+        "is completely accurate",
+        "is too technical to understand",
+        "makes something seem worse than it is",
+        "comes from scientific research"
+      ],
+      "answer": 2,
+      "explanation": "Exaggeration — mubolag'a: narsani haqiqatdagidan kattaroq/yomonroq ko'rsatish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Many parents believe that teenagers are addicted to their phones. Yet a recent study found that most teenagers can put their phones away without difficulty when they need to concentrate.\" What do the researchers think?",
+      "options": [
+        "Parents often overstate the problem.",
+        "Teenagers cannot concentrate without phones.",
+        "Phone addiction affects most teenagers.",
+        "Parents should take phones away at night."
+      ],
+      "answer": 0,
+      "explanation": "'Yet' parent fikriga qarshi natijani beradi: ko'pchilik o'smir telefonni bemalol qo'ya oladi — muammo bo'rttirilgan.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Reading: Gen Z 'screenagers', students and technology, a report"
+    }
+  ]
+}

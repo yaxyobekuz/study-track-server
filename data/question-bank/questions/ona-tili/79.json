@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 79,
+  "topicName": "Yuklamalar: ayruv, gumon, inkor",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ayiruv-chegaralov yuklamasi qatnashgan?",
+      "options": [
+        "Majlisga a'zolar-ku kirdi.",
+        "Majlisga faqat a'zolar kirdi.",
+        "Majlisga hamma a'zolar kirdimi?",
+        "Majlisga a'zolar kirgan edilar."
+      ],
+      "answer": 1,
+      "explanation": "«Faqat» — ayiruv-chegaralov yuklamasi: a'zolarni boshqalardan ajratib ko'rsatadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda gumon ma'nosi yuklama orqali ifodalangan?",
+      "options": [
+        "Darsdan keyin u faqat uyga bordi.",
+        "U hozir uyga yetib borgandir.",
+        "U hozir uyiga eson-omon yetib bordi.",
+        "U uyga yetib bordimi?"
+      ],
+      "answer": 1,
+      "explanation": "«-dir» — gumon yuklamasi: so'zlovchi aniq bilmay, taxmin qilyapti.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda inkor yuklamasi qatnashgan?",
+      "options": [
+        "Bu kitobni men emas, akam o'qigan.",
+        "Bu kitobni na men, na akam o'qigan.",
+        "Bu kitobni men o'qimaganman.",
+        "Bu kitobni hech kim o'qimagan."
+      ],
+      "answer": 0,
+      "explanation": "«Emas» — inkor yuklamasi; «-ma» — fe'l qo'shimchasi, «na...na» — inkor bog'lovchisi, «hech kim» — bo'lishsizlik olmoshi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ayiruv-chegaralov yuklamasi to'g'ri yozilgan?",
+      "options": [
+        "Bir og'izgina so'z aytdi.",
+        "Bir og'iz gina so'z aytdi.",
+        "Bir og'iz-gina so'z aytdi.",
+        "Bir og'izkina so'z aytdi."
+      ],
+      "answer": 0,
+      "explanation": "«-gina» yuklamasi so'zga qo'shib yoziladi: og'izgina.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ertaga imtihon bo'larmish» gapida «-mish» yuklamasi qanday ma'no qo'shgan?",
+      "options": [
+        "Xabar so'roq tarzida berilganini",
+        "Xabar aniq va shubhasiz ekanligini",
+        "Xabar boshqa birovdan eshitilganini",
+        "Xabar so'zlovchi tomonidan inkor qilinganini"
+      ],
+      "answer": 2,
+      "explanation": "«-mish» yuklamasi so'zlovchi xabarni o'zi guvoh bo'lmay, o'zgadan eshitganini bildiradi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Faqat sen yordam bera olasan» gapida «faqat» yuklamasi qanday ma'no bergan?",
+      "options": [
+        "Bir shaxsni boshqalardan ajratib, chegaralash",
+        "Gumon, taxminni ehtiyotkorona bildirish",
+        "Taajjub, hayratni kuchaytirib bildirish",
+        "So'roq ma'nosini berish"
+      ],
+      "answer": 0,
+      "explanation": "«Faqat» — ayiruv-chegaralov yuklamasi: yordam bera oladigan shaxs faqat «sen» bilan chegaralanadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Hatto kichik bolalar ham bu masalani yechdi» gapida «hatto» qanday ma'no qo'shgan?",
+      "options": [
+        "Gumon, taxmin bildirish",
+        "So'roq ma'nosini berish",
+        "Kutilmagan holatni alohida ta'kidlash",
+        "Gapdagi bo'lakni inkor qilib, qarshi qo'yish"
+      ],
+      "answer": 2,
+      "explanation": "«Hatto» kutilmagan holatni (kichik bolalar ham yechgani) kuchaytirib ta'kidlaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «-dir» gumon ma'nosini ifodalagan?",
+      "options": [
+        "Vatan — biz uchun muqaddasdir.",
+        "Mehmonlar allaqachon kelgandir.",
+        "Bilim — eng katta boylikdir.",
+        "Mehnat — inson uchun sharafdir."
+      ],
+      "answer": 1,
+      "explanation": "«Kelgandir» — taxmin, gumon; qolgan gaplarda «-dir» qat'iy tasdiq ma'nosida, gumon yo'q.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat ayiruv-chegaralov yuklamalari berilgan?",
+      "options": [
+        "emas, -mi, -gina",
+        "-dir, -mish, -ku, -da",
+        "faqat, -mi, -chi, -ku",
+        "faqat, faqatgina, -gina"
+      ],
+      "answer": 3,
+      "explanation": "Faqat, faqatgina, -gina — ayiruv-chegaralov; -mi, -chi — so'roq, -dir, -mish — gumon, -ku — kuchaytiruv, emas — inkor.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bu xatni men emas, ukam yozgan» gapida «emas» yuklamasi qaysi so'zni inkor qilgan?",
+      "options": [
+        "ukam",
+        "yozgan",
+        "xatni",
+        "men"
+      ],
+      "answer": 3,
+      "explanation": "«Emas» o'zidan oldingi «men» so'zini inkor qilib, uning o'rniga «ukam»ni qo'yadi.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

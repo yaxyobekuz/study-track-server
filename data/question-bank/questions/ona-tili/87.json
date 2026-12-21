@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 87,
+  "topicName": "Kesim",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kesim fe'l bilan ifodalangan?",
+      "options": [
+        "Bu kitob juda qiziqarli.",
+        "Mening akam — talaba.",
+        "Sinfimizda o'quvchilar o'ttizta.",
+        "Qushlar janubga uchib ketdi."
+      ],
+      "answer": 3,
+      "explanation": "Uchib ketdi — fe'l bilan ifodalangan kesim; boshqa gaplarda kesim sifat, ot yoki son bilan ifodalangan (ot kesim).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kesim ot bilan ifodalangan?",
+      "options": [
+        "Toshkent kundan-kunga chiroyli bo'lyapti.",
+        "Toshkent — O'zbekistonning poytaxti.",
+        "Toshkentga mehmonlar keldi.",
+        "Toshkentning ko'chalari keng."
+      ],
+      "answer": 1,
+      "explanation": "Poytaxti — ot, ega haqidagi hukmni bildirgan; ega va kesim ot bilan ifodalangani uchun tire qo'yilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kesim sifat bilan ifodalangan?",
+      "options": [
+        "Kuzda tunlar salqinlashadi.",
+        "Kuz — hosil fasli.",
+        "Kuzgi tunlar salqin.",
+        "Kuzda tunlar uzayadi."
+      ],
+      "answer": 2,
+      "explanation": "Salqin — sifat bo'lib, egani (tunlar) belgisi haqida hukm ifodalagan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kesim son bilan ifodalangan?",
+      "options": [
+        "Ikki karra ikki — to'rt.",
+        "To'rt o'quvchi darsga keldi.",
+        "U to'rtinchi qavatda yashaydi.",
+        "Biz to'rt soat ishladik."
+      ],
+      "answer": 0,
+      "explanation": "To'rt — son, egaga nisbatan hukm bildirib kesim bo'lgan; boshqa gaplarda son kesim emas, boshqa so'zni aniqlab kelgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ega bilan kesim orasiga tire qo'yilishi kerak?",
+      "options": [
+        "Samarqand juda go'zal",
+        "Samarqand qadimiy shahar",
+        "Samarqandga mehmonlar keldi",
+        "Samarqand qadimdan mashhur"
+      ],
+      "answer": 1,
+      "explanation": "Ega va kesim bosh kelishikdagi ot bilan ifodalanib, bog'lama bo'lmaganda ular orasiga tire qo'yiladi: Samarqand — qadimiy shahar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Men o'qituvchiman' gapidagi kesim qanday ifodalangan?",
+      "options": [
+        "fe'l va zamon qo'shimchasi bilan",
+        "sifat va daraja qo'shimchasi bilan",
+        "olmosh va egalik qo'shimchasi bilan",
+        "ot va shaxs-son qo'shimchasi bilan"
+      ],
+      "answer": 3,
+      "explanation": "O'qituvchi (ot) + -man (I shaxs birlik kesimlik qo'shimchasi) — ot kesim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda kesim olmosh bilan ifodalangan?",
+      "options": [
+        "Bu kitob meniki.",
+        "Bu kitob yangi.",
+        "Bu — kitob.",
+        "Bu kitobni o'qidim."
+      ],
+      "answer": 0,
+      "explanation": "Meniki — kishilik olmoshidan hosil bo'lgan shakl, egaga (kitob) nisbatan hukm bildiradi; boshqa gaplarda kesim sifat, ot va fe'l bilan ifodalangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda kesimlar ifodalanishiga ko'ra bir xil turga mansub?",
+      "options": [
+        "Kun issiq. – Kun isidi.",
+        "Ukam kitob o'qidi. – Ukam o'quvchi.",
+        "Daryo chuqur. – Tog' baland.",
+        "Men keldim. – Men shu yerdaman."
+      ],
+      "answer": 2,
+      "explanation": "Chuqur va baland — ikkalasi ham sifat bilan ifodalangan ot kesim; boshqa juftliklarda biri fe'l kesim, ikkinchisi ot kesim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'U ishni o'z vaqtida bajarib bo'ldi' gapining kesimini toping.",
+      "options": [
+        "bajarib bo'ldi",
+        "bajarib",
+        "bo'ldi",
+        "ishni bajarib"
+      ],
+      "answer": 0,
+      "explanation": "Yetakchi fe'l (bajarib) va ko'makchi fe'l (bo'ldi) birgalikda bitta kesimni tashkil etadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kesim haqidagi qaysi fikr noto'g'ri?",
+      "options": [
+        "Kesim gapning bosh bo'lagi bo'lib, ega haqida hukm bildiradi",
+        "Ot kesim ot, sifat, son yoki olmosh bilan ifodalanadi",
+        "Kesim faqat fe'l bilan ifodalanib, doimo gap oxirida keladi",
+        "Kesimda zamon, shaxs-son, mayl ma'nolari ifodalanadi"
+      ],
+      "answer": 2,
+      "explanation": "Kesim fe'l bilan ham, ot, sifat, son, olmosh bilan ham ifodalanadi, so'z tartibi o'zgarganda gap oxirida kelmasligi ham mumkin.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

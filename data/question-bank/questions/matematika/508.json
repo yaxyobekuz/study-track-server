@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 508,
+  "topicName": "Erica Meltzer Reading: Ch 1 Words in Context & Precision Vocab",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Although the committee had expected the proposal to be controversial, its members found the plan's reasoning so ______ that the vote was unanimous.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "tentative",
+        "obscure",
+        "compelling",
+        "divisive"
+      ],
+      "answer": 2,
+      "explanation": "\"Although ... controversial\" — kutilmaganda hamma rozi bo'lgan, demak mantiq ishonarli edi: compelling.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Upon taking office, the mayor promised to address the city's housing shortage before turning to other matters.\n\nAs used in the text, what does the word \"address\" most nearly mean?",
+      "options": [
+        "deal with",
+        "deliver a speech to",
+        "write a location on",
+        "greet formally"
+      ],
+      "answer": 0,
+      "explanation": "Muammoni \"address\" qilish — uni hal qilishga kirishish (deal with).",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The historian's account is notably ______: she presents the general's victories and his serious misjudgments with equal care.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "celebratory",
+        "cursory",
+        "sensational",
+        "balanced"
+      ],
+      "answer": 3,
+      "explanation": "Yutuqlar va xatolar teng e'tibor bilan berilgan — xolis, muvozanatli (balanced).",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Early critics dismissed the novel as trivial, but later scholars have ______ that view, arguing that its simple plot conceals a sophisticated critique of social class.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "endorsed",
+        "challenged",
+        "repeated",
+        "anticipated"
+      ],
+      "answer": 1,
+      "explanation": "\"but\" zidlikni bildiradi: keyingi olimlar oldingi fikrga qarshi chiqqan.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After months of testing, the engineers concluded that the bridge's design was sound, so construction could proceed without changes.\n\nAs used in the text, what does the word \"sound\" most nearly mean?",
+      "options": [
+        "loud",
+        "musical",
+        "spoken",
+        "dependable"
+      ],
+      "answer": 3,
+      "explanation": "O'zgarishsiz qurish mumkin — dizayn ishonchli; bu yerda \"sound\" tovush emas.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Because the data set was small, the researchers were careful to describe their conclusions as ______ rather than definitive.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "conclusive",
+        "irrelevant",
+        "provisional",
+        "exaggerated"
+      ],
+      "answer": 2,
+      "explanation": "\"rather than definitive\" — qat'iy emas, vaqtinchalik: provisional.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The senator's critics charged that her plan would only aggravate the problem it was meant to solve.\n\nAs used in the text, what does the word \"charged\" most nearly mean?",
+      "options": [
+        "asserted",
+        "billed",
+        "energized",
+        "rushed"
+      ],
+      "answer": 0,
+      "explanation": "Tanqidchilar ayblov tarzida da'vo qilgan — asserted; to'lov yoki quvvat ma'nosi emas.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The poet's later work is strikingly ______: where her early poems sprawl across several pages, the later ones rarely exceed a dozen lines and omit every unnecessary word.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "digressive",
+        "economical",
+        "ornate",
+        "sentimental"
+      ],
+      "answer": 1,
+      "explanation": "Ikki nuqtadan keyingi izoh: qisqa, ortiqcha so'zsiz — economical.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Some economists argue that the policy's benefits are ______, noting that the reported gains in employment largely reflect seasonal hiring that would have occurred anyway.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "overstated",
+        "undeniable",
+        "underestimated",
+        "permanent"
+      ],
+      "answer": 0,
+      "explanation": "Ish o'rinlari baribir paydo bo'lardi — demak foyda bo'rttirilgan (overstated).",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rather than reject the reformers' proposals outright, the council chose to qualify them, approving each measure only with certain limitations.\n\nAs used in the text, what does the word \"qualify\" most nearly mean?",
+      "options": [
+        "certify",
+        "describe",
+        "restrict",
+        "pass"
+      ],
+      "answer": 2,
+      "explanation": "\"only with certain limitations\" — takliflarni cheklab qabul qilgan: restrict.",
+      "source": "Erica Meltzer Verbal (Reading), Ch 1"
+    }
+  ]
+}

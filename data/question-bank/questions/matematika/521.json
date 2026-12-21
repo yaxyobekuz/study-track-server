@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 521,
+  "topicName": "Ch 15: Rational Expressions & Asymptotes",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which expression is equivalent to (x^2 − 9)/(x^2 + 5x + 6) for x ≠ −3 and x ≠ −2?",
+      "options": [
+        "(x + 3)/(x + 2)",
+        "(x − 3)/(x − 2)",
+        "(x − 3)/(x + 2)",
+        "−9/(5x + 6)"
+      ],
+      "answer": 2,
+      "explanation": "(x − 3)(x + 3) / ((x + 2)(x + 3)) = (x − 3)/(x + 2).",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the vertical asymptote of the graph of f(x) = (x + 1)/(x − 4)?",
+      "options": [
+        "x = 4",
+        "x = −4",
+        "x = −1",
+        "x = 1"
+      ],
+      "answer": 0,
+      "explanation": "Maxraj nolga teng, surat nol emas: x − 4 = 0 ⇒ x = 4.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the horizontal asymptote of the graph of f(x) = (3x^2 − 1)/(x^2 + 2)?",
+      "options": [
+        "y = 0",
+        "y = −1/2",
+        "y = 1",
+        "y = 3"
+      ],
+      "answer": 3,
+      "explanation": "Darajalar teng — bosh koeffitsiyentlar nisbati: 3/1 = 3.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the solution to 3/(x − 2) = 6/(x + 1)?",
+      "options": [
+        "x = −5",
+        "x = 5",
+        "x = 3",
+        "x = 1"
+      ],
+      "answer": 1,
+      "explanation": "3(x + 1) = 6(x − 2) ⇒ 3x + 3 = 6x − 12 ⇒ x = 5 (maxrajlar nol emas).",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression is equivalent to 2/x + 3/(x + 1)?",
+      "options": [
+        "5/(2x + 1)",
+        "(5x + 3)/(x^2 + x)",
+        "6/(x^2 + x)",
+        "(5x + 2)/(x^2 + x)"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy maxraj x(x + 1): 2(x + 1) + 3x = 5x + 2.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which statement about the graph of f(x) = (x^2 − 4)/(x − 2) is true?",
+      "options": [
+        "It has a vertical asymptote at x = 2.",
+        "It has a vertical asymptote at x = −2.",
+        "It has a hole at x = 2 and no vertical asymptote.",
+        "It passes through the point (2, 4)."
+      ],
+      "answer": 2,
+      "explanation": "(x − 2)(x + 2)/(x − 2) = x + 2, x ≠ 2 — qisqaradi, demak teshik (hole), asimptota emas.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What are all the solutions to x/(x − 3) + 2 = 3/(x − 3)?",
+      "options": [
+        "There is no solution.",
+        "x = 3",
+        "x = 1",
+        "x = −3"
+      ],
+      "answer": 0,
+      "explanation": "x + 2(x − 3) = 3 ⇒ x = 3, lekin x = 3 da maxraj 0 — begona ildiz.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "For which value of k does the graph of f(x) = (x + k)/(x^2 − 5x + 6) have exactly one vertical asymptote?",
+      "options": [
+        "2",
+        "−3",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "x^2 − 5x + 6 = (x − 2)(x − 3); k = −3 da (x − 3) qisqaradi, faqat x = 2 qoladi.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The graph of f(x) = (ax + 5)/(2x − 4), where a is a constant, has a horizontal asymptote at y = 3. Which choice gives the value of a and the vertical asymptote?",
+      "options": [
+        "a = 6; x = 2",
+        "a = 3; x = 2",
+        "a = 6; x = 4",
+        "a = 3/2; x = −2"
+      ],
+      "answer": 0,
+      "explanation": "a/2 = 3 ⇒ a = 6; 2x − 4 = 0 ⇒ x = 2.",
+      "source": "College Panda Math, Ch 15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Working together, two printers finish a job in 4 hours. Working alone, the faster printer takes 6 hours less than the slower one. How many hours does the slower printer take alone?",
+      "options": [
+        "2",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "1/t + 1/(t − 6) = 1/4 ⇒ t^2 − 14t + 24 = 0 ⇒ t = 12 yoki 2; t > 6 bo'lgani uchun 12.",
+      "source": "College Panda Math, Ch 15"
+    }
+  ]
+}

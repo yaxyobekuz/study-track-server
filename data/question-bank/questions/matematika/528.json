@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 528,
+  "topicName": "Erica Meltzer Reading: Ch 4 Inferences & Logical Text Completion",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Researchers studying Atlantic puffins found that colonies on islands with abundant sand eels raised nearly twice as many chicks as colonies on islands where sand eel populations had collapsed. Parents at the latter colonies often fed their chicks smaller fish with lower fat content. These findings suggest that ______",
+      "options": [
+        "puffins prefer smaller, leaner fish to sand eels whenever both kinds of prey are available.",
+        "sand eel populations collapsed mainly because puffins had eaten too many of them.",
+        "the breeding success of puffin colonies depends heavily on how many sand eels are available nearby.",
+        "puffin chicks are unable to survive on any kind of fish other than the sand eels their parents catch."
+      ],
+      "answer": 2,
+      "explanation": "Ko'p sand eel bo'lgan orollarda jo'jalar ikki baravar ko'p — demak muvaffaqiyat sand eel miqdoriga bog'liq. \"Unable to survive\" haddan tashqari kuchli xulosa.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Historian Lena Ortiz notes that private diaries kept by 19th-century mill workers frequently mention evening lectures, lending libraries, and literary magazines written by the workers themselves. Because the diaries were never meant for publication, Ortiz considers them a reliable record of daily life. The diaries therefore suggest that ______",
+      "options": [
+        "many of the workers took an active interest in learning and literature outside their jobs.",
+        "the mills required every worker to attend lectures as a condition of employment.",
+        "most published accounts of life in the mills were deliberately inaccurate.",
+        "mill workers had more free time than workers in any other industry of the period."
+      ],
+      "answer": 0,
+      "explanation": "Kundaliklarda ma'ruza, kutubxona va jurnallar tez-tez tilga olingan — ishchilarning intellektual qiziqishini ko'rsatadi; qolganlari matnda asosi yo'q.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many plants close the tiny pores on their leaves, called stomata, during hot afternoons to reduce water loss. Because stomata are also the openings through which plants take in carbon dioxide, this strategy has a cost: ______",
+      "options": [
+        "the plants lose more water through their roots than they normally lose through their leaves.",
+        "the plants take in far more carbon dioxide at night than they could ever use during the day.",
+        "the stomata gradually become permanently damaged by the afternoon heat.",
+        "the plants absorb less of the carbon dioxide they need for photosynthesis during those hours."
+      ],
+      "answer": 3,
+      "explanation": "Stomata ham CO2 kiradigan teshik — ular yopilsa, CO2 kamroq kiradi. Bu \"cost\" ning mantiqiy davomi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a study of 200 commuters, those who switched from driving to cycling reported lower stress levels after six months. However, the participants had chosen on their own whether to switch, and many of those who chose cycling were already regular exercisers. Therefore, the study's results ______",
+      "options": [
+        "prove that driving to work is a leading cause of stress for most commuters.",
+        "may not show that cycling itself, rather than traits of the people who chose it, lowered stress.",
+        "suggest that regular exercisers are less likely than other people to own cars.",
+        "indicate that commuters who cycle feel more stress than commuters who drive."
+      ],
+      "answer": 1,
+      "explanation": "Ishtirokchilar o'zlari tanlagan (tasodifiy emas) — natija sababni emas, tanlovchilarning xususiyatini aks ettirishi mumkin. Bu \"However\" dan keyingi mantiq.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Architect Mira Han designed the town's new library with movable walls, so that its reading rooms can be combined into one large hall for public events and later divided again. Han has said she expects the town's needs to change over the coming decades in ways no one can predict. Her design choice therefore reflects ______",
+      "options": [
+        "a belief that the town will soon need fewer reading rooms than it has now.",
+        "a wish to make the building adaptable to uses that cannot yet be foreseen.",
+        "a concern that permanent interior walls would be too expensive to build.",
+        "a preference for hosting large public events over providing quiet reading space."
+      ],
+      "answer": 1,
+      "explanation": "Han ehtiyojlar oldindan bilib bo'lmaydigan tarzda o'zgaradi deydi — ko'chma devorlar moslashuvchanlik uchun.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ancient Roman concrete structures along the Mediterranean coast have survived for nearly 2,000 years, while many modern concrete seawalls begin to crumble within decades. Analysis shows that seawater reacting with volcanic ash in the Roman mixture produced new minerals that strengthened the material over time. This finding implies that ______",
+      "options": [
+        "modern concrete contains none of the minerals that are found in the ancient Roman concrete mixture.",
+        "Roman builders fully understood the chemistry of the minerals in their concrete.",
+        "volcanic ash is no longer available to builders working along the Mediterranean.",
+        "seawater, which tends to weaken modern concrete, actually helped reinforce the Roman concrete."
+      ],
+      "answer": 3,
+      "explanation": "Matnga ko'ra dengiz suvi kul bilan reaksiyaga kirib Rim betonini mustahkamlagan, zamonaviy beton esa yemiriladi. Qolganlari matndan chiqmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Some economists have argued that raising the minimum wage leads businesses to cut jobs. Yet when economist Ravi Patel compared pairs of neighboring counties on opposite sides of a state border, where only one county in each pair had raised its minimum wage, he found no significant difference in restaurant employment over the next three years. If Patel's findings hold for other industries, then ______",
+      "options": [
+        "a minimum wage increase does not necessarily, by itself, cause large job losses.",
+        "raising the minimum wage will increase employment in every industry.",
+        "restaurants tend to be more profitable in states that have chosen higher minimum wages.",
+        "economists who predicted job losses misunderstood how restaurants set prices."
+      ],
+      "answer": 0,
+      "explanation": "Farq topilmagan — demak oshirish o'z-o'zidan ish o'rinlarini qisqartirmasligi mumkin. \"Increase employment\" — farq yo'qligidan kelib chiqmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Medieval scribes often scraped the ink off old parchment and reused it, producing documents called palimpsests. Using multispectral imaging, scholars can now detect faint traces of earlier writing beneath a page's visible text. As a result, a manuscript long catalogued simply as a 12th-century prayer book ______",
+      "options": [
+        "must have been written entirely before the 12th century began.",
+        "was probably scraped clean because its prayers were considered inaccurate.",
+        "might also preserve an older text that its later scribe never meant to keep.",
+        "can no longer be regarded as a genuine 12th-century document."
+      ],
+      "answer": 2,
+      "explanation": "Palimpsest ostida eski matn izlari bo'lishi mumkin — kitob yana eski matnni saqlashi mumkin. \"Must\" va \"no longer genuine\" asossiz kuchli.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Biologist Ana Ruiz observed that a species of desert lizard is active in the morning and late afternoon but hides under rocks at midday. When Ruiz placed lizards in an enclosure whose shaded areas were kept at a constant moderate temperature, the lizards remained active throughout the day. Ruiz concluded that the lizards' midday hiding is most likely a response to ______",
+      "options": [
+        "predators that hunt mainly during the middle of the day.",
+        "a shortage of available food during the hottest hours.",
+        "an internal clock that is not affected by changes in heat.",
+        "high midday temperatures rather than a fixed daily rhythm."
+      ],
+      "answer": 3,
+      "explanation": "Harorat doimiy bo'lganda kaltakesaklar kun bo'yi faol — demak yashirinish issiqlikka javob, ichki ritm emas.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before the printing press reached Europe, books were copied by hand, and a single scribe could spend months producing one volume. After printing spread in the late 1400s, the price of books fell sharply, and the number of people who owned books grew. It can most reasonably be inferred that ______",
+      "options": [
+        "the lower cost of producing books helped make them available to more people.",
+        "scribes stopped copying books entirely as soon as the printing press arrived.",
+        "people read more slowly once books were printed instead of handwritten.",
+        "the printing press was invented because books had already become too cheap."
+      ],
+      "answer": 0,
+      "explanation": "Narx tushgan va egalar soni oshgan — arzonlik kitobni ko'proq odamga yetkazgan degan xulosa eng asosli.",
+      "source": "Erica Meltzer Verbal, Ch 4"
+    }
+  ]
+}

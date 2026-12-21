@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 581,
+  "topicName": "College Panda Top-50 Hardest Math Problems",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "In the system of equations below, k is a constant.\n3x − ky = 7\n6x + 4y = 5\nFor what value of k does the system have no solution?",
+      "options": [
+        "2",
+        "−2",
+        "−8",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Parallel to'g'ri chiziqlar: 3/6 = −k/4 ⇒ k = −2; unda 3x + 2y = 7 va 3x + 2y = 2.5 — yechim yo'q.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The equation x^2 − 6x + c = 2x − 9 has exactly one real solution. What is the value of c?",
+      "options": [
+        "16",
+        "25",
+        "−7",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "x^2 − 8x + (c + 9) = 0; D = 64 − 4(c + 9) = 0 ⇒ c + 9 = 16 ⇒ c = 7.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The price of a bicycle was increased by 25%. Later, the new price was decreased by 20%. Compared with the original price, the final price is",
+      "options": [
+        "the same as the original",
+        "5% higher",
+        "5% lower",
+        "45% higher"
+      ],
+      "answer": 0,
+      "explanation": "1.25 · 0.80 = 1.00 — narx o'zgarmaydi; foizlarni qo'shib-ayirish xato.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The function f is defined by f(x) = a(x − 3)^2 + k, where a and k are constants. The minimum value of f is −8, and f(5) = 4. What is the value of f(0)?",
+      "options": [
+        "27",
+        "35",
+        "19",
+        "−5"
+      ],
+      "answer": 2,
+      "explanation": "k = −8; f(5) = 4a − 8 = 4 ⇒ a = 3; f(0) = 3 · 9 − 8 = 19.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A bacteria population triples every 4 hours. If the population is initially 200, what will it be after 1 day?",
+      "options": [
+        "145,800",
+        "48,600",
+        "437,400",
+        "3,600"
+      ],
+      "answer": 0,
+      "explanation": "24/4 = 6 marta uchlanadi: 200 · 3^6 = 200 · 729 = 145 800.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The equation x^2 + y^2 − 10x + 4y = k represents a circle with radius 7 in the xy-plane. What is the value of k?",
+      "options": [
+        "49",
+        "78",
+        "−20",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "(x − 5)^2 + (y + 2)^2 = k + 25 + 4; k + 29 = 49 ⇒ k = 20.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The equation a(x + 4) − 2x = 5x + b is true for all values of x, where a and b are constants. What is the value of a + b?",
+      "options": [
+        "11",
+        "35",
+        "28",
+        "31"
+      ],
+      "answer": 1,
+      "explanation": "x koeffitsiyentlari: a − 2 = 5 ⇒ a = 7; ozod hadlar: 4a = b = 28; a + b = 35.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The mean of 8 numbers is 15. When two of the numbers are removed, the mean of the remaining numbers is 13. What is the mean of the two numbers that were removed?",
+      "options": [
+        "42",
+        "14",
+        "21",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Yig'indi 8 · 15 = 120, qolgan 6 · 13 = 78; olib tashlangan ikkisi 42, o'rtachasi 21.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many integer values of x satisfy |2x − 5| < 7?",
+      "options": [
+        "7",
+        "5",
+        "12",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "−7 < 2x − 5 < 7 ⇒ −1 < x < 6; butunlar 0, 1, 2, 3, 4, 5 — 6 ta.",
+      "source": "College Panda Math, Top-50 Hardest"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If sin(x°) = cos((2x − 30)°) and 0 < x < 90, what is the value of x?",
+      "options": [
+        "40",
+        "20",
+        "30",
+        "60"
+      ],
+      "answer": 0,
+      "explanation": "sin α = cos β bo'lsa α + β = 90: x + 2x − 30 = 90 ⇒ x = 40.",
+      "source": "College Panda Math, Top-50 Hardest"
+    }
+  ]
+}

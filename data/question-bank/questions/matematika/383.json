@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 383,
+  "topicName": "Algebraik shakl almashtirishlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ifodani soddalashtiring: (a² − 9)/(a² + 3a) : (a − 3)/a²",
+      "options": [
+        "1",
+        "a²",
+        "a + 3",
+        "a"
+      ],
+      "answer": 3,
+      "explanation": "(a − 3)(a + 3)/(a(a + 3)) · a²/(a − 3) = a.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x + 1/x = 5 bo'lsa, x² + 1/x² ning qiymatini toping.",
+      "options": [
+        "25",
+        "27",
+        "23",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "(x + 1/x)² = x² + 2 + 1/x² = 25, bundan x² + 1/x² = 23.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: x³ − 8",
+      "options": [
+        "(x − 2)(x² − 2x + 4)",
+        "(x − 2)(x² + 2x + 4)",
+        "(x + 2)(x² − 2x + 4)",
+        "(x − 2)(x² + 4x + 4)"
+      ],
+      "answer": 1,
+      "explanation": "Kublar ayirmasi: a³ − b³ = (a − b)(a² + ab + b²), demak x³ − 8 = (x − 2)(x² + 2x + 4).",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: 1/(√3 − √2) − 1/(√3 + √2)",
+      "options": [
+        "2√2",
+        "2√3",
+        "0",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Maxrajlarni irratsionallikdan qutqaramiz: (√3 + √2) − (√3 − √2) = 2√2.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: 2026² − 2025² − 2024² + 2023²",
+      "options": [
+        "8",
+        "4",
+        "0",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "(2026² − 2025²) − (2024² − 2023²) = 4051 − 4047 = 4.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ifodani soddalashtiring: (a/(a − b) − b/(a + b)) · (a² − b²)/(a² + b²)",
+      "options": [
+        "a² + b²",
+        "(a − b)/(a + b)",
+        "1",
+        "2ab/(a² + b²)"
+      ],
+      "answer": 2,
+      "explanation": "Qavs ichi (a² + ab − ab + b²)/(a² − b²) = (a² + b²)/(a² − b²); ko'paytma 1 ga teng.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a + b = 5 va ab = 3 bo'lsa, a³ + b³ ni toping.",
+      "options": [
+        "98",
+        "125",
+        "70",
+        "80"
+      ],
+      "answer": 3,
+      "explanation": "a³ + b³ = (a + b)³ − 3ab(a + b) = 125 − 45 = 80.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: √(9 + 4√5) − √(9 − 4√5)",
+      "options": [
+        "4",
+        "2√5",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "9 ± 4√5 = (√5 ± 2)², demak (√5 + 2) − (√5 − 2) = 4.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x − y = 3 va xy = 10 bo'lsa, x⁴ + y⁴ ni toping.",
+      "options": [
+        "741",
+        "641",
+        "841",
+        "541"
+      ],
+      "answer": 1,
+      "explanation": "x² + y² = (x − y)² + 2xy = 29; x⁴ + y⁴ = 29² − 2·10² = 841 − 200 = 641.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yig'indini hisoblang: 1/(1·2) + 1/(2·3) + 1/(3·4) + … + 1/(99·100)",
+      "options": [
+        "99/100",
+        "1/100",
+        "100/99",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "1/(k(k + 1)) = 1/k − 1/(k + 1); yig'indi 1 − 1/100 = 99/100.",
+      "source": "IDC MS"
+    }
+  ]
+}

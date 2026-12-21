@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 2,
+  "topicName": "Bir ma'noli va ko'p ma'noli so'zlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'bosh' so'zi o'zining bosh (asl) ma'nosida qo'llangan?",
+      "options": [
+        "Ko'chaning boshida do'kon bor.",
+        "Uning boshi qattiq og'riyapti.",
+        "Majlis boshida direktor so'zga chiqdi.",
+        "Ariqning boshidan suv oqib kelyapti."
+      ],
+      "answer": 1,
+      "explanation": "'Boshi og'riyapti' — inson a'zosi, ya'ni bosh ma'no; qolganlarida 'bosh' ko'chma ma'noda (boshlanish joyi, vaqti).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'ko'z' so'zi ko'chma ma'noda qo'llangan?",
+      "options": [
+        "Bolaning ko'zlari qop-qora edi.",
+        "Changdan bolaning ikki ko'zi qizarib ketdi.",
+        "U ko'zini yumib, o'yga toldi.",
+        "Dehqonlar buloqning ko'zini ochishdi."
+      ],
+      "answer": 3,
+      "explanation": "'Buloqning ko'zi' — suv chiqadigan joy, ko'chma ma'no; qolganlarida ko'rish a'zosi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi so'zlar odatda bir ma'noli hisoblanadi?",
+      "options": [
+        "fonema, gipotenuza, kislorod",
+        "bosh, oyoq, qanot",
+        "og'iz, tish, ko'z",
+        "issiq, shirin, achchiq"
+      ],
+      "answer": 0,
+      "explanation": "Ilmiy atamalar (fonema, gipotenuza, kislorod) bir ma'noli bo'ladi; qolgan qatorlardagi so'zlar ko'p ma'noli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'p ma'noli so'zlar haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Ma'nolari o'zaro hech qanday bog'liqlikka ega bo'lmaydi",
+        "Ko'p ma'nolilik faqat narsa nomini bildiruvchi so'zlarda uchraydi",
+        "Ma'nolari bog'liq: biri bosh ma'no, qolganlari undan hosil bo'lgan",
+        "Ko'chma ma'nolar izohli lug'atda berilmaydi, faqat nutqda uchraydi"
+      ],
+      "answer": 2,
+      "explanation": "Ko'p ma'noli so'zning ma'nolari o'zaro bog'liq bo'lib, ko'chma ma'nolar bosh ma'nodan kelib chiqadi; belgi (achchiq) va harakat (yurmoq) bildiruvchi so'zlar ham ko'p ma'noli bo'ladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda 'tish' so'zi ikkala birikmada ham ko'chma ma'noda qo'llangan?",
+      "options": [
+        "sut tishi, oziq tishi",
+        "tish shifokori, tish cho'tkasi",
+        "arra tishi, taroq tishi",
+        "tishi og'rimoq, tishini tozalamoq"
+      ],
+      "answer": 2,
+      "explanation": "Arra va taroqning tishi — tishga o'xshash qismlar, ko'chma ma'no; qolgan qatorlarda og'izdagi tish nazarda tutilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada 'achchiq' so'zi bosh ma'nosida qo'llangan?",
+      "options": [
+        "achchiq qalampir",
+        "achchiq haqiqat",
+        "achchiq qismat",
+        "achchiq kinoya"
+      ],
+      "answer": 0,
+      "explanation": "'Achchiq' ning bosh ma'nosi — ta'm belgisi (achchiq qalampir); haqiqat, qismat, kinoyaga nisbatan ko'chma ma'noda.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi birikmalarning nechtasida 'oyoq' so'zi ko'chma ma'noda qo'llangan? Stolning oyog'i, oyoq kiyim, ariqning oyog'i, oyog'ini yuvdi, karavotning oyog'i.",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 2,
+      "explanation": "Stol, ariq va karavotning oyog'i — ko'chma ma'no (3 ta); 'oyoq kiyim' va 'oyog'ini yuvdi' da a'zo nomi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'z ko'p ma'noli bo'lib qolishining asosiy sababi nima?",
+      "options": [
+        "Turli so'zlarning tasodifan bir xil talaffuz qilinishi",
+        "O'xshashlik yoki bog'liqlik asosida so'zga yangi ma'no yuklanishi",
+        "So'zning boshqa tildan aynan o'sha shaklda o'zlashishi",
+        "Ikki so'zning bir-biriga qarama-qarshi ma'no bildirishi"
+      ],
+      "answer": 1,
+      "explanation": "Narsa-hodisalar o'rtasidagi o'xshashlik yoki bog'liqlik tufayli bir so'z yangi ma'nolar oladi — ko'p ma'nolilik shunday yuzaga keladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'qanot' so'zi qolganlaridan farqli, ko'chma ma'noda qo'llangan?",
+      "options": [
+        "Qush qanotlarini keng yozdi.",
+        "Kapalakning nozik qanotlari rang-barang edi.",
+        "Chumchuqning qanoti singan ekan.",
+        "Samolyotning qanoti quyoshda yaltiradi."
+      ],
+      "answer": 3,
+      "explanation": "Qush, kapalak, chumchuqda 'qanot' — uchish a'zosi (bosh ma'no); samolyot qanoti — ko'chma ma'no.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'ochiq' so'zi 'samimiy, ko'nglidagini yashirmaydigan' ma'nosida qo'llangan?",
+      "options": [
+        "U ochiq yigit, hamma bilan tez til topishadi.",
+        "Deraza kechasi bilan ochiq qolibdi.",
+        "Do'kon kechgacha ochiq ishlaydi.",
+        "Bugun osmon ochiq, hech qayerda bulut ko'rinmaydi."
+      ],
+      "answer": 0,
+      "explanation": "Kishiga nisbatan 'ochiq' — samimiy, xushmuomala ma'nosi (ko'chma); deraza va do'kon misolida — yopiq emas, osmon misolida — bulutsiz ma'nosi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

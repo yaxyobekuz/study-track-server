@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 259,
+  "topicName": "Ko'pburchak va aylana",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Muntazam oltiburchakning tomoni 8. Unga ichki chizilgan aylana radiusini toping.",
+      "options": [
+        "4√3",
+        "8",
+        "4",
+        "2√3"
+      ],
+      "answer": 0,
+      "explanation": "Oltiburchak 6 ta teng tomonli uchburchakdan iborat; r — shunday uchburchak balandligi: 8√3/2 = 4√3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radiusi 6 bo'lgan aylanaga ichki chizilgan kvadratning yuzini toping.",
+      "options": [
+        "36",
+        "144",
+        "36√2",
+        "72"
+      ],
+      "answer": 3,
+      "explanation": "Diagonal = diametr = 12; S = d²/2 = 144/2 = 72.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam ko'pburchakning tomoni unga tashqi chizilgan aylana radiusiga teng. Ko'pburchak nechta tomonga ega?",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "aₙ = 2R·sin(180°/n) = R ⇒ sin(180°/n) = 1/2 ⇒ n = 6.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muntazam oltiburchakka ichki chizilgan aylana radiusi 3. Oltiburchak yuzini toping.",
+      "options": [
+        "27√3",
+        "18√3",
+        "9√3",
+        "36√3"
+      ],
+      "answer": 1,
+      "explanation": "a = 2r/√3 = 2√3; S = P·r/2 = 12√3·3/2 = 18√3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bitta aylanaga muntazam to'rtburchak va muntazam oltiburchak ichki chizilgan. Kvadrat tomonining oltiburchak tomoniga nisbatini toping.",
+      "options": [
+        "2",
+        "√3",
+        "√2/2",
+        "√2"
+      ],
+      "answer": 3,
+      "explanation": "a₄ = R√2, a₆ = R; nisbat √2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanaga ichki chizilgan muntazam uchburchakning perimetri 18. Shu aylanaga ichki chizilgan kvadratning tomonini toping.",
+      "options": [
+        "2√6",
+        "2√3",
+        "3√2",
+        "6√2"
+      ],
+      "answer": 0,
+      "explanation": "Uchburchak tomoni 6, R = 6/√3 = 2√3; kvadrat tomoni R√2 = 2√6.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 4 bo'lgan aylanaga ichki chizilgan muntazam sakkizburchakning yuzini toping.",
+      "options": [
+        "16√2",
+        "32√2",
+        "64",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "8 ta teng yonli uchburchak: S = 8·(1/2)·R²·sin 45° = 4·16·√2/2 = 32√2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam ko'pburchakka tashqi chizilgan aylana radiusi ichki chizilgan aylana radiusidan 2 marta katta. Ko'pburchak nechta tomonga ega?",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "r = R·cos(180°/n) ⇒ cos(180°/n) = 1/2 ⇒ 180°/n = 60°, n = 3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylana uzunligi 12π. Shu aylanaga tashqi chizilgan muntazam oltiburchakning perimetrini toping.",
+      "options": [
+        "36",
+        "12√3",
+        "24√3",
+        "36√3"
+      ],
+      "answer": 2,
+      "explanation": "r = 6 — oltiburchak apofemasi; tomon a = 2r/√3 = 4√3, P = 6·4√3 = 24√3.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomoni 4 bo'lgan kvadratga ichki va tashqi chizilgan aylanalar orasidagi halqa yuzini toping.",
+      "options": [
+        "8π",
+        "4π",
+        "2π",
+        "16π"
+      ],
+      "answer": 1,
+      "explanation": "r = 2, R = 2√2; S = π(R² − r²) = π(8 − 4) = 4π.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

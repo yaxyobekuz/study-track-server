@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 32,
+  "topicName": "O'qish: Vankuver",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text. \"Vancouver is a big city in the west of Canada. It is near the sea and the mountains, and there are a lot of beaches and parks. Stanley Park is very big – it's next to the sea, and there are trees, lakes and a beach in it. In winter, people go skiing in the mountains, only 30 minutes from the city. In summer, they go swimming and sailing. The people are friendly and the city is clean, but houses are very expensive.\" What is the text mainly about?",
+      "options": [
+        "Why Vancouver is a nice place",
+        "How to buy a house in Canada",
+        "The weather in Canada in winter",
+        "A small park in the centre of Canada"
+      ],
+      "answer": 0,
+      "explanation": "Matn Vankuverning tabiati, dam olish imkoniyatlari va odamlari haqida — u yaxshi shahar ekanini ko'rsatadi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. \"Vancouver is a big city in the west of Canada. It is near the sea and the mountains, and there are a lot of beaches and parks. Stanley Park is very big – it's next to the sea, and there are trees, lakes and a beach in it. In winter, people go skiing in the mountains, only 30 minutes from the city. In summer, they go swimming and sailing. The people are friendly and the city is clean, but houses are very expensive.\" What do people do in Vancouver in winter?",
+      "options": [
+        "They go sailing.",
+        "They go skiing.",
+        "They go swimming.",
+        "They go to the beach."
+      ],
+      "answer": 1,
+      "explanation": "Matnda 'In winter, people go skiing in the mountains' deyilgan; suzish va yelkanli qayiq — yozda.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text. \"Vancouver is a big city in the west of Canada. It is near the sea and the mountains, and there are a lot of beaches and parks. Stanley Park is very big – it's next to the sea, and there are trees, lakes and a beach in it. In winter, people go skiing in the mountains, only 30 minutes from the city. In summer, they go swimming and sailing. The people are friendly and the city is clean, but houses are very expensive.\" Which sentence is NOT true?",
+      "options": [
+        "The city is near the sea.",
+        "Houses there are cheap.",
+        "Stanley Park is next to the sea.",
+        "The mountains are near the city."
+      ],
+      "answer": 1,
+      "explanation": "Matnda 'houses are very expensive' — uylar qimmat, demak 'cheap' noto'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Stanley Park is very big – it's next to the sea, and there are trees, lakes and a beach in it.\" Which is NOT in the park, according to the text?",
+      "options": [
+        "a lake",
+        "a beach",
+        "a tree",
+        "a mountain"
+      ],
+      "answer": 3,
+      "explanation": "Matnda daraxtlar, ko'llar va plyaj sanalgan; tog' parkda emas, shahar yonida.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"People swim in the sea and sit in the sun on the sand here.\" Where are they?",
+      "options": [
+        "on a mountain",
+        "in a forest",
+        "on a beach",
+        "on a lake"
+      ],
+      "answer": 2,
+      "explanation": "Dengizda suzish va qumda o'tirish — plyaj (beach).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is NOT about nature?",
+      "options": [
+        "mountain",
+        "restaurant",
+        "forest",
+        "lake"
+      ],
+      "answer": 1,
+      "explanation": "Restaurant — shahar joyi; mountain, forest, lake — tabiat so'zlari.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Granville Island is in the centre of Vancouver. There is a big market there with fresh fish, fruit and vegetables. There are also cafés, art shops and a theatre.\" What is NOT on Granville Island in the text?",
+      "options": [
+        "a market",
+        "cafés",
+        "a beach",
+        "a theatre"
+      ],
+      "answer": 2,
+      "explanation": "Matnda bozor, kafelar, san'at do'konlari va teatr bor, plyaj haqida aytilmagan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Vancouver is clean and friendly, and people can ski, swim and sail there. But houses are very expensive.\" Who will probably NOT like Vancouver?",
+      "options": [
+        "Dan – he wants a cheap house.",
+        "Ben – he loves skiing and sailing.",
+        "Cara – she likes clean, friendly cities.",
+        "Eva – she likes swimming in the sea."
+      ],
+      "answer": 0,
+      "explanation": "Matnda uylar juda qimmat; arzon uy istagan Dan bu yerda qiynaladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"In summer it is warm but not hot, and in winter it isn't very cold. It rains a lot, so the parks are very green.\" Which sentence is TRUE?",
+      "options": [
+        "Winters in Vancouver are very cold.",
+        "Summers in Vancouver are very hot.",
+        "It rains a lot, so the parks are green.",
+        "It doesn't rain in Vancouver."
+      ],
+      "answer": 2,
+      "explanation": "Matnda 'It rains a lot, so the parks are very green' deyilgan; qish juda sovuq emas, yoz juda issiq emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Lena has a busy Saturday. In the morning she goes to the mountains. In the afternoon she goes to Stanley Park. In the evening she eats at a café.\" What does Lena do last?",
+      "options": [
+        "She goes to the mountains.",
+        "She goes to Stanley Park.",
+        "She goes to the beach.",
+        "She eats at a café."
+      ],
+      "answer": 3,
+      "explanation": "Eng oxirida, kechqurun, u kafeda ovqatlanadi (In the evening she eats at a café).",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

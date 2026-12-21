@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 232,
+  "topicName": "Lug'at: Parts of the body; Physical activities; Sports.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Your ___ is the joint between your hand and your arm.\"",
+      "options": [
+        "wrist",
+        "ankle",
+        "elbow",
+        "knee"
+      ],
+      "answer": 0,
+      "explanation": "Wrist — qo'l kafti bilan bilak orasidagi bo'g'im (bilakuzuk); ankle — oyoqda, elbow — tirsak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word does NOT belong in the group?",
+      "options": [
+        "ankle",
+        "elbow",
+        "knee",
+        "toe"
+      ],
+      "answer": 1,
+      "explanation": "Ankle, knee, toe — oyoq qismlari; elbow (tirsak) esa qo'lda.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The goalkeeper ___ the ball just before it crossed the line.\"",
+      "options": [
+        "scored",
+        "won",
+        "saved",
+        "lost"
+      ],
+      "answer": 2,
+      "explanation": "Darvozabon to'pni qaytardi — saved; scored — gol urdi (hujumchi), won/lost — o'yin natijasi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I ___ judo every Tuesday after school.\"",
+      "options": [
+        "play",
+        "go",
+        "make",
+        "do"
+      ],
+      "answer": 3,
+      "explanation": "Judo, karate, gymnastics kabi sportlar do bilan ishlatiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"She ___ the gold medal in the 100 m race yesterday.\"",
+      "options": [
+        "beat",
+        "won",
+        "scored",
+        "played"
+      ],
+      "answer": 1,
+      "explanation": "Medal/race/match bilan win — won (yutdi); beat faqat raqib (odam/jamoa) bilan ishlatiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"My sister loves going down snowy mountains. She goes ___ every winter.\"",
+      "options": [
+        "sailing",
+        "diving",
+        "skiing",
+        "surfing"
+      ],
+      "answer": 2,
+      "explanation": "Qorli tog'dan tushish — skiing (chang'i); qolganlari suvda bajariladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence with the correct collocation.",
+      "options": [
+        "We play cycling at weekends.",
+        "We go basketball at weekends.",
+        "We do football at weekends.",
+        "We go cycling at weekends."
+      ],
+      "answer": 3,
+      "explanation": "-ing bilan tugaydigan sportlar go bilan (go cycling), to'pli o'yinlar play bilan (play football/basketball).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"After the long run, both of my ___ hurt.\"",
+      "options": [
+        "feet",
+        "foots",
+        "feets",
+        "foot"
+      ],
+      "answer": 0,
+      "explanation": "Foot so'zining ko'pligi noto'g'ri shaklda — feet; 'both' ko'plikni talab qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which action and body part do NOT go together?",
+      "options": [
+        "kick a ball – foot",
+        "catch a ball – hands",
+        "throw a ball – knee",
+        "lift weights – arms"
+      ],
+      "answer": 2,
+      "explanation": "To'p tizza bilan otilmaydi; throw qo'l bilan bajariladi, qolgan juftliklar mantiqan to'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the verb correctly?",
+      "options": [
+        "The referee won the match.",
+        "Our team beat the other team 3–1.",
+        "She beat the gold medal.",
+        "He scored the ball into the net."
+      ],
+      "answer": 1,
+      "explanation": "Beat + raqib: beat the other team. Hakam (referee) o'yinda g'alaba qozonmaydi; medal yutiladi (win), to'p emas, gol uriladi (score a goal).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3"
+    }
+  ]
+}

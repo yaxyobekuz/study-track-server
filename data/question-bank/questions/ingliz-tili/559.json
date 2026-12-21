@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 559,
+  "topicName": "Autonomy and enterprise: Brainstorming.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "During a brainstorming session, one student says, \"That idea will never work.\" Which principle of brainstorming is he breaking?",
+      "options": [
+        "Aim for as many ideas as possible.",
+        "Don't criticise ideas during the session.",
+        "Make sure someone records every idea.",
+        "Always set a clear time limit for the whole session."
+      ],
+      "answer": 1,
+      "explanation": "Brainstorming paytida g'oyalar baholanmaydi va tanqid qilinmaydi — baholash keyingi bosqichda.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the main aim of the idea-generating stage of brainstorming?",
+      "options": [
+        "to choose the single best idea",
+        "to decide who will do each task",
+        "to produce a large number of ideas",
+        "to check whether ideas are realistic"
+      ],
+      "answer": 2,
+      "explanation": "Bu bosqichda sifat emas, miqdor muhim — iloji boricha ko'p g'oya.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ben suggests a solar-powered school bag. Anna says, \"Great — and it could also have a USB port to charge phones!\" What is Anna doing?",
+      "options": [
+        "evaluating all the ideas",
+        "criticising Ben's suggestion",
+        "defining the problem for the group",
+        "building on someone else's idea"
+      ],
+      "answer": 3,
+      "explanation": "Anna Benning g'oyasini rivojlantirib, unga yangi narsa qo'shmoqda — building on ideas.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why are unusual or 'crazy' ideas welcome in brainstorming?",
+      "options": [
+        "They can lead to new, creative solutions.",
+        "They are always cheaper to put into practice.",
+        "They make the session finish more quickly.",
+        "They mean the group doesn't need notes."
+      ],
+      "answer": 0,
+      "explanation": "G'ayrioddiy g'oyalar boshqa ijodiy yechimlarga turtki beradi.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which step should come BEFORE generating ideas?",
+      "options": [
+        "Vote together for the best possible solution.",
+        "Clearly define the problem or question.",
+        "Make a detailed action plan.",
+        "Present the final idea to the class."
+      ],
+      "answer": 1,
+      "explanation": "Avval muammo aniq belgilanadi, so'ng g'oyalar yig'iladi; ovoz berish va reja — oxirida.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is most useful for developing a classmate's idea in a brainstorming session?",
+      "options": [
+        "Sorry, but that's a bad idea.",
+        "Let's stop now and vote.",
+        "And what if we also added...?",
+        "I'd rather work on my own."
+      ],
+      "answer": 2,
+      "explanation": "'What if we also...' boshqaning g'oyasiga qo'shimcha qiladi va tanqidsiz muhitni saqlaydi.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the stages of brainstorming in the best order: (1) evaluate the ideas, (2) define the problem, (3) generate ideas without judging, (4) choose an idea and plan.",
+      "options": [
+        "3 – 2 – 1 – 4",
+        "2 – 1 – 3 – 4",
+        "1 – 2 – 3 – 4",
+        "2 – 3 – 1 – 4"
+      ],
+      "answer": 3,
+      "explanation": "Muammo → tanqidsiz g'oya yig'ish → baholash → tanlash va rejalash.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence correctly makes a suggestion during a brainstorming session?",
+      "options": [
+        "How about making a video diary?",
+        "Why don't we to make a video diary?",
+        "Let's making a video diary.",
+        "What about make a video diary?"
+      ],
+      "answer": 0,
+      "explanation": "Taklif: How about + -ing. Boshqa variantlarda grammatik xato bor (to + fe'l, Let's + -ing, What about + fe'lning asosiy shakli).",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about brainstorming is FALSE?",
+      "options": [
+        "One person should write down all the ideas.",
+        "Each idea should be judged as soon as it is suggested.",
+        "A time limit can help keep the energy high.",
+        "At first, quantity matters more than quality."
+      ],
+      "answer": 1,
+      "explanation": "G'oyani darhol baholash brainstorming qoidasiga zid — baholash keyin bo'ladi.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After brainstorming, a group has 30 ideas. What is the most sensible next step?",
+      "options": [
+        "Delete every idea that sounded strange at the start.",
+        "Choose the idea that somebody suggested earliest.",
+        "Group similar ideas and judge them against clear criteria.",
+        "Keep brainstorming until the group has 60 ideas."
+      ],
+      "answer": 2,
+      "explanation": "G'oya yig'ilgach, ular guruhlanadi va aniq mezonlar asosida baholanadi.",
+      "source": "Gateway B1+, Unit 6 Life skills (mavzu nomi asosida)"
+    }
+  ]
+}

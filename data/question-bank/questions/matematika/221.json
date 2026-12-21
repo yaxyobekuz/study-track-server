@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 221,
+  "topicName": "Uchburchak yuzi. 2-qism",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 13, 14 va 15 ga teng uchburchak yuzini toping.",
+      "options": [
+        "42",
+        "96",
+        "72",
+        "84"
+      ],
+      "answer": 3,
+      "explanation": "Geron formulasi: p = 21, S = √(21 · 8 · 7 · 6) = √7056 = 84.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning yon tomoni 5 ga, asosi 6 ga teng. Yon tomonga tushirilgan balandlikni toping.",
+      "options": [
+        "4",
+        "4,8",
+        "6",
+        "2,4"
+      ],
+      "answer": 1,
+      "explanation": "Asosga balandlik √(25 − 9) = 4, S = 12. Yon tomonga balandlik 2S/5 = 24/5 = 4,8.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 7, 15 va 20 ga teng uchburchakning eng kichik balandligini toping.",
+      "options": [
+        "4,2",
+        "5,6",
+        "12",
+        "2,1"
+      ],
+      "answer": 0,
+      "explanation": "p = 21, S = √(21 · 14 · 6 · 1) = 42. Eng kichik balandlik eng katta tomonga tushadi: 2 · 42/20 = 4,2.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AB = 10, AC = 12, yuzi 60 ga teng. AB tomonda M (AM = 4), AC tomonda N (AN = 9) nuqtalar olingan. AMN uchburchak yuzini toping.",
+      "options": [
+        "24",
+        "12",
+        "18",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy burchakli uchburchaklar: S(AMN)/S(ABC) = (AM·AN)/(AB·AC) = 36/120, S(AMN) = 60 · 0,3 = 18.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda AB = 15, AC = 13, A uchidan tushirilgan mediana 7 ga teng. Uchburchak yuzini toping.",
+      "options": [
+        "42",
+        "84",
+        "168",
+        "96"
+      ],
+      "answer": 1,
+      "explanation": "Medianani o'z uzunligicha davom ettirsak, tomonlari 13, 15, 14 bo'lgan uchburchak hosil bo'ladi, uning yuzi ABC yuziga teng: Geron bo'yicha 84.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning BC tomonida D nuqta olingan, BD : DC = 2 : 5. ABC uchburchak yuzi 63 bo'lsa, ABD uchburchak yuzini toping.",
+      "options": [
+        "45",
+        "21",
+        "27",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "ABD va ADC uchburchaklarning A dan tushirilgan balandligi umumiy, yuzlar asoslarga proporsional: 63 · 2/7 = 18.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli uchburchakning yon tomonlari 17 ga, asosi 16 ga teng. Asos o'rtasidan yon tomongacha bo'lgan masofani toping.",
+      "options": [
+        "120/17",
+        "60/17",
+        "15/2",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Asosga balandlik √(289 − 64) = 15. Yarim uchburchak (8, 15, 17) yuzi 60, kerakli masofa 2 · 60/17 = 120/17.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 6 va 10 ga, yuzi 15√3 ga teng. Bu tomonlar orasidagi burchak o'tmas bo'lsa, uchinchi tomonni toping.",
+      "options": [
+        "2√19",
+        "16",
+        "14",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "(1/2)·6·10·sinα = 15√3 ⇒ sinα = √3/2, o'tmas burchak α = 120°. c² = 36 + 100 + 60 = 196, c = 14.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 5, 6 va 7 ga teng uchburchakning eng kichik tomoniga tushirilgan balandligini toping.",
+      "options": [
+        "6√6/5",
+        "2√6",
+        "12√6/7",
+        "12√6/5"
+      ],
+      "answer": 3,
+      "explanation": "Geron formulasi: p = 9, S = √(9·4·3·2) = 6√6. Kichik tomon 5 ga tushirilgan balandlik h = 2S/5 = 12√6/5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tomonlari 4, 5 va 6 ga teng. Shu tomonlarga tushirilgan balandliklar nisbatini toping (h₄ : h₅ : h₆).",
+      "options": [
+        "4:5:6",
+        "15:12:10",
+        "6:5:4",
+        "10:12:15"
+      ],
+      "answer": 1,
+      "explanation": "h = 2S/a, balandliklar tomonlarga teskari proporsional: 1/4 : 1/5 : 1/6 = 15 : 12 : 10.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

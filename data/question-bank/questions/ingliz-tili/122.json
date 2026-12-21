@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 122,
+  "topicName": "Grammatika: can/can't; Adverbs of manner.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "My sister cans speak French very good.",
+        "My sister can to speak French very well.",
+        "My sister can speak French very well.",
+        "My sister can speaks French very good."
+      ],
+      "answer": 2,
+      "explanation": "can dan keyin fe'lning sof shakli (speak), -s yoki to qo'shilmaydi; fe'lni well tasvirlaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The children are playing ___ in the garden.\"",
+      "options": [
+        "happy",
+        "happily",
+        "happyly",
+        "happier"
+      ],
+      "answer": 1,
+      "explanation": "Fe'lni (are playing) tasvirlash uchun ravish kerak: happy → happily (y → ily).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Can your brother swim?\nB: No, ___.",
+      "options": [
+        "he doesn't",
+        "he can",
+        "he isn't",
+        "he can't"
+      ],
+      "answer": 3,
+      "explanation": "Can bilan berilgan savolga qisqa javob: No, he can't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the adverb of 'good'?",
+      "options": [
+        "goodly",
+        "well",
+        "goodily",
+        "better"
+      ],
+      "answer": 1,
+      "explanation": "good sifatining ravishi — well (noto'g'ri shakl).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct word order.",
+      "options": [
+        "She plays the piano beautifully.",
+        "She beautifully plays the piano beautifully.",
+        "She plays beautifully the piano.",
+        "Beautiful she plays the piano."
+      ],
+      "answer": 0,
+      "explanation": "Tarz ravishi odatda fe'l + to'ldiruvchidan keyin keladi: plays the piano beautifully.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Usain Bolt can run very ___.\"",
+      "options": [
+        "fastly",
+        "fasts",
+        "faster than",
+        "fast"
+      ],
+      "answer": 3,
+      "explanation": "fast — sifat ham, ravish ham; \"fastly\" degan so'z yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "He works hard every day.",
+        "He works hardly every day.",
+        "He can't type quickly.",
+        "They sing loudly."
+      ],
+      "answer": 1,
+      "explanation": "hard ning ravishi — hard; \"hardly\" boshqa ma'noni (deyarli ...maydi) bildiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"My grandfather is a ___ driver. He drives very ___.\"",
+      "options": [
+        "carefully / careful",
+        "careful / careful",
+        "careful / carefully",
+        "carefully / carefully"
+      ],
+      "answer": 2,
+      "explanation": "Otni (driver) sifat tasvirlaydi — careful; fe'lni (drives) ravish — carefully.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct question.",
+      "options": [
+        "Do you can use this computer program?",
+        "Can you to use this computer program?",
+        "Can you use this computer program?",
+        "Are you can use this computer program?"
+      ],
+      "answer": 2,
+      "explanation": "Savolda can ega oldiga chiqadi: Can you use...? do/are yordamchi fe'llari qo'shilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Anna is a good singer, but she is a bad dancer.\" Which sentence means the same?",
+      "options": [
+        "Anna sings well, but she dances badly.",
+        "Anna sings good, but she dances bad.",
+        "Anna can't sing well, but she dances well.",
+        "Anna sings badly, but she dances well."
+      ],
+      "answer": 0,
+      "explanation": "good singer = sings well, bad dancer = dances badly (sifat → ravish).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 5"
+    }
+  ]
+}

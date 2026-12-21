@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 282,
+  "topicName": "Gapirish: Ordering food; Your diet; Your ideal menu.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Waiter: \"Are you ready to order?\"\nCustomer: \"Yes, ____ the chicken soup, please.\"",
+      "options": [
+        "I'd like",
+        "I like",
+        "I'm liking",
+        "I want like"
+      ],
+      "answer": 0,
+      "explanation": "Buyurtma berishda xushmuomala shakl — I'd like (= I would like); I like esa umumiy yoqtirishni bildiradi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Waiter: \"Anything to drink?\"\nChoose the most suitable answer.",
+      "options": [
+        "Yes, I'm drinking now.",
+        "A glass of orange juice, please.",
+        "No, I wasn't thirsty.",
+        "I'd like drinking a water."
+      ],
+      "answer": 1,
+      "explanation": "Ichimlik so'ralganda qisqa javob: a glass of ... , please. Qolganlari mazmun yoki grammatika jihatdan noto'g'ri.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Waiter: \"Would you like anything else?\"\nThe customer doesn't want anything more. What does he say?",
+      "options": [
+        "No, I wouldn't like.",
+        "No, it doesn't, thanks.",
+        "No, that's all, thanks.",
+        "Not at all, please."
+      ],
+      "answer": 2,
+      "explanation": "Boshqa narsa kerak emasligini bildirishning tabiiy iborasi — No, that's all, thanks.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question does a waiter usually ask a customer?",
+      "options": [
+        "Can I give your order?",
+        "Do I take my order?",
+        "May you take my order?",
+        "Can I take your order?"
+      ],
+      "answer": 3,
+      "explanation": "Ofitsiant buyurtmani 'oladi' — take your order.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Talking about your diet: \"I'm trying to eat healthily, so I don't eat ____ sweets, and I don't drink ____ coffee.\"",
+      "options": [
+        "much / many",
+        "a lot of / many",
+        "many / a few",
+        "many / much"
+      ],
+      "answer": 3,
+      "explanation": "Sweets — sanaladigan ot (many), coffee — sanalmaydigan ot (much); inkor gapda ikkalasi ham mos.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are asking a friend about their diet. Complete the question: \"How ____ milk do you drink every day?\"",
+      "options": [
+        "many",
+        "a lot",
+        "much",
+        "few"
+      ],
+      "answer": 2,
+      "explanation": "Milk sanalmaydigan ot, shuning uchun How much ishlatiladi.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the café dialogue in the correct order.\na) Here you are. That's £4.50.\nb) Can I have a tuna sandwich, please?\nc) Thanks. Here's £5.\nd) Hello, what can I get you?",
+      "options": [
+        "b – d – a – c",
+        "d – a – b – c",
+        "d – b – c – a",
+        "d – b – a – c"
+      ],
+      "answer": 3,
+      "explanation": "Avval sotuvchi salomlashadi (d), mijoz buyurtma beradi (b), sotuvchi narxni aytadi (a), mijoz pul to'laydi (c).",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Describing your ideal menu: \"I'd have ____ bread with my soup, ____ omelette for the main course and ____ ice cream for dessert.\"",
+      "options": [
+        "some / an / some",
+        "a / an / an",
+        "some / a / some",
+        "an / some / an"
+      ],
+      "answer": 0,
+      "explanation": "Bread — sanalmaydigan ot (some); omelette unli tovush bilan boshlanadi (an); ice cream — some.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Waiter: \"Would you like some more bread?\"\nThe customer wants a small amount. Choose the correct answer.",
+      "options": [
+        "Yes, I would like.",
+        "Yes, please. Just a few.",
+        "Yes, please. Just a little.",
+        "Yes, I like it."
+      ],
+      "answer": 2,
+      "explanation": "Bread sanalmaydi, shuning uchun a little; 'a few' sanaladigan otlar bilan ishlatiladi, 'I would like' esa to'ldiruvchisiz noto'g'ri.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about someone's diet contains a mistake?",
+      "options": [
+        "I eat a lot of vegetables.",
+        "I don't drink many coffee.",
+        "I should eat more fish.",
+        "I eat some fruit every day."
+      ],
+      "answer": 1,
+      "explanation": "Coffee sanalmaydi — many emas, much bo'lishi kerak: I don't drink much coffee.",
+      "source": "Gateway A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

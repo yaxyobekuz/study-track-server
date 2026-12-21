@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 225,
+  "topicName": "To'rtburchaklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qavariq to'rtburchak burchaklari 2 : 3 : 4 : 6 nisbatda. Eng katta burchagini toping.",
+      "options": [
+        "120°",
+        "144°",
+        "135°",
+        "150°"
+      ],
+      "answer": 1,
+      "explanation": "Burchaklar yig'indisi 360°: bir qism 360°/15 = 24°, eng kattasi 6 · 24° = 144°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qavariq to'rtburchakning diagonallari 10 va 12 ga, ular orasidagi burchak 30° ga teng. To'rtburchak yuzini toping.",
+      "options": [
+        "30",
+        "60",
+        "30√3",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "S = (1/2)·d₁·d₂·sinφ = (1/2)·10·12·(1/2) = 30.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qavariq to'rtburchakning diagonallari 10 va 14 ga teng. Uning tomonlari o'rtalarini ketma-ket tutashtirishdan hosil bo'lgan to'rtburchak perimetrini toping.",
+      "options": [
+        "48",
+        "12",
+        "24",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "Hosil bo'lgan to'rtburchak tomonlari — o'rta chiziqlar, ular diagonallarning yarmiga teng: P = 10 + 14 = 24.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qavariq to'rtburchakning diagonallari o'zaro perpendikulyar va 6 hamda 8 ga teng. Tomonlari o'rtalarini tutashtirishdan hosil bo'lgan to'rtburchakning diagonalini toping.",
+      "options": [
+        "10",
+        "7",
+        "12",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Hosil bo'lgan to'rtburchak tomonlari 3 va 4 bo'lgan to'g'ri to'rtburchak (tomonlar diagonallarga parallel), diagonali √(9 + 16) = 5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABCD to'g'ri to'rtburchakda A burchak bissektrisasi BC tomonni K nuqtada kesadi, BK = 4, KC = 6. To'g'ri to'rtburchak perimetrini toping.",
+      "options": [
+        "28",
+        "32",
+        "24",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "ABK — teng yonli to'g'ri burchakli uchburchak (∠BAK = 45°), AB = BK = 4. BC = 10, P = 2(4 + 10) = 28.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri to'rtburchak diagonallari orasidagi burchak 60° ga, kichik tomoni 7 ga teng. Diagonalini toping.",
+      "options": [
+        "7√3",
+        "7√2",
+        "14",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "Diagonallar kesishish nuqtasi bilan kichik tomon teng tomonli uchburchak hosil qiladi: diagonal yarmi 7, diagonal 14.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD qavariq to'rtburchakning diagonallari o'zaro perpendikulyar. AB = 5, BC = 7, CD = 8 bo'lsa, AD tomonni toping.",
+      "options": [
+        "2√22",
+        "2√10",
+        "4√2",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Diagonallar perpendikulyar bo'lsa, AB² + CD² = BC² + AD²: AD² = 25 + 64 − 49 = 40, AD = 2√10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri to'rtburchakning perimetri 46 ga, diagonali 17 ga teng. Uning yuzini toping.",
+      "options": [
+        "240",
+        "60",
+        "130",
+        "120"
+      ],
+      "answer": 3,
+      "explanation": "a + b = 23, a² + b² = 289. 2ab = 23² − 289 = 240, S = ab = 120.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD qavariq to'rtburchakda ∠A = 80°, ∠B = 120°. C va D burchaklar bissektrisalari P nuqtada kesishadi. ∠CPD ni toping.",
+      "options": [
+        "80°",
+        "100°",
+        "120°",
+        "110°"
+      ],
+      "answer": 1,
+      "explanation": "∠C + ∠D = 360° − 200° = 160°, CPD uchburchakda ∠PCD + ∠PDC = 80°, ∠CPD = 100°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kvadratning perimetri tomonlari 5 va 13 bo'lgan to'g'ri to'rtburchak perimetriga teng. Kvadrat yuzi to'g'ri to'rtburchak yuzidan qanchaga katta?",
+      "options": [
+        "16",
+        "4",
+        "81",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Perimetr 36, kvadrat tomoni 9, yuzi 81; to'g'ri to'rtburchak yuzi 65; farq 16.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

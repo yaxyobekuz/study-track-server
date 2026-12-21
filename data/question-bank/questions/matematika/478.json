@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 478,
+  "topicName": "Erica Meltzer Grammar: Ch 9 Modifier Errors & Appositives",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Having spent three decades studying coral reefs, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "sharp declines in reef biodiversity have been documented by marine biologist Lena Ortiz.",
+        "the documentation of sharp declines in reef biodiversity is the work of Lena Ortiz.",
+        "marine biologist Lena Ortiz has documented sharp declines in reef biodiversity.",
+        "marine biologist Lena Ortiz's research has documented sharp declines in reef biodiversity."
+      ],
+      "answer": 2,
+      "explanation": "Kirish ibora (\"Having spent...\") gap egasiga — tadqiqot o'tkazgan shaxsga tegishli; ega darhol \"marine biologist Lena Ortiz\" bo'lishi kerak. Egalik shakli (Ortiz's research) ham xato: tadqiqot 30 yil o'qimagan.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Originally built as a grain warehouse in 1887, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the brick building now houses a children's science museum.",
+        "a children's science museum now occupies the brick building.",
+        "city officials converted the brick building into a science museum.",
+        "the city's residents now visit the brick building as a children's science museum."
+      ],
+      "answer": 0,
+      "explanation": "1887 yilda ombor sifatida qurilgan narsa — bino; shuning uchun modifikatordan keyin darhol \"the brick building\" kelishi shart.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The novel's narrator, ______ recounts the events of a single summer on her family's farm.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "a retired schoolteacher named Edith",
+        "a retired schoolteacher, named Edith",
+        "a retired schoolteacher named Edith;",
+        "a retired schoolteacher named Edith,"
+      ],
+      "answer": 3,
+      "explanation": "Izohlovchi ibora (appositive) vergul bilan ochilgan, demak u vergul bilan yopilishi kerak; ichida qo'shimcha vergul yoki nuqtali vergul bo'lmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The American poet ______ composed nearly 1,800 poems, fewer than a dozen of which were published during her lifetime.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        ", Emily Dickinson,",
+        "Emily Dickinson",
+        "Emily Dickinson,",
+        ", Emily Dickinson"
+      ],
+      "answer": 1,
+      "explanation": "\"The American poet\" — ko'p shoirlardan biri, ism uni aniqlaydi (restrictive appositive), shuning uchun ism vergulsiz yoziladi.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Preserved in a piece of Baltic amber for roughly 40 million years, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "researchers found that the tiny spider still displayed fine hairs on its legs.",
+        "the tiny spider still displayed the fine hairs on its legs.",
+        "there was still a visible layer of fine hairs on the tiny spider's legs.",
+        "a microscope revealed the fine hairs on the tiny spider's legs."
+      ],
+      "answer": 1,
+      "explanation": "Qahrabo ichida saqlangan narsa — o'rgimchak; modifikatordan keyin ega \"the tiny spider\" bo'lishi kerak, tadqiqotchilar yoki mikroskop emas.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kalidasa's play Shakuntala—a drama that blends romance, myth, and court intrigue______ influenced European writers after it was translated into English in 1789.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        ",",
+        ";",
+        ":",
+        "—"
+      ],
+      "answer": 3,
+      "explanation": "Izohlovchi qism tire bilan ochilgan, shuning uchun u tire bilan yopiladi; vergul, nuqtali vergul yoki ikki nuqta bilan yopib bo'lmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unlike most frogs, which lay their eggs in water, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the coqui frog of Puerto Rico lays its eggs on land.",
+        "the eggs of the coqui frog of Puerto Rico are laid on land.",
+        "Puerto Rico's coqui frog eggs are laid on land.",
+        "on land is where the coqui frog of Puerto Rico lays its eggs."
+      ],
+      "answer": 0,
+      "explanation": "\"Unlike most frogs\" qurbaqani qurbaqa bilan solishtiradi, demak ega \"the coqui frog\" bo'lishi kerak; boshqa variantlarda ega tuxum (yoki \"frog eggs\") bo'lib, qurbaqa tuxum bilan solishtiriladi.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "______ Wangari Maathai founded the Green Belt Movement, which has planted tens of millions of trees across Kenya.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Kenyan environmental activist,",
+        "Kenyan, environmental activist",
+        "Kenyan environmental activist",
+        "Kenyan environmental activist:"
+      ],
+      "answer": 2,
+      "explanation": "Artiklsiz unvon-izoh (title) ismdan oldin kelsa, ular orasiga tinish belgisi qo'yilmaydi: \"Kenyan environmental activist Wangari Maathai\".",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To reduce glare on the museum's delicate manuscripts, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "low-intensity LED lights were installed in the exhibition hall.",
+        "the exhibition hall was fitted with low-intensity LED lights.",
+        "the installation of low-intensity LED lights was ordered.",
+        "curators installed low-intensity LED lights in the exhibition hall."
+      ],
+      "answer": 3,
+      "explanation": "\"To reduce glare\" — maqsadni ko'zlagan shaxs kerak; faqat \"curators\" bu harakatni bajaradi, majhul nisbatdagi variantlarda bajaruvchi yo'q (dangling modifier).",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Every July, the city of Oaxaca hosts the Guelaguetza______ a festival that showcases the dances, music, and clothing of the region's Indigenous communities.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        ",",
+        ";",
+        ", it is",
+        "and"
+      ],
+      "answer": 0,
+      "explanation": "\"a festival that...\" — Guelaguetza'ni izohlovchi ibora (mustaqil gap emas), shuning uchun u vergul bilan ajratiladi; nuqtali vergul ikki mustaqil gap talab qiladi.",
+      "source": "Erica Meltzer Verbal, Ch 9"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 575,
+  "topicName": "Tinglash: Origin of basketball (video); Heart rates. | Exam success: True/false.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: 'Basketball was invented in December 1891 by James Naismith, a Canadian teacher at a YMCA school in Springfield, Massachusetts. He needed an indoor game to keep students active during the cold winter.' Which statement is TRUE?",
+      "options": [
+        "Naismith was an American basketball player working at a college in Canada.",
+        "The game was created so students could exercise indoors in winter.",
+        "The first game was played outdoors in the summer of 1891.",
+        "Naismith invented the game to train professional athletes."
+      ],
+      "answer": 1,
+      "explanation": "Matnda Naismith qish paytida o'quvchilarni yopiq zalda faol saqlash uchun o'yin o'ylab topgani aytilgan.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'In the first games, players threw a football into peach baskets nailed to a balcony. Because the baskets still had bottoms, someone had to climb up and get the ball out after every point.' Statement: 'The early baskets let the ball fall through to the floor.'",
+      "options": [
+        "True — the baskets were nailed to the balcony.",
+        "True — players used a football, not a basketball.",
+        "False — the baskets were placed on the floor.",
+        "False — the ball stayed in the basket and had to be taken out."
+      ],
+      "answer": 3,
+      "explanation": "Savatlarning tubi bo'lgani uchun to'p ichida qolgan va uni har safar chiqarib olishgan — demak bayonot noto'g'ri.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'Naismith wrote 13 basic rules. For example, players could not run with the ball; they had to throw it from the spot where they caught it.' Statement: 'Players were allowed to bounce the ball while running.'",
+      "options": [
+        "False, because they had to throw it from where they caught it.",
+        "True, because there were only 13 basic rules in the game.",
+        "True, because running with the ball was the most important skill.",
+        "False, because the rules did not allow throwing the ball."
+      ],
+      "answer": 0,
+      "explanation": "Qoidaga ko'ra to'p bilan yugurish mumkin emas edi, to'pni ushlagan joydan otish kerak edi — bayonot matnga zid.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'A normal resting heart rate for adults is between 60 and 100 beats per minute. Well-trained athletes often have a resting rate of around 40 to 60.' Which statement is TRUE?",
+      "options": [
+        "Athletes' hearts beat faster than other adults' hearts at rest.",
+        "A resting rate of 90 is too high for a healthy adult.",
+        "An athlete's resting rate can be lower than the normal adult range.",
+        "All healthy adults have a resting rate of exactly 60."
+      ],
+      "answer": 2,
+      "explanation": "Sportchilarda 40–60 bo'lishi mumkin, bu 60–100 oralig'idan past; 90 esa normal oraliqda.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a true/false listening task, what is the most useful thing to do BEFORE you listen?",
+      "options": [
+        "Write your answers using only what you already know.",
+        "Translate every statement into your own language word for word.",
+        "Decide that most of the statements are probably true.",
+        "Read the statements and underline the key words."
+      ],
+      "answer": 3,
+      "explanation": "Tinglashdan oldin bayonotlarni o'qib, kalit so'zlarni belgilash nimaga e'tibor berishni ko'rsatadi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Statement: 'Naismith's game quickly spread to other countries.' You hear: 'Within a few years, YMCA groups had taken the new sport to places as far away as France, China and Japan.'",
+      "options": [
+        "False — the speaker mentions only the United States.",
+        "True — 'within a few years' and 'other countries' match.",
+        "False — the sport spread slowly over a whole century.",
+        "True — the speaker says Naismith himself travelled to China."
+      ],
+      "answer": 1,
+      "explanation": "'Within a few years' = 'quickly', mamlakatlar ro'yxati = 'other countries' — bu parafraz, demak True.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word in a true/false statement should make you listen especially carefully, because it often makes the statement false?",
+      "options": [
+        "always",
+        "sometimes",
+        "can",
+        "may"
+      ],
+      "answer": 0,
+      "explanation": "'Always' mutlaq so'z: matnda bitta istisno bo'lsa ham bayonot noto'g'ri bo'ladi; sometimes/can/may esa yumshoq.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Your heart rate rises during exercise and should return close to its resting level within a few minutes after you stop. The faster it recovers, the fitter you usually are.' Statement: 'Fitter people's heart rates take longer to return to normal.'",
+      "options": [
+        "True — fitter people exercise harder, so they recover more slowly.",
+        "True — the text says recovery takes a few minutes for everyone.",
+        "False — fitter people usually recover more quickly.",
+        "False — heart rate does not rise during exercise at all."
+      ],
+      "answer": 2,
+      "explanation": "Matnda puls qancha tez tiklansa, odam shuncha chiniqqan ekani aytilgan — bayonot buning teskarisi.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Naismith, who was born in Canada, later became the first basketball coach at the University of Kansas. Surprisingly, he is the only coach in the university's history with a losing record.' Which statement is TRUE?",
+      "options": [
+        "Naismith was the most successful coach Kansas has ever had.",
+        "Naismith's teams at Kansas lost more games than they won.",
+        "Naismith only ever coached basketball teams in Canada.",
+        "Kansas lost every single game while Naismith was coach."
+      ],
+      "answer": 1,
+      "explanation": "'Losing record' — yutqazishlar g'alabalardan ko'p bo'lgan, lekin har bir o'yin yutqazilgani aytilmagan.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Doctors say you should not judge your fitness from a single measurement. Heart rate can go up because of stress, caffeine or even hot weather.' Statement: 'A high heart rate always means that a person is unfit.'",
+      "options": [
+        "True — doctors use heart rate to measure fitness.",
+        "True — caffeine is a sign of being unfit.",
+        "False — the text does not mention fitness.",
+        "False — things like stress or heat can also raise it."
+      ],
+      "answer": 3,
+      "explanation": "Matnda pulsni stress, kofein yoki issiq havo ham oshirishi aytilgan, shuning uchun 'always' bilan berilgan bayonot noto'g'ri.",
+      "source": "Gateway B1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

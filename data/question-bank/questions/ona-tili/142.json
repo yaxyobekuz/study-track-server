@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 142,
+  "topicName": "Imlo va tinish belgilari esseda",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda barcha so'zlar to'g'ri yozilgan?",
+      "options": [
+        "ta'lim, mas'uliyat, e'tibor, san'at",
+        "talim, mas'uliyat, e'tibor, san'at",
+        "ta'lim, masuliyat, etibor, san'at",
+        "ta'lim, mas'uliyat, e'tibor, sanat"
+      ],
+      "answer": 0,
+      "explanation": "Bu so'zlarda tutuq belgisi (') yoziladi: ta'lim, mas'uliyat, e'tibor, san'at.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda juft va takroriy so'zlar chiziqcha bilan to'g'ri yozilgan?",
+      "options": [
+        "bir biri, asta-sekin, ota ona",
+        "bir-biri, asta-sekin, ota-ona",
+        "birbiri, asta sekin, ota-ona",
+        "bir-biri, astasekin, otaona"
+      ],
+      "answer": 1,
+      "explanation": "Juft so'zlar (ota-ona, asta-sekin) va «bir-biri» chiziqcha bilan yoziladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'zlar qo'shib yoki ajratib yozish qoidasiga mos yozilgan?",
+      "options": [
+        "harbir, hech kim, ham korlik",
+        "har bir, hechkim, hamkorlik",
+        "har bir, hech kim, hamkorlik",
+        "harbir, hechkim, ham korlik"
+      ],
+      "answer": 2,
+      "explanation": "«Har bir», «hech kim» ajratib, «hamkorlik» esa qo'shib yoziladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Menimcha har bir, inson ona tilini mukammal bilishi kerak.",
+        "Menimcha har bir inson, ona tilini mukammal bilishi kerak.",
+        "Menimcha: har bir inson ona tilini mukammal bilishi kerak.",
+        "Menimcha, har bir inson ona tilini mukammal bilishi kerak."
+      ],
+      "answer": 3,
+      "explanation": "«Menimcha» — kirish so'z, gap boshida kelganda undan keyin vergul qo'yiladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tire to'g'ri qo'yilgan?",
+      "options": [
+        "Bilim kelajak — poydevori.",
+        "Bilim — kelajak poydevori.",
+        "Bilimni — har kim egallashi kerak.",
+        "Biz — kelajakka ishonamiz."
+      ],
+      "answer": 1,
+      "explanation": "Ega ham, kesim ham ot bilan ifodalanib, bog'lama bo'lmaganda ular orasiga tire qo'yiladi: Bilim — poydevor.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda uyushiq bo'laklar orasida tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Esseda kirish asosiy qism, va xulosa uzviy bog'langan bo'lishi kerak.",
+        "Esseda, kirish, asosiy qism, va xulosa uzviy bog'langan bo'lishi kerak.",
+        "Esseda kirish, asosiy qism va xulosa uzviy bog'langan bo'lishi kerak.",
+        "Esseda kirish, asosiy qism, va, xulosa uzviy bog'langan bo'lishi kerak."
+      ],
+      "answer": 2,
+      "explanation": "Uyushiq bo'laklar vergul bilan ajratiladi, «va» bog'lovchisidan oldin vergul qo'yilmaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tutuq belgisi tushib qolsa, boshqa ma'noli so'z hosil bo'ladigan juftlikni toping.",
+      "options": [
+        "ta'lim — talim",
+        "mas'ul — masul",
+        "e'lon — elon",
+        "she'r — sher"
+      ],
+      "answer": 3,
+      "explanation": "«She'r» (nazm) tutuq belgisisiz «sher» (hayvon) so'ziga aylanadi; boshqa juftliklarda ikkinchi shakl adabiy tilda mavjud emas, u shunchaki imlo xatosi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ko'chirma gap tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "«Kitob — eng yaxshi do'st», — dedi ustoz.",
+        "«Kitob — eng yaxshi do'st» dedi ustoz.",
+        "«Kitob — eng yaxshi do'st». — dedi ustoz.",
+        "Kitob — eng yaxshi do'st, — dedi ustoz."
+      ],
+      "answer": 0,
+      "explanation": "Ko'chirma gap muallif gapidan oldin kelsa, qo'shtirnoqdan keyin vergul va tire qo'yiladi: «...», — dedi ustoz.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Birinchidan kitob o'qish insonni tafakurini boyitadi» gapidagi barcha xatolar tuzatilgan variantni toping.",
+      "options": [
+        "Birinchidan, kitob o'qish insonni tafakkurini boyitadi.",
+        "Birinchidan kitob o'qish insonning tafakkurini boyitadi.",
+        "Birinchidan, kitob o'qish insonning tafakkurini boyitadi.",
+        "Birinchidan, kitob o'qish insonning tafakurini boyitadi."
+      ],
+      "answer": 2,
+      "explanation": "Uchta xato bor: kirish so'zdan keyin vergul, qaratqich «insonning» va «tafakkur» so'zida qo'sh «k».",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda jo'nalish kelishigi qo'shimchasi imlo qoidasiga mos yozilgan?",
+      "options": [
+        "qishloqqa, yurakka, tog'ga",
+        "qishloqga, yurakka, tog'ga",
+        "qishloqqa, yurakga, tog'ga",
+        "qishloqqa, yurakka, toqqa"
+      ],
+      "answer": 0,
+      "explanation": "K bilan tugagan so'zga -ka, q bilan tugaganiga -qa qo'shiladi (yurakka, qishloqqa); g' bilan tugagan so'zga -ga yoziladi (tog'ga).",
+      "source": "Mukammal esse"
+    }
+  ]
+}

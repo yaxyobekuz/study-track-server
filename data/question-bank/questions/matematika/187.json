@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 187,
+  "topicName": "To'plamlar va ehtimollar nazariyasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sinfda 30 o'quvchi bor. 18 tasi ingliz tilini, 15 tasi rus tilini, 7 tasi ikkala tilni ham o'rganadi. Nechta o'quvchi bu tillarning hech birini o'rganmaydi?",
+      "options": [
+        "7",
+        "4",
+        "11",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "|A ∪ B| = 18 + 15 − 7 = 26, demak 30 − 26 = 4 o'quvchi.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikkita o'yin soqqasi tashlandi. Tushgan ochkolar yig'indisi 8 ga teng bo'lish ehtimolini toping.",
+      "options": [
+        "1/6",
+        "1/9",
+        "7/36",
+        "5/36"
+      ],
+      "answer": 3,
+      "explanation": "Qulay hollar: (2;6), (3;5), (4;4), (5;3), (6;2) — 5 ta, jami 36 ta; P = 5/36.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A = {x ∈ Z | −2 ≤ x < 4}, B = {x ∈ N | x^2 < 10}. A \\ B to'plam nechta elementdan iborat?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "A = {−2, −1, 0, 1, 2, 3}, B = {1, 2, 3}; A \\ B = {−2, −1, 0} — 3 ta element.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qutida 5 ta qizil va 3 ta ko'k shar bor. Tavakkaliga 2 ta shar olinadi. Ikkalasi ham qizil bo'lish ehtimolini toping.",
+      "options": [
+        "25/64",
+        "5/8",
+        "5/14",
+        "3/28"
+      ],
+      "answer": 2,
+      "explanation": "P = C(5,2)/C(8,2) = 10/28 = 5/14.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tanga 5 marta tashlanadi. Gerb aynan 2 marta tushish ehtimolini toping.",
+      "options": [
+        "5/16",
+        "1/16",
+        "2/5",
+        "5/32"
+      ],
+      "answer": 0,
+      "explanation": "P = C(5,2)/2^5 = 10/32 = 5/16.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1 dan 100 gacha bo'lgan natural sonlardan biri tavakkaliga tanlanadi. Tanlangan son 2 ga ham, 3 ga ham bo'linmaslik ehtimolini toping.",
+      "options": [
+        "0,67",
+        "0,17",
+        "0,33",
+        "0,16"
+      ],
+      "answer": 2,
+      "explanation": "2 ga yoki 3 ga bo'linadiganlar: 50 + 33 − 16 = 67 ta; qolgani 33 ta, P = 33/100 = 0,33.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki mergan nishonga bir-biridan mustaqil ravishda o'q uzadi. Ularning nishonga tekkizish ehtimollari mos ravishda 0,8 va 0,7. Nishonga aynan bitta o'q tegish ehtimolini toping.",
+      "options": [
+        "0,56",
+        "0,94",
+        "0,44",
+        "0,38"
+      ],
+      "answer": 3,
+      "explanation": "P = 0,8·0,3 + 0,2·0,7 = 0,24 + 0,14 = 0,38.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "|A| = 12, |B| = 9 va |A ∪ B| = 17 bo'lsa, |A \\ B| ni toping.",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "|A ∩ B| = 12 + 9 − 17 = 4, demak |A \\ B| = 12 − 4 = 8.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "6 kishi tasodifiy tartibda bir qatorga turdi. Ulardan ma'lum ikkitasi (A va B) yonma-yon turib qolish ehtimolini toping.",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/15",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "Qulay hollar: 2·5! = 240, jami 6! = 720; P = 240/720 = 1/3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1-qutida 3 ta oq va 2 ta qora, 2-qutida 1 ta oq va 4 ta qora shar bor. Tavakkaliga quti tanlanib, undan bitta shar olinadi. Shar oq bo'lish ehtimolini toping.",
+      "options": [
+        "2/5",
+        "4/5",
+        "3/25",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "To'la ehtimol formulasi: P = 1/2·3/5 + 1/2·1/5 = 4/10 = 2/5.",
+      "source": "IDC 3"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 145,
+  "topicName": "Amaliy esse: texnologiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Sun'iy intellekt va inson» mavzusidagi fikr bildirish essesi uchun eng aniq tezis qaysi?",
+      "options": [
+        "Sun'iy intellekt — zamonaviy texnologiyalardan biri bo'lib, u bugun ko'p sohalarda qo'llanilmoqda va rivojlanmoqda.",
+        "Bu essemda sun'iy intellekt haqida yozmoqchiman.",
+        "Texnologiyalar har kuni o'zgarib turadi.",
+        "Sun'iy intellekt mehnatni yengillashtiradi, ammo ijodkorlik talab etadigan sohada insonni almashtira olmaydi."
+      ],
+      "answer": 3,
+      "explanation": "Tezis aniq va asoslash mumkin bo'lgan pozitsiyani bildiradi; qolganlari ta'rif, e'lon yoki umumiy gap.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Smartfonga haddan tashqari bog'lanish uyquni buzadi» tezisi uchun eng mos dalil qaysi?",
+      "options": [
+        "Kechasi soatlab ekranga qaragan o'smir ertalab charchab uyg'onadi va darsda diqqatini jamlay olmaydi.",
+        "Smartfonlar turli rang va o'lchamlarda ishlab chiqariladi, ularning narxi ham modeliga qarab har xil bo'ladi.",
+        "Smartfon narxlari yildan yilga oshib bormoqda.",
+        "Ko'pchilik smartfondan asosan qo'ng'iroq uchun foydalanadi."
+      ],
+      "answer": 0,
+      "explanation": "Dalil ekran va uyqu buzilishi o'rtasidagi sabab-oqibatni aniq vaziyat orqali ko'rsatadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Texnologiya mavzusidagi esseda qaysi dalil eng ishonchsiz hisoblanadi?",
+      "options": [
+        "Sog'liqni saqlash tashkilotlarining rasmiy tavsiyalariga suyanish",
+        "Bir blogerning «telefon miyani butunlay yemiradi» degan videosiga tayanish",
+        "Shaxsan kuzatilgan aniq vaziyatni tafsilotlari bilan keltirish",
+        "Sabab-oqibat zanjirini mantiqiy izchillikda, bosqichma-bosqich izohlab berish"
+      ],
+      "answer": 1,
+      "explanation": "Tekshirilmagan, mubolag'ali manba ishonchli dalil bo'la olmaydi; rasmiy tavsiya, aniq kuzatish va mantiqiy izoh esa ishonchli.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Texnologiya essesida atamalardan foydalanish bo'yicha qaysi yondashuv to'g'ri?",
+      "options": [
+        "Matnni iloji boricha ko'p inglizcha atamalar bilan to'ldirib tashlash",
+        "Barcha atamalarni izohsiz, faqat qavs ichida ruscha tarjimasi bilan berish",
+        "Kam tanilgan atamani (masalan, «algoritm») birinchi qo'llaganda qisqacha izohlash",
+        "Barcha atamalarni so'zlashuv uslubidagi oddiy, kundalik so'zlar bilan almashtirib chiqish"
+      ],
+      "answer": 2,
+      "explanation": "Esse keng o'quvchiga mo'ljallangan: atama aniq va tushunarli bo'lishi uchun ilk qo'llanganda izohlanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tezis: «Dars vaqtida telefondan foydalanishni cheklash kerak.» Qarshi fikr: «Telefonda foydali ta'lim ilovalari bor.» Qaysi javob qarshi fikrni to'g'ri rad etadi?",
+      "options": [
+        "To'g'ri, foydali ilovalar bor, ammo ular faqat ustoz bergan topshiriqda qo'llansa, chalg'ish kamayadi.",
+        "Telefon ilovalarini yaxshi ko'radiganlar odatda dangasa va darsga befarq qaraydigan o'quvchilar bo'ladi.",
+        "Ilovalar haqida gapirishning bu mavzuga hech qanday aloqasi yo'q.",
+        "Ha, ilovalar foydali, shuning uchun hech qanday cheklov kerak emas."
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri javob qarshi fikrni tan olib, uni tezis bilan murosaga keltiradi; boshqalari shaxsga hujum, inkor yoki tezisdan voz kechish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse sarlavhasi: «Raqamli savodxonlik — zamon talabi». Qaysi tezis sarlavhaga mos?",
+      "options": [
+        "Kompyuter o'yinlari ko'pchilik bolalar uchun qiziqarli mashg'ulotdir.",
+        "Internetdagi ma'lumotni tekshirish va shaxsiy ma'lumotni himoya qilishni bilmagan odam bugun hayotda ojiz qoladi.",
+        "Telefon ekranlari yildan yilga tobora kattalashib bormoqda.",
+        "Raqamli fotoapparatlar plyonkali kameralarni bozordan siqib chiqardi."
+      ],
+      "answer": 1,
+      "explanation": "Raqamli savodxonlik — ma'lumotni tekshirish va xavfsizlik ko'nikmasi; faqat birinchi tezis shu mavzuni ochadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Avvallari odamlar internetsiz ham baxtli yashagan, demak, internet baxt uchun keraksiz va zararli.» Bu dalildagi mantiqiy xato nimada?",
+      "options": [
+        "Dalilda statistik raqam yo'qligi uni avtomatik noto'g'ri qiladi",
+        "Internet haqida gapirish uchun muallifda texnik bilim yetarli emas",
+        "O'tmishda bir narsa bo'lmagani uning hozir zararli ekanini isbotlamaydi",
+        "Fikr bog'lovchi so'z bilan boshlanmagani uchun u butunlay mantiqsiz hisoblanadi"
+      ],
+      "answer": 2,
+      "explanation": "«Ilgari yo'q edi» degan fakt «zararli» degan xulosaga asos bo'lmaydi — xulosa dalildan kelib chiqmaydi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraf: «... Masalan, onlayn bank ilovasi orqali to'lovni bir daqiqada bajarish mumkin. Ilgari buning uchun navbatda soatlab turish kerak edi. Bu tejalgan vaqt inson hayoti sifatini oshiradi.» Qaysi gap shu paragrafning mavzu gapi bo'la oladi?",
+      "options": [
+        "Banklar so'nggi yillarda xodimlar sonini qisqartirmoqda.",
+        "Onlayn firibgarlik xavfi ham tobora ortib bormoqda.",
+        "Telefonlarning batareyasi tez-tez tugab qoladi.",
+        "Raqamli xizmatlar kundalik ishlarga sarflanadigan vaqtni keskin qisqartirdi."
+      ],
+      "answer": 3,
+      "explanation": "Paragrafdagi misol va xulosa vaqt tejalishi haqida, mavzu gapi ham aynan shu fikrni bildirishi kerak.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda texnologiya haqidagi shaxsiy fikr asosli ifodalangan?",
+      "options": [
+        "Menimcha, onlayn o'yinlar yomon, chunki ular shunchaki yomon va zararli narsa.",
+        "Menimcha, onlayn o'yinlarni taqiqlashdan ko'ra ularga sarflanadigan vaqtni nazorat qilish samaraliroq, chunki taqiq odatda qiziqishni kuchaytiradi.",
+        "Menimcha, hamma narsa yaxshi, faqat hammasi me'yorida bo'lishi kerak, xolos.",
+        "Menimcha, onlayn o'yinlarni yaxshi ko'radiganlar hech qachon olim bo'la olmaydi."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri variantda aniq pozitsiya va uning sababi berilgan; boshqalari doiraviy dalil, noaniq gap yoki asossiz umumlashtirish.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Elektron kitob va qog'oz kitob» mavzusidagi qiyoslash essesi uchun qaysi reja to'g'ri?",
+      "options": [
+        "Xulosa → kirish → elektron kitob tarixi → qog'oz ishlab chiqarish",
+        "Kirish → elektron kitob afzalliklari → yana shu afzalliklar → xulosa",
+        "Kirish → qulaylik bo'yicha qiyos → yangi mavzu: ijtimoiy tarmoqlar → xulosa",
+        "Kirish (tezis) → qulaylik bo'yicha qiyos → sog'liq bo'yicha qiyos → xulosa"
+      ],
+      "answer": 3,
+      "explanation": "Qiyoslash essesida har paragraf ikkala obyektni bir mezon bo'yicha solishtiradi va reja kirishdan xulosaga izchil boradi.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

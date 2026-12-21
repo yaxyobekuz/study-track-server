@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 192,
+  "topicName": "Amaliy: tezkor test yechish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Imtihonda qiyin savolga duch keldingiz, 2 daqiqa o'ylasangiz ham javob topilmadi. Tezkor yechish strategiyasiga ko'ra eng to'g'ri harakat qaysi?",
+      "options": [
+        "Javob topilmaguncha shu savolda qolish",
+        "Savol raqamini belgilab, keyingisiga o'tish va oxirida qaytish",
+        "Qolgan barcha yopiq savollarni tashlab, ochiq savollarga o'tish",
+        "Testni boshidan qayta o'qib chiqishni boshlash"
+      ],
+      "answer": 1,
+      "explanation": "Qiyin savolni keyinga qoldirish qolgan oson savollar uchun vaqtni saqlaydi; belgi oxirida qaytishni osonlashtiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'quvchi uchta qiyin savolning har biriga birinchi aylanishda 8 daqiqadan sarfladi. Agar ularni keyinga qoldirib, oxirida har biriga 3 daqiqadan sarflaganida, qancha vaqt tejagan bo'lardi?",
+      "options": [
+        "15 daqiqa",
+        "24 daqiqa",
+        "9 daqiqa",
+        "5 daqiqa"
+      ],
+      "answer": 0,
+      "explanation": "3 · 8 = 24 daqiqa; 3 · 3 = 9 daqiqa; 24 − 9 = 15 daqiqa tejaladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Variantlar faqat vergul o'rni bilan farqlanadi. Tezkor usul — faqat farq qiluvchi joyni solishtirish. Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Bahor, kelgach dalalar yashillandi.",
+        "Bahor kelgach dalalar, yashillandi.",
+        "Bahor kelgach, dalalar yashillandi.",
+        "Bahor kelgach: dalalar yashillandi."
+      ],
+      "answer": 2,
+      "explanation": "Ravishdoshli qurilma (\"bahor kelgach\") gapning qolgan qismidan vergul bilan ajratiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matnga oid savollardan qaysi biri uchun matnni boshidan oxirigacha o'qimay, kerakli so'zni ko'z yugurtirib izlash (skanerlash) eng tez natija beradi?",
+      "options": [
+        "Matnning asosiy g'oyasini aniqlash",
+        "Matnga eng mos sarlavhani tanlash",
+        "Muallifning matndagi maqsadini aniqlash",
+        "Matnda tilga olingan aniq sana yoki raqamni topish"
+      ],
+      "answer": 3,
+      "explanation": "Aniq detal (sana, raqam, ism) skanerlash bilan tez topiladi; g'oya, sarlavha va maqsad butun matnni tushunishni talab qiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Javob varaqasini to'ldirishning qaysi usuli vaqt yetmay qolish xavfini eng kam qiladi?",
+      "options": [
+        "Har bir blokni yechib bo'lgach, javoblarni darhol varaqaga belgilab borish",
+        "Barcha javoblarni qoralamada yig'ib, oxirgi 2 daqiqada ko'chirish",
+        "Faqat ishonchli javoblarni belgilab, qolganlarini bo'sh qoldirish",
+        "Avval ochiq javoblarni, imtihon tugashiga yaqin yopiqlarini ko'chirish"
+      ],
+      "answer": 0,
+      "explanation": "Javoblarni yechish davomida ko'chirib borish oxirida vaqt tugab, javoblar varaqaga tushmay qolishining oldini oladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraf: \"Daraxtlar havoni tozalaydi. Ular changni ushlab qoladi, kislorod chiqaradi. Yozda soya berib, shahar haroratini pasaytiradi. Demak, shaharda daraxtlar sonini ko'paytirish aholi salomatligi uchun zarur.\" Birinchi va oxirgi gapga tayanib, eng mos sarlavhani tanlang.",
+      "options": [
+        "Yozgi jazirama",
+        "Kislorod qanday hosil bo'ladi",
+        "Daraxtlar — shahar salomatligi garovi",
+        "Shahardagi chang muammosi"
+      ],
+      "answer": 2,
+      "explanation": "Paragrafning asosiy fikri boshlang'ich va xulosa gapida: daraxtlar shahar aholisi salomatligi uchun zarur; qolganlari xususiy detal.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Imtihon tugashiga 30 daqiqa qoldi: 5 ta belgilangan yopiq savol (har biri taxminan 3 daqiqa) va 4 ta yechilmagan ochiq savol (har biri taxminan 6 daqiqa) bor. Soddalashtirilgan model: har bir savol bir xil ball bersin. Eng ko'p savol yechish uchun qaysi tanlov to'g'ri?",
+      "options": [
+        "4 ta ochiq va 1 ta yopiq savol",
+        "Faqat 4 ta ochiq savol va tekshirish",
+        "3 ta yopiq va 3 ta ochiq savol",
+        "5 ta yopiq va 2 ta ochiq savol"
+      ],
+      "answer": 3,
+      "explanation": "5 · 3 + 2 · 6 = 27 daqiqa — 7 ta savol; boshqa tanlovlar ko'pi bilan 6 ta savol beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi birinchi aylanishda 35 ta yopiq savoldan 26 tasini 52 daqiqada yechdi. Qolgan 9 ta qiyin savolga o'rtacha sur'atdan ikki baravar ko'p vaqt ketsa, ularga jami qancha vaqt kerak?",
+      "options": [
+        "18 daqiqa",
+        "36 daqiqa",
+        "27 daqiqa",
+        "45 daqiqa"
+      ],
+      "answer": 1,
+      "explanation": "O'rtacha sur'at: 52 : 26 = 2 daqiqa; ikki baravari 4 daqiqa; 9 · 4 = 36 daqiqa.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezkor belgi: shart ergash gap ko'pincha -sa qo'shimchasi bilan tuziladi. Ammo faqat shu belgiga tayanmaslik kerak. Qaysi gapda shart ergash gap bor?",
+      "options": [
+        "Agar vaqt topsang, bizga kel.",
+        "Kim mehnat qilsa, o'sha rohat ko'radi.",
+        "Kitobni o'qib bo'lgach, menga ber.",
+        "Qayerda gul ko'p bo'lsa, o'sha yerda asalari ko'p."
+      ],
+      "answer": 0,
+      "explanation": "\"Agar ... -sa\" — shart ergash gap; \"kim ... o'sha\" ega ergash gap, \"qayerda ... o'sha yerda\" o'rin ergash gap, garchi ularda ham -sa bor.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezkor usul: har qatordan ma'nosi boshqalarga mos kelmaydigan bitta so'zni qidiring. Qaysi qatorda faqat sinonimlar berilgan?",
+      "options": [
+        "qadam, odim, qadah",
+        "mehnat, ish, mehr",
+        "yuz, bet, chehra",
+        "daryo, dengiz, ko'l"
+      ],
+      "answer": 2,
+      "explanation": "\"Yuz, bet, chehra\" — bir ma'nodagi so'zlar; \"qadah\" va \"mehr\" shaklan yaqin, ammo ma'noda boshqa, daryo-dengiz-ko'l esa turli tushunchalar.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

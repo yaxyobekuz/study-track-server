@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 544,
+  "topicName": "Grammatika: Zero, first and second conditionals.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If you heat ice, it ___.",
+      "options": [
+        "melting",
+        "would melt",
+        "melted",
+        "melts"
+      ],
+      "answer": 3,
+      "explanation": "Zero conditional (umumiy haqiqat): if + present simple, present simple.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If it ___ tomorrow, we'll cancel the trip.",
+      "options": [
+        "will rain",
+        "rained",
+        "rains",
+        "would rain"
+      ],
+      "answer": 2,
+      "explanation": "First conditional: if-qismida present simple, natijada will.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If I ___ more free time, I would learn Japanese.",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1,
+      "explanation": "Second conditional: if + past simple, would + fe'l.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If I were you, I ___ that offer.",
+      "options": [
+        "would accept",
+        "will accept",
+        "accept",
+        "accepted"
+      ],
+      "answer": 0,
+      "explanation": "'If I were you' — maslahat uchun second conditional, natijada would + fe'l.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You won't pass your exams ___ you study harder.",
+      "options": [
+        "if",
+        "when",
+        "unless",
+        "so"
+      ],
+      "answer": 2,
+      "explanation": "Unless = if not: ko'proq o'qimasang, o'tolmaysan.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What would you do if you ___ a wallet in the street?",
+      "options": [
+        "find",
+        "will find",
+        "would find",
+        "found"
+      ],
+      "answer": 3,
+      "explanation": "Xayoliy vaziyat — second conditional: if + past simple (found).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence describes an imaginary or unlikely present situation?",
+      "options": [
+        "If I lived on the moon, I would weigh much less.",
+        "If you mix red and white, you get pink.",
+        "If she calls me later, I'll tell her all the news.",
+        "If water reaches 100°C, it boils."
+      ],
+      "answer": 0,
+      "explanation": "Second conditional xayoliy holatni bildiradi; qolganlari zero (haqiqat) va first (real imkoniyat).",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "If I see him later, I'll give him your message.",
+        "If I would know the answer, I would tell you.",
+        "If you press this button, the machine stops.",
+        "If we had a car, we would drive there."
+      ],
+      "answer": 1,
+      "explanation": "If-qismida would ishlatilmaydi: If I knew the answer, I would tell you.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I don't have a laptop, so I can't do the online course.\" Which sentence has the same meaning?",
+      "options": [
+        "If I have a laptop, I could do the online course.",
+        "If I had a laptop, I could do the online course.",
+        "If I had a laptop, I can do the online course.",
+        "If I would have a laptop, I could do the online course."
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi real bo'lmagan holat — second conditional: if + past simple, could/would + fe'l.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Compare: (A) 'If I win the competition, I'll buy a bike.' (B) 'If I won the competition, I'd buy a bike.' What is the difference?",
+      "options": [
+        "Sentence A is about the past; sentence B is about the present.",
+        "Both speakers are telling us that they have already won the competition.",
+        "Speaker A thinks winning is possible; speaker B thinks it is unlikely.",
+        "Speaker B feels more certain of winning than speaker A."
+      ],
+      "answer": 2,
+      "explanation": "First conditional real imkoniyatni, second conditional esa kam ehtimolli holatni bildiradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

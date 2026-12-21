@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 739,
+  "topicName": "Grammatika: Gerunds and infinitives – 2. | Exam success: Cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I remember ___ my first mobile phone – it was a tiny black one with no camera.",
+      "options": [
+        "to get",
+        "get",
+        "getting",
+        "to have got"
+      ],
+      "answer": 2,
+      "explanation": "Remember + -ing — o'tmishdagi voqeani eslash.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Please remember ___ your laptop before the exam – it needs to be fully charged.",
+      "options": [
+        "charging",
+        "to charge",
+        "charge",
+        "having charged"
+      ],
+      "answer": 1,
+      "explanation": "Remember + to-infinitive — kelajakda qilinishi kerak bo'lgan ishni unutmaslik.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I was so tired of the notifications that I stopped ___ social media completely.",
+      "options": [
+        "to use",
+        "using",
+        "use",
+        "used"
+      ],
+      "answer": 1,
+      "explanation": "Stop + -ing — biror ishni butunlay to'xtatish; stop + to — boshqa ish qilish uchun to'xtash.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oh no! I forgot ___ my homework file before the computer crashed, so I lost everything.",
+      "options": [
+        "to save",
+        "saving",
+        "save",
+        "having saved"
+      ],
+      "answer": 0,
+      "explanation": "Forget + to-infinitive — qilinishi kerak bo'lgan ishni unutish (va qilmaslik).",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We regret ___ you that your application has not been successful.",
+      "options": [
+        "informing",
+        "inform",
+        "having informed",
+        "to inform"
+      ],
+      "answer": 3,
+      "explanation": "Regret + to-infinitive — rasmiy tilda yomon xabarni aytishdan afsus; regret + -ing esa qilingan ishdan pushaymonlik.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I meant ___ you yesterday, but my phone battery died.",
+      "options": [
+        "calling",
+        "to call",
+        "call",
+        "called"
+      ],
+      "answer": 1,
+      "explanation": "Mean + to-infinitive — niyat qilmoq.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"On the way home, I stopped to check my messages.\" What does this mean?",
+      "options": [
+        "I stopped walking in order to check my messages.",
+        "I no longer check my messages at all.",
+        "Someone stopped me while I was checking messages.",
+        "I checked my messages and then gave up my phone."
+      ],
+      "answer": 0,
+      "explanation": "Stop + to-infinitive — maqsad: boshqa ishni qilish uchun to'xtash.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After talking about computers, the teacher went on ___ about the history of the internet.",
+      "options": [
+        "talking",
+        "talk",
+        "to talk",
+        "talked"
+      ],
+      "answer": 2,
+      "explanation": "Go on + to-infinitive — keyingi yangi mavzuga o'tish; go on + -ing — o'sha ishni davom ettirish.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cloze: \"Many students regret not ___ up their work before their computer crashed. Experts advise ___ copies on an external drive.\" Which pair completes the gaps?",
+      "options": [
+        "backing / keeping",
+        "to back / keeping",
+        "backing / to keep",
+        "to back / to keep"
+      ],
+      "answer": 0,
+      "explanation": "Regret (not) + -ing — o'tmishdagi ishdan afsus; advise to'ldiruvchisiz + -ing (advise keeping).",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Remember turning off the lights when you leave.",
+        "He regrets to buy such an expensive phone.",
+        "We managed finishing the project on time.",
+        "I'll never forget meeting my favourite author."
+      ],
+      "answer": 3,
+      "explanation": "Forget + -ing — o'tmishdagi esdalik; qolganlarida remember to, regret buying, manage to bo'lishi kerak.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Gerunds and infinitives 2; Exam success: Cloze"
+    }
+  ]
+}

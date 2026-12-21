@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 437,
+  "topicName": "Gapirish: Making polite requests; Discussing unusual jobs; Giving advice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Would you mind ________ the window? It's cold in here.",
+      "options": [
+        "closing",
+        "to close",
+        "close",
+        "closed"
+      ],
+      "answer": 0,
+      "explanation": "Would you mind dan keyin -ing shakl keladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Do you mind if I sit here?\"\nB: \"________\" (B is happy for A to sit there.)",
+      "options": [
+        "Yes, I'm afraid I do. Go ahead.",
+        "Yes, I mind. Sit down.",
+        "No, you mustn't.",
+        "No, not at all. Go ahead."
+      ],
+      "answer": 3,
+      "explanation": "Do you mind...? savoliga ruxsat berish uchun \"No, not at all\" deyiladi (Yes — qarshiman degani).",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most polite way to ask your teacher for help?",
+      "options": [
+        "Explain this exercise again.",
+        "Could you possibly explain this exercise again, please?",
+        "Can you explain this again or not?",
+        "You must explain this exercise again."
+      ],
+      "answer": 1,
+      "explanation": "Could you possibly..., please? — eng xushmuomala so'rov shakli.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why don't you ________ a part-time job in the summer?",
+      "options": [
+        "to get",
+        "getting",
+        "get",
+        "got"
+      ],
+      "answer": 2,
+      "explanation": "Why don't you + fe'l (to'siz) — maslahat/taklif.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice is grammatically correct?",
+      "options": [
+        "If I was you, I will talk to the manager.",
+        "If I were you, I talk to the manager.",
+        "You should to talk to the manager.",
+        "If I were you, I'd talk to the manager."
+      ],
+      "answer": 3,
+      "explanation": "If I were you, I'd (would) + fe'l; should dan keyin to kelmaydi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Would you like to be a professional sleeper who tests beds?\"\nB: \"________\"",
+      "options": [
+        "Probably not. It sounds easy, but it would be boring.",
+        "Yes, I would like be a sleeper.",
+        "No, I don't like beds never.",
+        "I am sleeping every night."
+      ],
+      "answer": 0,
+      "explanation": "Fikr + sabab bilan javob; boshqalari grammatik xato yoki savolga aloqasiz.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You need to ask a stranger at the station. Which question is correct and polite?",
+      "options": [
+        "Excuse me, could you tell me where is platform 4?",
+        "Tell me where platform 4 is.",
+        "Excuse me, could you tell me where platform 4 is?",
+        "Where platform 4 is, please?"
+      ],
+      "answer": 2,
+      "explanation": "Bilvosita savolda so'z tartibi darak gapdek: where platform 4 is.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Could you lend me your laptop this afternoon?\"\nB (refusing politely): \"________\"",
+      "options": [
+        "No. Never ask me again.",
+        "I'm sorry, but I need it myself.",
+        "I'm sorry, but yes, take it.",
+        "Of course not, I lend you."
+      ],
+      "answer": 1,
+      "explanation": "Xushmuomala rad etish: I'm sorry, but + sabab.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A friend says: \"I've got a job interview tomorrow and I'm really nervous.\" Which advice is correct and helpful?",
+      "options": [
+        "You mustn't prepare any answers tonight.",
+        "You don't have to go to the interview.",
+        "You should to relax and stop worrying.",
+        "You should prepare some answers and get some sleep."
+      ],
+      "answer": 3,
+      "explanation": "should + fe'l — maslahat; boshqalari foydasiz yoki grammatik xato.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Can I ask you ________ favour? Could you help me carry these boxes?",
+      "options": [
+        "a",
+        "the",
+        "some",
+        "any"
+      ],
+      "answer": 0,
+      "explanation": "Turg'un ibora: Can I ask you a favour?",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

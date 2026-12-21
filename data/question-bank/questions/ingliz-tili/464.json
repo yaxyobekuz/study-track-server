@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 464,
+  "topicName": "Gapirish: A presentation; Favourite books; Reporting interviews.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is the best way to BEGIN a presentation?",
+      "options": [
+        "Finally, thank you all very much for listening.",
+        "To sum up, that's everything I wanted to say.",
+        "Today I'm going to talk about my favourite book.",
+        "Are there any questions about what I said?"
+      ],
+      "answer": 2,
+      "explanation": "Taqdimot mavzuni e'lon qilish bilan boshlanadi; qolganlari yakunlash iboralari.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___, let's look at the main characters.\" Choose the phrase that moves to the next part of a presentation.",
+      "options": [
+        "Moving on",
+        "In conclusion",
+        "Thank you for",
+        "Once upon"
+      ],
+      "answer": 0,
+      "explanation": "'Moving on' — keyingi qismga o'tish signali; 'In conclusion' yakunlaydi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___, I'd recommend this book to anyone who loves adventure.\" Choose the best phrase to end a presentation.",
+      "options": [
+        "First of all",
+        "For instance",
+        "On the other hand",
+        "To sum up"
+      ],
+      "answer": 3,
+      "explanation": "'To sum up' — xulosa iborasi; 'First of all' boshlash, 'For instance' misol uchun.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Why is it your favourite book? Which answer is best in a speaking exam?",
+      "options": [
+        "Yes, I like it very much and I read it.",
+        "Because the characters feel so real that I care about them.",
+        "It's on the shelf in my bedroom at home.",
+        "I read it last year in the summer."
+      ],
+      "answer": 1,
+      "explanation": "Savol 'Why' — sabab bilan, kengaytirilgan javob kerak.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are reporting an interview. The interviewer asked: \"How often do you read?\" Choose the correct report.",
+      "options": [
+        "She asked me how often do I read.",
+        "She asked me how often I read.",
+        "She asked me how often I do read.",
+        "She asked how often did I read."
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma so'roqda darak tartibi, do/did tushadi: how often I read.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The interviewee said: \"I've never read a fantasy novel.\" Choose the correct report.",
+      "options": [
+        "He said he would never read a fantasy novel.",
+        "He told he had never read a fantasy novel.",
+        "He said me he never reads fantasy novels.",
+        "He said he had never read a fantasy novel."
+      ],
+      "answer": 3,
+      "explanation": "Present perfect → past perfect; 'told' dan keyin kishi kerak, 'said me' xato.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a presentation, a speaker says: \"Let me give you an example.\" What is the speaker doing?",
+      "options": [
+        "supporting a point with evidence",
+        "ending the presentation",
+        "asking the audience a question",
+        "changing to a completely new topic"
+      ],
+      "answer": 0,
+      "explanation": "Bu ibora fikrni misol bilan qo'llab-quvvatlash uchun ishlatiladi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After your presentation, someone asks a question you can't answer. What is the most appropriate response?",
+      "options": [
+        "I don't know. Next question, please.",
+        "Why are you asking me that question?",
+        "That's a good question – I'm not sure, but I'll find out.",
+        "You should know the answer to that already."
+      ],
+      "answer": 2,
+      "explanation": "Odobli va professional javob: savolni qadrlash va keyin aniqlab berishni va'da qilish.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: \"Do you like reading?\" You: \"Yes, I read every day.\" Choose the correct report of this interview.",
+      "options": [
+        "She asked me did I like reading, and I said I read every day.",
+        "She asked me if I liked reading, and I told I read every day.",
+        "She said me if I liked reading, and I said I read every day.",
+        "She asked me if I liked reading, and I said I read every day."
+      ],
+      "answer": 3,
+      "explanation": "if + darak tartibi, 'told' kishisiz ishlatilmaydi, 'said me' xato.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You say: \"I loved the book.\" Which sentence adds a clear REASON to support this opinion?",
+      "options": [
+        "I couldn't stop reading because every chapter ended with a surprise.",
+        "I loved it, and I really, really loved it very much.",
+        "Everybody in my class has a copy of it at home.",
+        "It is the book that I loved the most this year."
+      ],
+      "answer": 0,
+      "explanation": "Fikrni asoslash uchun sabab kerak (because ...); boshqa variantlar fikrni takrorlaydi yoki sabab bermaydi.",
+      "source": "Gateway B1, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

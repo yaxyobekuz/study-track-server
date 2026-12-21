@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 217,
+  "topicName": "Uchburchak medianasi va uning xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AB = 7, AC = 5, BC = 6. A uchidan tushirilgan AM medianani toping.",
+      "options": [
+        "√37",
+        "2√7",
+        "5",
+        "3√3"
+      ],
+      "answer": 1,
+      "explanation": "AM² = (2AB² + 2AC² − BC²)/4 = (98 + 50 − 36)/4 = 28, AM = 2√7.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning AA₁ = 9 va BB₁ = 12 medianalari o'zaro perpendikulyar. AB tomonni toping.",
+      "options": [
+        "15",
+        "12",
+        "7,5",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Medianalar kesishish nuqtasi G ularni 2 : 1 nisbatda bo'ladi: AG = 6, BG = 8. AGB to'g'ri burchakli: AB = √(36 + 64) = 10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakda gipotenuzaga tushirilgan mediana 6,5 ga, katetlardan biri 5 ga teng. Ikkinchi katetni toping.",
+      "options": [
+        "12",
+        "8",
+        "10",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Gipotenuzaga tushirilgan mediana gipotenuzaning yarmiga teng: gipotenuza 13, ikkinchi katet √(169 − 25) = 12.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning yuzi 48 ga teng. G — medianalar kesishish nuqtasi. AGB uchburchak yuzini toping.",
+      "options": [
+        "12",
+        "24",
+        "16",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Medianalar uchburchakni 6 ta tengdosh uchburchakka ajratadi; AGB ulardan 2 tasidan iborat: 48 · 2/6 = 16.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda AB = 9, AC = 7, A uchidan tushirilgan mediana 7 ga teng. BC tomonni toping.",
+      "options": [
+        "6",
+        "2√15",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "BC² = 2AB² + 2AC² − 4m² = 162 + 98 − 196 = 64, BC = 8.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning tomonlari 4, 6 va 8 ga teng. Uning medianalari kvadratlari yig'indisini toping.",
+      "options": [
+        "116",
+        "87",
+        "58",
+        "29"
+      ],
+      "answer": 1,
+      "explanation": "m_a² + m_b² + m_c² = (3/4)(a² + b² + c²) = (3/4)(16 + 36 + 64) = 87.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda BC = 6, AC = 8. A va B uchlaridan tushirilgan medianalar o'zaro perpendikulyar. AB tomonni toping.",
+      "options": [
+        "2√5",
+        "10",
+        "5",
+        "2√10"
+      ],
+      "answer": 0,
+      "explanation": "Perpendikulyar medianalar uchun BC² + AC² = 5AB²: 36 + 64 = 5AB², AB² = 20, AB = 2√5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning yuzi 36 ga teng. AA₁ va BB₁ — medianalar, G — ularning kesishish nuqtasi. GA₁CB₁ to'rtburchak yuzini toping.",
+      "options": [
+        "9",
+        "18",
+        "12",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Uchala mediana uchburchakni 6 ta tengdosh (har biri 6 ga teng) uchburchakka bo'ladi; GA₁CB₁ ulardan ikkitasi: 12.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning medianalari 9, 12 va 15 ga teng. Uchburchak yuzini toping.",
+      "options": [
+        "54",
+        "72",
+        "40,5",
+        "96"
+      ],
+      "answer": 1,
+      "explanation": "Medianalardan tuzilgan uchburchak (9, 12, 15) to'g'ri burchakli, yuzi 54; berilgan uchburchak yuzi uning 4/3 qismi: 72.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AM — mediana va AM = BM = 5, AB = 6. AC tomonni toping.",
+      "options": [
+        "8",
+        "6",
+        "10",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "AM = BM = MC bo'lgani uchun ∠A = 90°. BC = 10, AC = √(100 − 36) = 8.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

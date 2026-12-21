@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 123,
+  "topicName": "Detallarni topish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Yunusobod tumanidagi 45-maktabda 12-mart kuni kitobxonlar tanlovi bo'lib o'tdi. Tanlovda 8 ta sinfdan 64 nafar o'quvchi qatnashdi. Birinchi o'rinni 9-«B» sinf o'quvchisi Malika Rahimova egalladi, ikkinchi o'rin 7-«A» sinfdan Javohir Tursunovga nasib etdi.» Tanlov qaysi kuni o'tkazilgan?",
+      "options": [
+        "12-mart",
+        "8-mart",
+        "9-mart",
+        "7-mart"
+      ],
+      "answer": 0,
+      "explanation": "Matnning birinchi gapida tanlov 12-mart kuni bo'lib o'tgani aytilgan; boshqa raqamlar sinf va o'quvchilar soniga tegishli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Yunusobod tumanidagi 45-maktabda 12-mart kuni kitobxonlar tanlovi bo'lib o'tdi. Tanlovda 8 ta sinfdan 64 nafar o'quvchi qatnashdi. Birinchi o'rinni 9-«B» sinf o'quvchisi Malika Rahimova egalladi, ikkinchi o'rin 7-«A» sinfdan Javohir Tursunovga nasib etdi.» Tanlovda ikkinchi o'rinni kim egallagan?",
+      "options": [
+        "Malika Rahimova",
+        "9-«B» sinf o'quvchisi",
+        "Javohir Tursunov",
+        "7-«A» sinf rahbari"
+      ],
+      "answer": 2,
+      "explanation": "Matnda ikkinchi o'rin 7-«A» sinfdan Javohir Tursunovga nasib etgani aytilgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Yunusobod tumanidagi 45-maktabda 12-mart kuni kitobxonlar tanlovi bo'lib o'tdi. Tanlovda 8 ta sinfdan 64 nafar o'quvchi qatnashdi. Birinchi o'rinni 9-«B» sinf o'quvchisi Malika Rahimova egalladi, ikkinchi o'rin 7-«A» sinfdan Javohir Tursunovga nasib etdi.» Agar har bir sinfdan teng sonda o'quvchi qatnashgan bo'lsa, bir sinfdan nechta o'quvchi qatnashgan?",
+      "options": [
+        "6 nafar",
+        "9 nafar",
+        "12 nafar",
+        "8 nafar"
+      ],
+      "answer": 3,
+      "explanation": "Ikki detalni birlashtirish kerak: 64 nafar o'quvchi 8 ta sinfdan — 64 : 8 = 8.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Sayohatchilar guruhi 5-iyul kuni ertalab soat 7:00 da Toshkentdan yo'lga chiqdi. Ular avval Jizzaxda bir soat dam olishdi, so'ng yo'lni davom ettirib, soat 13:00 da Samarqandga yetib kelishdi. Ertasi kuni guruh Buxoroga jo'nadi.» Guruh Samarqandga qachon yetib kelgan?",
+      "options": [
+        "6-iyul, soat 13:00 da",
+        "5-iyul, soat 13:00 da",
+        "5-iyul, soat 7:00 da",
+        "6-iyul, soat 7:00 da"
+      ],
+      "answer": 1,
+      "explanation": "Guruh 5-iyul kuni yo'lga chiqib, o'sha kuni soat 13:00 da Samarqandga yetgan; ertasi kun (6-iyul) Buxoroga jo'nagan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Sayohatchilar guruhi 5-iyul kuni ertalab soat 7:00 da Toshkentdan yo'lga chiqdi. Ular avval Jizzaxda bir soat dam olishdi, so'ng yo'lni davom ettirib, soat 13:00 da Samarqandga yetib kelishdi. Ertasi kuni guruh Buxoroga jo'nadi.» Dam olish vaqtini hisobga olmaganda, guruh Toshkentdan Samarqandgacha yo'lda necha soat harakatlangan?",
+      "options": [
+        "6 soat",
+        "7 soat",
+        "5 soat",
+        "4 soat"
+      ],
+      "answer": 2,
+      "explanation": "7:00 dan 13:00 gacha 6 soat o'tgan, shundan 1 soati Jizzaxdagi dam olish — harakat vaqti 5 soat.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Sayohatchilar guruhi 5-iyul kuni ertalab soat 7:00 da Toshkentdan yo'lga chiqdi. Ular avval Jizzaxda bir soat dam olishdi, so'ng yo'lni davom ettirib, soat 13:00 da Samarqandga yetib kelishdi. Ertasi kuni guruh Buxoroga jo'nadi.» Matnga ko'ra guruh yo'lda birinchi bo'lib qaysi shaharda to'xtagan?",
+      "options": [
+        "Jizzaxda",
+        "Samarqandda",
+        "Buxoroda",
+        "Toshkentda"
+      ],
+      "answer": 0,
+      "explanation": "Matnda guruh «avval Jizzaxda bir soat dam olgani» aytilgan; Toshkent jo'nash joyi, Samarqand va Buxoro keyingi manzillar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kutubxona fondida 2400 ta kitob bor. Ularning yarmi badiiy adabiyot, 600 tasi darslik, qolgani ilmiy-ommabop kitoblardir. Kutubxona dushanbadan jumagacha soat 9:00 dan 17:00 gacha, shanba kuni esa faqat 13:00 gacha ishlaydi.» Fonddagi ilmiy-ommabop kitoblar soni nechta?",
+      "options": [
+        "1200 ta",
+        "600 ta",
+        "800 ta",
+        "400 ta"
+      ],
+      "answer": 1,
+      "explanation": "Badiiy adabiyot — 2400 ning yarmi, ya'ni 1200 ta; 2400 − 1200 − 600 = 600 ta ilmiy-ommabop kitob.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kutubxona fondida 2400 ta kitob bor. Ularning yarmi badiiy adabiyot, 600 tasi darslik, qolgani ilmiy-ommabop kitoblardir. Kutubxona dushanbadan jumagacha soat 9:00 dan 17:00 gacha, shanba kuni esa faqat 13:00 gacha ishlaydi.» Shanba kuni kutubxona soat nechagacha ishlaydi?",
+      "options": [
+        "17:00 gacha",
+        "9:00 gacha",
+        "15:00 gacha",
+        "13:00 gacha"
+      ],
+      "answer": 3,
+      "explanation": "Matnning oxirgi gapida shanba kuni kutubxona faqat 13:00 gacha ishlashi aytilgan; 17:00 ish kunlariga tegishli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kutubxona fondida 2400 ta kitob bor. Ularning yarmi badiiy adabiyot, 600 tasi darslik, qolgani ilmiy-ommabop kitoblardir. Kutubxona dushanbadan jumagacha soat 9:00 dan 17:00 gacha, shanba kuni esa faqat 13:00 gacha ishlaydi.» Qaysi ma'lumot matnda tasdiqlanmaydi?",
+      "options": [
+        "Kutubxona yakshanba kuni ham 13:00 gacha ishlaydi",
+        "Fonddagi kitoblarning yarmi badiiy adabiyotdir",
+        "Fonddagi darsliklar soni 600 ta",
+        "Ish kunlari kutubxona 8 soat ochiq turadi"
+      ],
+      "answer": 0,
+      "explanation": "Matnda yakshanba haqida ma'lumot yo'q; ish kunlari 9:00–17:00, ya'ni 8 soat ekani matndan kelib chiqadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Konferensiyada uchta ma'ruza tinglandi. Avval professor Karimov suv resurslari haqida, so'ng dotsent Aliyeva tuproq unumdorligi haqida so'zladi. Yakuniy ma'ruzani yosh tadqiqotchi Sobirov qishloq xo'jaligida dronlardan foydalanishga bag'ishladi.» Tuproq unumdorligi haqidagi ma'ruza nechanchi bo'lib tinglangan va uni kim o'qigan?",
+      "options": [
+        "Birinchi bo'lib, professor Karimov",
+        "Ikkinchi bo'lib, dotsent Aliyeva",
+        "Uchinchi bo'lib, tadqiqotchi Sobirov",
+        "Ikkinchi bo'lib, professor Karimov"
+      ],
+      "answer": 1,
+      "explanation": "«Avval» — Karimov, «so'ng» — Aliyeva (tuproq unumdorligi), «yakuniy» — Sobirov; demak, ikkinchi ma'ruzani Aliyeva o'qigan.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

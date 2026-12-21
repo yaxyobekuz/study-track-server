@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1035,
+  "topicName": "Social skills: Leading a team.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A team leader says: \"Sara, could you take charge of the budget for this project? You're the strongest of us with numbers.\" What is the leader doing?",
+      "options": [
+        "Asking the team to vote on a decision",
+        "Delegating a task and explaining the choice",
+        "Giving critical feedback on past work",
+        "Settling an argument between two members"
+      ],
+      "answer": 1,
+      "explanation": "Lider vazifani aniq bir odamga topshiryapti (delegating) va nega aynan unga berganini tushuntiryapti.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Our manager never asks us to work late unless she stays too. She really ____.\"",
+      "options": [
+        "passes the buck",
+        "calls it a day",
+        "leads by example",
+        "takes a back seat"
+      ],
+      "answer": 2,
+      "explanation": "'Lead by example' — boshqalardan talab qilgan ishni avval o'zi bajarish.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Tom isn't ____ — the rest of us keep doing his share of the work.\"",
+      "options": [
+        "pulling his weight",
+        "calling the shots",
+        "breaking the ice",
+        "taking the lead"
+      ],
+      "answer": 0,
+      "explanation": "'Pull one's weight' — jamoadagi o'z ulushini bajarish; Tom buni qilmayapti.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"After a long discussion, the team finally reached a ____: everyone agreed to the new schedule.\"",
+      "options": [
+        "majority",
+        "delegation",
+        "conflict",
+        "consensus"
+      ],
+      "answer": 3,
+      "explanation": "'Reach a consensus' — hamma rozi bo'lgan umumiy qaror; 'reach a majority' degan birikma yo'q.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Since the leader began recognising good work in meetings, team ____ has risen and people feel motivated.\"",
+      "options": [
+        "moral",
+        "morale",
+        "morality",
+        "mortality"
+      ],
+      "answer": 1,
+      "explanation": "'Morale' — jamoaning ruhiy holati, kayfiyati; 'moral' — axloqiy xulosa/axloqiy.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which comment is an example of constructive feedback from a team leader?",
+      "options": [
+        "\"Your report was poor. Do it again.\"",
+        "\"Why can't you write reports like Anna?\"",
+        "\"Clear data, but add a summary at the start.\"",
+        "\"I haven't got time to read all this.\""
+      ],
+      "answer": 2,
+      "explanation": "Konstruktiv fikr aniq ijobiy tomonni aytadi va qanday yaxshilashni ko'rsatadi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A team member says: \"I'm worried we won't finish the design by Friday.\" Which reply shows active listening by paraphrasing?",
+      "options": [
+        "\"Don't worry, it'll all be fine.\"",
+        "\"So the Friday deadline feels too tight?\"",
+        "\"Let's talk about the logo instead.\"",
+        "\"Everyone else is happy with Friday.\""
+      ],
+      "answer": 1,
+      "explanation": "Faol tinglash — eshitganini o'z so'zi bilan qaytarib, tushunganini tekshirish (paraphrasing).",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two team members are arguing about which supplier to use. Which reply from the leader stays neutral and focuses on the problem, not the people?",
+      "options": [
+        "\"Mark, you're always right about these things.\"",
+        "\"Stop arguing or I'll decide without you.\"",
+        "\"Let's list what each supplier offers and compare.\"",
+        "\"Lisa, you clearly haven't done your research.\""
+      ],
+      "answer": 2,
+      "explanation": "Nizoni hal qilishda lider tomon olmaydi va muammoning o'zini (faktlarni) muhokama qiladi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A manager who \"passes the buck\" is someone who...",
+      "options": [
+        "shares rewards fairly with the whole team",
+        "lets every member speak in turn at meetings",
+        "spends the team budget too quickly",
+        "avoids responsibility by blaming other people"
+      ],
+      "answer": 3,
+      "explanation": "'Pass the buck' — javobgarlikni boshqaga ag'darish, o'zini oqlash.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"After ten years in charge, the director announced she would ____ and let a younger colleague take over.\"",
+      "options": [
+        "step down",
+        "step up",
+        "step in",
+        "step over"
+      ],
+      "answer": 0,
+      "explanation": "'Step down' — lavozimdan ketish; 'step up' — mas'uliyatni o'z zimmasiga olish, 'step in' — aralashish.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

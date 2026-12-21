@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 826,
+  "topicName": "ICT: Understanding netiquette.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In an online group, someone posts: \"Anyone who still buys this brand is an idiot – prove me wrong!\" just to provoke angry replies. Which term from the article describes this?",
+      "options": [
+        "forwarding",
+        "flaming",
+        "textspeak",
+        "copying in"
+      ],
+      "answer": 1,
+      "explanation": "Flaming — boshqalarni g'azablantirish uchun fikrni haddan tashqari keskin ifodalash.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone keeps posting off-topic comments in a discussion thread just to annoy other users. What is this called?",
+      "options": [
+        "flaming a recipient",
+        "forwarding",
+        "trolling",
+        "emphasising"
+      ],
+      "answer": 2,
+      "explanation": "Trolling — muhokamani buzish va bezovta qilish maqsadidagi izohlar.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are emailing a university professor for the first time. Which approach follows the rules of netiquette?",
+      "options": [
+        "Use plenty of emoticons to show the professor you are friendly.",
+        "Write everything in lowercase letters so you sound relaxed.",
+        "Use abbreviations and textspeak to keep the message short.",
+        "Use a polite greeting, accurate spelling and no textspeak."
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy/akademik yozishmada to'g'ri imlo, grammatika va xushmuomala uslub zarur.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why, according to the article, is netiquette especially important online?",
+      "options": [
+        "Because there are no non-verbal clues to help us",
+        "Because online messages are usually read by teachers too",
+        "Because typing takes much longer than speaking face to face",
+        "Because sending emails costs more than making phone calls"
+      ],
+      "answer": 0,
+      "explanation": "Onlayn muloqotda imo-ishora, ohang yo'q — faqat yozilgan so'z qoladi.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to emphasise one important word in an email. What does the article recommend?",
+      "options": [
+        "Write the word in capital letters.",
+        "Repeat the word three times.",
+        "Use bold, italics or underlining.",
+        "Add several exclamation marks after it."
+      ],
+      "answer": 2,
+      "explanation": "Bosh harflar — baqirish bilan teng; urg'u uchun bold/italics/underline tavsiya etiladi.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What advice does the article give about the subject heading of a message?",
+      "options": [
+        "It should always be left empty.",
+        "It should be written in capital letters.",
+        "It should be as funny as possible.",
+        "It should reflect the content of the message."
+      ],
+      "answer": 3,
+      "explanation": "Mavzu satri xabar mazmunini aks ettirishi kerak.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A friend sends you a personal email about a problem with her family. Another friend asks you to forward it. What should you do according to the rules of netiquette?",
+      "options": [
+        "Not forward it without the author's permission",
+        "Forward it, because emails are not private",
+        "Forward it, but delete the subject heading",
+        "Post it on a discussion board instead"
+      ],
+      "answer": 0,
+      "explanation": "Muallif ruxsatisiz xatni boshqalarga yubormaslik kerak.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You emailed your teacher two hours ago and haven't had a reply. What does the article suggest?",
+      "options": [
+        "Send the same email again every half hour until they reply.",
+        "Be patient – the recipient may simply be busy.",
+        "Resend it in capital letters so that it gets noticed quickly.",
+        "Copy in all your classmates so the teacher replies faster."
+      ],
+      "answer": 1,
+      "explanation": "Javob olish uchun takroriy xabar yubormaslik kerak; qabul qiluvchi band bo'lishi mumkin.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are sending a message about a small change to your own project. Should you copy in the whole class?",
+      "options": [
+        "Yes – everyone in the class should always be included in every email.",
+        "Yes – copying people in always makes a message sound more polite.",
+        "No – because copying people in is against the school's rules.",
+        "No – unless it's essential for them, it may waste their time."
+      ],
+      "answer": 3,
+      "explanation": "Zarur bo'lmasa, boshqalarni nusxaga qo'shmaslik — ularning vaqtini behuda sarflamaslik.",
+      "source": "Gateway B2+ SB p.62–63"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The written word is permanent.\" What practical advice follows from this idea?",
+      "options": [
+        "Always reply to messages immediately.",
+        "Write long messages so nothing is misunderstood.",
+        "If you feel angry, wait before pressing \"send\".",
+        "Use irony to make your point stronger."
+      ],
+      "answer": 2,
+      "explanation": "Yozilgan so'z qoladi; jahl ustida yozilgan xatdan keyin afsuslanish mumkin, shuning uchun kutish kerak.",
+      "source": "Gateway B2+ SB p.62–63"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 875,
+  "topicName": "Lug'at: Life and career developments; Verb-noun collocations; Talking about internships.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"After school, Nadia decided to follow in her mother's ______ and train as a doctor.\"",
+      "options": [
+        "feet",
+        "shoes",
+        "footsteps",
+        "path"
+      ],
+      "answer": 2,
+      "explanation": "\"Follow in someone's footsteps\" — kimningdir kasbi/yo'lini davom ettirish; barqaror ibora.",
+      "source": "Gateway B2+ SB p.110"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"It took me a few weeks to ______ at my new job, but now I feel completely at home.\"",
+      "options": [
+        "settle in",
+        "end up",
+        "take up",
+        "look back"
+      ],
+      "answer": 0,
+      "explanation": "\"Settle in\" — yangi joyga o'rganib qolish, ko'nikish.",
+      "source": "Gateway B2+ SB p.110"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"When her father became ill, Sara had to ______ her studies ______ for a year.\"",
+      "options": [
+        "take / up",
+        "put / on hold",
+        "set / off",
+        "get / on"
+      ],
+      "answer": 1,
+      "explanation": "\"Put something on hold\" — biror ishni vaqtincha to'xtatib qo'yish.",
+      "source": "Gateway B2+ SB p.110"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which noun does NOT collocate with the verb 'overcome'?",
+      "options": [
+        "a setback",
+        "an obstacle",
+        "a fear",
+        "a course"
+      ],
+      "answer": 3,
+      "explanation": "\"Overcome\" qiyinchilik bilan ishlatiladi (setback, obstacle, fear); kurs bilan esa \"embark on a course\" deyiladi.",
+      "source": "Gateway B2+ SB p.113"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"Before accepting the job offer, she carefully ______ the pros and cons.\"",
+      "options": [
+        "weighed up",
+        "paid",
+        "voiced",
+        "caused"
+      ],
+      "answer": 0,
+      "explanation": "\"Weigh up the pros and cons\" — afzallik va kamchiliklarni chamalab ko'rish.",
+      "source": "Gateway B2+ SB p.113"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"Many interns are paid very little, so it can be really hard to ______ in a big city.\"",
+      "options": [
+        "take them for granted",
+        "pass through",
+        "make ends meet",
+        "reach the point"
+      ],
+      "answer": 2,
+      "explanation": "\"Make ends meet\" — kun kechirishga yetarli pul topish.",
+      "source": "Gateway B2+ SB p.116"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a verb-noun collocation INCORRECTLY?",
+      "options": [
+        "She embarked on a new career in law.",
+        "He undertook a detailed survey of local businesses.",
+        "They experienced a lot of change in their first year.",
+        "I gained a serious setback in my first month."
+      ],
+      "answer": 3,
+      "explanation": "\"Setback\" bilan \"suffer / overcome\" ishlatiladi; \"gain\" esa experience, confidence, insight bilan.",
+      "source": "Gateway B2+ SB p.113"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best option to complete the sentence.\n\"My boss never says thank you – he just expects me to stay late every evening. He really ______.\"",
+      "options": [
+        "stands up for himself",
+        "takes me for granted",
+        "gets a foot in the business",
+        "passes through"
+      ],
+      "answer": 1,
+      "explanation": "\"Take someone for granted\" — kishini doim bor deb hisoblab, qadrlamaslik.",
+      "source": "Gateway B2+ SB p.116"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best option to complete the sentence.\n\"Ben was too shy to ______ his opinions at meetings, so nobody ______ any attention to his ideas.\"",
+      "options": [
+        "voice / paid",
+        "speak / gave",
+        "cause / took",
+        "suffer / made"
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri birikmalar: \"voice an opinion\" va \"pay attention\"; \"speak\" \"your mind\" bilan ishlatiladi.",
+      "source": "Gateway B2+ SB p.113"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means that the person has had NO regrets about a decision?",
+      "options": [
+        "She ended up moving abroad after trying several other jobs.",
+        "She tried her hand at living abroad for a few months.",
+        "Since moving abroad, she has never looked back.",
+        "She put her plans to move abroad on hold."
+      ],
+      "answer": 2,
+      "explanation": "\"Never look back\" — qarordan afsuslanmaslik, ishlari faqat oldinga ketish.",
+      "source": "Gateway B2+ SB p.110"
+    }
+  ]
+}

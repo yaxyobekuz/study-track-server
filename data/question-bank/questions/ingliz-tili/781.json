@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 781,
+  "topicName": "Grammatika: Modal verbs – obligation, permission, prohibition, criticism and advice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"Tom's dad gave him a lift to school, so he ______ take the bus.\"",
+      "options": [
+        "wasn't allowed to",
+        "mustn't",
+        "didn't have to",
+        "shouldn't have"
+      ],
+      "answer": 2,
+      "explanation": "Avtobusga chiqish shart bo'lmagan — didn't have to (zaruriyat yo'qligi o'tgan zamonda).",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"You ______ use your phone during the exam — it's strictly forbidden.\"",
+      "options": [
+        "needn't",
+        "mustn't",
+        "ought not to have",
+        "don't have to"
+      ],
+      "answer": 1,
+      "explanation": "Taqiq — mustn't; don't have to/needn't esa shart emaslikni bildiradi.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"We'd better ______ now or we'll miss the last bus.\"",
+      "options": [
+        "leaving",
+        "leave",
+        "left",
+        "to leave"
+      ],
+      "answer": 1,
+      "explanation": "had better dan keyin \"to\"siz infinitive keladi: We'd better leave.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"Last year students ______ use calculators in the maths exam, but this year the rule has changed.\"",
+      "options": [
+        "mustn't",
+        "aren't supposed to",
+        "hadn't better",
+        "weren't allowed to"
+      ],
+      "answer": 3,
+      "explanation": "O'tgan zamondagi taqiq — wasn't/weren't allowed to; mustn't va aren't supposed to hozirgi zamon, hadn't better noto'g'ri shakl.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"You ______ that photo online — now the whole school has seen it!\"",
+      "options": [
+        "mustn't post",
+        "shouldn't have posted",
+        "hadn't better post",
+        "didn't need to post"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi xatti-harakatni tanqid qilish — shouldn't have + past participle.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence.\n\"Students ______ park in this area — it's reserved for teachers — but lots of them do.\"",
+      "options": [
+        "aren't supposed to",
+        "don't have to",
+        "don't need to",
+        "needn't"
+      ],
+      "answer": 0,
+      "explanation": "be supposed to — qoida bo'yicha kutilgan xatti-harakat; \"but lots of them do\" qoida buzilayotganini ko'rsatadi.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "We ought to have checked the map.",
+        "You'd better not be late again.",
+        "He needn't to worry about the test.",
+        "You don't need to bring anything."
+      ],
+      "answer": 2,
+      "explanation": "needn't dan keyin \"to\" ishlatilmaydi: He needn't worry.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of sentences has the SAME meaning?",
+      "options": [
+        "We had to wait for an hour. / We needed to wait for an hour.",
+        "I didn't need to buy a ticket. / I needn't have bought a ticket.",
+        "You aren't supposed to park here. / You don't have to park here.",
+        "She wasn't allowed to go. / She didn't have to go."
+      ],
+      "answer": 0,
+      "explanation": "had to va needed to — ikkalasi o'tmishdagi zaruriyat; didn't need to (qilinmagan) ≠ needn't have (qilingan), aren't supposed to (taqiq) ≠ don't have to, wasn't allowed (taqiq) ≠ didn't have to.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the second sentence so that it means the same as the first.\n\"It was wrong of you to borrow my bike without asking.\"\n\"You ______ my bike without asking.\"",
+      "options": [
+        "ought not borrow",
+        "oughtn't to borrow",
+        "ought to not have borrow",
+        "ought not to have borrowed"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi xatoni tanqid qilish — ought not to have + past participle.",
+      "source": "Gateway B2+ SB p.20, 28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence.\n\"I spent the whole evening revising for the test, but in the morning it was cancelled, so I ______.\"",
+      "options": [
+        "needn't have revised",
+        "didn't need to revise",
+        "shouldn't revise",
+        "mustn't have revised"
+      ],
+      "answer": 0,
+      "explanation": "Takrorlash bajarilgan, lekin keraksiz bo'lib chiqqan — needn't have + past participle; didn't need to esa harakat qilinmaganini bildiradi.",
+      "source": "Gateway B2+ SB p.20, 28"
+    }
+  ]
+}

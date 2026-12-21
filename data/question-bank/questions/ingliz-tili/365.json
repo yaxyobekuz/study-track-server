@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 365,
+  "topicName": "Tinglash: Describing an incident (video); Doing the right thing. | Exam success: True/False/Not Mentioned.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"I was walking home from school when I saw a man trying to open a car door with a piece of wire. I took a photo and called the police.\"\nWhich statement is TRUE?",
+      "options": [
+        "The speaker was driving home from school.",
+        "The man broke the car window.",
+        "The speaker took a photo of the man.",
+        "The speaker shouted at the man."
+      ],
+      "answer": 2,
+      "explanation": "Gapiruvchi 'I took a photo' deydi; u piyoda edi, deraza sindirilmagan.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"At about nine o'clock last Saturday morning, a cyclist crashed into a lamp post outside the bakery. Luckily, he was wearing a helmet.\"\nWhich statement is FALSE?",
+      "options": [
+        "The accident happened on Saturday.",
+        "The cyclist hit a lamp post.",
+        "The cyclist was wearing a helmet at the time.",
+        "The accident happened in the afternoon."
+      ],
+      "answer": 3,
+      "explanation": "Hodisa ertalab soat to'qqizda bo'lgan, tushdan keyin emas.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"I found a purse on the bus. There was an ID card inside, so I posted it back to the owner.\"\nWhich statement is NOT MENTIONED?",
+      "options": [
+        "The owner sent the speaker a thank-you card.",
+        "The speaker found a purse on the bus.",
+        "There was an ID card inside the purse.",
+        "The speaker sent the purse back to its owner by post."
+      ],
+      "answer": 0,
+      "explanation": "Egasining minnatdorchilik xati haqida hech narsa aytilmagan.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The speaker says: \"I saw someone stealing a bike, so I reported it.\" What does 'reported it' mean?",
+      "options": [
+        "kept it a secret",
+        "told the police about it",
+        "repaired the bike",
+        "forgot about it"
+      ],
+      "answer": 1,
+      "explanation": "'Report' — politsiya yoki mas'ul shaxsga xabar bermoq.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A police officer wants a description of the man you saw. Which question does she ask?",
+      "options": [
+        "What did the man like?",
+        "How did the man like it?",
+        "What did the man look like?",
+        "What was the man liking?"
+      ],
+      "answer": 2,
+      "explanation": "Tashqi ko'rinish so'raladi: 'What did he look like?'; 'What did he like?' — nimani yoqtirgan.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"The shop assistant thought the boy was stealing, but he was just putting the chocolate back on the shelf.\"\nWhat actually happened?",
+      "options": [
+        "The boy stole the chocolate.",
+        "The assistant ate the chocolate.",
+        "The boy paid for the chocolate.",
+        "The boy put the chocolate back."
+      ],
+      "answer": 3,
+      "explanation": "'He was just putting the chocolate back' — bola shokoladni joyiga qo'yayotgan edi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success: in a True/False/Not Mentioned task, when is the answer 'Not Mentioned'?",
+      "options": [
+        "when the recording doesn't confirm or contradict it",
+        "when the speaker says the opposite of it",
+        "when the speaker uses exactly the same words as the statement",
+        "when the statement seems surprising to you"
+      ],
+      "answer": 0,
+      "explanation": "Not Mentioned — yozuvda tasdiq ham, inkor ham yo'q; teskarisi aytilsa — False.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"I wasn't sure whether to tell the teacher. In the end, I decided it was better to say something than to keep quiet.\"\nStatement: 'The speaker told the teacher immediately.'",
+      "options": [
+        "True – the speaker told the teacher.",
+        "False – the speaker hesitated first.",
+        "Not Mentioned – we don't know.",
+        "True – the speaker decided quickly."
+      ],
+      "answer": 1,
+      "explanation": "'I wasn't sure... In the end' — avval ikkilangan, demak darhol aytmagan: False.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Two men were arguing outside the café. While I was waiting for my friend, one of them pushed the other, so I called security.\"\nStatement: 'The speaker called security because one man stole something.'",
+      "options": [
+        "True – one man stole the other's bag.",
+        "Not Mentioned – she doesn't say why.",
+        "False – she called because of the push.",
+        "False – she called the police instead."
+      ],
+      "answer": 2,
+      "explanation": "Sabab aniq aytilgan: biri ikkinchisini itarib yuborgan ('so I called security').",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"An old lady dropped her shopping bag and oranges rolled everywhere. A teenager on a skateboard stopped and helped her pick them up.\"\nStatement: 'The teenager knew the old lady.'",
+      "options": [
+        "True – he stopped to help her.",
+        "False – he rode away without helping.",
+        "True – he knew her, so he helped.",
+        "Not Mentioned – it is not said."
+      ],
+      "answer": 3,
+      "explanation": "Matnda yigit kampirni tanishi yoki tanimasligi aytilmagan — 'Not Mentioned'. Yordam bergani tanish ekanini isbotlamaydi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

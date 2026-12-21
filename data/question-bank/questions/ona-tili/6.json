@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 6,
+  "topicName": "Sinonimlar va antonimlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Yuz, bet, chehra, aft, bashara' sinonimik qatorining dominantasi (uslubiy betaraf, asosiy so'zi) qaysi?",
+      "options": [
+        "yuz",
+        "chehra",
+        "aft",
+        "bashara"
+      ],
+      "answer": 0,
+      "explanation": "'Yuz' har qanday uslubda betaraf qo'llanadi; 'chehra' ijobiy, 'aft' va 'bashara' salbiy bo'yoqqa ega.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlik mutlaq (to'liq) sinonimga misol bo'ladi?",
+      "options": [
+        "yuz – chehra",
+        "kulmoq – iljaymoq",
+        "katta – ulkan",
+        "tilshunoslik – lingvistika"
+      ],
+      "answer": 3,
+      "explanation": "'Tilshunoslik' va 'lingvistika' ma'nosi to'liq bir xil, har qanday matnda almashtirish mumkin; qolganlari ma'no nozikligi yoki bo'yog'i bilan farqlanuvchi nisbiy sinonimlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sinonim uslubga mos kelmay, noo'rin qo'llangan?",
+      "options": [
+        "Onaning chehrasi nurga to'lgan edi.",
+        "Uyalganidan uning yuzi qizarib ketdi.",
+        "Kelinchakning go'zal basharasi kulgidan yashnadi.",
+        "Yolg'onchining afti bujmayib ketdi."
+      ],
+      "answer": 2,
+      "explanation": "'Bashara' salbiy bo'yoqli so'z, 'go'zal kelinchak' ga nisbatan noo'rin; bu yerda 'chehra' bo'lishi kerak.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlik antonim emas?",
+      "options": [
+        "issiq – sovuq",
+        "oq – ko'k",
+        "keng – tor",
+        "yorug' – qorong'i"
+      ],
+      "answer": 1,
+      "explanation": "'Oq' va 'ko'k' — turli ranglar, lekin qarama-qarshi emas ('oq' ning antonimi — 'qora').",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Xursand, quvnoq, shod» sinonimik qatoriga to'liq antonim bo'ladigan sinonimik qatorni toping.",
+      "options": [
+        "g'amgin, xafa, ma'yus",
+        "xafa, xushchaqchaq, ma'yus",
+        "g'amgin, shodon, ma'yus",
+        "jahldor, sho'x, xafa"
+      ],
+      "answer": 0,
+      "explanation": "G'amgin, xafa, ma'yus — bitta sinonimik qator va 'xursand, quvnoq, shod' ga zid; boshqa qatorlarga xushchaqchaq, shodon, sho'x (sinonim tomon) yoki jahldor (boshqa ma'no) aralashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi so'zlar bitta sinonimik qatorni tashkil etadi?",
+      "options": [
+        "jasur, qo'rqoq, botir, mard",
+        "chiroyli, xunuk, go'zal, ko'rkam",
+        "jasur, botir, mard, dovyurak",
+        "katta, baland, past, uzun"
+      ],
+      "answer": 2,
+      "explanation": "Jasur, botir, mard, dovyurak — barchasi bir ma'noni bildiradi; boshqa qatorlarda antonim (qo'rqoq, xunuk, past) yoki boshqa ma'noli so'z aralashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi sinonimlar asosan salbiy (kamsituvchi) uslubiy bo'yog'i bilan farqlanadi?",
+      "options": [
+        "yomg'ir – jala",
+        "gapirmoq – so'zlamoq",
+        "imlo – orfografiya",
+        "kulmoq – irshaymoq"
+      ],
+      "answer": 3,
+      "explanation": "'Irshaymoq' — yoqimsiz, kamsituvchi bo'yoqli; yomg'ir–jala ma'no darajasi bilan, gapirmoq–so'zlamoq qo'llanish doirasi bilan farqlanadi, imlo–orfografiya mutlaq sinonim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rasmiy uslubdagi matnga mos sinonimni tanlang: «Yig'ilishda tuman hokimi ...»",
+      "options": [
+        "vaysadi",
+        "nutq so'zladi",
+        "valdiradi",
+        "javradi"
+      ],
+      "answer": 1,
+      "explanation": "'Nutq so'zladi' — betaraf, rasmiy uslubga mos; 'vaysadi', 'valdiradi', 'javradi' — salbiy, so'zlashuv uslubiga xos.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Chuqur' so'zining 'chuqur ariq' va 'chuqur kuz' birikmalaridagi antonimlari tartib bilan to'g'ri berilgan qatorni toping.",
+      "options": [
+        "sayoz – erta",
+        "erta – sayoz",
+        "sayoz – kech",
+        "baland – yangi"
+      ],
+      "answer": 0,
+      "explanation": "Ko'p ma'noli so'zning har ma'nosi o'z antonimiga ega: chuqur ariq – sayoz ariq, chuqur kuz (kech kuz) – erta kuz; 'kech kuz' esa 'chuqur kuz' ning sinonimi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi maqolda antonimlar qo'llangan?",
+      "options": [
+        "Kitob – bilim manbai.",
+        "Vatanni sevmoq – iymondandir.",
+        "Yaxshidan ot qoladi, yomondan dod qoladi.",
+        "Daraxt bir yerda ko'karar."
+      ],
+      "answer": 2,
+      "explanation": "'Yaxshi' va 'yomon' — qarama-qarshi ma'noli so'zlar, antonimlar.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

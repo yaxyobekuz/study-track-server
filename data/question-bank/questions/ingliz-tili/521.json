@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 521,
+  "topicName": "Gapirish: Describing photos – 1; Talking about megacities; Giving explanations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Describing a photo: which phrase do you use for the part of the photo nearest to you?",
+      "options": [
+        "In the foreground",
+        "In the background",
+        "On the top",
+        "At the distance"
+      ],
+      "answer": 0,
+      "explanation": "Old (yaqin) qism — foreground, orqa qism — background.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You aren't sure what the people in the photo are doing. Which sentence is best?",
+      "options": [
+        "They are waiting for a bus, for sure.",
+        "They seem waiting for a bus.",
+        "They seem to be waiting for a bus.",
+        "They look like waiting for a bus."
+      ],
+      "answer": 2,
+      "explanation": "Taxmin uchun \"seem to be + -ing\"; \"seem waiting\" va \"look like waiting\" xato.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence about a photo is correct?",
+      "options": [
+        "It looks as a busy market.",
+        "It looks like a busy market.",
+        "It looks like busy.",
+        "It seems like to be a market."
+      ],
+      "answer": 1,
+      "explanation": "\"Look like\" dan keyin ot keladi (a busy market); sifatdan oldin faqat \"look\".",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: \"Why do you think so many people move to megacities?\" Which answer gives the best explanation?",
+      "options": [
+        "Yes, a lot of people move to megacities.",
+        "Megacities are cities with over ten million people.",
+        "I don't know. Maybe. It depends.",
+        "Mainly for work — there are far more jobs there."
+      ],
+      "answer": 3,
+      "explanation": "Savol \"why\" — yaxshi javob aniq sabab (ish o'rinlari) va tushuntirish beradi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Traffic is terrible in the city centre. ___ I prefer to cycle.\"",
+      "options": [
+        "Because",
+        "Due to",
+        "Although",
+        "That's why"
+      ],
+      "answer": 3,
+      "explanation": "Oldingi gapdagi sabab natijasini kiritish uchun \"That's why\".",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The air in many megacities is unhealthy ___ the huge number of cars.\"",
+      "options": [
+        "because",
+        "because of",
+        "so",
+        "that's why"
+      ],
+      "answer": 1,
+      "explanation": "Ot birikmasidan oldin \"because of\"; \"because\" dan keyin to'liq gap keladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence speculates about a photo rather than just describing what you can see?",
+      "options": [
+        "They might be tourists who've just arrived.",
+        "There are two people on the left.",
+        "In the background there's a tall building.",
+        "A woman is holding a large map."
+      ],
+      "answer": 0,
+      "explanation": "\"Might be\" — taxmin; qolganlari faqat ko'rinib turgan narsani tasvirlaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best sentence for comparing two photos.",
+      "options": [
+        "The first photo, the second photo, they are same.",
+        "Both photos is showing cities, but different.",
+        "Both show city life, but the first looks more crowded.",
+        "In the first photo is more crowded than in the second one."
+      ],
+      "answer": 2,
+      "explanation": "\"Both … but …\" o'xshashlik va farqni to'g'ri grammatika bilan ifodalaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your partner says: \"I think megacities are great places to live.\" You disagree politely and explain. Which is best?",
+      "options": [
+        "You're wrong, I think megacities are terrible places to live.",
+        "Yes, I completely agree with you on that.",
+        "I see what you mean, but the cost of living is very high.",
+        "I see what you mean, so megacities are great."
+      ],
+      "answer": 2,
+      "explanation": "Xushmuomala rad etish: \"I see what you mean, but…\" + sabab.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"On the ___ of the photo there's a woman with an umbrella.\"",
+      "options": [
+        "middle",
+        "right",
+        "foreground",
+        "centre"
+      ],
+      "answer": 1,
+      "explanation": "\"On the right/left\" to'g'ri; \"in the middle\", \"in the centre\", \"in the foreground\" — \"in\" bilan.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

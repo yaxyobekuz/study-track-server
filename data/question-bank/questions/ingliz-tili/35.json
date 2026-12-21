@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 35,
+  "topicName": "Odamlar va kasblar; was/were",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Picasso was a famous ___ from Spain. His pictures are in museums all over the world.",
+      "options": [
+        "artist",
+        "singer",
+        "writer",
+        "actor"
+      ],
+      "answer": 0,
+      "explanation": "Rasmlari muzeylarda turadi — demak u rassom (artist).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Was Elvis Presley a singer? B: Yes, he ___.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "did"
+      ],
+      "answer": 1,
+      "explanation": "'Was ...?' so'roqqa qisqa javob: Yes, he was.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ at school yesterday because it was Sunday.",
+      "options": [
+        "wasn't",
+        "didn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer": 2,
+      "explanation": "'We' bilan o'tgan zamon inkori — weren't; 'yesterday' o'tmishni bildiradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where ___ you last night? B: I ___ at home.",
+      "options": [
+        "was / were",
+        "was / was",
+        "were / were",
+        "were / was"
+      ],
+      "answer": 3,
+      "explanation": "'you' bilan 'were', 'I' bilan 'was'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mozart was a famous ___ – his music is very beautiful.",
+      "options": [
+        "artist",
+        "composer",
+        "writer",
+        "actor"
+      ],
+      "answer": 1,
+      "explanation": "Musiqa yaratgan odam — bastakor (composer).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ your grandparents teachers? B: No, they ___. They were doctors.",
+      "options": [
+        "Were / weren't",
+        "Was / wasn't",
+        "Were / wasn't",
+        "Was / weren't"
+      ],
+      "answer": 0,
+      "explanation": "'grandparents' / 'they' — ko'plik: Were ...? — No, they weren't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"My father were a politician and my mother was a scientist.\"",
+      "options": [
+        "My father were",
+        "a politician",
+        "my mother was",
+        "a scientist"
+      ],
+      "answer": 0,
+      "explanation": "'My father' birlik — 'was' bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Charlie Chaplin weren't a singer, he was an actor.",
+        "Charlie Chaplin was a singer not, he was an actor.",
+        "Charlie Chaplin wasn't a singer, he was an actor.",
+        "Charlie Chaplin didn't a singer, he was an actor."
+      ],
+      "answer": 2,
+      "explanation": "Birlik ega bilan inkor 'wasn't'; 'not' fe'ldan keyin darhol keladi, 'didn't' bu yerda ishlatilmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Were the film good?",
+        "Did the film was good?",
+        "Was good the film?",
+        "Was the film good?"
+      ],
+      "answer": 3,
+      "explanation": "So'roq: Was + ega (the film) + sifat; birlik ot bilan 'was'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Were you and your brother at the party? B: ___",
+      "options": [
+        "Yes, we was.",
+        "Yes, we were.",
+        "Yes, they were.",
+        "Yes, I were."
+      ],
+      "answer": 1,
+      "explanation": "'you and your brother' haqida javob beruvchi o'zini qo'shib 'we' deydi: Yes, we were.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

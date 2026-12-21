@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 218,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Rooms; Household objects and furniture; Jobs around the house.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You keep your clothes in a ___ in your bedroom.",
+      "options": [
+        "wardrobe",
+        "cooker",
+        "sink",
+        "dishwasher"
+      ],
+      "answer": 0,
+      "explanation": "Kiyimlar yotoqxonadagi shkafda (wardrobe) saqlanadi; qolganlari oshxona jihozlari.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We park our car in the ___ next to the house.",
+      "options": [
+        "attic",
+        "hall",
+        "garage",
+        "bathroom"
+      ],
+      "answer": 2,
+      "explanation": "Mashina garajda turadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which object do you NOT usually find in a kitchen?",
+      "options": [
+        "fridge",
+        "shower",
+        "cooker",
+        "sink"
+      ],
+      "answer": 1,
+      "explanation": "Dush (shower) hammomda bo'ladi; muzlatgich, plita va rakovina - oshxonada.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Every evening after dinner I ___ the washing-up.",
+      "options": [
+        "make",
+        "take",
+        "lay",
+        "do"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma: 'do the washing-up' - idish yuvish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before the guests arrive, please ___ the table - put out the plates, knives and forks.",
+      "options": [
+        "do",
+        "make",
+        "lay",
+        "take out"
+      ],
+      "answer": 2,
+      "explanation": "'Lay the table' - dasturxon tuzash, likopcha va vilkalarni qo'yish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which room is at the top of a house, under the roof?",
+      "options": [
+        "cellar",
+        "attic",
+        "hall",
+        "garage"
+      ],
+      "answer": 1,
+      "explanation": "Tom ostidagi xona - attic; cellar esa uy ostida (yerto'la).",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the correct collocation?",
+      "options": [
+        "I do my bed every morning.",
+        "I take out the ironing every week.",
+        "I make the washing-up after dinner.",
+        "I make my bed every morning."
+      ],
+      "answer": 3,
+      "explanation": "'Make the bed', 'do the ironing', 'do the washing-up' - to'g'ri birikmalar.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is NOT a correct job around the house?",
+      "options": [
+        "do the rubbish",
+        "take out the rubbish",
+        "do the ironing",
+        "tidy your room"
+      ],
+      "answer": 0,
+      "explanation": "Axlat bilan 'take out the rubbish' ishlatiladi; 'do the rubbish' noto'g'ri birikma.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'This room is under the house. It is often dark and people keep old things there.' What is it?",
+      "options": [
+        "attic",
+        "hall",
+        "dining room",
+        "cellar"
+      ],
+      "answer": 3,
+      "explanation": "Uy ostidagi qorong'i xona - cellar; attic ham eski narsalar uchun, lekin u tom ostida.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is logical?",
+      "options": [
+        "I do the washing-up to dry my clothes.",
+        "I do the ironing so my shirts look nice.",
+        "I take out the rubbish to clean the windows.",
+        "I lay the table after we finish eating."
+      ],
+      "answer": 1,
+      "explanation": "Dazmollash ko'ylakni chiroyli qiladi; dasturxon ovqatdan OLDIN tuziladi, boshqalari ham mantiqsiz.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

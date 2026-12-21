@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 488,
+  "topicName": "Erica Meltzer Grammar: Ch 10 Parallelism & Faulty Comparisons",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The internship program teaches participants how to analyze survey data, write grant proposals, and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "presenting findings to the public.",
+        "the presentation of findings to the public.",
+        "present findings to the public.",
+        "they present findings to the public."
+      ],
+      "answer": 2,
+      "explanation": "Ro'yxat \"how to analyze..., write..., and ___\" — barcha a'zolar bir xil shaklda (infinitiv asos): present.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The annual rainfall in Mawsynram, India, exceeds ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "that of nearly every other inhabited place on Earth.",
+        "nearly every other inhabited place on Earth.",
+        "those of nearly every other inhabited place on Earth.",
+        "nearly every inhabited place on Earth's."
+      ],
+      "answer": 0,
+      "explanation": "Yog'in yog'in bilan solishtirilishi kerak: \"that of\" (rainfall — birlik). Joyning o'zi bilan solishtirish — faulty comparison.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The new hiring policy is intended not only to reduce training costs ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "but also improving the quality of customer service.",
+        "but it also improves the quality of customer service.",
+        "and also to improve the quality of customer service.",
+        "but also to improve the quality of customer service."
+      ],
+      "answer": 3,
+      "explanation": "\"not only to reduce\" ↔ \"but also to improve\": juft bog'lovchi va parallel infinitivlar.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unlike the winters in Minneapolis, which are long and bitterly cold, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Seattle has mild, wet weather during the winter months.",
+        "those in Seattle are mild and wet.",
+        "a mild, wet climate characterizes Seattle in the winter months.",
+        "the weather in Seattle during those months is mild and wet."
+      ],
+      "answer": 1,
+      "explanation": "Minneapolis qishlari faqat Seattle qishlari bilan solishtirilishi mumkin: \"those\" (= winters). Boshqa variantlar qishni shahar, ob-havo yoki iqlim bilan solishtiradi (faulty comparison).",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ancient Maya were skilled astronomers who tracked the cycles of Venus and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "predicting eclipses with remarkable accuracy.",
+        "predicted eclipses with remarkable accuracy.",
+        "were predicting eclipses with remarkable accuracy.",
+        "their prediction of eclipses was remarkably accurate."
+      ],
+      "answer": 1,
+      "explanation": "\"who tracked ... and predicted\" — ikki fe'l bir xil o'tgan zamon shaklida (parallel).",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Researchers found that the bones of birds that dive for food are denser than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "birds that do not dive.",
+        "that of birds that do not dive.",
+        "the bones in birds not diving.",
+        "those of birds that do not dive."
+      ],
+      "answer": 3,
+      "explanation": "Suyaklar suyaklar bilan solishtiriladi; \"bones\" ko'plik bo'lgani uchun \"those of\".",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the report, the program's success depended on recruiting experienced mentors, ______ and securing long-term funding.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "maintaining small class sizes,",
+        "to maintain small class sizes,",
+        "small class sizes being maintained,",
+        "it maintained small class sizes,"
+      ],
+      "answer": 0,
+      "explanation": "Ro'yxat a'zolari gerund: recruiting..., maintaining..., securing...",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jupiter is more massive than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "all the planets in the solar system combined.",
+        "all the other planets' in the solar system combined.",
+        "all the other planets in the solar system combined.",
+        "those of all the other planets in the solar system combined."
+      ],
+      "answer": 2,
+      "explanation": "Yupiter o'zi bilan solishtirilmasligi uchun \"other\" kerak; \"those of\" esa sayyorani massalar bilan solishtirib qo'yadi.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The coach reminded the players that winning was less important than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "to play with integrity.",
+        "the team plays with integrity.",
+        "if the team played with integrity.",
+        "playing with integrity."
+      ],
+      "answer": 3,
+      "explanation": "\"winning ... than playing\" — taqqoslanayotgan ikki qism bir xil (gerund) shaklda.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Students who read for pleasure tend to score higher on vocabulary tests than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "students who do not.",
+        "those of students who do not.",
+        "the scores of students who do not.",
+        "that of students who do not."
+      ],
+      "answer": 0,
+      "explanation": "O'quvchilar o'quvchilar bilan solishtiriladi; \"the scores of\" / \"that of\" o'quvchini ballar bilan solishtiradi — faulty comparison.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    }
+  ]
+}

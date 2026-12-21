@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 39,
+  "topicName": "Sifat darajalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qiyosiy darajadagi sifat qatnashgan gapni toping.",
+      "options": [
+        "Bu olma u olmadan shirinroq.",
+        "Bu olma juda shirin.",
+        "Bu olma bog'dagilarning eng shirini.",
+        "Bu olma shirin."
+      ],
+      "answer": 0,
+      "explanation": "-roq qo'shimchasi qiyosiy daraja hosil qiladi: shirinroq.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Orttirma darajadagi sifatlar qatorini toping.",
+      "options": [
+        "oqroq, qop-qora, eng katta",
+        "oppoq, qop-qora, eng katta",
+        "oppoq, qoraroq, eng katta",
+        "oq, qora, katta"
+      ],
+      "answer": 1,
+      "explanation": "Orttirma daraja bo'g'in takrori (oppoq, qop-qora) va eng so'zi (eng katta) bilan hosil bo'ladi; -roq qiyosiy daraja.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi orttirma daraja shakli to'g'ri yozilgan?",
+      "options": [
+        "yamyashil",
+        "yam yashil",
+        "yam-yashil",
+        "ya-yashil"
+      ],
+      "answer": 2,
+      "explanation": "Bo'g'in takrori bilan hosil bo'lgan orttirma daraja chiziqcha bilan yoziladi: yam-yashil.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oddiy darajadagi sifat qatnashgan gapni toping.",
+      "options": [
+        "Bu bino shahardagi eng baland bino.",
+        "Bu bino balandroq.",
+        "Bu binoning devorlari oppoq.",
+        "Ko'chada baland bino bor."
+      ],
+      "answer": 3,
+      "explanation": "'Baland bino'da sifat hech qanday daraja ko'rsatkichisiz — oddiy darajada; eng baland, oppoq — orttirma, balandroq — qiyosiy.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda otlashgan sifat qatnashgan?",
+      "options": [
+        "Kichigi uyda qoldi.",
+        "Kichik uka uyda qoldi.",
+        "Uka hali kichik edi.",
+        "Kichikroq xona bo'sh qoldi."
+      ],
+      "answer": 0,
+      "explanation": "Kichigi — sifat egalik qo'shimchasini olib ot o'rnida kelgan, otlashgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda bitta sifatning qiyosiy va orttirma darajalari shu tartibda berilgan?",
+      "options": [
+        "qizil – qip-qizil",
+        "qizilroq – qip-qizil",
+        "qizilroq – qizil",
+        "qip-qizil – qizilroq"
+      ],
+      "answer": 1,
+      "explanation": "Qizilroq — qiyosiy (-roq), qip-qizil — orttirma (bo'g'in takrori); qizil oddiy daraja, D da tartib teskari.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sifat darajasi xato qo'llangan?",
+      "options": [
+        "Uning ko'ylagi qip-qizil edi.",
+        "Uning ko'ylagi eng chiroyli edi.",
+        "Uning ko'ylagi eng qip-qizil edi.",
+        "Uning ko'ylagi qizilroq edi."
+      ],
+      "answer": 2,
+      "explanation": "Qip-qizil allaqachon orttirma darajada, unga yana eng so'zini qo'shish ortiqcha (orttirma ikkilangan).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi sifatlarning hech biri daraja hosil qila olmaydi?",
+      "options": [
+        "katta, ertangi, ilmiy",
+        "shirin, keng, tor",
+        "oq, qishki, baland",
+        "ertangi, ilmiy, qishki"
+      ],
+      "answer": 3,
+      "explanation": "Ertangi, ilmiy, qishki — nisbiy sifatlar, daraja olmaydi; katta, shirin, oq, baland kabi asliy sifatlar daraja oladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda sifat darajalari oddiy – qiyosiy – orttirma tartibida berilgan?",
+      "options": [
+        "ko'k, ko'kroq, ko'm-ko'k",
+        "ko'kroq, ko'k, ko'm-ko'k",
+        "ko'k, ko'm-ko'k, ko'kroq",
+        "ko'm-ko'k, ko'kroq, ko'k"
+      ],
+      "answer": 0,
+      "explanation": "Ko'k — oddiy, ko'kroq — qiyosiy (-roq), ko'm-ko'k — orttirma (bo'g'in takrori).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Yaxshiga ergash, yomondan qoch' gapidagi 'yaxshiga' va 'yomondan' so'zlari haqida to'g'ri fikrni toping.",
+      "options": [
+        "sifat va ravish, hech qanday qo'shimcha olmagan",
+        "otlashgan sifatlar, kelishik qo'shimchasini olgan",
+        "asl otlar bo'lib, egalik qo'shimchasini olgan",
+        "qiyosiy darajadagi sifatlar"
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi, yomon — sifatlar; ular ot o'rnida qo'llanib, -ga va -dan kelishik qo'shimchalarini olgan, ya'ni otlashgan.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

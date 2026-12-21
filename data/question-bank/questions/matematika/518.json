@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 518,
+  "topicName": "Acting for SAT: Midterm Full Digital SAT Simulation & Pacing Rules",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Each Reading and Writing module of the Digital SAT gives students 32 minutes to answer 27 questions. On average, about how much time is available per question?",
+      "options": [
+        "About 84 seconds",
+        "About 71 seconds",
+        "About 60 seconds",
+        "About 95 seconds"
+      ],
+      "answer": 1,
+      "explanation": "32 · 60 / 27 ≈ 71 soniya; 95 soniya — Math moduli (35 daqiqa, 22 savol).",
+      "source": "Acting for SAT: Pacing Rules"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Wrong answers on the Digital SAT do not lower a student's score. With 2 minutes left in a module, a student has 4 questions she cannot fully solve. What is the best strategy?",
+      "options": [
+        "Leave the questions blank to avoid a penalty for wrong answers.",
+        "Spend all the remaining time fully solving just one of the questions.",
+        "Go back to the previous module to check answers given earlier.",
+        "Eliminate clearly wrong choices and enter an answer for every question."
+      ],
+      "answer": 3,
+      "explanation": "Jarima yo'q — bo'sh qoldirish hech narsa bermaydi; tez chiqarib tashlab, har biriga javob belgilash kerak.",
+      "source": "Acting for SAT: Pacing Rules"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a 32-minute module with 27 questions, a student has answered 20 questions in the first 24 minutes. If she keeps the same average pace, which statement is true?",
+      "options": [
+        "She will need about 8.4 minutes but has only 8 left.",
+        "She will need about 7 minutes and has 8 minutes left.",
+        "She will need exactly 8 minutes, all the time left.",
+        "She will need about 10 minutes but has only 8 left."
+      ],
+      "answer": 0,
+      "explanation": "Bir savolga 24/20 = 1,2 daqiqa; 7 · 1,2 = 8,4 > 8 — tezlikni oshirish kerak.",
+      "source": "Acting for SAT: Pacing Rules"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The researcher's findings were initially met with skepticism, but subsequent studies ______ her conclusions, and her methods are now widely adopted.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "undermined",
+        "ignored",
+        "validated",
+        "predicted"
+      ],
+      "answer": 2,
+      "explanation": "\"but\" va \"now widely adopted\" ijobiy natijani bildiradi — tasdiqlagan (validated).",
+      "source": "Erica Meltzer Verbal"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The museum's newest exhibit features more than two hundred ______ many of them have never before been displayed publicly.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "artifacts, and",
+        "artifacts,",
+        "artifacts",
+        "artifacts, which"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap vergul + \"and\" bilan bog'lanadi; faqat vergul — comma splice.",
+      "source": "Erica Meltzer Verbal"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Octopuses can change the color of their skin in a fraction of a second. ______, they can alter its texture, raising small bumps to mimic rocks or coral.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Nevertheless",
+        "Moreover",
+        "Instead",
+        "Consequently"
+      ],
+      "answer": 1,
+      "explanation": "Rang o'zgartirishga yana bir qobiliyat qo'shiladi — qo'shimcha ma'lumot (Moreover).",
+      "source": "Erica Meltzer Verbal"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a 32-minute module with 27 questions, a student plans to spend at most 50 seconds on each of the first 22 questions. If she follows this plan exactly, how much time will remain for the final 5 questions?",
+      "options": [
+        "14 min 20 s",
+        "12 min 40 s",
+        "13 min 40 s",
+        "18 min 20 s"
+      ],
+      "answer": 2,
+      "explanation": "1920 − 22 · 50 = 820 soniya = 13 daqiqa 40 soniya.",
+      "source": "Acting for SAT: Pacing Rules"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The Digital SAT is multistage adaptive: a student's performance on the first module of a section determines the difficulty of the second module. Which strategy is most consistent with this design?",
+      "options": [
+        "Rush through Module 1 to save extra time for Module 2.",
+        "Skip hard Module 1 questions, since only Module 2 counts.",
+        "Answer Module 2 first and then return to Module 1.",
+        "Work carefully in Module 1, since its accuracy shapes Module 2."
+      ],
+      "answer": 3,
+      "explanation": "Moduldan qolgan vaqt keyingisiga o'tmaydi va 1-modul aniqligi 2-modul darajasini belgilaydi.",
+      "source": "Acting for SAT: Pacing Rules"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ancient Roman concrete has survived for two millennia, while many modern concrete structures crack within decades. A 2023 study found that Roman concrete contains small lime clasts that react with water entering a crack, filling the crack with calcium carbonate. This finding suggests that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "modern concrete contains no lime or other calcium compounds of any kind.",
+        "the durability of Roman concrete may result partly from its capacity to repair its own cracks.",
+        "Roman builders deliberately designed their concrete so that it would crack.",
+        "water is the main cause of the damage found in ancient Roman concrete."
+      ],
+      "answer": 1,
+      "explanation": "Matn yoriqlarni o'zi to'ldirish mexanizmini tasvirlaydi; \"no ... of any kind\" kabi haddan oshgan variantlar chiqarib tashlanadi.",
+      "source": "Erica Meltzer Verbal"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a 35-minute math module with 22 questions, a student spends a total of 12 minutes on 4 difficult questions. If she divides the remaining time equally among the other questions, about how many seconds can she spend on each?",
+      "options": [
+        "About 95 seconds",
+        "About 63 seconds",
+        "About 70 seconds",
+        "About 77 seconds"
+      ],
+      "answer": 3,
+      "explanation": "(35 − 12) · 60 / 18 = 1380/18 ≈ 77 soniya.",
+      "source": "Acting for SAT: Pacing Rules"
+    }
+  ]
+}

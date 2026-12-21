@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 512,
+  "topicName": "Lug'at: Cities and houses; Adjectives describing cities; Extreme adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A house that is joined to another house on one side only is a ___ house.",
+      "options": [
+        "detached",
+        "terraced",
+        "semi-detached",
+        "country"
+      ],
+      "answer": 2,
+      "explanation": "Bir tomondan qo'shni uyga tutashgan uy — semi-detached; detached — alohida, terraced — qator uylar.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We live on the ___ of the city, so it takes an hour to get to the centre.\"",
+      "options": [
+        "high street",
+        "pavement",
+        "square",
+        "outskirts"
+      ],
+      "answer": 3,
+      "explanation": "\"On the outskirts\" — shahar chekkasida; markazdan uzoqligi shuni ko'rsatadi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The streets are full of litter and the buildings are falling apart. The area is really ___.\"",
+      "options": [
+        "run-down",
+        "lively",
+        "cosmopolitan",
+        "spacious"
+      ],
+      "answer": 0,
+      "explanation": "Iflos va buzilayotgan binolar — qarovsiz, eskirgan (run-down) hudud.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"There are people from all over the world, and you can eat food from dozens of countries. The city is very ___.\"",
+      "options": [
+        "polluted",
+        "cosmopolitan",
+        "deserted",
+        "dull"
+      ],
+      "answer": 1,
+      "explanation": "Turli millat va madaniyatlar aralashgan shahar — cosmopolitan.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The flat was ___ tiny — there was barely room for a bed.\"",
+      "options": [
+        "absolutely",
+        "very",
+        "a bit",
+        "fairly"
+      ],
+      "answer": 0,
+      "explanation": "Ekstremal sifatlar (tiny) \"absolutely\" bilan keladi; \"very/fairly/a bit\" oddiy sifatlar uchun.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "The museum was absolutely fascinating.",
+        "The weather was very freezing.",
+        "The streets were very crowded.",
+        "The square was really packed."
+      ],
+      "answer": 1,
+      "explanation": "\"Freezing\" ekstremal sifat, uni \"very\" bilan ishlatib bo'lmaydi; \"really\" esa ikkala turga ham mos.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which extreme adjective means 'very dirty'?",
+      "options": [
+        "ancient",
+        "packed",
+        "filthy",
+        "enormous"
+      ],
+      "answer": 2,
+      "explanation": "Filthy = very dirty; ancient = very old, packed = very crowded, enormous = very big.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Most people in the city centre live in a ___ — a tall building with lots of flats.",
+      "options": [
+        "cottage",
+        "terraced house",
+        "detached house",
+        "block of flats"
+      ],
+      "answer": 3,
+      "explanation": "Ko'p xonadonli baland bino — block of flats.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which pair is the second adjective the extreme form of the first?",
+      "options": [
+        "tired – boring",
+        "dirty – crowded",
+        "cold – boiling",
+        "big – enormous"
+      ],
+      "answer": 3,
+      "explanation": "Enormous = very big; boiling — \"hot\" ning ekstremal shakli, \"cold\" niki emas (freezing).",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which adjective can correctly follow 'very'?",
+      "options": [
+        "noisy",
+        "enormous",
+        "filthy",
+        "freezing"
+      ],
+      "answer": 0,
+      "explanation": "\"Noisy\" oddiy (gradable) sifat; qolganlari ekstremal, ular \"very\" bilan ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 573,
+  "topicName": "Erica Meltzer Grammar: Comprehensive Rule Consolidation",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The collection of letters written by the explorer's crew members ______ now housed in the national archive.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "are",
+        "is",
+        "have been",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "Ega — \"collection\" (birlik); \"of letters written by...\" oraliq bo'lak, shuning uchun \"is\".",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By the time the rescue team reached the remote campsite, the stranded hikers ______ for nearly two days.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have been waiting",
+        "are waiting",
+        "will have waited",
+        "had been waiting"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi boshqa harakatdan (reached) oldin davom etgan harakat — past perfect continuous \"had been waiting\".",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The three ______ designs for the new concert hall were displayed side by side in the city hall lobby.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "architects'",
+        "architect's",
+        "architects",
+        "architects's"
+      ],
+      "answer": 0,
+      "explanation": "Uch me'mor — ko'plik egalik: \"architects'\" (s dan keyin apostrof).",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The bakery's sourdough bread sold out within an hour of ______ the owners decided to double their daily production.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "opening, consequently,",
+        "opening consequently",
+        "opening; consequently,",
+        "opening, consequently"
+      ],
+      "answer": 2,
+      "explanation": "Ikki mustaqil gap orasida \"consequently\" kelganda oldidan nuqtali vergul, ortidan vergul qo'yiladi.",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Located at the edge of a national park, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "guests at the lodge have easy access to dozens of hiking trails.",
+        "dozens of hiking trails are easily reached by guests of the lodge.",
+        "the lodge offers its guests easy access to dozens of hiking trails.",
+        "easy access to dozens of trails is offered to guests by the lodge."
+      ],
+      "answer": 2,
+      "explanation": "\"Located at the edge...\" mehmonxonani tasvirlaydi, shuning uchun vergul ortidan \"the lodge\" kelishi kerak.",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The volunteers, most of ______ had no prior construction experience, completed the trail repairs in a single weekend.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "whom",
+        "who",
+        "them",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "\"of\" predlogidan keyin shaxs uchun obyekt shakli \"whom\"; \"them\" ikki mustaqil gapni vergul bilan qo'shib yuboradi.",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Among the artifacts recovered from the sixteenth-century shipwreck ______ a bronze astrolabe and several gold coins.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "was",
+        "is",
+        "has been",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Teskari tartib: haqiqiy ega fe'ldan keyin — \"an astrolabe and several coins\" (ko'plik), demak \"were\".",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The study found that participants who slept at least seven hours performed better on memory tests than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "those who slept fewer than five hours' performance.",
+        "did those who slept fewer than five hours.",
+        "did the performance of those who slept under five hours.",
+        "those who slept fewer than five hours performing."
+      ],
+      "answer": 1,
+      "explanation": "Ishtirokchilar ishtirokchilar bilan solishtiriladi: \"participants ... performed better than did those who slept...\".",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The research team had a single, ambitious ______ to determine whether the ancient date-palm seeds could still germinate.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "goal:",
+        "goal;",
+        "goal, it was",
+        "goal, which"
+      ],
+      "answer": 0,
+      "explanation": "To'liq gapdan keyin uni tushuntiruvchi bo'lak ikki nuqta bilan beriladi; nuqtali vergul ortidan to'liq gap yo'q, \"goal, it was\" — comma splice.",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When the members of the city council met with officials from the regional transit authority, ______ agreed to extend bus service to the new neighborhood.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "they",
+        "the council",
+        "it",
+        "she"
+      ],
+      "answer": 1,
+      "explanation": "\"they\" kengashga ham, rasmiylarga ham tegishli bo'lishi mumkin, \"it\" ham noaniq; aniq ot kerak — \"the council\".",
+      "source": "Erica Meltzer Verbal, Grammar Rule Consolidation"
+    }
+  ]
+}

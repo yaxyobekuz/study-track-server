@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 333,
+  "topicName": "Grammatika: Zero conditional; First conditional.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If you heat ice, it ____.",
+      "options": [
+        "melted",
+        "would melt",
+        "melts",
+        "has melted"
+      ],
+      "answer": 2,
+      "explanation": "Zero conditional — doim to'g'ri bo'ladigan ilmiy fakt: If + present simple, present simple.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If it ____ tomorrow, we will stay at home and watch a film.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "rain"
+      ],
+      "answer": 0,
+      "explanation": "First conditional: if-qismida present simple (3-shaxs birlikda -s), asosiy qismda will.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence describes something that is ALWAYS true (zero conditional)?",
+      "options": [
+        "If you come early, I'll show you the lab.",
+        "If she studies hard, she will pass.",
+        "If we leave now, we won't be late.",
+        "If you mix red and white paint, you get pink."
+      ],
+      "answer": 3,
+      "explanation": "Zero conditional umumiy haqiqatni bildiradi; qolganlari aniq kelajakdagi ehtimoliy vaziyat (first conditional).",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tonight I ____ you a message if I finish the project early.",
+      "options": [
+        "send",
+        "will send",
+        "sent",
+        "would send"
+      ],
+      "answer": 1,
+      "explanation": "Bu bir martalik kelajak ehtimoli (tonight) — first conditional: asosiy qismda will + fe'l; zero conditional odatni bildiradi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "If we will recycle more, we help the planet.",
+        "We will help the planet, if we will recycle more.",
+        "If we recycle more, we will help the planet.",
+        "If we recycle more, we helped the planet."
+      ],
+      "answer": 2,
+      "explanation": "First conditional: if + present simple, will + fe'l; if-qismida will ishlatilmaydi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What happens to plants if they don't get any light?\nB: They ____.",
+      "options": [
+        "will died",
+        "die",
+        "would died",
+        "are died"
+      ],
+      "answer": 1,
+      "explanation": "Umumiy tabiiy jarayon — zero conditional, ikkala qismda present simple.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"If the weather will be good on Saturday, we will go to the beach and have a picnic.\"",
+      "options": [
+        "will be",
+        "will go",
+        "to the beach",
+        "have a picnic"
+      ],
+      "answer": 0,
+      "explanation": "if-qismida kelajak ma'nosida ham present simple ishlatiladi: If the weather is good...",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a conditional INCORRECTLY?",
+      "options": [
+        "If you heat water to 100°C, it boils.",
+        "If I see Anna, I'll tell her the news.",
+        "If you don't sleep enough, you feel tired.",
+        "If she will call me, I'll answer."
+      ],
+      "answer": 3,
+      "explanation": "if-qismida will bo'lmaydi: If she calls me, I'll answer. Qolganlari to'g'ri zero/first conditional.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which situation needs the FIRST conditional, not the zero conditional?",
+      "options": [
+        "A warning about one possible event: you touch this wire now",
+        "A scientific fact about metals getting bigger when heated",
+        "A general rule about what happens to plants without water",
+        "A habit: what you always do when you feel stressed"
+      ],
+      "answer": 0,
+      "explanation": "First conditional aniq, kelajakdagi bitta ehtimoliy vaziyat uchun; fakt, qoida va odatlar — zero conditional.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Combine the sentences: \"Maybe I'll get a good mark. Then my parents will be happy.\"",
+      "options": [
+        "If I will get a good mark, my parents are happy.",
+        "If I get a good mark, my parents will be happy.",
+        "If I get a good mark, my parents would be happy.",
+        "If I got a good mark, my parents will be happy."
+      ],
+      "answer": 1,
+      "explanation": "Real kelajak ehtimoli — first conditional: If + present simple, will + fe'l.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

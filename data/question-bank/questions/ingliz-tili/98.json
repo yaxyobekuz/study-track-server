@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 98,
+  "topicName": "Tinglash: A young musician (video); TV video diary. | Exam success: True/False/Not Mentioned.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Hi, I'm Sara. I'm 14 and I play the violin. I practise every day after school for two hours. I play in the school orchestra.\"\nWhich statement is FALSE?",
+      "options": [
+        "Sara is fourteen years old.",
+        "Sara practises in the morning.",
+        "Sara plays in an orchestra.",
+        "Sara plays the violin."
+      ],
+      "answer": 1,
+      "explanation": "Matnda Sara maktabdan keyin (after school) mashq qiladi deyilgan, ertalab emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"My name's Leo. I've got a guitar and I play in a band with my friends. We practise on Saturdays in my garage.\"\nWhich statement is NOT MENTIONED?",
+      "options": [
+        "Leo plays in a band.",
+        "The band practises in Leo's garage on Saturdays.",
+        "Leo has got a guitar.",
+        "Leo's band gives concerts at school."
+      ],
+      "answer": 3,
+      "explanation": "Konsertlar haqida matnda hech narsa aytilmagan — Not Mentioned.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Video diary: \"On Mondays I don't watch TV before school. In the evening I watch the news with my dad at seven o'clock.\"\nStatement: \"The speaker watches the news alone.\"",
+      "options": [
+        "False – he watches it with his dad.",
+        "True – he watches it at seven.",
+        "Not Mentioned – the text doesn't say who.",
+        "True – he watches TV every evening."
+      ],
+      "answer": 0,
+      "explanation": "Matnda aniq \"with my dad\" deyilgan, demak yolg'iz emas — False.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Ella is eight. She plays the piano and the violin, but she doesn't like the drums.\"\nStatement: \"Ella plays three instruments.\"",
+      "options": [
+        "Not Mentioned – we don't know how old Ella is.",
+        "True – she plays the piano, the violin and the drums.",
+        "False – she plays two instruments.",
+        "True – she likes three instruments."
+      ],
+      "answer": 2,
+      "explanation": "Matnda ikkita cholg'u (piano, violin) bor, baraban chalinmaydi — uch emas, False.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Video diary: \"On Wednesdays I've got a guitar lesson, so I never watch my favourite cartoon.\"\nStatement: \"The speaker sometimes watches the cartoon on Wednesdays.\"",
+      "options": [
+        "False – the speaker never watches it then.",
+        "True – the speaker has got a guitar.",
+        "Not Mentioned – we don't know the cartoon.",
+        "True – the speaker likes the cartoon."
+      ],
+      "answer": 0,
+      "explanation": "\"never\" — hech qachon, \"sometimes\" esa ba'zan; bayonot matnga zid — False.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a True/False/Not Mentioned task, when is the answer \"Not Mentioned\"?",
+      "options": [
+        "When the text says the opposite of the statement.",
+        "When the text gives no information about it.",
+        "When the statement uses different words.",
+        "When the information is at the end."
+      ],
+      "answer": 1,
+      "explanation": "Not Mentioned — matnda bu haqda ma'lumot yo'q; teskari ma'lumot bo'lsa False bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Kai is a young drummer. He doesn't go to music school, but he watches online videos and practises every evening. His favourite band is from Japan.\"\nStatement: \"Kai is from Japan.\"",
+      "options": [
+        "True – his favourite band is from Japan.",
+        "False – he doesn't go to music school.",
+        "False – he practises every evening.",
+        "Not Mentioned – we only know about his band."
+      ],
+      "answer": 3,
+      "explanation": "Matnda faqat sevimli guruhi Yaponiyadan ekani aytilgan, Kaining o'zi qayerdanligi noma'lum.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Video diary: \"I usually watch TV for an hour in the evening, but on Fridays I watch films with my brother until late.\"\nStatement: \"The speaker always watches TV for only one hour in the evening.\"",
+      "options": [
+        "True – the speaker usually watches for an hour.",
+        "Not Mentioned – we don't know about Fridays.",
+        "False – on Fridays the speaker watches longer.",
+        "True – the speaker watches films with a brother."
+      ],
+      "answer": 2,
+      "explanation": "\"usually\" har doim degani emas; juma kunlari kech tungacha ko'radi — \"always\" noto'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Mia's mum is a singer and her dad plays the piano. Mia doesn't sing, but she writes songs for her mum.\"\nWhich statement is TRUE?",
+      "options": [
+        "Mia writes songs, but she doesn't sing.",
+        "Mia sings the songs for her mum.",
+        "Mia's dad writes all the songs for the family.",
+        "Mia's mum plays the piano and sings."
+      ],
+      "answer": 0,
+      "explanation": "Matnda Mia qo'shiq yozadi, lekin kuylamaydi; pianinoni dadasi chaladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Video diary: \"I hardly ever watch TV on Sundays. I usually visit my grandparents and we play board games.\"\nStatement: \"The speaker often watches TV with the grandparents on Sundays.\"",
+      "options": [
+        "True – the speaker visits the grandparents.",
+        "Not Mentioned – we don't know about TV.",
+        "True – they play games together on Sundays.",
+        "False – the speaker hardly ever watches TV then."
+      ],
+      "answer": 3,
+      "explanation": "\"hardly ever\" — deyarli hech qachon; \"often\" unga zid, shuning uchun False.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

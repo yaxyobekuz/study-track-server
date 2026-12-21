@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 648,
+  "topicName": "Yozish: An opinion essay; A job fact file.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In an opinion essay, where do you normally state your opinion clearly for the first time?",
+      "options": [
+        "Only in the conclusion",
+        "In the introduction",
+        "In a postscript at the end",
+        "In the essay title"
+      ],
+      "answer": 1,
+      "explanation": "Fikr kirish qismida aniq aytiladi va xulosada qayta ta'kidlanadi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Working from home saves time. ____, it reduces travel costs.",
+      "options": [
+        "Nevertheless",
+        "However",
+        "In contrast",
+        "What is more"
+      ],
+      "answer": 3,
+      "explanation": "Bo'shliqdan keyingi fikr qo'shimcha dalil — qo'shuvchi bog'lovchi 'What is more'; qolganlari zidlik bildiradi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Some people believe teenagers should have part-time jobs. ____, others argue that schoolwork should come first.",
+      "options": [
+        "On the other hand",
+        "For example",
+        "Moreover",
+        "Therefore"
+      ],
+      "answer": 0,
+      "explanation": "Qarama-qarshi fikr — 'On the other hand'.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase introduces the conclusion of an opinion essay?",
+      "options": [
+        "To sum up,",
+        "Firstly,",
+        "For example,",
+        "In addition,"
+      ],
+      "answer": 0,
+      "explanation": "'To sum up' — xulosa; qolganlari birinchi dalil, qo'shimcha va misol.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the right register for an opinion essay?",
+      "options": [
+        "I reckon flexible hours are dead good, to be honest.",
+        "Flexible hours r great for workers imo.",
+        "Like, flexible hours are kinda cool, you know?",
+        "In my view, flexible hours improve productivity."
+      ],
+      "answer": 3,
+      "explanation": "Esse rasmiy uslubda yoziladi: 'In my view' — neytral-rasmiy; qolganlari so'zlashuv/sleng.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How is information usually presented in a job fact file?",
+      "options": [
+        "under headings such as 'Qualifications' and 'Salary'",
+        "in one long paragraph without headings",
+        "as a personal story told in the past tense",
+        "as a dialogue between two job applicants"
+      ],
+      "answer": 0,
+      "explanation": "Fact file — sarlavhalarga bo'lingan qisqa faktik ma'lumot.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A body paragraph begins: 'Work experience helps students choose a career.' Which sentence does NOT belong in this paragraph?",
+      "options": [
+        "They discover which tasks they enjoy and which they don't.",
+        "For example, a week in a hospital shows if nursing suits you.",
+        "However, many firms are unwilling to take on young people.",
+        "As a result, they make better choices about university."
+      ],
+      "answer": 2,
+      "explanation": "Bu gap qarshi dalil — paragrafning asosiy fikrini qo'llab-quvvatlamaydi, boshqa paragrafga tegishli.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "____ the low salary, she accepted the job because of the excellent training.",
+      "options": [
+        "Although",
+        "Despite",
+        "However",
+        "Even though"
+      ],
+      "answer": 1,
+      "explanation": "Ot birikmasi (the low salary) oldidan 'Despite'; 'Although/Even though' dan keyin to'liq gap kerak.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'whereas' correctly?",
+      "options": [
+        "Office jobs offer security whereas, freelance work offers freedom.",
+        "Office jobs offer security, whereas freelance work offers freedom.",
+        "Office jobs offer security. Whereas, freelance work offers freedom.",
+        "Whereas office jobs offer security. Freelance work offers freedom."
+      ],
+      "answer": 1,
+      "explanation": "'Whereas' ikki qismni bitta gapda bog'laydi, oldidan vergul qo'yiladi, undan keyin vergul qo'yilmaydi.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which line belongs in the 'Typical duties' section of a fact file about paramedics?",
+      "options": [
+        "I'll never forget my first day in an ambulance.",
+        "Average salary: about £30,000 per year.",
+        "Respond to emergency calls and give first aid.",
+        "In my opinion, paramedics deserve higher pay."
+      ],
+      "answer": 2,
+      "explanation": "'Typical duties' — vazifalar; xotira va fikr fact file uslubiga mos emas, maosh esa 'Salary' bo'limiga tegishli.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 162,
+  "topicName": "Takrorlash: Mumtoz adabiyot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi asar Alisher Navoiyning «Xamsa»siga kirmaydi?",
+      "options": [
+        "Hayrat ul-abror",
+        "Sab'ai sayyor",
+        "Lison ut-tayr",
+        "Saddi Iskandariy"
+      ],
+      "answer": 2,
+      "explanation": "«Xamsa»: Hayrat ul-abror, Farhod va Shirin, Layli va Majnun, Sab'ai sayyor, Saddi Iskandariy; «Lison ut-tayr» alohida doston.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tasavvufiy g'oyalarni sodda xalq tilida hikmat shaklida bayon qilgan, «Devoni hikmat» bilan tanilgan shoir kim?",
+      "options": [
+        "Boborahim Mashrab",
+        "Sufi Olloyor",
+        "Muhammadrizo Ogahiy",
+        "Ahmad Yassaviy"
+      ],
+      "answer": 3,
+      "explanation": "Hikmatlar to'plami «Devoni hikmat» Ahmad Yassaviyga nisbat beriladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ruboiy uchun eng xos qofiyalanish tartibi qaysi?",
+      "options": [
+        "a-b-a-b",
+        "a-a-b-b",
+        "a-a-b-a",
+        "a-b-b-a"
+      ],
+      "answer": 2,
+      "explanation": "Ruboiy to'rt misradan iborat, odatda 1-, 2- va 4-misralar qofiyalanadi (a-a-b-a), ba'zan a-a-a-a.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Zahiriddin Muhammad Boburning «Boburnoma» asari janriga ko'ra qanday asar?",
+      "options": [
+        "Tarixiy-memuar nasriy asar",
+        "Lirik-tasavvufiy doston",
+        "Axloqiy-ta'limiy pandnoma",
+        "Masnaviy shaklidagi qissa"
+      ],
+      "answer": 0,
+      "explanation": "«Boburnoma» muallifning o'zi boshidan kechirgan voqealar asosida yozilgan nasriy tarixiy-memuar asardir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagilardan qaysi biri Muqimiy hajviyasi?",
+      "options": [
+        "Sabot ul-ojizin",
+        "Muhokamat ul-lug'atayn",
+        "Mubayyin",
+        "Tanobchilar"
+      ],
+      "answer": 3,
+      "explanation": "«Tanobchilar» — Muqimiyning amaldorlar zulmini fosh etuvchi hajviyasi; qolganlari Sufi Olloyor, Navoiy va Bobur asarlari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ogahiy o'zbek tiliga tarjima qilgan asarni toping.",
+      "options": [
+        "Navoiyning «Mahbub ul-qulub»i",
+        "Sa'diyning «Guliston»i",
+        "Boburning «Mubayyin»i",
+        "Yassaviyning «Devoni hikmat»i"
+      ],
+      "answer": 1,
+      "explanation": "Ogahiy fors tilidagi ko'plab asarlarni, jumladan Sa'diyning «Guliston»ini tarjima qilgan; qolganlari asli turkiy tilda yozilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "G'azalning qaysi baytida odatda shoir taxallusi keltiriladi va bu bayt qanday ataladi?",
+      "options": [
+        "Birinchi bayt — matla",
+        "Eng go'zal bayt — bayt ul-g'azal",
+        "Oxirgi bayt — maqta",
+        "Oxirgi bayt — matla"
+      ],
+      "answer": 2,
+      "explanation": "Taxallus g'azalning so'nggi baytida keladi va u maqta deyiladi; matla — birinchi bayt.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Navoiy «Xamsa» dostonlari qaysi she'riy shaklda yozilgan va unda qofiyalanish qanday?",
+      "options": [
+        "Masnaviy — a-a, b-b, v-v",
+        "Qasida — a-a, b-a, v-a",
+        "Murabba — a-a-a-a, b-b-b-a",
+        "G'azal — a-a, b-a, v-a"
+      ],
+      "answer": 0,
+      "explanation": "Yirik dostonlar masnaviy shaklida yoziladi: har baytning ikki misrasi o'zaro qofiyalanadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda ijodkorlar yashagan davri bo'yicha to'g'ri tartibda berilgan?",
+      "options": [
+        "Yassaviy — Navoiy — Mashrab — Muqimiy",
+        "Navoiy — Yassaviy — Mashrab — Muqimiy",
+        "Yassaviy — Mashrab — Navoiy — Muqimiy",
+        "Yassaviy — Navoiy — Muqimiy — Mashrab"
+      ],
+      "answer": 0,
+      "explanation": "Yassaviy XII asr, Navoiy XV asr, Mashrab XVII asr, Muqimiy XIX asrda yashagan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda misra va undagi san'at to'g'ri moslashtirilgan?",
+      "options": [
+        "«Kecha-kunduz kutdim» — tajnis",
+        "«Yuzing oydek yorug'» — tashbih",
+        "«Qatra-qatra ko'l bo'lur» maqoli — tazod",
+        "«Lola rashkdan kuyib, bag'ri qora» — irsoli masal"
+      ],
+      "answer": 1,
+      "explanation": "-dek bilan o'xshatish tashbihdir; «kecha-kunduz» — tazod, maqol keltirish — irsoli masal, xayoliy sabab — husni ta'lil.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 717,
+  "topicName": "Gapirish: Discussing a newspaper article; Talking about music; Discussing superfans. | Exam success: Discussions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a discussion, you want to disagree with your partner politely. Which phrase is appropriate?",
+      "options": [
+        "You're wrong and that's a silly idea.",
+        "Exactly, I couldn't agree more.",
+        "I see your point, but I'm not sure I agree.",
+        "Let's just change the subject."
+      ],
+      "answer": 2,
+      "explanation": "Muloyim e'tiroz: avval fikrni tan olish, keyin \"but\" bilan rozi emaslikni bildirish.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase do you use to ask your partner for their opinion?",
+      "options": [
+        "What's your take on this?",
+        "Personally, I think that...",
+        "To sum up, ...",
+        "On top of that, ..."
+      ],
+      "answer": 0,
+      "explanation": "\"What's your take on...?\" — sherikning fikrini so'rash; qolganlari o'z fikri, xulosa, qo'shimcha dalil.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase adds another argument to support your point?",
+      "options": [
+        "Having said that, ...",
+        "What do you reckon?",
+        "I take your point.",
+        "What's more, ..."
+      ],
+      "answer": 3,
+      "explanation": "What's more — qo'shimcha dalil; Having said that — qarama-qarshi fikrga o'tish.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are discussing a newspaper article. Which phrase introduces what the article says?",
+      "options": [
+        "In my humble opinion, ...",
+        "According to the article, ...",
+        "Shall we move on?",
+        "I totally disagree."
+      ],
+      "answer": 1,
+      "explanation": "\"According to the article\" — manbadagi ma'lumotni keltirish; qolganlari shaxsiy fikr yoki muloqotni boshqarish.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What kind of music are you into?\nB: ___",
+      "options": [
+        "Yes, I'm really into it, I listen to it every single day.",
+        "I'm really into hip hop, especially clever lyrics.",
+        "I'm into music only on Saturdays.",
+        "I into rock and pop, mostly."
+      ],
+      "answer": 1,
+      "explanation": "\"Be into + janr\" — savolga aniq janr bilan javob; oxirgisida 'am' tushib qolgan.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase shows that you agree only partly?",
+      "options": [
+        "Absolutely.",
+        "No way.",
+        "That's exactly what I think.",
+        "I agree up to a point."
+      ],
+      "answer": 3,
+      "explanation": "Up to a point — qisman rozilik; qolganlari to'liq rozilik yoki to'liq e'tiroz.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Superfans just waste money on merchandise.\nB: ___",
+      "options": [
+        "That may be true for some, but for many it's a harmless hobby.",
+        "Exactly, so for most of them it's a harmless hobby.",
+        "Not at all, because they waste so much money on it.",
+        "Absolutely, and that's why it's a harmless hobby."
+      ],
+      "answer": 0,
+      "explanation": "Qisman tan olib (\"may be true for some\"), \"but\" bilan qarshi dalil — mantiqan izchil; qolganlarida bog'lovchi fikrga zid.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an exam discussion task, which response both gives an opinion and involves your partner?",
+      "options": [
+        "Streaming is cheap. That's all I want to say.",
+        "I don't know anything about streaming.",
+        "Streaming is cheap, but would you say it's fair to artists?",
+        "Can we please talk about something completely different now?"
+      ],
+      "answer": 2,
+      "explanation": "Discussion vazifasida fikr bildirib, sherikka savol bilan murojaat qilish suhbatni davom ettiradi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is used to interrupt someone politely?",
+      "options": [
+        "Let me finish, please!",
+        "Go on, I'm listening.",
+        "Anyway, as I was saying before you started talking...",
+        "Sorry to interrupt, but could I add something?"
+      ],
+      "answer": 3,
+      "explanation": "Muloyim gapni bo'lish — \"Sorry to interrupt, but...\"; 'As I was saying' — bo'linishdan keyin o'z gapiga qaytish.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake in the opinion phrase?",
+      "options": [
+        "In my point of view, it's unfair to artists.",
+        "As far as I'm concerned, it's unfair to artists.",
+        "If you ask me, it's unfair to artists.",
+        "From my point of view, it's unfair to artists."
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri ibora — \"From my point of view\" yoki \"In my view\"; \"In my point of view\" xato.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

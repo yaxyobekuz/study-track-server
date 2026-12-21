@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 615,
+  "topicName": "Money and finance: Managing your money.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of these is a NEED rather than a WANT?",
+      "options": [
+        "paying the rent for your flat",
+        "buying a new games console",
+        "getting designer trainers",
+        "going to a pop concert"
+      ],
+      "answer": 0,
+      "explanation": "Ijara haqi — zarur xarajat (need); qolganlari istaklar (wants).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sara earns £300 a month. Her fixed expenses are £180, and she wants to save 20% of her income. How much is left for other spending?",
+      "options": [
+        "£120",
+        "£90",
+        "£60",
+        "£240"
+      ],
+      "answer": 2,
+      "explanation": "20% × 300 = 60 jamg'arma; 300 − 180 − 60 = £60.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you keep money in a savings account, the bank usually pays you ___.",
+      "options": [
+        "a loan",
+        "interest",
+        "a debt",
+        "a penalty"
+      ],
+      "answer": 1,
+      "explanation": "Jamg'arma hisobidagi pul uchun bank foiz (interest) to'laydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Every month, your expenses are higher than your income. What is the most likely result?",
+      "options": [
+        "You save more money.",
+        "You earn more interest.",
+        "Your budget is balanced.",
+        "You get into debt."
+      ],
+      "answer": 3,
+      "explanation": "Xarajat daromaddan ko'p bo'lsa, qarzga botiladi (get into debt).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the most sensible first step when you make a personal budget?",
+      "options": [
+        "Open a credit card account.",
+        "Write down your income and expenses.",
+        "Buy everything you need at once.",
+        "Ask a friend to lend you money."
+      ],
+      "answer": 1,
+      "explanation": "Byudjet daromad va xarajatlarni yozib chiqishdan boshlanadi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Money that you borrow from a bank and must pay back with interest is a ___.",
+      "options": [
+        "loan",
+        "saving",
+        "receipt",
+        "refund"
+      ],
+      "answer": 0,
+      "explanation": "Bankdan foiz bilan qaytariladigan qarz — loan.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You borrow £1,000 at 10% simple interest per year. How much do you pay back after one year?",
+      "options": [
+        "£1,010",
+        "£1,000",
+        "£1,200",
+        "£1,100"
+      ],
+      "answer": 3,
+      "explanation": "Foiz: 1000 × 10% = 100; jami 1000 + 100 = £1,100.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tom wants headphones that cost £90. He saves £15 a week, but he spends £5 of it on snacks every week. How many weeks will it take him to buy them?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "Haftalik sof jamg'arma 15 − 5 = £10; 90 ÷ 10 = 9 hafta.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice would help MOST to avoid impulse buying?",
+      "options": [
+        "Wait a day before buying unplanned things.",
+        "Always pay by card, not in cash.",
+        "Go shopping when you feel bored.",
+        "Buy things only when they're new."
+      ],
+      "answer": 0,
+      "explanation": "Rejalashtirilmagan xaridni bir kun kechiktirish o'ylamay sotib olishning oldini oladi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Before I signed the phone contract, I read the small print and found out the monthly price would double after six months.\" Why was reading the small print useful?",
+      "options": [
+        "It made the phone cheaper.",
+        "It gave him a free phone.",
+        "It showed a hidden future cost.",
+        "It cancelled the contract."
+      ],
+      "answer": 2,
+      "explanation": "Small print kelajakdagi yashirin xarajatni (narx ikki baravar oshishi) ko'rsatdi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

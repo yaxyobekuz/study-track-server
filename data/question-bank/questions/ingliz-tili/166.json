@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 166,
+  "topicName": "The world of work: Getting work experience.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Work experience is when a student ___.",
+      "options": [
+        "gets a full-time job after leaving school",
+        "studies a subject at university for years",
+        "teaches younger students at their school",
+        "works at a company for a short time"
+      ],
+      "answer": 3,
+      "explanation": "Work experience — o'quvchi kasbni o'rganish uchun qisqa muddat korxonada ishlashi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to do work experience at a vet's. What should you do?",
+      "options": [
+        "Email them to ask if they take students",
+        "Arrive at the vet's and just start working",
+        "Wait for the vet to call your school",
+        "Ask your friends to choose a place for you"
+      ],
+      "answer": 0,
+      "explanation": "Avval tashkilotga murojaat qilib, o'quvchi qabul qilishini so'rash kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the advert: 'Work experience at Green Café. Mon–Fri, 9 am–1 pm, July. You must be friendly and like working with people.' Which student is best for this place?",
+      "options": [
+        "Max: I'm shy and I prefer working alone with computers.",
+        "Ali: I can only work in the evenings and at weekends.",
+        "Lena: I'm sociable and I'm free in the mornings in July.",
+        "Eva: I'm friendly, but I'm on holiday all of July."
+      ],
+      "answer": 2,
+      "explanation": "Lena ham xushmuomala, ham iyul oyida ertalab bo'sh — e'londagi barcha shartlarga mos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an interview for work experience, which is the best answer to 'Why do you want to work here?'",
+      "options": [
+        "Because my mum says I have to do it.",
+        "Because I'm interested in animals and want to be a vet.",
+        "Because I don't want to go to school.",
+        "I don't know. My friend works here."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi javob qiziqish va kasbiy maqsadni ko'rsatadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is a good thing to do at your work experience?",
+      "options": [
+        "Arrive on time and ask questions",
+        "Use your phone when there isn't much work",
+        "Wear your oldest clothes to feel comfortable",
+        "Leave early if the work is a bit boring"
+      ],
+      "answer": 0,
+      "explanation": "O'z vaqtida kelish va tushunmaganni so'rash — mas'uliyatli xodim belgisi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What do you usually put in a CV for work experience?",
+      "options": [
+        "Your friends' names and phone numbers",
+        "Your contact details and skills",
+        "A list of your favourite TV programmes",
+        "Your marks in every test since age six"
+      ],
+      "answer": 1,
+      "explanation": "CVda aloqa ma'lumotlari, ko'nikmalar va qiziqishlar yoziladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Last summer Marta did two weeks of work experience at a newspaper. She didn't write articles, but she helped the journalists and answered the phone. Now she knows she wants to be a journalist.' What did work experience give Marta?",
+      "options": [
+        "A full-time job at the newspaper",
+        "Experience of writing her own articles",
+        "A clearer idea of her future job",
+        "Money to pay for her studies"
+      ],
+      "answer": 2,
+      "explanation": "Matnga ko'ra Marta endi jurnalist bo'lishni aniq biladi; maqola yozmagan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice about getting work experience is NOT good?",
+      "options": [
+        "Ask family and teachers about places.",
+        "Check your email for spelling mistakes.",
+        "Think about which jobs interest you.",
+        "Only apply to one place and then wait."
+      ],
+      "answer": 3,
+      "explanation": "Faqat bitta joyga murojaat qilib kutish imkoniyatni kamaytiradi — bu yomon maslahat.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Dan loves cooking, he doesn't like sitting at a desk, and he is only free in the afternoons.' Which work experience is best for Dan?",
+      "options": [
+        "Office assistant, Mon–Fri, 9 am–12 pm",
+        "Kitchen helper at a school canteen, 1 pm–5 pm",
+        "Hotel receptionist, Mon–Fri, 9 am–1 pm",
+        "Library helper at a computer desk, 1 pm–5 pm"
+      ],
+      "answer": 1,
+      "explanation": "Oshpazlikni yaxshi ko'radi, stolda o'tirmaydi, faqat tushdan keyin bo'sh — faqat B (oshxona yordamchisi, 1–5) mos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the email: 'Dear Mr Brown, I'm a student at Hill School. I'm writing to ask ___ I can do work experience in your shop in June.'",
+      "options": [
+        "that",
+        "what",
+        "if",
+        "because"
+      ],
+      "answer": 2,
+      "explanation": "ask if — 'mumkinmi-yo'qmi' deb so'rash: I'm writing to ask if I can...",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    }
+  ]
+}

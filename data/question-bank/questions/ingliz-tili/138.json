@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 138,
+  "topicName": "Money and finance: Identifying selling techniques.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Why do shops often write £19.99 and not £20?",
+      "options": [
+        "The shop wants to lose some money.",
+        "The price looks lower than it really is.",
+        "It is a special tax for customers.",
+        "Shops are not allowed to use round numbers."
+      ],
+      "answer": 1,
+      "explanation": "£19.99 psixologik jihatdan '19 funt' bo'lib ko'rinadi — arzonroq tuyuladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Buy two, get one free!\" What selling technique is this?",
+      "options": [
+        "A free gift for every visitor",
+        "Slow music to relax customers",
+        "A special offer to make you buy more",
+        "A famous person who appears in the advert"
+      ],
+      "answer": 2,
+      "explanation": "Bu maxsus taklif — xaridorni ko'proq sotib olishga undaydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A famous footballer is wearing the trainers in an advert. What technique is this?",
+      "options": [
+        "Putting sweets near the cash desk",
+        "Using a celebrity to sell a product",
+        "Offering a much lower price for one week only",
+        "Saying the offer ends very soon"
+      ],
+      "answer": 1,
+      "explanation": "Mashhur odamdan foydalanish — celebrity endorsement usuli.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An advert says: \"Offer ends today! Only 3 left!\" Why?",
+      "options": [
+        "To make the price lower tomorrow",
+        "To make customers decide quickly",
+        "To say the product is very old",
+        "To give customers time to compare"
+      ],
+      "answer": 1,
+      "explanation": "'Only 3 left', 'ends today' — shoshiltirish usuli, xaridor o'ylamay qaror qiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why do supermarkets put sweets near the cash desk?",
+      "options": [
+        "The cash desk is the coldest place.",
+        "Sweets are much too heavy for the high shelves.",
+        "People often buy them while they wait to pay.",
+        "Customers can't find sweets anywhere else."
+      ],
+      "answer": 2,
+      "explanation": "Navbatda kutayotgan xaridor rejalashtirmagan narsani sotib oladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best advice for a smart shopper?",
+      "options": [
+        "Choose only the things that famous people use.",
+        "Always buy the biggest pack in the shop.",
+        "Buy it at once when you see 'Last chance!'",
+        "Compare prices in different shops before you buy."
+      ],
+      "answer": 3,
+      "explanation": "Aqlli xaridor sotish usullariga aldanmay, narxlarni solishtiradi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Some shops play slow music. Why?",
+      "options": [
+        "So the shop can close earlier",
+        "So the shop assistants can work much faster",
+        "So customers walk slowly and stay longer",
+        "So customers buy more music CDs"
+      ],
+      "answer": 2,
+      "explanation": "Sekin musiqa xaridorni sekin yurishga va do'konda uzoqroq qolishga undaydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Advert: \"9 out of 10 teenagers love Zing!\" What do we NOT know from this advert?",
+      "options": [
+        "How many teenagers were asked",
+        "The name of the product",
+        "What the teenagers think of Zing",
+        "Which age group is mentioned"
+      ],
+      "answer": 0,
+      "explanation": "Reklamada nechta o'smir so'ralgani aytilmagan (10 ta bo'lishi ham mumkin); shuning uchun raqamga ishonishdan oldin buni bilish kerak.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why are expensive products often at eye level on supermarket shelves?",
+      "options": [
+        "Cheap products are always new.",
+        "All shop assistants are very tall.",
+        "Expensive products are always lighter to carry.",
+        "Customers see and take them more easily."
+      ],
+      "answer": 3,
+      "explanation": "Ko'z darajasidagi mahsulot ko'proq ko'rinadi va ko'proq sotiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Free gift with every pair of jeans!\" What is the real aim of this offer?",
+      "options": [
+        "To make you choose these jeans and not others",
+        "To stop people buying too many jeans",
+        "To pay customers money for shopping",
+        "To give away all the old jeans in the shop quickly"
+      ],
+      "answer": 0,
+      "explanation": "Sovg'a xaridorni aynan shu mahsulotni tanlashga undaydi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

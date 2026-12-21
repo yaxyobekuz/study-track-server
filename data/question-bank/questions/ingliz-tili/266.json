@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 266,
+  "topicName": "Art and culture: Getting the reading habit.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Last year Mia didn't read any books. She was always busy with her phone. Then her teacher gave the class some advice: read for fifteen minutes every day, choose books about things you love, and always carry a book with you. Mia started with a short comic about football. In March she joined the school library, and now she reads on the bus every morning.\"\nWhat was Mia's problem last year?",
+      "options": [
+        "She didn't read any books.",
+        "She didn't like her teacher.",
+        "She read too many comics.",
+        "She couldn't find the school bus."
+      ],
+      "answer": 0,
+      "explanation": "Matnda: \"Last year Mia didn't read any books\" - u kitob o'qimagan.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Last year Mia didn't read any books. She was always busy with her phone. Then her teacher gave the class some advice: read for fifteen minutes every day, choose books about things you love, and always carry a book with you. Mia started with a short comic about football. In March she joined the school library, and now she reads on the bus every morning.\"\nWhich piece of advice did the teacher NOT give?",
+      "options": [
+        "Read for fifteen minutes every day.",
+        "Read only long, serious novels.",
+        "Choose books about things you love.",
+        "Always carry a book with you."
+      ],
+      "answer": 1,
+      "explanation": "O'qituvchi faqat uzun jiddiy romanlarni o'qishni maslahat bermagan; qolgan uchtasi matnda bor.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Last year Mia didn't read any books. She was always busy with her phone. Then her teacher gave the class some advice: read for fifteen minutes every day, choose books about things you love, and always carry a book with you. Mia started with a short comic about football. In March she joined the school library, and now she reads on the bus every morning.\"\nWhich tip did Mia follow when she chose her first book?",
+      "options": [
+        "Read for fifteen minutes every day.",
+        "Always carry a book with you.",
+        "Choose books about things you love.",
+        "Join the library before you read."
+      ],
+      "answer": 2,
+      "explanation": "U futbol haqidagi komiksni tanladi - o'zi yoqtirgan narsa haqida kitob.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a book about the real life of a famous person.",
+      "options": [
+        "novel",
+        "comic",
+        "poem",
+        "biography"
+      ],
+      "answer": 3,
+      "explanation": "biography - mashhur odamning haqiqiy hayoti haqidagi kitob; novel - o'ylab topilgan hikoya.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I don't buy books. I borrow them from the ___.",
+      "options": [
+        "bookshop",
+        "publisher",
+        "library",
+        "author"
+      ],
+      "answer": 2,
+      "explanation": "Kitobni qarzga (borrow) kutubxonadan olamiz; bookshop'da sotib olinadi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom says: \"I never have time to read.\" Which advice helps him most?",
+      "options": [
+        "Buy a bigger bookcase for your bedroom.",
+        "Only read books that your friends hate.",
+        "Watch the film and forget the book.",
+        "Read for ten minutes on the bus or before bed."
+      ],
+      "answer": 3,
+      "explanation": "Vaqt yo'q muammosiga eng mos yechim - qisqa bo'sh vaqtlarda oz-ozdan o'qish.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct question.\n\"___ the book you borrowed last week?\" - \"Yes, I loved it!\"",
+      "options": [
+        "Did you enjoy",
+        "Do you enjoyed",
+        "Were you enjoy",
+        "Did you enjoyed"
+      ],
+      "answer": 0,
+      "explanation": "Past simple savol: Did + ega + fe'lning 1-shakli (enjoy).",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While Mia ___ to school on the bus, she finished her first novel.",
+      "options": [
+        "is travelling",
+        "was travelling",
+        "travels",
+        "were travelling"
+      ],
+      "answer": 1,
+      "explanation": "Fon harakati o'tgan zamonda: past continuous, ega 'she' - was travelling.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Ben's reading diary. Week 1: I tried a long fantasy novel, but I stopped after 20 pages - it was boring for me. Week 2: I chose a book of short stories about sport. I finished it in five days!\"\nWhat can we conclude about Ben?",
+      "options": [
+        "He finished the fantasy novel in Week 2.",
+        "He thinks short stories are always boring.",
+        "He read twenty books in two weeks.",
+        "He reads more when the topic interests him."
+      ],
+      "answer": 3,
+      "explanation": "Zerikarli romanni tashladi, sport haqidagi kitobni 5 kunda tugatdi - qiziqarli mavzu ko'proq o'qitadi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best advice for getting the reading habit?",
+      "options": [
+        "Read only when a teacher gives you homework.",
+        "Stop reading if you don't finish a book in a day.",
+        "Keep a book in your bag and read while you wait.",
+        "Start with the longest book in the library."
+      ],
+      "answer": 2,
+      "explanation": "Kitobni doim yonda olib yurish - o'qish odatini shakllantirishning amaliy usuli.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

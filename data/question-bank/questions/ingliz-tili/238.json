@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 238,
+  "topicName": "Physical well-being: Designing a fitness programme.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "After his run, Tom does five minutes of slow exercises to help his body relax. This is called a ___.",
+      "options": [
+        "warm-up",
+        "workout",
+        "match",
+        "cool-down"
+      ],
+      "answer": 3,
+      "explanation": "Mashg'ulotdan keyin tanani tinchlantiruvchi mashq — cool-down; warm-up boshida bajariladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which activity mainly improves flexibility?",
+      "options": [
+        "stretching",
+        "weightlifting",
+        "running",
+        "cycling"
+      ],
+      "answer": 0,
+      "explanation": "Egiluvchanlikni (flexibility) cho'zilish mashqlari — stretching rivojlantiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best example of aerobic (cardio) exercise?",
+      "options": [
+        "stretching your arms",
+        "jogging for 30 minutes",
+        "lifting a heavy weight once",
+        "sitting and breathing deeply"
+      ],
+      "answer": 1,
+      "explanation": "Aerob mashq — yurak urishini uzoq vaqt oshiradigan harakat, masalan 30 daqiqa yugurish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ali wants stronger arms and shoulders. Which exercise should he add to his programme?",
+      "options": [
+        "skipping",
+        "walking",
+        "push-ups",
+        "jogging"
+      ],
+      "answer": 2,
+      "explanation": "Push-ups qo'l va yelka mushaklarini kuchaytiradi; qolganlari asosan oyoq va yurak uchun.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why is a rest day important in a fitness programme?",
+      "options": [
+        "Muscles need time to recover.",
+        "You can eat a lot more sweets.",
+        "Exercise is bad for your body.",
+        "It makes the programme longer."
+      ],
+      "answer": 0,
+      "explanation": "Dam olish kunida mushaklar tiklanadi — bu dasturning muhim qismi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the most realistic goal for a beginner.",
+      "options": [
+        "Run a marathon at the end of next week.",
+        "Walk for 20 minutes three times a week.",
+        "Train for four hours every single day.",
+        "Lose ten kilos in seven days."
+      ],
+      "answer": 1,
+      "explanation": "Boshlovchi uchun maqsad real va bosqichma-bosqich bo'lishi kerak: haftasiga 3 marta 20 daqiqa yurish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Dan's week: Mon – running, Tue – weights, Wed – rest, Thu – running, Fri – weights, Sat – football, Sun – rest. Which type of exercise is MISSING?",
+      "options": [
+        "cardio",
+        "strength",
+        "a rest day",
+        "flexibility"
+      ],
+      "answer": 3,
+      "explanation": "Cardio (running, football), kuch (weights) va dam olish bor; stretching/yoga yo'q — flexibility yetishmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sara's programme: running for 60 minutes every day, Monday to Sunday. What is the main problem?",
+      "options": [
+        "It is much too short for her.",
+        "It has too many different activities.",
+        "It doesn't include any cardio.",
+        "It has no rest days and no variety."
+      ],
+      "answer": 3,
+      "explanation": "Har kuni bir xil mashq — dam olish kuni ham, xilma-xillik ham yo'q.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which week is the MOST balanced?",
+      "options": [
+        "7 days of weightlifting and no rest",
+        "2 days cardio, 2 days strength, 1 day stretching, 2 rest days",
+        "5 days of running, no stretching, no rest",
+        "1 day of yoga and 6 rest days"
+      ],
+      "answer": 1,
+      "explanation": "Muvozanatli dastur cardio, kuch, egiluvchanlik mashqlari va dam olishni birga o'z ichiga oladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives GOOD advice for a fitness programme?",
+      "options": [
+        "You don't have to stop when you feel pain.",
+        "You mustn't warm up before you start running.",
+        "You must drink water before, during and after exercise.",
+        "You have to exercise hard when you are ill."
+      ],
+      "answer": 2,
+      "explanation": "Suv ichish — to'g'ri maslahat; qolganlari (qizishsiz, og'riqda, kasallikda mashq) zararli.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Life skills)"
+    }
+  ]
+}

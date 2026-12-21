@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 416,
+  "topicName": "Grammatika: be going to and will; will, may, might.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Look at those black clouds! It ___ rain.",
+      "options": [
+        "will probably not",
+        "is raining to",
+        "might to",
+        "is going to"
+      ],
+      "answer": 3,
+      "explanation": "Dalilga (qora bulutlar) asoslangan bashorat — be going to.",
+      "source": "Gateway 2nd ed. B1 SB p.72"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: The phone's ringing, and I'm in the shower!\nB: Don't worry. I ___ answer it.",
+      "options": [
+        "'ll",
+        "have answered",
+        "answer",
+        "might to"
+      ],
+      "answer": 0,
+      "explanation": "Gapirish paytida qabul qilingan qaror — will ('ll).",
+      "source": "Gateway 2nd ed. B1 SB p.72"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We've already bought the train tickets. We ___ visit the mountains in July.",
+      "options": [
+        "is going to",
+        "are going to",
+        "might",
+        "may not"
+      ],
+      "answer": 1,
+      "explanation": "Oldindan qilingan reja/niyat — be going to.",
+      "source": "Gateway 2nd ed. B1 SB p.72"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct word order: \"I'm sorry, but I ___ at the party on Saturday.\"",
+      "options": [
+        "won't definitely be",
+        "won't be definitely to",
+        "definitely don't be",
+        "definitely won't be"
+      ],
+      "answer": 3,
+      "explanation": "Grammatika qoidasi: definitely/probably \"will\" dan keyin, lekin \"won't\" dan oldin turadi.",
+      "source": "Gateway 2nd ed. B1 SB p.80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'm not sure yet, but we ___ go to the lake this weekend.",
+      "options": [
+        "will definitely",
+        "are definitely going to",
+        "might",
+        "definitely"
+      ],
+      "answer": 2,
+      "explanation": "Ishonch taxminan 50% — may/might.",
+      "source": "Gateway 2nd ed. B1 SB p.80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "It may not be easy to find a solution.",
+        "It mays be easy to find a solution.",
+        "It may to be easy to find a solution.",
+        "It might not to be easy to find a solution."
+      ],
+      "answer": 0,
+      "explanation": "May/might + to'siz fe'l; uchinchi shaxsda -s qo'shilmaydi; inkor — may not + verb.",
+      "source": "Gateway 2nd ed. B1 SB p.80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the same meaning as \"It's possible that the ice caps will melt\"?",
+      "options": [
+        "The ice caps will definitely melt.",
+        "The ice caps definitely won't melt.",
+        "The ice caps are melting now.",
+        "The ice caps may melt."
+      ],
+      "answer": 3,
+      "explanation": "\"It's possible that\" taxminan 50% ishonch — may bilan bir xil.",
+      "source": "Gateway 2nd ed. B1 SB p.72"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "I've decided that I'm going to study biology at university.",
+        "Sorry, I can't come on Saturday because I'll visit my grandparents — we planned it weeks ago.",
+        "You look tired. I'll carry your bag for you.",
+        "I don't think the weather will be much worse next year."
+      ],
+      "answer": 1,
+      "explanation": "Oldindan rejalashtirilgan ish uchun \"will\" emas, \"I'm going to visit\" kerak.",
+      "source": "Gateway 2nd ed. B1 SB p.81"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence shows that the speaker is only about 50% sure?",
+      "options": [
+        "There will definitely be more floods.",
+        "There will probably be more floods.",
+        "Perhaps there will be more floods.",
+        "There definitely won't be more floods."
+      ],
+      "answer": 2,
+      "explanation": "Perhaps va it's possible that — taxminan 50%; probably 70–80%, definitely deyarli 100%.",
+      "source": "Gateway 2nd ed. B1 SB p.80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I think robots ___ most of the boring jobs in the future.",
+      "options": [
+        "do",
+        "will do",
+        "did",
+        "are doing"
+      ],
+      "answer": 1,
+      "explanation": "\"I think\" bilan umumiy bashorat — will + verb.",
+      "source": "Gateway 2nd ed. B1 SB p.72"
+    }
+  ]
+}

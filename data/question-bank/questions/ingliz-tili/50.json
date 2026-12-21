@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 50,
+  "topicName": "Ovqat va restoranda buyurtma",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Waiter: Are you ready to order?\nCustomer: Yes. ___ the chicken soup, please.",
+      "options": [
+        "I like",
+        "I'm like",
+        "I'd like",
+        "I'd liking"
+      ],
+      "answer": 2,
+      "explanation": "Buyurtma berishda muloyim shakl I'd like (= I would like) ishlatiladi; I like — umumiy yoqtirish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On a menu, the soup or salad that you eat BEFORE the main course is called a ___.",
+      "options": [
+        "starter",
+        "dessert",
+        "main course",
+        "bill"
+      ],
+      "answer": 0,
+      "explanation": "Asosiy taomdan oldingi yengil taom — starter; dessert esa oxirida yeyiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Waiter: What would you like for dessert?\nCustomer: ___",
+      "options": [
+        "Steak and chips, please.",
+        "Mineral water, please.",
+        "Tomato soup, please.",
+        "Ice cream, please."
+      ],
+      "answer": 3,
+      "explanation": "Dessert — shirinlik (ice cream); steak asosiy taom, soup — starter, water — ichimlik.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Customer: Can we have the ___, please? We want to pay now.",
+      "options": [
+        "menu",
+        "bill",
+        "starter",
+        "table"
+      ],
+      "answer": 1,
+      "explanation": "To'lov uchun hisob so'raladi — the bill.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You see this sign on a restaurant door: CLOSED ON MONDAYS. What does it mean?",
+      "options": [
+        "It opens only on Mondays.",
+        "You can't eat there on Mondays.",
+        "It closes early on Mondays.",
+        "It is closed every day but Sunday."
+      ],
+      "answer": 1,
+      "explanation": "Closed on Mondays — dushanba kunlari restoran ishlamaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Waiter: Would you like something to drink?\nCustomer: ___",
+      "options": [
+        "Yes, I like drink.",
+        "No, I'd like a drink.",
+        "Yes, I drinking water.",
+        "Yes, an orange juice, please."
+      ],
+      "answer": 3,
+      "explanation": "Taklifga javob: Yes, + nima xohlashi + please; boshqa variantlarda grammatik yoki mantiqiy xato bor.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Waiter: ___\nCustomer: The steak, please. And a green salad.",
+      "options": [
+        "And for your main course?",
+        "Do you like steak?",
+        "How is your steak?",
+        "Would you like a dessert?"
+      ],
+      "answer": 0,
+      "explanation": "Mijoz asosiy taom (steak) aytmoqda, demak ofitsiant main course haqida so'ragan; Do you like...? ga Yes/No bilan javob beriladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list has ONLY drinks?",
+      "options": [
+        "tea, cheese, orange juice",
+        "milk, coffee, bread",
+        "tea, coffee, mineral water",
+        "water, soup, lemonade"
+      ],
+      "answer": 2,
+      "explanation": "Cheese, bread, soup — ovqat; faqat tea, coffee, mineral water ichimlik.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At a restaurant entrance you see the sign PLEASE WAIT TO BE SEATED. What does it mean?",
+      "options": [
+        "Sit down at any free table.",
+        "Wait outside until it opens.",
+        "Pay first, then sit down.",
+        "A waiter will show you to a table."
+      ],
+      "answer": 3,
+      "explanation": "Wait to be seated — o'zingiz joy tanlamaysiz, ofitsiant sizni stolga olib boradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Customer: I'd like a ___ of tomato soup and two ___ of bread, please.",
+      "options": [
+        "bowl / slices",
+        "glass / cups",
+        "bottle / bowls",
+        "slice / glasses"
+      ],
+      "answer": 0,
+      "explanation": "Sho'rva kosada beriladi (a bowl of soup), non bo'lak-bo'lak (slices of bread).",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

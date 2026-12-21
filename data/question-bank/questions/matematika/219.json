@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 219,
+  "topicName": "Uchburchaklar o'xshashligi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AC ga parallel to'g'ri chiziq AB ni M nuqtada, BC ni N nuqtada kesadi. BM = 4, MA = 6, AC = 15. MN ni toping.",
+      "options": [
+        "10",
+        "9",
+        "6",
+        "7,5"
+      ],
+      "answer": 2,
+      "explanation": "MBN ~ ABC, o'xshashlik koeffitsiyenti BM/BA = 4/10, demak MN = 15 · 0,4 = 6.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki o'xshash uchburchakning perimetrlari 12 va 18 ga teng. Kichik uchburchak yuzi 20 bo'lsa, kattasining yuzini toping.",
+      "options": [
+        "45",
+        "30",
+        "40",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Perimetrlar nisbati k = 3/2, yuzlar nisbati k² = 9/4: 20 · 9/4 = 45.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakda to'g'ri burchak uchidan tushirilgan balandlik gipotenuzani 4 va 9 ga teng kesmalarga ajratadi. Katta katetni toping.",
+      "options": [
+        "2√13",
+        "√65",
+        "6",
+        "3√13"
+      ],
+      "answer": 3,
+      "explanation": "O'xshash uchburchaklardan katet² = gipotenuza · proyeksiya: b² = 13 · 9 = 117, b = 3√13.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning 10 ga teng asosiga parallel to'g'ri chiziq uni yuzlari teng ikki qismga ajratadi. Bu to'g'ri chiziqning uchburchak ichidagi kesmasi uzunligini toping.",
+      "options": [
+        "5",
+        "5√2",
+        "5√3",
+        "2√5"
+      ],
+      "answer": 1,
+      "explanation": "Kesilgan uchburchak berilganiga o'xshash va yuzi yarmiga teng: k² = 1/2, k = 1/√2, kesma 10/√2 = 5√2.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tomonlari 4, 6 va 8 ga teng. Unga o'xshash uchburchakning eng katta tomoni 12 ga teng. Ikkinchi uchburchak perimetrini toping.",
+      "options": [
+        "27",
+        "18",
+        "24",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "O'xshashlik koeffitsiyenti 12/8 = 1,5; perimetr 18 · 1,5 = 27.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asosi 12 ga, balandligi 8 ga teng uchburchakka kvadrat shunday ichki chizilganki, uning bir tomoni uchburchak asosida, qolgan ikki uchi yon tomonlarda yotadi. Kvadrat tomonini toping.",
+      "options": [
+        "4",
+        "5",
+        "4,8",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Kvadratning yuqori tomoni kesib olgan uchburchak berilganiga o'xshash: x/12 = (8 − x)/8, bundan 20x = 96, x = 4,8.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakning AC tomonida D nuqta shunday olinganki, ∠ABD = ∠ACB. AB = 6, AC = 9 bo'lsa, DC ni toping.",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "ABD ~ ACB (∠A umumiy, ∠ABD = ∠ACB): AD/AB = AB/AC, AD = 36/9 = 4, DC = 9 − 4 = 5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'yi 1,6 m bo'lgan odamning soyasi 2 m, xuddi shu paytda daraxtning soyasi 15 m. Daraxt balandligini toping.",
+      "options": [
+        "9,6 m",
+        "12 m",
+        "18,75 m",
+        "13,6 m"
+      ],
+      "answer": 1,
+      "explanation": "Odam va daraxt soyalari bilan o'xshash to'g'ri burchakli uchburchaklar hosil qiladi: h = 1,6 · 15/2 = 12 m.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda BC ga parallel MN to'g'ri chiziq o'tkazilgan (M ∈ AB, N ∈ AC), AM : MB = 2 : 3. ABC uchburchak yuzi 50 bo'lsa, MNCB to'rtburchak yuzini toping.",
+      "options": [
+        "42",
+        "8",
+        "30",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "AMN ~ ABC, k = 2/5, S(AMN) = 50 · 4/25 = 8; S(MNCB) = 50 − 8 = 42.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC to'g'ri burchakli uchburchakda ∠C = 90°, AC = 6, BC = 8. AB gipotenuzaning o'rtasi M dan AB ga o'tkazilgan perpendikulyar BC ni K nuqtada kesadi. BK ni toping.",
+      "options": [
+        "15/4",
+        "5",
+        "25/4",
+        "20/3"
+      ],
+      "answer": 2,
+      "explanation": "BMK ~ BCA (∠B umumiy, ikkalasi to'g'ri burchakli): BK/BA = BM/BC, BK = 10 · 5/8 = 25/4.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

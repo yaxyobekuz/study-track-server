@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 533,
+  "topicName": "Erica Meltzer Reading: Ch 5 Command of Evidence - Textual Support",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ecologist Dana Kim hypothesizes that urban songbirds sing at a higher pitch than rural songbirds of the same species because higher-pitched songs are easier to hear over low-frequency traffic noise.\n\nWhich finding, if true, would most directly support Kim's hypothesis?",
+      "options": [
+        "Within the city, birds near busy roads sing at higher pitches than birds of the same species in quiet parks.",
+        "Rural songbirds of the species sing more often in the morning than in the evening.",
+        "Urban songbirds of the species defend larger and more crowded territories than rural songbirds of the species do.",
+        "Traffic noise in the city is loudest during the morning and evening rush hours."
+      ],
+      "answer": 0,
+      "explanation": "Gipoteza sababi — transport shovqini. Shahar ichida shovqinli yo'l yonidagi qushlarning ovozi balandroq bo'lishi aynan shu bog'liqlikni ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A school district claims that its new after-school tutoring program caused last year's rise in students' math scores.\n\nWhich finding, if true, would most directly weaken the district's claim?",
+      "options": [
+        "Students who attended the tutoring sessions said that they enjoyed them.",
+        "The program offered sessions both before and after regular school hours.",
+        "Math scores rose by the same amount in nearby districts that did not offer any such program.",
+        "The district's average math scores were noticeably lower two years ago than they are at present."
+      ],
+      "answer": 2,
+      "explanation": "Dastur bo'lmagan tumanlarda ham ball xuddi shunday oshgan bo'lsa, o'sish sababi dastur emasligi ehtimoli kuchayadi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a short story, the narrator's sister is described as someone who notices small details that others overlook.\n\nWhich quotation from the story most effectively illustrates this claim?",
+      "options": [
+        "\"She had waited all summer for the ship to arrive, and now she could hardly breathe.\"",
+        "\"While the others admired the ship, she counted the patches on its sails and saw that one was newer.\"",
+        "\"The harbor was crowded, and the cries of the gulls drowned out every other voice.\"",
+        "\"Her brother laughed and told her that the ship would sail away again by morning.\""
+      ],
+      "answer": 1,
+      "explanation": "Boshqalar kemaga mahliyo bo'lganda u yamoqlarni sanab, bittasi yangiligini ko'radi — mayda tafsilotni payqash aynan shu.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A team of marine biologists proposes that a certain coral species survives heat waves better when it hosts a particular type of symbiotic algae, called Type D.\n\nWhich finding, if true, would most directly support the team's proposal?",
+      "options": [
+        "Type D algae are found in a greater number of ocean regions than other types of algae.",
+        "Colonies of the coral species grow faster in cool water than in warm water.",
+        "Heat waves strong enough to cause coral bleaching have become noticeably more frequent in the region over the past decade.",
+        "During a heat wave, colonies hosting Type D algae bleached less than colonies of the same species hosting other algae."
+      ],
+      "answer": 3,
+      "explanation": "Bir turdagi koloniyalarni issiqlik paytida solishtirish: Type D bilan kamroq oqarish — gipotezani bevosita qo'llab-quvvatlaydi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student claims that the public libraries built in a town in the 1890s resulted mainly from local demand rather than from the generosity of outside donors.\n\nWhich finding, if true, would most directly support the student's claim?",
+      "options": [
+        "A wealthy outside donor paid for the construction of public libraries in several other nearby towns during the 1890s.",
+        "The libraries' book collections grew rapidly in the decade after they opened.",
+        "Many of the town's residents had learned to read in local schools.",
+        "Town records show that residents voted to fund the libraries with local taxes before any outside gift was offered."
+      ],
+      "answer": 3,
+      "explanation": "Tashqi xayriya taklif qilinishidan oldin aholi soliq bilan moliyalashga ovoz bergan — mahalliy talabning bevosita dalili.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the poem \"Winter Orchard,\" the speaker expresses hope that the bare trees will bloom again.\n\nWhich quotation from the poem most effectively illustrates this claim?",
+      "options": [
+        "\"The orchard stands in silent rows, / its branches black against the snow.\"",
+        "\"Beneath the frost, the branches hold / the folded green that spring will free.\"",
+        "\"I walked here once in summer light / and picked the apples one by one.\"",
+        "\"The wind moves through the empty field / and carries off the last dry leaf.\""
+      ],
+      "answer": 1,
+      "explanation": "\"Spring will free\" kelajakdagi gullashga umidni bildiradi; boshqa satrlar faqat qish manzarasi yoki o'tmish xotirasi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Researchers hypothesize that bilingual children outperform monolingual children on tasks that require switching attention, because regularly managing two languages trains this skill.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+      "options": [
+        "Bilingual and monolingual children score equally well on vocabulary tests in the language they share.",
+        "Monolingual children who have taken several years of music lessons also score well on tasks that require switching attention.",
+        "Among bilingual children, those who switch between their languages most often score highest on attention-switching tasks.",
+        "Bilingual children begin speaking at about the same age as monolingual children do."
+      ],
+      "answer": 2,
+      "explanation": "Gipoteza mexanizmi — tillarni almashtirish mashqi. Ko'proq almashtiradiganlar yaxshiroq natija ko'rsatsa, aynan shu mexanizm tasdiqlanadi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Archaeologists claim that a settlement in the region was abandoned around 900 CE because of a prolonged drought.\n\nWhich finding, if true, would most directly weaken the archaeologists' claim?",
+      "options": [
+        "Lake sediment cores from the region show normal rainfall levels throughout the 800s and 900s CE.",
+        "Pottery from the site closely resembles pottery from a settlement fifty miles away.",
+        "The settlement's population appears to have grown steadily during the 700s CE.",
+        "Several other settlements in the region were also abandoned during the 900s CE."
+      ],
+      "answer": 0,
+      "explanation": "Yog'ingarchilik o'sha davrda me'yorda bo'lgan bo'lsa, qurg'oqchilik bo'lmagan — da'vo bevosita zaiflashadi. Boshqa aholi punktlari ham tashlab ketilgani esa aksincha da'voni qo'llashi mumkin.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A city official claims that the new downtown bike lanes reduced overall car traffic, rather than simply pushing cars onto other streets.\n\nWhich finding, if true, would most strongly support the official's claim?",
+      "options": [
+        "Car counts fell on the streets with new bike lanes but rose on the parallel streets nearby.",
+        "The number of cyclists using the new lanes doubled within the first year.",
+        "Surveys show that most downtown residents approve of the new bike lanes.",
+        "Car counts fell both on the streets with new bike lanes and on the parallel streets nearby."
+      ],
+      "answer": 3,
+      "explanation": "Mashinalar boshqa ko'chalarga o'tmaganini ko'rsatish uchun parallel ko'chalarda ham kamayish kerak; parallel ko'chalarda o'sish esa aksincha \"surilish\" ni ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a memoir, the author describes feeling both admiration and resentment toward her older sister, Clara.\n\nWhich quotation from the memoir most effectively illustrates this claim?",
+      "options": [
+        "\"Clara won every prize that year, and our parents framed each of her certificates.\"",
+        "\"I admired Clara more than anyone I knew, and I followed her everywhere she went.\"",
+        "\"Clara won every prize with an ease I admired, though I never quite forgave her for making it look so simple.\"",
+        "\"Clara's endless prizes left me bitter and jealous, and for most of those years I avoided her whenever I could.\""
+      ],
+      "answer": 2,
+      "explanation": "Da'vo ikki qismli: ham hayrat (admired), ham xafalik (never forgave). Faqat \"admired ... never quite forgave\" iqtibosi ikkalasini birga beradi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    }
+  ]
+}

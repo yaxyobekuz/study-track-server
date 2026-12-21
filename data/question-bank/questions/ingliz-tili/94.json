@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 94,
+  "topicName": "Grammatika: Present simple – affirmative; Present simple – negative; yes/no questions and short answers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My sister ___ to school by bus.",
+      "options": [
+        "go",
+        "gos",
+        "goes",
+        "going"
+      ],
+      "answer": 2,
+      "explanation": "He/she/it bilan present simple fe'liga -es qo'shiladi: go → goes.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ TV in the morning.",
+      "options": [
+        "don't watch",
+        "doesn't watch",
+        "not watch",
+        "don't watches"
+      ],
+      "answer": 0,
+      "explanation": "\"We\" bilan inkor: don't + fe'lning asosiy shakli.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ your dad work in a bank?\nB: Yes, he ___.",
+      "options": [
+        "Do / does",
+        "Does / do",
+        "Is / is",
+        "Does / does"
+      ],
+      "answer": 3,
+      "explanation": "He bilan so'roq va qisqa javob \"does\" orqali: Does ...? – Yes, he does.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ you walk to school?\nB: No, I ___. I take the bus.",
+      "options": [
+        "Does / doesn't",
+        "Do / don't",
+        "Are / don't",
+        "Do / am not"
+      ],
+      "answer": 1,
+      "explanation": "\"You\" bilan so'roq: Do you ...? Qisqa inkor javob: No, I don't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom ___ football, but he ___ basketball.",
+      "options": [
+        "play / don't play",
+        "plays / doesn't play",
+        "plays / don't plays",
+        "play / doesn't plays"
+      ],
+      "answer": 1,
+      "explanation": "Tom (he): tasdiqda plays, inkorda doesn't + asosiy fe'l (play).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do your friends like rock music?\nB: No, ___.",
+      "options": [
+        "they doesn't",
+        "they not",
+        "don't they",
+        "they don't"
+      ],
+      "answer": 3,
+      "explanation": "\"They\" bilan qisqa inkor javob: No, they don't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She doesn't like cats.",
+        "She don't like cats.",
+        "She doesn't likes cats.",
+        "She not likes cats."
+      ],
+      "answer": 0,
+      "explanation": "Inkorda doesn't dan keyin fe'l -s olmaydi: doesn't like.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has correct spelling?",
+      "options": [
+        "My brother studys, watchs TV and plays games.",
+        "My brother studies, watchs TV and plaies games.",
+        "My brother studies, watches TV and plays games.",
+        "My brother studys, watches TV and plaies games."
+      ],
+      "answer": 2,
+      "explanation": "Undosh+y → -ies (studies), -ch → -es (watches), unli+y → -s (plays).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "My cousin lives in Samarkand.",
+        "Do you and Aziz go to the same school?",
+        "Our cat doesn't eat fish.",
+        "My parents doesn't work at weekends."
+      ],
+      "answer": 3,
+      "explanation": "\"Parents\" ko'plik (they), shuning uchun don't: My parents don't work.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Laylo has breakfast at 7.\" Which is the correct negative sentence?",
+      "options": [
+        "Laylo doesn't have breakfast at 7.",
+        "Laylo doesn't has breakfast at 7.",
+        "Laylo don't have breakfast at 7.",
+        "Laylo isn't have breakfast at 7."
+      ],
+      "answer": 0,
+      "explanation": "Inkor: doesn't + asosiy shakl \"have\" (has emas).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

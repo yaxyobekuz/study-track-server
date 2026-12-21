@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 30,
+  "topicName": "Xona va mebel; There is/are",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In my flat there ___ a bathroom, but there ___ a dining room.",
+      "options": [
+        "are / aren't",
+        "is / isn't",
+        "is / aren't",
+        "are / isn't"
+      ],
+      "answer": 1,
+      "explanation": "'a bathroom' va 'a dining room' birlik: there is / there isn't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ any armchairs in my room, but there ___ a big sofa.",
+      "options": [
+        "aren't / is",
+        "isn't / are",
+        "aren't / are",
+        "isn't / is"
+      ],
+      "answer": 0,
+      "explanation": "'any armchairs' ko'plik: there aren't; 'a big sofa' birlik: there is.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which room do you usually find a cooker and a fridge?",
+      "options": [
+        "in the bedroom",
+        "in the bathroom",
+        "in the kitchen",
+        "in the hall"
+      ],
+      "answer": 2,
+      "explanation": "Plita (cooker) va muzlatkich (fridge) oshxonada (kitchen) bo'ladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ a TV in your bedroom? B: No, there isn't.",
+      "options": [
+        "There is",
+        "Are there",
+        "Is it",
+        "Is there"
+      ],
+      "answer": 3,
+      "explanation": "Birlik ot haqida so'roq: Is there a ...? — javob 'there isn't' ham shunga mos.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Are there any chairs in the kitchen? B: Yes, ___.",
+      "options": [
+        "there is",
+        "there are",
+        "they are",
+        "it is"
+      ],
+      "answer": 1,
+      "explanation": "'Are there ...?' so'roqqa qisqa javob: Yes, there are.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which item is NOT usually in a bathroom?",
+      "options": [
+        "shower",
+        "toilet",
+        "cooker",
+        "bath"
+      ],
+      "answer": 2,
+      "explanation": "Cooker (plita) oshxona jihozi; shower, toilet, bath — hammom jihozlari.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "There's three bedroom in our flat.",
+        "There are three bedrooms in our flat.",
+        "There are three bedroom in our flat.",
+        "There is three bedrooms in our flat."
+      ],
+      "answer": 1,
+      "explanation": "Ko'plik: there are + ko'plikdagi ot (three bedrooms); boshqalarida fe'l yoki ot shakli xato.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"In my living room there is a sofa, there are two armchairs and there are a TV.\"",
+      "options": [
+        "there is a sofa",
+        "there are two armchairs",
+        "there are a TV",
+        "in my living room"
+      ],
+      "answer": 2,
+      "explanation": "'a TV' birlik, shuning uchun 'there is a TV' bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"My flat is small. There's a living room with a sofa, but there isn't a dining room, so we eat in the kitchen. There are two bedrooms and a bathroom.\" Which is TRUE?",
+      "options": [
+        "There are two living rooms.",
+        "There is one bedroom.",
+        "They eat in the living room.",
+        "There isn't a dining room."
+      ],
+      "answer": 3,
+      "explanation": "Matnda 'there isn't a dining room, so we eat in the kitchen' deyilgan; yotoqxona ikkita.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: How many bedrooms ___? B: ___ three.",
+      "options": [
+        "are there / There are",
+        "is there / There is",
+        "there are / Are there",
+        "are there / They are"
+      ],
+      "answer": 0,
+      "explanation": "So'roq: How many + ko'plik ot + are there?; javob: There are three.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

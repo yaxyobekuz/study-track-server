@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 516,
+  "topicName": "Grammatika: Present perfect continuous. | Exam success: Multiple-choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"I'm exhausted because I ___ the flat all morning.\"",
+      "options": [
+        "am cleaning",
+        "have been clean",
+        "had been cleaned",
+        "have been cleaning"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi natija (charchoq) bilan bog'liq, yaqinda davom etgan harakat — present perfect continuous.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You're still at the bus stop! How long ___?\"",
+      "options": [
+        "have you been waiting",
+        "are you waiting",
+        "do you wait",
+        "you have been waiting"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgacha davom etayotgan harakat davomiyligi: How long have you been + -ing; savolda so'z tartibi almashadi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Your hands are covered in paint! What ___?\"",
+      "options": [
+        "you have been doing",
+        "have you been doing",
+        "have you been do",
+        "had you been doing"
+      ],
+      "answer": 1,
+      "explanation": "Ko'rinib turgan natija (bo'yoq) yaqinda davom etgan harakatdan — present perfect continuous savoli.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I ___ Anna since we were at primary school.\"",
+      "options": [
+        "have been knowing",
+        "am knowing",
+        "have known",
+        "know"
+      ],
+      "answer": 2,
+      "explanation": "\"Know\" holat fe'li, continuous shaklda ishlatilmaydi; since bilan present perfect simple.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence shows that the action is COMPLETED?",
+      "options": [
+        "I've been reading the book you lent me.",
+        "I've been reading it since Monday evening.",
+        "I've read the book you lent me — here it is.",
+        "I'm reading the book you lent me now."
+      ],
+      "answer": 2,
+      "explanation": "Present perfect simple natija va tugallanganlikni, continuous esa davom etayotgan jarayonni bildiradi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"She's been learning Japanese ___ she moved to Osaka.\"",
+      "options": [
+        "for",
+        "ago",
+        "yet",
+        "since"
+      ],
+      "answer": 3,
+      "explanation": "Boshlanish nuqtasi (she moved…) dan beri — \"since\".",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"It ___ all day, and now the streets are flooded.\"",
+      "options": [
+        "has been raining",
+        "is raining",
+        "rains",
+        "was rain"
+      ],
+      "answer": 0,
+      "explanation": "Kun bo'yi davom etgan va hozirgi natijaga (suv bosgan) olib kelgan harakat.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Multiple-choice cloze: \"City life can be stressful, so many families have been ___ to the countryside in search of a quieter life.\"",
+      "options": [
+        "leaving",
+        "moving",
+        "staying",
+        "living"
+      ],
+      "answer": 1,
+      "explanation": "\"Move to\" — biror joyga ko'chib o'tmoq; \"leave\", \"stay\", \"live\" \"to\" bilan bu ma'noda kelmaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Multiple-choice cloze: \"We have been looking ___ a new flat for months, but everything is too expensive.\"",
+      "options": [
+        "for",
+        "after",
+        "at",
+        "up"
+      ],
+      "answer": 0,
+      "explanation": "\"Look for\" — qidirmoq; \"look after\" — g'amxo'rlik qilmoq, \"look up\" — lug'atdan qidirmoq.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Multiple-choice cloze: \"The population of the city ___ been growing steadily since 2000.\"",
+      "options": [
+        "have",
+        "has",
+        "is",
+        "was"
+      ],
+      "answer": 1,
+      "explanation": "Ega birlikda (the population) — has been + -ing.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

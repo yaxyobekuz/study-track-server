@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 843,
+  "topicName": "Yozish: An article – describing a place; Resolving conflict. | Exam success: Articles.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best word to complete the sentence from an article about a town.\n\"The old quarter is ______ in history: some of its houses date back to the 12th century.\"",
+      "options": [
+        "steeped",
+        "renowned",
+        "bustling",
+        "thriving"
+      ],
+      "answer": 0,
+      "explanation": "\"Steeped in history\" — tarixga boy degan turg'un birikma; \"renowned\" esa \"for\" bilan ishlatiladi (renowned for).",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student describes her city: \"New suburbs have spread out in every direction with no real plan, so the city now covers a huge area.\" Which adjective from the lesson best sums up this description?",
+      "options": [
+        "well-connected",
+        "sprawling",
+        "bustling",
+        "cosmopolitan"
+      ],
+      "answer": 1,
+      "explanation": "\"Sprawling\" — rejasiz ravishda keng hududga yoyilib ketgan shahar; well-connected — transport aloqasi yaxshi, bustling — gavjum, cosmopolitan — ko'p millatli.",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing an article for a travel magazine nominating your home town as one of the best places to live. Which opening line is the most appropriate?",
+      "options": [
+        "I am writing to inform you about the town where I live.",
+        "Dear Sir or Madam, please find my town described below.",
+        "Ever dreamed of living by the sea? Then read on!",
+        "The purpose of this text is to present facts about my town."
+      ],
+      "answer": 2,
+      "explanation": "Maqola o'quvchini jalb qiluvchi to'g'ridan-to'g'ri savol va murojaat bilan boshlanadi; qolganlari rasmiy xat yoki hisobot uslubida.",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which pair do the two words have a SIMILAR meaning?",
+      "options": [
+        "bustling / thriving",
+        "well-connected / well-off",
+        "hilly / sprawling",
+        "shabby / run-down"
+      ],
+      "answer": 3,
+      "explanation": "Shabby va run-down ikkalasi ham \"ta'mirlanmagani uchun ko'rimsiz, eskirgan\" ma'nosida; bustling (gavjum) ≠ thriving (gullab-yashnayotgan), well-connected (transporti qulay) ≠ well-off (boy).",
+      "source": "Gateway B2+ SB p.81"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student wants every word in this sentence to sound positive: \"My city is ______ and welcoming.\" Which word should she NOT use?",
+      "options": [
+        "quaint",
+        "vibrant",
+        "touristy",
+        "picturesque"
+      ],
+      "answer": 2,
+      "explanation": "\"Touristy\" — sayyohlarga moslashib ketgan, salbiy ma'noli so'z; quaint, vibrant, picturesque esa ijobiy.",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student's article contains this sentence: \"The town is nice, the people are nice and the food is nice.\" Which version best follows the advice to use a range of precise vocabulary?",
+      "options": [
+        "The town is very nice, the people are very nice and the food is very nice.",
+        "The town is really nice, and the people and the food are also nice too.",
+        "The town is OK, the people are fine and the food is not bad at all.",
+        "The town is picturesque, the locals are welcoming and the food is superb."
+      ],
+      "answer": 3,
+      "explanation": "Exam success maslahati: bir so'zni takrorlamay, aniqroq sinonimlar (picturesque, welcoming, superb) ishlatish kerak.",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which comment adverbial makes the writer's OWN opinion clear in the final paragraph of an article?\n\"______, no other town I know offers such a perfect mix of peace and culture.\"",
+      "options": [
+        "Apparently",
+        "Quite frankly",
+        "Presumably",
+        "Allegedly"
+      ],
+      "answer": 1,
+      "explanation": "\"Quite frankly\" yozuvchining shaxsiy fikrini ochiq bildiradi; apparently/allegedly — boshqalardan eshitilgan ma'lumot, presumably — taxmin.",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the expression used to involve the reader in an article.\n\"If nightlife is more your ______, head down to the old harbour after dark.\"",
+      "options": [
+        "view",
+        "style",
+        "place",
+        "scene"
+      ],
+      "answer": 3,
+      "explanation": "\"If ... is more your scene\" — o'quvchiga murojaat qiluvchi turg'un ibora (Writing bank).",
+      "source": "Gateway B2+ SB p.79"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your flatmate keeps leaving dirty dishes in the sink. According to the advice on resolving conflict, what is the best first step?",
+      "options": [
+        "Find a time when neither of you is busy and talk calmly about the dishes.",
+        "Leave a note on the fridge so you don't have to discuss it face to face.",
+        "Ask your other flatmates to mention the problem to them for you.",
+        "Wait until you are really angry so they see how serious it is."
+      ],
+      "answer": 0,
+      "explanation": "Nizoni hal qilish bo'yicha maslahat: ikkalangiz band bo'lmagan vaqtda bevosita gaplashish; xat qoldirish, orqasidan gapirish va jahl bilan gaplashish tavsiya etilmaydi.",
+      "source": "Gateway B2+ SB p.74–75"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence follows the advice to talk about behaviour, not personality traits, when resolving a conflict?",
+      "options": [
+        "You're so selfish – you never think about anyone else in this flat.",
+        "When the music is loud after midnight, I can't sleep before my exams.",
+        "Everyone in the flat agrees that you're a really messy person.",
+        "You always do this because you're just a careless sort of person."
+      ],
+      "answer": 1,
+      "explanation": "Bu gap shaxsni emas, aniq xatti-harakatni (tunda baland musiqa) va uning oqibatini aytadi; qolganlari shaxsiy sifatlarni tanqid qiladi.",
+      "source": "Gateway B2+ SB p.74–75"
+    }
+  ]
+}

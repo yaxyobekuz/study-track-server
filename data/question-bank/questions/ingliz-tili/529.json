@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 529,
+  "topicName": "Grammatika: will, be going to, present continuous and present simple for future.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Look at those black clouds! It ___ rain.\"",
+      "options": [
+        "will",
+        "rains",
+        "'s going to",
+        "is raining"
+      ],
+      "answer": 2,
+      "explanation": "Hozirgi dalilga (qora bulutlar) asoslangan bashorat – 'be going to'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence uses the present simple correctly to talk about the future?",
+      "options": [
+        "The museum opens at 9 a.m. tomorrow.",
+        "Look out! That shelf falls on your head!",
+        "I think it rains tomorrow afternoon.",
+        "Wait, I carry that bag for you!"
+      ],
+      "answer": 0,
+      "explanation": "Present simple kelasi zamon uchun jadval/rasmiy vaqtlarda ishlatiladi (museum opens at 9).",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ___ my grandparents on Sunday – we've already bought the train tickets.\"",
+      "options": [
+        "visit",
+        "'d visit",
+        "visited",
+        "'m visiting"
+      ],
+      "answer": 3,
+      "explanation": "Kelishib, tayyorlab qo'yilgan reja (chipta olingan) – present continuous.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: The phone's ringing.\nB: OK, I ___ it.",
+      "options": [
+        "'m answering",
+        "'ll answer",
+        "answer",
+        "I would answer it"
+      ],
+      "answer": 1,
+      "explanation": "Gapirish paytida qabul qilingan qaror – 'will'; 'going to' oldindan rejalashtirilgan niyat uchun.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I think robots ___ most of the cooking in our homes by 2050.\"",
+      "options": [
+        "are doing",
+        "will do",
+        "do",
+        "are going do"
+      ],
+      "answer": 1,
+      "explanation": "'I think' bilan shaxsiy fikrga asoslangan bashorat – 'will'; 'are going do' da 'to' yo'q.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I've thought about it a lot, and I've decided: I ___ medicine at university.\"",
+      "options": [
+        "would be studying",
+        "had studied",
+        "am study",
+        "'m going to study"
+      ],
+      "answer": 3,
+      "explanation": "Oldindan qabul qilingan qaror/niyat – 'be going to'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I'll tell you as soon as I will know.",
+        "We're having a party on Friday night.",
+        "The concert starts at eight o'clock.",
+        "Careful! You're going to drop that!"
+      ],
+      "answer": 0,
+      "explanation": "Vaqt ergash gaplarida (as soon as, when) kelasi zamon o'rniga present simple: 'as soon as I know'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is a prediction based on present evidence?",
+      "options": [
+        "I think she'll be a really great driver one day.",
+        "She's having her driving test on Monday.",
+        "She's driving too fast – she's going to crash!",
+        "Her driving lesson starts at ten."
+      ],
+      "answer": 2,
+      "explanation": "Ko'z oldidagi dalilga (too fast) asoslangan bashorat – 'going to'; 'I think ... will' – shaxsiy fikr.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"When I will finish school, I am going to travel around Asia.\"",
+      "options": [
+        "'am going to' should be 'will'",
+        "'travel' should be 'travelling'",
+        "'When' should be 'Until'",
+        "'will finish' should be 'finish'"
+      ],
+      "answer": 3,
+      "explanation": "'When' bilan boshlangan vaqt ergash gapida 'will' ishlatilmaydi: 'When I finish school...'.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What does the present continuous express in \"I'm meeting Sara at six this evening\"?",
+      "options": [
+        "a fixed arrangement with another person",
+        "a decision made at the moment of speaking",
+        "a prediction based on what you can see",
+        "an event on a public timetable"
+      ],
+      "answer": 0,
+      "explanation": "Present continuous kelasi zamon ma'nosida aniq kelishilgan uchrashuv/rejani bildiradi.",
+      "source": "Gateway 2nd ed. B1+, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 168,
+  "topicName": "Abdulla Qahhor",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Abdulla Qahhorning «O'g'ri» hikoyasida ho'kizi o'g'irlangan chol kim?",
+      "options": [
+        "Sotiboldi",
+        "Turobjon",
+        "Qobil bobo",
+        "Razzoq so'fi"
+      ],
+      "answer": 2,
+      "explanation": "«O'g'ri»da Qobil boboning ho'kizi o'g'irlanadi; Sotiboldi — «Bemor», Turobjon — «Anor» qahramoni.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bemor» hikoyasida xotini og'ir kasal bo'lib qolgan qahramon kim?",
+      "options": [
+        "Sotiboldi",
+        "Qobil bobo",
+        "Turobjon",
+        "Saidiy"
+      ],
+      "answer": 0,
+      "explanation": "«Bemor»da Sotiboldi xotinini davolatish uchun yo'l izlaydi; Saidiy — «Sarob» romani qahramoni.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Homilador xotini so'ragan mevani topolmay, oxiri o'g'irlikka majbur bo'lgan qahramon qaysi hikoyada tasvirlangan?",
+      "options": [
+        "«Anor»",
+        "«O'g'ri»",
+        "«Bemor»",
+        "«Dahshat»"
+      ],
+      "answer": 0,
+      "explanation": "«Anor» hikoyasida Turobjon xotini uchun anor o'g'irlashga majbur bo'ladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Abdulla Qahhorning 1951-yilda yozilgan «Qo'shchinor chiroqlari» asari qaysi janrda?",
+      "options": [
+        "Doston",
+        "Roman",
+        "Sahna asari",
+        "Ruboiylar to'plami"
+      ],
+      "answer": 1,
+      "explanation": "«Qo'shchinor chiroqlari» — Qahhorning 1951-yilda yozilgan romani.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Olimbek dodxoning yosh xotini Unsin qaysi hikoya qahramoni?",
+      "options": [
+        "«Anor»",
+        "«Bemor»",
+        "«Dahshat»",
+        "«O'g'ri»"
+      ],
+      "answer": 2,
+      "explanation": "«Dahshat» hikoyasida Unsin dodxo bilan garov bo'yicha kechasi go'ristonga boradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi roman Abdulla Qahhorga tegishli?",
+      "options": [
+        "«Qutlug' qon»",
+        "«Kecha va kunduz»",
+        "«Mehrobdan chayon»",
+        "«Sarob»"
+      ],
+      "answer": 3,
+      "explanation": "«Sarob» — Qahhor romani; «Qutlug' qon» — Oybek, «Kecha va kunduz» — Cho'lpon, «Mehrobdan chayon» — Qodiriy asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«O'g'ri» hikoyasi oxirida haqiqiy «o'g'ri»lar kimlar ekani anglashiladi?",
+      "options": [
+        "Qobil bobo bilan arazlashib yurgan qo'shnisi",
+        "Qobil boboning o'z o'g'li",
+        "Choldan pora undirgan amin va ellikboshi",
+        "Shahardan kelgan savdogar"
+      ],
+      "answer": 2,
+      "explanation": "Ho'kiz topilmaydi, lekin amaldorlar choldan pora undiradi — muallif ularni chinakam o'g'ri sifatida fosh etadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Abdulla Qahhor hikoyachiligiga xos asosiy xususiyatni belgilang.",
+      "options": [
+        "Ixchamlik, lo'nda detal orqali xarakterni ochish",
+        "Keng tasvir va uzun lirik chekinishlar",
+        "Voqealarni asosan she'riy shaklda berish",
+        "Voqeani faqat xatlar orqali bayon qilish"
+      ],
+      "answer": 0,
+      "explanation": "Qahhor hikoyalari qisqa, lo'nda; xarakter bitta ifodali detal, qisqa dialog orqali ochiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bemor» hikoyasida ayolning o'limiga muallif nimani sabab qilib ko'rsatadi?",
+      "options": [
+        "Urush va ocharchilik oqibatlarini",
+        "Kuchli zilzila va vayronagarchilikni",
+        "Qaynona-kelin o'rtasidagi janjalni",
+        "Qashshoqlik va jaholat — shifokor o'rniga eshon-domlalarga ishonish"
+      ],
+      "answer": 3,
+      "explanation": "Pul topa olmagan, xurofotga ishongan Sotiboldi xotinini davolata olmaydi — hikoya qashshoqlik va jaholatni qoralaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Abdulla Qahhorning «Sarob» romani nomi ramziy ma'noda nimani anglatadi?",
+      "options": [
+        "Daryo bo'yidagi serhosil yerlarni",
+        "Aldamchi, yolg'on umidga aylangan orzuni",
+        "Uzoq yo'ldan keyin topilgan manzilni",
+        "Bahor yomg'iridan keyingi yashnashni"
+      ],
+      "answer": 1,
+      "explanation": "Sarob — uzoqdan suvdek ko'rinib, aslida yo'q narsa; romanda aldamchi, puchga chiqqan orzu va umid timsoli.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

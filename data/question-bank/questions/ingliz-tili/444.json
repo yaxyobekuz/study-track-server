@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 444,
+  "topicName": "Grammatika: Past perfect; used to.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"When we arrived at the cinema, the film ___.\"",
+      "options": [
+        "has already started",
+        "already starts",
+        "was already start",
+        "had already started"
+      ],
+      "answer": 3,
+      "explanation": "Kinoteatrga kelishdan OLDIN boshlangan — past perfect: had + V3.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"I ___ live in a small village, but now I live in Tashkent.\"",
+      "options": [
+        "use to",
+        "was used to",
+        "used to",
+        "am used to"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi, hozir yo'q holat — 'used to + fe'l'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question: \"___ you use to walk to primary school?\"",
+      "options": [
+        "Were",
+        "Did",
+        "Had",
+        "Do"
+      ],
+      "answer": 1,
+      "explanation": "'Used to' so'roq shakli: Did + ega + use to.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"She didn't ___ like vegetables when she was a child.\"",
+      "options": [
+        "use to",
+        "used to",
+        "using to",
+        "uses to"
+      ],
+      "answer": 0,
+      "explanation": "Inkor shaklida 'didn't use to' (d siz) yoziladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"By the time the teacher came in, the students ___ the classroom.\"",
+      "options": [
+        "have tidied",
+        "tidy",
+        "had tidied",
+        "were tidied"
+      ],
+      "answer": 2,
+      "explanation": "'By the time' + o'tgan zamon — undan oldingi ish past perfect bilan.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"When I got to the station, the train had left.\"\nWhich action happened FIRST?",
+      "options": [
+        "I got to the station.",
+        "Both happened at the same moment.",
+        "It is impossible to know.",
+        "The train left."
+      ],
+      "answer": 3,
+      "explanation": "Past perfect ('had left') avvalroq bo'lgan ishni bildiradi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence means that Kate was NOT at the party when I arrived?",
+      "options": [
+        "When I arrived, Kate went home.",
+        "When I arrived, Kate had gone home.",
+        "When I arrive, Kate goes home.",
+        "When I arrived, Kate was going home."
+      ],
+      "answer": 1,
+      "explanation": "'Had gone' — men kelguncha u allaqachon ketgan. 'Went' — men kelgach ketdi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I used to go to Paris once in 2019.",
+        "I used to play tennis every weekend.",
+        "We used to have a dog called Max.",
+        "My dad didn't use to wear glasses."
+      ],
+      "answer": 0,
+      "explanation": "'Used to' takrorlanuvchi ish yoki holat uchun; bir martalik aniq voqea ('once in 2019') uchun past simple: 'I went'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct version: \"Before she moved to London, she had never ___ the sea.\"",
+      "options": [
+        "saw",
+        "seen",
+        "see",
+        "seeing"
+      ],
+      "answer": 1,
+      "explanation": "Past perfect: had + V3 → 'had never seen'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"I ___ in this town for ten years before my family moved to Samarkand.\"",
+      "options": [
+        "have lived",
+        "used to living",
+        "had lived",
+        "am living"
+      ],
+      "answer": 2,
+      "explanation": "Ko'chishdan oldin davom etgan muddat — 'had lived' (past perfect).",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

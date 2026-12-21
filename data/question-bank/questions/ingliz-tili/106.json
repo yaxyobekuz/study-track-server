@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 106,
+  "topicName": "O'qish: Studying abroad (video); Understanding food labels; A description of a place. | Exam success: Matching titles and paragraphs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Label: \"ORANGE JUICE. 1 litre. Ingredients: 100% orange juice. No added sugar. Keep in the fridge after opening.\"\nWhere must you keep the juice after you open it?",
+      "options": [
+        "in a cupboard",
+        "near the cooker",
+        "on the table",
+        "in the fridge"
+      ],
+      "answer": 3,
+      "explanation": "Yorliqda \"Keep in the fridge after opening\" deyilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Label: \"ORANGE JUICE. No added sugar.\"\nWhat does \"No added sugar\" mean?",
+      "options": [
+        "Nobody puts extra sugar in the juice.",
+        "The juice has got a lot of sugar.",
+        "You must add sugar before you drink it.",
+        "There is sugar in it but no oranges."
+      ],
+      "answer": 0,
+      "explanation": "\"No added sugar\" — qo'shimcha shakar solinmagan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Label: \"CHOCOLATE BISCUITS. Contains: milk, eggs, nuts.\"\nWho should NOT eat these biscuits?",
+      "options": [
+        "a person who likes chocolate",
+        "a person who drinks tea",
+        "a person who can't eat nuts",
+        "a person who has got a fridge"
+      ],
+      "answer": 2,
+      "explanation": "Tarkibida yong'oq bor — yong'oqqa allergiyasi bor odam yemasligi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Paragraph: \"Every morning, students at the school have English lessons. In the afternoon they visit museums and other places in the city.\"\nWhat is the best title?",
+      "options": [
+        "The school building",
+        "A typical day",
+        "Food in the city",
+        "How to get there"
+      ],
+      "answer": 1,
+      "explanation": "Paragraf ertalabdan kechgacha kun tartibi haqida — \"A typical day\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"My town is small but beautiful. It has got a market in the main square and a river near the park. In summer, lots of tourists visit.\"\nWhat is near the park?",
+      "options": [
+        "a market",
+        "a river",
+        "the square",
+        "a museum"
+      ],
+      "answer": 1,
+      "explanation": "Matnda \"a river near the park\" deyilgan; bozor maydonda.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Ana is from Brazil. She studies in Canada for a year. She lives with a Canadian family and speaks English with them every day.\"\nWhich statement is true?",
+      "options": [
+        "Ana practises English at home with her host family.",
+        "Ana lives alone in Brazil this year.",
+        "Ana's family is from Canada and they speak Portuguese.",
+        "Ana studies in Brazil for a year."
+      ],
+      "answer": 0,
+      "explanation": "Ana Kanadada oila bilan yashab, ular bilan har kuni inglizcha gaplashadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paragraph A: The house has got a big garden with trees and flowers.\nParagraph B: Inside, it has got three bedrooms, a kitchen and a living room.\nParagraph C: The house is near the beach, and the bus station is five minutes away.\nMatch the titles.",
+      "options": [
+        "A – Location, B – The rooms, C – Outside",
+        "A – The rooms, B – Outside, C – Location",
+        "A – Outside, B – Location, C – The rooms",
+        "A – Outside, B – The rooms, C – Location"
+      ],
+      "answer": 3,
+      "explanation": "A — bog' (tashqari), B — xonalar, C — joylashuv (plyaj, bekat).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the best strategy for matching titles and paragraphs?",
+      "options": [
+        "Choose the title with the same word as the first line.",
+        "Match the titles in the same order as the paragraphs.",
+        "Find the main idea of each paragraph, not one word.",
+        "Read only the titles and guess the answers."
+      ],
+      "answer": 2,
+      "explanation": "Sarlavha paragrafning asosiy g'oyasiga mos keladi; bitta bir xil so'z chalg'itishi mumkin.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Label: \"CEREAL. Per 30 g serving: sugar 6 g. Box: 300 g.\"\nHow many servings are there in the box?",
+      "options": [
+        "10",
+        "30",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "300 g : 30 g = 10 porsiya.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Our flat is on the fifth floor, so we have a great view of the city. The building hasn't got a lift, but my parents say climbing the stairs is good exercise.\"\nWhat can we understand?",
+      "options": [
+        "The flat is on the ground floor.",
+        "The family takes the lift every day.",
+        "The parents don't like doing exercise.",
+        "The family walks up the stairs to the flat."
+      ],
+      "answer": 3,
+      "explanation": "Lift yo'q, demak beshinchi qavatga zinadan chiqishadi; ota-ona buni foydali mashq deydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

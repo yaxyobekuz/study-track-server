@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 3,
+  "topicName": "Bo'linish belgilari, tub va murakkab sonlar",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "Besh xonali 52a4b soni 36 ga bo'linadi (a va b — raqamlar). Bunday sonlar nechta?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "36 = 4·9: 4b son 4 ga bo'linishi uchun b ∈ {0, 4, 8}; har bir b uchun 11 + a + b yig'indi 9 ga karrali bo'ladigan a bittadan: (a,b) = (7,0), (3,4), (8,8). Jami 3 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'rt xonali 3a5b soni 45 ga bo'linadi. a + b yig'indining eng katta qiymatini toping.",
+      "options": [
+        "10",
+        "1",
+        "14",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "45 = 5·9: b = 0 yoki 5. b = 0 da 8 + a ≡ 0 (mod 9) ⇒ a = 1; b = 5 da 13 + a ≡ 0 (mod 9) ⇒ a = 5. Eng katta a + b = 5 + 5 = 10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "50 dan 100 gacha bo'lgan oraliqda nechta tub son bor?",
+      "options": [
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "Tub sonlar: 53, 59, 61, 67, 71, 73, 79, 83, 89, 97 — jami 10 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "p, p + 2 va p + 4 sonlarining uchalasi ham tub bo'ladigan nechta natural p son mavjud?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "cheksiz ko'p"
+      ],
+      "answer": 1,
+      "explanation": "Uchta son 3 ga bo'lganda turli qoldiq beradi, demak bittasi 3 ga bo'linadi va u 3 ning o'zi bo'lishi shart. Faqat p = 3 (3, 5, 7).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki tub sonning yig'indisi 99 ga teng. Shu sonlarning ko'paytmasini toping.",
+      "options": [
+        "194",
+        "2418",
+        "1946",
+        "970"
+      ],
+      "answer": 0,
+      "explanation": "Yig'indi toq bo'lgani uchun sonlardan biri juft tub son, ya'ni 2. Ikkinchisi 97 (tub). 2·97 = 194.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'rt xonali 7a42 soni 11 ga bo'linadi. a raqamini toping.",
+      "options": [
+        "2",
+        "0",
+        "9",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "11 ga bo'linish belgisi: (7 + 4) − (a + 2) = 9 − a son 11 ga karrali bo'lishi kerak ⇒ a = 9 (7942 = 11·722).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi sonlardan qaysi biri tub son?",
+      "options": [
+        "91",
+        "119",
+        "133",
+        "127"
+      ],
+      "answer": 3,
+      "explanation": "91 = 7·13, 119 = 7·17, 133 = 7·19 — murakkab. 127 esa 2, 3, 5, 7, 11 ga bo'linmaydi (11^2 = 121 < 127 < 144 = 12^2), demak tub.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1 dan 100 gacha bo'lgan natural sonlardan nechtasi 2 ga ham, 3 ga ham bo'linmaydi?",
+      "options": [
+        "34",
+        "33",
+        "17",
+        "50"
+      ],
+      "answer": 1,
+      "explanation": "2 ga bo'linadiganlar 50 ta, 3 ga 33 ta, 6 ga 16 ta. 2 yoki 3 ga bo'linadiganlar 50 + 33 − 16 = 67 ta. Javob 100 − 67 = 33.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1, 2, 3, 4, 5 raqamlaridan (har biri bir martadan) tuzilgan besh xonali sonlardan nechtasi 4 ga bo'linadi?",
+      "options": [
+        "30",
+        "18",
+        "24",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Oxirgi ikki raqam 4 ga bo'linishi kerak: 12, 24, 32, 52 — 4 xil. Qolgan uch raqam 3·2·1 = 6 usulda joylashadi. 4·6 = 24.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki xonali murakkab sonlar nechta?",
+      "options": [
+        "69",
+        "70",
+        "68",
+        "79"
+      ],
+      "answer": 0,
+      "explanation": "Ikki xonali sonlar 90 ta, ulardan 21 tasi tub. Ikki xonali sonlarda 1 yo'q, demak murakkablar 90 − 21 = 69 ta.",
+      "source": "IDC 1"
+    }
+  ]
+}

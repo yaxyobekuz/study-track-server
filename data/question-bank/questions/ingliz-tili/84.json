@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 84,
+  "topicName": "Tinglash: Studio schools (video); Advice for managing your time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hi, I'm Ben. I'm 16 and I go to a studio school in Liverpool. It's a small school – there are only 300 students. Our school day is from 9 to 5, like a real job. We do projects, and on Wednesdays I do work experience at a computer company.\n\nWhich statement is TRUE?",
+      "options": [
+        "Ben's school has got about 300 students.",
+        "Ben is 14 years old.",
+        "Ben's school day finishes at 3.",
+        "Ben does his work experience on Mondays."
+      ],
+      "answer": 0,
+      "explanation": "Matnda \"there are only 300 students\" deyilgan; qolganlari matnga zid.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hi, I'm Ben. I'm 16 and I go to a studio school in Liverpool. It's a small school – there are only 300 students. Our school day is from 9 to 5, like a real job. We do projects, and on Wednesdays I do work experience at a computer company.\n\nWhich statement is NOT MENTIONED in the text?",
+      "options": [
+        "Ben's school is in Liverpool.",
+        "Ben's school day is like a job.",
+        "Ben goes to a computer company.",
+        "Ben's favourite subject is maths."
+      ],
+      "answer": 3,
+      "explanation": "Ben sevimli fani haqida hech narsa demaydi; qolgan uchtasi matnda bor.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hi, I'm Ben. I'm 16 and I go to a studio school in Liverpool. It's a small school – there are only 300 students. Our school day is from 9 to 5, like a real job. We do projects, and on Wednesdays I do work experience at a computer company.\n\nWhich statement is FALSE?",
+      "options": [
+        "Ben learns by doing projects.",
+        "Ben goes to a big school.",
+        "Ben's school day starts at 9.",
+        "Ben is a teenager."
+      ],
+      "answer": 1,
+      "explanation": "Matnda \"It's a small school\" deyilgan, demak katta maktab degan fikr noto'g'ri (False).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Do you always feel busy? Here are some tips. First, write a to-do list every morning. Put the most important things at the top. Don't check your phone when you study – turn it off. And remember to have breaks: your brain needs them!\n\nWhat should you put at the top of your to-do list?",
+      "options": [
+        "the easiest and quickest things",
+        "the most important things",
+        "your phone number",
+        "the times of your breaks"
+      ],
+      "answer": 1,
+      "explanation": "Matnda \"Put the most important things at the top\" deyilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Do you always feel busy? Here are some tips. First, write a to-do list every morning. Put the most important things at the top. Don't check your phone when you study – turn it off. And remember to have breaks: your brain needs them!\n\nWhich statement is FALSE according to the tips?",
+      "options": [
+        "You should write a list every morning.",
+        "Breaks are good for your brain.",
+        "The most important things go first.",
+        "It's OK to check your phone while you study."
+      ],
+      "answer": 3,
+      "explanation": "Maslahatda telefonni o'chirish aytilgan, demak o'qish paytida telefon tekshirish mumkin degani noto'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the talk, the speaker says: \"Write a to-do list.\" A to-do list is ___.",
+      "options": [
+        "a list of things you need to do",
+        "a list of your favourite songs",
+        "a list of your friends' names",
+        "a list of things you did yesterday"
+      ],
+      "answer": 0,
+      "explanation": "To-do list — bajarilishi kerak bo'lgan ishlar ro'yxati.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Do you always feel busy? Here are some tips. First, write a to-do list every morning. Put the most important things at the top. Don't check your phone when you study – turn it off. And remember to have breaks: your brain needs them!\n\nWhich piece of advice is NOT in the text?",
+      "options": [
+        "Turn your phone off.",
+        "Have breaks.",
+        "Go to bed early.",
+        "Make a list every morning."
+      ],
+      "answer": 2,
+      "explanation": "Erta uxlash haqida matnda hech narsa yo'q (Not Mentioned).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hi, I'm Ben. I'm 16 and I go to a studio school in Liverpool. It's a small school – there are only 300 students. Our school day is from 9 to 5, like a real job. We do projects, and on Wednesdays I do work experience at a computer company.\n\nWhy does Ben say his school day is \"like a real job\"?",
+      "options": [
+        "Students get money for going to school.",
+        "Students work at the school every weekend.",
+        "The teachers at his school are all bosses.",
+        "It starts and ends at the same times as many jobs."
+      ],
+      "answer": 3,
+      "explanation": "9 dan 5 gacha — ko'p ish joylaridagi ish kuni vaqti; shuning uchun o'xshatilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mia says: \"I've got a lot of homework, so I do it all on Sunday night. I'm always tired on Monday!\" Which time-management tip helps Mia most?",
+      "options": [
+        "Do a little homework every day.",
+        "Do your homework in front of the TV.",
+        "Sleep less on Sunday nights.",
+        "Don't write a list of your homework."
+      ],
+      "answer": 0,
+      "explanation": "Mianing muammosi — hamma ishni bir kechaga qoldirish; ishni kunlarga bo'lish uni hal qiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase means \"to use your time well\"?",
+      "options": [
+        "waste all your time",
+        "lose your time",
+        "manage your time",
+        "kill time"
+      ],
+      "answer": 2,
+      "explanation": "\"Manage your time\" — vaqtni to'g'ri taqsimlash; qolganlari vaqtni bekor o'tkazishni bildiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

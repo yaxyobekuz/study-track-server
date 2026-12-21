@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 203,
+  "topicName": "Uchburchak tengsizligi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning ikki tomoni 4 va 9 ga teng. Uchinchi tomon butun son bo'lsa, u nechta qiymat qabul qilishi mumkin?",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "9 − 4 < c < 9 + 4, ya'ni 5 < c < 13: c = 6, 7, ..., 12 — 7 ta qiymat.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi uchta kesmadan uchburchak yasash mumkin?",
+      "options": [
+        "3, 4, 8",
+        "6, 7, 12",
+        "5, 6, 11",
+        "2, 9, 12"
+      ],
+      "answer": 1,
+      "explanation": "6 + 7 = 13 > 12; qolganlarida ikki kichik tomon yig'indisi katta tomondan oshmaydi (7 < 8, 11 = 11, 11 < 12).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning ikki tomoni 4 va 9 ga teng. Uning perimetrini toping.",
+      "options": [
+        "17",
+        "18",
+        "22",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "4, 4, 9 bo'lishi mumkin emas (4 + 4 < 9), demak tomonlar 9, 9, 4: P = 22.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Perimetri 15 ga teng, tomonlari butun sonlar bo'lgan nechta turli teng yonli uchburchak mavjud (teng tomonli ham hisobga olinsin)?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Yon tomon a, asos 15 − 2a, shart 15 − 2a < 2a: a = 4, 5, 6, 7 — 4 ta uchburchak.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Perimetri 12 ga teng, tomonlari butun sonlar bo'lgan nechta turli uchburchak mavjud?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Faqat (2; 5; 5), (3; 4; 5), (4; 4; 4) uchburchak tengsizligini qanoatlantiradi.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning ikki tomoni 7 va 2 ga teng, uchinchi tomoni toq butun son. Uchburchak perimetrini toping.",
+      "options": [
+        "16",
+        "15",
+        "17",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "5 < c < 9 va c toq, demak c = 7; P = 7 + 2 + 7 = 16.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchak tomonlari x, x + 3 va 10 ga teng. x ning eng kichik butun qiymatini toping.",
+      "options": [
+        "3",
+        "4",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Asosiy shart x + (x + 3) > 10, ya'ni x > 3,5; eng kichik butun qiymat 4.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda ∠A = 50°, ∠B = 70°. Uchburchakning eng katta tomonini toping.",
+      "options": [
+        "AB",
+        "BC",
+        "Hammasi teng",
+        "AC"
+      ],
+      "answer": 3,
+      "explanation": "∠C = 60°; eng katta burchak B (70°), uning qarshisidagi AC eng katta tomon.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 5 va 12 ga teng. Uning perimetri P qaysi oraliqda yotadi?",
+      "options": [
+        "7 < P < 17",
+        "17 < P < 29",
+        "12 < P < 34",
+        "24 < P < 34"
+      ],
+      "answer": 3,
+      "explanation": "Uchinchi tomon 7 < c < 17, demak 17 + 7 < P < 17 + 17, ya'ni 24 < P < 34.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uzunliklari 2, 3, 4 va 6 bo'lgan to'rtta kesma berilgan. Ulardan uchtasini tanlab nechta turli uchburchak yasash mumkin?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "(2; 3; 4) va (3; 4; 6) mos keladi; (2; 3; 6) va (2; 4; 6) da tengsizlik bajarilmaydi.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

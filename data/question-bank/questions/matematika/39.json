@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 39,
+  "topicName": "Ko'paytuvchilarga ajratish (2-qism)",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Kvadrat uchhadni ko'paytuvchilarga ajrating: x^2 − x − 12",
+      "options": [
+        "(x + 4)(x − 3)",
+        "(x − 4)(x + 3)",
+        "(x − 6)(x + 2)",
+        "(x − 4)(x − 3)"
+      ],
+      "answer": 1,
+      "explanation": "−x = −4x + 3x: x^2 − 4x + 3x − 12 = x(x − 4) + 3(x − 4) = (x − 4)(x + 3).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: 2x^2 + 7x + 3",
+      "options": [
+        "(2x + 3)(x + 1)",
+        "(2x − 1)(x − 3)",
+        "(2x + 1)(x − 3)",
+        "(2x + 1)(x + 3)"
+      ],
+      "answer": 3,
+      "explanation": "7x = 6x + x: 2x^2 + 6x + x + 3 = 2x(x + 3) + (x + 3) = (2x + 1)(x + 3).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ko'paytuvchilarga ajrating: a^2 − 2ab + b^2 − c^2",
+      "options": [
+        "(a + b − c)(a + b + c)",
+        "(a − b − c)(a − b + c)",
+        "(a − b − c)^2",
+        "(a − b − c)(a + b + c)"
+      ],
+      "answer": 1,
+      "explanation": "(a − b)^2 − c^2 = (a − b − c)(a − b + c).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x^3 − 4x ifodani ko'paytuvchilarga to'liq ajrating.",
+      "options": [
+        "x(x − 2)^2",
+        "x(x − 4)(x + 4)",
+        "x(x − 2)(x + 2)",
+        "x^2(x − 4)"
+      ],
+      "answer": 2,
+      "explanation": "x^3 − 4x = x(x^2 − 4) = x(x − 2)(x + 2).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (37^3 + 13^3) : (37^2 − 37·13 + 13^2)",
+      "options": [
+        "24",
+        "481",
+        "50",
+        "650"
+      ],
+      "answer": 2,
+      "explanation": "a^3 + b^3 = (a + b)(a^2 − ab + b^2), demak bo'linma a + b = 37 + 13 = 50.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "3x^2 − 12x + 12 ifodani ko'paytuvchilarga to'liq ajrating.",
+      "options": [
+        "3(x − 2)^2",
+        "3(x + 2)^2",
+        "3(x − 2)(x + 2)",
+        "3(x − 1)(x − 4)"
+      ],
+      "answer": 0,
+      "explanation": "3(x^2 − 4x + 4) = 3(x − 2)^2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'paytuvchilarga ajrating: x^4 + 4",
+      "options": [
+        "(x^2 − 2x + 2)(x^2 + 2x + 2)",
+        "(x^2 + 2)^2",
+        "(x^2 − 2x + 2)^2",
+        "(x^2 + 2x − 2)(x^2 − 2x − 2)"
+      ],
+      "answer": 0,
+      "explanation": "To'liq kvadratga to'ldiramiz: x^4 + 4x^2 + 4 − 4x^2 = (x^2 + 2)^2 − (2x)^2 = (x^2 − 2x + 2)(x^2 + 2x + 2).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "n^3 − n ifoda har qanday butun n da qaysi eng katta natural songa doim bo'linadi?",
+      "options": [
+        "3",
+        "12",
+        "24",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "n^3 − n = (n − 1)n(n + 1) — uchta ketma-ket butun son ko'paytmasi, u 2 ga ham, 3 ga ham bo'linadi; n = 2 da 6 bo'lgani uchun eng kattasi 6.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'paytuvchilarga ajrating: ab + ac + b^2 + 2bc + c^2",
+      "options": [
+        "(b + c)(a + b − c)",
+        "(a + b)(a + c)",
+        "(b + c)(a + b + c)",
+        "(a + c)(a + b + c)"
+      ],
+      "answer": 2,
+      "explanation": "a(b + c) + (b + c)^2 = (b + c)(a + b + c).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x^2 − 5xy + 6y^2 = 0 va y ≠ 0 bo'lsa, x/y nisbat qabul qiladigan barcha qiymatlar yig'indisini toping.",
+      "options": [
+        "6",
+        "5",
+        "−5",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "x^2 − 5xy + 6y^2 = (x − 2y)(x − 3y) = 0, demak x/y = 2 yoki 3; yig'indi 5.",
+      "source": "IDC 1"
+    }
+  ]
+}

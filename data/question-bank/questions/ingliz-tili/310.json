@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 310,
+  "topicName": "Gapirish: Describing a photo; Comparing countries and social problems; Describing feelings. | Exam success: Describing a photo.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best sentence to START describing a photo in an exam?",
+      "options": [
+        "Goodbye, this photo was very nice.",
+        "In this photo I can see two girls in a park.",
+        "In the end, the girls are in a park.",
+        "I can't describe this photo, sorry."
+      ],
+      "answer": 1,
+      "explanation": "Rasmni ta'riflash \"In this photo I can see...\" bilan boshlanadi.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The trees are behind the people, far from the camera. They are ___.",
+      "options": [
+        "in the foreground",
+        "on the left",
+        "in the middle of the front",
+        "in the background"
+      ],
+      "answer": 3,
+      "explanation": "Kameradan uzoqda, odamlarning ortida — in the background.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are not sure what the man in the photo is doing. What is the best thing to say?",
+      "options": [
+        "I think he's probably waiting for a bus.",
+        "He waits a bus every day.",
+        "I don't know. Next photo.",
+        "He is waiting a bus definitely."
+      ],
+      "answer": 0,
+      "explanation": "Aniq bilmaganda taxmin iboralari ishlatiladi: I think, probably, maybe.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at the boy in the photo. He is smiling and holding a prize. Which sentence describes his feelings best?",
+      "options": [
+        "He looks like proud.",
+        "He looks really nervously.",
+        "He looks really proud.",
+        "He is looking jealous of the prize."
+      ],
+      "answer": 2,
+      "explanation": "Look + sifat: He looks proud; look like dan keyin ot keladi.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is missing? \"___ the right of the photo there's an old woman with a dog.\"",
+      "options": [
+        "In",
+        "At",
+        "By",
+        "On"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri ibora — on the right / on the left.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the photo some people are sleeping in the street. What is the best sentence to talk about the social problem?",
+      "options": [
+        "It looks like these people are generous.",
+        "It looks like these people are homeless.",
+        "These people look like happy.",
+        "It looks these people are homeless."
+      ],
+      "answer": 1,
+      "explanation": "It looks like + gap; rasmdagi muammo — uysizlik (homeless).",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You can't see the whole picture, but you think it shows a school. Which sentence is the best to say what you think?",
+      "options": [
+        "It looks as if it's a school because there are children in uniform.",
+        "It looks as it's a school because there are children in uniform.",
+        "It looks like to be a school because of children in uniform.",
+        "It looks a school because there are children in uniform."
+      ],
+      "answer": 0,
+      "explanation": "\"It looks as if ...\" taxminni to'g'ri ifodalaydi; boshqa variantlarda grammatik xato bor.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Comparing countries: \"In my country unemployment is a problem, but in Norway it is ___.\"",
+      "options": [
+        "the less serious",
+        "more seriouser",
+        "less serious",
+        "less seriously"
+      ],
+      "answer": 2,
+      "explanation": "Qiyosiy daraja: less + sifat (less serious); -er va more birga ishlatilmaydi.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct for comparing two photos?",
+      "options": [
+        "The people in the first photo look more happy that the people in the second.",
+        "The people in the first photo look happiest than the people in the second.",
+        "The people in the first photo look happier as the people in the second.",
+        "The people in the first photo look happier than the people in the second."
+      ],
+      "answer": 3,
+      "explanation": "Happy → happier than; more happy, that, happiest than, as xato.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best answer to the examiner's question: \"How do you think the girl is feeling?\"",
+      "options": [
+        "She is a girl with long hair and a red coat.",
+        "She looks a bit upset, maybe because she lost something.",
+        "Yes, I think so, she is feeling.",
+        "The girl is in the foreground of the photo."
+      ],
+      "answer": 1,
+      "explanation": "Savol his-tuyg'u haqida: javobda tuyg'u (upset) va taxminiy sabab beriladi.",
+      "source": "Gateway A2, Unit 8 — Speaking: Describing a photo; Exam success: Describing a photo (mavzu nomi asosida)"
+    }
+  ]
+}

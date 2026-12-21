@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 546,
+  "topicName": "Ch 20: Special Triangles & Unit Circle",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a 30°-60°-90° triangle, the hypotenuse has length 14. What is the length of the longer leg?",
+      "options": [
+        "7",
+        "14√3",
+        "7√2",
+        "7√3"
+      ],
+      "answer": 3,
+      "explanation": "Qisqa katet = 14/2 = 7; uzun katet = 7√3.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a 45°-45°-90° triangle, the hypotenuse has length 10. What is the length of each leg?",
+      "options": [
+        "5",
+        "5√2",
+        "10√2",
+        "5√3"
+      ],
+      "answer": 1,
+      "explanation": "Katet = gipotenuza/√2 = 10/√2 = 5√2.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If sin x° = cos 28° and 0 < x < 90, what is the value of x?",
+      "options": [
+        "62",
+        "28",
+        "72",
+        "58"
+      ],
+      "answer": 0,
+      "explanation": "sin x° = cos(90° − x°), demak 90 − x = 28, x = 62.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The diagonal of a square has length 8√2. What is the area of the square?",
+      "options": [
+        "128",
+        "32",
+        "64",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "Kvadrat diagonali = tomon·√2 → tomon 8, yuza 64.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Point P lies on the unit circle centered at the origin, and segment OP makes a 150° angle with the positive x-axis, measured counterclockwise. What are the coordinates of P?",
+      "options": [
+        "(−1/2, √3/2)",
+        "(−√3/2, 1/2)",
+        "(√3/2, −1/2)",
+        "(1/2, −√3/2)"
+      ],
+      "answer": 1,
+      "explanation": "(cos 150°, sin 150°) = (−cos 30°, sin 30°) = (−√3/2, 1/2).",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An equilateral triangle has side length 10. What is its height?",
+      "options": [
+        "5",
+        "10√3",
+        "5√2",
+        "5√3"
+      ],
+      "answer": 3,
+      "explanation": "Balandlik uchburchakni 30°-60°-90° ga bo'ladi: qisqa katet 5, balandlik 5√3.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the value of sin 210° + cos 300°?",
+      "options": [
+        "−1",
+        "1",
+        "0",
+        "−√3/2"
+      ],
+      "answer": 2,
+      "explanation": "sin 210° = −1/2, cos 300° = cos 60° = 1/2; yig'indi 0.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In right triangle ABC, angle C is the right angle and cos A = 5/13. What is the value of sin B + cos B?",
+      "options": [
+        "17/13",
+        "10/13",
+        "1",
+        "7/13"
+      ],
+      "answer": 0,
+      "explanation": "sin B = cos A = 5/13; cos B = sin A = 12/13; yig'indi 17/13.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An isosceles triangle has two sides of length 8, and each of its base angles measures 30°. What is the length of the base?",
+      "options": [
+        "4√3",
+        "8√3",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "Balandlik asosni teng ikkiga bo'ladi: yarim asos = 8·(√3/2) = 4√3; asos 8√3.",
+      "source": "College Panda Math, Ch 20"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Point P lies on the unit circle in the second quadrant, and its y-coordinate is √2/2. Which of the following is the measure of the angle from the positive x-axis to segment OP, measured counterclockwise?",
+      "options": [
+        "45°",
+        "225°",
+        "135°",
+        "315°"
+      ],
+      "answer": 2,
+      "explanation": "y = √2/2 bo'lgan nuqtalar 45° va 135°; II chorakda x < 0, demak 135°.",
+      "source": "College Panda Math, Ch 20"
+    }
+  ]
+}

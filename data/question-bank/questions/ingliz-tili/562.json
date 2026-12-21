@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 562,
+  "topicName": "Gapirish: Comparing and contrasting photos; Scientific research and inventions; Talking about opinions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence points out a SIMILARITY between two photos?",
+      "options": [
+        "Unlike the first photo, the second is outdoors.",
+        "Whereas one photo is noisy, the other is calm.",
+        "One big difference is the age of the people.",
+        "Both photos show people using technology."
+      ],
+      "answer": 3,
+      "explanation": "'Both photos show...' o'xshashlikni bildiradi; qolganlari farqni ko'rsatadi.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"The first photo shows a scientist in a laboratory, ___ the second shows students in a classroom.\"",
+      "options": [
+        "whereas",
+        "both",
+        "similarly",
+        "as well"
+      ],
+      "answer": 0,
+      "explanation": "'whereas' ikki qismni qarama-qarshi qo'yib bog'laydi.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are not sure what the man in a photo is doing. Which sentence is best for speculating?",
+      "options": [
+        "He is definitely testing a new invention.",
+        "He might be testing a new invention.",
+        "He tests a new invention every day.",
+        "He has already tested a new invention."
+      ],
+      "answer": 1,
+      "explanation": "Taxmin uchun 'might be + -ing' ishlatiladi.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression gives a STRONG personal opinion?",
+      "options": [
+        "Some people say that...",
+        "It's very hard to say whether or not...",
+        "I'm absolutely convinced that...",
+        "I'm not really sure if..."
+      ],
+      "answer": 2,
+      "explanation": "'I'm absolutely convinced' — qat'iy shaxsiy fikr.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your partner says, \"Space research is a waste of money.\" Which response disagrees politely?",
+      "options": [
+        "Yes, I completely agree with everything you said.",
+        "That's a silly thing to say, to be honest with you.",
+        "Maybe. I don't really know anything about it.",
+        "I see your point, but it has led to many useful inventions."
+      ],
+      "answer": 3,
+      "explanation": "'I see your point, but...' — xushmuomala e'tiroz va dalil.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase does NOT help you compare or contrast photos?",
+      "options": [
+        "I'd like to start by saying hello.",
+        "In contrast, the second one shows...",
+        "Similarly, both of them...",
+        "On the other hand, this one..."
+      ],
+      "answer": 0,
+      "explanation": "Salomlashish iborasi solishtirish yoki qarama-qarshi qo'yish vazifasini bajarmaydi.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Task: 'Compare the photos of a mobile phone and a computer and say which invention has been more important.' Which answer does BOTH parts of the task (compares AND decides)?",
+      "options": [
+        "This photo shows a phone. That photo shows a computer. That's all.",
+        "Both changed daily life, but I'd say the computer matters more because...",
+        "I like phones a lot. I've got a new one and it is really good.",
+        "Computers were invented a long time ago and they are big."
+      ],
+      "answer": 1,
+      "explanation": "Faqat shu javob ikkala talabni bajaradi: taqqoslaydi (Both changed...) va xulosa qiladi (the computer matters more).",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "The two photos are similar in that both show teamwork.",
+        "In one photo they seem relaxed, while in the other they look stressed.",
+        "In both photos the people look like concentrated.",
+        "Unlike the photo on the left, the other was taken outdoors."
+      ],
+      "answer": 2,
+      "explanation": "'look' dan keyin sifat keladi: 'look concentrated' (yoki 'look like they are concentrating'); 'look like concentrated' xato.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of phrases has the SAME function?",
+      "options": [
+        "Whereas... / Both photos show...",
+        "I might be wrong, but... / I'm certain that...",
+        "As far as I know... / I totally disagree with that...",
+        "It seems to me that... / From my point of view..."
+      ],
+      "answer": 3,
+      "explanation": "Ikkalasi ham shaxsiy fikrni bildiradi; boshqa juftliklarda vazifalar har xil.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"The woman in the photo ___ be a student — she looks about fifty.\"",
+      "options": [
+        "can't",
+        "must",
+        "needn't",
+        "mustn't"
+      ],
+      "answer": 0,
+      "explanation": "Mantiqiy xulosa (deduction) inkor: can't be = bo'lishi mumkin emas. 'must' ijobiy xulosa uchun, needn't/mustn't xulosa bildirmaydi.",
+      "source": "Gateway B1+, Unit 6 Speaking (mavzu nomi asosida)"
+    }
+  ]
+}

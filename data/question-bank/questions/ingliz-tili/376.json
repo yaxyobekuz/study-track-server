@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 376,
+  "topicName": "Grammatika: Relative pronouns. | Exam success: Multiple-choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"The woman ___ taught me Spanish now lives in Madrid.\"",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Shaxs haqida aniqlovchi ergash gapda 'who' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"This is the app ___ helps me learn new words every day.\"",
+      "options": [
+        "who",
+        "whose",
+        "where",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "Narsa (app) haqida 'which' (yoki 'that') ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"That's the café ___ my parents first met.\"",
+      "options": [
+        "where",
+        "who",
+        "whose",
+        "which"
+      ],
+      "answer": 0,
+      "explanation": "Joy haqida va ergash gapda o'z ega/to'ldiruvchisi bor bo'lsa ('my parents met') 'where' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: \"I have a friend ___ mother is a professional interpreter.\"",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "who's"
+      ],
+      "answer": 2,
+      "explanation": "Egalik (do'stimning onasi) 'whose' bilan bildiriladi; 'who's' = 'who is'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence can the relative pronoun be left out?",
+      "options": [
+        "The man whose car was stolen called the police.",
+        "The teacher who helped me is from Ireland.",
+        "The girl who sits next to me speaks three languages.",
+        "The book that I bought yesterday is about sign language."
+      ],
+      "answer": 3,
+      "explanation": "Nisbiy olmosh ergash gapning to'ldiruvchisi bo'lsa ('I bought the book') tushirib qoldirilishi mumkin; ega bo'lsa — yo'q.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "The teacher which helped me is from Ireland.",
+        "The country where she grew up is Brazil.",
+        "The boy whose phone rang had to leave the room.",
+        "The words that I learned yesterday were hard."
+      ],
+      "answer": 0,
+      "explanation": "Shaxs uchun 'which' emas, 'who' yoki 'that' ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Multiple-choice cloze. Choose the best pair: \"Esperanto is a language ___ was invented in 1887 by L. L. Zamenhof, a doctor ___ wanted people from different countries to communicate easily.\"",
+      "options": [
+        "whose / where",
+        "which / who",
+        "where / whose",
+        "who / which"
+      ],
+      "answer": 1,
+      "explanation": "Birinchi bo'shliq narsa (language) — 'which', ikkinchisi shaxs (doctor) — 'who'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Join the sentences: \"I met a girl. Her brother is in my class.\"",
+      "options": [
+        "I met a girl which brother is in my class.",
+        "I met a girl who her brother is in my class.",
+        "I met a girl whose brother is in my class.",
+        "I met a girl that her brother is in my class."
+      ],
+      "answer": 2,
+      "explanation": "'Her' egalik olmoshi 'whose' bilan almashtiriladi; 'who her', 'that her' — ortiqcha olmosh xatosi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Exam success — multiple-choice cloze. What should you do before choosing an answer for a gap?",
+      "options": [
+        "Read the whole text and check the words before and after the gap.",
+        "Choose the word you have never seen before.",
+        "Fill the gaps in random order without reading the text.",
+        "Choose the longest option, because it is usually correct."
+      ],
+      "answer": 0,
+      "explanation": "Multiple-choice cloze'da avval butun matnni o'qib, bo'shliqdan oldingi va keyingi so'zlarni (grammatik mos kelishni) tekshirish kerak.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "That's the man that his son is famous.",
+        "The city where I visited it was beautiful.",
+        "This is the house that I live.",
+        "The language that she speaks best is French."
+      ],
+      "answer": 3,
+      "explanation": "'That' to'ldiruvchi vazifasida to'g'ri; qolganlarida predlog (in) tushib qolgan yoki ortiqcha olmosh (his, it) bor.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

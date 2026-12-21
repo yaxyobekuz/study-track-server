@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 25,
+  "topicName": "So'roq so'zlari va olmoshlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ do you live?\nB: In Paris.",
+      "options": [
+        "When",
+        "Who",
+        "What",
+        "Where"
+      ],
+      "answer": 3,
+      "explanation": "Joy haqida so'raganda Where ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ is your birthday?\nB: In June.",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "How"
+      ],
+      "answer": 0,
+      "explanation": "Vaqt haqida savol — When.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I love my grandmother and I visit ___ every Sunday.",
+      "options": [
+        "she",
+        "hers",
+        "his",
+        "her"
+      ],
+      "answer": 3,
+      "explanation": "Fe'ldan keyin to'ldiruvchi (object) olmoshi keladi: visit her.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is it your pen?\nB: No, it isn't ___. It's Tom's.",
+      "options": [
+        "my",
+        "me",
+        "mine",
+        "I"
+      ],
+      "answer": 2,
+      "explanation": "Otsiz qo'llanganda possessive pronoun ishlatiladi: It isn't mine.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ is your favourite singer?\nB: Adele.",
+      "options": [
+        "Where",
+        "Who",
+        "When",
+        "How many"
+      ],
+      "answer": 1,
+      "explanation": "Odam haqida so'raganda Who ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___ do you like Paris?\nB: Because it's beautiful.",
+      "options": [
+        "What",
+        "How",
+        "Why",
+        "Where"
+      ],
+      "answer": 2,
+      "explanation": "\"Because\" bilan javob beriladigan savol — Why.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Can you help ___? We don't understand the homework.",
+      "options": [
+        "we",
+        "us",
+        "our",
+        "ours"
+      ],
+      "answer": 1,
+      "explanation": "Fe'l (help) dan keyin object olmoshi: help us.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ children do they have?\nB: Three.",
+      "options": [
+        "How much",
+        "How many",
+        "How old",
+        "What"
+      ],
+      "answer": 1,
+      "explanation": "Sanaladigan ot soni haqida: How many children...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: ___ is Anna?\nB: She's ___ sister, and I love ___ very much.",
+      "options": [
+        "Who / me / she",
+        "What / my / hers",
+        "Who / mine / her",
+        "Who / my / her"
+      ],
+      "answer": 3,
+      "explanation": "Odam haqida — Who; otdan oldin egalik sifati my; fe'ldan keyin object her.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The children love ___ teacher, and she loves ___ too.",
+      "options": [
+        "their / them",
+        "they / their",
+        "them / they",
+        "theirs / them"
+      ],
+      "answer": 0,
+      "explanation": "Otdan oldin egalik sifati their; fe'ldan keyin object olmoshi them.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

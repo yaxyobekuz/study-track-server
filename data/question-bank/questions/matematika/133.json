@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 133,
+  "topicName": "Trigonometriya. Asosiy tushunchalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "315° va 120° li burchaklarning radian o'lchovlari yig'indisini toping.",
+      "options": [
+        "5π/3",
+        "29π/12",
+        "35π/12",
+        "23π/12"
+      ],
+      "answer": 1,
+      "explanation": "315° = 7π/4, 120° = 2π/3; 7π/4 + 2π/3 = 21π/12 + 8π/12 = 29π/12.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "7π/15 rad va 3π/10 rad burchaklarning ayirmasi necha gradusga teng?",
+      "options": [
+        "24°",
+        "36°",
+        "42°",
+        "30°"
+      ],
+      "answer": 3,
+      "explanation": "7π/15 rad = 84°, 3π/10 rad = 54°; 84° − 54° = 30°.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "1000° li burchak qaysi chorakda joylashgan?",
+      "options": [
+        "I chorak",
+        "II chorak",
+        "IV chorak",
+        "III chorak"
+      ],
+      "answer": 2,
+      "explanation": "1000° = 2 · 360° + 280°, 270° < 280° < 360° ⇒ IV chorak.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "sin 200° · cos 300° · tg 100° ifodaning ishorasini aniqlang.",
+      "options": [
+        "musbat",
+        "manfiy",
+        "nolga teng",
+        "aniqlanmagan"
+      ],
+      "answer": 0,
+      "explanation": "sin 200° < 0 (III chorak), cos 300° > 0 (IV), tg 100° < 0 (II): ikki manfiy ko'paytuvchi ⇒ musbat.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 6 sm bo'lgan aylanada 150° li markaziy burchakka tiralgan yoy uzunligini toping.",
+      "options": [
+        "5π sm",
+        "10π sm",
+        "5π/2 sm",
+        "25π sm"
+      ],
+      "answer": 0,
+      "explanation": "150° = 5π/6 rad; l = Rα = 6 · 5π/6 = 5π sm.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 4 sm bo'lgan doiraning sektori yoyi uzunligi 6 sm. Sektor yuzini toping.",
+      "options": [
+        "24 sm^2",
+        "6 sm^2",
+        "12 sm^2",
+        "48 sm^2"
+      ],
+      "answer": 2,
+      "explanation": "α = l/R = 1,5 rad; S = R^2α/2 = lR/2 = 6 · 4/2 = 12 sm^2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakning katetlari 5 va 12 ga teng. Uning kichik o'tkir burchagi sinusini toping.",
+      "options": [
+        "12/13",
+        "5/12",
+        "12/5",
+        "5/13"
+      ],
+      "answer": 3,
+      "explanation": "Gipotenuza √(25 + 144) = 13; kichik burchak kichik katet (5) qarshisida ⇒ sin = 5/13.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sektorning perimetri 20 sm, markaziy burchagi 2 rad. Sektor yuzini toping.",
+      "options": [
+        "20 sm^2",
+        "25 sm^2",
+        "50 sm^2",
+        "100 sm^2"
+      ],
+      "answer": 1,
+      "explanation": "P = 2R + Rα = 4R = 20 ⇒ R = 5 sm; S = R^2α/2 = 25 · 2/2 = 25 sm^2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi sonlardan qaysi biri manfiy?",
+      "options": [
+        "sin 3",
+        "cos 1",
+        "sin 2",
+        "cos 3"
+      ],
+      "answer": 3,
+      "explanation": "π/2 ≈ 1,57 < 3 < π ≈ 3,14 ⇒ 3 rad II chorakda, cos 3 < 0; 1 rad I chorakda, 2 va 3 rad II chorakda — sinuslar musbat.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soatning minut mili 40 minutda necha radianga buriladi (burilish burchagining kattaligi)?",
+      "options": [
+        "4π/3",
+        "2π/3",
+        "3π/4",
+        "8π/3"
+      ],
+      "answer": 0,
+      "explanation": "60 minutda 2π ⇒ 40 minutda (40/60) · 2π = 4π/3.",
+      "source": "IDC 3"
+    }
+  ]
+}

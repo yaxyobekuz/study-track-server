@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 149,
+  "topicName": "Mumtoz adabiyot davrlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Qutadg'u bilig» dostoni qaysi davr adabiyotiga mansub?",
+      "options": [
+        "Temuriylar davri (XV asr)",
+        "Qoraxoniylar davri (XI asr)",
+        "Qadimgi turkiy bitiklar davri (VIII asr)",
+        "Qo'qon xonligi davri (XIX asr)"
+      ],
+      "answer": 1,
+      "explanation": "Yusuf Xos Hojib «Qutadg'u bilig»ni 1069–1070-yillarda Qoraxoniylar davrida yaratgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'rxun-Enasoy yodgorliklari haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Ular arab yozuvida qog'ozga ko'chirilgan g'azallar to'plamidir",
+        "Ular Temuriylar saroyida yaratilgan tarixiy dostonlardir",
+        "Ular toshga runik (O'rxun-Enasoy) yozuvida bitilgan qadimgi turkiy obidalardir",
+        "Ular XIX asrda Xivada tuzilgan shoirlar tazkiralaridir"
+      ],
+      "answer": 2,
+      "explanation": "Kultegin, Bilga xoqon, To'nyuquq bitiklari kabi yodgorliklar VII–VIII asrlarda toshga runik yozuvda bitilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mahmud Koshg'ariyning «Devonu lug'otit turk» asari haqidagi to'g'ri ma'lumotni toping.",
+      "options": [
+        "Turkiy tilda yozilgan payg'ambarlar haqidagi qissalar to'plami",
+        "Forsiy tilda yozilgan beshta dostondan iborat yirik asar",
+        "Ahmad Yugnakiy qalamiga mansub axloqiy-ta'limiy doston",
+        "Turkiy so'zlar arab tilida izohlangan lug'at bo'lib, unda maqol va she'rlar ham keltirilgan"
+      ],
+      "answer": 3,
+      "explanation": "«Devonu lug'otit turk» (XI asr) — turkiy so'zlarning arabcha izohli lug'ati, unda xalq maqollari va she'riy parchalar ham bor.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Muhabbatnoma» asarining muallifi va yaratilgan davri to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "Xorazmiy — XIV asr",
+        "Lutfiy — XI asr",
+        "Yusuf Xos Hojib — XV asr",
+        "Mahmud Koshg'ariy — XIV asr"
+      ],
+      "answer": 0,
+      "explanation": "«Muhabbatnoma»ni Xorazmiy 1353-yilda yozgan — bu XIII–XIV asrlar (Oltin O'rda muhiti) adabiyotiga kiradi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat Temuriylar davri (XIV asr oxiri – XV asr) shoirlari berilgan?",
+      "options": [
+        "Yusuf Xos Hojib, Lutfiy, Nodira",
+        "Rabg'uziy, Gulxaniy, Sakkokiy",
+        "Lutfiy, Sakkokiy, Atoiy",
+        "Mahmud Koshg'ariy, Atoiy, Uvaysiy"
+      ],
+      "answer": 2,
+      "explanation": "Lutfiy, Sakkokiy va Atoiy — Temuriylar davri shoirlari; Yusuf Xos Hojib va Koshg'ariy XI asr, Rabg'uziy XIV asr boshi, Nodira, Gulxaniy, Uvaysiy XIX asr vakillari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qoraxoniylar davri adabiyotiga xos asosiy xususiyat qaysi?",
+      "options": [
+        "Asosan hajviy she'rlar va satirik hikoyalar yaratilib, saroy tanqid qilingan",
+        "Adabiyot faqat og'zaki shaklda yashab, birorta yozma asar yaratilmagan",
+        "Asosiy janrlar roman, qissa va drama bo'lib, nasr she'riyatdan ustun kelgan",
+        "Ta'limiy-axloqiy yo'nalish ustun bo'lib, adolatli hukmdor va komil inson g'oyasi ilgari surilgan"
+      ],
+      "answer": 3,
+      "explanation": "«Qutadg'u bilig», «Hibat ul-haqoyiq» kabi asarlar adolat, bilim, odob va komil inson g'oyalarini targ'ib qiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asarlarni yaratilish davri bo'yicha xronologik tartiblang.\n1) «Muhabbatnoma»\n2) Kultegin bitigi\n3) «Qutadg'u bilig»\n4) Alisher Navoiyning «Xamsa»si",
+      "options": [
+        "2-3-1-4",
+        "3-2-1-4",
+        "2-1-3-4",
+        "2-3-4-1"
+      ],
+      "answer": 0,
+      "explanation": "Kultegin bitigi — VIII asr (732-y.), «Qutadg'u bilig» — XI asr (1069–1070), «Muhabbatnoma» — XIV asr (1353), Navoiy «Xamsa»si — XV asr oxiri (1483–1485).",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Nosiruddin Rabg'uziyning «Qisasi Rabg'uziy» asari haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "XI asrda yaratilgan, adolatli hukmdor haqidagi to'rt qahramonli doston",
+        "XIV asr boshida yaratilgan, payg'ambarlar haqidagi qissalardan iborat nasriy-she'riy asar",
+        "XV asrda yaratilgan, Gul va Navro'z sevgisi haqidagi ishqiy doston",
+        "VIII asrda toshga bitilgan, xoqonlar jasorati haqidagi bitik"
+      ],
+      "answer": 1,
+      "explanation": "«Qisasi Rabg'uziy» 1309–1310-yillarda yozilgan, payg'ambarlar qissalari nasr va she'r aralash bayon qilingan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Qutadg'u bilig» dostonidagi timsollar va ular ifodalagan tushunchalar to'g'ri berilgan qatorni toping.",
+      "options": [
+        "Kuntug'di — aql, Oyto'ldi — qanoat, O'gdulmish — adolat, O'zg'urmish — davlat (baxt)",
+        "Kuntug'di — davlat (baxt), Oyto'ldi — adolat, O'gdulmish — qanoat, O'zg'urmish — aql",
+        "Kuntug'di — qanoat, Oyto'ldi — aql, O'gdulmish — davlat (baxt), O'zg'urmish — adolat",
+        "Kuntug'di — adolat, Oyto'ldi — davlat (baxt), O'gdulmish — aql, O'zg'urmish — qanoat"
+      ],
+      "answer": 3,
+      "explanation": "Dostonda hukmdor Kuntug'di adolatni, vazir Oyto'ldi davlat-baxtni, uning o'g'li O'gdulmish aqlni, zohid O'zg'urmish qanoat (oqibat)ni ifodalaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "XIII–XIV asrlar (Oltin O'rda va Xorazm muhiti) adabiyoti vakillari to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "Lutfiy, Durbek, Atoiy, Gadoiy",
+        "Rabg'uziy, Xorazmiy, Qutb, Sayfi Saroyi",
+        "Yusuf Xos Hojib, Mahmud Koshg'ariy, Rabg'uziy, Xorazmiy",
+        "Nodira, Uvaysiy, Gulxaniy, Munis"
+      ],
+      "answer": 1,
+      "explanation": "Rabg'uziy, Xorazmiy («Muhabbatnoma»), Qutb («Xusrav va Shirin»), Sayfi Saroyi («Guliston bit-turkiy») — XIV asr vakillari; boshqa qatorlarda Temuriylar, Qoraxoniylar yoki XIX asr shoirlari bor.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

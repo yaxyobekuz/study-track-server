@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 665,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 1–3): Study helpline, Nine to five, On the move — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"I'm exhausted. I ___ for the exam all morning.\"",
+      "options": [
+        "am revising",
+        "have been revising",
+        "had revised",
+        "revise"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgacha davom etgan va natijasi (charchoq) ko'rinib turgan harakat — Present perfect continuous.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"You need to ___ an effort to attend every lecture.\"",
+      "options": [
+        "take",
+        "do",
+        "make",
+        "give"
+      ],
+      "answer": 2,
+      "explanation": "\"Make an effort\" — turg'un birikma (do/make farqi).",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I remember ___ the door, but now it's open!\"",
+      "options": [
+        "lock",
+        "locking",
+        "to lock",
+        "to have lock"
+      ],
+      "answer": 1,
+      "explanation": "\"Remember + -ing\" — o'tmishdagi harakatni eslash; \"remember to do\" esa bajarishni unutmaslik ma'nosida.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"When I was a child, I ___ walk to school every day.\"",
+      "options": [
+        "am used to",
+        "was used to",
+        "would",
+        "used"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi takroriy odat uchun \"would + V1\"; \"used\" dan keyin \"to\" kerak.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Her eyes were red because she ___.\"",
+      "options": [
+        "had cry",
+        "had been crying",
+        "has been crying",
+        "was cried"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi holatdan (qizargan ko'zlar) oldin davom etgan harakat — Past perfect continuous.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The company had to ___ fifty workers because of falling sales.\"",
+      "options": [
+        "lay off",
+        "carry out",
+        "take on",
+        "set up"
+      ],
+      "answer": 0,
+      "explanation": "\"Lay off\" — ishdan bo'shatish; \"take on\" esa ishga olish ma'nosini beradi.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I love ___ — it broadens the mind.\"",
+      "options": [
+        "travel",
+        "voyage",
+        "trip",
+        "journey"
+      ],
+      "answer": 0,
+      "explanation": "\"Travel\" — sanalmaydigan umumiy ot, artiklsiz ishlatiladi; trip/journey/voyage sanaladi va artikl talab qiladi.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"By the end of next month, they ___ the new bridge.\"",
+      "options": [
+        "will be finishing",
+        "are finishing",
+        "finish",
+        "will have finished"
+      ],
+      "answer": 3,
+      "explanation": "\"By the end of ...\" — kelajakdagi muddatgacha tugallangan harakat, Future perfect simple.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sorry, I ___ the instructions and did the wrong exercise.\"",
+      "options": [
+        "disunderstood",
+        "reunderstood",
+        "ununderstood",
+        "misunderstood"
+      ],
+      "answer": 3,
+      "explanation": "\"Mis-\" old qo'shimchasi \"noto'g'ri\" ma'nosini beradi: misunderstand.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Don't phone me at 8 o'clock — I ___ dinner with my parents then.\"",
+      "options": [
+        "will have had",
+        "had had",
+        "will be having",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "Kelajakdagi aniq paytda davom etayotgan harakat — Future continuous.",
+      "source": "Gateway 2nd ed. B2, Units 1–3 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 898,
+  "topicName": "Gapirish: A presentation; Translation in daily life; Dubbing and subtitles.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"I'd never tried Japanese food before, but I'd always wanted to.\" Which words are missed out after 'to'?",
+      "options": [
+        "tried Japanese food before",
+        "never try Japanese food",
+        "have tried Japanese food",
+        "try Japanese food"
+      ],
+      "answer": 3,
+      "explanation": "Ellipsis: 'wanted to (try Japanese food)' — 'to' dan keyin fe'lning bosh shakli va to'ldiruvchi tushirib qoldirilgan.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct ellipsis: 'My brother hates dubbed films, but I ____.'",
+      "options": [
+        "doesn't",
+        "don't",
+        "don't them",
+        "am not"
+      ],
+      "answer": 1,
+      "explanation": "'Hates' (Present Simple) ga qarama-qarshi: I don't (hate them) — yordamchi fe'l 'don't' qoladi.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'I've never tried subtitling a film, but I'd love ____.'",
+      "options": [
+        "it",
+        "doing",
+        "to",
+        "that"
+      ],
+      "answer": 2,
+      "explanation": "'would love to (try subtitling a film)' — infinitiv bo'lagi 'to' bilan tugaydi.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In your talk you want to show that you DON'T remember the details clearly. Which opener from the Speaking bank fits best?",
+      "options": [
+        "I have a vague recollection that ...",
+        "What sticks in my mind is ...",
+        "The most vivid memory I have is ...",
+        "What struck me was ..."
+      ],
+      "answer": 0,
+      "explanation": "'Vague' — noaniq, xira: tafsilotlar yaxshi esda emasligini bildiradi; qolganlari aniq xotirani bildiradi.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which expression for talking about past experiences is NOT correctly formed?",
+      "options": [
+        "If my memory serves me, ...",
+        "As my memory serves to me, ...",
+        "To the best of my recollection, ...",
+        "As far as I can remember, ..."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri ibora: 'If my memory serves me'; 'As my memory serves to me' noto'g'ri tuzilgan.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the long-turn task you have one minute to prepare before speaking for one to two minutes. What is the best way to use that minute?",
+      "options": [
+        "Write out your whole talk word for word.",
+        "Plan only your opening sentence carefully.",
+        "Note key words for each bullet point in the task.",
+        "Try to learn some new topic vocabulary."
+      ],
+      "answer": 2,
+      "explanation": "Bir daqiqada har bir punkt uchun kalit so'zlarni yozish nutqni tartibli qiladi; to'liq matn yozishga vaqt yetmaydi.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'I don't usually watch films in the original version, but I know I ____.'",
+      "options": [
+        "should",
+        "should to",
+        "must to",
+        "ought"
+      ],
+      "answer": 0,
+      "explanation": "Modal fe'l bilan ellipsis: 'I should (watch them...)'. 'should to', 'must to' noto'g'ri; 'ought' 'to' siz kelmaydi.",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Have you ever dubbed a film?\" Which reply uses ellipsis correctly?",
+      "options": [
+        "No, but my sister is.",
+        "No, but my sister have.",
+        "No, but my sister does.",
+        "No, but my sister has."
+      ],
+      "answer": 3,
+      "explanation": "Savol Present Perfect da (have dubbed), shuning uchun javobda yordamchi 'has' qoladi: my sister has (dubbed a film).",
+      "source": "Gateway B2+ SB p.129"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a discussion about dubbing and subtitles, which argument best supports the view that subtitles help language learning?",
+      "options": [
+        "Viewers don't need to read anything, so they can focus on the pictures.",
+        "Viewers hear the original voices while reading, so they link sounds and words.",
+        "Local actors get more work when foreign films are dubbed.",
+        "Dubbed films can reach people who have difficulty reading."
+      ],
+      "answer": 1,
+      "explanation": "Subtitrda asl ovoz eshitiladi va matn o'qiladi — tovush va so'z bog'lanadi; qolganlari dublyaj foydasiga dalillar.",
+      "source": "Gateway B2+ SB p.128"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'I meant to bring my notes for the presentation, but I forgot ____.'",
+      "options": [
+        "it to",
+        "to them",
+        "to",
+        "bringing"
+      ],
+      "answer": 2,
+      "explanation": "'forgot to (bring my notes)' — ellipsis; 'forgot bringing' ma'nosi boshqa (olib kelganini unutdi).",
+      "source": "Gateway B2+ SB p.129"
+    }
+  ]
+}

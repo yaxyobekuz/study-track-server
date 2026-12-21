@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 53,
+  "topicName": "Chiziqli tengsizlik va tengsizliklar sistemasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: 3x − 7 > 5x + 1",
+      "options": [
+        "x < −4",
+        "x > −4",
+        "x < 4",
+        "x > 4"
+      ],
+      "answer": 0,
+      "explanation": "−2x > 8; manfiy songa bo'lganda belgi o'zgaradi: x < −4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2(x − 3) ≤ 5 − x tengsizlikning eng katta butun yechimini toping.",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "−3"
+      ],
+      "answer": 0,
+      "explanation": "2x − 6 ≤ 5 − x ⇒ 3x ≤ 11 ⇒ x ≤ 11/3 ≈ 3.67; eng katta butun yechim 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizliklar sistemasini yeching: 2x − 1 > 3, x + 4 ≤ 10",
+      "options": [
+        "[2; 6)",
+        "(2; 6)",
+        "(−∞; 6]",
+        "(2; 6]"
+      ],
+      "answer": 3,
+      "explanation": "Birinchisidan x > 2, ikkinchisidan x ≤ 6; kesishma (2; 6].",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "−3 < 2x + 1 ≤ 7 qo'sh tengsizlikning nechta butun yechimi bor?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "−4 < 2x ≤ 6 ⇒ −2 < x ≤ 3; butun yechimlar −1, 0, 1, 2, 3 — 5 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: (x − 1)/2 − (x + 3)/3 < 1",
+      "options": [
+        "x > 15",
+        "x < 15",
+        "x < 3",
+        "x < 9"
+      ],
+      "answer": 1,
+      "explanation": "6 ga ko'paytiramiz: 3x − 3 − 2x − 6 < 6 ⇒ x − 9 < 6 ⇒ x < 15.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "3x + 2 > 11, 5 − x > −2 sistemaning butun yechimlari yig'indisini toping.",
+      "options": [
+        "18",
+        "22",
+        "15",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "x > 3 va x < 7 ⇒ butun yechimlar 4, 5, 6; yig'indi 15.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ning qanday qiymatlarida (a − 2)x > a − 2 tengsizlikning yechimi x < 1 bo'ladi?",
+      "options": [
+        "a > 2",
+        "a = 2",
+        "a < 2",
+        "a ≤ 2"
+      ],
+      "answer": 2,
+      "explanation": "a − 2 < 0 bo'lsa, bo'lganda belgi o'zgaradi va x < 1. a = 2 da 0 > 0 — yechim yo'q; a > 2 da x > 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ning qanday qiymatlarida x > a, x < 3 sistema yechimga ega emas?",
+      "options": [
+        "a > 3",
+        "a < 3",
+        "a ≤ 3",
+        "a ≥ 3"
+      ],
+      "answer": 3,
+      "explanation": "Yechim bo'lishi uchun a < 3 kerak; a = 3 da ham x > 3 va x < 3 kesishmaydi. Demak a ≥ 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2 < x < 5 va −3 < y < −1 bo'lsa, x − y ifoda qaysi oraliqda yotadi?",
+      "options": [
+        "(1; 4)",
+        "(3; 8)",
+        "(5; 6)",
+        "(−1; 4)"
+      ],
+      "answer": 1,
+      "explanation": "−y uchun 1 < −y < 3; qo'shsak 2 + 1 < x − y < 5 + 3, ya'ni (3; 8).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2x + 3 ≥ x − 1, 4 − 3x > −8, x/2 ≤ 1.5 sistemaning eng katta va eng kichik butun yechimlari ko'paytmasini toping.",
+      "options": [
+        "−16",
+        "−9",
+        "−12",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "x ≥ −4, x < 4, x ≤ 3 ⇒ −4 ≤ x ≤ 3; eng kichik −4, eng katta 3, ko'paytma −12.",
+      "source": "IDC 1"
+    }
+  ]
+}

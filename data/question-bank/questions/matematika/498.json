@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 498,
+  "topicName": "Erica Meltzer Grammar: Ch 12 Transitions & Logical Flow",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Many early critics dismissed Vincent van Gogh's paintings as crude and unskilled. ______ his works now rank among the most valuable paintings in the world.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Similarly,",
+        "For example,",
+        "However,",
+        "Therefore,"
+      ],
+      "answer": 2,
+      "explanation": "Tanqidchilar kamsitgan ↔ hozir eng qimmat asarlar: qarama-qarshilik — However.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The bridge's steel cables had corroded far more quickly than engineers had predicted. ______ the city closed the bridge to heavy trucks until repairs could be completed.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Consequently,",
+        "Nevertheless,",
+        "Likewise,",
+        "In other words,"
+      ],
+      "answer": 0,
+      "explanation": "Kabellar zanglagani — sabab, ko'prik yopilgani — natija: Consequently.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Some plants have evolved remarkable defenses against plant-eating animals. ______ certain acacia trees host colonies of ants that attack animals trying to feed on their leaves.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "In contrast,",
+        "As a result,",
+        "Still,",
+        "For instance,"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy da'vo (o'simliklar himoyasi) → aniq misol (akatsiya va chumolilar): For instance.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Hubble Space Telescope transformed astronomers' understanding of distant galaxies. ______ its observations helped scientists measure the rate at which the universe is expanding.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Instead,",
+        "Moreover,",
+        "Conversely,",
+        "Otherwise,"
+      ],
+      "answer": 1,
+      "explanation": "Keyingi gap yana bir hissani qo'shadi (qo'shimcha ma'lumot): Moreover.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Electric vehicles produce no tailpipe emissions, which makes them appealing to environmentally conscious drivers. ______ manufacturing their batteries requires mining materials such as lithium and cobalt, a process with significant environmental costs.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Specifically,",
+        "Even so,",
+        "In addition,",
+        "Thus,"
+      ],
+      "answer": 1,
+      "explanation": "Afzallik aytilgach, unga zid kamchilik keltiriladi — yon berish/qarama-qarshilik: Even so. \"In addition\" bir yo'nalishdagi fikrni qo'shadi.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The mayor's proposal received unanimous support from the city council. ______ all nine council members voted in favor of it.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "On the contrary,",
+        "Regardless,",
+        "Previously,",
+        "In other words,"
+      ],
+      "answer": 3,
+      "explanation": "\"unanimous\" = hammasi rozi; keyingi gap xuddi shuni boshqacha aytadi — qayta ifodalash: In other words.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The researchers expected the new fertilizer to increase crop yields. ______ yields in the treated fields fell by nearly 15 percent.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Instead,",
+        "Accordingly,",
+        "Similarly,",
+        "For this reason,"
+      ],
+      "answer": 0,
+      "explanation": "Kutilgan natija o'rniga teskarisi yuz berdi: Instead. \"Accordingly/For this reason\" sabab-natija bildiradi, bu yerda mantiqsiz.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the 1950s, Marie Tharp plotted thousands of ocean-depth measurements by hand, producing detailed maps of the Mid-Atlantic Ridge. ______ these maps provided crucial evidence for continental drift, a theory many geologists had long rejected.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "For example,",
+        "In contrast,",
+        "Eventually,",
+        "Meanwhile,"
+      ],
+      "answer": 2,
+      "explanation": "Xaritalar tuzilgan, keyinchalik ular nazariyaga dalil bo'lgan — vaqt ketma-ketligi: Eventually. \"Meanwhile\" bir vaqtdalikni bildiradi.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Octopuses have roughly 500 million neurons, a number comparable to that found in a dog's cerebral cortex. ______ unlike in dogs, about two-thirds of an octopus's neurons are located in its arms rather than in its brain.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Therefore,",
+        "For example,",
+        "Similarly,",
+        "However,"
+      ],
+      "answer": 3,
+      "explanation": "O'xshashlikdan (son jihatidan) farqqa (joylashuv) o'tish — qarama-qarshilik: However.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To make traditional Japanese washi paper, artisans start by stripping and soaking the inner bark of the kozo plant. Next, they beat the softened fibers into a pulp. ______ they scoop the pulp onto a fine screen and leave the sheets to dry.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Finally,",
+        "Conversely,",
+        "For instance,",
+        "Nevertheless,"
+      ],
+      "answer": 0,
+      "explanation": "Jarayon bosqichlari ketma-ket (start by..., Next, ...) — oxirgi bosqich: Finally.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    }
+  ]
+}

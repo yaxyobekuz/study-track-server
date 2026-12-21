@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 228,
+  "topicName": "Yozish: A description of a house; A leaflet. | Exam success: Checking your work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best opening for a description of your house?",
+      "options": [
+        "Hello, today I want to tell you about all houses.",
+        "I live in a small house on a quiet street near the city centre.",
+        "Buy our houses now - only 500 dollars!",
+        "My house is a house and it is good, good, good."
+      ],
+      "answer": 1,
+      "explanation": "Uy tavsifi joylashuv va umumiy ma'lumot bilan boshlanadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which paragraph order is most logical for a description of a house?",
+      "options": [
+        "my favourite room → where it is → rooms upstairs → rooms downstairs",
+        "rooms upstairs → my favourite room → where it is → rooms downstairs",
+        "rooms downstairs → where it is → my favourite room → rooms upstairs",
+        "where it is → rooms downstairs → rooms upstairs → my favourite room"
+      ],
+      "answer": 3,
+      "explanation": "Avval joylashuv, so'ng pastki va yuqori qavat, oxirida sevimli xona - mantiqiy tartib.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a LEAFLET?",
+      "options": [
+        "short headings and bullet points",
+        "a long story with many paragraphs",
+        "'Dear...' and 'Yours sincerely'",
+        "no headings and very long sentences"
+      ],
+      "answer": 0,
+      "explanation": "Varaqa (leaflet) qisqa sarlavhalar va ro'yxatlar bilan tez o'qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is most suitable for a leaflet called 'Make your home green!'?",
+      "options": [
+        "My grandmother usually turns off the lights.",
+        "Lights are made of glass and metal.",
+        "Turn off the lights when you leave a room!",
+        "Dear Mrs Smith, thank you for your letter."
+      ],
+      "answer": 2,
+      "explanation": "Leaflet o'quvchiga buyruq mayli (imperative) bilan maslahat beradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Checking your work: which sentence has a SPELLING mistake?",
+      "options": [
+        "The living room is next to the kitchen.",
+        "My bedroom has got a big wardrobe.",
+        "We've got a garden behind the house.",
+        "There are two bedrooms and a big kitchin."
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri yozilishi 'kitchen'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Checking your work: which sentence has a GRAMMAR mistake?",
+      "options": [
+        "There is three bedrooms upstairs.",
+        "There are three bedrooms upstairs.",
+        "There's a sofa in the living room.",
+        "There isn't a garage near our flat."
+      ],
+      "answer": 0,
+      "explanation": "Ko'plikdagi ot bilan 'There are' ishlatiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your work: which sentence is correct?",
+      "options": [
+        "My sister always is cleaning her room on Saturdays.",
+        "My sister cleans always her room on Saturdays.",
+        "My sister always cleans her room on Saturdays.",
+        "My sister always clean her room on Saturdays."
+      ],
+      "answer": 2,
+      "explanation": "Odat - present simple, 'always' asosiy fe'ldan oldin, 'she' bilan -s qo'shiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best word: 'The kitchen is small, ___ it's got everything we need.'",
+      "options": [
+        "because",
+        "but",
+        "so",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Qarama-qarshi fikr (kichik, lekin hammasi bor) 'but' bilan bog'lanadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT in a suitable style for a leaflet?",
+      "options": [
+        "Recycle your bottles and cans!",
+        "Why not walk to school?",
+        "I am writing to say that maybe you could possibly recycle.",
+        "Don't leave the TV on standby."
+      ],
+      "answer": 2,
+      "explanation": "Leaflet qisqa va to'g'ridan-to'g'ri bo'ladi; bu gap uzun, rasmiy xat uslubida.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your work: which sentence is completely correct?",
+      "options": [
+        "Our flat has got a balcony, and the living room is next to the kitchen.",
+        "Our flat have got a balcony, and the living room is next to the kitchen.",
+        "Our flat has got a balcony, and the living room is next of the kitchen.",
+        "Our flat has got a balcony, and the living room is next to the kitchin."
+      ],
+      "answer": 0,
+      "explanation": "'Flat' birlikda - 'has got'; predlog 'next to'; 'kitchen' to'g'ri yozilgan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 812,
+  "topicName": "Critical thinking: Reading articles critically.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A newspaper reports: \"Students who eat breakfast get better grades.\" A reader decides that eating breakfast improves grades. Which key concept warns against this conclusion?",
+      "options": [
+        "Every study needs a very large number of participants.",
+        "A result is conclusive only if a scientist reports it.",
+        "Correlation does not mean causation.",
+        "Newspapers should report only on medical research."
+      ],
+      "answer": 2,
+      "explanation": "Nonushta va baho birga uchrashi (correlation) nonushta bahoni oshiradi (causation) degani emas.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Before publishing the story, the journalist tried to corroborate the scientist's claim.\" What did the journalist do?",
+      "options": [
+        "Changed the claim slightly to make it sound more exciting",
+        "Asked the scientist to withdraw the claim before publication",
+        "Translated the claim so a wider audience could read it",
+        "Looked for other evidence to confirm the claim"
+      ],
+      "answer": 3,
+      "explanation": "Corroborate — boshqa tadqiqot/dalillar orqali tasdiqlash.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The results of the study are not conclusive.\" What does this mean?",
+      "options": [
+        "Some evidence exists, but it isn't definite proof.",
+        "The study has not finished, so there are no results yet.",
+        "The study proved the opposite of what scientists expected.",
+        "Nobody outside the research team has read the results."
+      ],
+      "answer": 0,
+      "explanation": "Conclusive — qat'iy isbotlovchi; \"not conclusive\" — dalil bor, lekin yakuniy isbot emas.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An article says: \"Towns that sell more ice cream also have more drowning accidents, so ice cream causes drowning.\" What is the main weakness in this reasoning?",
+      "options": [
+        "The article doesn't say which ice cream flavours were sold in each town.",
+        "A third factor, such as hot weather, could explain both things.",
+        "Drowning accidents are far too rare to be studied in a scientific way.",
+        "Ice cream sales cannot be measured accurately in different towns."
+      ],
+      "answer": 1,
+      "explanation": "Ikkalasini issiq havo keltirib chiqaradi; korrelyatsiya sabab-oqibat emas.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are checking how reliable a science article is. Which question is LEAST useful?",
+      "options": [
+        "Who carried out the research the article mentions?",
+        "Does the article give a link to the original study?",
+        "Who owns the website, and why was the article written?",
+        "How many times has the article been shared online?"
+      ],
+      "answer": 3,
+      "explanation": "Ishonchlilik tadqiqotchi, asl manba va maqsadga bog'liq; maqola necha marta ulashilgani (mashhurlik) uning to'g'riligini ko'rsatmaydi.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A study concluding that sugary drinks are harmless was paid for by a soft-drinks company. What should a critical reader consider first?",
+      "options": [
+        "Whether the funder benefits from this conclusion",
+        "That the study must be correct, as companies can afford better labs",
+        "That the conclusion is automatically false because a company paid",
+        "That the study is reliable because it was published very quickly"
+      ],
+      "answer": 0,
+      "explanation": "Tanqidiy o'quvchi kontekst va maqsadni tekshiradi: moliyalovchi natijadan manfaatdor bo'lishi mumkin, lekin bu avtomatik yolg'on degani emas.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A study found that countries which eat more chocolate win more Nobel prizes. One country won many prizes but ate little chocolate; the author suggested this was because of national bias. What is the most critical response?",
+      "options": [
+        "The anomaly proves that chocolate really makes people clever.",
+        "The explanation is only speculation, not evidence.",
+        "The anomaly should be ignored because it involves only one country.",
+        "The author's explanation shows the research is now conclusive."
+      ],
+      "answer": 1,
+      "explanation": "Anomaliya uchun taklif qilingan izoh — faraz, dalil emas; u xulosani mustahkamlamaydi.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A report says the link between two factors has a \"P value\" of 0.0001 – less than a one-in-10,000 chance that the results happened by chance. Which conclusion is justified?",
+      "options": [
+        "One factor definitely causes the other, as the value is so low.",
+        "The study must have included at least 10,000 people in total.",
+        "The link is unlikely to be chance but isn't proof of cause.",
+        "The results are wrong in exactly one case out of every 10,000."
+      ],
+      "answer": 2,
+      "explanation": "Past P value korrelyatsiya tasodifiy emasligini ko'rsatadi, ammo sabab-oqibatni isbotlamaydi.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Headline: \"Coffee makes you live longer!\" The study observed 500 adults and found that coffee drinkers lived slightly longer on average. Which description of the study is most accurate?",
+      "options": [
+        "It found a small link between coffee and longer life.",
+        "It proved that drinking coffee causes people to live longer lives.",
+        "It showed that coffee is actually harmful to most adults who drink it.",
+        "It found no connection at all between coffee and life expectancy."
+      ],
+      "answer": 0,
+      "explanation": "Kuzatuv tadqiqoti faqat kichik bog'liqlik (correlation) topgan; sarlavha uni sabab sifatida bo'rttirib ko'rsatgan.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A news website claims a new diet improves memory. Which piece of information would best CORROBORATE this claim?",
+      "options": [
+        "The same story appearing on twenty other websites",
+        "A quote from the company that sells the diet",
+        "Thousands of likes on the article's social media post",
+        "An independent study at another university reaching the same result"
+      ],
+      "answer": 3,
+      "explanation": "Corroborate — mustaqil tadqiqot orqali tasdiqlash; boshqa saytlar bir xil press-relizni ko'chirgan bo'lishi mumkin.",
+      "source": "Gateway B2+ SB p.48–49"
+    }
+  ]
+}

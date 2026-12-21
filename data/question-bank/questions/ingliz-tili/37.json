@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 37,
+  "topicName": "Have/do/go birikmalari; oylar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I ___ my homework every evening.",
+      "options": [
+        "do",
+        "make",
+        "go",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "Uy vazifasi bilan 'do' ishlatiladi: do homework ('make' emas).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On Saturdays we often ___ swimming.",
+      "options": [
+        "do",
+        "go",
+        "have",
+        "make"
+      ],
+      "answer": 1,
+      "explanation": "-ing bilan tugaydigan mashg'ulotlar 'go' bilan: go swimming, go shopping.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is NOT correct?",
+      "options": [
+        "have a shower",
+        "go shopping",
+        "do the housework",
+        "go a party"
+      ],
+      "answer": 3,
+      "explanation": "To'g'risi 'have a party' yoki 'go to a party'; 'go a party' xato.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The tenth month of the year is ___.",
+      "options": [
+        "September",
+        "November",
+        "October",
+        "December"
+      ],
+      "answer": 2,
+      "explanation": "Oylar tartibi: ... September (9), October (10), November (11).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: When's your birthday? B: It's ___.",
+      "options": [
+        "in fifth May",
+        "on the fifth of May",
+        "at the five May",
+        "on May five of"
+      ],
+      "answer": 1,
+      "explanation": "Sana bilan 'on' + tartib son: on the fifth of May.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you write 'twenty-second' with numbers?",
+      "options": [
+        "22th",
+        "22rd",
+        "22st",
+        "22nd"
+      ],
+      "answer": 3,
+      "explanation": "2 bilan tugagan tartib sonlar (11–13 dan tashqari) -nd oladi: 22nd.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which ordinal number is spelled correctly?",
+      "options": [
+        "twelveth",
+        "twelfth",
+        "fiveth",
+        "nineth"
+      ],
+      "answer": 1,
+      "explanation": "twelve → twelfth (ve → f), five → fifth, nine → ninth.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"At the weekend I ___ the shopping, ___ lunch with my family and ___ to the cinema.\"",
+      "options": [
+        "do / have / go",
+        "go / have / do",
+        "have / do / go",
+        "do / go / have"
+      ],
+      "answer": 0,
+      "explanation": "do the shopping, have lunch, go to the cinema — barqaror birikmalar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My birthday is two months after March, on the third day of the month. When is my birthday?",
+      "options": [
+        "on the third of June",
+        "on the second of May",
+        "on the third of May",
+        "on the thirtieth of May"
+      ],
+      "answer": 2,
+      "explanation": "Martdan ikki oy keyin — May; oyning 3-kuni — the third of May.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"In July we usually go to the sea, have a lot of fun and do swimming every day.\"",
+      "options": [
+        "go to the sea",
+        "have a lot of fun",
+        "do swimming",
+        "every day"
+      ],
+      "answer": 2,
+      "explanation": "-ing mashg'ulotlari 'go' bilan: go swimming, 'do swimming' emas.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

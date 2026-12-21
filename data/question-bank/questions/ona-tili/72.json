@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 72,
+  "topicName": "Biriktiruv bog'lovchilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat biriktiruv bog'lovchilari berilgan?",
+      "options": [
+        "va, uchun, hamda",
+        "faqat, ham, va",
+        "va, hamda, ham",
+        "va, hamda, haqida"
+      ],
+      "answer": 2,
+      "explanation": "Va, hamda, ham — biriktiruv bog'lovchilari; uchun, haqida — ko'makchi, faqat — yuklama.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Dalada paxta, bug'doy va makkajo'xori o'sadi hamda mo'l hosil beradi.' Gapda nechta biriktiruv bog'lovchisi bor?",
+      "options": [
+        "1 ta",
+        "3 ta",
+        "4 ta",
+        "2 ta"
+      ],
+      "answer": 3,
+      "explanation": "Va va hamda — 2 ta biriktiruv bog'lovchisi; vergul bog'lovchi emas.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tinish belgisi to'g'ri qo'yilgan gapni toping.",
+      "options": [
+        "Bozordan ham olma ham nok oldik.",
+        "Bozordan ham olma, ham nok oldik.",
+        "Bozordan olma, va nok oldik.",
+        "Bozordan, olma va nok oldik."
+      ],
+      "answer": 1,
+      "explanation": "Takrorlangan ham...ham bilan bog'langan uyushiq bo'laklar orasiga vergul qo'yiladi; yakka va oldidan vergul qo'yilmaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda biriktiruv bog'lovchisi qatnashgan?",
+      "options": [
+        "Kuchli shamol turgani uchun yomg'ir yog'madi.",
+        "Faqat shamol turdi.",
+        "Shamol turdi va yomg'ir yog'a boshladi.",
+        "Shamol turdi, yomg'ir yog'madi."
+      ],
+      "answer": 2,
+      "explanation": "Va — biriktiruv bog'lovchisi; uchun — ko'makchi, faqat — yuklama, oxirgi gapda bog'lovchi yo'q.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ham...ham bilan bog'langan uyushiq bo'laklar to'ldiruvchi vazifasida kelgan?",
+      "options": [
+        "U ham kitobni, ham jurnalni o'qidi.",
+        "Ham akam, ham ukam sportga qatnaydi.",
+        "Bu bola ham aqlli, ham odobli.",
+        "U ham bugun, ham ertaga keladi."
+      ],
+      "answer": 0,
+      "explanation": "Kitobni, jurnalni — nimani? so'rog'iga javob beruvchi uyushiq to'ldiruvchilar; boshqalarida ham...ham uyushiq ega, kesim va holni bog'lagan.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Hamda' bog'lovchisi o'rinli va to'g'ri qo'llangan gapni toping.",
+      "options": [
+        "Majlisda hamda direktor, o'qituvchilar qatnashdi.",
+        "Hamda majlisda direktor va barcha o'qituvchilar faol qatnashdi.",
+        "Majlisda direktor hamda, o'qituvchilar qatnashdi.",
+        "Majlisda direktor, o'qituvchilar hamda ota-onalar qatnashdi."
+      ],
+      "answer": 3,
+      "explanation": "Hamda uyushiq bo'laklar orasida, odatda oxirgisidan oldin keladi va undan keyin vergul qo'yilmaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda biriktiruv bog'lovchisi uyushiq kesimlarni bog'lagan?",
+      "options": [
+        "O'quvchilar va o'qituvchilar kitob o'qishdi.",
+        "O'quvchilar kitob va jurnal o'qishdi.",
+        "O'quvchilar kitob o'qishdi va uni muhokama qilishdi.",
+        "Aqlli va odobli o'quvchilar kitob o'qishdi."
+      ],
+      "answer": 2,
+      "explanation": "O'qishdi va muhokama qilishdi — uyushiq kesimlar; boshqalarida va uyushiq ega, to'ldiruvchi, aniqlovchini bog'lagan.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda biriktiruv bog'lovchisi o'rinsiz takrorlanib, uslubiy xatoga yo'l qo'yilgan?",
+      "options": [
+        "Bozordan olma, nok, uzum hamda anor oldik.",
+        "Bozordan olma va nok va uzum va anor oldik.",
+        "Bozordan olma, nok, uzum va anor oldik.",
+        "Bozordan ham olma, ham nok, ham uzum oldik."
+      ],
+      "answer": 1,
+      "explanation": "Va bog'lovchisi odatda oxirgi uyushiq bo'lakdan oldin bir marta qo'llanadi; har bo'lak orasida takrorlanishi uslubiy xato, ham...ham esa takroriy bog'lovchi sifatida to'g'ri.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Biriktiruv bog'lovchilari qanday munosabatni ifodalaydi?",
+      "options": [
+        "bir xil bo'laklar yoki voqealarni qo'shib, birga ko'rsatishni",
+        "voqealarni bir-biriga qarama-qarshi qo'yishni",
+        "birining sababi, ikkinchisining natijasini",
+        "bir nechtasidan faqat birini tanlashni"
+      ],
+      "answer": 0,
+      "explanation": "Biriktiruv bog'lovchilari so'z yoki gaplarni qo'shib, ularni birgalikda ko'rsatadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'bilan' so'zini 'va' bilan almashtirib bo'lmaydi, ya'ni u bog'lovchi emas?",
+      "options": [
+        "Akam bilan men maslahatlashdik.",
+        "Akam men bilan maslahatlashdi.",
+        "Dasturxonga non bilan choy qo'yildi.",
+        "Olim bilan Salim — yaqin do'stlar."
+      ],
+      "answer": 1,
+      "explanation": "Akam men bilan maslahatlashdi — bilan ko'makchi; boshqalarida bilan uyushiq bo'laklarni bog'lab, va bilan almashadi.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

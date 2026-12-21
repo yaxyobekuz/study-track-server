@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 65,
+  "topicName": "O'zlik olmoshi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "O'zlik olmoshi haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "o'z so'zidan iborat, faqat ko'plik qo'shimchasi bilan qo'llanadi",
+        "o'zi so'zidan iborat, hech qachon kelishik olmaydi",
+        "o'z so'zidan iborat, ko'pincha egalik qo'shimchasi bilan qo'llanadi",
+        "o'zlik so'zidan iborat, egalik qo'shimchasini olmaydi"
+      ],
+      "answer": 2,
+      "explanation": "O'zlik olmoshi o'z so'zi bo'lib, odatda egalik bilan (o'zim, o'zing, o'zi) qo'llanadi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'zlik olmoshi ega vazifasida kelgan?",
+      "options": [
+        "Bu masalani o'zim yechdim.",
+        "O'zimni bugun yaxshi his qilyapman.",
+        "O'z vataningni sev.",
+        "Buni o'zingdan so'ramoqchiman."
+      ],
+      "answer": 0,
+      "explanation": "O'zim — kim yechdi? so'rog'iga javob beradi, ega.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'o'zi' so'zi oldingi so'zni ta'kidlash (kuchaytirish) uchun qo'llangan?",
+      "options": [
+        "U o'zini oynada ko'rdi.",
+        "Bola o'z xonasini yig'ishtirdi.",
+        "Sen hamma vaqt o'zingga ishonishing kerak.",
+        "Majlisga direktorning o'zi keldi."
+      ],
+      "answer": 3,
+      "explanation": "Direktorning o'zi — boshqa kishi emas, aynan direktor ekanini ta'kidlaydi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'zlik olmoshi I, II, III shaxs birlikda to'g'ri tartibda berilgan qatorni toping.",
+      "options": [
+        "o'zim, o'zi, o'zing",
+        "o'zing, o'zim, o'zi",
+        "o'zim, o'zing, o'zi",
+        "o'zimiz, o'zingiz, o'zlari"
+      ],
+      "answer": 2,
+      "explanation": "-im — I, -ing — II, -i — III shaxs birlik egalik; oxirgi qator ko'plik.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'o'z' so'zi egalik qo'shimchasisiz aniqlovchi vazifasida kelgan?",
+      "options": [
+        "O'zing bu ishni puxta bil.",
+        "Har kim o'z ishini puxta bilishi kerak.",
+        "O'zimizning ishimizni puxta bilamiz.",
+        "Ishni o'zlari puxta bilishadi."
+      ],
+      "answer": 1,
+      "explanation": "O'z ishini — o'z qo'shimchasiz otdan oldin kelib aniqlovchi bo'lgan; o'zimizning da egalik bor.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'zimga' so'zining tarkibi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "o'z + im (egalik) + ga (jo'nalish)",
+        "o'z + imga (jo'nalish kelishigi)",
+        "o'zi + m (egalik) + ga (chiqish)",
+        "o'z + im (egalik) + ga (o'rin-payt)"
+      ],
+      "answer": 0,
+      "explanation": "o'z — o'zlik olmoshi, -im — I shaxs birlik egalik, -ga — jo'nalish kelishigi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'zlik olmoshi to'ldiruvchi vazifasida kelgan?",
+      "options": [
+        "O'zi ertaga albatta keladi.",
+        "Do'stim o'zini ehtiyot qilmadi.",
+        "U har doim o'z so'zida qat'iy turdi.",
+        "Ishni o'zim tugatdim."
+      ],
+      "answer": 1,
+      "explanation": "O'zini — kimni? so'rog'iga javob beruvchi to'ldiruvchi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z o'zlik olmoshi emas?",
+      "options": [
+        "o'zimizni",
+        "o'zingizdan",
+        "o'zgardi",
+        "o'zlariga"
+      ],
+      "answer": 2,
+      "explanation": "O'zgardi — o'zgarmoq fe'li; qolganlari o'z olmoshining egalik va kelishikli shakllari.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'zlari' shakli qaysi shaxs-sonni bildiradi?",
+      "options": [
+        "II shaxs ko'plik",
+        "I shaxs ko'plik",
+        "III shaxs birlik",
+        "III shaxs ko'plik"
+      ],
+      "answer": 3,
+      "explanation": "o'z + lari — III shaxs ko'plik egalik qo'shimchasi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda o'zlik olmoshi kesim vazifasida kelgan?",
+      "options": [
+        "O'zim bu rasmni chizdim.",
+        "Bu rasmni chizgan o'zimman.",
+        "O'zimga bu rasm yoqdi.",
+        "O'zimning rasmim ko'rgazmaga qo'yildi."
+      ],
+      "answer": 1,
+      "explanation": "O'zimman — kim? so'rog'iga javob bo'lib, kesim; boshqalarida ega, to'ldiruvchi, aniqlovchi.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

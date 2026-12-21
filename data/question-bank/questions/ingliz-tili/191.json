@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 191,
+  "topicName": "Grammatika: be going to; Prepositions of time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Look at those black clouds! It ___ rain.",
+      "options": [
+        "is going to",
+        "are going to",
+        "going to",
+        "is go to"
+      ],
+      "answer": 0,
+      "explanation": "Ko'rinib turgan belgiga asoslangan bashorat: it + is going to + fe'l.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My birthday is ___ 12th May.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "by"
+      ],
+      "answer": 2,
+      "explanation": "Aniq sana oldidan \"on\".",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "medium",
+      "text": "School finishes ___ June, so we're going to go on holiday ___ July.",
+      "options": [
+        "on / in",
+        "in / in",
+        "in / on",
+        "at / in"
+      ],
+      "answer": 1,
+      "explanation": "Oylar oldidan \"in\": in June, in July.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"___ you going to ___ a new bike?\" \"Yes, I am.\"",
+      "options": [
+        "Do / buy",
+        "Are / buying",
+        "Is / buy",
+        "Are / buy"
+      ],
+      "answer": 3,
+      "explanation": "Savol: Are + you + going to + fe'lning o'zak shakli.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My sister ___ going to travel by plane — she's afraid of flying.",
+      "options": [
+        "doesn't",
+        "not",
+        "isn't",
+        "aren't"
+      ],
+      "answer": 2,
+      "explanation": "be going to inkori: she + isn't + going to.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The film starts ___ 7.30 ___ the evening.",
+      "options": [
+        "at / in",
+        "on / in",
+        "at / on",
+        "in / at"
+      ],
+      "answer": 0,
+      "explanation": "Soat oldidan \"at\", kunning qismi oldidan \"in the evening\".",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "hard",
+      "text": "We're going to have a party ___ Saturday evening.",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "Hafta kuni + kun qismi birikmasi \"on\" bilan: on Saturday evening (in the evening bo'lsa ham).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What ___ you going to do ___ 2027?",
+      "options": [
+        "do / in",
+        "are / in",
+        "are / on",
+        "is / at"
+      ],
+      "answer": 1,
+      "explanation": "you bilan \"are going to\"; yillar oldidan \"in\".",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "I'm going to start a new course in September.",
+        "I'm going start a new course in September.",
+        "I going to start a new course on September.",
+        "I'm going to starting a new course in September."
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri tuzilma: am + going to + fe'l o'zagi; oy oldidan \"in\".",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ night I'm going to look at the stars with my telescope.",
+      "options": [
+        "In",
+        "On",
+        "At",
+        "By"
+      ],
+      "answer": 2,
+      "explanation": "Turg'un birikma: at night.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Grammar: be going to; Prepositions of time"
+    }
+  ]
+}

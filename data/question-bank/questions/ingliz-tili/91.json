@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 91,
+  "topicName": "Lug'at: Everyday activities; Free-time activities; Places in a town.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I ___ my teeth every morning and evening.",
+      "options": [
+        "brush",
+        "wash",
+        "make",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "Tish uchun \"brush your teeth\" birikmasi ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the morning I ___ dressed and ___ breakfast.",
+      "options": [
+        "do / make",
+        "make / do",
+        "go / do",
+        "get / have"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikmalar: get dressed, have breakfast.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can borrow books for free at the ___.",
+      "options": [
+        "bookshop",
+        "library",
+        "museum",
+        "bank"
+      ],
+      "answer": 1,
+      "explanation": "Kitobni vaqtincha olish (borrow) — kutubxonada; bookshop'da sotib olinadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On Saturdays I ___ shopping with my mum.",
+      "options": [
+        "play",
+        "go",
+        "make",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "\"Go shopping\" — doimiy birikma.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ basketball on Mondays and I ___ karate on Fridays.",
+      "options": [
+        "do / play",
+        "go / play",
+        "make / go",
+        "play / do"
+      ],
+      "answer": 3,
+      "explanation": "Koptokli o'yinlar bilan \"play\", jang san'atlari bilan \"do\" ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can see old paintings and statues at the ___.",
+      "options": [
+        "museum",
+        "sports centre",
+        "post office",
+        "train station"
+      ],
+      "answer": 0,
+      "explanation": "Eski rasm va haykallar muzeyda bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is NOT correct?",
+      "options": [
+        "go swimming",
+        "go skateboarding",
+        "play swimming",
+        "play chess"
+      ],
+      "answer": 2,
+      "explanation": "-ing bilan tugaydigan faoliyatlar \"go\" bilan: go swimming; \"play swimming\" xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I've got a headache and I need some medicine. Where do I go?",
+      "options": [
+        "the post office",
+        "the train station",
+        "the library",
+        "the pharmacy"
+      ],
+      "answer": 3,
+      "explanation": "Dori dorixonada (pharmacy; Britaniyada chemist's ham) sotiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is a logical morning routine?",
+      "options": [
+        "get up → have a shower → get dressed → go to school",
+        "go to school → get up → have a shower → get dressed",
+        "get dressed → have a shower → get up → go to school",
+        "have a shower → get up → go to school → get dressed"
+      ],
+      "answer": 0,
+      "explanation": "Avval turish, so'ng dush, kiyinish va maktabga borish — mantiqiy tartib.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "I do my homework after school.",
+        "I make my bed every morning.",
+        "I do a shower before breakfast.",
+        "I watch TV in the evening."
+      ],
+      "answer": 2,
+      "explanation": "\"Shower\" bilan \"have\" ishlatiladi: I have a shower; \"do a shower\" xato.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

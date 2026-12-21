@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 458,
+  "topicName": "Erica Meltzer Grammar: Ch 5 Run-ons, Comma Splices & Transitions",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The museum's new wing was designed to let in as much natural light as ______ some curators worry that the sunlight will fade the older paintings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "possible,",
+        "possible but",
+        "possible, but",
+        "possible, but,"
+      ],
+      "answer": 2,
+      "explanation": "Ikki mustaqil gap vergul + FANBOYS bog'lovchisi (\"but\") bilan bog'lanadi. Faqat vergul — comma splice; vergulsiz — run-on; \"but\" dan keyin vergul qo'yilmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Honeybees communicate the location of food through a movement known as the waggle ______ angle of the dance indicates the direction of the flowers relative to the sun.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "dance. The",
+        "dance, the",
+        "dance the",
+        "dance, and, the"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap: nuqta bilan ajratish kerak. Vergul — comma splice, belgisiz — run-on; \"and\" dan keyin vergul qo'yilmaydi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Most substances become denser as they change from a liquid to a solid. Water, ______, becomes less dense when it freezes, which is why ice floats on the surface of lakes.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "therefore",
+        "for example",
+        "similarly",
+        "however"
+      ],
+      "answer": 3,
+      "explanation": "Suv ko'pchilik moddalarga qarama-qarshi xususiyatga ega — zid munosabat: \"however\".",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In 2018 the city replaced its diesel buses with electric models. ______ air quality along the main bus routes improved measurably within two years.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Nevertheless,",
+        "As a result,",
+        "In contrast,",
+        "For instance,"
+      ],
+      "answer": 1,
+      "explanation": "Havo sifati yaxshilanishi — elektr avtobuslarga o'tishning natijasi: sabab–oqibat \"As a result\".",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mount Everest is the highest mountain above sea ______ Mauna Kea in Hawaii is taller when measured from its base on the ocean floor.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "level, but",
+        "level, however,",
+        "level however",
+        "level,"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gap vergul + \"but\" bilan bog'lanadi. \"however\" bog'lovchi emas (o'tish so'zi), vergul bilan qo'llansa comma splice bo'ladi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Early telescopes produced blurry images because their glass lenses bent different colors of light by different amounts. ______ Isaac Newton designed a telescope that used a curved mirror instead of a lens.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "In addition,",
+        "Similarly,",
+        "To solve this problem,",
+        "Even so,"
+      ],
+      "answer": 2,
+      "explanation": "Nyutonning ko'zgu teleskopi oldingi gapdagi muammoga yechim: \"To solve this problem\".",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The novelist wrote her first three books entirely in ______ switched to a typewriter only after her publisher complained that her handwriting was difficult to read.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "longhand, she then",
+        "longhand and then",
+        "longhand, then she",
+        "longhand, she"
+      ],
+      "answer": 1,
+      "explanation": "\"wrote ... and then switched\" — bitta egaga ikki kesim, gap bitta bo'lib qoladi. \"then\" bog'lovchi emas, shuning uchun qolgan variantlar comma splice.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Some species of bamboo can grow nearly a meter in a single ______ them among the fastest-growing plants on Earth.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "day, this makes",
+        "day, it makes",
+        "day. Making",
+        "day, making"
+      ],
+      "answer": 3,
+      "explanation": "\"making ...\" — sifatdoshli ibora, vergul bilan bog'lanadi. \"this makes\"/\"it makes\" — comma splice; nuqtadan keyin \"Making ...\" fragment.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Critics initially dismissed the composer's use of electronic sounds as a passing gimmick. ______ within a decade, the techniques she had pioneered became standard in film scoring.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Indeed,",
+        "Thus,",
+        "Yet,",
+        "Likewise,"
+      ],
+      "answer": 2,
+      "explanation": "Tanqidchilar \"o'tkinchi\" degan, lekin usullar standartga aylangan — zid munosabat: \"Yet,\". \"Indeed\" va \"Thus\" fikrni tasdiqlaydi/natija beradi.",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The first clinical trials of the vaccine were relatively ______ the results were promising enough to justify a much larger study.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "small. However,",
+        "small, however,",
+        "small however",
+        "small, however"
+      ],
+      "answer": 0,
+      "explanation": "\"however\" — o'tish so'zi, bog'lovchi emas; ikki mustaqil gapni vergul bilan bog'lay olmaydi. To'g'risi: nuqta + \"However,\".",
+      "source": "Erica Meltzer Verbal, Ch 5"
+    }
+  ]
+}

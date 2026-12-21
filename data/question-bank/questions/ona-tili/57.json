@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 57,
+  "topicName": "O'tgan zamon shakllari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Ukam darsini tayyorladi' gapidagi fe'lni so'zlovchi harakatni ko'rmagan, keyin bilgan ma'nosidagi shaklga o'tkazing.",
+      "options": [
+        "tayyorlabdi",
+        "tayyorlagan edi",
+        "tayyorlardi",
+        "tayyorlayotgan edi"
+      ],
+      "answer": 0,
+      "explanation": "-ibdi (-bdi) shakli harakat so'zlovchi guvohligisiz bo'lib o'tganini, uni keyin bilganini bildiradi: tayyorla + bdi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'tgan zamon davom (odatiy) fe'li bor?",
+      "options": [
+        "Kecha daryoda cho'mildim.",
+        "Ertaga daryoda cho'milaman.",
+        "Bolaligimda har kuni daryoda cho'milardim.",
+        "Hozir daryoda cho'milyapman."
+      ],
+      "answer": 2,
+      "explanation": "'Cho'milardim' (-ar + edi) o'tmishda takrorlanib, davom etib turgan harakatni bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda so'zlovchi harakatning guvohi bo'lmagani, uni keyin bilgani ifodalangan?",
+      "options": [
+        "Kechasi qalin qor yog'di.",
+        "Kechasi qalin qor yog'ibdi.",
+        "Kechasi qalin qor yog'ayotgan edi.",
+        "Har qishda qalin qor yog'ardi."
+      ],
+      "answer": 1,
+      "explanation": "-ibdi shakli harakat so'zlovchi ko'rmagan holda bo'lib o'tganini, uni natijasiga qarab bilganini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'U xat yozyapti' gapidagi fe'lni o'tgan zamon davom shakliga o'tkazing.",
+      "options": [
+        "yozayotgan edi",
+        "yozib bo'lgan edi",
+        "yozdi",
+        "yozibdi"
+      ],
+      "answer": 0,
+      "explanation": "O'tgan zamonda davom etayotgan harakat -ayotgan edi shakli bilan beriladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Men kelganimda, u allaqachon ketgan edi' gapidagi 'ketgan edi' qanday ma'no bildiradi?",
+      "options": [
+        "o'tmishda muntazam ravishda takrorlanib turgan harakat",
+        "boshqa o'tgan harakatdan oldin tugagan harakat",
+        "nutq paytida davom etayotgan harakat",
+        "nutq paytidan keyin bo'ladigan harakat"
+      ],
+      "answer": 1,
+      "explanation": "-gan edi shakli o'tmishdagi boshqa harakatdan (kelishimdan) ilgari tugagan harakatni bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Opam kecha bozorga bormadi' gapidagi fe'lda zamon ma'nosini qaysi qo'shimcha bildiradi?",
+      "options": [
+        "-ma",
+        "-a",
+        "-di",
+        "-r"
+      ],
+      "answer": 2,
+      "explanation": "bor-ma-di: -ma bo'lishsizlikni, -di esa aniq o'tgan zamonni bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat o'tgan zamon fe'llari berilgan?",
+      "options": [
+        "o'qiydi, yozadi, keladi",
+        "o'qiyapti, yozmoqda, kelyapti",
+        "o'qimoqchi, yozmoqchi, kelmoqchi",
+        "o'qidi, yozgan edi, kelardi"
+      ],
+      "answer": 3,
+      "explanation": "-di, -gan edi, -ar edi — o'tgan zamon shakllari; boshqa qatorlarda hozirgi va kelasi zamon shakllari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda fe'lning zamon shakli payt bildiruvchi so'zga mos kelmagan?",
+      "options": [
+        "Kecha maktabda majlis bo'ldi.",
+        "Ertaga maktabda majlis bo'ldi.",
+        "O'tgan yili bu yerda bog' bor edi.",
+        "Bolaligimda ertak tinglardim."
+      ],
+      "answer": 1,
+      "explanation": "'Ertaga' kelasi paytni bildiradi, 'bo'ldi' esa aniq o'tgan zamon — mantiqiy nomuvofiqlik.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi fe'lda -di qo'shimchasi o'tgan zamonni bildirmaydi?",
+      "options": [
+        "o'qidi",
+        "yozdi",
+        "o'qiydi",
+        "ishladi"
+      ],
+      "answer": 2,
+      "explanation": "'O'qiydi' — o'qi-y-di: hozirgi-kelasi zamon shakli; boshqalarida -di aniq o'tgan zamon qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'tgan yozda har kuni ertalab bobom bilan bog'ga ...' gapini mos fe'l shakli bilan to'ldiring.",
+      "options": [
+        "chiqamiz",
+        "chiqyapmiz",
+        "chiqmoqchimiz",
+        "chiqardik"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishda muntazam takrorlangan harakat o'tgan zamon davom shakli (-ar edi) bilan beriladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

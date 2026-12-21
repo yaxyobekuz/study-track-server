@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 836,
+  "topicName": "Grammatika: Reporting structures.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"I'll help you with the move,\" said Kate.\nKate ______ me with the move.",
+      "options": [
+        "offered helping",
+        "offered to help",
+        "suggested to help",
+        "offered me helping"
+      ],
+      "answer": 1,
+      "explanation": "\"Offer\" dan keyin to-infinitiv keladi: offer to do something.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"You broke the window!\" the neighbour said to Dan.\nThe neighbour accused Dan ______ the window.",
+      "options": [
+        "for breaking",
+        "to break",
+        "that he broke",
+        "of breaking"
+      ],
+      "answer": 3,
+      "explanation": "Andoza: accuse somebody of + gerund.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sorry I'm late,\" said Mia. Which reported version is correct?",
+      "options": [
+        "Mia apologised for being late.",
+        "Mia apologised to be late.",
+        "Mia apologised being late.",
+        "Mia apologised of being late."
+      ],
+      "answer": 0,
+      "explanation": "Andoza: apologise for + gerund.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically CORRECT?",
+      "options": [
+        "My sister suggested me to look for a flat share.",
+        "My sister suggested to look for a flat share.",
+        "My sister suggested that I should look for a flat share.",
+        "My sister suggested me looking for a flat share."
+      ],
+      "answer": 2,
+      "explanation": "\"Suggest\" + gerund yoki + (that) + ega + (should) + infinitiv; \"suggest somebody to do\" va \"suggest to do\" xato.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb CANNOT be used in the gap?\n\"He ______ to pay the rent on time.\"",
+      "options": [
+        "promised",
+        "agreed",
+        "suggested",
+        "refused"
+      ],
+      "answer": 2,
+      "explanation": "Promise, agree, refuse + to-infinitiv; \"suggest\" to-infinitiv bilan ishlatilmaydi.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence is the reporting verb used INCORRECTLY?",
+      "options": [
+        "He denied to have taken the keys from the office.",
+        "The landlord insisted on us paying the deposit in cash.",
+        "She warned us not to leave the door unlocked.",
+        "They congratulated her on finding such a nice flat."
+      ],
+      "answer": 0,
+      "explanation": "\"Deny\" + gerund yoki that-gap: He denied having taken / that he had taken the keys.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Why don't you ask the landlord?\" my friend said to me. Which reported sentence keeps the meaning?",
+      "options": [
+        "My friend asked why I don't ask the landlord.",
+        "My friend refused to ask the landlord.",
+        "My friend reminded asking the landlord.",
+        "My friend suggested asking the landlord."
+      ],
+      "answer": 3,
+      "explanation": "\"Why don't you ...?\" — taklif, shuning uchun \"suggest + gerund\" bilan beriladi.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Don't forget to lock the door,\" Anna told me.\nComplete the sentence using the word REMINDED: Anna ______ the door.",
+      "options": [
+        "reminded me locking",
+        "reminded me to lock",
+        "reminded to me to lock",
+        "reminded me that locking"
+      ],
+      "answer": 1,
+      "explanation": "Andoza: remind + object + to-infinitive.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Do you have any pets?\" the landlady asked us. Which reported version is correct?",
+      "options": [
+        "The landlady wanted to know if we had any pets.",
+        "The landlady wanted to know did we have any pets.",
+        "The landlady wanted to know if had we any pets.",
+        "The landlady wanted to know whether do we have any pets."
+      ],
+      "answer": 0,
+      "explanation": "Ko'chirma so'roqda \"if/whether\" ishlatiladi, so'z tartibi darak gapdagidek va zamon bir pog'ona orqaga suriladi.",
+      "source": "Gateway B2+ SB p.72, 80"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses demand CORRECTLY?",
+      "options": [
+        "The tenants demanded the landlord to repair the boiler immediately.",
+        "The tenants demanded the landlord repairing the boiler immediately.",
+        "The tenants demanded that the landlord repair the boiler immediately.",
+        "The tenants demanded for the landlord repairing the boiler."
+      ],
+      "answer": 2,
+      "explanation": "Andoza: demand + (that) + object + (should) + infinitive without to; \"demand somebody to do\" xato.",
+      "source": "Gateway B2+ SB p.72, 80"
+    }
+  ]
+}

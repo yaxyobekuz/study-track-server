@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 515,
+  "topicName": "Grammatika: Present perfect simple and past simple (ever, never, for, since, just, already, yet).",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"We ___ in this flat since 2019.\"",
+      "options": [
+        "have lived",
+        "lived",
+        "are living",
+        "live"
+      ],
+      "answer": 0,
+      "explanation": "\"Since 2019\" — hozirgacha davom etayotgan holat, present perfect kerak.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ___ my keys yesterday, but luckily I found them in my bag.\"",
+      "options": [
+        "have lost",
+        "lost",
+        "have just lost",
+        "had lose"
+      ],
+      "answer": 1,
+      "explanation": "\"Yesterday\" — tugagan o'tgan vaqt, shuning uchun past simple.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Have you ___ been to a megacity like Shanghai?\"",
+      "options": [
+        "never",
+        "yet",
+        "ever",
+        "since"
+      ],
+      "answer": 2,
+      "explanation": "Hayotdagi tajriba haqida savolda \"Have you ever…?\" ishlatiladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"She's lived in Tokyo ___ six months.\"",
+      "options": [
+        "since",
+        "ago",
+        "already",
+        "for"
+      ],
+      "answer": 3,
+      "explanation": "Davomiylik (six months) bilan \"for\", boshlanish nuqtasi bilan \"since\" ishlatiladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Don't worry about the concert tickets — I've ___ bought them.\"",
+      "options": [
+        "yet",
+        "already",
+        "ever",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "Kutilganidan oldin bajarilgan ish — \"already\"; \"yet\" darak gapda bu o'rinda kelmaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I have visited Rome last year with my parents.",
+        "I've visited Rome when I was ten years old.",
+        "I visited Rome in 2020 and I've been back twice since.",
+        "Did you ever visit Rome since 2020, Tom?"
+      ],
+      "answer": 2,
+      "explanation": "Aniq o'tgan vaqt (in 2020) — past simple, hozirgacha bo'lgan tajriba (since) — present perfect.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Is Mark here?\" B: \"No, he ___ left — you missed him by two minutes.\"",
+      "options": [
+        "'s yet",
+        "just has",
+        "has ever",
+        "'s just"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgina bo'lgan harakat: has just + V3; \"just\" yordamchi fe'ldan keyin keladi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "I've been there for two years ago.",
+        "I haven't finished my homework yet.",
+        "Have you seen the new film yet?",
+        "I've never been on a plane before."
+      ],
+      "answer": 0,
+      "explanation": "\"Ago\" faqat past simple bilan ishlatiladi va \"for\" bilan birga kelmaydi: I was there two years ago.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"How long ___ your best friend?\"",
+      "options": [
+        "did you know",
+        "do you know",
+        "have you known",
+        "are you knowing"
+      ],
+      "answer": 2,
+      "explanation": "Hozir ham davom etayotgan holat davomiyligi — How long + present perfect; \"know\" continuous shaklda kelmaydi.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My brother ___ a new job last month, but he ___ his first salary yet.\"",
+      "options": [
+        "has got / didn't receive",
+        "got / didn't receive",
+        "has got / hasn't received",
+        "got / hasn't received"
+      ],
+      "answer": 3,
+      "explanation": "\"Last month\" — past simple (got); \"yet\" — present perfect inkor (hasn't received).",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

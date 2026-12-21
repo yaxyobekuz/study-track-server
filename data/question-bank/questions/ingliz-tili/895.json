@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 895,
+  "topicName": "Planning and organisation: Taking notes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A student follows the advice in 'Note-taking' and divides each page with a vertical line. What is the narrower, left-hand section for?",
+      "options": [
+        "writing notes while the teacher is speaking",
+        "reviewing and organising the notes later",
+        "copying the teacher's exact words",
+        "listing the date and the lesson title"
+      ],
+      "answer": 1,
+      "explanation": "Maslahatga ko'ra sahifaning o'ng 2/3 qismi dars paytidagi yozuvlar uchun, chap 1/3 qismi esa keyin qayta ko'rib chiqish va tartiblash uchun.",
+      "source": "Gateway B2+ SB p.126"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You find this in a classmate's notes: 'Pop. ↑ → housing shortage'. What does it mean?",
+      "options": [
+        "The population fell, so there was no housing shortage.",
+        "The population is the same as the housing shortage.",
+        "The population possibly caused a housing shortage.",
+        "The population increased, which led to a housing shortage."
+      ],
+      "answer": 3,
+      "explanation": "↑ = increase (o'sish), → = leads to (olib keladi): aholi ko'paydi va bu uy-joy tanqisligiga olib keldi.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which note correctly means: 'Exports compared to imports are very low, so the economy is weak'?",
+      "options": [
+        "Exports cf. imports: v. low ∴ economy weak",
+        "Exports = imports: v. low → economy weak",
+        "Exports w/ imports: x low ? the economy weak",
+        "Exports c imports: ↑ low + economy weak"
+      ],
+      "answer": 0,
+      "explanation": "cf. = compared to, v. = very, ∴ = so/therefore — faqat birinchi variantda belgilar to'g'ri ishlatilgan.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student wrote in her history notes: 'Rome founded cf. 753 BC'. She meant that the date is approximate. What is wrong with the note?",
+      "options": [
+        "She should have written '∴', because it shows that a date is uncertain.",
+        "Nothing — 'cf.' is the usual abbreviation for an approximate date.",
+        "She should have written 'c' (about), because 'cf.' means 'compared to'.",
+        "She should have written '=', because the date is the same as the founding."
+      ],
+      "answer": 2,
+      "explanation": "'c' = about (taxminan), 'cf.' = compared to (solishtiring). Taxminiy sana uchun 'c 753 BC' yozilishi kerak.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Why does the article advise you NOT to try to write down everything the teacher says?",
+      "options": [
+        "Teachers usually hand out printed copies of everything they say anyway.",
+        "Writing a lot makes it much harder to highlight key points in colour.",
+        "Students write about 1/3 of a word per second, but teachers say 2–3 words.",
+        "Full notes are not allowed in most exams, so they are a waste of time."
+      ],
+      "answer": 2,
+      "explanation": "Matnga ko'ra o'quvchi soniyasiga atigi 1/3 so'z yozadi, o'qituvchi esa 2–3 so'z aytadi — hammasini yozib ulgurib bo'lmaydi.",
+      "source": "Gateway B2+ SB p.126"
+    },
+    {
+      "difficulty": "medium",
+      "text": "During a lecture, which phrase signals that a NEW main point is starting, rather than an example or a repetition?",
+      "options": [
+        "\"The third reason is ...\"",
+        "\"For instance, ...\"",
+        "\"In other words, ...\"",
+        "\"As I said a minute ago, ...\""
+      ],
+      "answer": 0,
+      "explanation": "\"The third reason is ...\" yangi asosiy fikrni bildiradi; qolganlari misol, qayta ifodalash yoki takrorni bildiradi.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "hard",
+      "text": "According to the advice, when should you look at your notes again after a lesson, and why?",
+      "options": [
+        "within a week, so the notes are fresh just before the test",
+        "only before the exam, so you don't waste time rewriting",
+        "never — highlighting during the lesson is enough on its own",
+        "within 24 hours, to move information into long-term memory"
+      ],
+      "answer": 3,
+      "explanation": "Maslahat: 24 soat ichida qayta ko'rish ma'lumotni qisqa muddatli xotiradan uzoq muddatli xotiraga o'tkazishga yordam beradi.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: 'Every evening I copy out all my notes again neatly.' Which response best reflects the advice in the text?",
+      "options": [
+        "That's ideal, because rewriting every note is the best way to remember it.",
+        "If your notes are clear, that wastes time — add key words in the margin instead.",
+        "You should only rewrite notes if you used abbreviations during the lesson.",
+        "It's better to stop taking notes and simply listen carefully in class."
+      ],
+      "answer": 1,
+      "explanation": "Matnda: eslatmalar aniq bo'lsa, hammasini qayta yozish vaqtni behuda sarflash; chap hoshiyaga asosiy so'zlarni yozish tavsiya etiladi.",
+      "source": "Gateway B2+ SB p.127"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The article says students who take notes are seven times more likely to remember information one week after a lesson than those who simply listen. Which conclusion is supported?",
+      "options": [
+        "Students who only listen forget everything they hear within a week.",
+        "Taking notes is seven times faster than learning anything by just listening.",
+        "Note-takers remember far more a week later than students who only listen.",
+        "Reviewing notes after one week is seven times more useful."
+      ],
+      "answer": 2,
+      "explanation": "Matn faqat eslab qolish ehtimoli yuqoriligini aytadi; \"hammasini unutadi\" yoki \"7 marta tezroq\" degan xulosalar matnda yo'q.",
+      "source": "Gateway B2+ SB p.126"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A lecturer says: \"The Great Fire of London started in a bakery in 1666 and destroyed about 13,000 houses, so thousands of people lost their homes.\" Which notes best follow the advice?",
+      "options": [
+        "The Great Fire of London started in a bakery in 1666 and destroyed",
+        "Great Fire London 1666: began in bakery; c 13,000 houses lost → thousands homeless",
+        "London – a fire – houses",
+        "Fire ↑ bakery cf. 1666 ∴ 13,000 houses = homes"
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi eslatma qisqa, asosiy faktlarni saqlaydi va belgilarni to'g'ri ishlatadi (c = about, → = leads to); birinchisi so'zma-so'z ko'chirish, uchinchisi juda qisqa, to'rtinchisida belgilar noto'g'ri.",
+      "source": "Gateway B2+ SB p.126–127"
+    }
+  ]
+}

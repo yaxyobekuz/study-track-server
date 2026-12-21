@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 150,
+  "topicName": "Ahmad Yassaviy",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ahmad Yassaviy hikmatlarini asosan qaysi tilda yozgan va buning asosiy sababi nima edi?",
+      "options": [
+        "Turkiy tilda — tasavvuf g'oyalarini keng xalq ommasiga tushunarli yetkazish uchun",
+        "Arab tilida — diniy ilmlarni faqat madrasa ahliga tushuntirish uchun",
+        "Fors tilida — saroy shoirlari bilan she'riy bahsga kirishish uchun",
+        "Turkiy tilda — hukmdorlarni madh etib, saroydan o'rin olish uchun"
+      ],
+      "answer": 0,
+      "explanation": "Yassaviy tasavvuf g'oyalarini oddiy xalqqa yetkazish maqsadida hikmatlarini sodda turkiy tilda yaratgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Devoni hikmat\" haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Yassaviyning hayoti va karomatlari haqidagi nasriy tazkira asari",
+        "Tasavvuf tariqatlari tarixi bayon etilgan arabcha ilmiy risola",
+        "Yassaviyning shogirdlariga yozgan maktublaridan tuzilgan kitob",
+        "Yassaviy va uning izdoshlariga nisbat berilgan hikmatlar jamlangan to'plam"
+      ],
+      "answer": 3,
+      "explanation": "\"Devoni hikmat\" — hikmatlar to'plami; unga Yassaviy bilan birga uning izdoshlari yozgan hikmatlar ham kirgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ahmad Yassaviy nomi bilan bog'liq tariqat va uning markazi bo'lgan shahar to'g'ri juftlangan qatorni toping.",
+      "options": [
+        "Yassaviya — Yassi (Turkiston)",
+        "Naqshbandiya — Yassi (Turkiston)",
+        "Kubraviya — Xorazm (Urganch)",
+        "Yassaviya — Samarqand"
+      ],
+      "answer": 0,
+      "explanation": "Yassaviya tariqatining markazi Yassi, ya'ni hozirgi Turkiston shahri bo'lgan; Yassaviy taxallusi ham shundan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hikmat janriga xos xususiyat qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Hukmdorni madh etuvchi, murakkab badiiy san'atlarga boy saroy she'ri",
+        "Faqat dunyoviy ishqni kuylovchi, saroy lirikasiga xos ishqiy she'r",
+        "Tasavvufiy-axloqiy mazmundagi, sodda xalqona tilda yozilgan she'r",
+        "Tarixiy voqealarni nasrda xronologik tartibda hikoya qiluvchi asar"
+      ],
+      "answer": 2,
+      "explanation": "Hikmatlar Allohga muhabbat, nafsni tiyish, kamtarlik kabi g'oyalarni sodda tilda targ'ib qiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Manbalarda Ahmad Yassaviyning ustozlari sifatida kimlar tilga olinadi?",
+      "options": [
+        "Bahouddin Naqshband va Xoja Ahror",
+        "Arslonbob va Yusuf Hamadoniy",
+        "Najmiddin Kubro va Abdulxoliq G'ijduvoniy",
+        "Hakim ota va Arslonbob"
+      ],
+      "answer": 1,
+      "explanation": "Yassaviy yoshligida Arslonbobdan, so'ng Buxoroda Yusuf Hamadoniydan ta'lim olgan; Hakim ota esa uning shogirdi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Turkiston shahridagi Xoja Ahmad Yassaviy maqbarasi haqidagi to'g'ri ma'lumotni toping.",
+      "options": [
+        "XII asrda Yassaviyning o'zi tiriklik chog'ida qurdirgan",
+        "XV asrda Mirzo Ulug'bek buyrug'i bilan qurilgan",
+        "XIV asr oxirida Amir Temur buyrug'i bilan qurilgan",
+        "XVI asrda Shayboniyxon buyrug'i bilan qurilgan"
+      ],
+      "answer": 2,
+      "explanation": "Maqbara Amir Temur farmoni bilan XIV asr oxirida qurila boshlangan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ahmad Yassaviy hikmatlarini XI asrdagi \"Qutadg'u bilig\" bilan solishtirganda qaysi fikr to'g'ri?",
+      "options": [
+        "Ikkalasi ham aruz vaznida yozilgan saroy dostonlaridir",
+        "Ikkalasi ham nasrda yozilgan tarixiy solnomalardir",
+        "Hikmatlar dunyoviy-davlatchilik masalalariga bag'ishlangan, \"Qutadg'u bilig\" esa tasavvufiy to'plam bo'lgan",
+        "\"Qutadg'u bilig\" — aruzdagi dunyoviy doston, hikmatlar — barmoqdagi tasavvufiy she'rlar"
+      ],
+      "answer": 3,
+      "explanation": "Yusuf Xos Hojibning \"Qutadg'u bilig\"i (XI asr) aruzdagi dunyoviy-ta'limiy doston; Yassaviy hikmatlari esa xalqona barmoq vaznidagi tasavvufiy she'rlardir.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rivoyatlarga ko'ra Ahmad Yassaviy 63 yoshga to'lgach yer osti hujrasiga kirib, umrining qolganini o'sha yerda o'tkazgan. Bu qanday izohlanadi?",
+      "options": [
+        "Payg'ambar yoshiga yetgach, undan ortiq yer ustida yurishni odobsizlik deb bilgan",
+        "Hukmdor ta'qibidan yashirinib, umrining oxirigacha qochqinlikda yashagan",
+        "Shogirdlari bilan kelishmay, xalq bilan har qanday aloqani butunlay uzgan",
+        "Og'ir kasallik tufayli tabiblar maslahati bilan yolg'izlikka chekingan"
+      ],
+      "answer": 0,
+      "explanation": "Rivoyatga ko'ra Yassaviy Payg'ambar (s.a.v.) yoshi — 63 ga yetgach, odob yuzasidan yer ostiga chekingan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ahmad Yassaviy an'anasini davom ettirib, o'zi ham hikmatlar yozgan shogirdi kim?",
+      "options": [
+        "Yusuf Xos Hojib",
+        "Hakim ota (Sulaymon Boqirg'oniy)",
+        "Mahmud Koshg'ariy",
+        "Yusuf Hamadoniy"
+      ],
+      "answer": 1,
+      "explanation": "Sulaymon Boqirg'oniy (Hakim ota) Yassaviyning shogirdi bo'lib, hikmat an'anasini davom ettirgan; Yusuf Hamadoniy esa ustozi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ahmad Yassaviy haqidagi qaysi fikr NOTO'G'RI?",
+      "options": [
+        "U Sayram (Isfijob) shahrida tug'ilgan, umrining ko'p qismi Yassida o'tgan",
+        "U XV asrda Hirotda yashab, Husayn Boyqaro saroyida xizmat qilgan",
+        "Hikmatlari asosan xalq og'zaki ijodiga yaqin barmoq vaznida yozilgan",
+        "Hikmatlarida nafsni tiyish, kamtarlik va halollik targ'ib qilinadi"
+      ],
+      "answer": 1,
+      "explanation": "Yassaviy XII asrda yashagan tasavvuf shayxi; Hirot va Husayn Boyqaro saroyi XV asrga oid, unga aloqasi yo'q.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

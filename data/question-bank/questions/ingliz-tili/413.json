@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 413,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Geographical features; The environment; Different uses of get.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The Sahara is the largest hot ___ in the world.",
+      "options": [
+        "jungle",
+        "desert",
+        "valley",
+        "ice cap"
+      ],
+      "answer": 1,
+      "explanation": "Sahroi Kabir — issiq va qurg'oqchil hudud, ya'ni desert.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Andes is a ___: a long line of mountains in South America.",
+      "options": [
+        "valley",
+        "island",
+        "mountain range",
+        "forest"
+      ],
+      "answer": 2,
+      "explanation": "Bir qator tog'lar — mountain range.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After eight months without rain, farmers lost all their crops because of the terrible ___.",
+      "options": [
+        "flood",
+        "drought",
+        "oil spill",
+        "ozone layer"
+      ],
+      "answer": 1,
+      "explanation": "Uzoq vaqt yomg'ir yog'masligi — drought (qurg'oqchilik).",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the word \"waste\" correctly?",
+      "options": [
+        "We should waste more paper to protect the world's forests.",
+        "Recycling plastic bottles is a good way to waste them.",
+        "People waste electricity when they switch off the lights.",
+        "Leaving the tap running while you brush your teeth wastes water."
+      ],
+      "answer": 3,
+      "explanation": "\"Waste\" — behuda sarflash; jo'mrakni ochiq qoldirish suvni isrof qiladi, qolganlari ma'noga zid.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Close the curtains, please. It's getting dark outside.\" Here \"get\" means ___.",
+      "options": [
+        "become",
+        "arrive",
+        "receive",
+        "bring"
+      ],
+      "answer": 0,
+      "explanation": "\"Get + adjective\" holat o'zgarishini bildiradi: become.",
+      "source": "Gateway 2nd ed. B1 SB p.73"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Can you get me the pen that's on the desk?\" Here \"get\" means ___.",
+      "options": [
+        "become",
+        "bring",
+        "arrive",
+        "receive"
+      ],
+      "answer": 1,
+      "explanation": "Kimgadir narsani olib kelib berish — bring.",
+      "source": "Gateway 2nd ed. B1 SB p.73"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does \"get\" mean \"receive\"?",
+      "options": [
+        "I got some fresh bread at the supermarket on the way.",
+        "We got home at midnight after the concert.",
+        "The weather is getting colder every day.",
+        "I got a text message from my cousin this morning."
+      ],
+      "answer": 3,
+      "explanation": "Xabar olish — receive; non sotib olish — buy, uyga yetish — arrive, sovuqlashish — become.",
+      "source": "Gateway 2nd ed. B1 SB p.73"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ protects the Earth from the sun's dangerous rays.",
+      "options": [
+        "ice cap",
+        "greenhouse effect",
+        "ozone layer",
+        "rainforest"
+      ],
+      "answer": 2,
+      "explanation": "Yerni quyosh nurlaridan himoya qiluvchi atmosfera qatlami — ozone layer.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "medium",
+      "text": "After the ship crashed, a huge ___ turned the beaches black and killed thousands of sea birds.",
+      "options": [
+        "oil spill",
+        "flood",
+        "drought",
+        "ice cap"
+      ],
+      "answer": 0,
+      "explanation": "Kemadan neft to'kilishi — oil spill; plyajlar qorayishi shuni ko'rsatadi.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is matched with the correct definition?",
+      "options": [
+        "island — a large area of sand next to the sea or ocean",
+        "jungle — a very dry, hot area of land with very little rain at all",
+        "lake — a huge area of salt water between continents",
+        "valley — low land between hills or mountains, often with a river"
+      ],
+      "answer": 3,
+      "explanation": "Valley — tog'lar orasidagi pastlik; qolganlari beach, desert, ocean ta'riflari.",
+      "source": "Gateway 2nd ed. B1 SB p.70"
+    }
+  ]
+}

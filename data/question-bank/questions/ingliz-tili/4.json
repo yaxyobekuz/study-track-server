@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 4,
+  "topicName": "Everyday English va sonlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Hello, Ben. How are you?\nB: ___",
+      "options": [
+        "I'm Ben, thanks.",
+        "Fine, thanks. And you?",
+        "Goodbye, thanks.",
+        "Good morning, thanks."
+      ],
+      "answer": 1,
+      "explanation": "\"How are you?\" ga holatni aytib javob beriladi: \"Fine, thanks. And you?\"",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's 8 o'clock in the morning. You see your teacher at school. What do you say?",
+      "options": [
+        "Goodbye!",
+        "Good night!",
+        "Good evening!",
+        "Good morning!"
+      ],
+      "answer": 3,
+      "explanation": "Ertalab uchrashganda \"Good morning!\" deyiladi; \"Goodbye\" — xayrlashish.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What's this in English?\nB: It's ___ apple.",
+      "options": [
+        "an",
+        "a",
+        "is",
+        "it"
+      ],
+      "answer": 0,
+      "explanation": "Unli tovush bilan boshlanadigan so'zdan oldin \"an\" ishlatiladi: an apple.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct plural: \"three ___\"",
+      "options": [
+        "sandwichs",
+        "sandwich",
+        "sandwiches",
+        "sandwiches'"
+      ],
+      "answer": 2,
+      "explanation": "-ch bilan tugagan otlarga ko'plikda -es qo'shiladi: sandwiches.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is ten minus three?",
+      "options": [
+        "six",
+        "eight",
+        "thirteen",
+        "seven"
+      ],
+      "answer": 3,
+      "explanation": "10 − 3 = 7, inglizcha \"seven\".",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Goodbye, Anna!\nB: ___",
+      "options": [
+        "Bye!",
+        "Hello!",
+        "Fine, thanks.",
+        "How are you?"
+      ],
+      "answer": 0,
+      "explanation": "Xayrlashishga \"Bye!\" yoki \"Goodbye!\" bilan javob beriladi.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "It's a orange.",
+        "It's an book.",
+        "It's an orange.",
+        "It's a umbrella."
+      ],
+      "answer": 2,
+      "explanation": "\"orange\" unli tovush bilan boshlanadi — \"an\"; \"book\" oldidan \"a\", \"umbrella\" oldidan \"an\" kerak.",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which plural is spelled correctly?",
+      "options": [
+        "three boxs",
+        "three keys",
+        "three watchs",
+        "three glasss"
+      ],
+      "answer": 1,
+      "explanation": "\"key\" ga -s qo'shiladi; -x, -ch, -ss bilan tugagan so'zlarga -es kerak (boxes, watches, glasses).",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What's this in English?\nB: ___\n(It's one book.)",
+      "options": [
+        "It's a book.",
+        "It's an book.",
+        "It a book.",
+        "It's a books."
+      ],
+      "answer": 0,
+      "explanation": "Bitta narsa: \"It's a + birlik ot\"; \"book\" undosh bilan boshlanadi, shuning uchun \"a\".",
+      "source": "New Headway Beginner, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What comes next? one, three, five, seven, ___",
+      "options": [
+        "eight",
+        "ten",
+        "six",
+        "nine"
+      ],
+      "answer": 3,
+      "explanation": "Ketma-ketlik 2 tadan oshadi: 7 + 2 = 9 (nine).",
+      "source": "New Headway Beginner, Unit 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 911,
+  "topicName": "Academic skills: Succeeding in academic interviews.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Interviewer: 'Why have you chosen this course?' Which answer is strongest?",
+      "options": [
+        "I'm not really sure yet, but my parents think it's a good choice.",
+        "A book on genetics sparked my interest, and your lab module would let me explore it.",
+        "Because it's a famous university and the city is really nice.",
+        "I like science in general, so any science course would be fine."
+      ],
+      "answer": 1,
+      "explanation": "Kuchli javob aniq sabab va kursning o'ziga xos qismi bilan bog'langan bo'ladi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You don't fully understand the interviewer's question. What is the best response?",
+      "options": [
+        "Stay silent until the interviewer moves on.",
+        "Guess what they probably mean and answer it quickly.",
+        "Talk about a topic you prepared instead.",
+        "\"Sorry, could you rephrase the question, please?\""
+      ],
+      "answer": 3,
+      "explanation": "Tushunmaganda aniqlashtirish so'rash — to'g'ri va professional strategiya.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At the end the interviewer asks: 'Do you have any questions for us?' Which is the best reply?",
+      "options": [
+        "\"How are first-year research projects supervised?\"",
+        "\"No, I think that's everything, thanks.\"",
+        "\"How many weeks of holiday do students get each year?\"",
+        "\"So, have I got a place on the course?\""
+      ],
+      "answer": 0,
+      "explanation": "Kursga oid mazmunli savol qiziqish va tayyorgarlikni ko'rsatadi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which body language is most likely to create a good impression in an academic interview?",
+      "options": [
+        "leaning back with your arms folded tightly",
+        "looking at the floor while answering questions",
+        "sitting upright and keeping natural eye contact",
+        "checking your phone quickly between the questions"
+      ],
+      "answer": 2,
+      "explanation": "Tik o'tirish va tabiiy ko'z bilan aloqa ishonch va qiziqishni bildiradi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which preparation is most useful in the week before an academic interview?",
+      "options": [
+        "learning long answers by heart to recite word for word",
+        "reading the university's pages on sports clubs and social life",
+        "researching the course content and recent work in the field",
+        "avoiding all thought about the subject to stay relaxed"
+      ],
+      "answer": 2,
+      "explanation": "Kurs mazmuni va sohadagi yangiliklarni o'rganish mazmunli suhbatga tayyorlaydi; yodlangan javoblar tabiiy chiqmaydi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Interviewer: 'What would you say is your main weakness?' Which answer is best?",
+      "options": [
+        "I tend to over-prepare, so I'm learning to plan my time better.",
+        "I honestly don't think I have any weaknesses at all.",
+        "I'm quite lazy, to be honest, and I don't really see that changing.",
+        "My weakness is that I'm simply too perfect at everything."
+      ],
+      "answer": 0,
+      "explanation": "Eng yaxshi javob — halol zaiflik + uni yaxshilash uchun qilinayotgan harakat.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The interviewer gives you a problem you have never seen before. What is the best way to begin?",
+      "options": [
+        "\"Sorry, we didn't study this at school, so I can't answer.\"",
+        "Think silently for several minutes before saying anything at all.",
+        "Give the first answer that comes into your head.",
+        "\"I haven't met this before, but I'd start by looking at ...\""
+      ],
+      "answer": 3,
+      "explanation": "Notanish masalada ochiq fikr yuritish (thinking aloud) — suhbatchilar aynan fikrlash jarayonini baholaydi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Halfway through an answer you realise you have made a mistake. What should you do?",
+      "options": [
+        "Continue as if nothing happened and hope they don't notice.",
+        "\"Actually, let me correct that — I think it's ... because ...\"",
+        "Apologise repeatedly and ask to start the interview again.",
+        "Stop answering and wait for the next question."
+      ],
+      "answer": 1,
+      "explanation": "Xatoni ochiq tuzatish va sababini tushuntirish tanqidiy fikrlashni ko'rsatadi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: 'You say you work well in a team.' Which follow-up best supports this claim?",
+      "options": [
+        "\"Everyone who knows me says I'm an excellent team player.\"",
+        "\"I've always believed that teamwork is very important.\"",
+        "\"In our science project, I organised tasks and helped two classmates meet a deadline.\"",
+        "\"I prefer working in teams because it's less work for me.\""
+      ],
+      "answer": 2,
+      "explanation": "Da'voni aniq misol (dalil) bilan tasdiqlash eng ishonchli; umumiy gaplar dalil emas.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The interviewer disagrees with the opinion you have just given. What is the most effective response?",
+      "options": [
+        "Change your opinion immediately to agree with the interviewer.",
+        "Consider their point, then politely explain why you still hold your view.",
+        "Insist firmly that the interviewer has misunderstood the issue.",
+        "Say that the topic is not really important to you."
+      ],
+      "answer": 1,
+      "explanation": "Qarshi fikrni hisobga olib, o'z pozitsiyasini xushmuomalalik bilan asoslash — akademik suhbatda kutiladigan ko'nikma.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    }
+  ]
+}

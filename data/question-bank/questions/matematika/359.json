@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 359,
+  "topicName": "Parallelepiped",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Og'ma parallelepipedning yon qirrasi 10 ga teng va asos tekisligi bilan 30° burchak tashkil etadi. Asos yuzi 24 bo'lsa, hajmini toping.",
+      "options": [
+        "240",
+        "120",
+        "120√3",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "h = 10·sin30° = 5; V = S·h = 24·5 = 120.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri parallelepipedning asosi tomonlari 3 va 5, ular orasidagi burchak 60° bo'lgan parallelogramm, balandligi 4. Hajmini toping.",
+      "options": [
+        "30√3",
+        "60",
+        "15√3",
+        "60√3"
+      ],
+      "answer": 0,
+      "explanation": "S_asos = 3·5·sin60° = 15√3/2; V = (15√3/2)·4 = 30√3.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri parallelepipedning asos tomonlari 2 va 4, ular orasidagi burchak 60°, balandligi 3. Parallelepipedning kichik diagonalini toping.",
+      "options": [
+        "√37",
+        "√29",
+        "√21",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Asosning kichik diagonali: d^2 = 4 + 16 − 2·2·4·cos60° = 12; D = √(12 + 9) = √21.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parallelepipedning bir uchidan chiquvchi qirralari 2, 3 va 4 ga teng. Uning to'rtta diagonali kvadratlari yig'indisini toping.",
+      "options": [
+        "29",
+        "58",
+        "116",
+        "87"
+      ],
+      "answer": 2,
+      "explanation": "Parallelepiped diagonallari kvadratlari yig'indisi barcha 12 qirra kvadratlari yig'indisiga teng: 4(4 + 9 + 16) = 116.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABCDA1B1C1D1 parallelepipedda A(1; 2; 3) va C1(5; 0; −1). Diagonallarning kesishish nuqtasini toping.",
+      "options": [
+        "(2; −1; −2)",
+        "(3; 1; 1)",
+        "(4; 2; 2)",
+        "(6; 2; 2)"
+      ],
+      "answer": 1,
+      "explanation": "Diagonallar bir nuqtada kesishib, teng ikkiga bo'linadi: markaz — AC1 ning o'rtasi (3; 1; 1).",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCDA1B1C1D1 parallelepipedda A(1; 0; 2), B(3; 1; 2), D(0; 2; 1), A1(1; 1; 4). C1 uchning koordinatalarini toping.",
+      "options": [
+        "(2; 3; 1)",
+        "(4; 3; 3)",
+        "(2; 4; 3)",
+        "(3; 4; 5)"
+      ],
+      "answer": 2,
+      "explanation": "AC1 = AB + AD + AA1 = (2; 1; 0) + (−1; 2; −1) + (0; 1; 2) = (1; 4; 1), C1 = (2; 4; 3).",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri parallelepipedning asosi diagonallari 6 va 8 bo'lgan romb, balandligi 10. To'la sirtini toping.",
+      "options": [
+        "200",
+        "248",
+        "224",
+        "296"
+      ],
+      "answer": 1,
+      "explanation": "Romb tomoni √(9 + 16) = 5; S_yon = 4·5·10 = 200, S_asos = 24; S = 200 + 2·24 = 248.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parallelepipedning asosi tomoni 4 bo'lgan kvadrat, uzunligi 6 ga teng yon qirrasi asosning shu uchdan chiquvchi ikki tomoni bilan 60° burchak tashkil etadi. Hajmini toping.",
+      "options": [
+        "48√3",
+        "96",
+        "32√2",
+        "48√2"
+      ],
+      "answer": 3,
+      "explanation": "Qirra vektori (6cos60°; 6cos60°; h) = (3; 3; h), 9 + 9 + h^2 = 36, h = 3√2; V = 16·3√2 = 48√2.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Og'ma parallelepipedning perpendikulyar kesimi tomoni 3 bo'lgan romb, yon qirrasi 7 ga teng. Yon sirtini toping.",
+      "options": [
+        "42",
+        "21",
+        "63",
+        "84"
+      ],
+      "answer": 3,
+      "explanation": "Og'ma prizmaning yon sirti = perpendikulyar kesim perimetri × yon qirra = 12·7 = 84.",
+      "source": "IDC Stereometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri parallelepipedning asos tomonlari 3 va 8, ular orasidagi burchak 60°. Parallelepipedning kichik diagonali asosning katta diagonaliga teng. Hajmini toping.",
+      "options": [
+        "144",
+        "72",
+        "96",
+        "48√3"
+      ],
+      "answer": 0,
+      "explanation": "Asos diagonallari: d^2 = 9 + 64 − 24 = 49, D^2 = 9 + 64 + 24 = 97; h^2 = 97 − 49 = 48, h = 4√3; V = 12√3·4√3 = 144.",
+      "source": "IDC Stereometriya"
+    }
+  ]
+}

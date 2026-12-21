@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 26,
+  "topicName": "This/that va qarama-qarshi sifatlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ana is holding a phone in her hand. She says: \"___ is my new phone.\"",
+      "options": [
+        "That",
+        "This",
+        "There",
+        "They"
+      ],
+      "answer": 1,
+      "explanation": "Narsa qo'lda, ya'ni yaqin turibdi — yaqindagi birlik narsa uchun 'this' ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom points to a house far away on the hill: \"___ house is very old.\"",
+      "options": [
+        "This",
+        "There",
+        "That",
+        "It"
+      ],
+      "answer": 2,
+      "explanation": "Uzoqdagi birlik narsa uchun 'that' ishlatiladi; 'It house' va 'There house' noto'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair is NOT a pair of opposites?",
+      "options": [
+        "hot – cold",
+        "new – old",
+        "cheap – expensive",
+        "big – old"
+      ],
+      "answer": 3,
+      "explanation": "'big'ning antonimi 'small', 'old' emas; qolgan juftliklar qarama-qarshi sifatlar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "This is a expensive car.",
+        "That is an old car.",
+        "That car is a old.",
+        "This is car new."
+      ],
+      "answer": 1,
+      "explanation": "Unli tovush bilan boshlanuvchi sifat oldidan 'an' (an old car), sifat otdan oldin keladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The hotel isn't cheap. It's the opposite – it's very ___.",
+      "options": [
+        "expensive",
+        "small",
+        "bad",
+        "young"
+      ],
+      "answer": 0,
+      "explanation": "'cheap' (arzon)ning qarama-qarshisi 'expensive' (qimmat).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother is five years old. He isn't old, he's ___.",
+      "options": [
+        "new",
+        "cheap",
+        "young",
+        "easy"
+      ],
+      "answer": 2,
+      "explanation": "Odam haqida 'old'ning antonimi 'young'; 'new' narsalar uchun ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "This is an new bag.",
+        "These bag is old.",
+        "That bag is very old.",
+        "This bags are new."
+      ],
+      "answer": 2,
+      "explanation": "'That bag' — birlik ot bilan 'that'; 'an new' (a new bo'lishi kerak), 'These bag', 'This bags' — son mos emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the words in the correct order: expensive / that / car / an / is",
+      "options": [
+        "That is an expensive car.",
+        "That is a expensive car.",
+        "That an expensive is car.",
+        "That is car an expensive."
+      ],
+      "answer": 0,
+      "explanation": "Tartib: That + is + an + sifat + ot; 'expensive' unli bilan boshlanadi, shuning uchun 'an'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the pair of opposites for 'easy' and 'fast'.",
+      "options": [
+        "difficult / slow",
+        "hard / quick",
+        "difficult / quick",
+        "easy / slow"
+      ],
+      "answer": 0,
+      "explanation": "'easy'ning antonimi 'difficult', 'fast'niki 'slow'; 'quick' esa 'fast'ning sinonimi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence is the adjective used wrongly?",
+      "options": [
+        "My grandfather is very old.",
+        "Our car is very old.",
+        "This flat is very small.",
+        "My baby sister is very new."
+      ],
+      "answer": 3,
+      "explanation": "Odam haqida 'new' emas, 'young' deyiladi: My baby sister is very young.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

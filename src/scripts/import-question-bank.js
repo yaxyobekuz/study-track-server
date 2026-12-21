@@ -85,7 +85,19 @@ function checkQuestion(q) {
   return null;
 }
 
-async function importBranch({ prisma, branch, bank, log }) {
+/**
+ * Bitta filialga yozish. CLI ham, server startidagi avtomatik yuklash ham
+ * shu funksiyadan o'tadi (`services/questionBankSeed.service.js`).
+ *
+ * @param {object} options
+ * @param {"review"|"approved"|"draft"} [options.status]
+ * @param {boolean} [options.dryRun]
+ * @param {boolean} [options.onlyEmptyTopics] - mavzuda import qilingan savol
+ *   bo'lsa, o'sha mavzu o'tkazib yuboriladi. Avtomat yuklash shu bilan
+ *   ishlaydi: admin o'chirgan/tahrirlagan savol keyingi startda QAYTA
+ *   TUSHMAYDI, bankka keyin qo'shilgan mavzular esa yoziladi.
+ */
+async function importBranch({ prisma, branch, bank, log, status = STATUS, dryRun = DRY_RUN, onlyEmptyTopics = false }) {
   const owner = await prisma.user.findFirst({ where: { role: "owner" }, select: { id: true } });
   if (!owner) throw new Error("Owner topilmadi");
 
@@ -122,7 +134,19 @@ async function importBranch({ prisma, branch, bank, log }) {
     });
     const seen = new Set(existing.map((q) => questionKey(q.text, q.options.map((o) => o.text))));
 
-    const stats = { created: 0, duplicates: 0, invalid: 0, missingTopic: 0, nameMismatch: 0 };
+    // Avtomat rejim: import qilingan savoli BOR mavzular (bir marta so'raladi).
+    const seededTopicIds = onlyEmptyTopics
+      ? new Set(
+          (
+            await prisma.diagnosticQuestion.groupBy({
+              by: ["topicId"],
+              where: { subjectId: subject.id, source: "import", topicId: { not: null } },
+            })
+          ).map((row) => row.topicId),
+        )
+      : null;
+
+    const stats = { created: 0, duplicates: 0, invalid: 0, missingTopic: 0, nameMismatch: 0, skippedTopics: 0 };
     for (const file of entry.topics) {
       const topic = topicByOrder.get(file.topicOrder);
       if (!topic) {
@@ -135,6 +159,10 @@ async function importBranch({ prisma, branch, bank, log }) {
       if (file.topicName && norm(file.topicName) !== norm(topic.name)) {
         stats.nameMismatch += file.questions.length;
         log(`  • ${subject.name} ${file.topicOrder}-mavzu nomi mos emas ("${topic.name}") — o'tkazildi`);
+        continue;
+      }
+      if (seededTopicIds?.has(topic.id)) {
+        stats.skippedTopics += 1;
         continue;
       }
 
@@ -151,7 +179,7 @@ async function importBranch({ prisma, branch, bank, log }) {
           continue;
         }
         seen.add(key);
-        if (DRY_RUN) {
+        if (dryRun) {
           stats.created += 1;
           continue;
         }
@@ -172,7 +200,7 @@ async function importBranch({ prisma, branch, bank, log }) {
                 language: "uz",
                 explanation: q.explanation?.trim() || null,
                 acceptedAnswers: [],
-                status: STATUS,
+                status,
                 source: "import",
                 authorId: owner.id,
                 options: {
@@ -193,13 +221,15 @@ async function importBranch({ prisma, branch, bank, log }) {
       }
     }
     log(
-      `✔ ${subject.name}: ${stats.created} ta ${DRY_RUN ? "yoziladi" : "yozildi"}` +
+      `✔ ${subject.name}: ${stats.created} ta ${dryRun ? "yoziladi" : "yozildi"}` +
         `, takror ${stats.duplicates}, xato ${stats.invalid}` +
         `, mavzusi yo'q ${stats.missingTopic}, nomi mos emas ${stats.nameMismatch}` +
-        ` (holat: ${STATUS})`,
+        (stats.skippedTopics ? `, oldin yuklangan mavzu ${stats.skippedTopics}` : "") +
+        ` (holat: ${status})`,
     );
   }
   void branch;
+  return true;
 }
 
 async function main() {
@@ -232,4 +262,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { questionKey, checkQuestion, readBank };
+module.exports = { questionKey, checkQuestion, readBank, importBranch };

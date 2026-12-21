@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 169,
+  "topicName": "Gapirish: Personal questions – 2; Jobs. | Exam success: Knowing about evaluation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The examiner asks: 'What do you want to be in the future?' Which answer is best?",
+      "options": [
+        "Yes, I do. I want it very much.",
+        "A nurse. That's all.",
+        "I want to be a nurse because I like helping people.",
+        "I was a nurse when I was young."
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi javob savolga mos va sabab bilan kengaytirilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question asks about a past personal experience?",
+      "options": [
+        "Where do you usually go on holiday in summer?",
+        "Where do you want to go next summer?",
+        "Where does your family live now?",
+        "Where did you go on your last holiday?"
+      ],
+      "answer": 3,
+      "explanation": "did you go — o'tgan zamondagi shaxsiy tajriba haqida savol.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your partner asks: 'What does your mother do?' Which answer is best?",
+      "options": [
+        "She's very well, thanks for asking.",
+        "She's a doctor at a hospital.",
+        "She does the shopping on Saturdays.",
+        "She likes reading and doing yoga."
+      ],
+      "answer": 1,
+      "explanation": "What does she do? — kasb haqida savol.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't understand the examiner's question. What is the best thing to say?",
+      "options": [
+        "What? Say it again, quickly.",
+        "I don't want to answer that.",
+        "Sorry, could you repeat that, please?",
+        "No, thank you very much."
+      ],
+      "answer": 2,
+      "explanation": "Muloyim so'rov bilan savolni qaytarishni so'rash to'g'ri strategiya.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a speaking exam, examiners usually evaluate ___.",
+      "options": [
+        "how many difficult English words you know and use",
+        "how fast you can finish the test",
+        "your handwriting and your spelling",
+        "fluency, accuracy, pronunciation and interaction"
+      ],
+      "answer": 3,
+      "explanation": "Gapirish imtihonida ravonlik, to'g'rilik, talaffuz va muloqot baholanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: 'Do you have a part-time job?' Which answer is best?",
+      "options": [
+        "No, I don't, but I help in my uncle's shop.",
+        "No, I don't have.",
+        "No. Next question, please.",
+        "Not. I am student."
+      ],
+      "answer": 0,
+      "explanation": "Qisqa javob to'g'ri (No, I don't) va qo'shimcha ma'lumot bilan kengaytirilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which answer has a grammar mistake that lowers the 'accuracy' mark?",
+      "options": [
+        "My dad works in a factory.",
+        "My mum is an engineer.",
+        "My dad work in a factory.",
+        "I want to be a vet."
+      ],
+      "answer": 2,
+      "explanation": "He/she bilan Present Simple'da -s kerak: my dad works.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: 'What did you do last weekend?' Which answer is best?",
+      "options": [
+        "I visit my cousins and we play football together.",
+        "I visited my cousins and we played football.",
+        "I'm visiting my cousins this weekend.",
+        "Yes, I did. It was really good."
+      ],
+      "answer": 1,
+      "explanation": "O'tgan dam olish kuni haqida — Past Simple: visited, played.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is a good strategy for the 'interaction' part of the mark?",
+      "options": [
+        "Listen to your partner and ask 'What about you?'",
+        "Speak all the time so your partner can't talk",
+        "Look only at the examiner, never your partner",
+        "Give one-word answers so you don't make mistakes"
+      ],
+      "answer": 0,
+      "explanation": "Interaction — sherikni tinglash va unga savol berish orqali baholanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which job description is correct?",
+      "options": [
+        "A receptionist cuts people's hair.",
+        "A mechanic repairs cars.",
+        "A firefighter builds new houses.",
+        "A pilot looks after sick animals."
+      ],
+      "answer": 1,
+      "explanation": "Mechanic — mashinalarni ta'mirlaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 731,
+  "topicName": "Yozish: An opinion essay; An information poster.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In an opinion essay, where should you usually state your opinion clearly for the first time?",
+      "options": [
+        "Only in the last line of the conclusion",
+        "In the title of the essay",
+        "In a separate paragraph after the conclusion",
+        "In the introduction"
+      ],
+      "answer": 3,
+      "explanation": "Opinion essayda fikr kirish qismida aniq aytiladi va xulosada yana takrorlanadi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many people think governments should do more to prevent disasters. ___, individuals also have a responsibility to be prepared.",
+      "options": [
+        "Therefore",
+        "For example",
+        "As a result",
+        "However"
+      ],
+      "answer": 3,
+      "explanation": "Ikkinchi gap birinchisiga qarama-qarshi fikr beradi — 'However'.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the right style for an opinion essay?",
+      "options": [
+        "I reckon warning systems are, like, super important.",
+        "Warning systems? Totally essential, guys!",
+        "In my opinion, early warning systems are essential.",
+        "Everybody knows warning systems are just the best thing ever."
+      ],
+      "answer": 2,
+      "explanation": "Opinion essay neytral-rasmiy uslubda yoziladi; qolganlari og'zaki, norasmiy ifodalar.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an essay, the linker 'Moreover' is used to ___.",
+      "options": [
+        "add another point",
+        "give an example",
+        "introduce a contrast",
+        "end the essay"
+      ],
+      "answer": 0,
+      "explanation": "Moreover — qo'shimcha dalil qo'shish uchun (in addition, furthermore ma'nodosh).",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is most typical of an information poster about what to do in an earthquake?",
+      "options": [
+        "Long paragraphs with complex arguments",
+        "A formal greeting like 'Dear Sir or Madam'",
+        "Short instructions under clear headings",
+        "A list of academic books for further reading"
+      ],
+      "answer": 2,
+      "explanation": "Axborot plakati tez o'qilishi kerak: sarlavhalar va qisqa ko'rsatmalar.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for a poster titled 'What to do in a flood'?",
+      "options": [
+        "It might perhaps be advisable to think about moving higher.",
+        "I moved to higher ground when it flooded last year.",
+        "Move to higher ground immediately.",
+        "Higher ground is something that experts have discussed for years."
+      ],
+      "answer": 2,
+      "explanation": "Plakatda qisqa buyruq mayli (imperative) ishlatiladi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best way to begin the conclusion of an opinion essay?",
+      "options": [
+        "To sum up, I firmly believe that prevention is vital.",
+        "Firstly, it is important to look at the causes.",
+        "For instance, in 2004 a tsunami hit Asia.",
+        "On the other hand, some people disagree."
+      ],
+      "answer": 0,
+      "explanation": "'To sum up' xulosani ochadi va fikr takrorlanadi; qolganlari kirish, misol yoki qarshi fikr uchun.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Topic sentence: \"Firstly, rich countries have the resources to respond quickly to disasters.\" Which sentence best supports it?",
+      "options": [
+        "However, some people disagree with this idea.",
+        "For example, they can send rescue teams within hours.",
+        "In conclusion, helping others is important.",
+        "Disasters include floods, earthquakes and droughts."
+      ],
+      "answer": 1,
+      "explanation": "Asosiy gapni misol bilan qo'llab-quvvatlash kerak — tez yordam jamoalarini yuborish 'respond quickly' ga dalil.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the linker correctly?",
+      "options": [
+        "Despite the warnings, many people stayed at home.",
+        "Despite of the warnings, many people stayed at home.",
+        "Although the warnings, many people stayed at home.",
+        "Despite they were warned, many people stayed at home."
+      ],
+      "answer": 0,
+      "explanation": "Despite + ot/-ing (of yo'q); although + to'liq gap.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence introduces an opposing view in an opinion essay?",
+      "options": [
+        "I strongly believe that prevention is the best answer.",
+        "Some people argue that prevention is too expensive.",
+        "In addition, prevention saves many lives every year.",
+        "To conclude, prevention must be our main priority."
+      ],
+      "answer": 1,
+      "explanation": "'Some people argue that...' qarshi fikrni kiritadi; qolganlari muallif fikri, qo'shimcha dalil va xulosa.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Writing: opinion essay, information poster"
+    }
+  ]
+}

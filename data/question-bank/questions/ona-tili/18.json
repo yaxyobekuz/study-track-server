@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 18,
+  "topicName": "Tovush tushishi va almashinuvi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zga egalik qo'shimchasi (-i) qo'shilganda o'zakdagi unli tushib qoladi?",
+      "options": [
+        "kitob",
+        "o'g'il",
+        "daftar",
+        "qalam"
+      ],
+      "answer": 1,
+      "explanation": "o'g'il + i → o'g'li: ikkinchi bo'g'indagi i unlisi tushadi; qolganlarida o'zak o'zgarmaydi (kitobi, daftari, qalami).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda so'z oxiridagi k/q undoshi unli bilan boshlangan qo'shimcha oldida to'g'ri almashgan?",
+      "options": [
+        "ishtirogi, huquqi",
+        "tilaki, so'roqi",
+        "qishloqi, yuraki",
+        "yuragi, o'rtog'i"
+      ],
+      "answer": 3,
+      "explanation": "Ko'p bo'g'inli o'zbekcha so'zlarda k → g, q → g' ga almashadi: yurak+i → yuragi, o'rtoq+i → o'rtog'i.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ulug' so'ziga -ay qo'shilib ulg'ay fe'li yasalganda qanday hodisa yuz beradi?",
+      "options": [
+        "ikkinchi bo'g'indagi u unlisi tushadi",
+        "g' undoshi q undoshiga almashadi",
+        "so'z oxiriga y undoshi ortadi",
+        "birinchi bo'g'indagi u unlisi tushadi"
+      ],
+      "answer": 0,
+      "explanation": "u-lug' + ay → ulg'ay: ikkinchi bo'g'indagi u unlisi tushib qoladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda -ov qo'shimchasi qo'shilganda o'zak oxiridagi unli tushgan?",
+      "options": [
+        "beshov",
+        "to'rtov",
+        "ikkov",
+        "uchov"
+      ],
+      "answer": 2,
+      "explanation": "ikki + ov → ikkov: o'zak oxiridagi i unlisi tushadi; qolganlari undosh bilan tugaydi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda qo'shimcha qo'shilganda ham unli tushishi, ham undosh almashinuvi birga yuz bergan?",
+      "options": [
+        "ulg'aymoq",
+        "yuragim",
+        "sarg'aymoq",
+        "burni"
+      ],
+      "answer": 2,
+      "explanation": "sariq + ay → sarg'ay: i unlisi tushgan va q undoshi g' ga almashgan; ulg'ay va burni — faqat tushish, yuragim — faqat almashinuv.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qishloq so'ziga -ga qo'shimchasi qo'shilganda qanday yoziladi va bu qanday hodisa?",
+      "options": [
+        "qishloqqa — g undoshi q ga moslashgan",
+        "qishlog'ga — q undoshi g' ga almashgan",
+        "qishloqga — hech qanday o'zgarish yo'q",
+        "qishlokka — ikkala undosh k ga almashgan"
+      ],
+      "answer": 0,
+      "explanation": "q bilan tugagan so'zga -ga qo'shilganda g undoshi oldingi q ga moslashib -qa yoziladi: qishloqqa (assimilyatsiya).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zga egalik qo'shimchasi qo'shilganda oxiridagi k undoshi o'zgarmaydi?",
+      "options": [
+        "tilak",
+        "kurak",
+        "ko'ylak",
+        "ishtirok"
+      ],
+      "answer": 3,
+      "explanation": "Arabcha o'zlashma ishtirok so'zida k saqlanadi: ishtiroki; tilagi, kuragi, ko'ylagi so'zlarida k → g.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Talaffuzda yuz beradigan, lekin yozuvda aks ettirilmaydigan assimilyatsiya qaysi qatorda berilgan?",
+      "options": [
+        "tilak + ga → tilakka",
+        "tuzsiz [tussiz], ketdi [ketti]",
+        "o'g'il + i → o'g'li",
+        "yurak + im → yuragim"
+      ],
+      "answer": 1,
+      "explanation": "tuzsiz, ketdi so'zlari [tussiz], [ketti] deb aytilsa ham, yozuvda asl holicha yoziladi; qolganlari yozuvda ham aks etadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda talaffuzda undosh tovush tushadi, ammo yozuvda u saqlanadi?",
+      "options": [
+        "do'stlar",
+        "kichkina",
+        "og'zi",
+        "ikkov"
+      ],
+      "answer": 0,
+      "explanation": "do'stlar so'zi [do'slar] deb aytilsa ham, t harfi yozuvda saqlanadi; kichkina, og'zi, ikkov so'zlarida unli tushishi yozuvda ham aks etgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ikkala so'zda ham tovush tushishi hodisasi bor?",
+      "options": [
+        "yuragi, qishloqqa",
+        "o'g'li, tilagi",
+        "ekkan, og'zi",
+        "burni, ikkala"
+      ],
+      "answer": 3,
+      "explanation": "burun+i → burni (u tushgan), ikki+ala → ikkala (i tushgan); tilagi, yuragi — almashinuv, ekkan, qishloqqa — moslashuv.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

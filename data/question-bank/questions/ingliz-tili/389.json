@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 389,
+  "topicName": "Grammatika: Present perfect with ever and never; Present perfect with for and since.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My grandmother ___ in this village since she got married.",
+      "options": [
+        "has lived",
+        "lived",
+        "is living",
+        "lives"
+      ],
+      "answer": 0,
+      "explanation": "since bilan o'tmishda boshlanib hozirgacha davom etayotgan holat Present perfect bilan ifodalanadi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We've had this car ___ six years, and it has never broken down.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "during"
+      ],
+      "answer": 1,
+      "explanation": "for davomiylikni (six years) bildiradi, since esa boshlanish nuqtasini.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ you ever ___ a broken arm?",
+      "options": [
+        "Did / had",
+        "Has / had",
+        "Have / had",
+        "Have / have"
+      ],
+      "answer": 2,
+      "explanation": "Hayotiy tajriba haqidagi savol: Have + you + ever + V3 (had).",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom has been ill ___.",
+      "options": [
+        "since three days",
+        "for last Monday",
+        "for yesterday",
+        "since last Monday"
+      ],
+      "answer": 3,
+      "explanation": "since dan keyin boshlanish nuqtasi (last Monday) keladi; three days bilan for ishlatiladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I have ___ eaten sushi, but I'd like to try it one day.",
+      "options": [
+        "ever",
+        "never",
+        "since",
+        "for"
+      ],
+      "answer": 1,
+      "explanation": "Hali tajriba qilinmagan ish uchun darak gapda never ishlatiladi; ever asosan savolda keladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct question.",
+      "options": [
+        "How long do you know your best friend?",
+        "How long are you knowing your best friend?",
+        "How long have you known your best friend?",
+        "How long you have known your best friend?"
+      ],
+      "answer": 2,
+      "explanation": "Hozirgacha davom etayotgan holat davomiyligi How long + have + ega + V3 bilan so'raladi; know davomli zamonda ishlatilmaydi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She has worked here since 2019.",
+        "They haven't seen each other for ages.",
+        "He has never been to Spain.",
+        "I have known him for we were children."
+      ],
+      "answer": 3,
+      "explanation": "Gap (we were children) boshlanish nuqtasini bildirgani uchun for emas, since kerak.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the same meaning as: 'I met Sara three years ago and we are still friends.'?",
+      "options": [
+        "I have known Sara for three years.",
+        "I have known Sara since three years.",
+        "I know Sara for three years.",
+        "I have met Sara for three years."
+      ],
+      "answer": 0,
+      "explanation": "Davomiylik uchun Present perfect + for; meet bir lahzalik fe'l bo'lgani uchun know ishlatiladi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete both sentences: 'Have you ever ___ to Japan?' / 'Ali isn't at home — he has ___ to the chemist's.'",
+      "options": [
+        "been / been",
+        "gone / gone",
+        "been / gone",
+        "gone / been"
+      ],
+      "answer": 2,
+      "explanation": "been — borib qaytgan (tajriba), gone — ketgan va hali u yerda ekanini bildiradi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Have you ever broken a bone? B: ___",
+      "options": [
+        "Yes, I did. I've broken my wrist twice.",
+        "Yes, I have. I've broken my wrist twice.",
+        "Yes, I have. I've ever broken my wrist.",
+        "No, I haven't never broken one."
+      ],
+      "answer": 1,
+      "explanation": "Have you ever...? ga qisqa javob Yes, I have; ever darak gapda, never inkor bilan birga ishlatilmaydi.",
+      "source": "Gateway B1, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 429,
+  "topicName": "O'qish: Do you have an unusual job? (video); Transferable skills; A letter of application and CV. | Exam success: True/False.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Mia is a professional pet food taster. Every morning she tests new recipes for cats and dogs. She smells each sample, chews it to check the texture and then spits it out. She writes a short report on each one. Mia says the job isn't disgusting — most samples just taste a little salty.\"\nWhich statement is TRUE?",
+      "options": [
+        "Mia writes a report about each sample.",
+        "Mia swallows the food she tests.",
+        "Mia thinks the job is disgusting.",
+        "Mia only tests new food recipes for dogs."
+      ],
+      "answer": 0,
+      "explanation": "Matnda \"She writes a short report on each one\" deyilgan; u ovqatni tupuradi, ishni jirkanch demaydi, mushuklar uchun ham sinaydi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"As a golf ball diver, Leo spends hours in cold, muddy lakes on golf courses. He can't see much underwater, so he has to find the balls by touch. On a good day he collects about 3,000 balls, which are cleaned and sold again.\"\nIn the text, \"by touch\" means Leo finds the balls ________.",
+      "options": [
+        "by looking at them carefully",
+        "with a special machine",
+        "by feeling them with his hands",
+        "with the help of other divers in the lake"
+      ],
+      "answer": 2,
+      "explanation": "Suv ostida ko'rinmagani uchun u to'plarni qo'l bilan paypaslab topadi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Before I became a theme park tester, I worked in a bank for six years. I was good at it, but I felt bored. Now I ride roller coasters and report safety problems. I earn less money, but I've never been happier.\"\nWhat can we infer about the writer?",
+      "options": [
+        "He left the bank because he was not good at his job there.",
+        "Job satisfaction is more important to him than money.",
+        "He earns more now than he did in the bank.",
+        "He thinks roller coasters are dangerous."
+      ],
+      "answer": 1,
+      "explanation": "U kamroq pul olsa ham baxtliroq — demak, ishdan qoniqish pul'dan muhimroq.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"In my summer job at a café, I often had to deal with long queues. I learned to explain delays clearly and politely so that customers didn't get angry.\"\nWhich transferable skill does this example show most clearly?",
+      "options": [
+        "leadership",
+        "IT skills",
+        "time management",
+        "communication"
+      ],
+      "answer": 3,
+      "explanation": "Mijozlarga kechikishni aniq va xushmuomala tushuntirish — muloqot (communication) ko'nikmasi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract from a letter.\n\"Dear Mr Patel,\nI saw your advertisement in Tuesday's Evening News and I would like to apply for the position of summer camp assistant. I am 17 and I have been a volunteer at my local sports club for two years.\"\nWhat is the main purpose of this paragraph?",
+      "options": [
+        "to complain about the advertisement",
+        "to ask for more information about the salary",
+        "to say which job the writer wants and where she saw it",
+        "to describe her hobbies in detail"
+      ],
+      "answer": 2,
+      "explanation": "Ariza xatining birinchi xatboshisi qaysi lavozimga va qayerda e'lonni ko'rganini aytadi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a CV, under which heading would you write: \"Fluent in English and Uzbek; good computer skills\"?",
+      "options": [
+        "Skills",
+        "Education",
+        "Work experience",
+        "Personal details"
+      ],
+      "answer": 0,
+      "explanation": "Tillar va kompyuter bilimi CV da Skills bo'limiga yoziladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Most of the people who apply to be cruise ship entertainers have some experience of performing. However, the company also accepts a few beginners if they are very confident.\"\nStatement: \"All applicants have experience of performing.\" Why is this statement FALSE?",
+      "options": [
+        "The text does not mention applicants at all.",
+        "The text says that nobody has any experience.",
+        "The text says only beginners are accepted.",
+        "The text says \"most\", not \"all\", and some beginners are accepted."
+      ],
+      "answer": 3,
+      "explanation": "Matnda \"most\" va \"a few beginners\" deyilgan — demak, \"all\" noto'g'ri.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Sara started working as a professional queuer in 2018. She waits in line for busy people, for example to buy concert tickets. Her longest wait was 14 hours, outside a phone shop in London.\"\nWhich statement is TRUE?",
+      "options": [
+        "She started the job in 2014.",
+        "She once waited in a queue for more than half a day.",
+        "She buys tickets for herself.",
+        "Her longest wait was outside a concert hall in London."
+      ],
+      "answer": 1,
+      "explanation": "14 soat — yarim kundan (12 soat) ko'p; boshqa variantlar matnga zid.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"Employers today don't only look at exam results. They want people who can work in a team, solve problems and manage their time. You can develop these skills at school, in clubs or in part-time jobs.\"\nWhat is the main idea of the text?",
+      "options": [
+        "Employers value skills that you can develop in many places.",
+        "Exam results are no longer important at all.",
+        "Only part-time jobs can teach you the skills that employers want.",
+        "Clubs are more important than school."
+      ],
+      "answer": 0,
+      "explanation": "Asosiy g'oya: ish beruvchilar ko'nikmalarni qadrlaydi va ular turli joylarda rivojlanadi; \"not only\" imtihon natijalarini inkor qilmaydi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a letter of application is grammatically correct?",
+      "options": [
+        "I worked as a volunteer since two years and I enjoy meeting people.",
+        "I am working as a volunteer for two years and I enjoy meeting people.",
+        "I have worked as a volunteer for two years and I enjoy meeting people.",
+        "I have worked as a volunteer since two years and I enjoy to meet people."
+      ],
+      "answer": 2,
+      "explanation": "Present Perfect + for + davomiylik (for two years); since faqat boshlanish nuqtasi bilan, enjoy dan keyin -ing keladi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 18,
+  "topicName": "Present Simple va a/an",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I'm ___ engineer and my friend is ___ nurse.",
+      "options": [
+        "a / an",
+        "an / an",
+        "an / a",
+        "a / a"
+      ],
+      "answer": 2,
+      "explanation": "Unli tovush oldidan an (an engineer), undosh oldidan a (a nurse).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ in a small flat in Manchester.",
+      "options": [
+        "lives",
+        "are live",
+        "living",
+        "live"
+      ],
+      "answer": 3,
+      "explanation": "We bilan Present Simple'da fe'lning oddiy shakli: we live.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "He's an university teacher.",
+        "He's a university teacher.",
+        "He's university teacher.",
+        "He's an university teachers."
+      ],
+      "answer": 1,
+      "explanation": "\"University\" /juː/ (undosh tovush) bilan boshlanadi, shuning uchun \"a\"; kasb oldidan artikl shart.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word needs AN, not A?",
+      "options": [
+        "___ hotel",
+        "___ house",
+        "___ hour",
+        "___ holiday"
+      ],
+      "answer": 2,
+      "explanation": "\"Hour\" so'zida h aytilmaydi, unli tovush bilan boshlanadi: an hour; qolganlarida h aytiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where ___ you work?\nB: In a hospital. I'm a doctor.",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "You bilan Present Simple so'roq gapi do yordamchi fe'li bilan tuziladi: Where do you work?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'm a teacher. I ___ at a school and I ___ in Leeds.",
+      "options": [
+        "works / lives",
+        "work / am live",
+        "working / living",
+        "work / live"
+      ],
+      "answer": 3,
+      "explanation": "I bilan ikkala fe'l ham oddiy shaklda: I work, I live; \"am live\" — be va fe'lni aralashtirish xatosi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "They works in an office.",
+        "They work in an office.",
+        "They work in a office.",
+        "They are work in an office."
+      ],
+      "answer": 1,
+      "explanation": "They bilan fe'l oddiy shaklda (work), \"office\" unli bilan boshlangani uchun \"an office\".",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"Hi! I'm Colin. I'm from Scotland, but I live in London now. I'm a taxi driver. I work from 6 a.m. to 3 p.m. My children live in Edinburgh.\"\nWhich is true?",
+      "options": [
+        "He is Scottish, but his home is in London.",
+        "He is a doctor in a London hospital.",
+        "His children are in London with him.",
+        "He works in the evening, after 3 p.m."
+      ],
+      "answer": 0,
+      "explanation": "Matnda Colin Shotlandiyadan, hozir Londonda yashaydi; bolalari Edinburgda, ishi 6 dan 3 gacha.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which list do ALL the words take AN?",
+      "options": [
+        "egg, hour, apple",
+        "egg, university, apple",
+        "orange, house, ice cream",
+        "uniform, actor, office"
+      ],
+      "answer": 0,
+      "explanation": "Egg, hour, apple — hammasi unli tovush bilan boshlanadi; university va uniform /juː/, house — /h/ bilan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My parents are actors. They ___ in a theatre in London.",
+      "options": [
+        "works",
+        "are work",
+        "work",
+        "working"
+      ],
+      "answer": 2,
+      "explanation": "They bilan Present Simple: they work; \"are work\" — noto'g'ri tuzilma.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

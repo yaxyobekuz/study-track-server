@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 502,
+  "topicName": "Grammatika: would.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'When I was little, my grandmother ___ tell me a story every night.'",
+      "options": [
+        "would",
+        "will",
+        "was",
+        "has"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi takroriy harakat — 'would + infinitive'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "We used to live in a small village when I was a child.",
+        "We would live in a small village when I was a child.",
+        "Every summer we would go swimming in the river.",
+        "My dad would take me to school on his bike."
+      ],
+      "answer": 1,
+      "explanation": "'Live' bu yerda holat (state) — 'would' faqat takroriy harakatlar uchun, holatda 'used to' kerak.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which option CANNOT complete the sentence? 'When I was at primary school, I ___ walk to school with my friends.'",
+      "options": [
+        "would",
+        "used to",
+        "was used to",
+        "didn't use to"
+      ],
+      "answer": 2,
+      "explanation": "'Was used to' dan keyin infinitive kelmaydi; qolgan uchtasi grammatik to'g'ri.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'When we were kids, we ___ a dog called Rex.'",
+      "options": [
+        "would have",
+        "would having",
+        "use to have",
+        "used to have"
+      ],
+      "answer": 3,
+      "explanation": "Egalik (have) — state, shuning uchun 'would' emas, 'used to have'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option: 'As a teenager, my brother would ___ for hours on the phone with his friends.'",
+      "options": [
+        "chat",
+        "chatting",
+        "to chat",
+        "chatted"
+      ],
+      "answer": 0,
+      "explanation": "'Would' dan keyin 'to' siz infinitive keladi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does 'would' express in: 'On Sundays, Dad would make pancakes for everyone.'?",
+      "options": [
+        "a plan for the future",
+        "a repeated action in the past",
+        "a polite request",
+        "a single action in the past"
+      ],
+      "answer": 1,
+      "explanation": "'On Sundays' — har yakshanba takrorlangan o'tmish odati.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'When I was ten, I would love football. Every afternoon I would play in the park and my friends would join me.' Which form is WRONG?",
+      "options": [
+        "would play",
+        "would join",
+        "would love",
+        "was ten"
+      ],
+      "answer": 2,
+      "explanation": "'Love' — state verb, 'would' bilan o'tmish odati sifatida ishlatilmaydi: 'I used to love' yoki 'I loved'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'I used to be very shy at school.' Can you replace 'used to be' with 'would be'?",
+      "options": [
+        "Yes, because 'would' and 'used to' always mean the same.",
+        "No, because 'would' can only refer to the future.",
+        "Yes, but only when the sentence is negative.",
+        "No, because 'be' here describes a state, not a repeated action."
+      ],
+      "answer": 3,
+      "explanation": "'Would' faqat takroriy harakatlar uchun; 'be shy' — holat, shuning uchun faqat 'used to'.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'would' for a past habit?",
+      "options": [
+        "I would like a cup of tea, please.",
+        "In winter, we would sit by the fire and tell stories.",
+        "Would you like some more coffee?",
+        "Would you open the window, please?"
+      ],
+      "answer": 1,
+      "explanation": "'In winter, we would sit...' — o'tmishda takrorlangan odat; qolganlari xohish, taklif va iltimos.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct pair: 'When my mum was a teenager, she ___ have long hair, and she ___ spend hours brushing it.'",
+      "options": [
+        "would / used to",
+        "would / would",
+        "used to / would",
+        "was used to / would"
+      ],
+      "answer": 2,
+      "explanation": "Uzun soch — holat (used to have), har kuni taraash — takroriy harakat (would spend).",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

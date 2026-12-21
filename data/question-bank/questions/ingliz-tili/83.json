@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 83,
+  "topicName": "Autonomy: Organising your studies.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Dilnoza organises her work by deadline: the job with the nearest deadline comes first. She has a maths test on Friday and an English project for next month. What should she do first?",
+      "options": [
+        "Start the English project.",
+        "Wait until Thursday night to study.",
+        "Do nothing until next month.",
+        "Study for the maths test."
+      ],
+      "answer": 3,
+      "explanation": "Qoida: eng yaqin muddatli ish birinchi. Test juma kuni, loyiha keyingi oy — demak avval testga tayyorlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom does his homework in front of the TV and checks his phone every five minutes. What is his main problem?",
+      "options": [
+        "He hasn't got any textbooks.",
+        "He gets distracted easily.",
+        "He doesn't sleep at night.",
+        "He hasn't got any homework."
+      ],
+      "answer": 1,
+      "explanation": "TV va telefon diqqatni chalg'itadi — asosiy muammo shu.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ is a plan that shows the days and times of your lessons and study.",
+      "options": [
+        "textbook",
+        "timetable",
+        "deadline",
+        "classroom"
+      ],
+      "answer": 1,
+      "explanation": "Kun va soatlar ko'rsatilgan reja — timetable.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ___ for the project is Monday – you must give it to the teacher then.",
+      "options": [
+        "subject",
+        "timetable",
+        "break",
+        "deadline"
+      ],
+      "answer": 3,
+      "explanation": "Ishni topshirishning oxirgi muddati — deadline.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which tip is about taking breaks?",
+      "options": [
+        "Stop for ten minutes after 45 minutes of work.",
+        "Write your homework in a diary every day.",
+        "Keep your books and pens in one place.",
+        "Start with the most difficult subject."
+      ],
+      "answer": 0,
+      "explanation": "Faqat shu maslahat ish orasida dam olish (break) haqida.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which note in a homework diary is the most useful?",
+      "options": [
+        "Science homework",
+        "Do something for science",
+        "Science: p. 24, ex. 1–3, for Wednesday",
+        "Ask Ali about science"
+      ],
+      "answer": 2,
+      "explanation": "Foydali yozuvda nima, qaysi sahifa va qachongacha — aniq ko'rsatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which tip is NOT good advice for organising your studies?",
+      "options": [
+        "Plan your week on Sunday evening.",
+        "Do difficult tasks when you aren't tired.",
+        "Check your planner every day.",
+        "Do all your homework the night before the deadline."
+      ],
+      "answer": 3,
+      "explanation": "Hamma ishni oxirgi kechaga qoldirish — yomon tashkil etish; qolganlari foydali maslahat.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Laila has got a study planner. She writes her homework in it every day, but she never looks at it again. What is the best advice for her?",
+      "options": [
+        "Read your planner every evening.",
+        "Buy a new, bigger planner.",
+        "Stop writing your homework down.",
+        "Ask a friend to do your homework."
+      ],
+      "answer": 0,
+      "explanation": "Muammo — rejani qayta ko'rmasligi; har kuni tekshirish uni hal qiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aziz organises his work by deadline: the job with the nearest deadline comes first. He has history homework for tomorrow and a biology test next week. He also wants to tidy his desk (no deadline). What should he do first?",
+      "options": [
+        "the biology test revision",
+        "tidying his desk",
+        "the history homework",
+        "all three at the same time"
+      ],
+      "answer": 2,
+      "explanation": "Qoida: eng yaqin muddat birinchi. Tarix uy vazifasi ertaga topshiriladi — eng yaqin muddat; stolni yig'ishtirishning muddati yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My desk is always tidy, my books and pens are in the same place, and my phone isn't near me.\" Which tip does this student follow?",
+      "options": [
+        "Have a clear, organised study space.",
+        "Make a timetable for every single week.",
+        "Study with a friend after school.",
+        "Take a break every 45 minutes."
+      ],
+      "answer": 0,
+      "explanation": "Toza stol, joyida turgan buyumlar, telefonsiz — bu tartibli o'qish joyi haqida.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

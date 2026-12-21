@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 211,
+  "topicName": "Personal well-being: Dealing with stress.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of these is a common CAUSE of stress for students?",
+      "options": [
+        "going for a walk with a friend",
+        "having three exams in one week",
+        "sleeping eight or nine hours",
+        "listening to relaxing music"
+      ],
+      "answer": 1,
+      "explanation": "Bir haftada ko'p imtihon — stress sababi; qolganlari stressni kamaytiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aziz has got a big exam next week and he feels stressed. What is the best advice?",
+      "options": [
+        "Study all night the day before.",
+        "Don't study at all and just hope for the best.",
+        "Stop sleeping until the exam.",
+        "Make a plan and study a bit every day."
+      ],
+      "answer": 3,
+      "explanation": "Rejali, har kuni ozdan o'qish stressni kamaytiradi; tun bo'yi o'qish va uyqusizlik uni oshiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Before a test, my heart beats fast and I can't stop thinking about it.\" How does the speaker feel?",
+      "options": [
+        "nervous",
+        "relaxed",
+        "bored",
+        "calm"
+      ],
+      "answer": 0,
+      "explanation": "Yurak tez urishi va xavotir — nervous (hayajonlangan).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend says: \"I'm so stressed about my project.\" What is the most helpful reply?",
+      "options": [
+        "That's your problem, not mine.",
+        "Stop complaining, it's easy.",
+        "Do you want to talk about it?",
+        "Everyone is stressed. So what?"
+      ],
+      "answer": 2,
+      "explanation": "Yordam taklif qilish va tinglash — qo'llab-quvvatlovchi javob.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which activity is NOT a good way to relax after a stressful day?",
+      "options": [
+        "doing some exercise",
+        "playing video games until 2 a.m.",
+        "talking to your family",
+        "reading a book before bed"
+      ],
+      "answer": 1,
+      "explanation": "Kech tungacha o'yin uyquni buzadi va stressni oshiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the advice: \"When you feel stressed, take a deep ___ and count to ten.\"",
+      "options": [
+        "breathe",
+        "air",
+        "breaking",
+        "breath"
+      ],
+      "answer": 3,
+      "explanation": "take a deep breath — ot (breath); \"breathe\" — fe'l.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lola does homework every evening, has piano lessons on Mondays and Wednesdays and plays football on Tuesdays, Thursdays and Saturdays. She never has free time and often feels tired. What is the best advice?",
+      "options": [
+        "Do fewer activities and keep some free time.",
+        "Start another activity to stay busy.",
+        "Stop doing homework completely.",
+        "Sleep less to have more time."
+      ],
+      "answer": 0,
+      "explanation": "Muammo — haddan tashqari band jadval; mashg'ulotlarni kamaytirib, dam olishga vaqt qoldirish kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which thought can help a student deal with stress?",
+      "options": [
+        "I always fail at everything, so why should I try?",
+        "Everyone in my class is better than me.",
+        "It's difficult, but I can do it step by step.",
+        "If I make a mistake, it's a disaster."
+      ],
+      "answer": 2,
+      "explanation": "Ijobiy, real fikr (bosqichma-bosqich) yordam beradi; qolganlari salbiy fikrlar.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Karim checks social media late every night, then he can't sleep and feels stressed. Which plan solves the REAL problem?",
+      "options": [
+        "Drink a lot of coffee in the morning.",
+        "Check social media more in the day.",
+        "Go to bed later at the weekend.",
+        "Switch off his phone an hour before bed."
+      ],
+      "answer": 3,
+      "explanation": "Asl muammo — kechqurun telefon sababli uyqusizlik; yotishdan oldin telefonni o'chirish uni hal qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which tip is about organising your time?",
+      "options": [
+        "Write a to-do list and do important tasks first.",
+        "Eat fresh fruit and vegetables every day at lunch.",
+        "Go for a run or a bike ride.",
+        "Talk to someone you trust."
+      ],
+      "answer": 0,
+      "explanation": "Vaqtni tashkil qilish — vazifalar ro'yxati va ustuvorlik; qolganlari ovqatlanish, sport, muloqot haqida.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1 (Life skills)"
+    }
+  ]
+}

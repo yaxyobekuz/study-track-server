@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 93,
+  "topicName": "Arifmetik progressiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Arifmetik progressiyada a1 = 7, d = −3. a15 ni toping.",
+      "options": [
+        "−32",
+        "49",
+        "−35",
+        "−38"
+      ],
+      "answer": 2,
+      "explanation": "a15 = a1 + 14d = 7 − 42 = −35.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Arifmetik progressiyada a3 = 8, a7 = 20. a12 ni toping.",
+      "options": [
+        "38",
+        "32",
+        "44",
+        "35"
+      ],
+      "answer": 3,
+      "explanation": "4d = a7 − a3 = 12, d = 3; a12 = a7 + 5d = 20 + 15 = 35.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "5; 9; 13; ... arifmetik progressiyaning nechanchi hadi 101 ga teng?",
+      "options": [
+        "25",
+        "26",
+        "24",
+        "23"
+      ],
+      "answer": 0,
+      "explanation": "an = 5 + 4(n − 1) = 101 ⇒ 4(n − 1) = 96, n − 1 = 24, n = 25.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Arifmetik progressiyada a5 + a9 = 30. a7 ni toping.",
+      "options": [
+        "7,5",
+        "30",
+        "10",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "a7 hadi a5 va a9 dan teng uzoqlikda: a5 + a9 = 2a7, demak a7 = 15.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x − 1; 2x + 1; 4x − 3 sonlar (shu tartibda) arifmetik progressiyaning ketma-ket hadlari. x ni toping.",
+      "options": [
+        "2",
+        "4",
+        "−6",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "O'rta had qo'shnilarining o'rta arifmetigi: 2(2x + 1) = (x − 1) + (4x − 3) ⇒ 4x + 2 = 5x − 4, x = 6.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "38; 35; 32; ... arifmetik progressiyaning nechta hadi musbat?",
+      "options": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "an = 38 − 3(n − 1) = 41 − 3n > 0 ⇒ n < 13 2/3; demak n = 1, ..., 13 — 13 ta musbat had (a13 = 2, a14 = −1).",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "3 va 27 sonlari orasiga 5 ta son qo'yilganda arifmetik progressiya hosil bo'ldi. Progressiya ayirmasini toping.",
+      "options": [
+        "3",
+        "4",
+        "24/5",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Jami 7 ta had: a1 = 3, a7 = 27, 6d = 24, d = 4.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'suvchi arifmetik progressiyada a1 + a4 = 14 va a2 · a3 = 45. a10 ni toping.",
+      "options": [
+        "41",
+        "33",
+        "37",
+        "−23"
+      ],
+      "answer": 2,
+      "explanation": "a2 + a3 = a1 + a4 = 14 va a2·a3 = 45 ⇒ {a2; a3} = {5; 9}; o'suvchi bo'lgani uchun a2 = 5, d = 4, a1 = 1, a10 = 1 + 36 = 37.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Nechta uch xonali son 7 ga qoldiqsiz bo'linadi?",
+      "options": [
+        "142",
+        "128",
+        "127",
+        "129"
+      ],
+      "answer": 1,
+      "explanation": "Ular 105; 112; ...; 994 arifmetik progressiyani tashkil etadi: 994 = 105 + 7(n − 1) ⇒ n − 1 = 127, n = 128.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Arifmetik progressiya an = 3n − 7 formula bilan berilgan. a10 − a4 ni toping.",
+      "options": [
+        "23",
+        "18",
+        "21",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Ayirma d = 3; a10 − a4 = 6d = 18 (yoki 23 − 5 = 18).",
+      "source": "IDC 2"
+    }
+  ]
+}

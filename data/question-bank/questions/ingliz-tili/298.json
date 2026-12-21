@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 298,
+  "topicName": "Yozish: A short message; A presentation. | Exam success: Handwriting and presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You want to tell your friend Sam that the nature walk is cancelled because of the storm. Which short message is the best?",
+      "options": [
+        "Hi Sam, no nature walk today – there's a storm. Let's go on Sunday instead? Ali",
+        "Dear Sir, I am writing to inform you that the walk will not take place. Yours faithfully, Ali",
+        "Hi Sam, the weather is very bad. I like walks in the forest a lot. Ali",
+        "Hi Sam, storm. Ali"
+      ],
+      "answer": 0,
+      "explanation": "Qisqa xabar norasmiy, qisqa bo'ladi va kerakli ma'lumotni beradi: nima bekor bo'ldi, nega va keyingi reja.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which piece of information is MISSING from this message?\n\"Hi Kate, I'm going to the wildlife centre with my cousin. Do you want to come? Write back! Tom\"",
+      "options": [
+        "who Tom is going with",
+        "when they are going to go",
+        "where Tom is going",
+        "what Kate needs to do next"
+      ],
+      "answer": 1,
+      "explanation": "Xabarda kim bilan, qayerga borishi va javob yozish kerakligi bor, lekin qachon borishi aytilmagan.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best opening sentence for a class presentation about bears.",
+      "options": [
+        "Dear classmates, thank you for your letter about bears.",
+        "Bears are big. The end.",
+        "Today I'm going to talk to you about brown bears.",
+        "See you later, brown bears!"
+      ],
+      "answer": 2,
+      "explanation": "Taqdimot mavzuni e'lon qilish bilan boshlanadi: \"Today I'm going to talk to you about...\".",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is the best way to END a presentation?",
+      "options": [
+        "First of all, insects live everywhere.",
+        "Hi everyone, here's my next point.",
+        "Next, I'm going to talk about bees.",
+        "To sum up, insects are very important for our planet."
+      ],
+      "answer": 3,
+      "explanation": "\"To sum up\" xulosa beradi va taqdimotni yakunlaydi; boshqalari boshlanish yoki o'rtadagi bog'lovchilar.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Exam success: in a writing exam, you make a mistake in a word. What is the best thing to do?",
+      "options": [
+        "Write the new word on top of the old one.",
+        "Draw one neat line through it and write the word again.",
+        "Leave it there because the examiner won't see it.",
+        "Cover the whole sentence with a big black mark."
+      ],
+      "answer": 1,
+      "explanation": "Imtihonda xato so'zni bitta toza chiziq bilan o'chirib, to'g'risini yozish kerak — ish o'qiladigan bo'lib qoladi.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Put the parts of a presentation about the Amazon rainforest in the best order.\n1 To sum up, we must protect it.\n2 Today I'm going to talk about the Amazon.\n3 Next, I'm going to tell you about its animals.\n4 First of all, it's the biggest rainforest in the world.",
+      "options": [
+        "4 – 2 – 3 – 1",
+        "2 – 3 – 1 – 4",
+        "1 – 4 – 3 – 2",
+        "2 – 4 – 3 – 1"
+      ],
+      "answer": 3,
+      "explanation": "Tartib: mavzuni kiritish (Today...), birinchi fikr (First of all), keyingi fikr (Next), xulosa (To sum up).",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the message: \"Hi Jack, I'm going to the park at 4. It's going to rain later, so bring your umbrella! Do you want to come? Eva\"\nWhat is the MAIN purpose of this message?",
+      "options": [
+        "to tell Jack about the weather forecast",
+        "to ask Jack to buy an umbrella",
+        "to invite Jack to go to the park",
+        "to say that Eva can't meet Jack"
+      ],
+      "answer": 2,
+      "explanation": "Xabarning asosiy maqsadi — taklif (Do you want to come?); ob-havo haqidagi gap qo'shimcha ma'lumot.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best to use in a presentation about whales, because it speaks directly to the audience and keeps them interested?",
+      "options": [
+        "Did you know that a blue whale's heart is as big as a small car?",
+        "Whales are animals and they live in the sea and they are big.",
+        "I don't really know very much about whales.",
+        "Whale. Big. Ocean. Blue. Grey."
+      ],
+      "answer": 0,
+      "explanation": "Auditoriyaga savol berish (Did you know...?) va qiziq fakt tinglovchini qiziqtiradi; boshqalari zerikarli yoki tartibsiz.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student's message says: \"Hi Lucy, I'm meeting Dan at the cinema at 7 tonight. Come with us! Text me. Mia\"\nWhich change would make this message WORSE?",
+      "options": [
+        "adding \"Can you come?\"",
+        "removing \"at 7 tonight\"",
+        "adding the name of the film",
+        "adding \"near the station\""
+      ],
+      "answer": 1,
+      "explanation": "Vaqt — asosiy ma'lumot; uni olib tashlasa Lucy qachon kelishni bilmaydi. Qolgan o'zgarishlar xabarni yaxshilaydi.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success: Which piece of advice about handwriting and presentation is NOT good?",
+      "options": [
+        "Leave a line between paragraphs.",
+        "Check that every word is easy to read.",
+        "Write in very small letters so you can fit more words.",
+        "Write about the number of words the task asks for."
+      ],
+      "answer": 2,
+      "explanation": "Juda mayda yozuv o'qishni qiyinlashtiradi; aniq yozish, paragraflar orasida joy qoldirish va so'z sonini bajarish — to'g'ri maslahatlar.",
+      "source": "Gateway A2, Unit 7 — Writing: A short message; A presentation (mavzu nomi asosida)"
+    }
+  ]
+}

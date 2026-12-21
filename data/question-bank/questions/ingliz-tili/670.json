@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 670,
+  "topicName": "Grammatika: Articles; so, such, too, enough. | Exam success: Word formation cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"She is ___ honest person that everyone trusts her.\"",
+      "options": [
+        "so",
+        "such a",
+        "such an",
+        "so an"
+      ],
+      "answer": 2,
+      "explanation": "\"Such + a/an + sifat + ot\"; \"honest\" unli tovush bilan boshlangani uchun \"an\".",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The coffee was ___ hot to drink, so I waited a few minutes.\"",
+      "options": [
+        "so",
+        "such",
+        "too",
+        "enough"
+      ],
+      "answer": 2,
+      "explanation": "\"Too + sifat + to-infinitiv\" — haddan tashqari, shuning uchun imkonsiz.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We don't have ___ for everyone, so some people will have to stand.\"",
+      "options": [
+        "too chairs",
+        "enough chairs",
+        "chairs enough",
+        "such chairs"
+      ],
+      "answer": 1,
+      "explanation": "\"Enough\" otdan OLDIN keladi (enough chairs), sifatdan esa keyin (old enough).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ Nile is the longest river in Africa.\"",
+      "options": [
+        "An",
+        "no article",
+        "A",
+        "The"
+      ],
+      "answer": 3,
+      "explanation": "Daryo nomlari oldidan \"the\" ishlatiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My grandfather is in ___ hospital, so I'm going to ___ hospital this afternoon to visit him.\"",
+      "options": [
+        "a / the",
+        "– / the",
+        "the / –",
+        "the / a"
+      ],
+      "answer": 1,
+      "explanation": "Bemor sifatida \"in hospital\" (artiklsiz), ko'rgani boruvchi esa binoga boradi: \"to the hospital\".",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"She plays ___ piano, and her brother plays ___ football.\"",
+      "options": [
+        "a / the",
+        "– / the",
+        "the / –",
+        "the / the"
+      ],
+      "answer": 2,
+      "explanation": "Musiqa asboblari bilan \"the\", sport turlari bilan artikl ishlatilmaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Word formation cloze: \"The results of the experiment were completely ___.\" (EXPECT)",
+      "options": [
+        "unexpected",
+        "inexpected",
+        "disexpected",
+        "expectless"
+      ],
+      "answer": 0,
+      "explanation": "Gap sifat talab qiladi: expect → expected, inkor \"un-\": unexpected.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"There were ___ many people at the concert that we couldn't see the stage.\"",
+      "options": [
+        "too",
+        "such",
+        "enough",
+        "so"
+      ],
+      "answer": 3,
+      "explanation": "\"So + many/much + ot + that ...\" — natijani bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Word formation cloze: \"He showed great ___ when he refused to give up.\" (DETERMINE)",
+      "options": [
+        "determinment",
+        "determinance",
+        "determinity",
+        "determination"
+      ],
+      "answer": 3,
+      "explanation": "Fe'ldan ot: determine → determination (-ation).",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I'd like to be ___ engineer when I finish ___ university.\"",
+      "options": [
+        "an / –",
+        "– / a",
+        "the / an",
+        "a / the"
+      ],
+      "answer": 0,
+      "explanation": "Kasb oldidan a/an (engineer unli bilan — an); \"finish university\" — muassasa vazifasi ma'nosida artiklsiz.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 556,
+  "topicName": "Ch 22: Circle Equations & Completing Square",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In the xy-plane, the graph of x^2 + y^2 − 6x + 8y = 0 is a circle. What is the radius of the circle?",
+      "options": [
+        "25",
+        "10",
+        "5",
+        "√7"
+      ],
+      "answer": 2,
+      "explanation": "To'liq kvadratga keltiramiz: (x − 3)^2 + (y + 4)^2 = 9 + 16 = 25, demak r = 5.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What are the coordinates of the center of the circle x^2 + y^2 + 10x − 4y + 20 = 0 in the xy-plane?",
+      "options": [
+        "(−5, 2)",
+        "(5, −2)",
+        "(−10, 4)",
+        "(10, −4)"
+      ],
+      "answer": 0,
+      "explanation": "(x + 5)^2 + (y − 2)^2 = 25 + 4 − 20 = 9, markaz (−5, 2).",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A circle in the xy-plane has center (2, −1) and passes through the point (5, 3). Which equation represents the circle?",
+      "options": [
+        "(x + 2)^2 + (y − 1)^2 = 25",
+        "(x − 2)^2 + (y + 1)^2 = 5",
+        "(x − 5)^2 + (y − 3)^2 = 25",
+        "(x − 2)^2 + (y + 1)^2 = 25"
+      ],
+      "answer": 3,
+      "explanation": "r^2 = (5 − 2)^2 + (3 + 1)^2 = 9 + 16 = 25; markaz (2, −1) bo'lgani uchun (x − 2)^2 + (y + 1)^2 = 25.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The points (−3, 4) and (5, −2) are the endpoints of a diameter of a circle in the xy-plane. Which equation represents the circle?",
+      "options": [
+        "(x − 1)^2 + (y − 1)^2 = 100",
+        "(x − 1)^2 + (y − 1)^2 = 25",
+        "(x − 4)^2 + (y + 3)^2 = 25",
+        "(x + 1)^2 + (y + 1)^2 = 25"
+      ],
+      "answer": 1,
+      "explanation": "Markaz — o'rta nuqta (1, 1); diametr √(8^2 + 6^2) = 10, r = 5, r^2 = 25.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The equation (x − 4)^2 + (y + 2)^2 = 36 represents a circle in the xy-plane. Which of the following points lies in the interior of the circle?",
+      "options": [
+        "(10, −2)",
+        "(4, 5)",
+        "(−1, −6)",
+        "(8, 2)"
+      ],
+      "answer": 3,
+      "explanation": "(8 − 4)^2 + (2 + 2)^2 = 32 < 36 — ichkarida; (10, −2) uchun 36 (aylana ustida), qolganlari 49 va 41 (tashqarida).",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A circle in the xy-plane has its center at (−3, 7) and is tangent to the x-axis. Which equation represents the circle?",
+      "options": [
+        "(x + 3)^2 + (y − 7)^2 = 9",
+        "(x + 3)^2 + (y − 7)^2 = 49",
+        "(x − 3)^2 + (y + 7)^2 = 49",
+        "(x + 3)^2 + (y − 7)^2 = 7"
+      ],
+      "answer": 1,
+      "explanation": "x o'qiga urinsa, radius markazdan x o'qigacha masofa = |7| = 7, r^2 = 49.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The equation x^2 + y^2 − 8x + 2y = k represents a circle with radius 6 in the xy-plane. What is the value of k?",
+      "options": [
+        "19",
+        "53",
+        "20",
+        "−11"
+      ],
+      "answer": 0,
+      "explanation": "(x − 4)^2 + (y + 1)^2 = k + 16 + 1 = k + 17; k + 17 = 36, k = 19.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the xy-plane, the graph of x^2 + y^2 + 6x − 2y − 15 = 0 is a circle. What is the area of the region enclosed by the circle?",
+      "options": [
+        "15π",
+        "5π",
+        "25π",
+        "10π"
+      ],
+      "answer": 2,
+      "explanation": "(x + 3)^2 + (y − 1)^2 = 15 + 9 + 1 = 25, r = 5, yuza πr^2 = 25π.",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The line y = x + 1 intersects the circle (x − 1)^2 + (y − 2)^2 = 8 at two points. What is the distance between these two points?",
+      "options": [
+        "2√2",
+        "8",
+        "4√2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "y − 2 = x − 1 ni qo'ysak 2(x − 1)^2 = 8, x = 3 yoki −1; nuqtalar (3, 4) va (−1, 0), masofa √(16 + 16) = 4√2 (chiziq markazdan o'tadi — bu diametr).",
+      "source": "College Panda Math, Ch 22"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The equation x^2 + y^2 + ax + by + c = 0, where a, b, and c are constants, represents a circle with center (2, −5) and radius 4. What is the value of a + b + c?",
+      "options": [
+        "7",
+        "51",
+        "−7",
+        "19"
+      ],
+      "answer": 3,
+      "explanation": "(x − 2)^2 + (y + 5)^2 = 16 ni ochamiz: x^2 + y^2 − 4x + 10y + 13 = 0; a + b + c = −4 + 10 + 13 = 19.",
+      "source": "College Panda Math, Ch 22"
+    }
+  ]
+}

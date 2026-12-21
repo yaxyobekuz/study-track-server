@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 59,
+  "topicName": "Lug'atni mustahkamlash va Speaking baholash",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which word does NOT belong to the group?",
+      "options": [
+        "neighbour",
+        "aunt",
+        "nephew",
+        "cousin"
+      ],
+      "answer": 0,
+      "explanation": "aunt, nephew, cousin — oila a'zolari; neighbour (qo'shni) qarindosh emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaking test. Examiner: Can you tell me about your best friend?\nWhich is the best answer?",
+      "options": [
+        "Yes, I can.",
+        "Yes. Her name's Malika. She's kind and funny.",
+        "Malika.",
+        "I can tell you about my best friend tomorrow, OK?"
+      ],
+      "answer": 1,
+      "explanation": "Speaking baholashda savolga to'liq, bir necha gapli javob beriladi; Yes, I can — juda qisqa.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This hotel isn't cheap — it's very ___.",
+      "options": [
+        "dirty",
+        "near",
+        "small",
+        "expensive"
+      ],
+      "answer": 3,
+      "explanation": "cheap so'zining qarama-qarshisi — expensive; isn't cheap mantiqan qimmatni bildiradi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a pair speaking task, you don't understand your partner. What do you say?",
+      "options": [
+        "What? Speak louder! I can't hear anything at all!",
+        "I don't know you, sorry.",
+        "Sorry, can you say that again, please?",
+        "Yes, that's right, thanks."
+      ],
+      "answer": 2,
+      "explanation": "Tushunmaganda muloyim qayta so'rash iborasi: Sorry, can you say that again, please?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who works in a hospital and helps doctors is a ___.",
+      "options": [
+        "waiter",
+        "pilot",
+        "nurse",
+        "shop assistant"
+      ],
+      "answer": 2,
+      "explanation": "Shifoxonada shifokorga yordam beradigan kishi — nurse.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which verb goes with ALL of these: ___ homework, ___ the washing-up, ___ exercise?",
+      "options": [
+        "make",
+        "go",
+        "play",
+        "do"
+      ],
+      "answer": 3,
+      "explanation": "do homework, do the washing-up, do exercise — barqaror birikmalar.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your partner says: I think summer is the best season.\nYou want to DISAGREE politely. What do you say?",
+      "options": [
+        "No. You are wrong about it.",
+        "I'm not sure. I prefer winter — I love snow.",
+        "Yes, I agree with you.",
+        "Summer is the best season."
+      ],
+      "answer": 1,
+      "explanation": "Muloyim e'tiroz: I'm not sure + o'z fikri va sababi; You are wrong — qo'pol.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which group has ONLY rooms in a house?",
+      "options": [
+        "kitchen, bathroom, bedroom",
+        "kitchen, garden, armchair",
+        "living room, sofa, hall",
+        "bedroom, cupboard, bathroom"
+      ],
+      "answer": 0,
+      "explanation": "garden — xona emas; armchair, sofa, cupboard — mebel.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is spelled correctly?",
+      "options": [
+        "Wensday",
+        "Wednesdy",
+        "Wedensday",
+        "Wednesday"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri imlo — Wednesday (d harfi talaffuz qilinmaydi).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: What do you usually do at the weekend?\nWhich answer uses the correct tense?",
+      "options": [
+        "I'm usually visiting my grandparents.",
+        "I usually visit my grandparents.",
+        "I usually visited my grandparents.",
+        "I usually am visit my grandparents."
+      ],
+      "answer": 1,
+      "explanation": "usually — odat, Present Simple: I usually visit.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

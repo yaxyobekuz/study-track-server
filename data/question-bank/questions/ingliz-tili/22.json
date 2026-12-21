@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 22,
+  "topicName": "Present Simple (he/she) va takroriylik",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My sister ___ in a bank in the city centre.",
+      "options": [
+        "work",
+        "working",
+        "is work",
+        "works"
+      ],
+      "answer": 3,
+      "explanation": "He/she/it bilan Present Simple'da fe'lga -s qo'shiladi: she works.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My father ___ TV every evening.",
+      "options": [
+        "watchs",
+        "watch",
+        "watches",
+        "is watch"
+      ],
+      "answer": 2,
+      "explanation": "-ch bilan tugagan fe'lga -es qo'shiladi: watch → watches.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My brother ___ French at university.",
+      "options": [
+        "studys",
+        "studies",
+        "study",
+        "studyes"
+      ],
+      "answer": 1,
+      "explanation": "Undosh + y bilan tugagan fe'lda y → i, keyin -es: study → studies.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ lunch at one o'clock.",
+      "options": [
+        "has",
+        "haves",
+        "have",
+        "is have"
+      ],
+      "answer": 0,
+      "explanation": "He/she/it bilan \"have\" fe'li \"has\" bo'ladi: she has lunch.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "He never drinks coffee.",
+        "He drinks never coffee.",
+        "Never he drinks coffee.",
+        "He never drink coffee."
+      ],
+      "answer": 0,
+      "explanation": "Takroriylik ravishi asosiy fe'ldan oldin keladi, fe'l esa -s oladi: He never drinks.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Always she is happy in the morning.",
+        "She always happy in the morning.",
+        "She happy is always in the morning.",
+        "She is always happy in the morning."
+      ],
+      "answer": 3,
+      "explanation": "Takroriylik ravishi \"be\" fe'lidan keyin keladi: She is always happy.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list goes from 100% to 0%?",
+      "options": [
+        "usually, always, never, sometimes",
+        "always, usually, sometimes, never",
+        "always, sometimes, usually, never",
+        "never, sometimes, usually, always"
+      ],
+      "answer": 1,
+      "explanation": "Always (100%) → usually → sometimes → never (0%).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tom ___ to the gym and ___ his homework in the evening.",
+      "options": [
+        "goes / does",
+        "gos / dos",
+        "go / do",
+        "goes / dos"
+      ],
+      "answer": 0,
+      "explanation": "O bilan tugagan fe'llarga -es qo'shiladi: go → goes, do → does.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Maria gets up at six. She always has coffee, but she never has breakfast.\"\nWhich is true?",
+      "options": [
+        "Maria eats breakfast every day.",
+        "Maria sometimes has breakfast.",
+        "Maria drinks coffee every morning.",
+        "Maria gets up at seven."
+      ],
+      "answer": 2,
+      "explanation": "\"Always has coffee\" — har doim kofe ichadi; never — nonushta umuman qilmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My father finishes usually work at five.",
+        "My father usually finishes work at five.",
+        "My father usually finish work at five.",
+        "My father usually finishs work at five."
+      ],
+      "answer": 1,
+      "explanation": "-sh bilan tugagan fe'lga -es qo'shiladi (finishes), ravish fe'ldan oldin turadi.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

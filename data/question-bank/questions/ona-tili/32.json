@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 32,
+  "topicName": "Kelishik qo'shimchalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Kimga? nimaga? qayerga?' so'roqlariga javob bo'ladigan ot qaysi kelishikda bo'ladi?",
+      "options": [
+        "jo'nalish kelishigi",
+        "o'rin-payt kelishigi",
+        "chiqish kelishigi",
+        "tushum kelishigi"
+      ],
+      "answer": 0,
+      "explanation": "Jo'nalish kelishigi (-ga, -ka, -qa) kimga? nimaga? qayerga? so'roqlariga javob bo'ladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tushum kelishigi belgisiz (qo'shimchasiz) qo'llangan?",
+      "options": [
+        "Ukam kitobni o'qib chiqdi.",
+        "Ukam kecha kitob o'qidi.",
+        "Ukam kitobga qiziqib qaradi.",
+        "Ukam kitobdan parcha o'qidi."
+      ],
+      "answer": 1,
+      "explanation": "'Kitob o'qidi' birikmasida kitob nimani? so'rog'iga javob beradi, lekin -ni qo'shimchasi yo'q — belgisiz tushum kelishigi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bobom bozordan ukamga sovg'a olib keldi' gapidagi chiqish kelishigidagi otni toping.",
+      "options": [
+        "ukamga",
+        "sovg'a",
+        "bozordan",
+        "bobom"
+      ],
+      "answer": 2,
+      "explanation": "Chiqish kelishigi -dan qo'shimchasi bilan yasaladi: bozordan (qayerdan?).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaratqich kelishigidagi ot qatnashgan birikmani toping.",
+      "options": [
+        "maktabga bordi",
+        "maktabda o'qidi",
+        "maktabni bitirdi",
+        "maktabning hovlisi"
+      ],
+      "answer": 3,
+      "explanation": "-ning — qaratqich kelishigi qo'shimchasi: maktabning (nimaning?) hovlisi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda kelishiklar va ularning qo'shimchalari to'g'ri berilgan?",
+      "options": [
+        "tushum – -ni, o'rin-payt – -da, chiqish – -dan",
+        "tushum – -ning, o'rin-payt – -da, chiqish – -dan",
+        "tushum – -ni, o'rin-payt – -dan, chiqish – -da",
+        "tushum – -ni, o'rin-payt – -ga, chiqish – -dan"
+      ],
+      "answer": 0,
+      "explanation": "Tushum -ni, o'rin-payt -da, chiqish -dan; -ning qaratqich, -ga jo'nalish kelishigi qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'rin-payt kelishigidagi ot payt ma'nosini bildiradi?",
+      "options": [
+        "Kitob stol ustida turibdi.",
+        "Bahorda dalalar yashillanadi.",
+        "Ukam maktabda o'qiydi.",
+        "Qalam sumkada qolib ketdi."
+      ],
+      "answer": 1,
+      "explanation": "Bahorda — qachon? so'rog'iga javob beradi, payt ma'nosi; qolgan gaplarda -da o'rin (qayerda?) ma'nosini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlarga jo'nalish kelishigi qo'shimchasi to'g'ri qo'shilgan?",
+      "options": [
+        "eshikga, o'rtoqqa, maktabga",
+        "eshikka, o'rtoqga, maktabga",
+        "eshikka, o'rtoqqa, maktabga",
+        "eshikka, o'rtoqqa, maktabka"
+      ],
+      "answer": 2,
+      "explanation": "k bilan tugagan so'zga -ka (eshikka), q bilan tugagan so'zga -qa (o'rtoqqa) qo'shiladi; b bilan tugagan maktab so'ziga -ga qo'shiladi (maktabga).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qaratqich kelishigi belgisiz qo'llangan?",
+      "options": [
+        "Maktabning hovlisi juda toza.",
+        "Maktabda hovli juda toza.",
+        "Hovli maktabdan ham katta.",
+        "Maktab hovlisi juda toza."
+      ],
+      "answer": 3,
+      "explanation": "'Maktab hovlisi'da maktab nimaning? so'rog'iga javob beradi, lekin -ning qo'shimchasi tushirilgan — belgisiz qaratqich.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Akamning do'sti shahardan kitoblarni olib keldi' gapidagi otlarning kelishiklari tartib bilan to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "qaratqich, bosh, chiqish, tushum",
+        "qaratqich, bosh, o'rin-payt, tushum",
+        "bosh, qaratqich, chiqish, tushum",
+        "qaratqich, tushum, chiqish, bosh"
+      ],
+      "answer": 0,
+      "explanation": "akamning – qaratqich (-ning), do'sti – bosh, shahardan – chiqish (-dan), kitoblarni – tushum (-ni).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi otlar faqat bosh va tushum kelishigida qo'llangan?",
+      "options": [
+        "Ona bolasiga ertak aytdi.",
+        "Ona bolasini erkaladi.",
+        "Onaning bolasi uxlab qoldi.",
+        "Ona bolasidan juda xursand."
+      ],
+      "answer": 1,
+      "explanation": "Ona – bosh kelishik, bolasini – tushum kelishigi; boshqa gaplarda jo'nalish, qaratqich, chiqish kelishiklari bor.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

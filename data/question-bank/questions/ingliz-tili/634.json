@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 634,
+  "topicName": "Gapirish: Giving personal information; Talking about university degrees; Interviewing.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Examiner: 'What do you enjoy doing in your free time?' Which answer is best in a speaking exam?",
+      "options": [
+        "Photography, I suppose.",
+        "I enjoy doing in my free time the photography very much, I think so.",
+        "I'm really into photography – I take pictures of the city most weekends.",
+        "What do I enjoy? I don't know, nothing special really."
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi javob to'liq, grammatik to'g'ri va qo'shimcha tafsilot bilan kengaytirilgan bo'ladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence expresses a preference?",
+      "options": [
+        "I'd rather study in my home town than move abroad.",
+        "I'm not sure what you mean by that.",
+        "Could you repeat the question again for me, please?",
+        "That's a really good point, actually."
+      ],
+      "answer": 0,
+      "explanation": "'I'd rather ... than ...' — afzallikni bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You didn't hear the interviewer's question. What is the most appropriate thing to say?",
+      "options": [
+        "What? Say it again.",
+        "Sorry, could you repeat that, please?",
+        "I don't really want to answer that one at all.",
+        "Yes, I completely agree with you."
+      ],
+      "answer": 1,
+      "explanation": "Savolni qayta so'rashning muloyim va mos usuli.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a university interview you are asked: 'Why have you chosen this degree?' Which answer gives a reason AND an example?",
+      "options": [
+        "Because it's a good degree and lots of people choose it.",
+        "My parents told me I should choose it, so I just chose it because of them.",
+        "I chose this degree because it is the degree I chose.",
+        "I've always loved science – last year I did a project on solar energy and it fascinated me."
+      ],
+      "answer": 3,
+      "explanation": "Javobda sabab (fanni yaxshi ko'radi) va misol (quyosh energiyasi loyihasi) bor.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'I'm keen ___ studying engineering, but I'm also interested ___ architecture.'",
+      "options": [
+        "in / on",
+        "of / at",
+        "for / with",
+        "on / in"
+      ],
+      "answer": 3,
+      "explanation": "Keen on, interested in — doimiy predlogli birikmalar.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question would an interviewer ask to find out about a candidate's strengths?",
+      "options": [
+        "How did you get here today?",
+        "What would you say are your strongest qualities?",
+        "Would you like a glass of water before we start the interview?",
+        "Have you got any questions for us?"
+      ],
+      "answer": 1,
+      "explanation": "Kuchli tomonlar (strengths) haqida to'g'ridan-to'g'ri so'raydigan savol.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At the end of a formal university interview, which question is the most appropriate for the candidate to ask?",
+      "options": [
+        "Would you mind telling me a little about the accommodation?",
+        "What's the deal with accommodation here, then?",
+        "Tell me about the accommodation now.",
+        "I want to know absolutely everything about the accommodation."
+      ],
+      "answer": 0,
+      "explanation": "'Would you mind telling me...' — rasmiy va muloyim; boshqalari norasmiy yoki qo'pol buyruq ohangida.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: 'Would you prefer to study in your home town or in another city?' Which answer is the best extended response?",
+      "options": [
+        "Another city.",
+        "I'd prefer another city because of my home town is boring and very noisy for me.",
+        "Another city, I think, because living alone would make me more independent.",
+        "Home town or another city – well, both of them are cities."
+      ],
+      "answer": 2,
+      "explanation": "Javob afzallikni aytadi va sabab bilan kengaytiradi; boshqalari juda qisqa, grammatik xato yoki mazmunsiz.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a speaking exam you need a moment to think. Which phrase is the most appropriate?",
+      "options": [
+        "No idea, sorry. Next question, please.",
+        "That's an interesting question – let me think for a moment.",
+        "Can I answer this one in my own language?",
+        "I've already answered that question before."
+      ],
+      "answer": 1,
+      "explanation": "Bu ibora vaqt yutib, suhbatni davom ettirish strategiyasi; boshqalari muloqotni to'xtatadi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: 'How long have you been learning English?' Which answer is correct?",
+      "options": [
+        "I'm learning it since eight years.",
+        "I learn it for eight years now.",
+        "I've been learning it since eight years and I still learn it.",
+        "I've been learning it for about eight years now."
+      ],
+      "answer": 3,
+      "explanation": "Davomiylik 'for + muddat' va present perfect continuous bilan beriladi; 'since' faqat boshlanish nuqtasi bilan.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

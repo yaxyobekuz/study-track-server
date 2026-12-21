@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 432,
+  "topicName": "Grammatika: Second conditional.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If I ________ a lot of money, I would travel round the world.",
+      "options": [
+        "have",
+        "would have",
+        "had",
+        "will have"
+      ],
+      "answer": 2,
+      "explanation": "Second conditional: If + Past Simple, would + fe'l.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If she lived nearer, she ________ us more often.",
+      "options": [
+        "would visit",
+        "will visit",
+        "visited",
+        "visits"
+      ],
+      "answer": 0,
+      "explanation": "Natija qismida would + fe'l.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If I ________ you, I'd apply for that job.",
+      "options": [
+        "am",
+        "would be",
+        "will be",
+        "were"
+      ],
+      "answer": 3,
+      "explanation": "Maslahat iborasi: If I were you, I'd...",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I'm sure I'll pass the exam. If I pass, I ________ a party.\"",
+      "options": [
+        "'d have",
+        "'ll have",
+        "had",
+        "have had"
+      ],
+      "answer": 1,
+      "explanation": "Real, ehtimolli holat — first conditional (will); second conditional xayoliy holatlar uchun.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What ________ you do if you ________ a famous actor?",
+      "options": [
+        "would / were",
+        "will / are",
+        "did / would be",
+        "would / will be"
+      ],
+      "answer": 0,
+      "explanation": "Xayoliy holat haqida savol: What would you do if you were...?",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"If I had a car, I would drive to work.\" What does this mean?",
+      "options": [
+        "I have a car and I drive to work.",
+        "I had a car in the past.",
+        "I don't have a car, so I don't drive to work.",
+        "I will buy a car and drive to work."
+      ],
+      "answer": 2,
+      "explanation": "Second conditional hozirgi haqiqatga zid xayoliy holatni bildiradi.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "If I would know the answer, I would tell you.",
+        "If I knew the answer, I would tell you.",
+        "If I know the answer, I would tell you.",
+        "If I knew the answer, I will tell you."
+      ],
+      "answer": 1,
+      "explanation": "If qismida would ishlatilmaydi; Past Simple + would.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which situation is the second conditional most natural?",
+      "options": [
+        "If it rains, I will take an umbrella.",
+        "If you heat ice, it melts.",
+        "If I finish early, I will call you.",
+        "If aliens landed in my garden, I would take a photo."
+      ],
+      "answer": 3,
+      "explanation": "Second conditional amalga oshishi juda kam ehtimolli yoki xayoliy holatlar uchun.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If I spoke Spanish, I ________ work in Madrid.",
+      "options": [
+        "can",
+        "will can",
+        "could",
+        "would can"
+      ],
+      "answer": 2,
+      "explanation": "Second conditional natijasida would o'rniga could (imkoniyat) ishlatilishi mumkin.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I don't have time, so I can't help you.\" Which sentence has the same meaning?",
+      "options": [
+        "If I had time, I could help you.",
+        "If I have time, I can help you.",
+        "If I didn't have time, I could help you.",
+        "If I had time, I can help you."
+      ],
+      "answer": 0,
+      "explanation": "Haqiqatga zid holat: If + Past Simple, could + fe'l.",
+      "source": "Gateway B1, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

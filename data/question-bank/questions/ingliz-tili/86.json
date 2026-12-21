@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 86,
+  "topicName": "Gapirish: Describing people; Using your mobile phone.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: What does your brother look like?\nB: ___",
+      "options": [
+        "He's very friendly and funny.",
+        "He's tall and he's got short dark hair.",
+        "He likes football, music and computer games.",
+        "He's got a new phone and a bike."
+      ],
+      "answer": 1,
+      "explanation": "\"What does he look like?\" tashqi ko'rinish haqida so'raydi — bo'y va soch.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct description.",
+      "options": [
+        "She's got blonde straight long hair.",
+        "She's got long straight blonde hair.",
+        "She's got straight blonde long hair.",
+        "She's got long blonde straight hair."
+      ],
+      "answer": 1,
+      "explanation": "Sifatlar tartibi: uzunlik → shakl → rang (long straight blonde).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "He's got ___.",
+      "options": [
+        "blue big eyes",
+        "a big blue eyes",
+        "big blues eyes",
+        "big blue eyes"
+      ],
+      "answer": 3,
+      "explanation": "O'lcham rangdan oldin keladi; ko'plikdagi \"eyes\" oldidan \"a\" qo'yilmaydi, sifat ko'plik olmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On the phone:\nA: Hello?\nB: Hi, ___ Sara. Is Tom there?",
+      "options": [
+        "this is",
+        "that is",
+        "here is",
+        "there is"
+      ],
+      "answer": 0,
+      "explanation": "Telefonda o'zini tanishtirishda \"This is + ism\" ishlatiladi (inglizcha ham, amerikacha ham). \"That is\" boshqani so'rashda: Is that Tom?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Can I speak to Mr Karimov, please?\nB: ___",
+      "options": [
+        "Yes, you speak.",
+        "No, I can't speak to you now.",
+        "Just a moment, please.",
+        "Speak now, please."
+      ],
+      "answer": 2,
+      "explanation": "Telefonda kutib turishni so'rashda \"Just a moment, please\" deyiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your teacher says: \"Please switch off your phones.\" What does she want you to do?",
+      "options": [
+        "turn the volume up",
+        "charge your phones",
+        "send her a message",
+        "turn your phones off"
+      ],
+      "answer": 3,
+      "explanation": "\"Switch off\" = o'chirish (turn off).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "My sister is got green eyes.",
+        "She has got curly hair.",
+        "He's got a beard and a moustache.",
+        "They've got freckles."
+      ],
+      "answer": 0,
+      "explanation": "\"Have got\" bilan \"is\" ishlatilmaydi: My sister has got green eyes.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ali is tall and slim. He's got short curly dark hair and glasses. He hasn't got a beard.\" Who is Ali?",
+      "options": [
+        "the tall boy with glasses and a beard",
+        "the short boy with curly hair and glasses",
+        "the tall boy with glasses and short curly hair",
+        "the tall boy with long straight dark hair"
+      ],
+      "answer": 2,
+      "explanation": "Barcha belgilar mos keladigan yagona variant: baland bo'y, ko'zoynak, qisqa jingalak soch, soqolsiz.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Hello.\nB: Hi, can I speak to Kamola, please?\nA: Sorry, she isn't here at the moment.\nB: ___",
+      "options": [
+        "OK. Can you ask her to call me back?",
+        "OK. I call later you, please.",
+        "Yes, she is here now with her friends.",
+        "Just a moment, please."
+      ],
+      "answer": 0,
+      "explanation": "Kamola yo'q bo'lsa, qayta qo'ng'iroq qilishni so'rash mantiqiy va grammatik to'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What's your new teacher like?\nB: ___",
+      "options": [
+        "She's got short brown hair.",
+        "She likes teaching English.",
+        "She's from a big city.",
+        "She's kind and very patient."
+      ],
+      "answer": 3,
+      "explanation": "\"What's she like?\" xarakter haqida so'raydi; tashqi ko'rinish \"What does she look like?\" bilan so'raladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 2"
+    }
+  ]
+}

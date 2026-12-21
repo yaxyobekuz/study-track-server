@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 541,
+  "topicName": "Ch 19: Triangles, Similarity & Pythagoras",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The legs of a right triangle have lengths 9 and 12. What is the length of the hypotenuse?",
+      "options": [
+        "21",
+        "15",
+        "√63",
+        "17"
+      ],
+      "answer": 1,
+      "explanation": "√(81 + 144) = √225 = 15. √63 — kvadratlar ayirmasi olingan xato.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The angles of a triangle measure x°, 2x°, and 3x°. What is the measure of the largest angle?",
+      "options": [
+        "60°",
+        "120°",
+        "75°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "6x = 180 → x = 30; eng katta 3x = 90°.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Triangle ABC is similar to triangle DEF, with A, B, and C corresponding to D, E, and F, respectively. If AB = 6, DE = 15, and BC = 8, what is EF?",
+      "options": [
+        "17",
+        "12",
+        "20",
+        "3.2"
+      ],
+      "answer": 2,
+      "explanation": "Masshtab 15/6 = 2.5; EF = 8·2.5 = 20.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Two sides of a triangle have lengths 7 and 12. Which of the following could be the length of the third side?",
+      "options": [
+        "11",
+        "5",
+        "4",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "Uchburchak tengsizligi: 12 − 7 < x < 12 + 7, ya'ni 5 < x < 19. Faqat 11 mos.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A 13-foot ladder leans against a vertical wall with its base 5 feet from the wall on level ground. How high up the wall does the ladder reach?",
+      "options": [
+        "8 feet",
+        "11 feet",
+        "12 feet",
+        "18 feet"
+      ],
+      "answer": 2,
+      "explanation": "√(13^2 − 5^2) = √144 = 12.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "medium",
+      "text": "An exterior angle of a triangle measures 130°. One of the two remote interior angles measures 55°. What is the measure of the other remote interior angle?",
+      "options": [
+        "75°",
+        "50°",
+        "65°",
+        "85°"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi burchak qo'shni bo'lmagan ikki ichki burchak yig'indisiga teng: 130° − 55° = 75°.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two similar triangles have corresponding sides in the ratio 3 : 5. If the area of the smaller triangle is 36, what is the area of the larger triangle?",
+      "options": [
+        "60",
+        "180",
+        "64",
+        "100"
+      ],
+      "answer": 3,
+      "explanation": "Yuzalar nisbati tomonlar nisbatining kvadrati: 36·(5/3)^2 = 100. 60 — chiziqli nisbat bilan xato.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In triangle ABC, point D lies on AB and point E lies on AC so that DE is parallel to BC. If AD = 4, DB = 6, and DE = 5, what is BC?",
+      "options": [
+        "7.5",
+        "12.5",
+        "11",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "ADE ~ ABC, AD/AB = 4/10; BC = 5·10/4 = 12.5. 7.5 — AD/DB nisbati olingan xato.",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The legs of a right triangle are in the ratio 5 : 12, and its hypotenuse has length 26. What is the perimeter of the triangle?",
+      "options": [
+        "120",
+        "43",
+        "68",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "5 : 12 : 13 uchligi, k = 2: tomonlar 10, 24, 26; perimetr 60 (120 — yuza).",
+      "source": "College Panda Math, Ch 19"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A right triangle has legs of lengths 6 and 8. What is the length of the altitude drawn to the hypotenuse?",
+      "options": [
+        "5",
+        "4.8",
+        "7",
+        "2.4"
+      ],
+      "answer": 1,
+      "explanation": "Gipotenuza 10; yuza 6·8/2 = 24 = 10·h/2, h = 4.8.",
+      "source": "College Panda Math, Ch 19"
+    }
+  ]
+}

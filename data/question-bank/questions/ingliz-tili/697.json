@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 697,
+  "topicName": "Grammatika: I wish/If only. | Exam success: Sentence transformation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I don't have a car, and I really need one. I wish I ___ a car.",
+      "options": [
+        "had",
+        "have",
+        "would have",
+        "had had"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi holatdan norozilik: wish + past simple.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ate too much cake at the party and now I feel sick. If only I ___ so much!",
+      "options": [
+        "didn't eat",
+        "wouldn't eat",
+        "hadn't eaten",
+        "haven't eaten"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi ishdan afsus: if only + past perfect.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother always leaves his clothes on the floor. It's so annoying! I wish he ___ that.",
+      "options": [
+        "will stop doing",
+        "would stop doing",
+        "has stopped doing",
+        "stops doing"
+      ],
+      "answer": 1,
+      "explanation": "Boshqa odamning bezovta qiluvchi odati: wish + would + V.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I wish I would be taller.",
+        "I wish I can speak Chinese.",
+        "If only I have more free time.",
+        "I wish I could swim."
+      ],
+      "answer": 3,
+      "explanation": "Qobiliyat uchun wish + could; o'zimiz haqida wish + would ishlatilmaydi, wish/if only dan keyin present ishlatilmaydi.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the transformation. 'It's a pity I didn't go to the concert.' (WISH) → I ___ to the concert.",
+      "options": [
+        "wish I had gone",
+        "wish I went",
+        "wish I would go",
+        "wish I have gone"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishga afsus: wish + past perfect (had gone).",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the transformation. 'I'm sorry I can't come to your party.' (ONLY) → If ___ come to your party.",
+      "options": [
+        "only I can",
+        "only I would",
+        "only I will",
+        "only I could"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi imkonsizlik: if only + could.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the transformation. 'We missed the bus because we left late.' (IF) → We wouldn't have missed the bus ___ earlier.",
+      "options": [
+        "if we left",
+        "if we had left",
+        "if we would leave",
+        "if we have left"
+      ],
+      "answer": 1,
+      "explanation": "Third conditional: if + past perfect, would have + V3.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the transformation. 'You won't pass unless you study.' (IF) → You won't pass ___ study.",
+      "options": [
+        "if you",
+        "if you didn't",
+        "if you don't",
+        "if you won't"
+      ],
+      "answer": 2,
+      "explanation": "Unless = if ... not; first conditional bo'lgani uchun present simple inkor.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the SAME meaning as 'I regret shouting at my sister'?",
+      "options": [
+        "I wish I didn't shout at my sister.",
+        "I wish my sister wouldn't shout at me.",
+        "I wish I would shout at my sister.",
+        "I wish I hadn't shouted at my sister."
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi ishdan afsus — wish + past perfect inkor shaklida.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's been raining for days and we can't go out. I wish it ___ raining.",
+      "options": [
+        "would stop",
+        "stops",
+        "will stop",
+        "is stopping"
+      ],
+      "answer": 0,
+      "explanation": "Biz nazorat qila olmaydigan holat o'zgarishini istash: wish + would.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    }
+  ]
+}

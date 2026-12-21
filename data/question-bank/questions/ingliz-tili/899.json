@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 899,
+  "topicName": "Yozish: A proposal; A summary. | Exam success: Proposals.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence would best open the introduction of a proposal to the school principal about the library?",
+      "options": [
+        "The aim of this proposal is to suggest ways of improving the school library.",
+        "Hi there! We've got loads of cool ideas for making the library better.",
+        "To sum up, the library is considered to be of interest to many students.",
+        "Additionally, the library could stay open later on two days a week."
+      ],
+      "answer": 0,
+      "explanation": "Kirish qismi maqsadni bayon qiladi: 'The aim of this proposal is ...' — rasmiy va mos.",
+      "source": "Gateway B2+ SB p.130"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the Exam success tip, which statement about the style of a proposal is correct?",
+      "options": [
+        "It must always be informal so that the readers feel involved.",
+        "It should contain opinions only, never factual information.",
+        "It is usually formal, but can be less formal if written for peers.",
+        "It is written as one long paragraph without any headings."
+      ],
+      "answer": 2,
+      "explanation": "Exam success: taklif odatda rasmiy, lekin tengdoshlar uchun yozilsa, kamroq rasmiy bo'lishi mumkin.",
+      "source": "Gateway B2+ SB p.130"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence would fit best in the section 'Outlining the current situation' of a proposal?",
+      "options": [
+        "This proposal looks at ways of making the library more attractive.",
+        "We recommend that the library should open until six o'clock.",
+        "On balance, we are of the opinion that a new library is necessary.",
+        "It is beyond dispute that the library is too small for our students."
+      ],
+      "answer": 3,
+      "explanation": "'It is beyond dispute that ...' hozirgi vaziyatni bayon qiladi; qolganlari kirish, taklif va xulosa iboralari.",
+      "source": "Gateway B2+ SB p.131"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linker: 'Notices will be put up in every classroom. ____, the club could have its own page on the school website.'",
+      "options": [
+        "To sum up",
+        "Additionally",
+        "In the light of",
+        "On balance"
+      ],
+      "answer": 1,
+      "explanation": "Yangi ma'lumot qo'shish uchun 'Additionally' ishlatiladi (Adding information).",
+      "source": "Gateway B2+ SB p.131"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'We recommend that the school ____ a second computer room next year.'",
+      "options": [
+        "to open",
+        "opening",
+        "opened",
+        "open"
+      ],
+      "answer": 3,
+      "explanation": "'recommend/propose that + ega + fe'lning bosh shakli' (subjunctive): the school open.",
+      "source": "Gateway B2+ SB p.130"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the paragraph.\n\"Many students have complained that the canteen is far too crowded at lunchtime. We suggest introducing two lunch sittings, one for younger and one for older students. In addition, extra tables could be placed in the courtyard when the weather is good.\"\nWhich is the best one-sentence summary?",
+      "options": [
+        "Younger students should no longer be allowed to eat in the canteen at all.",
+        "The courtyard is a more pleasant place to have lunch than the canteen.",
+        "Two lunch sittings and extra outdoor tables could reduce crowding.",
+        "Students have complained about the quality of the food in the canteen."
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi xulosa asosiy fikrlarni qamraydi: muammo (gavjumlik) va ikki taklif (ikki navbat, hovlidagi stollar).",
+      "source": "Gateway B2+ SB p.131"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about proposals and reports is accurate?",
+      "options": [
+        "A proposal has no headings, while a report is always divided into sections.",
+        "Both are formal and use headings, but a proposal focuses on future plans.",
+        "A report is informal, while a proposal must always be formal.",
+        "A proposal never makes recommendations, unlike a report."
+      ],
+      "answer": 1,
+      "explanation": "Ikkalasi ham rasmiy, sarlavhali bo'limlarga bo'linadi va tavsiyalar bilan tugaydi; taklif kelajakdagi rejalarga qaratilgan.",
+      "source": "Gateway B2+ SB p.130"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The Exam success tip says a proposal is sometimes written on behalf of others, so you should refer to their opinions. Which sentence does this?",
+      "options": [
+        "It is clear from students' comments that evening sessions are preferred.",
+        "I personally think that evening sessions would definitely be the best choice.",
+        "Evening sessions are obviously the only sensible option for us.",
+        "I have always preferred evening sessions to lunchtime ones."
+      ],
+      "answer": 0,
+      "explanation": "'It is clear from students' comments that ...' boshqalarning (o'quvchilarning) fikriga tayanadi.",
+      "source": "Gateway B2+ SB p.130–131"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would need rewriting before it could appear in a formal proposal to the principal?",
+      "options": [
+        "We'd also like the club to get kids hooked with cool film nights.",
+        "We could also increase participation by inviting guest speakers.",
+        "With regard to promoting the club, we suggest weekly notices.",
+        "It is clear from students' comments that excursions are popular."
+      ],
+      "answer": 0,
+      "explanation": "'get kids hooked', 'cool' — norasmiy (so'zlashuv) iboralar; rasmiy taklifga mos emas.",
+      "source": "Gateway B2+ SB p.130"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which approach is most appropriate when writing a summary of a text?",
+      "options": [
+        "Copy the most interesting sentences from the text in their original order.",
+        "Add your own opinion and an example to each main point.",
+        "Keep every detail but replace long words with shorter ones.",
+        "Select the main points and express them concisely in your own words."
+      ],
+      "answer": 3,
+      "explanation": "Xulosa (summary) — asosiy fikrlarni tanlab, o'z so'zlaringiz bilan qisqa ifodalash; tafsilot va shaxsiy fikr kiritilmaydi.",
+      "source": "Gateway B2+ SB p.130"
+    }
+  ]
+}

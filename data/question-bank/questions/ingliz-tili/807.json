@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 807,
+  "topicName": "O'qish: Modifying mosquitoes (video); Does chocolate make you clever?; A for-and-against essay. | Exam success: Missing paragraphs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "According to the article 'Modifying mosquitoes', how does the new genetic technique work?",
+      "options": [
+        "It kills adult female mosquitoes with a new insecticide.",
+        "It makes the offspring of the modified mosquitoes almost exclusively male.",
+        "It makes mosquitoes resistant to the malaria parasite.",
+        "It prevents the modified male mosquitoes from producing any offspring at all."
+      ],
+      "answer": 1,
+      "explanation": "I-PpoI fermenti X xromosomani kesadi, shuning uchun nasl deyarli faqat erkak bo'ladi; odamni chaqadigan urg'ochilar yo'qoladi.",
+      "source": "Gateway B2+ SB p.45"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the article, why would the modified mosquitoes probably need to be released into the wild regularly?",
+      "options": [
+        "Because the modified mosquitoes only live for a few days after being released.",
+        "Because they would spread dengue fever.",
+        "Because scientists need more funding first.",
+        "Because mosquito populations would probably rebound after a few years."
+      ],
+      "answer": 3,
+      "explanation": "Maqolada: \"It's likely that mosquito populations would rebound after a few years\", shuning uchun ularni muntazam qayta qo'yib yuborish kerak bo'ladi.",
+      "source": "Gateway B2+ SB p.45"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the paragraph that best fills the gap.\n\"Chocolate has long been seen as an unhealthy treat, but some headlines now claim it can make you clever. [GAP] However, the researchers themselves warned that this connection does not prove that eating chocolate makes anyone more intelligent.\"",
+      "options": [
+        "Many people prefer dark chocolate to milk chocolate because it is less sweet.",
+        "Chocolate was first brought to Europe from Central America in the 16th century, where it quickly became popular.",
+        "One study found that countries which eat the most chocolate also win the most Nobel prizes per person.",
+        "Most doctors recommend eating chocolate only in small amounts."
+      ],
+      "answer": 2,
+      "explanation": "Keyingi gapdagi \"this connection\" ikki narsa orasidagi bog'liqlikka ishora qiladi — faqat C variantida shunday bog'liqlik (shokolad va Nobel mukofotlari) bor.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Unlike mosquitoes, sea otters are considered a keystone species: when they were hunted almost to extinction, sea urchins multiplied and destroyed huge kelp forests along the coast.\"\nWhat does this suggest about a keystone species?",
+      "options": [
+        "Its loss can cause serious, lasting damage to its ecosystem.",
+        "It is the most common species in its ecosystem.",
+        "Another species can quickly take its place if it disappears.",
+        "It is usually the main transmitter of a disease."
+      ],
+      "answer": 0,
+      "explanation": "Dengiz qunduzlari yo'qolganda butun ekotizim (kelp o'rmonlari) vayron bo'lgan; demak keystone tur yo'qolsa, ekotizimga jiddiy va uzoq muddatli zarar yetadi (maqoladagi chivinlar esa aksincha — o'rnini boshqa tur egallaydi).",
+      "source": "Gateway B2+ SB p.45"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the Exam success advice for missing-paragraph tasks, what is the best strategy?",
+      "options": [
+        "Fill the gaps strictly in order from the first to the last.",
+        "Start with the paragraphs you are least sure about.",
+        "Start with the gaps you find easiest and cross out the paragraphs you use.",
+        "Choose a paragraph mainly because it repeats a word or name that appears in the text."
+      ],
+      "answer": 2,
+      "explanation": "Maslahat: avval eng oson va ishonchli bo'sh joylardan boshlang, ishlatilgan paragraflarni o'chiring — qiyin joylar uchun variantlar kamayadi.",
+      "source": "Gateway B2+ SB p.44"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The discovery of penicillin paved the way for the development of dozens of other antibiotics.\"\nWhat does 'paved the way for' mean?",
+      "options": [
+        "proves that something is impossible",
+        "delays something for a very long period of time",
+        "costs a lot of money",
+        "makes something possible in the future"
+      ],
+      "answer": 3,
+      "explanation": "\"Pave the way for\" — kelajakda biror narsaga yo'l ochmoq, uni mumkin yoki osonroq qilmoq: penitsillin boshqa antibiotiklar yaratilishiga yo'l ochgan.",
+      "source": "Gateway B2+ SB p.45, p.139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would most logically come immediately AFTER this one?\n\"In many regions, mosquitoes have developed resistance to the chemicals used to kill them.\"",
+      "options": [
+        "As a result, traditional ways of controlling them are becoming less effective.",
+        "What's more, they have been on the planet for about 100 million years.",
+        "For example, a female mosquito can lay about 200 eggs at a time.",
+        "In contrast, the disease has already been completely eradicated in many tropical regions."
+      ],
+      "answer": 0,
+      "explanation": "Insektitsidlarga chidamlilik oqibati — an'anaviy usullarning samarasi pasayishi; \"As a result\" mantiqiy bog'lovchi.",
+      "source": "Gateway B2+ SB p.45"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text and choose the best answer.\n\"Chocolate contains flavanols, which some studies suggest may increase blood flow to the brain. In one small experiment, volunteers who drank a flavanol-rich cocoa drink did slightly better on a mental arithmetic test. However, the drink contained far more flavanols than an ordinary chocolate bar.\"\nWhat is the writer's attitude to the claim that chocolate makes you clever?",
+      "options": [
+        "enthusiastic – everyone should eat more chocolate",
+        "cautious – the results may not apply to ordinary chocolate",
+        "dismissive – flavanols have no effect at all",
+        "neutral – the writer gives no hint of an opinion"
+      ],
+      "answer": 1,
+      "explanation": "\"However\" bilan muallif natija oddiy shokoladga taalluqli bo'lmasligi mumkinligini ta'kidlaydi — bu ehtiyotkor munosabat; flavanollar ta'siri umuman inkor qilinmagan.",
+      "source": "Gateway B2+ SB p.48–49"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the paragraph and choose the best answer.\n\"Supporters of genetically modified crops point out that they can grow in poor soil and need fewer pesticides. On the other hand, opponents worry that modified genes could spread to wild plants, with consequences that no-one can predict.\"\nWhich statement best describes this paragraph?",
+      "options": [
+        "It argues strongly in favour of GM crops.",
+        "It presents arguments on both sides without giving the writer's own opinion.",
+        "It argues strongly against GM crops.",
+        "It describes how GM crops are produced in a laboratory."
+      ],
+      "answer": 1,
+      "explanation": "Paragrafda ham tarafdorlar, ham muxoliflar dalillari keltirilgan (\"On the other hand\"), lekin muallifning shaxsiy fikri yo'q.",
+      "source": "Gateway B2+ SB p.52–53"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"After a new predator arrived on the island, the native lizard population began to die out within a few decades.\"\nWhat does 'die out' mean here?",
+      "options": [
+        "disappear completely",
+        "move to another area",
+        "become resistant to drugs",
+        "reproduce more slowly"
+      ],
+      "answer": 0,
+      "explanation": "\"Die out\" — kamayib, butunlay yo'q bo'lib ketmoq (tur yoki populyatsiya haqida).",
+      "source": "Gateway B2+ SB p.45, p.139"
+    }
+  ]
+}

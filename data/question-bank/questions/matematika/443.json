@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 443,
+  "topicName": "Erica Meltzer Grammar: Ch 1-2 Subject-Verb Agreement & Sentence Boundaries",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The collection of letters written by the expedition's crew members ______ now housed in a climate-controlled archive at the university library.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have been",
+        "are",
+        "is",
+        "were"
+      ],
+      "answer": 2,
+      "explanation": "Ega — \"collection\" (birlik); \"of letters ... members\" oraliq ibora. Shuning uchun \"is\".",
+      "source": "Erica Meltzer Verbal, Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Beneath the ancient city's crowded streets ______ a network of tunnels that archaeologists began mapping only in the 1990s.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "lies",
+        "are lying",
+        "lie",
+        "have lain"
+      ],
+      "answer": 0,
+      "explanation": "Inversiya: ega fe'ldan keyin — \"a network\" (birlik), demak \"lies\".",
+      "source": "Erica Meltzer Verbal, Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Since 2015, the muralist Diego Ortega and his longtime assistant ______ restored more than forty public paintings across the region.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "was",
+        "is",
+        "has",
+        "have"
+      ],
+      "answer": 3,
+      "explanation": "\"and\" bilan bog'langan qo'shma ega ko'plikda: \"have restored\".",
+      "source": "Erica Meltzer Verbal, Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Neither the lead investigator nor the graduate students ______ anticipated that the samples would contain traces of ancient pollen.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has",
+        "have",
+        "was",
+        "is"
+      ],
+      "answer": 1,
+      "explanation": "\"neither ... nor\" da fe'l yaqinroq egaga moslashadi: \"students\" — ko'plik, demak \"have\".",
+      "source": "Erica Meltzer Verbal, Ch 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Each of the novels in Ngozi Achebe's celebrated trilogy ______ a different narrator, allowing readers to see the same events from three perspectives.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "feature",
+        "have featured",
+        "are featuring",
+        "features"
+      ],
+      "answer": 3,
+      "explanation": "\"Each\" — birlik ega; \"of the novels\" oraliq ibora. Birlik fe'l \"features\".",
+      "source": "Erica Meltzer Verbal, Ch 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The Atacama Desert in Chile is one of the driest places on ______ weather stations there have never recorded a single drop of rain.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Earth, which some",
+        "Earth; some",
+        "Earth some",
+        "Earth, some"
+      ],
+      "answer": 1,
+      "explanation": "Ikki mustaqil gap: nuqtali vergul bilan ajratiladi. Vergulning o'zi comma splice, belgisiz — fused sentence.",
+      "source": "Erica Meltzer Verbal, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In 1928, Alexander Fleming noticed that a mold had killed the bacteria in one of his petri ______ observation eventually led to the development of penicillin.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "dishes, it's",
+        "dishes, this",
+        "dishes. This",
+        "dishes this"
+      ],
+      "answer": 2,
+      "explanation": "Ikkala qism ham to'liq gap, shuning uchun nuqta kerak; vergul bilan ajratish comma splice bo'ladi.",
+      "source": "Erica Meltzer Verbal, Ch 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The suspension bridge was designed to withstand strong ______ engineers still inspect its cables every year.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "earthquakes, but",
+        "earthquakes, however",
+        "earthquakes but,",
+        "earthquakes, but,"
+      ],
+      "answer": 0,
+      "explanation": "Ikki mustaqil gapni FANBOYS bog'lovchisi bog'laydi: vergul + \"but\", bog'lovchidan keyin vergul qo'yilmaydi. \"however\" vergul bilan — comma splice.",
+      "source": "Erica Meltzer Verbal, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Many deep-sea fish produce their own ______ the purpose of this bioluminescence varies widely from species to species.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "light, however,",
+        "light; however,",
+        "light; however",
+        "light however,"
+      ],
+      "answer": 1,
+      "explanation": "\"however\" bog'lovchi ravish: ikki mustaqil gap orasida oldidan nuqtali vergul, keyin vergul qo'yiladi.",
+      "source": "Erica Meltzer Verbal, Ch 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After years of fieldwork, the researchers finally identified the main cause of the colony's ______ a parasitic mite that weakens the bees' immune systems.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "decline. A",
+        "decline, it was a",
+        "decline; a",
+        "decline: a"
+      ],
+      "answer": 3,
+      "explanation": "Ikkinchi qism to'liq gap emas, birinchi qismdagi \"cause\"ni izohlaydi — ikki nuqta to'g'ri. Nuqta yoki nuqtali vergul fragment hosil qiladi.",
+      "source": "Erica Meltzer Verbal, Ch 2"
+    }
+  ]
+}

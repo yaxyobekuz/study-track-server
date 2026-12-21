@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 208,
+  "topicName": "Grammatika: Present simple affirmative and negative; Prepositions of time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My sister ___ to music every evening, but she ___ TV.",
+      "options": [
+        "listen / doesn't watch",
+        "listens / doesn't watch",
+        "listens / don't watch",
+        "listens / doesn't watches"
+      ],
+      "answer": 1,
+      "explanation": "She bilan: tasdiqda -s (listens), inkorda doesn't + asosiy fe'l (watch).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Water ___ at 100°C.",
+      "options": [
+        "boil",
+        "is boil",
+        "boiles",
+        "boils"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy haqiqat — Present simple; it (water) bilan -s: boils.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We don't have lessons ___ Saturdays, but we have football practice ___ the morning.",
+      "options": [
+        "on / in",
+        "in / on",
+        "at / in",
+        "on / at"
+      ],
+      "answer": 0,
+      "explanation": "Hafta kunlari — on, kun qismlari — in the morning.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My grandparents ___ in a big city. They ___ the countryside.",
+      "options": [
+        "doesn't live / prefer",
+        "don't live / prefers",
+        "don't live / prefer",
+        "not live / prefer"
+      ],
+      "answer": 2,
+      "explanation": "They (ko'plik) bilan: don't + fe'l, tasdiqda -s qo'shilmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair is spelled correctly?",
+      "options": [
+        "he studys / she watchs",
+        "he studies / she watches",
+        "he studies / she watchs",
+        "he studyes / she watches"
+      ],
+      "answer": 1,
+      "explanation": "Undosh + y → -ies (studies); -ch bilan tugasa → -es (watches).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The film starts ___ 7 o'clock ___ Friday.",
+      "options": [
+        "on / at",
+        "in / on",
+        "at / in",
+        "at / on"
+      ],
+      "answer": 3,
+      "explanation": "Aniq soat — at, hafta kuni — on.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with a mistake.",
+      "options": [
+        "Tom and Sue don't go to school by bus.",
+        "The shop opens at nine and closes at six.",
+        "My brother doesn't likes getting up early.",
+        "It doesn't rain much here in summer."
+      ],
+      "answer": 2,
+      "explanation": "doesn't dan keyin fe'l asosiy shaklda: doesn't like.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "School finishes at half past three on Fridays.",
+        "School finishes in half past three on Fridays.",
+        "School finishes at half past three in Fridays.",
+        "School finish at half past three on Fridays."
+      ],
+      "answer": 0,
+      "explanation": "Soat — at, kunlar — on; school (birlik) bilan finishes.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"We go to the beach ___.\" Which time expression is WRONG?",
+      "options": [
+        "in July",
+        "at the weekend",
+        "on Sunday afternoons",
+        "on summer"
+      ],
+      "answer": 3,
+      "explanation": "Fasllar \"in\" bilan: in summer; qolganlari to'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ali ___ (get up) at 6:30. He ___ (not have) breakfast at home; he ___ (buy) a sandwich at school.",
+      "options": [
+        "get up / doesn't have / buys",
+        "gets up / doesn't has / buys",
+        "gets up / doesn't have / buys",
+        "gets up / don't have / buyes"
+      ],
+      "answer": 2,
+      "explanation": "He bilan: gets up, doesn't have (has emas), buys (unli + y → -s).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

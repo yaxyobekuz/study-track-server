@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 8,
+  "topicName": "So'z tarkibi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda so'z yasovchi qo'shimcha bor?",
+      "options": [
+        "kitoblar",
+        "paxtakor",
+        "maktabda",
+        "ukamning"
+      ],
+      "answer": 1,
+      "explanation": "-kor qo'shimchasi yangi so'z (kasb egasi) yasagan; -lar, -da, -m, -ning yangi so'z yasamaydi, so'z shaklini o'zgartiradi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ishchilarimizga» so'zida nechta qo'shimcha bor?",
+      "options": [
+        "3 ta",
+        "5 ta",
+        "2 ta",
+        "4 ta"
+      ],
+      "answer": 3,
+      "explanation": "ish + chi + lar + imiz + ga — o'zakka to'rtta qo'shimcha qo'shilgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Sinfdoshlarimizdan» so'zining o'zagi (tub asosi) qaysi?",
+      "options": [
+        "sinf",
+        "sinfdosh",
+        "sinfdoshlar",
+        "sinfdoshlarimiz"
+      ],
+      "answer": 0,
+      "explanation": "O'zak — boshqa qismlarga bo'linmaydigan, leksik ma'no tashuvchi qism: sinf; -dosh, -lar, -imiz, -dan qo'shimchalar.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z kompozitsiya (so'z qo'shish) usuli bilan yasalgan?",
+      "options": [
+        "toshloq",
+        "toshli",
+        "toshbaqa",
+        "toshchalar"
+      ],
+      "answer": 2,
+      "explanation": "Toshbaqa — tosh va baqa o'zaklarining qo'shilishidan hosil bo'lgan; qolganlari qo'shimcha qo'shib yasalgan yoki shakl.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Konversiya usuli bilan so'z yasalishiga xos belgini toping.",
+      "options": [
+        "so'z qo'shimchasiz boshqa so'z turkumiga o'tadi",
+        "ikki o'zak qo'shilib yangi so'z hosil qiladi",
+        "o'zakka yasovchi qo'shimcha qo'shiladi",
+        "so'zning bir qismi qisqartirib olinadi"
+      ],
+      "answer": 0,
+      "explanation": "Konversiyada so'z shakli o'zgarmaydi, lekin boshqa turkum vazifasida qo'llanib yangi so'zga aylanadi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Gulzorlarga» so'zi tarkibiga ko'ra to'g'ri bo'lingan qatorni toping.",
+      "options": [
+        "gulz-or-lar-ga",
+        "gulzor-larga",
+        "gul-zor-lar-ga",
+        "gul-zorlar-ga"
+      ],
+      "answer": 2,
+      "explanation": "gul — o'zak, -zor — so'z yasovchi, -lar — ko'plik, -ga — kelishik qo'shimchasi; har bir qo'shimcha alohida ajratiladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'zlar affiksatsiya (qo'shimcha qo'shish) usulida yasalgan?",
+      "options": [
+        "ishchi, oshqozon, gulzor, bilimli",
+        "toshbaqa, ishchan, mehnatkash, kitobxon",
+        "kitoblar, ishchan, aqlli, bilimdon",
+        "ishchi, bilimdon, gulzor, tuzsiz"
+      ],
+      "answer": 3,
+      "explanation": "-chi, -don, -zor, -siz — so'z yasovchilar; oshqozon, toshbaqa qo'shma so'z, «kitoblar» yasalmagan (shakl).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda yasovchi qo'shimcha yo'q, faqat shakl hosil qiluvchi qo'shimchalar bor?",
+      "options": [
+        "kitobxonlar",
+        "kitoblarimdan",
+        "bilimdonga",
+        "ishchilarni"
+      ],
+      "answer": 1,
+      "explanation": "kitob + lar + im + dan — qo'shimchalarning birortasi yangi so'z yasamagan; qolganlarida -xon, -don, -chi yasovchilari bor.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ikkala so'z ham kompozitsiya usulida yasalgan?",
+      "options": [
+        "kungaboqar, oshqozon",
+        "kunlik, oshpaz",
+        "belbog', bog'bon",
+        "toshbaqa, toshloq"
+      ],
+      "answer": 0,
+      "explanation": "Kungaboqar (kun+ga+boqar) va oshqozon (osh+qozon) — o'zaklar qo'shilgan; kunlik, oshpaz, bog'bon, toshloq — qo'shimcha bilan yasalgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z tarkibida ikkita so'z yasovchi qo'shimcha bor?",
+      "options": [
+        "kitobxonlarga",
+        "paxtakorlarga",
+        "gulzorlarimizda",
+        "ishchanlik"
+      ],
+      "answer": 3,
+      "explanation": "ish + -chan + -lik: ikkala qo'shimcha ham yangi so'z yasagan (ishchan → ishchanlik); boshqa so'zlarda bittadan yasovchi (-xon, -kor, -zor), qolganlari shakl yasovchi.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

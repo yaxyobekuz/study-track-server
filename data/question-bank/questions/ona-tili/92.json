@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 92,
+  "topicName": "Hol",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Ertalab bog'da qushlar sayradi' gapidagi payt holini toping.",
+      "options": [
+        "ertalab",
+        "bog'da",
+        "qushlar",
+        "sayradi"
+      ],
+      "answer": 0,
+      "explanation": "Ertalab — qachon? so'rog'iga javob beradi, harakatning paytini bildiradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bolalar hovlida qor o'ynashyapti' gapida o'rin holi qaysi so'z?",
+      "options": [
+        "bolalar",
+        "qor",
+        "hovlida",
+        "o'ynashyapti"
+      ],
+      "answer": 2,
+      "explanation": "Hovlida — qayerda? so'rog'iga javob berib, harakatning o'rnini bildiradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sabab holi bor?",
+      "options": [
+        "O'yin kechqurun qoldirildi.",
+        "O'yin stadionda qoldirildi.",
+        "O'yin butunlay qoldirildi.",
+        "Yomg'ir tufayli o'yin qoldirildi."
+      ],
+      "answer": 3,
+      "explanation": "'Yomg'ir tufayli' — nega? nima sababdan? so'rog'iga javob beradi, sabab holi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'U kitob olish uchun kutubxonaga bordi' gapida qaysi hol turi bor?",
+      "options": [
+        "sabab holi",
+        "maqsad holi",
+        "payt holi",
+        "miqdor-daraja holi"
+      ],
+      "answer": 1,
+      "explanation": "'Kitob olish uchun' — nima maqsadda? so'rog'iga javob beradi, maqsad holi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda holat (tarz) holi bor?",
+      "options": [
+        "Qizcha kecha kelib ketdi.",
+        "Qizcha maktabdan keldi.",
+        "Qizcha ikki marta keldi.",
+        "Qizcha sekin yurib keldi."
+      ],
+      "answer": 3,
+      "explanation": "Sekin — qanday? qay tarzda? so'rog'iga javob beradi, holat holi; boshqalar payt, o'rin, miqdor-daraja hollari.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'U bu kitobni ikki marta o'qib chiqdi' gapidagi 'ikki marta' qaysi hol turi?",
+      "options": [
+        "miqdor-daraja holi",
+        "payt holi",
+        "holat holi",
+        "maqsad holi"
+      ],
+      "answer": 0,
+      "explanation": "Ikki marta — necha marta? so'rog'iga javob beradi, harakatning miqdorini bildiradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda sabab holi bor?",
+      "options": [
+        "Davolanish uchun darsga kelmadi.",
+        "Kasalligi sababli darsga kelmadi.",
+        "Bugun ataylab darsga kelmadi.",
+        "Ertalabdan beri darsga kelmadi."
+      ],
+      "answer": 1,
+      "explanation": "'Kasalligi sababli' — nima sababdan? so'rog'iga javob beradi; 'uchun' va 'ataylab' maqsad holini, 'ertalabdan beri' payt holini bildiradi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda chiqish kelishigidagi so'z o'rin holi vazifasida kelgan?",
+      "options": [
+        "Do'stimdan xat oldim.",
+        "Ustozdan maslahat so'radi.",
+        "Akam kecha Toshkentdan keldi.",
+        "Qo'rqqanidan titrab ketdi."
+      ],
+      "answer": 2,
+      "explanation": "Toshkentdan — qayerdan? so'rog'iga javob beradi, o'rin holi; do'stimdan, ustozdan — kimdan? (to'ldiruvchi), qo'rqqanidan — sabab holi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ertalab dalada dehqonlar tinmay ishlashdi' gapida nechta hol bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 2,
+      "explanation": "Ertalab (payt), dalada (o'rin), tinmay (holat) — 3 ta hol; dehqonlar ega, ishlashdi kesim.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda maqsad holi ravish bilan ifodalangan?",
+      "options": [
+        "U ertaga albatta keladi.",
+        "U ataylab kech keldi.",
+        "U sekin-asta keldi.",
+        "U yuqoriga chiqib ketdi."
+      ],
+      "answer": 1,
+      "explanation": "Ataylab — maqsad ravishi, nima maqsadda? so'rog'iga javob beradi; ertaga — payt, sekin-asta — holat, yuqoriga — o'rin.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

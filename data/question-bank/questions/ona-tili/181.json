@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 181,
+  "topicName": "Takrorlash: ravish, fe'l",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'rin ravishi qatnashgan?",
+      "options": [
+        "Bolalar sekin kirishdi.",
+        "Bolalar kech kirishdi.",
+        "Bolalar tez kirishdi.",
+        "Bolalar ichkari kirishdi."
+      ],
+      "answer": 3,
+      "explanation": "«ichkari» harakatning o'rnini bildiradi — o'rin ravishi; tez, sekin — holat, kech — payt ravishi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ular maktabga piyoda borishdi» gapidagi ravish qaysi turga mansub?",
+      "options": [
+        "o'rin ravishi",
+        "miqdor-daraja ravishi",
+        "holat ravishi",
+        "payt ravishi"
+      ],
+      "answer": 2,
+      "explanation": "«piyoda» harakatning qanday bajarilganini (qay holatda) bildiradi — holat ravishi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi ravish maqsad ravishi?",
+      "options": [
+        "U ertaroq yetib keldi.",
+        "U asta-sekin yurib ketdi.",
+        "U jo'rttaga kech qoldi.",
+        "U juda charchab qoldi."
+      ],
+      "answer": 2,
+      "explanation": "«jo'rttaga» harakatning ataylab, ma'lum maqsadda bajarilganini bildiradi — maqsad ravishi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi so'zlarning barchasi yasama ravish?",
+      "options": [
+        "sekin, asta, hozir",
+        "do'stona, qahramonlarcha, o'zbekcha",
+        "do'stona, tez, o'zbekcha",
+        "kecha, qahramonlarcha, sekin"
+      ],
+      "answer": 1,
+      "explanation": "-ona, -larcha, -cha ravish yasovchi qo'shimchalar; tez, sekin, asta, hozir, kecha — tub ravishlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda fe'l nisbatlari to'g'ri ko'rsatilgan?",
+      "options": [
+        "yuvindi — o'zlik, yozildi — majhul, kulishdi — birgalik",
+        "yuvindi — o'zlik, yozildi — orttirma, kulishdi — birgalik",
+        "yuvindi — birgalik, yozildi — majhul, kulishdi — o'zlik",
+        "yuvindi — majhul, yozildi — o'zlik, kulishdi — birgalik"
+      ],
+      "answer": 0,
+      "explanation": "yuv-in — harakat bajaruvchining o'ziga qaytgan (o'zlik), yoz-il — bajaruvchi noma'lum (majhul), kul-ish — birgalik nisbati.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l o'timsiz fe'l?",
+      "options": [
+        "qurmoq",
+        "yozmoq",
+        "uxlamoq",
+        "ko'rmoq"
+      ],
+      "answer": 2,
+      "explanation": "O'timsiz fe'l tushum kelishigidagi so'zni boshqarmaydi: «uxlamoq»; xat yozmoq, uy qurmoq, kino ko'rmoq — o'timli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kitob o'qishni yaxshi ko'radigan bola darsdan qaytib, uyga kirdi.» Gapdagi «o'qishni», «ko'radigan», «qaytib» so'zlari qaysi fe'l shakllari?",
+      "options": [
+        "harakat nomi, ravishdosh, sifatdosh",
+        "harakat nomi, sifatdosh, ravishdosh",
+        "sifatdosh, harakat nomi, ravishdosh",
+        "ravishdosh, sifatdosh, harakat nomi"
+      ],
+      "answer": 1,
+      "explanation": "o'qi-sh — harakat nomi (-sh), ko'r-adigan — sifatdosh (-adigan), qayt-ib — ravishdosh (-ib).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda fe'l shart maylida qo'llangan?",
+      "options": [
+        "Ertaga sizlarnikiga kelaman.",
+        "Hamma kelsin, o'z ko'zi bilan ko'rsin.",
+        "Tezroq bu yoqqa kel!",
+        "Vaqtim bo'lsa, albatta kelaman."
+      ],
+      "answer": 3,
+      "explanation": "-sa qo'shimchasi shart maylini hosil qiladi: bo'lsa; «kel!», «kelsin» — buyruq-istak mayli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda fe'lning bo'lishsizligi -ma qo'shimchasi bilan emas, boshqa vosita bilan ifodalangan?",
+      "options": [
+        "U kecha darsga kelmadi.",
+        "U hali kelgan emas.",
+        "U endi bu yerga bormaydi.",
+        "Sen kelmasang, men ham bormayman."
+      ],
+      "answer": 1,
+      "explanation": "«kelgan emas» — bo'lishsizlik «emas» to'liqsiz fe'li orqali ifodalangan; boshqalarida -ma qo'shimchasi bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «chiroyli» so'zi harakat belgisini bildirib, ravish vazifasida kelgan?",
+      "options": [
+        "U daftariga chiroyli yozadi.",
+        "Chiroyli liboslar kiyildi.",
+        "Bu gul juda chiroyli.",
+        "Bog'dan chiroyli gul uzdi."
+      ],
+      "answer": 0,
+      "explanation": "«chiroyli yozadi» — fe'lga bog'lanib, harakatning qanday bajarilishini bildiradi; qolganlarida predmet belgisini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

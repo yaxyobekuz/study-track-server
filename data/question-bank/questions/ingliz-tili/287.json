@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 287,
+  "topicName": "Review test (Units 4–6): Tourist information, Great works, Eat well, live well — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Last summer we ____ in Italy. The hotel ____ very comfortable.\"",
+      "options": [
+        "was / were",
+        "are / was",
+        "were / was",
+        "went / were"
+      ],
+      "answer": 2,
+      "explanation": "O'tgan zamonda 'we' bilan were, 'the hotel' (birlik) bilan was ishlatiladi.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"When I was five, I ____ swim, but I ____ ride a bike until I was seven.\"",
+      "options": [
+        "can / couldn't",
+        "could / can't",
+        "can / can't",
+        "could / couldn't"
+      ],
+      "answer": 3,
+      "explanation": "Besh yoshdagi o'tgan holat — could / couldn't; 'until I was seven' o'tgan zamonni ko'rsatadi.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"On our trip we ____ the train to London and ____ the British Museum.\"",
+      "options": [
+        "took / visited",
+        "taked / visited",
+        "took / visit",
+        "take / visitted"
+      ],
+      "answer": 0,
+      "explanation": "Take — noto'g'ri fe'l (took), visit — to'g'ri fe'l (visited).",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"____ you ____ the email from the manager yesterday?\"",
+      "options": [
+        "Did / got",
+        "Did / get",
+        "Were / get",
+        "Do / got"
+      ],
+      "answer": 1,
+      "explanation": "O'tgan zamon so'roq gapi: Did + fe'lning asosiy shakli (get).",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sorry I didn't answer the phone. I ____ a shower when you called.\"",
+      "options": [
+        "have had",
+        "am having",
+        "having",
+        "was having"
+      ],
+      "answer": 3,
+      "explanation": "Qo'ng'iroq paytida davom etayotgan harakat — Past continuous: was having.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "At the shop: \"Can I have a ____ of milk and a ____ of crisps, please?\"",
+      "options": [
+        "jar / carton",
+        "carton / packet",
+        "packet / bottle",
+        "can / jar"
+      ],
+      "answer": 1,
+      "explanation": "Sut odatda carton da, chips (crisps) esa packet da sotiladi.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"There isn't ____ bread, but there are ____ eggs in the fridge.\"",
+      "options": [
+        "any / some",
+        "some / any",
+        "a / some",
+        "any / a"
+      ],
+      "answer": 0,
+      "explanation": "Inkor gapda any, darak gapda ko'plikdagi sanaladigan ot bilan some; bread oldidan a qo'yilmaydi.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Lotte is from the Netherlands, so she's ____.\"",
+      "options": [
+        "Danish",
+        "Netherlandish",
+        "Dutch",
+        "Hollandese"
+      ],
+      "answer": 2,
+      "explanation": "Niderlandiya fuqarosi — Dutch; Danish esa Daniyaga tegishli.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "He didn't went to the factory.",
+        "Did she work in a hospital?",
+        "They weren't at the office.",
+        "We were working when the boss came in."
+      ],
+      "answer": 0,
+      "explanation": "Didn't dan keyin fe'lning asosiy shakli keladi: He didn't go.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"You ate too much yesterday. Today you ____ eat ____ fast food.\"",
+      "options": [
+        "should / many",
+        "shouldn't / many",
+        "shouldn't / much",
+        "should / a lot"
+      ],
+      "answer": 2,
+      "explanation": "Fast food — sanalmaydigan ot, shuning uchun much; maslahat inkor shaklida — shouldn't.",
+      "source": "Gateway A2, Units 4–6 (mavzu nomi asosida)"
+    }
+  ]
+}

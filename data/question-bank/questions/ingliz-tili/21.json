@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 21,
+  "topicName": "Soat aytish va kundalik harakatlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "It's 7:15. What time is it?",
+      "options": [
+        "It's quarter to seven.",
+        "It's quarter past seven.",
+        "It's seven past quarter.",
+        "It's half past seven."
+      ],
+      "answer": 1,
+      "explanation": "15 daqiqa o'tgan — quarter past: 7:15 = quarter past seven.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's 8:45. What time is it?",
+      "options": [
+        "It's quarter to nine.",
+        "It's quarter to eight.",
+        "It's quarter past nine.",
+        "It's half to nine."
+      ],
+      "answer": 0,
+      "explanation": "8:45 da 9 ga 15 daqiqa qolgan — quarter to nine.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's 10:30. What time is it?",
+      "options": [
+        "It's half to eleven.",
+        "It's half past eleven.",
+        "It's half past ten.",
+        "It's thirty past eleven."
+      ],
+      "answer": 2,
+      "explanation": "30 daqiqa o'tgan — half past + o'tgan soat: half past ten.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It's twenty-five to six.\" Which time is it?",
+      "options": [
+        "6:25",
+        "5:25",
+        "6:35",
+        "5:35"
+      ],
+      "answer": 3,
+      "explanation": "Oltiga 25 daqiqa qolgan: 6:00 − 25 daqiqa = 5:35.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ breakfast at seven o'clock every day.",
+      "options": [
+        "have",
+        "go",
+        "do",
+        "play"
+      ],
+      "answer": 0,
+      "explanation": "Ovqatlanish birikmasi: have breakfast / have lunch / have dinner.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ to work by bus.",
+      "options": [
+        "have",
+        "watch",
+        "listen",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "Harakat birikmasi: go to work.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which order of daily activities is the most logical?",
+      "options": [
+        "get up – have a shower – have breakfast – go to work",
+        "go to work – get up – have breakfast – have a shower",
+        "have breakfast – get up – go to work – have a shower",
+        "get up – go to work – have a shower – have breakfast"
+      ],
+      "answer": 0,
+      "explanation": "Avval turiladi, dush qabul qilinadi, nonushta qilinadi va keyin ishga boriladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the evening I ___ to music and I watch TV.",
+      "options": [
+        "watch",
+        "hear",
+        "listen",
+        "see"
+      ],
+      "answer": 2,
+      "explanation": "Musiqa bilan birikma: listen to music; watch TV.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It's 3:55. What time is it?",
+      "options": [
+        "It's five to three.",
+        "It's five past four.",
+        "It's five to four.",
+        "It's fifty-five to four."
+      ],
+      "answer": 2,
+      "explanation": "3:55 da to'rtga 5 daqiqa qolgan — five to four.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I go to home at six o'clock.",
+        "I go home at six o'clock.",
+        "I go at home at six o'clock.",
+        "I go in home at six o'clock."
+      ],
+      "answer": 1,
+      "explanation": "\"Home\" bilan \"to\" predlogi ishlatilmaydi: go home.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

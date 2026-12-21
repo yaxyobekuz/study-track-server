@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 738,
+  "topicName": "Grammatika: Relative clauses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The app ___ I downloaded yesterday keeps crashing.",
+      "options": [
+        "who",
+        "whose",
+        "which",
+        "where"
+      ],
+      "answer": 2,
+      "explanation": "Narsa (app) uchun which; who — odam, whose — egalik, where — joy.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "medium",
+      "text": "That's the engineer ___ invention changed the way we use phones.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+      ],
+      "answer": 0,
+      "explanation": "Egalikni bildirish uchun whose (uning ixtirosi).",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This is the café ___ we always do our homework because of the free Wi-Fi.",
+      "options": [
+        "which",
+        "when",
+        "whose",
+        "where"
+      ],
+      "answer": 3,
+      "explanation": "Joy + to'liq gap (predlogsiz) — where.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My laptop, ___ is only two years old, has already stopped working.",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 1,
+      "explanation": "Vergulli (non-defining) gapda that ishlatilmaydi; narsa uchun which.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which sentence can the relative pronoun be left out?",
+      "options": [
+        "The student who won the prize is my cousin.",
+        "My phone, which cost a lot, has broken.",
+        "The man whose car was stolen called us.",
+        "The website that you recommended is really useful."
+      ],
+      "answer": 3,
+      "explanation": "Olmosh to'ldiruvchi bo'lsa (you recommended IT) va defining gapda tushirib qoldirilishi mumkin.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "medium",
+      "text": "2010 was the year ___ I got my first smartphone.",
+      "options": [
+        "where",
+        "whose",
+        "who",
+        "when"
+      ],
+      "answer": 3,
+      "explanation": "Vaqt (the year) dan keyin when.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My brother who lives in Tashkent, is a programmer.",
+        "My brother, who lives in Tashkent, is a programmer.",
+        "My brother, that lives in Tashkent, is a programmer.",
+        "My brother, who lives in Tashkent is a programmer."
+      ],
+      "answer": 1,
+      "explanation": "Non-defining gap ikki tomondan vergul bilan ajratiladi va unda that ishlatilmaydi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"My sister who lives in London is a web designer.\" (no commas) What does this sentence suggest?",
+      "options": [
+        "The speaker has only one sister.",
+        "The speaker's sister used to live in London.",
+        "The speaker has more than one sister.",
+        "The speaker doesn't know where his sister lives."
+      ],
+      "answer": 2,
+      "explanation": "Vergulsiz (defining) gap qaysi opa-singil ekanini ajratadi — demak ular bir nechta.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The company for ___ she works develops educational apps.",
+      "options": [
+        "which",
+        "that",
+        "who",
+        "whom"
+      ],
+      "answer": 0,
+      "explanation": "Predlogdan keyin that ishlatilmaydi; kompaniya narsa sifatida — for which.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    },
+    {
+      "difficulty": "hard",
+      "text": "He forgot to save his essay, ___ meant he had to write it all again.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": 2,
+      "explanation": "Butun oldingi gapga ishora qiluvchi non-defining gap faqat which bilan.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Grammar: Relative clauses"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 381,
+  "topicName": "Gapirish: Asking for information; Talking about social networks; Discussing definitions. | Exam success: Knowing evaluation criteria.",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "You want to know when the next bus leaves. Which question is correct and polite?",
+      "options": [
+        "Could you tell me what time the next bus leaves?",
+        "Could you tell me what time does the next bus leave?",
+        "Could you tell me what time leaves the bus?",
+        "What time the next bus leaves, please?"
+      ],
+      "answer": 0,
+      "explanation": "Muloyim (bilvosita) savolda 'Could you tell me...' dan keyin oddiy darak gap tartibi keladi: ega + fe'l, 'does' ishlatilmaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Discussing definitions. Which definition describes an interpreter?",
+      "options": [
+        "a machine that checks your spelling",
+        "a person who translates what people say while they speak",
+        "a person who writes books in a foreign language",
+        "a person who teaches grammar at school"
+      ],
+      "answer": 1,
+      "explanation": "Interpreter — og'zaki tarjimon, nutqni gapirilayotgan paytda tarjima qiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the definition: \"A library is ___ you can borrow books.\"",
+      "options": [
+        "a person who",
+        "a place which",
+        "a place where",
+        "a thing which"
+      ],
+      "answer": 2,
+      "explanation": "Joyni ta'riflashda 'It's a place where + gap' ishlatiladi; 'a place which you can borrow' noto'g'ri.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Talking about social networks. Complete: \"I ___ my favourite singer on Instagram, so I see all her new photos.\"",
+      "options": [
+        "upload",
+        "chase",
+        "post",
+        "follow"
+      ],
+      "answer": 3,
+      "explanation": "Ijtimoiy tarmoqda birovning sahifasini kuzatish — 'follow'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence gives an opinion AND a reason about social networks?",
+      "options": [
+        "I've got about three hundred followers on my profile.",
+        "I think they're useful because I can keep in touch with friends abroad.",
+        "Social networks are websites and apps for sharing.",
+        "Do you use social networks every day after school?"
+      ],
+      "answer": 1,
+      "explanation": "Fikr ('I think...') va sabab ('because...') faqat shu gapda bor.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success — evaluation criteria. Examiners assess fluency, accuracy, vocabulary and interaction. Which behaviour shows good interaction?",
+      "options": [
+        "She gives only very short answers like 'yes' and 'no'.",
+        "She speaks for three minutes and never lets her partner talk.",
+        "She responds to her partner's ideas and asks for his opinion.",
+        "She learns a long answer by heart and repeats it."
+      ],
+      "answer": 2,
+      "explanation": "Interaction — sherik bilan muloqot: uning fikriga javob berish va fikrini so'rash.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The receptionist says: \"The museum opens at nine.\" Which question asks for more information correctly?",
+      "options": [
+        "Do you know how much the tickets cost?",
+        "You know how much do the tickets cost?",
+        "Do you know how much do the tickets cost?",
+        "Do you know how much cost the tickets?"
+      ],
+      "answer": 0,
+      "explanation": "'Do you know...' dan keyingi qismda darak gap tartibi (the tickets cost) bo'ladi, 'do' qo'shilmaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can't remember a word while speaking. Which expression helps you most?",
+      "options": [
+        "It's… it's… I don't know, sorry.",
+        "I can't say it, so let's change the topic.",
+        "Sorry, no English for this one.",
+        "I don't know the word, but it's something you use to…"
+      ],
+      "answer": 3,
+      "explanation": "So'zni bilmaganda uni ta'riflab tushuntirish (paraphrasing) — samarali muloqot strategiyasi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An examiner writes: \"Good range of vocabulary and speaks without long pauses, but many mistakes with verb tenses.\" Which criterion does the student need to improve?",
+      "options": [
+        "vocabulary range",
+        "interaction",
+        "grammatical accuracy",
+        "fluency"
+      ],
+      "answer": 2,
+      "explanation": "Zamonlardagi xatolar grammatik aniqlik (accuracy)ga tegishli; lug'at va ravonlik (fluency) maqtalgan.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Social networks. Complete: \"Before you accept a friend request, look at the person's ___ to see who they are.\"",
+      "options": [
+        "password",
+        "profile",
+        "comment",
+        "hashtag"
+      ],
+      "answer": 1,
+      "explanation": "Profile — foydalanuvchi haqidagi ma'lumot sahifasi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

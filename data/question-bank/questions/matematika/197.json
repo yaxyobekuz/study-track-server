@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 197,
+  "topicName": "Parallel to'g'ri chiziqlarda burchaklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "a ∥ b to'g'ri chiziqlar c kesuvchi bilan kesilgan. Ichki bir tomonli burchaklardan biri ikkinchisidan 30° katta. Katta burchakni toping.",
+      "options": [
+        "75°",
+        "150°",
+        "105°",
+        "115°"
+      ],
+      "answer": 2,
+      "explanation": "Ichki bir tomonli burchaklar yig'indisi 180°: x + (x − 30°) = 180°, x = 105°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki parallel to'g'ri chiziq kesuvchi bilan kesilgan. Ichki almashinuvchi burchaklarning yig'indisi 130°. Hosil bo'lgan burchaklardan kattasini toping.",
+      "options": [
+        "115°",
+        "65°",
+        "130°",
+        "50°"
+      ],
+      "answer": 0,
+      "explanation": "Ichki almashinuvchi burchaklar teng: 65° dan; kattasi 180° − 65° = 115°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki parallel to'g'ri chiziq kesuvchi bilan kesilganda hosil bo'lgan ikki burchakning nisbati 2 : 7. Kichik burchakni toping.",
+      "options": [
+        "140°",
+        "20°",
+        "60°",
+        "40°"
+      ],
+      "answer": 3,
+      "explanation": "Burchaklar teng bo'lmagani uchun ular yig'indisi 180°: 9 qism = 180°, kichigi 2·20° = 40°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "AB ∥ CD, B va D nuqtalar AC to'g'ri chiziqning bir tomonida yotadi. M nuqta AB va CD to'g'ri chiziqlar orasida, AC ning aynan shu tomonida joylashgan; ∠BAM = 35°, ∠DCM = 50°. ∠AMC ni toping.",
+      "options": [
+        "95°",
+        "85°",
+        "15°",
+        "130°"
+      ],
+      "answer": 1,
+      "explanation": "M orqali AB ga parallel to'g'ri chiziq o'tkazsak, u ∠AMC ni 35° va 50° li ikki burchakka (ichki almashinuvchi burchaklar) ajratadi: ∠AMC = 35° + 50° = 85°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki parallel to'g'ri chiziq va kesuvchi hosil qilgan ichki bir tomonli burchaklar nisbati 4 : 5. Kichik burchakni toping.",
+      "options": [
+        "100°",
+        "80°",
+        "40°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "Ichki bir tomonli burchaklar yig'indisi 180°: 9 qism, kichigi 4·20° = 80°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ∥ b, c — kesuvchi. Ichki bir tomonli burchaklarning bissektrisalari kesishishidan hosil bo'lgan burchakni toping.",
+      "options": [
+        "60°",
+        "45°",
+        "120°",
+        "90°"
+      ],
+      "answer": 3,
+      "explanation": "Bissektrisalar α/2 va (180° − α)/2 burchak hosil qiladi, ularning yig'indisi 90°, demak uchinchi burchak 180° − 90° = 90°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a va b to'g'ri chiziqlar c kesuvchi bilan kesilganda ichki bir tomonli burchaklar 3x + 15° va 2x + 15° ga teng. x ning qanday qiymatida a ∥ b bo'ladi?",
+      "options": [
+        "30°",
+        "33°",
+        "15°",
+        "36°"
+      ],
+      "answer": 0,
+      "explanation": "Parallellik sharti: (3x + 15°) + (2x + 15°) = 180°, 5x = 150°, x = 30°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki parallel to'g'ri chiziq kesuvchi bilan kesilgan; mos burchaklar 2x + 10° va 4x − 50° ga teng. Shu burchakni toping.",
+      "options": [
+        "30°",
+        "110°",
+        "70°",
+        "60°"
+      ],
+      "answer": 2,
+      "explanation": "Mos burchaklar teng: 2x + 10° = 4x − 50°, x = 30°, burchak 2·30° + 10° = 70°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki parallel to'g'ri chiziq kesuvchi bilan kesilganda hosil bo'lgan 8 ta burchakdan o'tkir burchaklar yig'indisi o'tmas burchaklar yig'indisidan 160° kam. O'tkir burchakni toping.",
+      "options": [
+        "80°",
+        "60°",
+        "70°",
+        "55°"
+      ],
+      "answer": 2,
+      "explanation": "4 ta o'tkir α va 4 ta o'tmas 180° − α: 4(180° − α) − 4α = 160°, 720° − 8α = 160°, α = 70°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a ∥ b va c ∥ d. a va c to'g'ri chiziqlar kesishganda 65° li burchak hosil bo'ladi. b va d kesishganda hosil bo'lgan o'tmas burchakni toping.",
+      "options": [
+        "65°",
+        "115°",
+        "130°",
+        "125°"
+      ],
+      "answer": 1,
+      "explanation": "Tomonlari mos ravishda parallel burchaklar teng yoki yig'indisi 180°; o'tkiri 65°, o'tmasi 180° − 65° = 115°.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

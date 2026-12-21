@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 742,
+  "topicName": "Tinglash: Solving problems (video); Using technology for school work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Sam's laptop wouldn't connect to the school Wi-Fi. First he restarted it, but that didn't help. Then he asked the IT technician, who discovered that Sam had typed the password incorrectly.\" Which statement is true?",
+      "options": [
+        "Restarting the laptop solved the problem.",
+        "The school Wi-Fi was not working that day.",
+        "Sam had to buy a new laptop.",
+        "The problem was caused by a wrong password."
+      ],
+      "answer": 3,
+      "explanation": "Texnik parol noto'g'ri terilganini aniqlagan; qayta yoqish yordam bermagan.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a video, an engineer says: \"Start by identifying the problem. Next, think of several possible solutions. Then choose the best one and test it.\" What should you do immediately after identifying the problem?",
+      "options": [
+        "Test the best solution",
+        "Think of several possible solutions",
+        "Choose the best solution",
+        "Ask an engineer for help"
+      ],
+      "answer": 1,
+      "explanation": "'Next' muammoni aniqlashdan keyingi qadamni ko'rsatadi: bir nechta yechim o'ylash.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most polite way to ask a classmate for help with a technical problem?",
+      "options": [
+        "Could you take a look at my laptop? It keeps freezing.",
+        "Look at my laptop now. It keeps freezing.",
+        "I've fixed my laptop, so don't worry about it.",
+        "Your laptop keeps freezing, doesn't it?"
+      ],
+      "answer": 0,
+      "explanation": "'Could you...?' — muloyim iltimos; buyruq mayli qo'pol, qolganlari iltimos emas.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My computer keeps ___ – the screen stops and nothing moves when I click.",
+      "options": [
+        "melting",
+        "boiling",
+        "freezing",
+        "cooling"
+      ],
+      "answer": 2,
+      "explanation": "Freeze (kompyuter) — qotib qolmoq.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"A survey at our school found that 90% of students use online tools for homework, but only a third of those students check whether the information is accurate. Teachers plan to run a workshop on evaluating websites next term.\" Which statement is true?",
+      "options": [
+        "The workshop on websites has already taken place.",
+        "Teachers think online tools should be banned.",
+        "Most students who use online tools don't check accuracy.",
+        "Only a third of students use online tools for homework."
+      ],
+      "answer": 2,
+      "explanation": "Foydalanuvchilarning faqat uchdan biri tekshiradi — demak ko'pchiligi tekshirmaydi; seminar keyingi chorakda bo'ladi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: \"Jake used to lose his notes all the time. Now he takes photos of the whiteboard and saves them in a cloud folder for each subject, so he can see them on his phone and his laptop.\" Why is Jake's new method useful?",
+      "options": [
+        "His teacher told him to use the cloud.",
+        "He can see his notes on different devices.",
+        "He no longer needs to go to lessons.",
+        "His photos are better than his teacher's notes."
+      ],
+      "answer": 1,
+      "explanation": "Matnda bulutdagi suratlarni telefon va noutbukda ko'ra olishi aytilgan; o'qituvchi buyrug'i haqida ma'lumot yo'q.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ms Green says: \"I wouldn't say the new homework app is perfect, but it's certainly better than what we had before.\" What is her attitude to the app?",
+      "options": [
+        "She thinks it has no problems at all",
+        "Mostly positive, but she sees some problems",
+        "She prefers the system they had before",
+        "She hasn't used the app herself yet"
+      ],
+      "answer": 1,
+      "explanation": "'Not perfect, but certainly better' — umuman ijobiy, ammo kamchiliklarini tan oladi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: \"The battery ran out halfway through my presentation.\" Which sentence has the same meaning?",
+      "options": [
+        "Someone removed the battery before the talk began.",
+        "The talk ended early because it was far too long.",
+        "The battery lost all its power in the middle of the talk.",
+        "The battery was charged during the presentation."
+      ],
+      "answer": 2,
+      "explanation": "Run out — tugab qolmoq; halfway through — o'rtasida.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Have you tried turning it off and on again?\" What is the speaker doing?",
+      "options": [
+        "suggesting a possible solution",
+        "complaining about a problem",
+        "refusing to help someone",
+        "apologising for a mistake"
+      ],
+      "answer": 0,
+      "explanation": "'Have you tried + -ing?' — yechim taklif qilish iborasi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Maya's group had a problem: two members couldn't meet after school. Instead of cancelling, they held video calls and shared their work in an online document. In the end, they finished the project two days early.\" Which statement is true?",
+      "options": [
+        "The group decided to cancel the project.",
+        "All members met after school every day.",
+        "The teacher set up the video calls for them.",
+        "The group finished before the deadline."
+      ],
+      "answer": 3,
+      "explanation": "'Two days early' — muddatdan oldin; o'qituvchi yordami matnda yo'q, uchrashish imkoni bo'lmagan.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida) — Listening: solving problems; using technology for school work"
+    }
+  ]
+}

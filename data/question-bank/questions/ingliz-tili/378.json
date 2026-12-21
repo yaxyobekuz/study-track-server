@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 378,
+  "topicName": "Social skills: Public speaking.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which opening is the most effective for a talk to your class?",
+      "options": [
+        "I'm sorry, I didn't have much time to prepare, but I'll try to do my best today.",
+        "Can I start now? Is everybody ready? Can you all hear me at the back? Sorry.",
+        "My talk has fifteen slides and lasts forty minutes, so please don't interrupt me.",
+        "Good morning, everyone. Today I'm going to talk about sign languages."
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi ochilish: salomlashish va mavzuni aniq e'lon qilish; boshqalari kechirim so'rash yoki tinglovchini bezovta qilish bilan boshlanadi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You feel very nervous before speaking in public. Which tip is the most helpful?",
+      "options": [
+        "Memorise every word, because one mistake would ruin the whole talk.",
+        "Tell the audience that you are very nervous and might do badly.",
+        "Practise several times and breathe slowly before you begin.",
+        "Look only at your notes so that you don't have to see anyone's face."
+      ],
+      "answer": 2,
+      "explanation": "Mashq qilish va sekin nafas olish asabiylikni kamaytiradi; boshqa maslahatlar qo'rquvni oshiradi yoki tinglovchidan qochishga undaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase does a speaker use to move to a new point?",
+      "options": [
+        "To sum up, …",
+        "Moving on to my next point, …",
+        "Thank you for listening.",
+        "Good afternoon, everyone."
+      ],
+      "answer": 1,
+      "explanation": "'Moving on to…' keyingi fikrga o'tish iborasi; 'To sum up' — xulosa, qolganlari boshlanish/tugash.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A speaker says: \"So, to sum up, learning a language opens many doors.\" Which part of the talk is this?",
+      "options": [
+        "the conclusion",
+        "a question from the audience",
+        "an example",
+        "the introduction"
+      ],
+      "answer": 0,
+      "explanation": "'To sum up' xulosa (conclusion) qismini boshlaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which combination of body language makes a speaker look confident?",
+      "options": [
+        "keeping both hands deep in your pockets and always facing the slides",
+        "crossing your arms, looking at the floor and standing still",
+        "standing straight, making eye contact and using natural gestures",
+        "walking around all the time and avoiding people's eyes"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri turish, ko'z bilan aloqa va tabiiy imo-ishora o'ziga ishonchni ko'rsatadi; boshqa variantlarda kamida bitta salbiy belgi bor.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "After your talk, someone asks a question you can't answer. What is the most appropriate response?",
+      "options": [
+        "That question isn't important, sorry.",
+        "That's a good question. I'm not sure, but I'll find out for you.",
+        "Why are you asking me that?",
+        "I don't know. Next question, please."
+      ],
+      "answer": 1,
+      "explanation": "Javobni bilmaganda savolni qadrlab, keyin aniqlab berishni va'da qilish — muloyim va professional usul.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is a good way to get the audience interested at the start of a talk?",
+      "options": [
+        "Today I will tell you everything I know about this topic, step by step.",
+        "I know this topic is not very exciting, but I have to talk about it.",
+        "Let me begin by reading the definition from the dictionary.",
+        "How many of you can say 'hello' in five languages?"
+      ],
+      "answer": 3,
+      "explanation": "Auditoriyaga savol berish ularni darhol jalb qiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the most effective way to use notes in a presentation?",
+      "options": [
+        "Write key words on small cards and look up at the audience often.",
+        "Write the whole talk and read it out word for word.",
+        "Learn every sentence by heart and never use notes.",
+        "Put all of your text on the slides and read it aloud from the screen."
+      ],
+      "answer": 0,
+      "explanation": "Kalit so'zli kartochkalar fikrni eslatadi va tinglovchilar bilan ko'z aloqasini saqlashga imkon beradi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase introduces an example in a talk?",
+      "options": [
+        "First of all, …",
+        "For instance, …",
+        "Are there any questions?",
+        "In conclusion, …"
+      ],
+      "answer": 1,
+      "explanation": "'For instance' (masalan) misol keltirish uchun ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the most logical order for a short talk?",
+      "options": [
+        "topic → conclusion → greeting → questions → main points",
+        "questions → main points → topic → greeting → conclusion",
+        "greeting → topic → main points → conclusion → questions",
+        "main points → greeting → questions → topic → conclusion"
+      ],
+      "answer": 2,
+      "explanation": "Nutq salomlashish va mavzudan boshlanadi, asosiy fikrlar va misollar, xulosa, so'ng savollar bilan tugaydi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

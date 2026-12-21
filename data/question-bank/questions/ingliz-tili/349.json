@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 349,
+  "topicName": "Grammatika: Articles.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My uncle is ____ engineer, and he works in ____ city centre.",
+      "options": [
+        "an / the",
+        "a / the",
+        "an / a",
+        "the / a"
+      ],
+      "answer": 0,
+      "explanation": "Kasb oldidan a/an (unli tovush → an engineer); shahar markazi — aniq, ma'lum joy → the.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "____ teenagers today spend a lot of time online. (in general)",
+      "options": [
+        "The",
+        "A",
+        "no article",
+        "An"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy ma'noda ko'plikdagi otdan oldin artikl ishlatilmaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I've got a brother and a sister. ____ brother is a doctor.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "no article"
+      ],
+      "answer": 1,
+      "explanation": "Ilgari tilga olingan narsa ikkinchi marta 'the' bilan keladi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She plays ____ piano, and her brother plays ____ football.",
+      "options": [
+        "no article / the",
+        "a / the",
+        "the / the",
+        "the / no article"
+      ],
+      "answer": 3,
+      "explanation": "Musiqa asboblari oldidan 'the', sport turlari oldidan artikl yo'q.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We usually have ____ dinner together at ____ seven o'clock.",
+      "options": [
+        "no article / no article",
+        "the / the",
+        "a / the",
+        "the / no article"
+      ],
+      "answer": 0,
+      "explanation": "Ovqatlanish nomlari (dinner) va soatlar oldidan artikl ishlatilmaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It takes ____ hour to get to ____ airport from our house.",
+      "options": [
+        "a / the",
+        "the / the",
+        "a / an",
+        "an / the"
+      ],
+      "answer": 3,
+      "explanation": "'hour' unli tovush bilan boshlanadi → an hour; ma'lum aeroport → the airport.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"My grandparents live in the small village near the Alps, and they go to church every Sunday. Life there is very peaceful.\"",
+      "options": [
+        "the small village",
+        "the Alps",
+        "church",
+        "Life"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi marta tilga olingan qishloq — 'a small village'. Tog' tizmalari 'the Alps', 'go to church' (ibodat maqsadida) va umumiy 'life' — to'g'ri.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Amazon is the longest river in the South America.",
+        "The Amazon is longest river in South America.",
+        "The Amazon is the longest river in South America.",
+        "An Amazon is the longest river in South America."
+      ],
+      "answer": 2,
+      "explanation": "Daryo nomlari 'the' bilan, orttirma daraja 'the longest', qit'a nomlari artiklsiz.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses 'the' correctly to talk about a group of people?",
+      "options": [
+        "Elderly in my town get a free bus pass.",
+        "The elderly in my town get a free bus pass.",
+        "An elderly in my town gets a free bus pass.",
+        "The elderlies in my town get a free bus pass."
+      ],
+      "answer": 1,
+      "explanation": "the + sifat odamlar guruhini bildiradi (the elderly) va ko'plik qo'shimchasini olmaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My sister wants to be ____ actress. ____ actress she admires most is Meryl Streep.",
+      "options": [
+        "a / The",
+        "an / An",
+        "the / An",
+        "an / The"
+      ],
+      "answer": 3,
+      "explanation": "Kasb: an actress (unli tovush). Ikkinchisi relative qism bilan aniqlangan → The actress (she admires most).",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

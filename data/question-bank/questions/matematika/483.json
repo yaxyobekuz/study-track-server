@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 483,
+  "topicName": "Acting for SAT: Module 1 Time Allocation & Process of Elimination",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "On the Digital SAT, each Reading and Writing module gives 32 minutes for 27 questions. On average, about how much time does a student have per question?",
+      "options": [
+        "About 84 seconds",
+        "About 60 seconds",
+        "About 54 seconds",
+        "About 71 seconds"
+      ],
+      "answer": 3,
+      "explanation": "32 · 60 = 1920 soniya; 1920 / 27 ≈ 71 soniya bir savolga.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a 32-minute Reading and Writing module with 27 questions, a student has used 20 minutes on the first 12 questions. To finish on time, what is the average time available for each remaining question?",
+      "options": [
+        "60 seconds",
+        "48 seconds",
+        "71 seconds",
+        "40 seconds"
+      ],
+      "answer": 1,
+      "explanation": "Qolgan vaqt 12 daqiqa = 720 soniya, qolgan savollar 15 ta: 720/15 = 48 soniya.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student has spent about 2 minutes on one Reading and Writing question and has narrowed it to two choices. According to a time-allocation strategy, what should the student do next?",
+      "options": [
+        "Keep working on it until certain, however long it takes",
+        "Leave it unanswered and hope to return to it later",
+        "Choose the better of the two, flag it, and move on",
+        "Skip every remaining question that looks difficult"
+      ],
+      "answer": 2,
+      "explanation": "Noto'g'ri javob uchun jarima yo'q, shuning uchun bo'sh qoldirmaslik kerak; bitta savolga ortiqcha vaqt sarflamay, belgilab (flag) keyingisiga o'tish to'g'ri.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Though the historian's earlier books were sweeping surveys of entire centuries, her latest work is strikingly ______, focusing on a single village over just three years.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "circumscribed",
+        "expansive",
+        "speculative",
+        "polemical"
+      ],
+      "answer": 0,
+      "explanation": "\"Though\" qarama-qarshilik bildiradi: keng qamrovli → tor doiradagi. Bu belgi \"expansive\"ni darhol chiqarib tashlaydi; \"bitta qishloq, 3 yil\" — circumscribed (chegaralangan).",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Many people assume that bees find flowers mainly by sight. Researchers at the University of Bristol, however, have shown that bumblebees can also detect the weak electric fields surrounding flowers. Because a bee's visit can briefly alter a flower's electric field, those fields may give other bees information about whether a flower has recently been visited.",
+      "options": [
+        "Bees rely far more on electric fields than on sight when they locate flowers.",
+        "Flowers change their color after a bee has visited them.",
+        "Bumblebees can use flowers' electric fields, not only sight, to gain information about flowers.",
+        "Researchers have found that bees cannot see flowers clearly."
+      ],
+      "answer": 2,
+      "explanation": "Matn ko'rishdan TASHQARI elektr maydonini ham ishlatishini aytadi; \"far more\" — haddan oshgan da'vo (POE: kuchli so'zli variantni chiqarish), qolganlari matnda yo'q.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ancient Roman marine concrete has survived for about two thousand years in seawater, whereas modern concrete in similar settings often deteriorates within decades. Researchers found that seawater seeping through Roman concrete caused new minerals, such as aluminous tobermorite, to grow inside it. This finding suggests that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "contact with seawater may have strengthened Roman concrete over time.",
+        "modern concrete would last longer if kept away from seawater entirely.",
+        "Roman builders fully understood the chemistry of aluminous tobermorite.",
+        "modern concrete contains no minerals that can react with seawater."
+      ],
+      "answer": 0,
+      "explanation": "Dengiz suvi ta'sirida yangi minerallar o'sishi va beton uzoq saqlanishi — suv uni mustahkamlagan bo'lishi mumkin degan xulosani beradi; qolganlari matndan tashqariga chiqadi.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student narrows a Reading and Writing question to two choices. Choice B repeats several words from the passage but states a view the author attributes to critics; choice D restates the author's own claim in different words. Which choice should the student select?",
+      "options": [
+        "B, because it uses the passage's exact wording",
+        "D, because it paraphrases the author's own claim",
+        "B, because critics' views are the focus of the text",
+        "Neither, because both use words from the passage"
+      ],
+      "answer": 1,
+      "explanation": "Savol muallif fikrini so'raydi; matndagi so'zlarni takrorlagan, lekin boshqa kishining fikrini bergan variant — tipik tuzoq. Muallif da'vosini qayta ifodalagan D to'g'ri.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A Digital SAT Math module gives 35 minutes for 22 questions. A student wants to save the last 5 minutes to review flagged questions. On average, about how much time can the student spend on each question before the review?",
+      "options": [
+        "About 95 seconds",
+        "About 68 seconds",
+        "About 75 seconds",
+        "About 82 seconds"
+      ],
+      "answer": 3,
+      "explanation": "35 − 5 = 30 daqiqa = 1800 soniya; 1800 / 22 ≈ 82 soniya.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The scientist's new study received qualified praise: reviewers admired the experiment's careful design but questioned whether its results could apply to larger populations.\n\nAs used in the text, what does the word \"qualified\" most nearly mean?",
+      "options": [
+        "certified",
+        "limited",
+        "competent",
+        "enthusiastic"
+      ],
+      "answer": 1,
+      "explanation": "\"but questioned...\" maqtov cheklangan ekanini ko'rsatadi; \"certified/competent\" — so'zning odatiy ma'nosi tuzog'i, kontekstga mos emas.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student claims that the city's new protected bike lanes have made cycling safer. Which finding, if true, would most directly support the student's claim?",
+      "options": [
+        "The number of cyclists in the city rose after the lanes opened.",
+        "Many residents said they liked the color of the new lanes.",
+        "Cyclist injuries on streets with the new lanes fell by 30% the next year.",
+        "The lanes cost less to build than city officials had expected."
+      ],
+      "answer": 2,
+      "explanation": "Da'vo xavfsizlik haqida; faqat jarohatlar kamayganini ko'rsatuvchi dalil uni bevosita tasdiqlaydi, qolganlari boshqa jihatlar haqida.",
+      "source": "Erica Meltzer Verbal, Acting for SAT Module 1"
+    }
+  ]
+}

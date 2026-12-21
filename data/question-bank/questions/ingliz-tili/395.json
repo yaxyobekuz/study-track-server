@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 395,
+  "topicName": "Gapirish: Describing photos; Discussing health tips; Talking about past experiences.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best when you are NOT sure what is happening in a photo?",
+      "options": [
+        "She might be waiting for a doctor.",
+        "She is definitely waiting for a doctor.",
+        "She waited for a doctor yesterday.",
+        "She has waited for a doctor since."
+      ],
+      "answer": 0,
+      "explanation": "might be + V-ing — rasmda taxmin qilish uchun ishlatiladi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'In the ___ of the photo you can see some trees, far behind the two boys.'",
+      "options": [
+        "foreground",
+        "background",
+        "bottom",
+        "front"
+      ],
+      "answer": 1,
+      "explanation": "Orqa fondagi narsalar uchun in the background ishlatiladi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend says: 'I always feel tired in the morning.' Which response gives advice?",
+      "options": [
+        "I always feel tired in the morning too.",
+        "Have you ever felt tired in the morning?",
+        "Why don't you go to bed a bit earlier?",
+        "I went to bed early last night, actually."
+      ],
+      "answer": 2,
+      "explanation": "Why don't you...? — maslahat berish iborasi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is the most natural way to agree with a health tip in a discussion?",
+      "options": [
+        "I'm not sure that's true at all, to be honest.",
+        "What exactly do you mean by that?",
+        "Sorry, could you repeat that?",
+        "That's a good idea. Exercise really helps."
+      ],
+      "answer": 3,
+      "explanation": "That's a good idea — fikrga qo'shilish iborasi; boshqalari shubha yoki qayta so'rash.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Have you ever been to hospital? B: Yes, I have. ___",
+      "options": [
+        "I have gone there when I broke my leg.",
+        "I went there when I broke my leg in 2021.",
+        "I go there when I broke my leg.",
+        "I've been there when I broke my leg in 2021."
+      ],
+      "answer": 1,
+      "explanation": "Tajriba haqidagi aniq tafsilot (when, in 2021) Past simple bilan aytiladi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a photo description, what does the phrase 'It looks like ...' help you do?",
+      "options": [
+        "Describe facts you are completely sure about",
+        "Tell a story about your own past",
+        "Make a guess about what is happening",
+        "Disagree with your speaking partner"
+      ],
+      "answer": 2,
+      "explanation": "It looks like... — ko'rinishiga qarab taxmin bildirish iborasi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I've broken my arm twice. B: ___ Which is the best follow-up question?",
+      "options": [
+        "Really? Have you ever broken your arm?",
+        "Really? Did you break your arm twice?",
+        "Really? When have you broken it, and who helped you?",
+        "Really? How did it happen the second time?"
+      ],
+      "answer": 3,
+      "explanation": "Suhbatni davom ettiruvchi savol tafsilot so'raydi (Past simple); When bilan Present perfect ishlatilmaydi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best way to compare two photos in a speaking exam?",
+      "options": [
+        "In both photos people are exercising, but one is indoors.",
+        "Photo one is people. Photo two is people too.",
+        "I think I like photos about sport very much.",
+        "There is a photo and there is another photo."
+      ],
+      "answer": 0,
+      "explanation": "Taqqoslashda o'xshashlik (in both photos) va farq (but) birga aytiladi.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your partner says: 'Teenagers should sleep at least nine hours.' You want to disagree politely. Which is best?",
+      "options": [
+        "No, that's completely wrong and silly, and you know it.",
+        "You should sleep nine hours, I think.",
+        "I see your point, but that's hard with homework.",
+        "Yes, I agree with you completely."
+      ],
+      "answer": 2,
+      "explanation": "I see your point, but... — muloyim e'tiroz bildirish usuli.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a photo you can't see clearly what a man is holding. Which sentence is most appropriate?",
+      "options": [
+        "He holds a bandage, I am totally sure.",
+        "He seems to be holding some kind of bandage.",
+        "He has held a bandage for an hour.",
+        "He is a bandage holding in his hand."
+      ],
+      "answer": 1,
+      "explanation": "seems to be + V-ing va some kind of — aniq ko'rinmagan narsani tasvirlash iboralari.",
+      "source": "Gateway B1, Unit 4 Speaking (mavzu nomi asosida)"
+    }
+  ]
+}

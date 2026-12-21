@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 606,
+  "topicName": "Final Formula Sheet, Desmos Cheatsheet & Error Prevention",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A right circular cone has a radius of 3 centimeters and a height of 8 centimeters. What is the volume of the cone, in cubic centimeters?",
+      "options": [
+        "72π",
+        "24π",
+        "48π",
+        "8π"
+      ],
+      "answer": 1,
+      "explanation": "V = (1/3)πr^2h = (1/3) · π · 9 · 8 = 24π; 1/3 ni unutish 72π beradi.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A sphere has a diameter of 6 inches. What is the volume of the sphere, in cubic inches?",
+      "options": [
+        "36π",
+        "288π",
+        "144π",
+        "27π"
+      ],
+      "answer": 0,
+      "explanation": "r = 3: V = (4/3)π · 27 = 36π; diametrni radius deb olish 288π beradi.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a 30°-60°-90° triangle, the hypotenuse has length 10. What is the length of the side opposite the 60° angle?",
+      "options": [
+        "5",
+        "10√3",
+        "5√3",
+        "5√2"
+      ],
+      "answer": 2,
+      "explanation": "Qisqa katet 10/2 = 5 (30° qarshisida); 60° qarshisidagi katet 5√3.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A sector of a circle has area 12π and a central angle of 60°. What is the length of the arc of the sector?",
+      "options": [
+        "4√2π",
+        "12π",
+        "6π",
+        "2√2π"
+      ],
+      "answer": 3,
+      "explanation": "Yuza = (60/360)πr² = 12π ⇒ r² = 72, r = 6√2; yoy = (1/6)·2π·6√2 = 2√2π.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression is equivalent to (x − 4)^2?",
+      "options": [
+        "x^2 − 8x + 16",
+        "x^2 − 16",
+        "x^2 + 16",
+        "x^2 − 4x + 16"
+      ],
+      "answer": 0,
+      "explanation": "(a − b)^2 = a^2 − 2ab + b^2: x^2 − 8x + 16; o'rta hadni tashlab yuborish — tipik xato.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A quantity decreased from 80 to 60. By what percent must 60 increase to return to 80?",
+      "options": [
+        "25%",
+        "20%",
+        "About 33.3%",
+        "40%"
+      ],
+      "answer": 2,
+      "explanation": "Foiz o'zgarish yangi asosga nisbatan: 20/60 ≈ 33.3%; 25% — 80 ga bo'lish xatosi.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following describes all solutions to the inequality −3x + 7 ≥ 22?",
+      "options": [
+        "x ≥ −5",
+        "x ≤ 5",
+        "x ≥ 5",
+        "x ≤ −5"
+      ],
+      "answer": 3,
+      "explanation": "−3x ≥ 15; manfiy songa bo'lganda belgi o'zgaradi: x ≤ −5.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A rectangular floor measures 4 meters by 5 meters. What is the area of the floor in square centimeters?",
+      "options": [
+        "2,000",
+        "200,000",
+        "20,000",
+        "2,000,000"
+      ],
+      "answer": 1,
+      "explanation": "20 m^2, 1 m^2 = 100 · 100 = 10 000 cm^2 ⇒ 200 000 cm^2; faqat 100 ga ko'paytirish xato.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many distinct real solutions does the equation 3x^2 − 4x + 2 = 0 have?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "D = b^2 − 4ac = 16 − 24 = −8 < 0 — haqiqiy yechim yo'q.",
+      "source": "College Panda Math, Formula Sheet"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A circle in the xy-plane has center (3, −4) and passes through the origin. Which equation represents the circle?",
+      "options": [
+        "(x + 3)^2 + (y − 4)^2 = 25",
+        "(x − 3)^2 + (y + 4)^2 = 5",
+        "(x − 3)^2 + (y − 4)^2 = 25",
+        "(x − 3)^2 + (y + 4)^2 = 25"
+      ],
+      "answer": 3,
+      "explanation": "r^2 = 3^2 + 4^2 = 25; markaz (h, k) bo'lsa (x − h)^2 + (y − k)^2, ya'ni y + 4.",
+      "source": "College Panda Math, Formula Sheet"
+    }
+  ]
+}

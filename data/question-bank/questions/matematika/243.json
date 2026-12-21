@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 243,
+  "topicName": "Aylanada burchaklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "O markazli aylanada A, B, C nuqtalar olingan va ichki chizilgan ∠ACB = 35°. OAB uchburchakning ∠OAB burchagini toping.",
+      "options": [
+        "35°",
+        "55°",
+        "70°",
+        "110°"
+      ],
+      "answer": 1,
+      "explanation": "∠AOB = 2·35° = 70°; OAB teng yonli (OA = OB), shuning uchun ∠OAB = (180° − 70°)/2 = 55°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "AB — aylana diametri, C nuqta aylanada yotadi va ∠CAB = 28°. ∠ABC ni toping.",
+      "options": [
+        "28°",
+        "56°",
+        "72°",
+        "62°"
+      ],
+      "answer": 3,
+      "explanation": "Diametrga tiralgan ∠ACB = 90°, demak ∠ABC = 90° − 28° = 62°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylana uchta nuqta bilan uzunliklari 3 : 4 : 5 nisbatdagi yoylarga bo'lingan. Shu nuqtalar uchburchakning uchlari bo'lsa, uning eng katta burchagini toping.",
+      "options": [
+        "75°",
+        "150°",
+        "60°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "Yoylar 90°, 120°, 150°; eng katta burchak 150° li yoyga tiralgan: 150°/2 = 75°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylananing ikki vatari ichki nuqtada kesishadi. Vatarlar hosil qilgan burchaklardan birining va unga vertikal burchakning tomonlari orasida joylashgan yoylar 80° va 130°. Shu burchakni toping.",
+      "options": [
+        "25°",
+        "50°",
+        "105°",
+        "130°"
+      ],
+      "answer": 2,
+      "explanation": "Vatarlar orasidagi burchak tiralgan yoylar yarim yig'indisiga teng: (80° + 130°)/2 = 105°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanadan tashqaridagi nuqtadan ikki kesuvchi o'tkazilgan. Ular orasidagi burchak ichida yotgan yoylar 140° va 40°. Kesuvchilar orasidagi burchakni toping.",
+      "options": [
+        "90°",
+        "100°",
+        "70°",
+        "50°"
+      ],
+      "answer": 3,
+      "explanation": "Tashqi nuqtadagi burchak yoylar ayirmasining yarmiga teng: (140° − 40°)/2 = 50°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylanaga A nuqtada urinma o'tkazilgan, AB — vatar. Urinma va vatar orasidagi o'tkir burchak 70° ga teng. Aylana markazi O bo'lsa, ∠OBA ni toping.",
+      "options": [
+        "35°",
+        "20°",
+        "70°",
+        "40°"
+      ],
+      "answer": 1,
+      "explanation": "Urinma va vatar orasidagi burchak 70° ⇒ AB yoy 140° ⇒ ∠AOB = 140°; OAB teng yonli, ∠OBA = (180° − 140°)/2 = 20°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylanadan tashqaridagi P nuqtadan PA va PB urinmalar o'tkazilgan, ∠APB = 50°. Urinish nuqtalari orasidagi kichik AB yoyning gradus o'lchovini toping.",
+      "options": [
+        "50°",
+        "100°",
+        "130°",
+        "115°"
+      ],
+      "answer": 2,
+      "explanation": "OA ⟂ PA, OB ⟂ PB, shuning uchun ∠AOB = 360° − 90° − 90° − 50° = 130°; kichik yoy 130°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aylananing AB vatari radiusga teng. C nuqta AB katta yoyida yotadi. ∠ACB ni toping.",
+      "options": [
+        "30°",
+        "60°",
+        "150°",
+        "45°"
+      ],
+      "answer": 0,
+      "explanation": "OAB teng tomonli, ∠AOB = 60°; C katta yoyda bo'lgani uchun ∠ACB = 60°/2 = 30°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O — aylana markazi, ∠AOB = 100°. C nuqta kichik AB yoyida yotadi. ∠ACB ni toping.",
+      "options": [
+        "130°",
+        "50°",
+        "100°",
+        "80°"
+      ],
+      "answer": 0,
+      "explanation": "C kichik yoyda, shuning uchun ∠ACB katta yoyga tiraladi: (360° − 100°)/2 = 130°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "AB va CD vatarlar M nuqtada kesishadi, ∠AMC = 70°, AC yoy (M ga qarab turgan) 60°. BD yoyni toping.",
+      "options": [
+        "140°",
+        "40°",
+        "80°",
+        "130°"
+      ],
+      "answer": 2,
+      "explanation": "∠AMC = (AC + BD)/2 ⇒ BD = 2·70° − 60° = 80°.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

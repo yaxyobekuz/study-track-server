@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 55,
+  "topicName": "Chiziqli funksiya, uning grafigi va xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Grafigi (1; 3) va (3; 7) nuqtalardan o'tuvchi chiziqli funksiyani toping.",
+      "options": [
+        "y = 2x − 1",
+        "y = 4x − 1",
+        "y = x + 2",
+        "y = 2x + 1"
+      ],
+      "answer": 3,
+      "explanation": "k = (7 − 3)/(3 − 1) = 2; 3 = 2·1 + b ⇒ b = 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = −3x + 6 funksiya grafigi koordinata o'qlari bilan hosil qilgan uchburchakning yuzini toping.",
+      "options": [
+        "12",
+        "3",
+        "6",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "Ox bilan (2; 0), Oy bilan (0; 6) da kesishadi; yuz 1/2 · 2 · 6 = 6.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = 4x − 5 to'g'ri chiziqqa parallel va (2; 1) nuqtadan o'tuvchi to'g'ri chiziq tenglamasini toping.",
+      "options": [
+        "y = −4x + 9",
+        "y = 4x − 7",
+        "y = 4x + 7",
+        "y = 4x − 5"
+      ],
+      "answer": 1,
+      "explanation": "Parallel bo'lgani uchun k = 4; 1 = 4·2 + b ⇒ b = −7.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi nuqtalardan qaysi biri y = −2x + 5 funksiya grafigiga tegishli?",
+      "options": [
+        "(−1; 3)",
+        "(2; 2)",
+        "(3; −1)",
+        "(−2; 1)"
+      ],
+      "answer": 2,
+      "explanation": "x = 3 da y = −6 + 5 = −1. Boshqa nuqtalarda: x = −1 da 7, x = 2 da 1, x = −2 da 9.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "m ning qanday qiymatlarida y = (m − 3)x + 2 funksiya kamayuvchi bo'ladi?",
+      "options": [
+        "m < 3",
+        "m > 3",
+        "m < −3",
+        "m > 2"
+      ],
+      "answer": 0,
+      "explanation": "Chiziqli funksiya k < 0 da kamayadi: m − 3 < 0 ⇒ m < 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "y = 2x − 1 va y = −x + 5 funksiyalar grafiklarining kesishish nuqtasini toping.",
+      "options": [
+        "(3; 2)",
+        "(−2; −5)",
+        "(4; 7)",
+        "(2; 3)"
+      ],
+      "answer": 3,
+      "explanation": "2x − 1 = −x + 5 ⇒ 3x = 6 ⇒ x = 2, y = 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "f(x) = kx + b chiziqli funksiya uchun f(1) = 5 va f(3) = 11. f(−2) ni toping.",
+      "options": [
+        "−8",
+        "4",
+        "−4",
+        "−1"
+      ],
+      "answer": 2,
+      "explanation": "2k = 6 ⇒ k = 3, b = 2; f(−2) = −6 + 2 = −4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = kx + 4 (k < 0) to'g'ri chiziq koordinata o'qlari bilan yuzi 8 ga teng uchburchak hosil qiladi. k ni toping.",
+      "options": [
+        "−2",
+        "−1",
+        "−1/2",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "Kesishish nuqtalari (0; 4) va (−4/k; 0). Yuz 1/2 · 4 · 4/|k| = 8/|k| = 8 ⇒ |k| = 1, k = −1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ning qanday qiymatida y = (2a − 1)x + 3 va y = 5x − a to'g'ri chiziqlar parallel bo'ladi?",
+      "options": [
+        "2",
+        "3",
+        "−3",
+        "5/2"
+      ],
+      "answer": 1,
+      "explanation": "Burchak koeffitsiyentlari teng: 2a − 1 = 5 ⇒ a = 3; bunda ozod hadlar 3 va −3 har xil, chiziqlar ustma-ust tushmaydi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "y = kx + b funksiya grafigi faqat I, II va IV choraklardan o'tadi. k va b ning ishoralari qanday?",
+      "options": [
+        "k < 0, b > 0",
+        "k > 0, b > 0",
+        "k < 0, b < 0",
+        "k > 0, b < 0"
+      ],
+      "answer": 0,
+      "explanation": "b > 0 — grafik Oy ni musbat qismda kesadi; k < 0 — kamayuvchi, shuning uchun III chorakka tushmaydi.",
+      "source": "IDC 1"
+    }
+  ]
+}

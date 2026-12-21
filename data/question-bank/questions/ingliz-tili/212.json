@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 212,
+  "topicName": "Tinglash: Free-time activities (video); Talking about stress. | Exam success: Matching.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Matching. Speaker: 'I spend most evenings in my room with my guitar. I'm in a band with two friends and we practise on Saturdays.' Which activity matches this speaker?",
+      "options": [
+        "chatting online with friends",
+        "going to the cinema",
+        "playing a musical instrument",
+        "doing sport after school"
+      ],
+      "answer": 2,
+      "explanation": "Gitara va guruhda mashq qilish - musiqa asbobi chalish; boshqa faoliyatlar tilga olinmagan.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaker: 'I don't like team sports, but I go to the swimming pool three times a week on my own.' Which statement matches the speaker?",
+      "options": [
+        "She does a sport on her own.",
+        "She plays in a team at weekends.",
+        "She never does any exercise.",
+        "She goes swimming with her team."
+      ],
+      "answer": 0,
+      "explanation": "'On my own' - yolg'iz; u jamoaviy sportni yoqtirmaydi, lekin suzishga o'zi boradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaker: 'Before exams I can't sleep and I worry all the time.' What is the speaker's problem?",
+      "options": [
+        "He is bored at the weekend.",
+        "He doesn't like his teachers.",
+        "He has got too much free time.",
+        "He feels stressed about exams."
+      ],
+      "answer": 3,
+      "explanation": "Uxlay olmaslik va doim xavotirlanish imtihon oldidan stress belgilari.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaker: 'When I feel stressed, I put my phone away, go for a walk in the park and listen to the birds.' What advice is the speaker giving?",
+      "options": [
+        "Talk to a teacher about your problems.",
+        "Spend some time outside without technology.",
+        "Study late at night before an exam.",
+        "Play computer games at home to forget your problems."
+      ],
+      "answer": 1,
+      "explanation": "Telefonni qo'yib, parkda sayr qilish - texnologiyasiz tashqarida vaqt o'tkazish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a Matching listening task, what is the most useful thing to do BEFORE you listen?",
+      "options": [
+        "Write down the answers you think are most likely.",
+        "Read the options and underline the key words.",
+        "Try to translate every option into Uzbek.",
+        "Read only the first and the last option."
+      ],
+      "answer": 1,
+      "explanation": "Tinglashdan oldin variantlarni o'qib, kalit so'zlarni belgilash moslashtirishni osonlashtiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speaker: 'At weekends I usually ___ out with my friends in the shopping centre.' Which word completes the sentence?",
+      "options": [
+        "spend",
+        "make",
+        "keep",
+        "hang"
+      ],
+      "answer": 3,
+      "explanation": "'Hang out with friends' - do'stlar bilan vaqt o'tkazish; boshqa fe'llar 'out' bilan bu ma'noni bermaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker: 'People think I play computer games all day, but actually I prefer reading. I only play games when it rains.' Which option matches the speaker?",
+      "options": [
+        "Reading is the speaker's favourite activity.",
+        "The speaker plays computer games all day.",
+        "The speaker never plays computer games.",
+        "The speaker reads only on days when it rains."
+      ],
+      "answer": 0,
+      "explanation": "'Actually I prefer reading' - asosiy fikr; 'all day' boshqalarning fikri, o'yinni faqat yomg'irda o'ynaydi (never emas).",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker: 'I get stressed when I have too much homework, so I make a list and do one thing at a time.' Which description matches the speaker?",
+      "options": [
+        "He does all his homework at the same time.",
+        "He never gets stressed about homework.",
+        "He organises his tasks to feel less stressed.",
+        "He asks his friends to do his homework."
+      ],
+      "answer": 2,
+      "explanation": "Ro'yxat tuzib, ishlarni birma-bir bajarish - stressni kamaytirish uchun vazifalarni tartibga solish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker A: 'I go to the gym every day, but I don't enjoy it.' Speaker B: 'I don't go out much, but when I do, I love the cinema.' Which statement is true?",
+      "options": [
+        "Speaker B enjoys an activity he rarely does.",
+        "Speaker A loves going to the gym.",
+        "Speaker B goes to the cinema every day.",
+        "Both speakers do their activity every day."
+      ],
+      "answer": 0,
+      "explanation": "B kam chiqadi, lekin kinoni yaxshi ko'radi; A har kuni boradi, ammo zavqlanmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker: 'Stress isn't always bad. A little stress before a match helps me concentrate. But when I feel stressed for weeks, I talk to my mum.' What is the best summary?",
+      "options": [
+        "Stress is always bad, so you must always avoid it.",
+        "He never talks about stress with his family.",
+        "He feels stressed only before his exams.",
+        "A little stress helps, but long stress needs help."
+      ],
+      "answer": 3,
+      "explanation": "Spiker oz stress foydali, uzoq stressda esa onasi bilan gaplashishini aytadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 1"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 12,
+  "topicName": "Takrorlash: Leksikologiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ajratilgan so'z metafora asosida ko'chma ma'noda qo'llangan?",
+      "options": [
+        "Hovlining temir darvozasi ochildi.",
+        "Ustaxonada eski temir parchalari eritildi.",
+        "Sportchining temir irodasi uni g'alabaga yetakladi.",
+        "Bobom bozordan temir kurak sotib oldi."
+      ],
+      "answer": 2,
+      "explanation": "«Temir iroda» — mustahkamlik belgisidagi o'xshashlik asosida ko'chgan ma'no (metafora).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «yuz» so'zi qolganlaridan omonim sifatida farqlanadi?",
+      "options": [
+        "Kutubxonaga yuz kitob keltirildi.",
+        "Uning yuzi quyoshda qoraygan.",
+        "Qizcha yuzini muzdek sovuq suvda yuvdi.",
+        "Yuzidan nur yog'ilib turardi."
+      ],
+      "answer": 0,
+      "explanation": "Birinchi gapda «yuz» — son (100), qolganlarida — chehra; ma'nolari bog'lanmagan, demak omonim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda paronim noto'g'ri qo'llangan?",
+      "options": [
+        "Bemorning holi kechadan beri og'ir edi.",
+        "Yuzidagi xoli o'ziga yarashgan.",
+        "Holingiz qalay, sog'misiz?",
+        "Uning yuzida kichkina hol bor edi."
+      ],
+      "answer": 3,
+      "explanation": "Yuzdagi belgi «xol» deb yoziladi; «hol» — ahvol ma'nosida. Talaffuzi yaqin so'zlar adashtirilgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda sinonimlar qatoriga antonim aralashgan?",
+      "options": [
+        "katta, ulkan, bahaybat, azim",
+        "aqlli, dono, nodon, zukko",
+        "tez, chaqqon, ildam, jadal",
+        "sokin, osuda, tinch, jimjit"
+      ],
+      "answer": 1,
+      "explanation": "«Nodon» — aqlli so'zining zid ma'nolisi; qolgan qatorlardagi so'zlar ma'nodosh.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikda birinchi so'z eskirgan so'z, ikkinchisi neologizm?",
+      "options": [
+        "smartfon — lashkar",
+        "lashkar — smartfon",
+        "qo'shin — bitik",
+        "xat — bloger"
+      ],
+      "answer": 1,
+      "explanation": "Lashkar — eskirgan so'z, smartfon — yangi so'z; «qo'shin», «xat» hozirgi faol so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «yo'l» so'zi o'zining bosh (asl) ma'nosida qo'llangan?",
+      "options": [
+        "Bu masalani hal qilishning yo'lini topdik.",
+        "Ustoz bizga ilm yo'lini ko'rsatdi.",
+        "Uning hayot yo'li oson bo'lmagan.",
+        "Maktabga boradigan yo'l asfaltlandi."
+      ],
+      "answer": 3,
+      "explanation": "Bosh ma'no — yurish uchun mo'ljallangan joy; qolgan gaplarda «usul», «soha», «taqdir» kabi ko'chma ma'nolar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Leksikologiyaga oid qaysi fikr NOTO'G'RI?",
+      "options": [
+        "Metonimiyada ma'no o'xshashlik asosida ko'chadi.",
+        "Juft so'z qismlari ma'nodosh yoki zid ma'noli bo'ladi.",
+        "Arxaizm — hozir ham bor narsaning eskirgan nomi.",
+        "Paronimlar talaffuzi yaqin, ma'nosi har xil so'zlar."
+      ],
+      "answer": 0,
+      "explanation": "O'xshashlik asosida ko'chish — metafora; metonimiya aloqadorlik (yaqinlik) asosida yuz beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Tog'ning belidan o'tdik» va «Zal qarsak chaldi» gaplaridagi ko'chim turlari to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "birinchisida metonimiya, ikkinchisida metafora",
+        "birinchisida sinekdoxa, ikkinchisida metafora",
+        "birinchisida metafora, ikkinchisida metonimiya",
+        "birinchisida metafora, ikkinchisida sinekdoxa"
+      ],
+      "answer": 2,
+      "explanation": "«Tog' beli» — joylashuv o'xshashligi (metafora); «zal» o'rnida undagi odamlar — aloqadorlik (metonimiya).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda ibora va uning ma'nosi to'g'ri berilgan?",
+      "options": [
+        "ko'zi ochildi — uyqudan uyg'onib, o'rnidan turdi",
+        "boshi qotdi — boshi qattiq og'riy boshladi",
+        "tili qisiq — tili og'rib qolgani uchun gapira olmaydi",
+        "qosh qo'yaman deb ko'z chiqardi — tuzatay deb buzdi"
+      ],
+      "answer": 3,
+      "explanation": "Iboralar ko'chma, yaxlit ma'noga ega: «ko'zi ochildi» — haqiqatni angladi, «boshi qotdi» — nima qilishni bilmay qoldi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Ota-onam bog'bon bilan birga kungaboqarlarni sug'ordi» gapida tuzilishiga ko'ra qaysi turdagi so'z YO'Q?",
+      "options": [
+        "takroriy so'z",
+        "juft so'z",
+        "qo'shma so'z",
+        "sodda yasama so'z"
+      ],
+      "answer": 0,
+      "explanation": "Ota-onam — juft, kungaboqarlarni — qo'shma, bog'bon — sodda yasama (bog' + -bon), sug'ordi — sodda; takroriy so'z qatnashmagan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

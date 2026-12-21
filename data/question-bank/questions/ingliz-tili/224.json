@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 224,
+  "topicName": "The world around you: Making your house green.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to save electricity at home?",
+      "options": [
+        "Leave the fridge door open to cool the kitchen.",
+        "Charge your phone all night, every night.",
+        "Keep the TV on standby when you go out.",
+        "Turn off the lights when you leave a room."
+      ],
+      "answer": 3,
+      "explanation": "Bo'sh xonada chiroqni o'chirish elektrni tejaydi; qolganlari energiyani isrof qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What does 'recycle' mean?",
+      "options": [
+        "to throw all your rubbish into one bin",
+        "to treat used things so they can be used again",
+        "to buy new things as often as possible",
+        "to burn old paper and boxes in the garden at home"
+      ],
+      "answer": 1,
+      "explanation": "Recycle - ishlatilgan narsalarni qayta ishlash, ulardan yana foydalanish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your family wants to use less water. Which idea is best?",
+      "options": [
+        "Wash the car every day.",
+        "Have a long bath every evening.",
+        "Turn off the tap while you brush your teeth.",
+        "Water the garden every day at midday in summer."
+      ],
+      "answer": 2,
+      "explanation": "Tish yuvayotganda jo'mrakni yopish suvni tejaydi; qolganlari ko'p suv sarflaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Energy-saving light bulbs are greener because they...",
+      "options": [
+        "use less electricity and last longer",
+        "make the room much warmer",
+        "are always cheaper to buy",
+        "use more electricity but are brighter"
+      ],
+      "answer": 0,
+      "explanation": "Energiya tejovchi lampalar kam elektr sarflaydi va uzoq xizmat qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these can you put in a compost bin?",
+      "options": [
+        "potato peel",
+        "plastic bottles",
+        "old batteries",
+        "glass jars"
+      ],
+      "answer": 0,
+      "explanation": "Kompostga faqat organik chiqindilar (meva-sabzavot po'chog'i) solinadi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the main purpose of solar panels on a roof?",
+      "options": [
+        "to keep the rain out of the attic",
+        "to heat the garden in winter",
+        "to make electricity from sunlight",
+        "to collect rainwater for plants"
+      ],
+      "answer": 2,
+      "explanation": "Quyosh panellari quyosh nuridan elektr energiyasi ishlab chiqaradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is an example of REUSING, not recycling?",
+      "options": [
+        "putting a glass jar in the recycling bin",
+        "using an old jar to keep pencils in",
+        "taking old newspapers to a recycling centre",
+        "sorting plastic bottles into a special bin"
+      ],
+      "answer": 1,
+      "explanation": "Reuse - narsani o'zgartirmay qayta ishlatish; qolganlari qayta ishlashga (recycling) yuborish.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A family's electricity bill is very high in winter. Which change helps most WITHOUT buying anything new?",
+      "options": [
+        "Buy a bigger fridge for the kitchen.",
+        "Turn up the heating and open the windows.",
+        "Put solar panels on the roof.",
+        "Close windows and doors and wear warmer clothes."
+      ],
+      "answer": 3,
+      "explanation": "Issiqlikni ushlab qolish va issiq kiyinish bepul; panel va muzlatgich sotib olishni talab qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement is NOT true?",
+      "options": [
+        "Short showers use less water than baths.",
+        "Turning off the TV at the wall uses more energy than standby.",
+        "Washing clothes at 30°C uses less energy than at 60°C.",
+        "Recycling paper means fewer trees are cut down."
+      ],
+      "answer": 1,
+      "explanation": "Rozetkadan o'chirilgan TV umuman energiya sarflamaydi, standby esa sarflaydi - shuning uchun bu gap noto'g'ri.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A tip says: 'Only use the washing machine with a full load.' Why is this green?",
+      "options": [
+        "Full loads make clothes cleaner than small loads.",
+        "The machine uses no electricity when it's full.",
+        "You use the machine less often, so you save water and energy.",
+        "It's the only way to wash clothes at low temperatures."
+      ],
+      "answer": 2,
+      "explanation": "To'liq yuklash mashinani kamroq ishlatishga olib keladi - suv va energiya tejaladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

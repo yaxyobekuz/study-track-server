@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 78,
+  "topicName": "Yuklamalar: so'roq, taajjub, kuchaytiruv",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'roq yuklamasi qatnashgan?",
+      "options": [
+        "Siz ertaga kelasizmi?",
+        "Tezroq yur-da!",
+        "Axir men aytgan edim.",
+        "Men-ku tayyorman."
+      ],
+      "answer": 0,
+      "explanation": "«-mi» — so'roq yuklamasi; -ku, axir, -da — kuchaytiruv yuklamalari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «-chi» yuklamasi so'roq ma'nosini ifodalagan?",
+      "options": [
+        "Men tayyorman, sen-chi?",
+        "Kel-chi, birga ishlaymiz.",
+        "Bir o'ylab ko'r-chi!",
+        "Qani, o'qib ber-chi."
+      ],
+      "answer": 0,
+      "explanation": "«Sen-chi?» — «sen tayyormisan?» ma'nosidagi so'roq; buyruq fe'llaridagi «-chi» so'roq emas, undash-kuchaytirish ma'nosini beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda yuklamalar imlo qoidasiga mos yozilgan?",
+      "options": [
+        "Kelasanmi? Senchi? Men-ku bilaman.",
+        "Kelasan-mi? Sen-chi? Menku bilaman.",
+        "Kelasanmi? Sen-chi? Men-ku bilaman.",
+        "Kelasan-mi? Senchi? Menku bilaman."
+      ],
+      "answer": 2,
+      "explanation": "«-mi» qo'shib yoziladi, «-chi», «-ku» yuklamalari chiziqcha bilan yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kuchaytiruv yuklamasi qatnashgan?",
+      "options": [
+        "Bu ishni bilmaysan.",
+        "Bu ishni o'zing-ku bilasan.",
+        "Bu ishni sen bilasan.",
+        "Bu ishni bilasanmi?"
+      ],
+      "answer": 1,
+      "explanation": "«-ku» — kuchaytiruv (ta'kid) yuklamasi; «-mi» — so'roq, «-ma» esa fe'lning bo'lishsizlik qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'roq-taajjub yuklamasi «-a» qo'llangan?",
+      "options": [
+        "Bugun kun go'zalmi?",
+        "Qanday go'zal kun-a!",
+        "Qanday go'zal kun edi.",
+        "Kun-ku go'zal edi."
+      ],
+      "answer": 1,
+      "explanation": "«Kun-a!» — «-a» yuklamasi hayrat, taajjub ma'nosini beradi; «-mi» — so'roq, «-ku» — kuchaytiruv.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yuklamalarning boshqa yordamchi so'zlardan farqi nimada?",
+      "options": [
+        "So'z yoki gapga qo'shimcha ma'no (so'roq, ta'kid, taajjub) qo'shadi",
+        "Gapda mustaqil bo'lak vazifasini bajaradi",
+        "Gaplarni teng huquqli qilib bog'laydi",
+        "So'zlarni bir-biriga tobe qilib bog'laydi"
+      ],
+      "answer": 0,
+      "explanation": "Yuklama so'zlarni bog'lamaydi, balki so'z yoki gapga qo'shimcha ma'no tusi beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda «ham» kuchaytiruv yuklamasi vazifasida kelgan?",
+      "options": [
+        "Choy ham, non ham tayyor.",
+        "U bir og'iz ham gapirmadi.",
+        "Ota ham, ona ham rozi bo'ldi.",
+        "Kitob ham, daftar ham oldim."
+      ],
+      "answer": 1,
+      "explanation": "«Bir og'iz ham» — inkorni kuchaytiradi, yuklama; qolganlarida takroriy «ham...ham» uyushiq bo'laklarni bog'lovchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda «-da» yuklama vazifasida kelgan?",
+      "options": [
+        "Bog'da gullar ochildi.",
+        "Biz maktabda o'qiymiz.",
+        "Tezroq yur-da, kech qolamiz!",
+        "Kitob stolda turibdi."
+      ],
+      "answer": 2,
+      "explanation": "«Yur-da» — undash, kuchaytirish ma'nosidagi yuklama (chiziqcha bilan yoziladi); boshqa gaplarda «-da» o'rin-payt kelishigi qo'shimchasi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Sen-chi, bormaysanmi?» gapida nechta yuklama qatnashgan?",
+      "options": [
+        "1 ta",
+        "4 ta",
+        "3 ta",
+        "2 ta"
+      ],
+      "answer": 3,
+      "explanation": "Yuklamalar: «-chi» va «-mi»; «bormaysan» dagi «-ma» — fe'lning bo'lishsizlik qo'shimchasi, yuklama emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Men senga aytgan edim-ku!» gapida «-ku» yuklamasi qanday ma'no bergan?",
+      "options": [
+        "So'roq ma'nosini",
+        "Gumon ma'nosini",
+        "Inkor ma'nosini",
+        "Fikrni ta'kidlab, eslatish ma'nosini"
+      ],
+      "answer": 3,
+      "explanation": "«-ku» kuchaytiruv yuklamasi: aytilgan narsani ta'kidlab, eslatadi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

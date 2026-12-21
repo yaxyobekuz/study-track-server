@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 155,
+  "topicName": "Ogahiy va Muqimiy",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ogahiy qaysi davrda va qaysi adabiy muhitda ijod qilgan?",
+      "options": [
+        "XIX asr, Xiva (Xorazm) adabiy muhiti",
+        "XIX asr, Qo'qon (Farg'ona) adabiy muhiti",
+        "XV asr, Hirot adabiy muhiti",
+        "XVII asr, Buxoro adabiy muhiti"
+      ],
+      "answer": 0,
+      "explanation": "Muhammadrizo Ogahiy (1809–1874) Xorazmda, Xiva xonligida yashab ijod qilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ogahiyning tog'asi va ustozi bo'lgan, \"Firdavs ul-iqbol\" tarixiy asarini Ogahiy davom ettirgan shoir-tarixchi kim?",
+      "options": [
+        "Muhammad Rahimxon Feruz",
+        "Shermuhammad Munis",
+        "Komil Xorazmiy",
+        "Zahiriddin Bobur"
+      ],
+      "answer": 1,
+      "explanation": "Munis Ogahiyning tog'asi bo'lib, uning tugallanmay qolgan \"Firdavs ul-iqbol\"ini Ogahiy davom ettirgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ogahiy fors tilidan o'zbek tiliga tarjima qilgan asarlar to'g'ri berilgan qatorni toping.",
+      "options": [
+        "Sa'diyning \"Guliston\"i, Kaykovusning \"Qobusnoma\"si, Jomiyning \"Yusuf va Zulayxo\"si",
+        "Navoiyning \"Xamsa\"si, Boburning \"Boburnoma\"si, Yassaviyning \"Devoni hikmat\" to'plami",
+        "Lutfiyning \"Gul va Navro'z\"i, Navoiyning \"Lison ut-tayr\"i, Boburning \"Mubayyin\"i",
+        "Mashrabning g'azallari, Muqimiyning hajviyalari, Furqatning she'rlari"
+      ],
+      "answer": 0,
+      "explanation": "Ogahiy forsiy klassikadan \"Guliston\", \"Qobusnoma\", \"Yusuf va Zulayxo\" kabi asarlarni tarjima qilgan; qolganlari asli turkiy asarlar.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ogahiyning lirik she'rlari jamlangan devoni qanday nomlanadi?",
+      "options": [
+        "Xazoyin ul-maoniy",
+        "Devoni hikmat",
+        "Ta'viz ul-oshiqin",
+        "Majolis un-nafois"
+      ],
+      "answer": 2,
+      "explanation": "Ogahiy devoni \"Ta'viz ul-oshiqin\" (\"Oshiqlar tumori\") deb ataladi; \"Xazoyin ul-maoniy\" — Navoiyniki.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muhammad Aminxo'ja Muqimiy qaysi shaharda yashab ijod qilgan va nimasi bilan ayniqsa mashhur?",
+      "options": [
+        "Xivada; tarixiy asarlari va forsiydan tarjimalari bilan",
+        "Qo'qonda; hajviy she'rlari va \"Sayohatnoma\"si bilan",
+        "Namanganda; tasavvufiy g'azallari va qalandarona hayoti bilan",
+        "Andijonda; nasriy memuar asari va ruboiylari bilan"
+      ],
+      "answer": 1,
+      "explanation": "Muqimiy (1850–1903) Qo'qonda yashagan; hajviyalari va \"Sayohatnoma\"si bilan mashhur. Xiva — Ogahiy, Namangan — Mashrab.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muqimiyning \"Tanobchilar\" hajviyasida nima fosh etiladi?",
+      "options": [
+        "Masjiddagi riyokor zohidlarning ikkiyuzlamachiligi va ochko'zligi",
+        "Bozordagi savdogarlarning narx-navoni sun'iy oshirishi",
+        "Shoirlarning bir-birining she'rini o'g'irlashi",
+        "Yer o'lchovchi amaldorlar poraxo'rligi va dehqonlarga zulmi"
+      ],
+      "answer": 3,
+      "explanation": "Tanobchilar — yer o'lchab soliq belgilovchi amaldorlar; Muqimiy ularning poraxo'rligi va dehqonga zulmini kulgi ostiga oladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muqimiyning \"Sayohatnoma\" asari haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Bobur hayoti va yurishlariga bag'ishlangan nasriy tarixiy asar",
+        "Hindistonga qilingan safar haqida forsiy tilda yozilgan kundalik",
+        "Shoir safarda ko'rgan qishloq va yo'llarni hazil-mutoyiba bilan tasvirlagan she'riy asar",
+        "Shoirning haj safari haqida yozilgan diniy-ta'limiy risola"
+      ],
+      "answer": 2,
+      "explanation": "\"Sayohatnoma\" — Muqimiyning Farg'ona vodiysi bo'ylab safari taassurotlari, kishilar va joylarning yumoristik tasviri bilan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muqimiy hajviyalarining asosiy tanqid ob'ekti kimlar?",
+      "options": [
+        "Qadimgi afsonaviy shohlar, devlar va pari obrazlari",
+        "Ilohiy ishqdan yuz o'girgan dunyoparast oshiqlar",
+        "Mumtoz she'r qoidalarini buzgan yosh shoirlar",
+        "Poraxo'r amaldorlar, ochko'z boylar va adolatsiz qozilar"
+      ],
+      "answer": 3,
+      "explanation": "Muqimiy XIX asr oxiri ijtimoiy hayotidagi poraxo'rlik, zulm va adolatsizlikni hajv qilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ogahiy va Muqimiyning ikkalasiga ham tegishli fikrni aniqlang.",
+      "options": [
+        "Ikkalasi ham Xiva xonlari saroyida mirob lavozimida xizmat qilgan",
+        "Ikkalasi XIX asrda yashab, ijodida o'z davrining ijtimoiy hayotini aks ettirgan",
+        "Ikkalasi ham Qo'qon adabiy muhitida Furqat bilan birga ijod qilgan",
+        "Ikkalasi ham faqat fors tilida tarixiy asarlar yozgan tarixchi"
+      ],
+      "answer": 1,
+      "explanation": "Ogahiy (Xiva) va Muqimiy (Qo'qon) — XIX asr shoirlari; mirob Ogahiy, Furqat bilan muhit esa Muqimiyga xos.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi tarixiy asarlardan qaysi biri Ogahiy qalamiga mansub?",
+      "options": [
+        "Riyoz ud-davla",
+        "Shajarai turk",
+        "Tarixi Rashidiy",
+        "Boburnoma"
+      ],
+      "answer": 0,
+      "explanation": "\"Riyoz ud-davla\" Ogahiyning Xiva xonligi tarixiga oid asari; \"Shajarai turk\" — Abulg'ozi, \"Tarixi Rashidiy\" — Mirzo Haydar asari.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

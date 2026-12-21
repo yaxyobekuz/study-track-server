@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 385,
+  "topicName": "Tenglama va tengsizlik",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "2x² − 7x + 3 = 0 tenglama ildizlari kvadratlarining yig'indisini toping.",
+      "options": [
+        "49/4",
+        "25/4",
+        "37/4",
+        "13/4"
+      ],
+      "answer": 2,
+      "explanation": "Viyet: x₁ + x₂ = 7/2, x₁x₂ = 3/2; x₁² + x₂² = 49/4 − 3 = 37/4.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tengsizlikni yeching: (x − 3)/(x + 2) ≤ 0",
+      "options": [
+        "[−2; 3]",
+        "(−2; 3)",
+        "[−2; 3)",
+        "(−2; 3]"
+      ],
+      "answer": 3,
+      "explanation": "Oraliqlar usuli: ifoda (−2; 3] da manfiy yoki nol; x = −2 maxrajni nolga aylantiradi, x = 3 esa kiradi.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "|2x − 5| = 7 tenglama ildizlarining yig'indisini toping.",
+      "options": [
+        "5",
+        "6",
+        "−1",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "2x − 5 = 7 dan x = 6, 2x − 5 = −7 dan x = −1; yig'indi 5.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x² − 5x − 6 < 0 tengsizlikning nechta butun yechimi bor?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "x² − 5x − 6 = (x − 6)(x + 1) < 0 dan −1 < x < 6; butun yechimlar 0, 1, 2, 3, 4, 5 — 6 ta.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Sistemani yeching va x + y ni toping: 2x + 3y = 13, 3x − y = 3.",
+      "options": [
+        "6",
+        "1",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Ikkinchi tenglamadan y = 3x − 3; 2x + 9x − 9 = 13 dan x = 2, y = 3; x + y = 5.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x⁴ − 5x² + 4 = 0 tenglamaning musbat ildizlari yig'indisini toping.",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "x² = t: t² − 5t + 4 = 0 dan t = 1, t = 4; musbat ildizlar 1 va 2, yig'indi 3.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tenglamani yeching: √(x + 3) = x − 3",
+      "options": [
+        "{1}",
+        "{1; 6}",
+        "{6}",
+        "{3}"
+      ],
+      "answer": 2,
+      "explanation": "Kvadratga oshirsak x² − 7x + 6 = 0, x = 1 yoki x = 6; x − 3 ≥ 0 sharti bo'yicha faqat x = 6.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: (x² − 4)/(x − 1) ≥ 0",
+      "options": [
+        "[−2; 1) ∪ [2; +∞)",
+        "[−2; 1] ∪ [2; +∞)",
+        "(−∞; −2] ∪ (1; 2]",
+        "[−2; 2]"
+      ],
+      "answer": 0,
+      "explanation": "Nollar −2 va 2, maxraj noli 1; oraliqlar usulida ishora: [−2; 1) va [2; +∞) da ifoda ≥ 0, x = 1 chiqariladi.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a ning qanday qiymatlarida x² − 2ax + a + 6 = 0 tenglama yagona ildizga ega? Shu qiymatlar yig'indisini toping.",
+      "options": [
+        "−1",
+        "6",
+        "−6",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "D/4 = a² − a − 6 = 0 dan a = 3 yoki a = −2; yig'indi 1.",
+      "source": "IDC MS"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tengsizlikni yeching: |x − 1| + |x + 2| ≤ 5",
+      "options": [
+        "[−2; 1]",
+        "[−3; 2]",
+        "(−3; 2)",
+        "[−4; 3]"
+      ],
+      "answer": 1,
+      "explanation": "x ≥ 1 da 2x + 1 ≤ 5 → x ≤ 2; x ≤ −2 da −2x − 1 ≤ 5 → x ≥ −3; −2 < x < 1 da 3 ≤ 5 doim. Javob [−3; 2].",
+      "source": "IDC MS"
+    }
+  ]
+}

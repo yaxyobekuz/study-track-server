@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 273,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Food and drink; Containers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I'd like a ___ of honey, please.",
+      "options": [
+        "jar",
+        "can",
+        "carton",
+        "packet"
+      ],
+      "answer": 0,
+      "explanation": "Asal shisha bankada sotiladi: a jar of honey.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I bought a ___ of crisps for the trip.",
+      "options": [
+        "jar",
+        "packet",
+        "bottle",
+        "carton"
+      ],
+      "answer": 1,
+      "explanation": "Chips paketda bo'ladi: a packet of crisps.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Milk and juice are often sold in a box made of thick paper. It's a ___.",
+      "options": [
+        "jar",
+        "tin",
+        "carton",
+        "can"
+      ],
+      "answer": 2,
+      "explanation": "carton - qalin qog'ozdan qilingan quti (sut, sharbat).",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is NOT a vegetable?",
+      "options": [
+        "carrot",
+        "onion",
+        "cabbage",
+        "lamb"
+      ],
+      "answer": 3,
+      "explanation": "lamb - qo'y go'shti; qolganlari sabzavot.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A small metal container for cola or lemonade is a ___.",
+      "options": [
+        "jar",
+        "carton",
+        "can",
+        "bowl"
+      ],
+      "answer": 2,
+      "explanation": "Gazli ichimlik metall bankada: a can of cola.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which food is a dairy product?",
+      "options": [
+        "beef",
+        "rice",
+        "apple",
+        "cheese"
+      ],
+      "answer": 3,
+      "explanation": "Sut mahsulotlari (dairy): cheese, milk, yoghurt.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is NOT correct?",
+      "options": [
+        "a carton of bread",
+        "a bottle of water",
+        "a packet of biscuits",
+        "a jar of jam"
+      ],
+      "answer": 0,
+      "explanation": "Non kartonda bo'lmaydi (a loaf of bread); qolganlari to'g'ri birikmalar.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair is correct?",
+      "options": [
+        "a glass of cereal / a bowl of juice",
+        "a bowl of cereal / a glass of juice",
+        "a packet of juice / a bottle of cereal",
+        "a jar of juice / a tin of cereal"
+      ],
+      "answer": 1,
+      "explanation": "Yorma (cereal) kosada, sharbat stakanda bo'ladi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your list says: water, sardines, chocolates. Which shopping list is correct?",
+      "options": [
+        "a tin of water, a box of sardines, a bottle of chocolates",
+        "a box of water, a bottle of sardines, a tin of chocolates",
+        "a bottle of water, a carton of sardines, a tin of chocolates",
+        "a bottle of water, a tin of sardines, a box of chocolates"
+      ],
+      "answer": 3,
+      "explanation": "Suv - shishada, sardina - konserva bankada, konfet - qutida.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I always have a ___ of tea in the morning and a ___ of water with lunch.\"",
+      "options": [
+        "bowl / packet",
+        "jar / carton",
+        "cup / glass",
+        "tin / bowl"
+      ],
+      "answer": 2,
+      "explanation": "Choy chashkada (cup), suv stakanda (glass) ichiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

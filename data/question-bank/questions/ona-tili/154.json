@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 154,
+  "topicName": "Mashrab",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Boborahim Mashrab qaysi shaharda tug'ilgan va qayerda qatl etilgan?",
+      "options": [
+        "Qo'qonda tug'ilib, Buxoroda qatl etilgan",
+        "Namanganda tug'ilib, Qashg'arda qatl etilgan",
+        "Namanganda tug'ilib, Balxda qatl etilgan",
+        "Andijonda tug'ilib, Balxda qatl etilgan"
+      ],
+      "answer": 2,
+      "explanation": "Mashrab Namanganda tug'ilgan, 1711-yil Balx hokimi buyrug'i bilan qatl etilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mashrab Qashg'arga borib kimga murid tushgan?",
+      "options": [
+        "Ofoq xojaga",
+        "Mulla Bozor Oxundga",
+        "Xoja Ahrorga",
+        "Bahouddin Naqshbandga"
+      ],
+      "answer": 0,
+      "explanation": "Namanganda Mulla Bozor Oxunddan ta'lim olgan Mashrab keyin Qashg'arga borib, Ofoq xojaning muridi bo'lgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mashrab yashagan davr to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "XII asrning birinchi yarmi — XIII asr boshi",
+        "XVII asr ikkinchi yarmi — XVIII asr boshi",
+        "XV asrning ikkinchi yarmi — XVI asr boshi",
+        "XIX asrning oxiri — XX asr boshi"
+      ],
+      "answer": 1,
+      "explanation": "Mashrab XVII asr o'rtalarida tug'ilib, 1711-yilda vafot etgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mashrab she'riyatining asosiy mavzulari qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Hukmdorlarni madh etish va saroy bazmlarini tasvirlash",
+        "Tabiat manzaralari va fasllar almashinuvining tasviri",
+        "Ilohiy ishq, riyokor zohid va shayxlarni fosh etish, erkinlik ruhi",
+        "Tarixiy janglar va sarkardalar qahramonligini kuylash"
+      ],
+      "answer": 2,
+      "explanation": "Mashrab lirikasida ishqi ilohiy kuylanadi, ikkiyuzlamachi ruhoniylar tanqid qilinadi, ozodlik ruhi ustun.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qissai Mashrab\" haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Mashrabning o'zi yozgan, aruz vazni qoidalarini tushuntiruvchi risola",
+        "Mashrab Balx hokimiga atab yozgan madhiyalardan iborat to'plam",
+        "Mashrab umrining oxirida shogirdlariga qoldirgan vasiyatnomasi",
+        "Shoir hayoti haqida xalq orasida tarqalib, keyin yozib olingan qissa"
+      ],
+      "answer": 3,
+      "explanation": "\"Qissai Mashrab\" — shoir vafotidan so'ng uning hayoti va sarguzashtlari asosida yuzaga kelgan xalq kitobi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mashrab she'rlarida \"zohid\" obrazi qanday talqin etiladi?",
+      "options": [
+        "Shoir ergashadigan ideal ustoz, ma'naviy rahnamo va ibrat namunasi",
+        "Tashqi taqvo niqobi ostida riyokorlikni yashiruvchi, tanqid ob'ekti",
+        "Ilohiy ishqning eng yuksak, pok va beg'ubor timsoli sifatida",
+        "Oshiqqa yordam beruvchi mahbubaning sodiq do'sti"
+      ],
+      "answer": 1,
+      "explanation": "Mashrab zohidni ishqdan bebahra, faqat tashqi ibodat bilan maqtanuvchi riyokor sifatida fosh etadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mashrab Balx hokimi Mahmudbek Qatag'on buyrug'i bilan qatl etilgan. Manbalarda bunga qanday sabab ko'rsatiladi?",
+      "options": [
+        "Erkin fikrlari va riyokor ruhoniylarni fosh etgani uchun dinsizlikda ayblangan",
+        "Hokimga qarshi qo'zg'olon ko'targan qo'shinga boshchilik qilgan",
+        "Hokim xazinasidan oltin o'g'irlagani sud tomonidan isbotlangan",
+        "Hokimning saroyida vazirlik lavozimini egallashni talab qilgan"
+      ],
+      "answer": 0,
+      "explanation": "Mashrabning erkin, isyonkor so'zlari ruhoniylar va hokim g'azabiga sabab bo'lib, u kufrda ayblanib qatl etilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mashrab tasavvufiy lirikasidagi \"fano\" tushunchasi nimani anglatadi?",
+      "options": [
+        "Dunyo boyliklarini ko'paytirib, mol-mulkka ega bo'lishga intilish",
+        "Oshiqning nafsi va o'zligidan kechib, ilohiy haqiqatda yo'qolishi",
+        "Hukmdor amriga so'zsiz bo'ysunib, uning xizmatida bo'lish",
+        "She'rning barcha baytlarida bitta qofiyani saqlash qoidasi"
+      ],
+      "answer": 1,
+      "explanation": "Tasavvufda fano — solikning o'z \"men\"idan kechib, Haqqa yetishi; Mashrab bu holatni ishq orqali kuylaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ahmad Yassaviy va Mashrab ijodini qiyoslaganda qaysi fikr to'g'ri bo'ladi?",
+      "options": [
+        "Ikkalasi tasavvufni kuylagan; Yassaviy barmoqda hikmatlar, Mashrab aruzda g'azallar yaratgan",
+        "Ikkalasi XVII asrda yashab, Namanganda bir-biriga ustoz-shogird bo'lgan",
+        "Yassaviy saroy shoiri, Mashrab esa saroy tarixchisi va solnomachisi bo'lgan",
+        "Ikkalasi ham faqat fors tilida ijod qilib, turkiy tilda asar yozmagan"
+      ],
+      "answer": 0,
+      "explanation": "Ikkala shoir ham tasavvufiy g'oyalarni ilgari surgan; Yassaviy (XII asr) barmoqdagi hikmatlar, Mashrab aruzdagi g'azallar muallifi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mashrabga berilgan \"Devonai Mashrab\" laqabidagi \"devona\" so'zi tasavvufiy ma'noda nimani anglatadi?",
+      "options": [
+        "Aqli zaif, savodsiz va atrofdagi hech narsadan xabarsiz odam",
+        "Saroydan haydalgan, mansabini butunlay yo'qotgan sobiq amaldor",
+        "Ko'p yurtlarni kezib savdo qilgan boy karvonboshi",
+        "Ilohiy ishqda o'zini unutgan, dunyoga befarq oshiq-darvesh"
+      ],
+      "answer": 3,
+      "explanation": "Tasavvufda devona — ishqi ilohiy jazbasida o'zini va dunyoni unutgan oshiq; Mashrab ana shunday qalandar timsoli.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

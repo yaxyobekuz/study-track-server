@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 58,
+  "topicName": "Hozirgi va kelasi zamon",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l hozirgi zamon davom shaklida (hozir davom etayotgan harakat)?",
+      "options": [
+        "o'qidi",
+        "o'qigan edi",
+        "o'qiyapti",
+        "o'qimoqchi"
+      ],
+      "answer": 2,
+      "explanation": "-yap qo'shimchasi nutq paytida davom etayotgan harakatni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi fe'l nutq paytida davom etayotgan harakatni bildirmaydi?",
+      "options": [
+        "Qushlar bog'dagi daraxtlarda sayramoqda.",
+        "O'shanda men kitob o'qiyotgan edim.",
+        "Ukam hozir xonasida dars tayyorlayapti.",
+        "Daryo tog' etagida shovullab oqmoqda."
+      ],
+      "answer": 1,
+      "explanation": "'O'qiyotgan edim' — o'tmishdagi davomli harakat; -moqda va -yap shakllari esa nutq paytida davom etayotgan harakatni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l -a/-y qo'shimchali hozirgi-kelasi zamon shaklida?",
+      "options": [
+        "boraman",
+        "boryapman",
+        "bordim",
+        "bormoqchiman"
+      ],
+      "answer": 0,
+      "explanation": "bor-a-man: -a qo'shimchasi hozirgi-kelasi zamonni hosil qiladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda hozirgi-kelasi zamon shakli kelasi zamon ma'nosida kelgan?",
+      "options": [
+        "Men har kuni ertalab yuguraman.",
+        "Ertaga Toshkentga jo'nayman.",
+        "Hozir uyga xat yozyapman.",
+        "Kecha Toshkentga jo'nadim."
+      ],
+      "answer": 1,
+      "explanation": "'Ertaga' so'zi -y shaklidagi fe'lga kelasi zamon ma'nosini beradi; 'har kuni yuguraman' da esa shu shakl odatiy, takrorlanuvchi harakatni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l kelasi zamon maqsad ma'nosini bildiradi?",
+      "options": [
+        "o'qiyapman",
+        "o'qidim",
+        "o'qimoqchiman",
+        "o'qiyotgan edim"
+      ],
+      "answer": 2,
+      "explanation": "-moqchi qo'shimchasi kelajakda bajarilishi mo'ljallangan, niyat qilingan harakatni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda kelasi zamon gumon (taxmin) ma'nosida ifodalangan?",
+      "options": [
+        "Kecha kechqurun yomg'ir yog'di.",
+        "Hozir tashqarida yomg'ir yog'yapti.",
+        "Kuzda bu yerda yomg'ir ko'p yog'ardi.",
+        "Ertaga balki yomg'ir yog'ar."
+      ],
+      "answer": 3,
+      "explanation": "-ar shakli kelasi zamonda bo'lishi taxmin qilingan harakatni bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi fe'l imlo jihatdan to'g'ri yozilgan?",
+      "options": [
+        "ishlavotti",
+        "ishlayapti",
+        "ishlayapdi",
+        "ishlaypti"
+      ],
+      "answer": 1,
+      "explanation": "Adabiy imloda: ishla + yap + ti = ishlayapti; 'ishlavotti' — so'zlashuv shakli, 'ishlayapdi' — imlo xatosi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'O'qiyapman' fe'lining bo'lishsiz shakli qaysi?",
+      "options": [
+        "o'qiyapmayman",
+        "o'qimayman",
+        "o'qimayapman",
+        "o'qiyotmayman"
+      ],
+      "answer": 2,
+      "explanation": "-ma qo'shimchasi o'zakdan keyin, zamon qo'shimchasidan oldin keladi: o'qi-ma-yap-man; 'o'qimayman' zamonni o'zgartiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Biz kutubxonada kitob o'qidik' gapidagi fe'lni hozirgi zamon davom shakliga o'tkazing.",
+      "options": [
+        "o'qiyapdik",
+        "o'qimoqchimiz",
+        "o'qirdik",
+        "o'qiyapmiz"
+      ],
+      "answer": 3,
+      "explanation": "Hozir davom etayotgan harakat -yap qo'shimchasi bilan, I shaxs ko'plik -miz bilan beriladi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi fe'llarning barchasi bir xil zamon shaklida?",
+      "options": [
+        "yozyapti, o'qimoqda, ishlayotir",
+        "yozyapti, o'qiydi, ishladi",
+        "yozmoqchi, o'qiyapti, ishlar",
+        "yozadi, o'qimoqda, ishlamoqchiman"
+      ],
+      "answer": 0,
+      "explanation": "-yap, -moqda, -yotir — uchalasi ham hozirgi zamon davom shakli qo'shimchalari.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

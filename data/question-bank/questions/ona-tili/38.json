@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 38,
+  "topicName": "Sifat turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat asliy sifatlar berilgan?",
+      "options": [
+        "oq, katta, shirin",
+        "oq, kuzgi, shirin",
+        "tarixiy, ilmiy, qishki",
+        "katta, kechagi, yaxshi"
+      ],
+      "answer": 0,
+      "explanation": "Oq, katta, shirin belgini bevosita bildiradi — asliy sifatlar; kuzgi, kechagi, tarixiy, ilmiy, qishki nisbiy sifatlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat nisbiy sifatlar berilgan?",
+      "options": [
+        "kuzgi, qizil, ilmiy",
+        "kuzgi, tarixiy, ilmiy",
+        "keng, tor, uzun",
+        "tarixiy, achchiq, kechagi"
+      ],
+      "answer": 1,
+      "explanation": "Kuzgi (kuzga oid), tarixiy (tarixga oid), ilmiy (ilmga oid) — belgini boshqa narsaga nisbatlab bildiradi; qizil, achchiq, keng asliy.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z qo'shma sifat?",
+      "options": [
+        "aqlli",
+        "katta-kichik",
+        "ochko'z",
+        "chiroyli"
+      ],
+      "answer": 2,
+      "explanation": "Ochko'z ikki asosdan (och + ko'z) tuzilgan qo'shma sifat; aqlli, chiroyli yasama, katta-kichik juft sifat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z juft sifat?",
+      "options": [
+        "mayda-mayda",
+        "sofdil",
+        "kuzgi",
+        "uzun-qisqa"
+      ],
+      "answer": 3,
+      "explanation": "Uzun-qisqa — ikki xil sifatdan tuzilgan juft sifat; mayda-mayda takroriy, sofdil qo'shma, kuzgi yasama.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi barcha so'zlar yasama sifat?",
+      "options": [
+        "ishchan, kuchli, serhosil",
+        "ishchi, kuchli, serhosil",
+        "ishchan, kuch, serhosil",
+        "ishchan, kuchli, hosil"
+      ],
+      "answer": 0,
+      "explanation": "-chan (ishchan), -li (kuchli), ser- (serhosil) sifat yasaydi; ishchi ot, kuch va hosil tub otlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z be- qo'shimchasi bilan yasalgan sifat?",
+      "options": [
+        "beshik",
+        "bebaho",
+        "bedana",
+        "behi"
+      ],
+      "answer": 1,
+      "explanation": "Bebaho — baho otiga be- qo'shilib yasalgan sifat; beshik, bedana, behi so'zlaridagi 'be' qo'shimcha emas.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asliy va nisbiy sifatlarning farqi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "asliy sifatlar faqat yasama, nisbiy sifatlar esa faqat tub so'zlardan iborat",
+        "nisbiy sifatlar faqat rang-tusni, asliy sifatlar esa faqat payt belgisini bildiradi",
+        "asliy sifat belgini bevosita bildirib daraja oladi, nisbiy sifat odatda daraja olmaydi",
+        "asliy sifatlar ot oldida kelmaydi, nisbiy sifatlar esa gapda kesim bo'lolmaydi"
+      ],
+      "answer": 2,
+      "explanation": "Asliy sifat (oq – oqroq) belgini bevosita bildiradi va daraja oladi; nisbiy sifat (kuzgi) belgini boshqa narsaga nisbatlaydi va daraja olmaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda nisbiy sifat qatnashgan?",
+      "options": [
+        "Sovuq kunlar boshlandi.",
+        "Uzoq ta'til boshlandi.",
+        "Qisqa kunlar boshlandi.",
+        "Qishki ta'til boshlandi."
+      ],
+      "answer": 3,
+      "explanation": "Qishki — qish otiga -ki qo'shilib, qishga oidlikni bildiradi (nisbiy); sovuq, uzoq, qisqa asliy sifatlar.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda sifatlar tuzilishiga ko'ra sodda, qo'shma, juft, takroriy tartibda berilgan?",
+      "options": [
+        "aqlli, sofdil, katta-kichik, baland-baland",
+        "sofdil, aqlli, katta-kichik, baland-baland",
+        "aqlli, sofdil, baland-baland, katta-kichik",
+        "aqlli, katta-kichik, sofdil, baland-baland"
+      ],
+      "answer": 0,
+      "explanation": "Aqlli — sodda (yasama), sofdil — qo'shma, katta-kichik — juft, baland-baland — takroriy sifat.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha sifatlar yasama?",
+      "options": [
+        "aqlli, oq, bebaho",
+        "aqlli, ilmiy, bebaho",
+        "ochko'z, ilmiy, bebaho",
+        "keng, tor, ilmiy"
+      ],
+      "answer": 1,
+      "explanation": "aql + -li, ilm + -iy, be- + baho — uchalasi yasama; oq, keng, tor tub, ochko'z qo'shma sifat.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

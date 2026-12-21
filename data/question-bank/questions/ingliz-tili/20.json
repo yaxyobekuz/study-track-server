@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 20,
+  "topicName": "Sonlar 1–100 va narxlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "How do you say £4.50?",
+      "options": [
+        "four fifty pounds",
+        "fifty four pounds",
+        "four pound and fifty",
+        "four pounds fifty"
+      ],
+      "answer": 3,
+      "explanation": "Narxda avval funt, keyin pens aytiladi: four pounds fifty.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Fifteen plus fifteen is ___.",
+      "options": [
+        "thirty",
+        "thirteen",
+        "fifty",
+        "three hundred"
+      ],
+      "answer": 0,
+      "explanation": "15 + 15 = 30 — thirty; thirteen = 13, fifty = 50.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which number is spelled correctly?",
+      "options": [
+        "fourty-nine",
+        "forty-nine",
+        "fortie-nine",
+        "forty-nain"
+      ],
+      "answer": 1,
+      "explanation": "40 — \"forty\" (u harfisiz), 9 — \"nine\": forty-nine.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: How much ___ these sandwiches?\nB: They're £3 each.",
+      "options": [
+        "is",
+        "do",
+        "are",
+        "does"
+      ],
+      "answer": 2,
+      "explanation": "Ko'plikdagi ot bilan (these sandwiches) How much are ...? ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: How much is the coffee?\nB: ___",
+      "options": [
+        "They're two pounds.",
+        "It's two pounds twenty.",
+        "It's twenty-two coffee.",
+        "Yes, it is two."
+      ],
+      "answer": 1,
+      "explanation": "Birlikdagi narsa narxiga javob: It's + narx — It's two pounds twenty.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sandwiches are £2.30 each. How much are three sandwiches?",
+      "options": [
+        "£6.60",
+        "£5.90",
+        "£7.30",
+        "£6.90"
+      ],
+      "answer": 3,
+      "explanation": "2.30 x 3 = 6.90, ya’ni six pounds ninety.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear \"ninety-eight pence\". Which price is it?",
+      "options": [
+        "£98",
+        "89p",
+        "£0.89",
+        "98p"
+      ],
+      "answer": 3,
+      "explanation": "Ninety-eight = 98, pence = p: 98p; 89 — eighty-nine.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Continue the pattern: twenty-one, thirty-two, forty-three, ___",
+      "options": [
+        "fifty-three",
+        "forty-five",
+        "fifty-four",
+        "sixty-four"
+      ],
+      "answer": 2,
+      "explanation": "Har safar 11 qo'shiladi: 21, 32, 43, 54 — fifty-four.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Two coffees, please.\nB: That's £5.60.\nHow much is one coffee?",
+      "options": [
+        "£2.80",
+        "£3.30",
+        "£2.30",
+        "£11.20"
+      ],
+      "answer": 0,
+      "explanation": "5.60 : 2 = 2.80, ya'ni bitta kofe £2.80 (two pounds eighty).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you say $15?",
+      "options": [
+        "fifteen dollars",
+        "fifteen dollar",
+        "dollars fifteen",
+        "fifty dollars"
+      ],
+      "answer": 0,
+      "explanation": "Son + ko'plikdagi pul birligi: fifteen dollars; fifty = 50.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

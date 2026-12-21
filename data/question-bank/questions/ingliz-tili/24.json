@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 24,
+  "topicName": "Turmush tarzi so'rovnomasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I get up early ___ Monday.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "answer": 0,
+      "explanation": "Hafta kunlari bilan \"on\" ishlatiladi: on Monday.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We usually go on holiday ___ August.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "answer": 0,
+      "explanation": "Oylar bilan \"in\" ishlatiladi: in August.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The film starts ___ eight o'clock.",
+      "options": [
+        "in",
+        "on",
+        "by",
+        "at"
+      ],
+      "answer": 3,
+      "explanation": "Aniq soat bilan \"at\" ishlatiladi: at eight o'clock.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is correct?",
+      "options": [
+        "in Friday evening",
+        "on Friday evening",
+        "at Friday evening",
+        "in the Friday evening"
+      ],
+      "answer": 1,
+      "explanation": "Hafta kuni + kun qismi birga kelsa \"on\": on Friday evening (lekin in the evening).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I often go to bed late at night.",
+        "I often go to bed late on night.",
+        "I often go to bed late in night.",
+        "I often go to bed late at the night."
+      ],
+      "answer": 0,
+      "explanation": "Turg'un birikma: at night (artiklsiz).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Lifestyle questionnaire: \"Do you ___ early in the morning?\"",
+      "options": [
+        "go up",
+        "stand on",
+        "get up",
+        "wake on"
+      ],
+      "answer": 2,
+      "explanation": "Erta turish: get up early.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Lifestyle questionnaire: \"Do you ___ a lot of water every day?\"",
+      "options": [
+        "eat",
+        "play",
+        "drink",
+        "make"
+      ],
+      "answer": 2,
+      "explanation": "Suv bilan birikma: drink water.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: How often do you go to the cinema?\nB: ___",
+      "options": [
+        "At eight o'clock.",
+        "For two hours.",
+        "Yes, I do.",
+        "Once a month."
+      ],
+      "answer": 3,
+      "explanation": "\"How often\" — qanchalik tez-tez degani; javob takroriylik bilan: once a month.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I have lunch at 1 p.m. on Sundays, in December and at summer.\" Which phrase is wrong?",
+      "options": [
+        "on Sundays",
+        "in December",
+        "at 1 p.m.",
+        "at summer"
+      ],
+      "answer": 3,
+      "explanation": "Fasllar bilan \"in\" ishlatiladi: in summer; qolganlari to'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kate has a very healthy lifestyle. She ___.",
+      "options": [
+        "smokes and eats a lot of fast food",
+        "goes to bed early and eats fruit",
+        "never does sport and gets up late",
+        "watches TV all day and eats chips"
+      ],
+      "answer": 1,
+      "explanation": "Sog'lom turmush tarzi — erta yotish va meva yeyish; qolganlari zararli odatlar.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

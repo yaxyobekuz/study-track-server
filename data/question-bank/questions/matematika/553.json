@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 553,
+  "topicName": "Erica Meltzer Grammar Advanced: Hardest Modifiers & Parallelism",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Having spent two decades tracking the migration of humpback whales along the Pacific coast, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "three previously unknown feeding grounds were identified by marine biologist Elena Vargas.",
+        "marine biologist Elena Vargas identified three previously unknown feeding grounds.",
+        "marine biologist Elena Vargas's research identified three previously unknown feeding grounds.",
+        "the identification of three unknown feeding grounds was made by biologist Elena Vargas."
+      ],
+      "answer": 1,
+      "explanation": "Kirish bo'lagi (\"Having spent...\") kim kuzatganini bildiradi, shuning uchun undan keyin darhol shaxs — Elena Vargas kelishi kerak; \"Vargas's research\" esa tadqiqotni sub'ekt qiladi.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The new training program teaches volunteers to identify invasive plants, to record their locations on a shared map, and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "removing them safely",
+        "they remove them safely",
+        "the safe removal of them",
+        "to remove them safely"
+      ],
+      "answer": 3,
+      "explanation": "Ro'yxatdagi barcha a'zolar \"to + fe'l\" shaklida (to identify, to record), shuning uchun parallel shakl \"to remove\".",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Researcher Ana Ruiz is known both for her fieldwork in the high Andes and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "for her clear, accessible writing",
+        "she writes clearly and accessibly",
+        "because her writing is clear and accessible",
+        "writing clearly and accessibly"
+      ],
+      "answer": 0,
+      "explanation": "\"both for X and for Y\" juftligida ikkala qism bir xil tuzilishda bo'ladi: \"for her fieldwork\" — \"for her ... writing\".",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Built for the 1889 World's Fair in Paris, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "many Parisian artists at first criticized the Eiffel Tower.",
+        "the criticism of the Eiffel Tower by many Parisian artists came at first.",
+        "the Eiffel Tower was at first criticized by many Parisian artists.",
+        "Parisian artists, many of them, at first criticized the Eiffel Tower."
+      ],
+      "answer": 2,
+      "explanation": "\"Built for the 1889 World's Fair\" minorani tasvirlaydi, shuning uchun vergul ortidan \"the Eiffel Tower\" kelishi shart.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Thanks to a decade of rapid growth, the population of the coastal town is now larger than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the inland capital",
+        "those of the inland capital",
+        "that of the inland capital",
+        "it is in the inland capital"
+      ],
+      "answer": 2,
+      "explanation": "Aholi aholi bilan solishtiriladi: \"population ... than that of the capital\"; \"the inland capital\" esa aholini shahar bilan solishtiradi, \"those\" ko'plik.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In her first year as director, Amara Okafor expanded the museum's archive, hired three new curators, and ______ a series of free weekend lectures.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "launched",
+        "launching",
+        "has launched",
+        "was launching"
+      ],
+      "answer": 0,
+      "explanation": "Ro'yxatdagi fe'llar o'tgan zamon oddiy shaklida (expanded, hired), shuning uchun \"launched\".",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Unlike most other mammals, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the eggs of the platypus are laid instead of live young being born.",
+        "laying eggs is how the platypus reproduces instead of live birth.",
+        "the platypus's way of reproducing is to lay eggs, not live birth.",
+        "the platypus lays eggs instead of giving birth to live young."
+      ],
+      "answer": 3,
+      "explanation": "\"Unlike most other mammals\" sutemizuvchini boshqa hayvon bilan solishtiradi, shuning uchun sub'ekt \"the platypus\" bo'lishi kerak — tuxum yoki ko'payish usuli emas.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Faced with a shrinking budget, the town council had to choose between renovating the old library and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "to construct a smaller one near the station",
+        "constructing a smaller one near the station",
+        "it could construct a smaller one near the station",
+        "the construction of a smaller one would be near the station"
+      ],
+      "answer": 1,
+      "explanation": "\"between X and Y\" da ikkala qism parallel: \"renovating\" (-ing) — \"constructing\" (-ing).",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A former engineer who designed irrigation systems for three decades, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Malik Haddad now writes novels set in the desert villages where he once worked.",
+        "Malik Haddad's novels are now set in the desert villages where he once worked.",
+        "the desert villages where Malik Haddad once worked now appear in his novels.",
+        "novels set in the desert villages where he once worked are now Haddad's focus."
+      ],
+      "answer": 0,
+      "explanation": "Appozitiv bo'lak \"A former engineer...\" shaxsni ta'riflaydi, shuning uchun undan keyin \"Malik Haddad\" turishi kerak; \"Haddad's novels\" — romanlar muhandis emas.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    },
+    {
+      "difficulty": "hard",
+      "text": "For the study's authors, the most surprising result was not that the young birds learned the new song but ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "learning it within a single season",
+        "that they learned it within a single season",
+        "because they learned it within a single season",
+        "how quickly their learning of it in one season was"
+      ],
+      "answer": 1,
+      "explanation": "\"not that X but that Y\" juftligida ikkala qism \"that\" bilan boshlanadigan ergash gap bo'lishi kerak.",
+      "source": "Erica Meltzer Verbal, Modifiers & Parallelism"
+    }
+  ]
+}

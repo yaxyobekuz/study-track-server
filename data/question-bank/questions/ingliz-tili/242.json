@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 242,
+  "topicName": "Yozish: An announcement; A fitness programme.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which information is MOST important in an announcement for a new sports club?",
+      "options": [
+        "the long history of the sport",
+        "the writer's favourite food",
+        "when, where and how to join",
+        "a story about the coach's family"
+      ],
+      "answer": 2,
+      "explanation": "E'londa asosiy ma'lumot: qachon, qayerda, qanday qo'shilish mumkin.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best title for an announcement.",
+      "options": [
+        "I want to tell you something",
+        "yoga",
+        "A letter about my weekend",
+        "NEW! Free Yoga Classes for Teens"
+      ],
+      "answer": 3,
+      "explanation": "E'lon sarlavhasi qisqa, diqqatni tortadigan va mazmunni aniq bildiradigan bo'lishi kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the announcement: \"Classes take place ___ Mondays ___ 4 pm.\"",
+      "options": [
+        "on / at",
+        "at / on",
+        "in / at",
+        "on / in"
+      ],
+      "answer": 0,
+      "explanation": "Hafta kunlari bilan on, soat bilan at.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best ending for an announcement?",
+      "options": [
+        "That's all about me and my family.",
+        "For more information, call Sam on 0796 554 321.",
+        "Goodbye and thank you for your letter.",
+        "I hope you and your parents are well."
+      ],
+      "answer": 1,
+      "explanation": "E'lon odatda aloqa ma'lumoti bilan tugaydi; qolganlari maktub iboralari.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the correct style for instructions in a fitness programme?",
+      "options": [
+        "You are starting with warm-up five minutes.",
+        "Starting warm-up five minute.",
+        "To start a warm-up five minutes.",
+        "Start with a five-minute warm-up."
+      ],
+      "answer": 3,
+      "explanation": "Dastur ko'rsatmalari buyruq maylida (imperative) yoziladi: Start with …",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Do some stretching ___ you finish your run.\"",
+      "options": [
+        "after",
+        "but",
+        "so",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "Cho'zilish mashqi yugurishdan keyin bajariladi — after (vaqt bog'lovchisi).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"Do you like dancing? Join our club! We meet every Wednesday. It is free and you doesn't need any experience.\"",
+      "options": [
+        "Do you like dancing?",
+        "you doesn't need",
+        "every Wednesday",
+        "It is free"
+      ],
+      "answer": 1,
+      "explanation": "You bilan don't ishlatiladi: you don't need.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which paragraph plan is best for a fitness programme for a friend?",
+      "options": [
+        "tips and advice → goal → greeting",
+        "weekly plan → greeting → goal",
+        "goal → weekly plan of activities → tips and advice",
+        "goal → tips and advice → greeting"
+      ],
+      "answer": 2,
+      "explanation": "Mantiqiy tartib: avval maqsad, keyin haftalik reja, oxirida maslahatlar.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives the time and place of a club meeting correctly?",
+      "options": [
+        "We meet on Tuesdays at 5 pm in Room 4.",
+        "We meet at Tuesdays on 5 pm at Room 4 of the centre.",
+        "We meet in Tuesdays in 5 pm on Room 4 of the centre.",
+        "We meet on Tuesdays in 5 pm at Room 4 of the centre."
+      ],
+      "answer": 0,
+      "explanation": "Kun bilan on (on Tuesdays), soat bilan at (at 5 pm), xona ichida in (in Room 4).",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Join the sentences correctly: \"Swimming is good for your heart. It is good for your back.\"",
+      "options": [
+        "Swimming is good for your heart but your back.",
+        "Swimming is good for your heart because your back.",
+        "Swimming is good for your heart, so your back.",
+        "Swimming is good for your heart and your back."
+      ],
+      "answer": 3,
+      "explanation": "Ikki o'xshash fikr qo'shilmoqda — and bog'lovchisi kerak.",
+      "source": "Gateway A2 Scope & Sequence, Unit 3 (Writing)"
+    }
+  ]
+}

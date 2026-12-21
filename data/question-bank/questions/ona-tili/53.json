@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 53,
+  "topicName": "Harakat nomi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat harakat nomi shakllari berilgan?",
+      "options": [
+        "yozdi, o'qidi, keldi",
+        "yozgan, o'qiyotgan, keladigan",
+        "yozib, o'qib, kelib",
+        "yozish, o'qimoq, kelish"
+      ],
+      "answer": 3,
+      "explanation": "Harakat nomi -(i)sh va -moq qo'shimchalari bilan hosil bo'ladi va harakatning nomini bildiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Sport bilan shug'ullanish sog'liq uchun foydali' gapida harakat nomi qaysi gap bo'lagi vazifasida?",
+      "options": [
+        "kesim",
+        "ega",
+        "to'ldiruvchi",
+        "hol"
+      ],
+      "answer": 1,
+      "explanation": "'Nima foydali?' — 'shug'ullanish'; harakat nomi ot kabi ega vazifasida kelgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Men suzishni juda yaxshi ko'raman' gapida harakat nomi qaysi gap bo'lagi?",
+      "options": [
+        "ega",
+        "kesim",
+        "to'ldiruvchi",
+        "qaratqich aniqlovchi"
+      ],
+      "answer": 2,
+      "explanation": "'Nimani yaxshi ko'raman?' — 'suzishni'; tushum kelishigidagi harakat nomi to'ldiruvchi bo'lgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda harakat nomi kesim vazifasida kelgan?",
+      "options": [
+        "Yaxshi o'qish hammaning burchi.",
+        "U hamisha yaxshi o'qishni orzu qilib keladi.",
+        "Yaxshi o'qishga harakat qil.",
+        "Bizning asosiy maqsadimiz — yaxshi o'qish."
+      ],
+      "answer": 3,
+      "explanation": "To'rtinchi gapda 'o'qish' ega ('maqsadimiz') nima ekanini bildirib, kesim bo'lgan; qolganlarida ega yoki to'ldiruvchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Darsga kech qolish' birikmasidagi harakat nomining bo'lishsiz shakli qaysi?",
+      "options": [
+        "kech qolmaslik",
+        "kech qolmadi",
+        "kech qolmasdan",
+        "kech qolmish"
+      ],
+      "answer": 0,
+      "explanation": "-(i)sh shaklidagi harakat nomining bo'lishsiz shakli -maslik bilan yasaladi: qol-maslik.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z shakli adabiy til me'yoriga mos?",
+      "options": [
+        "o'qimoqimizga",
+        "o'qimoqlarimiz",
+        "o'qishimizga",
+        "o'qimoqingiz"
+      ],
+      "answer": 2,
+      "explanation": "Egalik va kelishik qo'shimchalarini asosan -(i)sh shaklidagi harakat nomi oladi; -moq shakli bunday qo'shimchalarni olmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -(i)sh qo'shimchasi harakat nomini emas, birgalik nisbatini hosil qilgan?",
+      "options": [
+        "Ko'rish qobiliyati yaxshi saqlangan.",
+        "Do'stlar bayramda ko'rishdi.",
+        "Kitob o'qish odati foydali.",
+        "Ertalab yugurish sog'liqqa foydali."
+      ],
+      "answer": 1,
+      "explanation": "'Ko'rishdi' — ko'r-ish-di: -ish birgalik nisbati, so'z zamon shaklidagi fe'l; qolganlarida -ish harakat nomi yasagan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -(i)sh bilan tugagan so'z harakat nomi hisoblanadi?",
+      "options": [
+        "Kitob o'qish aqlni charxlaydi.",
+        "Ko'l bo'yida qalin qamish o'sibdi.",
+        "Bolalar qishni intiqlik bilan kutishadi.",
+        "Otamning ishi ko'payib ketdi."
+      ],
+      "answer": 0,
+      "explanation": "'O'qish' — o'qi + sh, harakat nomi; 'qamish', 'qish', 'ish' esa -ish bilan tugasa ham tub otlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Harakat nomi fe'lga xos qaysi belgini saqlaydi?",
+      "options": [
+        "zamon va shaxs-son qo'shimchalarini olishi",
+        "nisbat va bo'lishsizlik shakllarini olishi",
+        "faqat -moq shaklida kelishi",
+        "sifat kabi daraja shaklini olishi"
+      ],
+      "answer": 1,
+      "explanation": "Harakat nomi nisbat (yozdirish) va bo'lishsizlik (yozmaslik) shakllarini oladi, lekin zamon ko'rsatmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'qish zali', 'yozish stoli' birikmalarida harakat nomi qanday vazifada?",
+      "options": [
+        "ega",
+        "kesim",
+        "aniqlovchi",
+        "to'ldiruvchi"
+      ],
+      "answer": 2,
+      "explanation": "Harakat nomi otga 'qanday zal?', 'qanday stol?' so'rog'i bilan bog'lanib, aniqlovchi bo'lgan.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

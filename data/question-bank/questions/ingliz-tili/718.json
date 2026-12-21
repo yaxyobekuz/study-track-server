@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 718,
+  "topicName": "Yozish: A review; A crowdfunding campaign. | Exam success: Reviews.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which paragraph plan is typical for a film review?",
+      "options": [
+        "recommendation → title and genre → full ending → personal diary",
+        "title and genre → short plot summary → strengths and weaknesses → recommendation",
+        "strengths and weaknesses → the full ending → title and genre → greeting to the reader",
+        "greeting → plot with the ending → actor biography → price"
+      ],
+      "answer": 1,
+      "explanation": "Sharh tuzilmasi: kirish (nom, janr), qisqa syujet, baho (ijobiy/salbiy), tavsiya.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best verb form for a plot summary in a review: 'In the film, a young drummer ___ a strict music school.'",
+      "options": [
+        "had joined",
+        "will be joining",
+        "has been joining",
+        "joins"
+      ],
+      "answer": 3,
+      "explanation": "Sharhda syujet odatda present simple bilan bayon qilinadi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence from a review is a recommendation?",
+      "options": [
+        "If you enjoy thrillers, don't miss it.",
+        "The film came out last spring.",
+        "The main actor plays a detective.",
+        "It lasts just under two hours."
+      ],
+      "answer": 0,
+      "explanation": "Tavsiya o'quvchiga ko'rish/ko'rmaslik haqida maslahat beradi; qolganlari faktlar.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The ending was so ___ that half the audience were in tears.",
+      "options": [
+        "hilarious",
+        "predictable",
+        "moving",
+        "dull"
+      ],
+      "answer": 2,
+      "explanation": "Ko'z yoshiga sabab bo'lgan — moving (ta'sirli).",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which adjective gives a NEGATIVE opinion in a review?",
+      "options": [
+        "overrated",
+        "gripping",
+        "stunning",
+        "original"
+      ],
+      "answer": 0,
+      "explanation": "Overrated — haddan tashqari maqtalgan (salbiy); qolganlari ijobiy.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The plot is slow at times. ___, the acting is superb.",
+      "options": [
+        "Moreover",
+        "Therefore",
+        "Nevertheless",
+        "For instance"
+      ],
+      "answer": 2,
+      "explanation": "Ikki gap qarama-qarshi — Nevertheless (shunga qaramay).",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence should be left out of a review because it spoils the film?",
+      "options": [
+        "The story is set in Paris in the 1920s.",
+        "The soundtrack fits the mood perfectly.",
+        "The opening scene is full of tension and keeps you guessing.",
+        "In the final scene, we learn the detective is the killer."
+      ],
+      "answer": 3,
+      "explanation": "Sharhda yakunni (spoiler) oshkor qilmaslik kerak.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a crowdfunding page is a call to action?",
+      "options": [
+        "We started the band in 2021 at school.",
+        "Back our project today and help us record our album!",
+        "Our drummer also plays the piano well.",
+        "Recording studios are very expensive to hire for a whole week."
+      ],
+      "answer": 1,
+      "explanation": "Call to action — o'quvchini aniq harakatga (homiy bo'lishga) chaqiruvchi buyruq gap.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are writing a review for a school magazine. Which opening is appropriate in style?",
+      "options": [
+        "Dear Sir or Madam, I am writing to complain about a film.",
+        "hey guys lol this film is totally sick!!!",
+        "Looking for a film that will keep you on the edge of your seat?",
+        "This report aims to present the results of a survey."
+      ],
+      "answer": 2,
+      "explanation": "Jurnal sharhi o'quvchiga murojaat qiluvchi, jonli, yarim rasmiy; qolganlari xat, haddan ortiq norasmiy, hisobot uslubi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "The film is worth to see.",
+        "It's a must-see film.",
+        "The film is well worth seeing.",
+        "It's definitely worth a look."
+      ],
+      "answer": 0,
+      "explanation": "Worth + -ing yoki worth + ot: worth seeing / worth a look; 'worth to see' xato.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

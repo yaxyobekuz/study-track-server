@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 486,
+  "topicName": "Ch 9: Absolute Value Equations & Graphs",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the sum of all solutions to the equation |2x − 5| = 9?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "2x − 5 = 9 → x = 7; 2x − 5 = −9 → x = −2; yig'indi 7 + (−2) = 5.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many real solutions does the equation |x + 3| + 6 = 2 have?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "|x + 3| = −4; modul manfiy bo'la olmaydi, shuning uchun yechim yo'q.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is equivalent to |x − 4| ≤ 3?",
+      "options": [
+        "x ≤ 1 or x ≥ 7",
+        "1 ≤ x ≤ 7",
+        "−7 ≤ x ≤ −1",
+        "−3 ≤ x ≤ 7"
+      ],
+      "answer": 1,
+      "explanation": "−3 ≤ x − 4 ≤ 3 → 1 ≤ x ≤ 7.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the xy-plane, the graph of y = |x − 2| − 3 and the x-axis enclose a triangle. What is the area of this triangle?",
+      "options": [
+        "18",
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "Uch: (2, −3); x o'qini x = −1 va x = 5 da kesadi. Asos 6, balandlik 3: S = 1/2·6·3 = 9.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The function f is defined by f(x) = 4 − |x + 1|. Which point is the vertex of the graph of y = f(x)?",
+      "options": [
+        "(1, 4)",
+        "(−1, −4)",
+        "(4, −1)",
+        "(−1, 4)"
+      ],
+      "answer": 3,
+      "explanation": "f(x) = −|x − (−1)| + 4: uch (−1, 4), grafik pastga ochiladi.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the solution set of the equation |x − 6| = 2x?",
+      "options": [
+        "{−6, 2}",
+        "{2}",
+        "{−6}",
+        "{2, 6}"
+      ],
+      "answer": 1,
+      "explanation": "x − 6 = 2x → x = −6, lekin 2x = −12 < 0 — chet ildiz; x − 6 = −2x → x = 2 (2x = 4 ≥ 0). Demak faqat 2.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A machine part is acceptable only if its length L, in centimeters, is within 0.05 cm of 12.4 cm. Which inequality describes all acceptable lengths?",
+      "options": [
+        "|L − 0.05| ≤ 12.4",
+        "|L + 12.4| ≤ 0.05",
+        "|L − 12.4| ≤ 0.05",
+        "|L − 12.4| ≥ 0.05"
+      ],
+      "answer": 2,
+      "explanation": "\"a dan d gacha uzoqlikda\" → |L − a| ≤ d: |L − 12.4| ≤ 0.05.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "For which values of k does the equation |x − 3| = k − 2 have exactly two real solutions?",
+      "options": [
+        "k > 2",
+        "k ≥ 2",
+        "k > 3",
+        "k < 2"
+      ],
+      "answer": 0,
+      "explanation": "Ikki yechim uchun o'ng tomon musbat bo'lishi kerak: k − 2 > 0 → k > 2 (k = 2 da bitta yechim).",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If |a − 5| = 3 and |b + 2| = 4, what is the greatest possible value of a − b?",
+      "options": [
+        "10",
+        "6",
+        "14",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "a ∈ {2, 8}, b ∈ {−6, 2}; a − b eng katta: 8 − (−6) = 14.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The graph of y = |x| is shifted 3 units to the left and 2 units down. Which equation represents the new graph?",
+      "options": [
+        "y = |x − 3| − 2",
+        "y = |x + 3| − 2",
+        "y = |x + 3| + 2",
+        "y = |x − 2| + 3"
+      ],
+      "answer": 1,
+      "explanation": "Chapga 3 birlik: x → x + 3; pastga 2 birlik: −2. Natija y = |x + 3| − 2.",
+      "source": "College Panda Math, Ch 9"
+    }
+  ]
+}

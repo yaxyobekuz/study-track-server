@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 269,
+  "topicName": "Gapirish: Talking about a past event; Being a professional writer; Culture and work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: \"I went to a book festival last weekend.\"\nB: \"___\"",
+      "options": [
+        "Really? Where you went?",
+        "Really? What are you doing there?",
+        "Really? What did you do there?",
+        "Really? What do you did there?"
+      ],
+      "answer": 2,
+      "explanation": "O'tgan voqea haqida savol: past simple - What did you do?",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"First, we visited the museum. ___, we had lunch in a café. In the end, we went home tired.\"",
+      "options": [
+        "Finally",
+        "First of all",
+        "At the end",
+        "After that"
+      ],
+      "answer": 3,
+      "explanation": "Ketma-ketlikning o'rtasidagi harakat uchun 'After that'; 'Finally' oxirgi harakatga ishlatiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"I was waiting for the bus when it started to snow, and I didn't have a coat!\"\nB: \"___\"",
+      "options": [
+        "Oh no! That sounds awful.",
+        "Great! That sounds fantastic.",
+        "Yes, I do. Thanks.",
+        "No, thanks. I'm fine."
+      ],
+      "answer": 0,
+      "explanation": "Yomon voqeaga hamdardlik bilan munosabat: That sounds awful.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are interviewing a writer about her first book. Which question is correct?",
+      "options": [
+        "When you started writing your first book?",
+        "When did you start writing your first book?",
+        "When did you started writing your first book?",
+        "When were you start writing your first book?"
+      ],
+      "answer": 1,
+      "explanation": "Past simple savol: When + did + you + start.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I write poems for magazines. I'm a ___.\"",
+      "options": [
+        "poet",
+        "pilot",
+        "plumber",
+        "photographer"
+      ],
+      "answer": 0,
+      "explanation": "poet - she'r yozuvchi ijodkor.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend is telling a story and stops. Which phrase is best to ask them to continue?",
+      "options": [
+        "What's happening tomorrow?",
+        "And what happened next?",
+        "How often do you go there?",
+        "What will you do next year?"
+      ],
+      "answer": 1,
+      "explanation": "Hikoyani davom ettirishni so'rash uchun: What happened next?",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best way to start telling a story about a past event?",
+      "options": [
+        "It was a sunny day and we walk in the park.",
+        "It is a sunny day and we were walk in the park.",
+        "It was a sunny day and we were walking in the park.",
+        "It was a sunny day and we was walking in the park."
+      ],
+      "answer": 2,
+      "explanation": "Fon tasviri: past simple (was) + past continuous (we were walking).",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Did you enjoy the concert?\"\nB: \"___\"",
+      "options": [
+        "No, I wasn't. The music was too loud.",
+        "No, I don't. The music was too loud.",
+        "No, I didn't enjoyed. The music was too loud.",
+        "No, I didn't. The music was too loud."
+      ],
+      "answer": 3,
+      "explanation": "Did bilan berilgan savolga qisqa javob: No, I didn't.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Interviewer: \"Was it difficult to find a publisher?\"\nWriter: \"___\"",
+      "options": [
+        "Yes, it did. Ten companies said no.",
+        "Yes, it was. Ten companies said no.",
+        "Yes, I was. Ten companies said no.",
+        "Yes, it were. Ten companies said no."
+      ],
+      "answer": 1,
+      "explanation": "'Was it...?' savoliga qisqa javob: Yes, it was.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are telling a story and you forget the word 'bookshop'. What is the best thing to say?",
+      "options": [
+        "\"It's a place where you can buy books.\"",
+        "\"It's a person who writes books.\"",
+        "\"It's a place where you borrow books.\"",
+        "\"It's a thing you read on the bus.\""
+      ],
+      "answer": 0,
+      "explanation": "So'zni ta'riflab tushuntirish strategiyasi; borrow - kutubxona, writes - author.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

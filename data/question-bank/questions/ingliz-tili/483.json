@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 483,
+  "topicName": "Dastur yakuniy testi (Units 1–10): grammar, vocabulary, reading, listening, writing. Natija dastur yakuni hisoboti uchun asos bo'ladi.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'She ___ in London since 2018.'",
+      "options": [
+        "lives",
+        "is living",
+        "lived",
+        "has lived"
+      ],
+      "answer": 3,
+      "explanation": "since + boshlanish nuqtasi — present perfect: has lived.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'If it rains tomorrow, we ___ at home.'",
+      "options": [
+        "would stay",
+        "stay",
+        "will stay",
+        "stayed"
+      ],
+      "answer": 2,
+      "explanation": "First conditional: If + present simple, will + V1.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Report this: 'I'm tired today,' Tom said.",
+      "options": [
+        "Tom said I was tired today.",
+        "Tom said he was tired that day.",
+        "Tom said to be tired that day.",
+        "Tom told he was tired that day."
+      ],
+      "answer": 1,
+      "explanation": "Reported speech: am → was, today → that day; 'said' dan keyin to'g'ridan-to'g'ri gap, 'told' dan keyin kishi kerak.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'That's the girl ___ brother won the competition.'",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": "Egalik bildiruvchi relative pronoun — whose (uning akasi).",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Don't forget to ___ the document to your email.'",
+      "options": [
+        "stick",
+        "join",
+        "attach",
+        "add on"
+      ],
+      "answer": 2,
+      "explanation": "Email bilan birikma: attach a document/file.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'Maria wanted to be a vet, but she fainted at the sight of blood. In the end she became a zoo photographer, so she still works with animals every day.'\nWhich is true?",
+      "options": [
+        "She is a vet at a zoo now.",
+        "She works with animals in another way.",
+        "She doesn't like animals very much.",
+        "She never wanted to work with animals."
+      ],
+      "answer": 1,
+      "explanation": "U vet bo'lmadi, lekin zoo fotografi sifatida baribir hayvonlar bilan ishlaydi.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'You ___ wear a uniform at our school — it's optional.'",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "have to",
+        "must"
+      ],
+      "answer": 0,
+      "explanation": "optional — majburiy emas: don't have to; mustn't — taqiq.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'The bridge ___ when the earthquake happened.'",
+      "options": [
+        "was building",
+        "has been built",
+        "is built",
+        "was being built"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishda davom etayotgan passive jarayon: was being + V3.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'I'm looking forward ___ you next week.'",
+      "options": [
+        "to see",
+        "to seeing",
+        "seeing",
+        "for seeing"
+      ],
+      "answer": 1,
+      "explanation": "look forward to + -ing: 'to' bu yerda predlog.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Opinion essay. Choose the best linker: 'Social media helps us stay in touch. ___, it can waste a lot of time.'",
+      "options": [
+        "Furthermore",
+        "Therefore",
+        "However",
+        "For example"
+      ],
+      "answer": 2,
+      "explanation": "Ijobiy fikrdan salbiyga o'tish — qarama-qarshilik: However.",
+      "source": "Gateway B1, Units 1–10 (mavzu nomi asosida)"
+    }
+  ]
+}

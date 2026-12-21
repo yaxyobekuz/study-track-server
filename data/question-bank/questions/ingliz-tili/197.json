@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 197,
+  "topicName": "Gapirish: Invitations; Holiday plans.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Sam: \"Would you like to come to the cinema with me on Friday?\" Kate: \"___ What time does the film start?\"",
+      "options": [
+        "Yes, I like.",
+        "No, I'd love.",
+        "I'd love to.",
+        "Yes, I would like."
+      ],
+      "answer": 2,
+      "explanation": "Taklifni qabul qilish: \"I'd love to.\" — \"would like\" dan keyin \"to\" kerak, \"I like\" esa umumiy yoqtirish.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is a polite way to REFUSE an invitation?",
+      "options": [
+        "No. I don't want to go to the cinema with you at all.",
+        "Sorry, I can't. I'm going to visit my grandma.",
+        "Of course! That sounds great.",
+        "Why not? Let's meet at six."
+      ],
+      "answer": 1,
+      "explanation": "Xushmuomala rad etish: uzr (Sorry, I can't) + sabab (be going to bilan reja).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ come to my party on Saturday?\"",
+      "options": [
+        "Do you want",
+        "Are you like to",
+        "Would you like",
+        "Would you like to"
+      ],
+      "answer": 3,
+      "explanation": "Taklif: Would you like + to + fe'l (to come). \"Do you want\" dan keyin ham \"to\" kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"How about going to the beach tomorrow?\" B: \"Good idea! ___\"",
+      "options": [
+        "What time we meet?",
+        "What time shall we meet?",
+        "When do we going to meet?",
+        "What time are we meet?"
+      ],
+      "answer": 1,
+      "explanation": "Uchrashuv vaqtini kelishish: What time shall we meet? — boshqa variantlarda savol tartibi buzilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"What are you going to do in the summer holidays?\" B: \"___\"",
+      "options": [
+        "I going to visit my cousins.",
+        "I'm go to visiting my cousins.",
+        "I'm going visit my cousins.",
+        "I'm going to visit my cousins."
+      ],
+      "answer": 3,
+      "explanation": "Reja: am/is/are + going to + fe'l (I'm going to visit).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Are you and your family going to stay in a hotel?\" B: \"No, ___. We're going to go camping.\"",
+      "options": [
+        "we don't",
+        "we not",
+        "we aren't",
+        "we isn't"
+      ],
+      "answer": 2,
+      "explanation": "\"Are you...going to?\" savoliga qisqa javob \"be\" bilan: No, we aren't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Do you want to come to the football match on Sunday?\" B: \"Sorry, I can't. ___\" Choose the best reply.",
+      "options": [
+        "I'd love to come with you on Sunday.",
+        "That sounds like a great idea.",
+        "What time shall we meet?",
+        "I'm going to visit my grandparents."
+      ],
+      "answer": 3,
+      "explanation": "\"I can't\" dan keyin rad etish sababi keladi; qolganlari taklifni qabul qilish iboralari.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Would you like to go swimming after school?\" Which reply ACCEPTS the invitation?",
+      "options": [
+        "Yes, that sounds fun. Where shall we meet?",
+        "I'd like to, but I've got a lot of homework.",
+        "That's very kind, but I'm busy today.",
+        "Thanks, but I'm going to the dentist."
+      ],
+      "answer": 0,
+      "explanation": "Faqat shu javob taklifni qabul qiladi; qolganlarida \"but\" bilan rad etilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about holiday plans is correct?",
+      "options": [
+        "We going to fly to Paris in 15th July.",
+        "We're going to fly to Paris on 15th July.",
+        "We're going to flying to Paris on July.",
+        "We're go to fly to Paris at 15th July."
+      ],
+      "answer": 1,
+      "explanation": "be going to + fe'lning asosiy shakli (fly); aniq sanadan oldin \"on\" ishlatiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"What are you going to do this weekend?\" B: \"___ It's going to rain all weekend.\" Choose the most logical reply.",
+      "options": [
+        "I'm going to stay at home and watch films.",
+        "I'm going to have a picnic in the park.",
+        "I'm going to sunbathe on the beach.",
+        "I'm going to play tennis outside all day long."
+      ],
+      "answer": 0,
+      "explanation": "Yomg'ir yog'ishi kutilyapti — mantiqan uyda qolish rejasi mos; qolganlari ochiq havoda.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    }
+  ]
+}

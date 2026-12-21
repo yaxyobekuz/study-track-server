@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 21,
+  "topicName": "Geometrik shakllar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Uchburchak burchaklari 2 : 3 : 7 nisbatda. Eng katta burchakni toping.",
+      "options": [
+        "105°",
+        "84°",
+        "75°",
+        "120°"
+      ],
+      "answer": 0,
+      "explanation": "180° : 12 = 15°; eng katta burchak 7 · 15° = 105°.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri to'rtburchakning perimetri 36 sm, bir tomoni ikkinchisidan 4 sm uzun. Uning yuzini toping.",
+      "options": [
+        "65 sm²",
+        "80 sm²",
+        "72 sm²",
+        "77 sm²"
+      ],
+      "answer": 3,
+      "explanation": "Tomonlar yig'indisi 18 sm, ayirmasi 4 sm ⇒ 11 sm va 7 sm; yuz 11 · 7 = 77 sm².",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam ko'pburchakning har bir ichki burchagi 150°. Uning nechta tomoni bor?",
+      "options": [
+        "8",
+        "10",
+        "15",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Tashqi burchak 180° − 150° = 30°; tashqi burchaklar yig'indisi 360°, n = 360 : 30 = 12.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kvadratning tomoni 20% ga uzaytirildi. Uning yuzi necha foizga ortadi?",
+      "options": [
+        "40%",
+        "44%",
+        "20%",
+        "21%"
+      ],
+      "answer": 1,
+      "explanation": "Yangi yuz (1,2a)² = 1,44a², ya'ni yuz 44% ga ortadi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qo'shni burchaklardan biri ikkinchisidan 4 marta katta. Kichik burchakni toping.",
+      "options": [
+        "36°",
+        "45°",
+        "144°",
+        "18°"
+      ],
+      "answer": 0,
+      "explanation": "Qo'shni burchaklar yig'indisi 180°: x + 4x = 180°, x = 36°.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aylananing uzunligi 10π sm. Shu aylana bilan chegaralangan doiraning yuzini toping.",
+      "options": [
+        "10π sm²",
+        "100π sm²",
+        "25π sm²",
+        "50π sm²"
+      ],
+      "answer": 2,
+      "explanation": "C = 2πr = 10π ⇒ r = 5 sm; S = πr² = 25π sm².",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli uchburchakning asosidagi burchagi uchidagi burchagidan 30° katta. Uchidagi burchakni toping.",
+      "options": [
+        "50°",
+        "70°",
+        "40°",
+        "60°"
+      ],
+      "answer": 2,
+      "explanation": "x + 2(x + 30°) = 180° ⇒ 3x = 120°, x = 40°.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "To'g'ri burchakli parallelepipedning o'lchamlari 2 : 3 : 4 nisbatda, barcha qirralari uzunliklarining yig'indisi 108 sm. Parallelepipedning hajmini toping.",
+      "options": [
+        "324 sm³",
+        "648 sm³",
+        "5184 sm³",
+        "1296 sm³"
+      ],
+      "answer": 1,
+      "explanation": "Parallelepipedda har o'lchamdan 4 tadan qirra bor: 4(2x + 3x + 4x) = 108 ⇒ x = 3; o'lchamlar 6, 9, 12 sm, hajm 6 · 9 · 12 = 648 sm³.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tashqi burchagi 110°, unga qo'shni bo'lmagan ichki burchaklardan biri 45°. Ikkinchi qo'shni bo'lmagan ichki burchakni toping.",
+      "options": [
+        "25°",
+        "70°",
+        "65°",
+        "135°"
+      ],
+      "answer": 2,
+      "explanation": "Tashqi burchak o'ziga qo'shni bo'lmagan ikki ichki burchak yig'indisiga teng: 110° − 45° = 65°.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki parallel to'g'ri chiziqni kesuvchi kesib o'tganda hosil bo'lgan ichki bir tomonli burchaklar 4 : 5 nisbatda. Kichik burchakni toping.",
+      "options": [
+        "100°",
+        "80°",
+        "40°",
+        "72°"
+      ],
+      "answer": 1,
+      "explanation": "Ichki bir tomonli burchaklar yig'indisi 180°: 180° : 9 · 4 = 80°.",
+      "source": "IDC 1"
+    }
+  ]
+}

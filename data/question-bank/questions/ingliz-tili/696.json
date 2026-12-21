@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 696,
+  "topicName": "Grammatika: Zero, first and second conditionals; unless, as long as, provided/providing (that), in case; Third conditional.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If water reaches 100°C at sea level, it ___.",
+      "options": [
+        "would boil",
+        "boiled",
+        "had boiled",
+        "boils"
+      ],
+      "answer": 3,
+      "explanation": "Ilmiy haqiqat — zero conditional: if + present simple, present simple.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If it ___ tomorrow, we'll cancel the match.",
+      "options": [
+        "will rain",
+        "rains",
+        "would rain",
+        "rained"
+      ],
+      "answer": 1,
+      "explanation": "First conditional: if-qismida present simple, natija qismida will.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You won't get better ___ you take the medicine the doctor gave you.",
+      "options": [
+        "if",
+        "provided",
+        "unless",
+        "in case"
+      ],
+      "answer": 2,
+      "explanation": "Unless = if not: dori ichmasang, tuzalmaysan; 'if/provided' bilan ma'no teskari bo'ladi.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Take an umbrella with you ___ it rains later.",
+      "options": [
+        "in case",
+        "unless",
+        "as long as",
+        "provided that"
+      ],
+      "answer": 0,
+      "explanation": "In case — ehtiyot chorasi (yomg'ir yog'ib qolsa deb); boshqalari shart ma'nosini beradi.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If I ___ you, I'd see a doctor about that cough.",
+      "options": [
+        "am",
+        "were",
+        "would be",
+        "had been"
+      ],
+      "answer": 1,
+      "explanation": "Maslahat — second conditional: If I were you, I'd ...",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If she ___ warmed up properly, she ___ her ankle.",
+      "options": [
+        "had / wouldn't sprain",
+        "would have / wouldn't have sprained",
+        "has / won't sprain",
+        "had / wouldn't have sprained"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi haqiqiy bo'lmagan holat — third conditional: if + past perfect, would have + V3.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "You can borrow my bike as long as you bring it back by six.",
+        "I'll call you unless I don't get home late.",
+        "If I would have more time, I would exercise more.",
+        "Provided that you will train hard, you'll win."
+      ],
+      "answer": 0,
+      "explanation": "As long as dan keyin present simple keladi; unless + inkor, if-qismida would va provided + will xato.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence closest in meaning: 'I didn't have breakfast, so I felt dizzy in class.'",
+      "options": [
+        "If I had breakfast, I wouldn't feel dizzy in class.",
+        "If I hadn't had breakfast, I would have felt dizzy in class.",
+        "If I had had breakfast, I wouldn't have felt dizzy in class.",
+        "Unless I had breakfast, I would feel dizzy in class."
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi voqeaning teskarisi — third conditional, ijobiy/inkor teskari qilinadi: didn't have → had had.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence shows that the speaker thinks the situation is unlikely or imaginary?",
+      "options": [
+        "If I win the match, I'll celebrate with my team.",
+        "If you heat metal, it expands.",
+        "If I won the lottery, I'd buy a house by the sea.",
+        "If you see Anna, tell her to call me."
+      ],
+      "answer": 2,
+      "explanation": "Second conditional (past simple + would) hozirgi/kelajakdagi ehtimoli past holatni bildiradi.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'll lend you the money ___ you pay me back next week.",
+      "options": [
+        "unless",
+        "provided",
+        "in case",
+        "otherwise"
+      ],
+      "answer": 1,
+      "explanation": "Provided (that) = faqat shu shart bilan; unless va in case ma'noga mos emas.",
+      "source": "Gateway B2, Unit 6 Grammar (mavzu nomi asosida)"
+    }
+  ]
+}

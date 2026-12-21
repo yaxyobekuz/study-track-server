@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 97,
+  "topicName": "Geometrik progressiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Geometrik progressiyada b1 = 3, q = 2. b6 ni toping.",
+      "options": [
+        "48",
+        "192",
+        "36",
+        "96"
+      ],
+      "answer": 3,
+      "explanation": "b6 = b1 · q^5 = 3 · 32 = 96.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Geometrik progressiyada b2 = 6, b5 = 162. b1 ni toping.",
+      "options": [
+        "6",
+        "3",
+        "18",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "q^3 = b5/b2 = 27, q = 3; b1 = b2/q = 2.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Musbat hadli geometrik progressiyada b3 · b7 = 64. b5 ni toping.",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "b3 · b7 = b5^2 (indekslar 5 dan teng uzoq), b5^2 = 64, b5 > 0 ⇒ b5 = 8.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Geometrik progressiyada b1 = 1, q = 3. Dastlabki 5 ta had yig'indisini toping.",
+      "options": [
+        "364",
+        "243",
+        "81",
+        "121"
+      ],
+      "answer": 3,
+      "explanation": "S5 = b1(q^5 − 1)/(q − 1) = (243 − 1)/2 = 121.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x − 1; x + 1; 2x + 5 sonlar (shu tartibda) geometrik progressiya tashkil etadi. x ning barcha qiymatlari yig'indisini toping.",
+      "options": [
+        "5",
+        "−1",
+        "−3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "(x + 1)^2 = (x − 1)(2x + 5) ⇒ x^2 + x − 6 = 0, x = 2 (1; 3; 9) yoki x = −3 (−4; −2; −1). Yig'indi −1.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cheksiz kamayuvchi geometrik progressiyaning birinchi hadi 12, yig'indisi 18. Maxrajini toping.",
+      "options": [
+        "1/3",
+        "2/3",
+        "1/2",
+        "3/2"
+      ],
+      "answer": 0,
+      "explanation": "S = b1/(1 − q): 18 = 12/(1 − q) ⇒ 1 − q = 2/3, q = 1/3.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "0,(27) davriy kasrni oddiy kasr ko'rinishida yozing.",
+      "options": [
+        "27/100",
+        "9/37",
+        "3/11",
+        "1/3"
+      ],
+      "answer": 2,
+      "explanation": "0,(27) = 27/100 + 27/100^2 + ... = (27/100)/(1 − 1/100) = 27/99 = 3/11.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Geometrik progressiyada b1 + b3 = 10 va b2 + b4 = 30. b4 ni toping.",
+      "options": [
+        "30",
+        "27",
+        "9",
+        "81"
+      ],
+      "answer": 1,
+      "explanation": "b2 + b4 = q(b1 + b3) ⇒ q = 3; b1(1 + 9) = 10 ⇒ b1 = 1; b4 = 1 · 27 = 27.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "2 va 162 sonlari orasiga 3 ta musbat son qo'yilganda geometrik progressiya hosil bo'ldi. Qo'yilgan sonlar yig'indisini toping.",
+      "options": [
+        "78",
+        "242",
+        "74",
+        "80"
+      ],
+      "answer": 0,
+      "explanation": "162 = 2 · q^4 ⇒ q^4 = 81, q = 3; qo'yilgan sonlar 6, 18, 54, yig'indisi 78.",
+      "source": "IDC 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "81; 27; 9; ... geometrik progressiyaning nechanchi hadi 1/27 ga teng?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "bn = 81 · (1/3)^(n − 1) = 3^(5 − n) = 3^(−3) ⇒ 5 − n = −3, n = 8.",
+      "source": "IDC 2"
+    }
+  ]
+}

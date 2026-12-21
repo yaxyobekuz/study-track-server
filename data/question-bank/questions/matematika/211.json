@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 211,
+  "topicName": "Uchburchak yuzi. 1-qism",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tomoni 12 ga teng, unga tushirilgan balandlik shu tomondan 3 marta kichik. Uchburchak yuzini toping.",
+      "options": [
+        "48",
+        "24",
+        "12",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "h = 12/3 = 4, S = (1/2)·12·4 = 24.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning ikki tomoni 6 va 8, ular orasidagi burchak 30°. Yuzini toping.",
+      "options": [
+        "24",
+        "12√3",
+        "6",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "S = (1/2)·6·8·sin 30° = 24·1/2 = 12.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning bir tomoni 10 ga, unga tushirilgan balandlik 6 ga teng. Shu uchburchakning 8 ga teng ikkinchi tomoniga tushirilgan balandlikni toping.",
+      "options": [
+        "6",
+        "4,8",
+        "7,5",
+        "3,75"
+      ],
+      "answer": 2,
+      "explanation": "S = (1/2)·10·6 = 30; ikkinchi tomonga tushirilgan balandlik h = 2S/8 = 60/8 = 7,5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomoni 6 ga teng bo'lgan teng tomonli uchburchak yuzini toping.",
+      "options": [
+        "18√3",
+        "36√3",
+        "9√3",
+        "9√3/2"
+      ],
+      "answer": 2,
+      "explanation": "S = a^2·√3/4 = 36√3/4 = 9√3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 5 va 8, yuzi 10√3. Uchinchi tomonning eng katta mumkin bo'lgan qiymatini toping.",
+      "options": [
+        "√129",
+        "7",
+        "13",
+        "√89"
+      ],
+      "answer": 0,
+      "explanation": "sin C = 2S/(5·8) = √3/2, C = 60° yoki 120°; c² = 89 − 40 = 49 yoki c² = 89 + 40 = 129. Eng kattasi √129.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tomonlari 5, 12 va 13 bo'lgan uchburchakning eng kichik balandligini toping.",
+      "options": [
+        "5",
+        "30/13",
+        "60/13",
+        "12/5"
+      ],
+      "answer": 2,
+      "explanation": "5^2 + 12^2 = 13^2, S = (1/2)·5·12 = 30; eng kichik balandlik eng katta tomonga: h = 2·30/13 = 60/13.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchak yuzi 40. D nuqta BC tomonda olingan va BD : DC = 2 : 3. ABD uchburchak yuzini toping.",
+      "options": [
+        "24",
+        "20",
+        "8",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "ABD va ABC ning A dan tushirilgan balandligi umumiy, yuzlar asoslar kabi nisbatda: 40·2/5 = 16.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 4 va 7 ga teng. Bunday uchburchak yuzining eng katta qiymatini toping.",
+      "options": [
+        "28",
+        "14",
+        "11",
+        "7√3"
+      ],
+      "answer": 1,
+      "explanation": "S = (1/2)·4·7·sin C ≤ 14, tenglik C = 90° da.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda M nuqta AB da, N nuqta AC da olingan: AM : MB = 1 : 2, AN : NC = 3 : 1. AMN va ABC uchburchaklar yuzlari nisbatini toping.",
+      "options": [
+        "3/8",
+        "1/4",
+        "1/3",
+        "3/4"
+      ],
+      "answer": 1,
+      "explanation": "S_AMN/S_ABC = (AM/AB)·(AN/AC) = (1/3)·(3/4) = 1/4 (umumiy A burchak).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning asosi 16, yon tomoni 10. Uning yuzini toping.",
+      "options": [
+        "48",
+        "80",
+        "96",
+        "40"
+      ],
+      "answer": 0,
+      "explanation": "Asosga tushirilgan balandlik √(100 − 64) = 6, S = (1/2)·16·6 = 48.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

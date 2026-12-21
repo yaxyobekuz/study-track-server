@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 117,
+  "topicName": "Murakkab holatlardagi tinish belgilari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ko'chirma gapli qaysi qo'shma gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "«Ertaga albatta kelaman,» — dedi Anvar.",
+        "«Ertaga albatta kelaman», — dedi Anvar.",
+        "«Ertaga albatta kelaman» dedi Anvar.",
+        "«Ertaga albatta kelaman». — dedi Anvar."
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma gap muallif gapidan oldin kelsa va darak gap bo'lsa, qo'shtirnoqdan keyin vergul va tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'roq mazmunidagi ko'chirma gap qaysi variantda to'g'ri yozilgan?",
+      "options": [
+        "«Qachon qaytasan?», — so'radi onam.",
+        "«Qachon qaytasan», — so'radi onam?",
+        "«Qachon qaytasan»? — so'radi onam.",
+        "«Qachon qaytasan?» — so'radi onam."
+      ],
+      "answer": 3,
+      "explanation": "Ko'chirma gap so'roq gap bo'lsa, so'roq belgisi qo'shtirnoq ichida qoladi, qo'shtirnoqdan keyin vergulsiz faqat tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muallif gapi ko'chirma gap o'rtasida kelgan qaysi gap to'g'ri yozilgan?",
+      "options": [
+        "«Men, — dedi ustoz, — sizlardan faxrlanaman!»",
+        "«Men», — dedi ustoz, — «sizlardan faxrlanaman!»",
+        "«Men — dedi ustoz — sizlardan faxrlanaman!»",
+        "«Men, dedi ustoz, sizlardan faxrlanaman!»"
+      ],
+      "answer": 0,
+      "explanation": "Bir gapdan iborat ko'chirma o'rtasiga muallif gapi kirsa, muallif gapi ikki tomondan vergul va tire bilan ajratiladi, qo'shtirnoq esa butun ko'chirmaning boshi va oxirida qo'yiladi: «Men, — dedi ustoz, — sizlardan faxrlanaman!»",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Umumlashtiruvchi so'zli qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Bozorda hamma narsa bor edi, meva: sabzavot, ziravorlar.",
+        "Bozorda hamma narsa: bor edi meva, sabzavot, ziravorlar.",
+        "Bozorda hamma narsa bor edi: meva, sabzavot, ziravorlar.",
+        "Bozorda hamma narsa bor edi; meva, sabzavot, ziravorlar."
+      ],
+      "answer": 2,
+      "explanation": "Umumlashtiruvchi so'z (hamma narsa) uyushiq bo'laklardan oldin kelsa, uyushiq bo'laklar oldidan ikki nuqta qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Daftar, kitob, qalam ( ) hammasi sumkada edi.» Qavs o'rniga qaysi belgi qo'yiladi?",
+      "options": [
+        "ikki nuqta",
+        "vergul",
+        "tire",
+        "nuqtali vergul"
+      ],
+      "answer": 2,
+      "explanation": "Umumlashtiruvchi so'z (hammasi) uyushiq bo'laklardan keyin kelsa, undan oldin tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Undalma va kirish so'z qatnashgan qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Do'stim, afsuski, men bugun kela olmayman.",
+        "Do'stim afsuski, men bugun kela olmayman.",
+        "Do'stim, afsuski men bugun kela olmayman.",
+        "Do'stim afsuski men, bugun kela olmayman."
+      ],
+      "answer": 0,
+      "explanation": "Undalma ham, kirish so'z ham gap bo'laklaridan vergul bilan ajratiladi; ular yonma-yon kelsa, har biri alohida ajratiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muallif gapi ko'chirma gapdan oldin kelgan qaysi gap to'g'ri yozilgan?",
+      "options": [
+        "Ustoz shunday dedi, «Bilim — eng katta boylik!»",
+        "Ustoz shunday dedi: «Bilim — eng katta boylik!»",
+        "Ustoz shunday dedi — «bilim — eng katta boylik!»",
+        "Ustoz shunday dedi: «bilim, eng katta boylik!»"
+      ],
+      "answer": 1,
+      "explanation": "Muallif gapidan keyin ikki nuqta qo'yiladi, ko'chirma bosh harf bilan boshlanadi; ko'chirma ichidagi ot kesimli gapda ega va kesim orasiga tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Bolalar (1) shubhasiz (2) bilim (3) kelajak kaliti.» Raqamlar o'rniga ketma-ket qaysi belgilar qo'yiladi?",
+      "options": [
+        "vergul, vergul, vergul",
+        "undov, vergul, tire",
+        "vergul, tire, vergul",
+        "vergul, vergul, tire"
+      ],
+      "answer": 3,
+      "explanation": "«Bolalar» — undalma, «shubhasiz» — kirish so'z, ular vergul bilan ajratiladi; ot bilan ifodalangan ega va kesim (bilim — kaliti) orasiga tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi xato qo'yilgan?",
+      "options": [
+        "Uyimizda uch kishi yashaydi: buvim, otam va men.",
+        "Ha, men bu kitobni o'qiganman.",
+        "«Kech qoldim», — dedi u xijolat tortib.",
+        "Toshkent, Samarqand, Buxoro: bu shaharlarning barchasini ko'rganman."
+      ],
+      "answer": 3,
+      "explanation": "Umumlashtiruvchi so'z (barchasini) uyushiq bo'laklardan keyin kelganda ulardan so'ng ikki nuqta emas, tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kiritma qatnashgan qaysi gapda tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "Mening akam (u shifokor) bugun navbatchilikda.",
+        "Mening akam, (u shifokor) bugun navbatchilikda.",
+        "Mening akam (u shifokor), bugun navbatchilikda.",
+        "Mening akam: u shifokor bugun navbatchilikda."
+      ],
+      "answer": 0,
+      "explanation": "Kiritma gap qavs ichiga olinadi va qavsning oldidan ham, keyinidan ham ortiqcha vergul qo'yilmaydi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

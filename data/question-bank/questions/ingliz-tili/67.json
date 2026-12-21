@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 67,
+  "topicName": "Grammatika: to be – affirmative and negative; to be – questions and short answers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My sister and I ___ from Italy. We're from Spain.",
+      "options": [
+        "isn't",
+        "am not",
+        "aren't",
+        "not are"
+      ],
+      "answer": 2,
+      "explanation": "Ega 'My sister and I' = we, inkor shakli - aren't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"___ your teacher from London?\" \"Yes, she ___.\"",
+      "options": [
+        "Is ... is",
+        "Are ... is",
+        "Is ... 's",
+        "Are ... are"
+      ],
+      "answer": 0,
+      "explanation": "Birlik ega (teacher) - Is; qisqa ijobiy javobda qisqartma ('s) ishlatilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Are you and Tom brothers?\" \"No, ___.\"",
+      "options": [
+        "we not",
+        "they aren't",
+        "you aren't",
+        "we aren't"
+      ],
+      "answer": 3,
+      "explanation": "'You and Tom' haqida so'ralsa, javob beruvchi 'we' bilan javob beradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I amn't twelve. I'm thirteen.",
+        "I'm not twelve. I'm thirteen.",
+        "I'm no twelve. I'm thirteen.",
+        "I not am twelve. I'm thirteen."
+      ],
+      "answer": 1,
+      "explanation": "I am ning inkori - I'm not (amn't shakli yo'q).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where ___ your parents from?",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "answer": 3,
+      "explanation": "Ega ko'plikda (parents) - are.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Is it cold today?\" \"No, it ___. It's warm.\"",
+      "options": [
+        "is",
+        "isn't",
+        "not",
+        "aren't"
+      ],
+      "answer": 1,
+      "explanation": "It bilan inkor qisqa javob - No, it isn't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which mini-dialogue has a mistake?",
+      "options": [
+        "Is he your cousin? - No, he isn't.",
+        "Are they at school? - Yes, they are.",
+        "Are you OK? - Yes, I'm.",
+        "Is she French? - Yes, she is."
+      ],
+      "answer": 2,
+      "explanation": "Qisqa ijobiy javobda qisqartma yo'q: 'Yes, I am.' bo'lishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the question for this answer: \"No, they aren't. They're in the park.\"",
+      "options": [
+        "Are your friends at home?",
+        "Is your friend at home?",
+        "Where are your friends?",
+        "Are you at home?"
+      ],
+      "answer": 0,
+      "explanation": "Javob 'they' va Yes/No shaklida - ko'plikdagi Yes/No savol kerak; Where savoliga No bilan javob berilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "How many mistakes are there? \"My brother are 15. He not is at school today. Are he ill? Yes, he is.\"",
+      "options": [
+        "one",
+        "three",
+        "two",
+        "four"
+      ],
+      "answer": 1,
+      "explanation": "are -> is, not is -> isn't, Are he -> Is he: 3 ta xato; 'Yes, he is' to'g'ri.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Am I late?\" Choose the correct short answer.",
+      "options": [
+        "Yes, I am.",
+        "Yes, you're.",
+        "No, I'm not.",
+        "Yes, you are."
+      ],
+      "answer": 3,
+      "explanation": "Savol 'I' haqida bo'lsa, javob beruvchi 'you' deydi; qisqa ijobiy javobda qisqartma yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

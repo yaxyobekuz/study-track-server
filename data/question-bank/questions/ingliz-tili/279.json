@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 279,
+  "topicName": "Physical well-being: Planning a balanced diet.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A balanced diet means ___.",
+      "options": [
+        "eating the right amounts of different food groups",
+        "eating only fruit and vegetables every single day",
+        "eating one very big meal a day",
+        "never eating bread, rice or pasta"
+      ],
+      "answer": 0,
+      "explanation": "Muvozanatli ovqatlanish - turli guruhlardan to'g'ri miqdorda iste'mol qilish.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Jack's day: Breakfast - toast with jam and a cola. Lunch - a cheese sandwich and crisps. Dinner - pizza and ice cream.\nWhat is the best advice for Jack?",
+      "options": [
+        "He should eat more ice cream.",
+        "He should eat more fruit and vegetables.",
+        "He shouldn't drink any water.",
+        "He should stop eating dinner."
+      ],
+      "answer": 1,
+      "explanation": "Jack menyusida meva va sabzavot umuman yo'q.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the healthiest snack between meals?",
+      "options": [
+        "a packet of salty crisps and a cola",
+        "a big bar of chocolate",
+        "an apple and a few nuts",
+        "three biscuits and a fizzy drink"
+      ],
+      "answer": 2,
+      "explanation": "Olma va yong'oq - kam shakar, foydali tamaddi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Protein helps your body grow and repair itself. Which foods give us a lot of protein?",
+      "options": [
+        "apples, oranges, bananas and grapes",
+        "butter, sugar and oil",
+        "rice, bread and pasta",
+        "fish, eggs and beans"
+      ],
+      "answer": 3,
+      "explanation": "Baliq, tuxum va dukkaklilar - oqsil manbai.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which dinner is the most balanced?",
+      "options": [
+        "chips, a burger and a large cola",
+        "cake, biscuits and juice",
+        "grilled fish, rice and a salad",
+        "pasta, bread and potatoes"
+      ],
+      "answer": 2,
+      "explanation": "Baliq (oqsil), guruch (kraxmal), salat (sabzavot) - turli guruhlar.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Many health experts say we should eat at least ___ portions of fruit and vegetables a day.",
+      "options": [
+        "one",
+        "two",
+        "fifteen",
+        "five"
+      ],
+      "answer": 3,
+      "explanation": "Mashhur tavsiya: '5 a day' - kuniga kamida 5 porsiya.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Amira's plan: Breakfast - porridge with banana and milk. Lunch - chicken, rice and vegetables. Snack - yoghurt. Dinner - lentil soup, bread and a salad.\nWhat is the best comment?",
+      "options": [
+        "It is balanced: it has all the main food groups.",
+        "It has no protein at all.",
+        "It has too much fat and sugar.",
+        "It has no dairy products."
+      ],
+      "answer": 0,
+      "explanation": "Kraxmal, oqsil (tovuq, yasmiq), sut (milk, yoghurt), meva-sabzavot - hammasi bor.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lunch: white bread, butter, crisps and a cola. Which change makes it more balanced?",
+      "options": [
+        "Add a chocolate bar and keep the cola.",
+        "Change the crisps and cola for an apple and water.",
+        "Change the bread for more crisps.",
+        "Put some more butter on the bread."
+      ],
+      "answer": 1,
+      "explanation": "Yog'li va shirin mahsulotni meva va suvga almashtirish muvozanatni yaxshilaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Don't skip breakfast. If you don't eat in the morning, you often feel hungry at 11 o'clock and eat unhealthy snacks.\"\nWhy does the writer say we should eat breakfast?",
+      "options": [
+        "Breakfast food is cheaper than lunch.",
+        "We can't sleep well without breakfast.",
+        "Snacks at 11 o'clock are always healthy.",
+        "It stops us eating unhealthy snacks later."
+      ],
+      "answer": 3,
+      "explanation": "Nonushta qilmasak, soat 11 da och qolib zararli tamaddi yeymiz.",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"How ___ glasses of water do you drink, and how ___ salt do you put on your food?\"",
+      "options": [
+        "much / many",
+        "many / many",
+        "many / much",
+        "much / much"
+      ],
+      "answer": 2,
+      "explanation": "glasses - sanaladi (many), salt - sanalmaydi (much).",
+      "source": "Gateway 2nd ed. A2, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

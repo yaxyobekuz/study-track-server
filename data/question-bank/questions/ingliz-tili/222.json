@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 222,
+  "topicName": "Grammatika: Present continuous; Present simple and present continuous. | Exam success: Multiple-choice cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Look! The children ___ in the garden.",
+      "options": [
+        "play",
+        "are playing",
+        "is playing",
+        "plays"
+      ],
+      "answer": 1,
+      "explanation": "'Look!' hozir sodir bo'layotgan ishni bildiradi; 'children' ko'plik - 'are playing'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which -ing form is spelt correctly?",
+      "options": [
+        "writeing",
+        "runing",
+        "makeing",
+        "swimming"
+      ],
+      "answer": 3,
+      "explanation": "Qisqa unli + undosh bilan tugagan so'zda undosh ikkilanadi (swimming); -e tushib qoladi (writing, making), 'running'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My dad usually ___ to work, but today he ___ the bus.",
+      "options": [
+        "walks / is taking",
+        "is walking / takes",
+        "walks / takes",
+        "is walking / is taking"
+      ],
+      "answer": 0,
+      "explanation": "'Usually' - odat (present simple), 'today' - vaqtinchalik holat (present continuous).",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ you ___ to music at the moment?",
+      "options": [
+        "Do / listening",
+        "Do / listen",
+        "Are / listening",
+        "Are / listen"
+      ],
+      "answer": 2,
+      "explanation": "Present continuous savoli: Are + subject + -ing; 'at the moment' shuni talab qiladi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I am knowing the answer now.",
+        "She is wanting a new phone.",
+        "We are liking this song a lot.",
+        "I know the answer now."
+      ],
+      "answer": 3,
+      "explanation": "'Know, want, like' holat fe'llari odatda continuous shaklda ishlatilmaydi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Shh! Grandma ___ TV right now - she's asleep on the sofa.",
+      "options": [
+        "isn't watching",
+        "doesn't watch",
+        "not watching",
+        "isn't watch"
+      ],
+      "answer": 0,
+      "explanation": "'Right now' - present continuous inkori: isn't + -ing.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Multiple-choice cloze. 'Hi Ali! I'm in the kitchen at the moment. Mum ___ dinner and I'm helping her. We usually eat at seven.'",
+      "options": [
+        "cooks",
+        "cook",
+        "is cooking",
+        "are cooking"
+      ],
+      "answer": 2,
+      "explanation": "Hozir sodir bo'layotgan ish (at the moment) - 'is cooking'; 'usually' esa keyingi gapga tegishli.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "This week I'm staying with my cousins.",
+        "Every Sunday we are visiting our grandparents.",
+        "We often go to the park after school on Fridays.",
+        "Why are you laughing at me?"
+      ],
+      "answer": 1,
+      "explanation": "'Every Sunday' - takrorlanuvchi odat, present simple kerak: 'we visit'.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'My sister ___ the piano very well, but she ___ it at the moment because she has got a bad hand.'",
+      "options": [
+        "is playing / doesn't play",
+        "plays / doesn't play",
+        "plays / isn't playing",
+        "is playing / isn't playing"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy qobiliyat - present simple (plays); 'at the moment' - present continuous (isn't playing).",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which time expression can complete the sentence? 'Tom is studying a lot for his exams ___.'",
+      "options": [
+        "these days",
+        "yesterday",
+        "usually",
+        "on Mondays"
+      ],
+      "answer": 0,
+      "explanation": "'These days' vaqtinchalik holatni bildirib present continuous bilan keladi; qolganlari odatni bildiradi.",
+      "source": "Gateway A2 Scope & Sequence, Unit 2"
+    }
+  ]
+}

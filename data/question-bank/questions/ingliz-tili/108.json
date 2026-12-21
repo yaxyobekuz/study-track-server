@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 108,
+  "topicName": "Grammatika: There is/There are; Prepositions of place.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "___ two beds in my bedroom.",
+      "options": [
+        "There are",
+        "There is",
+        "They are",
+        "It is"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plikdagi ot (two beds) bilan \"There are\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Is there a TV in the kitchen?\nB: No, ___.",
+      "options": [
+        "it isn't",
+        "there aren't",
+        "there isn't",
+        "isn't there"
+      ],
+      "answer": 2,
+      "explanation": "\"Is there...?\" ga qisqa javob \"No, there isn't\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The picture is ___ the wall above the sofa.",
+      "options": [
+        "at",
+        "under",
+        "between",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "Devorga osilgan narsa — on the wall.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ any chairs in the garden?",
+      "options": [
+        "Is there",
+        "Are there",
+        "There are",
+        "Have there"
+      ],
+      "answer": 1,
+      "explanation": "Ko'plikdagi ot bilan so'roq: \"Are there any...?\"",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many windows ___ in your classroom?",
+      "options": [
+        "are there",
+        "is there",
+        "there are",
+        "there is"
+      ],
+      "answer": 0,
+      "explanation": "How many + ko'plik ot + are there (so'roq tartibi).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My shoes aren't on the bed. They're ___ the bed, on the floor.",
+      "options": [
+        "on",
+        "under",
+        "between",
+        "opposite"
+      ],
+      "answer": 1,
+      "explanation": "Karavot ostida, polda — under.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"There is three posters in my room and they are on the wall.\"",
+      "options": [
+        "on → in",
+        "they → there",
+        "is → are",
+        "posters → poster"
+      ],
+      "answer": 2,
+      "explanation": "three posters — ko'plik, shuning uchun \"There are\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The bank is opposite the school. The café is next to the bank.\"\nWhich statement is true?",
+      "options": [
+        "The café is opposite the bank.",
+        "The school is next to the café.",
+        "The café is behind the school.",
+        "The café and the bank are on the same side."
+      ],
+      "answer": 3,
+      "explanation": "Kafe bank yonida, demak ikkalasi ko'chaning bir tomonida; maktab ro'parada.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Are there any shops near your house?\nB: Yes, ___.",
+      "options": [
+        "they are",
+        "there are",
+        "there is",
+        "are there"
+      ],
+      "answer": 1,
+      "explanation": "\"Are there...?\" ga ijobiy qisqa javob \"Yes, there are\".",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Lisa sits next to Tom. Tom sits next to Ben. Lisa and Ben don't sit together.\"\nWhich statement is true?",
+      "options": [
+        "Lisa sits between Tom and Ben.",
+        "Ben sits next to Lisa.",
+        "Tom sits between Lisa and Ben.",
+        "Ben sits between Lisa and Tom."
+      ],
+      "answer": 2,
+      "explanation": "Tom ikkalasining yonida, Lisa va Ben yonma-yon emas — Tom o'rtada.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

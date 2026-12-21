@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 198,
+  "topicName": "Yozish: An article; A poem. | Exam success: Exam conditions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are writing an article for the school magazine about your favourite holiday place. What is the best title?",
+      "options": [
+        "My Holiday",
+        "The Article About Holiday",
+        "Dear Readers, Hello",
+        "Sun, Sea and Fun in Antalya"
+      ],
+      "answer": 3,
+      "explanation": "Maqola sarlavhasi qisqa, qiziqarli va mavzuni ko'rsatishi kerak; \"Dear...\" — xat boshlanishi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best way to start an article and catch the reader's attention?",
+      "options": [
+        "This is my article.",
+        "I am going to write about a place I visited.",
+        "Have you ever wanted to swim with dolphins?",
+        "Hello, my name is Ali and I'm 12."
+      ],
+      "answer": 2,
+      "explanation": "Maqola boshida o'quvchiga savol berish e'tiborni tortadi; qolganlari zerikarli yoki xatga xos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an article about a holiday place, what usually goes in the LAST paragraph?",
+      "options": [
+        "a short conclusion with your opinion",
+        "the title of the article",
+        "a list of new vocabulary",
+        "your address and the date"
+      ],
+      "answer": 0,
+      "explanation": "Oxirgi paragrafda xulosa: o'z fikringiz yoki tavsiya beriladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The beach is beautiful. ___, the water is very warm in summer.\" Which linking word is best?",
+      "options": [
+        "But",
+        "So",
+        "Because",
+        "Also"
+      ],
+      "answer": 3,
+      "explanation": "Yangi ijobiy ma'lumot qo'shilyapti — \"Also\"; \"But\" qarama-qarshilik, \"So\" natija bildiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the poem with a rhyme: 'In summer days the sun is bright, / We play outside from morning till ___.'",
+      "options": [
+        "evening",
+        "dark",
+        "night",
+        "afternoon"
+      ],
+      "answer": 2,
+      "explanation": "\"bright\" bilan qofiyalanadigan so'z — \"night\" (/aɪt/).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an exam writing task you have 30 minutes. What is the best plan?",
+      "options": [
+        "Write immediately and never check.",
+        "Plan for 5 minutes, write for 20, check for 5.",
+        "Plan for 25 minutes and write for 5.",
+        "Write two different texts and then choose one."
+      ],
+      "answer": 1,
+      "explanation": "Imtihon sharoitida vaqtni rejalash, yozish va tekshirishga taqsimlash kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are checking your article in exam conditions. Which sentence has a mistake?",
+      "options": [
+        "We're going to visit the castle on Sunday.",
+        "You should take an umbrella because it rains.",
+        "You must to buy a ticket before the trip.",
+        "In winter it is very cold and snowy."
+      ],
+      "answer": 2,
+      "explanation": "\"must\" dan keyin \"to\" ishlatilmaydi: You must buy...",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Task: 'Write an article (80–100 words) for a school magazine about a good place for a holiday. Say what people can do there and what the weather is like.' Which plan covers ALL parts of the task?",
+      "options": [
+        "Title; your family; your school; hobbies",
+        "Greeting; the weather; your signature",
+        "Title; history of the town; hotels",
+        "Title; place and activities; weather; advice"
+      ],
+      "answer": 3,
+      "explanation": "Topshiriq faoliyatlar va ob-havoni so'raydi — faqat shu reja ikkalasini ham qamraydi va maqola shakliga mos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the poem: 'Rain on the window, / Rain on the street, / Rain on my umbrella, / Rain on my feet.' Which lines rhyme?",
+      "options": [
+        "lines 1 and 2",
+        "lines 2 and 4",
+        "lines 1 and 3",
+        "lines 3 and 4"
+      ],
+      "answer": 1,
+      "explanation": "\"street\" (2-qator) va \"feet\" (4-qator) qofiyalanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your article must be 80–100 words, but you only have 60 words. What is the best way to improve it?",
+      "options": [
+        "Add details and examples about activities.",
+        "Repeat the same sentence three or four times.",
+        "Add words that aren't about the topic.",
+        "Write the title again at the end."
+      ],
+      "answer": 0,
+      "explanation": "So'z sonini mavzuga oid tafsilot va misollar bilan oshirish kerak; takror yoki aloqasiz gaplar baho tushiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 10"
+    }
+  ]
+}

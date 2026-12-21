@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 40,
+  "topicName": "Sport, bo'sh vaqt va fasllar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In winter many people ___ skiing in the mountains.",
+      "options": [
+        "play",
+        "do",
+        "go",
+        "make"
+      ],
+      "answer": 2,
+      "explanation": "-ing bilan tugaydigan sport turlari bilan go ishlatiladi: go skiing.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My brother ___ tennis every Saturday.",
+      "options": [
+        "goes",
+        "plays",
+        "does",
+        "makes"
+      ],
+      "answer": 1,
+      "explanation": "To'p bilan o'ynaladigan sport turlari bilan play ishlatiladi: play tennis.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ yoga twice a week at the sports centre.",
+      "options": [
+        "do",
+        "play",
+        "go",
+        "make"
+      ],
+      "answer": 0,
+      "explanation": "Yoga, aerobics kabi mashg'ulotlar bilan do ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In Britain it is hot in ___ and the days are long, but it is cold in ___.",
+      "options": [
+        "winter / summer",
+        "autumn / spring",
+        "summer / winter",
+        "spring / summer"
+      ],
+      "answer": 2,
+      "explanation": "Yozda (summer) issiq va kunlar uzun, qishda (winter) sovuq.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What did you do on holiday?\nB: We went ___ every day — the sea was warm.",
+      "options": [
+        "swimming",
+        "swim",
+        "to swim",
+        "swam"
+      ],
+      "answer": 0,
+      "explanation": "go + -ing: went swimming.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sport do we use with 'play'?",
+      "options": [
+        "swimming",
+        "skiing",
+        "sailing",
+        "football"
+      ],
+      "answer": 3,
+      "explanation": "play football; swimming, skiing, sailing bilan go ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "We played skiing in the Alps last winter.",
+        "She goes swimming every summer.",
+        "They do football after school.",
+        "I go yoga on Mondays."
+      ],
+      "answer": 1,
+      "explanation": "go swimming to'g'ri; go skiing, play football, do yoga bo'lishi kerak.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sport is used with 'go', not 'play'?",
+      "options": [
+        "football",
+        "tennis",
+        "golf",
+        "cycling"
+      ],
+      "answer": 3,
+      "explanation": "go cycling; football, tennis, golf bilan play ishlatiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Last summer the Browns went to Spain. It was very hot, so they stayed in the hotel in the afternoons. They went sailing in the morning and played tennis in the evening.'\nWhy did they stay in the hotel in the afternoons?",
+      "options": [
+        "because it rained",
+        "because it was very hot",
+        "because they were tired",
+        "because the beach was closed"
+      ],
+      "answer": 1,
+      "explanation": "Matnda: It was very hot, so they stayed in the hotel.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Do you like winter sports?\nB: Yes, I ___ ice-skating and I ___ ice hockey with my friends.",
+      "options": [
+        "go / play",
+        "play / go",
+        "do / go",
+        "go / do"
+      ],
+      "answer": 0,
+      "explanation": "go ice-skating (-ing faoliyat), play ice hockey (jamoaviy o'yin).",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

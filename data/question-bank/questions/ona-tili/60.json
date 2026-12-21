@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 60,
+  "topicName": "Fe'l bo'yicha amaliy mashqlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'Biz qishloqqa yetib kelganimizda, quyosh botayotgan edi' gapidagi 'botayotgan edi' fe'li qaysi zamonda?",
+      "options": [
+        "o'tgan zamon davom",
+        "hozirgi zamon davom",
+        "aniq o'tgan zamon",
+        "kelasi zamon maqsad"
+      ],
+      "answer": 0,
+      "explanation": "-ayotgan edi shakli o'tmishda ma'lum paytda davom etib turgan harakatni bildiradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Men xat yozaman' gapini aniq o'tgan zamon, bo'lishsiz, I shaxs ko'plik shakliga o'tkazing.",
+      "options": [
+        "Biz xat yozmaymiz.",
+        "Biz xat yozmadik.",
+        "Men xat yozmadim.",
+        "Biz xat yozmadingiz."
+      ],
+      "answer": 1,
+      "explanation": "yoz-ma-di-k: -ma bo'lishsizlik, -di aniq o'tgan zamon, -k I shaxs ko'plik.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ko'rishmadingizmi' so'zida qaysi qo'shimcha YO'Q?",
+      "options": [
+        "birgalik nisbat qo'shimchasi",
+        "bo'lishsizlik qo'shimchasi",
+        "orttirma nisbat qo'shimchasi",
+        "aniq o'tgan zamon qo'shimchasi"
+      ],
+      "answer": 2,
+      "explanation": "ko'r-ish (birgalik)-ma (bo'lishsiz)-di (aniq o'tgan)-ngiz (II shaxs ko'plik)-mi (so'roq); orttirma nisbat qo'shimchasi yo'q.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'O'qituvchi bergan topshiriqni o'z vaqtida bajardik' gapidagi 'bergan' qaysi fe'l shakli?",
+      "options": [
+        "ravishdosh",
+        "harakat nomi",
+        "shart mayli",
+        "sifatdosh"
+      ],
+      "answer": 3,
+      "explanation": "'Bergan' -gan qo'shimchasi bilan 'qanday topshiriq?' so'rog'iga javob bo'lib, sifatdosh hisoblanadi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda harakat nomi, sifatdosh va ravishdosh — uchalasi ham qatnashgan?",
+      "options": [
+        "Bola kutubxonaga kirib, yangi kitob so'radi.",
+        "O'qishni sevadigan bola kirib, kitob so'radi.",
+        "Kitob o'qishni sevadigan bola kutubxonaga keldi.",
+        "Kutubxonaga kelgan bola kitob o'qishni boshladi."
+      ],
+      "answer": 1,
+      "explanation": "o'qishni — harakat nomi, sevadigan — sifatdosh, kirib — ravishdosh; boshqa gaplarda bu shakllardan biri yetishmaydi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ukam rasm chizdi' gapidagi fe'lni kelasi zamon maqsad shakliga o'tkazing.",
+      "options": [
+        "Ukam rasm chizyapti.",
+        "Ukam rasm chizayotgan edi.",
+        "Ukam rasm chizmoqchi.",
+        "Ukam rasm chizibdi."
+      ],
+      "answer": 2,
+      "explanation": "Kelasi zamon maqsad shakli -moqchi qo'shimchasi bilan yasaladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda fe'l shaklida shaxs-son moslashuvi buzilgan?",
+      "options": [
+        "Agar siz kelsangiz, biz kutamiz.",
+        "Agar sen kelsang, men kutaman.",
+        "Agar ular kelsa, biz kutamiz.",
+        "Agar biz kelsam, siz kutasiz."
+      ],
+      "answer": 3,
+      "explanation": "'Biz' I shaxs ko'plik, shart maylida unga 'kelsak' mos; 'kelsam' I shaxs birlik shakli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Eshik birdan ochildi' gapidagi fe'l qaysi nisbatda?",
+      "options": [
+        "majhul nisbat",
+        "orttirma nisbat",
+        "birgalik nisbat",
+        "aniq nisbat"
+      ],
+      "answer": 0,
+      "explanation": "och-il-di: -il qo'shimchasi harakat bajaruvchisi noma'lumligini bildiruvchi majhul nisbat hosil qilgan.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Akam bizga doim yordam berardi' gapidagi kesim haqida to'g'ri fikrni toping.",
+      "options": [
+        "juft fe'l, o'tgan zamon davom",
+        "qo'shma fe'l, hozirgi-kelasi zamon",
+        "qo'shma fe'l, o'tgan zamon davom",
+        "sodda fe'l, aniq o'tgan zamon"
+      ],
+      "answer": 2,
+      "explanation": "'Yordam bermoq' — ot + fe'ldan tuzilgan qo'shma fe'l; -ar edi (berardi) o'tmishda takrorlanib turgan harakatni bildiruvchi o'tgan zamon davom shakli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Men uyga keldim, onam ovqat pishirayotgan edi, singlim esa dars tayyorladi' gapida nechta fe'l aniq o'tgan zamonda?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 1,
+      "explanation": "keldim va tayyorladi — aniq o'tgan zamon (-di); pishirayotgan edi — o'tgan zamon davom shakli.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

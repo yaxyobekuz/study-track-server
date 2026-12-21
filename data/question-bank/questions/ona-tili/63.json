@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 63,
+  "topicName": "Olmosh tushunchasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Olmoshning asosiy xususiyati qaysi?",
+      "options": [
+        "narsa-buyumning belgisini bevosita nomlab ko'rsatadi",
+        "harakatning bajarilish tarzini bevosita ifodalaydi",
+        "so'z va gaplarni o'zaro bog'lab, gap tuzishga xizmat qiladi",
+        "boshqa so'z turkumlari o'rnida qo'llanib, ularga ishora qiladi"
+      ],
+      "answer": 3,
+      "explanation": "Olmosh narsa, belgi, miqdorni nomlamaydi, balki ular o'rnida qo'llanib, ularga ishora qiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Bog'da olma, nok, o'rik pishdi. Bularning hammasi shirin.' 'Bular' olmoshi nimaning o'rnida kelgan?",
+      "options": [
+        "birinchi gapdagi bog' so'zining",
+        "olma, nok, o'rik so'zlarining",
+        "pishdi fe'lining",
+        "shirin sifatining"
+      ],
+      "answer": 1,
+      "explanation": "Bular ikkinchi gapda oldingi gapdagi olma, nok, o'rik so'zlari o'rnida qo'llangan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olmosh sifat o'rnida (belgi ma'nosida) qo'llangan?",
+      "options": [
+        "U menga kitob sovg'a qildi.",
+        "Sen kutubxonaga qachon borasan?",
+        "Bunday kitobni hali o'qimaganman.",
+        "Kitoblarning nechtasini o'qiding?"
+      ],
+      "answer": 2,
+      "explanation": "Bunday — qanday? so'rog'iga javob bo'lib, belgi bildiradi, ya'ni sifat o'rnida; u, menga — ot, qachon — ravish, nechta — son o'rnida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi olmosh son o'rnida qo'llanadi?",
+      "options": [
+        "nechta",
+        "kim",
+        "qanday",
+        "qayerda"
+      ],
+      "answer": 0,
+      "explanation": "Nechta miqdorni so'raydi, son o'rnida keladi; kim — ot, qanday — sifat, qayerda — ravish o'rnida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi so'zlarning barchasi olmosh?",
+      "options": [
+        "biz, ular, tez, kim",
+        "bu, shu, chiroyli, o'z",
+        "siz, hamma, va, nima",
+        "men, kim, hamma, bular"
+      ],
+      "answer": 3,
+      "explanation": "Tez — ravish, chiroyli — sifat, va — bog'lovchi; to'rtinchi qatordagi men, kim, hamma, bular — hammasi olmosh.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Olmoshga xos bo'lmagan xususiyatni toping.",
+      "options": [
+        "aniq ma'nosi matn yoki nutq vaziyatidan bilinadi",
+        "ot, sifat, son, ravish o'rnida qo'llana oladi",
+        "doimo bitta aniq narsani nomlab, mustaqil ma'no beradi",
+        "ko'pchiligi kelishik va ko'plik qo'shimchasini oladi"
+      ],
+      "answer": 2,
+      "explanation": "Olmosh aniq narsani nomlamaydi, uning ma'nosi matndan yoki vaziyatdan aniqlanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ota-onamga xat yozdim. Ular tez orada javob yuborishadi.' 'Ular' olmoshining vazifasi va o'rnini bosgan so'zi qaysi?",
+      "options": [
+        "to'ldiruvchi; ota-ona",
+        "ega; ota-ona",
+        "ega; xat",
+        "kesim; javob"
+      ],
+      "answer": 1,
+      "explanation": "Ular — kim javob yuborishadi? so'rog'iga javob beruvchi ega, oldingi gapdagi ota-ona o'rnida kelgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olmosh ravish o'rnida (harakat belgisini so'rab) qo'llangan?",
+      "options": [
+        "Siz bu ishni qanday bajardingiz?",
+        "Qanday kitob o'qiyapsan?",
+        "Bu ishni kim bajardi?",
+        "Bu ishlardan nechtasini bajardingiz?"
+      ],
+      "answer": 0,
+      "explanation": "Birinchi gapda qanday fe'lga bog'lanib, harakatning tarzini so'raydi — ravish o'rnida; ikkinchisida otga bog'lanib sifat o'rnida.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Olmoshning mustaqil so'z turkumi ekanini qaysi belgisi ko'rsatadi?",
+      "options": [
+        "so'z va gaplarni bog'lash uchun xizmat qilishi",
+        "so'roqqa javob berib, gap bo'lagi bo'la olishi",
+        "faqat boshqa so'zga qo'shilib ma'no berishi",
+        "so'zga qo'shimcha ma'no yoki ta'kid berishi"
+      ],
+      "answer": 1,
+      "explanation": "Olmosh so'roqqa javob beradi va gapda ega, to'ldiruvchi, aniqlovchi kabi bo'lak bo'ladi — bu mustaqil so'z turkumi belgisi; qolganlari yordamchi so'zlarga xos.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda olmosh qatnashmagan?",
+      "options": [
+        "Hamma bolalar hovlida quvnab o'ynadi.",
+        "Ular hovlida quvnab o'ynashdi.",
+        "Bolalar hovlida quvnab o'ynashdi.",
+        "Hovlida kim quvnab o'ynadi?"
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda olmosh yo'q; hamma, ular, kim — olmoshlar.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

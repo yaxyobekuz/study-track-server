@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 17,
+  "topicName": "Tovush ortishi",
+  "questions": [
+    {
+      "difficulty": "hard",
+      "text": "Ayrim o'zlashma so'zlar so'zlashuvda so'z boshiga unli orttirib talaffuz qilinadi. Qaysi misolda aynan shu hodisa ko'rsatilgan?",
+      "options": [
+        "stol — [stul]",
+        "stol — [ustol]",
+        "kran — [kiran]",
+        "radio — [radiyo]"
+      ],
+      "answer": 1,
+      "explanation": "[ustol]da so'z boshiga u unlisi ortgan; [kiran] va [radiyo]da tovush so'z o'rtasida ortgan, [stul] esa boshqa so'z.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z yozilishidan farqli ravishda talaffuzda unli ortib aytiladi?",
+      "options": [
+        "kitob",
+        "daftar",
+        "maktab",
+        "fikr"
+      ],
+      "answer": 3,
+      "explanation": "«Fikr» so'zi [fikir] tarzida, ikki undosh orasida i unlisi orttirilib talaffuz qilinadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda tovush ortishi yuz bergan so'zlar to'g'ri yozilgan?",
+      "options": [
+        "shunda, unga, bundan",
+        "shuda, unga, bundan",
+        "shunda, uga, bundan",
+        "shunda, unga, budan"
+      ],
+      "answer": 0,
+      "explanation": "U, bu, shu olmoshlariga -ga, -da, -dan qo'shilganda n tovushi ortadi: unga, shunda, bundan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tovush ortishi deb nimaga aytiladi?",
+      "options": [
+        "so'zdagi bir tovushning talaffuzda tushib qolishi",
+        "bir tovushning boshqa tovushga almashishi",
+        "so'z tarkibida aslida bo'lmagan tovushning paydo bo'lishi",
+        "ikki so'zning qo'shilib, bitta so'zga aylanishi"
+      ],
+      "answer": 2,
+      "explanation": "Tovush ortishida so'z yoki qo'shimcha chegarasida yangi tovush qo'shiladi: u + ga → unga.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda so'zning yozilishi va talaffuzi tovush ortishi hisobiga farqlanadi?",
+      "options": [
+        "sabr — [sabir]",
+        "kitob — [kitop]",
+        "do'st — [do's]",
+        "baland — [balan]"
+      ],
+      "answer": 0,
+      "explanation": "[sabir]da i unlisi ortgan; [kitop]da tovush almashgan, [do's] va [balan]da tovush tushib qolgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikmada qo'shimcha qo'shilganda tovush ortishi yuz BERMAYDI?",
+      "options": [
+        "u + ga",
+        "shu + da",
+        "men + ga",
+        "bu + dan"
+      ],
+      "answer": 2,
+      "explanation": "Menga so'zidagi n o'zakning o'zida bor; unga, shunda, bundan so'zlarida esa n tovushi ortgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z talaffuzida ikki unli orasida «y» tovushi ortadi?",
+      "options": [
+        "shahar",
+        "sher",
+        "shamol",
+        "shoir"
+      ],
+      "answer": 3,
+      "explanation": "«Shoir» so'zi [shoyir] tarzida talaffuz qilinadi: o va i unlilari orasida y ortadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z tovush ortishi bilan hosil bo'lgan?",
+      "options": [
+        "oyday",
+        "bunday",
+        "toshday",
+        "gulday"
+      ],
+      "answer": 1,
+      "explanation": "bu + day → bunday: olmoshga qo'shimcha qo'shilganda n tovushi ortgan; oyday, toshday so'zlarida ortish yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tovush ortishi asosan qanday hollarda yuz beradi?",
+      "options": [
+        "so'zga qo'shimcha qo'shilganda va o'zlashma so'zlar talaffuzida",
+        "faqat qo'shma so'zlar hosil bo'lganda",
+        "faqat so'z oxirida, jarangli undoshdan keyin",
+        "faqat juft so'zlarning ikkinchi qismida"
+      ],
+      "answer": 0,
+      "explanation": "Masalan, u + ga → unga (qo'shimcha qo'shilganda), fikr → [fikir], shoir → [shoyir] (talaffuzda).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z talaffuzida tovush ortishi kuzatilmaydi?",
+      "options": [
+        "oila",
+        "ism",
+        "shoir",
+        "olma"
+      ],
+      "answer": 3,
+      "explanation": "Oila [oyila], shoir [shoyir] — y ortadi, ism [isim] — i ortadi; olma esa yozilganidek aytiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

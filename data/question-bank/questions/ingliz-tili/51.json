@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 51,
+  "topicName": "Ranglar, kiyimlar va Present Continuous",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Look! Anna ___ a beautiful red dress today.",
+      "options": [
+        "wears",
+        "is wearing",
+        "wearing",
+        "are wearing"
+      ],
+      "answer": 1,
+      "explanation": "Look! va today — hozir sodir bo'layotgan holat: Present Continuous, she is wearing.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's very cold and snowy today. What is Tom probably wearing?",
+      "options": [
+        "shorts, a T-shirt and sandals",
+        "a swimsuit and sunglasses",
+        "a thin shirt and shorts",
+        "a coat, a scarf and boots"
+      ],
+      "answer": 3,
+      "explanation": "Sovuq va qorli kunda issiq kiyim kiyiladi: coat, scarf, boots.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What ___ you doing?\nB: I'm reading a magazine.",
+      "options": [
+        "are",
+        "do",
+        "is",
+        "does"
+      ],
+      "answer": 0,
+      "explanation": "Present Continuous so'roq gapi: What are you doing?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct spelling: The children are ___ in the park.",
+      "options": [
+        "runing",
+        "runeing",
+        "running",
+        "runnig"
+      ],
+      "answer": 2,
+      "explanation": "Bitta unli + bitta undosh bilan tugagan qisqa fe'lda oxirgi undosh ikkilanadi: run → running.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If you mix red and white, you get ___.",
+      "options": [
+        "grey",
+        "orange",
+        "pink",
+        "green"
+      ],
+      "answer": 2,
+      "explanation": "Qizil + oq = pushti (pink); grey = black + white, orange = red + yellow.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at Sam. He ___ a tie today — his shirt is open at the neck.",
+      "options": [
+        "isn't wearing",
+        "doesn't wearing",
+        "not wearing",
+        "aren't wearing"
+      ],
+      "answer": 0,
+      "explanation": "Present Continuous inkori: he + isn't + V-ing.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the INCORRECT sentence.",
+      "options": [
+        "They're swimming in the sea.",
+        "He's making a cake.",
+        "I'm lying on the sofa.",
+        "She's siting next to the window."
+      ],
+      "answer": 3,
+      "explanation": "sit → sitting (t ikkilanadi); siting — imlo xatosi. swimming, making, lying to'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Is your brother wearing his blue jacket?\nB: No, ___. He's wearing his black one.",
+      "options": [
+        "he doesn't",
+        "he isn't",
+        "he not is",
+        "he aren't"
+      ],
+      "answer": 1,
+      "explanation": "Is ...? savoliga qisqa javob: No, he isn't.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Why are you wearing a coat?",
+        "Why you are wearing a coat?",
+        "Why are you wear a coat?",
+        "Why do you wearing a coat?"
+      ],
+      "answer": 0,
+      "explanation": "So'roqda tartib: Wh-word + am/is/are + subject + V-ing.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the words in order: wearing / what / she / colour / is / ?",
+      "options": [
+        "What colour she is wearing?",
+        "What is she wearing colour?",
+        "What she is wearing colour?",
+        "What colour is she wearing?"
+      ],
+      "answer": 3,
+      "explanation": "What colour birga turadi, keyin is + she + wearing.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

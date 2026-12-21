@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 558,
+  "topicName": "Erica Meltzer Reading Advanced: Scientific & Historical Literature",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Many plants respond to drought by closing the stomata, or pores, on their leaves. This limits water loss but also cuts off the carbon dioxide needed for photosynthesis. Botanist Lena Ortiz wondered whether some desert shrubs avoid this trade-off. Monitoring creosote bushes over two summers, her team found that the shrubs opened their stomata widely at dawn, when the air is coolest and most humid, absorbing much of the day's carbon dioxide before closing them for the hot afternoon.\n\nWhich choice best states the main idea of the text?",
+      "options": [
+        "Ortiz's team found that some desert shrubs time the opening of their stomata to reduce the cost of saving water.",
+        "Ortiz's team showed that desert shrubs do not need to close their stomata at all during long periods of drought.",
+        "Most plants absorb more carbon dioxide during hot afternoons than they do in the cool hours around dawn.",
+        "Desert shrubs lose more water at dawn than other plants do during the hottest part of the afternoon."
+      ],
+      "answer": 0,
+      "explanation": "Matn: butalar og'izchalarni salqin tongda ochib, kunduzi yopadi — ya'ni suvni tejash \"narxini\" vaqtni tanlash orqali kamaytiradi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "medium",
+      "text": "When the canal opened in 1825, merchants in the port city quickly saw its promise. Shipping costs fell sharply, and goods that had once taken weeks to reach the coast now arrived in days. Yet some farmers in the older eastern counties viewed the waterway with suspicion, fearing that cheap grain from the western territories would ______ the prices they could command at market.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "elevate",
+        "conceal",
+        "depress",
+        "certify"
+      ],
+      "answer": 2,
+      "explanation": "Arzon g'alla bozorda narxni tushiradi — fermerlarning qo'rquvi shundan; \"depress\" = pasaytirmoq.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Fossilized pollen preserved in lake sediments allows researchers to reconstruct past vegetation. In sediment cores from a lake in northern Europe, pollen from oak and elm trees dominates layers dated to about 7,000 years ago. In layers dated to about 5,500 years ago, elm pollen drops abruptly, while pollen from cereal grains and from weeds typical of cleared fields appears for the first time. Some researchers attribute the elm decline to disease, but the simultaneous appearance of cereal pollen suggests that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "the oak trees around the lake were more vulnerable to disease than the elms were.",
+        "human activity may also have contributed to the change in the surrounding forest.",
+        "pollen records cannot reliably be used to date changes in ancient vegetation.",
+        "cereal grains were cultivated near the lake before the oak and elm forests appeared."
+      ],
+      "answer": 1,
+      "explanation": "Don ekinlari va tozalangan dala begona o'tlari bir vaqtda paydo bo'lgani — odamlar o'rmonni tozalab dehqonchilik qilganiga ishora.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the mid-nineteenth century, many physicians believed that diseases such as cholera spread through foul-smelling air. Working in a crowded district of London, one physician marked the homes of cholera victims on a map and noticed that the cases clustered around a single public water pump. After the pump's handle was removed, new cases in the district declined. His findings, though not immediately accepted, eventually helped shift attention toward contaminated water.\n\nWhich choice best describes the overall structure of the text?",
+      "options": [
+        "It describes a medical theory, explains why that theory was correct, and lists the objections raised against it.",
+        "It compares two physicians' maps of a disease outbreak and then evaluates which of the maps was more accurate.",
+        "It describes a public health policy and then explains why that policy failed to reduce the number of cases.",
+        "It presents a widely held belief, describes an investigation that challenged it, and notes its later influence."
+      ],
+      "answer": 3,
+      "explanation": "Matn: keng tarqalgan qarash (havo) → unga zid tadqiqot (xarita, nasos) → keyingi ta'siri (suvga e'tibor).",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Astronomer Priya Nair studies a dwarf galaxy that today contains very little gas, the raw material from which new stars form. Nair hypothesizes that the galaxy lost most of its gas when it passed close to a much larger neighboring galaxy roughly two billion years ago.\n\nWhich finding, if true, would most directly support Nair's hypothesis?",
+      "options": [
+        "The larger neighboring galaxy contains many young stars that formed within the last hundred million years.",
+        "The dwarf galaxy's youngest stars are all about two billion years old, suggesting that star formation stopped around then.",
+        "Other dwarf galaxies located far from any large galaxy also contain very little gas for forming stars.",
+        "The dwarf galaxy contains roughly the same amount of gas today as it contained two billion years ago."
+      ],
+      "answer": 1,
+      "explanation": "Gaz yo'qolsa yangi yulduz paydo bo'lmaydi; eng yosh yulduzlar ~2 mlrd yillik bo'lishi gaz aynan o'sha paytda yo'qolganini tasdiqlaydi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Official accounts of the 1840s expedition describe the explorers' supplies as ample, but letters written by crew members tell a different story. One sailor complained that the ship's biscuits were ______ by insects, and another wrote that the fresh water had turned brackish within weeks.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "nourished",
+        "preserved",
+        "distinguished",
+        "infested"
+      ],
+      "answer": 3,
+      "explanation": "Hasharotlar bosgan pechene — \"infested\"; matn rasmiy hisobotga zid, ta'minot yomon bo'lganini ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Most songbirds learn their songs from adult males during a brief window early in life. Biologist Tomas Reyes raised young zebra finches in isolation and then, after the usual learning window had closed, exposed some of them to recordings of adult song and housed others with a live adult male. The birds that heard only recordings did not learn the song, but the birds housed with a live tutor did, even though the window had supposedly closed. Reyes concluded that ______\n\nWhich choice most logically completes the text?",
+      "options": [
+        "zebra finches cannot learn song from adult males once the usual learning window has closed.",
+        "recordings of adult song are more effective tutors for young finches than live adult males are.",
+        "social interaction may extend the period during which young finches are able to learn song.",
+        "young finches raised in isolation develop songs identical to those of birds raised with tutors."
+      ],
+      "answer": 2,
+      "explanation": "Faqat tirik ustoz bilan yashagan qushlar \"oyna\" yopilgandan keyin ham o'rgandi — demak ijtimoiy muloqot o'rganish davrini uzaytiradi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Text 1\nHistorians have long credited the printing press with rapidly spreading the ideas of the Protestant Reformation across sixteenth-century Europe. Pamphlets could be produced cheaply and in large numbers, reaching readers far beyond the cities where they were written.\n\nText 2\nHistorian Inés Calder agrees that printed pamphlets circulated widely, but she notes that most Europeans of the period could not read. In her view, Reformation ideas spread chiefly because pamphlets were read aloud in taverns, markets, and churches, so that a single copy might reach dozens of listeners.\n\nBased on the texts, how would Calder most likely respond to the view presented in Text 1?",
+      "options": [
+        "She would accept that pamphlets circulated widely but argue that most people heard them rather than read them.",
+        "She would reject the claim that printed pamphlets circulated widely in sixteenth-century Europe at all.",
+        "She would argue that each printed pamphlet reached fewer listeners than readers in most European cities.",
+        "She would claim that the printing press had no real connection to the spread of Reformation ideas."
+      ],
+      "answer": 0,
+      "explanation": "Calder keng tarqalganini qabul qiladi (\"agrees\"), lekin asosiy yo'l — ovoz chiqarib o'qish, chunki ko'pchilik savodsiz edi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Paleontologist Hana Kim studied fossils of a large feathered dinosaur that lived in a warm climate. Some researchers argue that the animal's feathers served mainly to keep it warm, but Kim suspects that the feathers were used chiefly for display, such as attracting mates.\n\nWhich finding, if true, would most directly support Kim's view over the alternative?",
+      "options": [
+        "The feathers are concentrated on the tail and forelimbs and are absent from most of the torso.",
+        "The feathers covered the animal's entire body evenly, including the torso and neck.",
+        "Similar feathers have been found on smaller dinosaurs that lived in cold climates.",
+        "The dinosaur's bones show that it grew rapidly during its first few years of life."
+      ],
+      "answer": 0,
+      "explanation": "Issiqlik uchun pat butun tanani qoplashi kerak; patlar faqat dum va oldingi oyoqlarda bo'lishi ko'rgazma vazifasiga mos.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A historian examined payroll records from a nineteenth-century textile mill. In 1830, the mill employed 120 workers, 85 of whom were women. By 1850, the mill employed 300 workers, 150 of whom were women. The historian claims that although the number of women working at the mill grew, women came to make up a smaller portion of its workforce.\n\nWhich choice most effectively uses data from the text to support the historian's claim?",
+      "options": [
+        "The mill's total workforce more than doubled between 1830 and 1850, rising from 120 to 300 workers.",
+        "Women made up exactly half of the mill's workforce in both 1830 and in 1850, according to the records.",
+        "The number of women rose from 85 to 150, while their share of the workforce fell from about 71 percent to 50 percent.",
+        "The number of men working at the mill fell from 35 in 1830 to 150 in 1850, according to the records."
+      ],
+      "answer": 2,
+      "explanation": "85/120 ≈ 71%, 150/300 = 50%: soni oshgan, ulushi kamaygan — da'voning ikkala qismini ko'rsatadi.",
+      "source": "Erica Meltzer Verbal, Reading: Science & History"
+    }
+  ]
+}

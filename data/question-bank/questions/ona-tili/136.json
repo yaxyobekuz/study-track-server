@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 136,
+  "topicName": "Esse turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Mavzu: \"Shahar va qishloq hayoti: o'xshash va farqli jihatlar\". Bu mavzu qaysi esse turiga mos?",
+      "options": [
+        "Qiyoslash essesi",
+        "Muammoli esse",
+        "Tahliliy esse",
+        "Fikr bildirish essesi"
+      ],
+      "answer": 0,
+      "explanation": "Ikki obyektning o'xshash va farqli tomonlarini solishtirish — qiyoslash essesining vazifasi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mavzu: \"Yoshlar orasida kitobxonlikning pasayishi: sabablari va yechimlari\". Bu mavzu qaysi esse turiga mos?",
+      "options": [
+        "Qiyoslash essesi",
+        "Fikr bildirish essesi",
+        "Muammoli esse",
+        "Tahliliy esse"
+      ],
+      "answer": 2,
+      "explanation": "Muammo qo'yilib, uning sabablari va hal etish yo'llari ko'rsatilishi muammoli essega xos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse parchasi: \"Hikoyada muallif qahramonning ichki holatini peyzaj orqali ochadi: yomg'irli kech uning g'amiga hamohang. Bundan tashqari, qisqa, uzuq-yuluq dialoglar qahramonning sarosimasini ko'rsatadi.\" Parcha qaysi esse turiga mansub?",
+      "options": [
+        "Muammoli esse",
+        "Tahliliy esse",
+        "Qiyoslash essesi",
+        "Muhokama essesi"
+      ],
+      "answer": 1,
+      "explanation": "Asar qismlarga ajratilib, obraz qanday vositalar (peyzaj, dialog) bilan yaratilgani o'rganilmoqda — bu tahliliy esse.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Esse kirishidan parcha: \"Ba'zilar maktab formasi erkinlikni cheklaydi, deb hisoblaydi. Boshqalar esa u tenglik va intizomni ta'minlaydi, deydi. Keling, har ikki fikrni tarozuga qo'yib ko'raylik.\" Bu qaysi esse turining kirishi?",
+      "options": [
+        "Qiyoslash essesi",
+        "Tahliliy esse",
+        "Muammoli esse",
+        "Muhokama essesi"
+      ],
+      "answer": 3,
+      "explanation": "Bitta masala bo'yicha qarama-qarshi ikki fikrni baholash — muhokama; qiyoslashda esa ikki obyekt solishtiriladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi kirish gapi fikr bildirish essesiga xos?",
+      "options": [
+        "Ushbu esseda ingliz va nemis tillarini o'zaro solishtiramiz.",
+        "Chet tilini o'rganishdagi qiyinchiliklar va ularning yechimlarini ko'ramiz.",
+        "Menimcha, har bir o'quvchi kamida bitta chet tilini mukammal bilishi shart.",
+        "Chet tilini erta o'rganish tarafdorlari va muxoliflari fikrini tahlil qilamiz."
+      ],
+      "answer": 2,
+      "explanation": "Fikr bildirish essesi muallifning aniq pozitsiyasi (\"Menimcha...\") bilan boshlanadi; qolganlari qiyoslash, muammoli va muhokama esselariga xos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi mavzu tahliliy essega eng mos keladi?",
+      "options": [
+        "\"O'tkan kunlar\" romanida Otabek obrazini yaratish vositalari",
+        "Kitob yoki kino: qaysi biri foydaliroq?",
+        "Menimcha, eng sharafli kasb — o'qituvchilik",
+        "Orol dengizi muammosi va uning yechimlari"
+      ],
+      "answer": 0,
+      "explanation": "Tahliliy esse obyektni (asar, obraz) qismlarga ajratib, qanday yaratilganini o'rganadi; qolganlari muhokama/qiyoslash, fikr bildirish va muammoli mavzular.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qiyoslash essesining asosiy qismi uchun eng to'g'ri reja qaysi?",
+      "options": [
+        "1-xatboshi: muammo; 2-xatboshi: sabablar; 3-xatboshi: yechimlar",
+        "Faqat birinchi obyekt tavsifi, ikkinchi obyekt tilga olinmaydi",
+        "1-xatboshi: muallif tarjimai holi; 2-xatboshi: shaxsiy xotiralar",
+        "1-xatboshi: o'xshashliklar; 2-xatboshi: farqlar; 3-xatboshi: umumiy baho"
+      ],
+      "answer": 3,
+      "explanation": "Qiyoslashda ikki obyekt umumiy va farqli jihatlari bo'yicha solishtiriladi; \"muammo-sabab-yechim\" muammoli essega xos.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Shaharlarda havo ifloslanishi\" mavzusidagi muammoli esse rejasi: 1) Muammoning ko'lami (raqamlar); 2) Ifloslanish sabablari: transport, sanoat; 3) Xulosa. Rejada muammoli essega xos qaysi qism yetishmayapti?",
+      "options": [
+        "Ikki shahar havosining o'xshash jihatlari",
+        "Muammoni hal etish yo'llari, takliflar",
+        "Muallifning bolalikdagi shaxsiy xotiralari",
+        "Mavzuga oid she'riy parcha va uning tahlili"
+      ],
+      "answer": 1,
+      "explanation": "Muammoli esse muammo, uning sabablari va hal etish yo'llarini yoritadi; rejada yechimlar qismi yo'q.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchiga \"Masofaviy ta'limning afzallik va kamchiliklari\" mavzusida muhokama essesi berildi. U faqat afzalliklarni yozib, \"Demak, masofaviy ta'lim eng yaxshisi\" deb yakunladi. Asosiy xato nimada?",
+      "options": [
+        "Esse xulosa gapi bilan yakunlanmasligi kerak edi",
+        "Muhokama essesida misollar keltirish taqiqlangan",
+        "Muhokama essesi talab qiladigan qarshi dalillar ko'rib chiqilmagan",
+        "Masofaviy ta'lim mavzusi esse uchun yaroqsiz"
+      ],
+      "answer": 2,
+      "explanation": "Muhokama essesida har ikki tomon dalillari tahlil qilinishi kerak; faqat afzalliklarni sanash uni bir tomonlama qiladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Topshiriq: \"Uy vazifasi bekor qilinishi kerakmi? Fikringizni bildiring.\" Qaysi tezis shu topshiriqqa eng mos?",
+      "options": [
+        "Uy vazifasi deyarli barcha maktablarda beriladi.",
+        "Uy vazifasi va sinf ishini o'zaro solishtirib chiqamiz.",
+        "Uy vazifasining kelib chiqish tarixini bayon qilamiz.",
+        "Fikrimcha, uy vazifasini bekor qilmay, hajmini kamaytirish to'g'ri."
+      ],
+      "answer": 3,
+      "explanation": "Topshiriq fikr bildirishni talab qiladi — tezis muallifning aniq pozitsiyasini ifodalashi kerak.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

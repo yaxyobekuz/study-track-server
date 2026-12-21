@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 631,
+  "topicName": "Organisation: Managing study time.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which task is both URGENT and IMPORTANT for a student?",
+      "options": [
+        "revising for a test tomorrow morning",
+        "replying to a funny message in a group chat",
+        "planning next summer's holiday with friends",
+        "reading ahead for a course that starts in two months"
+      ],
+      "answer": 0,
+      "explanation": "Ertangi test ham muhim, ham shoshilinch; chat xabari shoshilinch, lekin muhim emas, ikki oydan keyingi kurs muhim, lekin shoshilinch emas.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which study goal is the most specific and realistic?",
+      "options": [
+        "Study much harder and better this term",
+        "Never waste a single minute on my phone or laptop again from now on",
+        "Revise two biology chapters each weekday for 45 minutes",
+        "Learn the whole history textbook this weekend"
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi maqsad aniq (nima, qachon, qancha vaqt) va bajarsa bo'ladigan bo'ladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria keeps putting off a big project because it feels overwhelming. What is the most useful advice?",
+      "options": [
+        "Wait until she feels motivated enough to start",
+        "Do the whole project in one night before the deadline",
+        "Work on easier tasks from other subjects instead",
+        "Break it into smaller tasks with their own deadlines"
+      ],
+      "answer": 3,
+      "explanation": "Katta ishni kichik bosqichlarga bo'lish uni boshlashni osonlashtiradi va kechiktirishni kamaytiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'I'll start my revision once I've tidied my desk, checked my emails and made a snack.' This is an example of:",
+      "options": [
+        "prioritising",
+        "procrastination",
+        "multitasking",
+        "scheduling"
+      ],
+      "answer": 1,
+      "explanation": "Asosiy ishni kichik bahonalar bilan orqaga surish — procrastination.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student has three free hours on Tuesday evening. Which plan follows good time-management advice?",
+      "options": [
+        "Study for three hours with no breaks to finish faster",
+        "Study for 50 minutes, take a 10-minute break, and repeat",
+        "Switch subjects every ten minutes to avoid boredom",
+        "Study while watching TV so that the time passes quickly"
+      ],
+      "answer": 1,
+      "explanation": "Muntazam qisqa tanaffuslar diqqatni saqlaydi; tanaffussiz ishlash, tez-tez fan almashtirish va televizor samarani pasaytiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to common study-time advice, when is the best time to tackle your most difficult task?",
+      "options": [
+        "Late at night, after all of the easy tasks have been finished",
+        "Only when there is no other work left to do",
+        "Just before going to bed, so you can sleep on it",
+        "When your energy and concentration are at their highest"
+      ],
+      "answer": 3,
+      "explanation": "Eng qiyin ishni kuch va diqqat eng yuqori bo'lgan paytda bajarish tavsiya etiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Today is Monday. Task A: history essay due Friday (6 hours). Task B: maths homework due Tuesday (1 hour). Task C: presentation due next Monday (4 hours). You can study 2 hours each evening Monday–Thursday, plus some time at the weekend. Which plan meets ALL the deadlines?",
+      "options": [
+        "Mon–Tue: presentation (4 h); Wed–Thu: essay (4 h); maths homework on Tuesday evening",
+        "Mon: 2 h essay; Tue: maths and essay; Wed–Thu: presentation only",
+        "Mon: maths + 1 h essay; Tue–Thu: 5 h essay + 1 h presentation; weekend: rest of presentation",
+        "Mon–Thu: essay only; weekend: maths and the presentation"
+      ],
+      "answer": 2,
+      "explanation": "Matematika dushanba kuni (1 soat), insho payshanbagacha 1+5=6 soat, taqdimot 1 soat + dam olish kunlari — barcha muddatlar bajariladi; boshqa rejalarda insho kam yoki matematika kech.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ben spends four hours on Sunday colour-coding a beautiful revision timetable, but does no actual studying. What is the main problem?",
+      "options": [
+        "Planning has become a way of avoiding the real work",
+        "His timetable does not use enough different colours",
+        "He should only make plans on weekdays",
+        "Four hours is too short to make a good plan"
+      ],
+      "answer": 0,
+      "explanation": "Rejalashtirish ishni almashtirib qo'ysa, u ham kechiktirishning bir ko'rinishi bo'ladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You have two hours before an exam covering five topics. You are strong in three of them and weak in two, and the weak topics carry most of the marks. What is the most effective use of your time?",
+      "options": [
+        "Give exactly the same time to all five topics",
+        "Revise the three strong topics to build confidence",
+        "Read the whole textbook quickly from the beginning",
+        "Focus on the two weak topics that carry most marks"
+      ],
+      "answer": 3,
+      "explanation": "Vaqt kam bo'lganda eng ko'p ball beradigan va zaif joylarga ustuvorlik beriladi.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of advice would a time-management expert be LEAST likely to give?",
+      "options": [
+        "Keep your phone in another room while you are studying",
+        "Say yes to every invitation so you never feel left out",
+        "Set a deadline for each stage of a big project",
+        "Review your plan at the end of every week"
+      ],
+      "answer": 1,
+      "explanation": "Hamma taklifga rozi bo'lish vaqtni nazorat qilishga zid; qolganlari odatiy vaqtni boshqarish maslahatlari.",
+      "source": "Gateway 2nd ed. B2, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

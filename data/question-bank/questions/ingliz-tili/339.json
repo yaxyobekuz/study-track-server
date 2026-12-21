@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 339,
+  "topicName": "Yozish: A biography; A video message. | Exam success: Paragraphs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Marie Curie moved to Paris in 1891. ____, she met her future husband, Pierre.",
+      "options": [
+        "In conclusion",
+        "Three years later",
+        "For example",
+        "On the other hand"
+      ],
+      "answer": 1,
+      "explanation": "Biografiyada voqealar xronologiyasini 'Three years later' (uch yil o'tib) kabi vaqt bog'lovchilari ko'rsatadi; qolganlari xulosa, misol yoki qarama-qarshilik uchun.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best first sentence for a paragraph about Marie Curie's early life?",
+      "options": [
+        "Marie Curie was born in Warsaw in 1867.",
+        "In 1911, she won her second Nobel Prize.",
+        "In conclusion, she was a great scientist.",
+        "Today, many schools are named after her."
+      ],
+      "answer": 0,
+      "explanation": "'Early life' paragrafi tug'ilgan joy va yildan boshlanadi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the most logical order of paragraphs in a biography?",
+      "options": [
+        "later life → early life → importance → achievements",
+        "importance → later life → achievements → early life",
+        "achievements → importance → early life → later life",
+        "early life → main achievements → later life and importance"
+      ],
+      "answer": 3,
+      "explanation": "Biografiya xronologik tartibda: yoshlik, yutuqlar, keyingi hayot va ahamiyati.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A paragraph in a biography of Marie Curie is about her years as a student in Paris. Which sentence does NOT belong in it?",
+      "options": [
+        "She studied physics and mathematics at the Sorbonne.",
+        "She often had little money and little food.",
+        "In 1934, she died of a blood disease.",
+        "She finished her studies at the top of her class."
+      ],
+      "answer": 2,
+      "explanation": "Paragraf bitta g'oya — talabalik yillari haqida; 1934-yildagi vafot keyingi hayot paragrafiga tegishli.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Marie Curie died ____ 4 July 1934, at the age of 66.",
+      "options": [
+        "In",
+        "On",
+        "At",
+        "For"
+      ],
+      "answer": 1,
+      "explanation": "Aniq sana (kun + oy + yil) oldidan 'on' ishlatiladi: on 4 July 1934.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening for a video message to your new exchange-student friends?",
+      "options": [
+        "Dear Sir or Madam, I am writing to inform you that...",
+        "Yours faithfully, Ali Karimov, Class 7B",
+        "Hi everyone! I'm Ali, and today I want to tell you about...",
+        "To whom it may concern, please find attached..."
+      ],
+      "answer": 2,
+      "explanation": "Video xabar norasmiy uslubda: 'Hi everyone! I'm...'; qolganlari rasmiy xat iboralari.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Josephine Cochrane's servants often broke her expensive plates, ____ she decided to invent a machine to wash them.\"",
+      "options": [
+        "but",
+        "because",
+        "although",
+        "so"
+      ],
+      "answer": 3,
+      "explanation": "Sabab → natija: plastinkalar sinardi, SHUNING UCHUN ('so') mashina ixtiro qildi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When should you start a new paragraph in a biography?",
+      "options": [
+        "After every sentence, so that the text looks shorter",
+        "When you move to a new main idea or period of the person's life",
+        "Only when you reach the bottom of the page",
+        "After exactly fifty words, whatever the content is"
+      ],
+      "answer": 1,
+      "explanation": "Yangi paragraf yangi asosiy g'oya yoki hayot davri boshlanganda ochiladi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Correct this biography: \"Stephanie Kwolek was born in 1923. She has worked for a company called DuPont for many years, and in 1965 she has invented Kevlar.\"",
+      "options": [
+        "Change only 'has invented' to the present simple form 'invents'.",
+        "Change 'was born' to 'has been born'.",
+        "Change both 'has worked' and 'has invented' to past simple.",
+        "Change only 'has worked' to 'is working'."
+      ],
+      "answer": 2,
+      "explanation": "Tugallangan o'tmish va aniq sana (in 1965) — past simple: worked, invented.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You're recording a video message about a famous inventor for students in another country. Which ending is the most appropriate?",
+      "options": [
+        "So that's her story — hope you enjoyed it. See you soon!",
+        "Yours faithfully, and thank you for your kind attention.",
+        "Please find attached the full report for your records.",
+        "I look forward to receiving your official reply."
+      ],
+      "answer": 0,
+      "explanation": "Video xabar do'stona, og'zaki uslubda yakunlanadi; qolganlari rasmiy xat iboralari.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

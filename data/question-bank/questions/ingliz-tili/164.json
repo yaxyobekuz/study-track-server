@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 164,
+  "topicName": "Grammatika: Past simple – questions and short answers.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "___ you work at the weekend last month?",
+      "options": [
+        "Were",
+        "Do",
+        "Have",
+        "Did"
+      ],
+      "answer": 3,
+      "explanation": "Oddiy fe'l (work) bilan o'tgan zamon savoli Did bilan tuziladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did your brother pass his driving test? B: Yes, he ___.",
+      "options": [
+        "passed",
+        "did",
+        "was",
+        "does"
+      ],
+      "answer": 1,
+      "explanation": "Did bilan berilgan savolga qisqa javob: Yes, he did.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Were the interviews difficult? B: No, they ___.",
+      "options": [
+        "didn't",
+        "wasn't",
+        "weren't",
+        "aren't"
+      ],
+      "answer": 2,
+      "explanation": "Were bilan savolga qisqa javob were/weren't bilan beriladi: No, they weren't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Where ___ your mum work before she became a teacher?",
+      "options": [
+        "was",
+        "does",
+        "were",
+        "did"
+      ],
+      "answer": 3,
+      "explanation": "Wh-savol + did + ega + asosiy fe'l: Where did your mum work?",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which question is correct?",
+      "options": [
+        "What time did you start work yesterday?",
+        "What time you started work yesterday?",
+        "What time did you started work yesterday?",
+        "What time were you start work yesterday?"
+      ],
+      "answer": 0,
+      "explanation": "Savolda did ishlatiladi, fe'l esa asosiy shaklda: did you start.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___? B: She was at the hospital.",
+      "options": [
+        "Where did she?",
+        "Where she was?",
+        "Where was she?",
+        "Where did she be?"
+      ],
+      "answer": 2,
+      "explanation": "Javobda was bor, demak savol to be bilan: Where was she? (was egadan oldin).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ask about the underlined part: 'They hired THREE new chefs.'",
+      "options": [
+        "How many new chefs they hired?",
+        "How many new chefs did they hire?",
+        "How many new chefs did they hired?",
+        "How many new chefs were they hire?"
+      ],
+      "answer": 1,
+      "explanation": "Son so'raladi — How many; keyin did + ega + hire (asosiy shakl).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question-and-answer pair is NOT correct?",
+      "options": [
+        "Did they enjoy it? – Yes, they enjoyed.",
+        "Did you like the job? – Yes, I did.",
+        "Was he a builder? – No, he wasn't.",
+        "Were you late? – Yes, I was."
+      ],
+      "answer": 0,
+      "explanation": "Did bilan savolga qisqa javob did bilan beriladi: Yes, they did.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Did Mike and Sara work as waiters last summer? B: No, ___. They worked in a shop.",
+      "options": [
+        "they weren't",
+        "they didn't",
+        "he didn't",
+        "they don't"
+      ],
+      "answer": 1,
+      "explanation": "Ega ko'plik (Mike and Sara = they), savol Did bilan — No, they didn't.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Why ___ she leave her job? – Because the hours ___ too long.",
+      "options": [
+        "did / did",
+        "was / were",
+        "did / were",
+        "did / was"
+      ],
+      "answer": 2,
+      "explanation": "leave oddiy fe'l — did; the hours ko'plik — were.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 8"
+    }
+  ]
+}

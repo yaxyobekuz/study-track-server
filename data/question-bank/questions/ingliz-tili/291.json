@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 291,
+  "topicName": "Grammatika: be going to; will/won't.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Look at those black clouds! It ____ rain.\"",
+      "options": [
+        "is raining to",
+        "going to",
+        "will to",
+        "'s going to"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi dalilga (qora bulutlar) asoslangan bashorat — be going to: It's going to rain.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ____ visit my grandparents this weekend. I've already bought the train ticket.\"",
+      "options": [
+        "'m going to",
+        "'ll going to",
+        "going",
+        "am go to"
+      ],
+      "answer": 0,
+      "explanation": "Oldindan qilingan reja/niyat — be going to + fe'l: I'm going to visit.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I think robots ____ do most of the housework in the future.\"",
+      "options": [
+        "are going",
+        "will",
+        "won't to",
+        "going to"
+      ],
+      "answer": 1,
+      "explanation": "Fikrga asoslangan kelajak bashorati — I think ... will + fe'l.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Don't worry about the test. I'm sure it ____ be difficult.\"",
+      "options": [
+        "willn't",
+        "doesn't will",
+        "won't",
+        "isn't going"
+      ],
+      "answer": 2,
+      "explanation": "Will ning inkori — won't; 'isn't going' dan keyin 'to' kerak edi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"What ____ you going to study at university?\"",
+      "options": [
+        "are",
+        "do",
+        "will",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "So'roq: What + are + you + going to ...?",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"My sister has decided that she ____ a vet when she grows up.\"",
+      "options": [
+        "will to be",
+        "going to be",
+        "is going be",
+        "is going to be"
+      ],
+      "answer": 3,
+      "explanation": "Qaror qilingan niyat — be going to: is going to be; boshqa variantlarda grammatik xato bor.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"He's riding his bike too fast on the ice. Look! He ____!\"",
+      "options": [
+        "falls",
+        "is going fall",
+        "'s going to fall",
+        "will to fall"
+      ],
+      "answer": 2,
+      "explanation": "Ko'z oldidagi dalilga asoslangan bashorat — 's going to fall; boshqalarida shakl xato.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "In 2050, people will probably to live longer.",
+        "In 2050, people will probably live longer.",
+        "In 2050, people probably will living longer.",
+        "In 2050, people are probably go to live longer."
+      ],
+      "answer": 1,
+      "explanation": "Will dan keyin 'to'siz fe'lning asosiy shakli keladi: will probably live.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is a prediction based on present evidence, NOT a plan?",
+      "options": [
+        "We're going to paint our room next week.",
+        "Be careful! That glass is going to fall.",
+        "I'm going to learn Spanish next year.",
+        "She's going to buy a new phone soon."
+      ],
+      "answer": 1,
+      "explanation": "Stakan hozir chetda turgani — dalil, bu bashorat; qolganlari shaxsiy reja/niyat.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "We're going to have a picnic on Saturday.",
+        "Do you think it will be sunny?",
+        "She won't come to the party.",
+        "They will going to travel to Kenya."
+      ],
+      "answer": 3,
+      "explanation": "Will va going to birga ishlatilmaydi: They will travel yoki They are going to travel.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

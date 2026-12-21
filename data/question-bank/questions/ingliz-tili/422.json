@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 422,
+  "topicName": "Gapirish: Making arrangements; The future of the planet; Talking about your future.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: \"Are you doing anything on Saturday afternoon?\"\nB: \"________\"",
+      "options": [
+        "Not really, I'm free. Why do you ask?",
+        "Yes, I'm not busy at all.",
+        "No, I won't be anything.",
+        "I do nothing every Saturday."
+      ],
+      "answer": 0,
+      "explanation": "Savol rejalar haqida; \"Not really, I'm free\" mantiqan ham, grammatik jihatdan ham to'g'ri javob va suhbatni davom ettiradi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct way to suggest a meeting time.",
+      "options": [
+        "How about to meet at half past six?",
+        "How about meeting at half past six?",
+        "Why don't we to meet at half past six?",
+        "What about we meeting at half past six?"
+      ],
+      "answer": 1,
+      "explanation": "\"How about\" dan keyin -ing shakl keladi: How about meeting...?",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: \"Do you want to come to the cinema on Friday?\"\nB: \"________\"",
+      "options": [
+        "I don't want, I'm busy.",
+        "Sorry, I'd love, but no.",
+        "I'd love to, but I'm afraid I'm busy then.",
+        "No, I'm not wanting to come with you to it."
+      ],
+      "answer": 2,
+      "explanation": "Taklifni xushmuomalalik bilan rad etish: I'd love to, but I'm afraid...",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I can't come on Friday — I ________ my grandparents. We booked the train tickets last week.\"",
+      "options": [
+        "visit",
+        "visited",
+        "have visited",
+        "am visiting"
+      ],
+      "answer": 3,
+      "explanation": "Oldindan kelishilgan, aniq reja (arrangement) uchun Present Continuous ishlatiladi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Look at those dark clouds over the hills. It ________ rain soon.",
+      "options": [
+        "might to",
+        "is raining",
+        "is going to",
+        "goes"
+      ],
+      "answer": 2,
+      "explanation": "Hozirgi dalilga (qora bulutlar) asoslangan bashorat uchun be going to ishlatiladi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence best shows that the speaker is NOT certain about the future?",
+      "options": [
+        "I might study engineering, but I haven't decided yet.",
+        "I'm definitely going to study engineering next year.",
+        "I'm starting my engineering course in September.",
+        "I will certainly study engineering at university."
+      ],
+      "answer": 0,
+      "explanation": "might — noaniq ehtimol; qolganlari aniq reja yoki ishonchni bildiradi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Do you think cities will be greener in 2050?\"\nWhich reply is the best for a speaking exam?",
+      "options": [
+        "Yes.",
+        "Probably. People will use more electric buses. What do you think?",
+        "I think they will be greener because they will be greener.",
+        "Cities are green now and they were green."
+      ],
+      "answer": 1,
+      "explanation": "Yaxshi javob fikr + misol beradi va suhbatdoshga savol qaytaradi.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence used for making arrangements contains a mistake?",
+      "options": [
+        "Shall we meet at the bus station at five?",
+        "What time suits you best?",
+        "Are you free on Sunday morning?",
+        "Let's to meet in front of the café."
+      ],
+      "answer": 3,
+      "explanation": "Let's dan keyin to'g'ridan-to'g'ri fe'l keladi: Let's meet (to qo'shilmaydi).",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If we don't stop cutting down rainforests, many animals ________ their homes.",
+      "options": [
+        "lost",
+        "losing",
+        "will lose",
+        "have lost"
+      ],
+      "answer": 2,
+      "explanation": "First conditional: If + Present Simple, will + fe'l.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"So, Saturday at ten, outside the library?\"\nB: \"________\"",
+      "options": [
+        "I'm agree. See you then.",
+        "That's fine with me. See you then.",
+        "Yes, that day and time suits for me.",
+        "OK, I see you there."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri ibora: That's fine with me; \"I'm agree\", \"suits for me\" — xato, \"I see you\" o'rniga See you then/I'll see you.",
+      "source": "Gateway B1, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

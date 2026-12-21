@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 315,
+  "topicName": "Lug'at: Clothes; Accessories; Shops.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You can buy bread and cakes at the ___.",
+      "options": [
+        "baker's",
+        "butcher's",
+        "chemist's",
+        "newsagent's"
+      ],
+      "answer": 0,
+      "explanation": "Non va pirojnoe — baker's (novvoyxona); butcher's — go'sht do'koni.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I need some medicine for my headache. Let's go to the ___.",
+      "options": [
+        "greengrocer's",
+        "chemist's",
+        "jeweller's",
+        "baker's"
+      ],
+      "answer": 1,
+      "explanation": "Dori — chemist's (dorixona).",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's very cold today. Put on your ___ so your hands don't get cold.",
+      "options": [
+        "earrings",
+        "belt",
+        "gloves",
+        "sunglasses"
+      ],
+      "answer": 2,
+      "explanation": "Qo'lni sovuqdan saqlaydigan aksessuar — gloves (qo'lqop).",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "These jeans are too big. I need a ___ to wear with them.",
+      "options": [
+        "scarf",
+        "necklace",
+        "bracelet",
+        "belt"
+      ],
+      "answer": 3,
+      "explanation": "Katta shimni ushlab turish uchun — belt (kamar).",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which item is NOT worn on the feet?",
+      "options": [
+        "trainers",
+        "sweater",
+        "boots",
+        "sandals"
+      ],
+      "answer": 1,
+      "explanation": "Sweater — sviter, ustki tanaga kiyiladi; qolganlari oyoq kiyim.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You can buy newspapers and magazines at the ___.",
+      "options": [
+        "butcher's",
+        "shoe shop",
+        "chemist's",
+        "newsagent's"
+      ],
+      "answer": 3,
+      "explanation": "Gazeta va jurnallar — newsagent's.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which group has ONLY accessories?",
+      "options": [
+        "skirt, belt, scarf",
+        "jacket, earrings, watch",
+        "watch, wallet, necklace",
+        "handbag, trousers, ring"
+      ],
+      "answer": 2,
+      "explanation": "Watch, wallet, necklace — hammasi aksessuar; boshqa guruhlarda kiyim (skirt, jacket, trousers) bor.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I bought some apples at the greengrocer's.",
+        "I bought some meat at the greengrocer's.",
+        "I bought a ring at the newsagent's.",
+        "I bought a magazine at the jeweller's."
+      ],
+      "answer": 0,
+      "explanation": "Greengrocer's — meva va sabzavot do'koni; go'sht, uzuk, jurnal boshqa do'konlarda sotiladi.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A big shop with many different departments — clothes, toys, furniture — is a ___.",
+      "options": [
+        "market stall",
+        "department store",
+        "post office",
+        "corner shop"
+      ],
+      "answer": 1,
+      "explanation": "Ko'p bo'limli katta do'kon — department store (universal do'kon).",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"These trainers are too small. Have you got them in a bigger ___?\"",
+      "options": [
+        "price",
+        "colour",
+        "size",
+        "fashion"
+      ],
+      "answer": 2,
+      "explanation": "Kattaroq o'lcham so'raladi — size.",
+      "source": "Gateway A2, Unit 9 — Vocabulary: Clothes; Accessories; Shops (mavzu nomi asosida)"
+    }
+  ]
+}

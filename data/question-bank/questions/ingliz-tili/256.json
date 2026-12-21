@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 256,
+  "topicName": "Yozish: A postcard; A presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening for a holiday postcard to a friend?",
+      "options": [
+        "Dear Sir or Madam,",
+        "Hi Jack,",
+        "To whom it may concern,",
+        "Dear Mr Jack,"
+      ],
+      "answer": 1,
+      "explanation": "Do'stga yozilgan otkritka norasmiy — 'Hi Jack,' bilan boshlanadi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to end a postcard to your cousin?",
+      "options": [
+        "See you soon, love Ana",
+        "Yours faithfully, Ana Lopez",
+        "I look forward to your reply.",
+        "Kind regards from the manager"
+      ],
+      "answer": 0,
+      "explanation": "Norasmiy otkritka 'See you soon', 'Love' kabi iboralar bilan tugaydi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is LEAST suitable for a holiday postcard?",
+      "options": [
+        "The weather here is great.",
+        "Yesterday we visited the castle.",
+        "Please find attached my CV.",
+        "Wish you were here!"
+      ],
+      "answer": 2,
+      "explanation": "CV yuborish — rasmiy xatga tegishli; otkritkada dam olish taassurotlari yoziladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We're having a great time here. Yesterday we ___ a boat trip around the island.",
+      "options": [
+        "take",
+        "are taking",
+        "takes",
+        "took"
+      ],
+      "answer": 3,
+      "explanation": "'Yesterday' — o'tgan zamon: take → took.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The hotel is quite small ___ it's very comfortable.",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "or"
+      ],
+      "answer": 2,
+      "explanation": "Ikki qarama-qarshi fikr (kichik — qulay) but bilan bog'lanadi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are writing a presentation about your new product. Which sentence is the best introduction?",
+      "options": [
+        "In conclusion, our phone case is great.",
+        "Today I'd like to present our new phone case.",
+        "Thank you for your attention.",
+        "Any questions about the phone case?"
+      ],
+      "answer": 1,
+      "explanation": "Kirish qismida mavzu taqdim etiladi; qolganlari xulosa yoki yakun iboralari.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best order for the parts of a postcard.",
+      "options": [
+        "goodbye → greeting → what you did → where you are and what it's like",
+        "what you did → goodbye → greeting → plans",
+        "plans → what you did → goodbye → greeting",
+        "greeting → where you are and what it's like → what you did → plans and goodbye"
+      ],
+      "answer": 3,
+      "explanation": "Otkritka salomlashuv bilan boshlanadi, joy tasviri, qilingan ishlar, rejalar va xayrlashuv bilan tugaydi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a postcard contains a mistake?",
+      "options": [
+        "Last night we eat fish at a small restaurant.",
+        "We swam in the sea this morning.",
+        "Yesterday we visited the old castle.",
+        "I bought you a present."
+      ],
+      "answer": 0,
+      "explanation": "Eat — noto'g'ri fe'l, 'last night' bilan o'tgan zamon ate kerak; qolgan gaplar to'g'ri.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a presentation, which phrase do you use to move to the next point?",
+      "options": [
+        "To begin with, let me introduce myself.",
+        "Now let's move on to the price.",
+        "In conclusion, we think the price is fair.",
+        "Thank you for coming today."
+      ],
+      "answer": 1,
+      "explanation": "'Let's move on to...' — taqdimotda keyingi qismga o'tish iborasi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence fits the informal style of a postcard best?",
+      "options": [
+        "I am writing to inform you that the hotel is satisfactory.",
+        "I would be grateful if you could reply soon.",
+        "It's amazing here – you'd love it!",
+        "Please accept my apologies for the delay."
+      ],
+      "answer": 2,
+      "explanation": "Otkritka uslubi norasmiy: qisqartmalar (it's, you'd) va undov; qolganlari rasmiy xat iboralari.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

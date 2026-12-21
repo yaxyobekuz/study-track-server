@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 163,
+  "topicName": "Jadidchilik harakati",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Usuli jadid» maktablarining eski maktablardan asosiy farqi nimada edi?",
+      "options": [
+        "Ta'lim faqat arab tilida yodlash orqali olib borilgan",
+        "Ta'lim butunlay rus tilida olib borilgan",
+        "Faqat diniy kitoblar yod oldirilgan",
+        "Tovush usuli va dunyoviy fanlar joriy etilgan"
+      ],
+      "answer": 3,
+      "explanation": "«Jadid» — «yangi»; yangi usul maktablarida savod tovush (savtiya) usulida tez o'rgatilgan, dunyoviy fanlar kiritilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'zbek dramaturgiyasining ilk namunasi sanalgan «Padarkush» dramasining muallifi kim?",
+      "options": [
+        "Abdulla Avloniy",
+        "Abdurauf Fitrat",
+        "Mahmudxo'ja Behbudiy",
+        "Hamza Hakimzoda Niyoziy"
+      ],
+      "answer": 2,
+      "explanation": "«Padarkush» — Behbudiy qalamiga mansub, o'zbek tilidagi ilk drama.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Tarbiya biz uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir» degan fikr qaysi asarda bayon qilingan?",
+      "options": [
+        "«Turkiy guliston yoxud axloq»",
+        "«Padarkush»",
+        "«Munozara»",
+        "«Hind sayyohi qissasi»"
+      ],
+      "answer": 0,
+      "explanation": "Bu mashhur fikr Abdulla Avloniyning «Turkiy guliston yoxud axloq» asaridan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Padarkush» dramasida qanday asosiy g'oya ilgari suriladi?",
+      "options": [
+        "Xonlar va beklar o'rtasidagi toj-taxt uchun kurash",
+        "Ikki oshiqning ishqiy sarguzashtlari",
+        "Tabiat go'zalligining madhi",
+        "Ilmsizlik va tarbiyasizlik fojiaga olib keladi"
+      ],
+      "answer": 3,
+      "explanation": "Boyning o'qimagan o'g'li yomon yo'lga kirib otasini o'ldiradi — asar ma'rifatsizlik oqibatini ko'rsatadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi asarlarning barchasi Fitratga tegishli?",
+      "options": [
+        "«Padarkush», «Munozara», «Abulfayzxon»",
+        "«Munozara», «Hind sayyohi qissasi», «Abulfayzxon»",
+        "«Turkiy guliston», «Abulfayzxon», «Munozara»",
+        "«Zaharli hayot», «Hind sayyohi qissasi», «Munozara»"
+      ],
+      "answer": 1,
+      "explanation": "«Padarkush» — Behbudiy, «Turkiy guliston» — Avloniy, «Zaharli hayot» — Hamza asari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qrimda «Tarjimon» gazetasini chiqargan, turkiy xalqlar orasida usuli jadidning asoschisi sanalgan ma'rifatparvar kim?",
+      "options": [
+        "Munavvarqori Abdurashidxonov",
+        "Mahmudxo'ja Behbudiy",
+        "Ismoil Gaspirali",
+        "Abdulla Avloniy"
+      ],
+      "answer": 2,
+      "explanation": "Usuli jadid maktablari va «Tarjimon» gazetasi Ismoil Gaspirali nomi bilan bog'liq.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagilardan qaysi biri jadidlar faoliyatiga XOS EMAS?",
+      "options": [
+        "Dunyoviy fanlarni ta'limdan chiqarish",
+        "Yangi usul maktablarini ochish",
+        "Milliy teatr, gazeta va jurnallarni yaratish",
+        "Yoshlarni xorijga o'qishga yuborish"
+      ],
+      "answer": 0,
+      "explanation": "Jadidlar aksincha dunyoviy fanlarni ta'limga kiritishga intilgan; maktab, teatr, matbuot va xorijda o'qish ularning asosiy yo'nalishlari edi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Toshkentda yangi usul maktablarini ochgan, «Adibi avval» kabi darsliklar yozgan Toshkent jadidlari yetakchisi kim?",
+      "options": [
+        "Munavvarqori Abdurashidxonov",
+        "Abdulla Avloniy",
+        "Mahmudxo'ja Behbudiy",
+        "Abdurauf Fitrat"
+      ],
+      "answer": 0,
+      "explanation": "«Adibi avval», «Adibi soniy» darsliklari Munavvarqoriga tegishli; Avloniy ham toshkentlik, lekin bu darsliklar uniki emas.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda jadid ma'rifatparvari va uning asosiy faoliyat markazi to'g'ri berilgan?",
+      "options": [
+        "Fitrat — Qo'qon",
+        "Behbudiy — Samarqand",
+        "Munavvarqori — Buxoro",
+        "Avloniy — Samarqand"
+      ],
+      "answer": 1,
+      "explanation": "Behbudiy Samarqandda faoliyat yuritgan («Oyina» jurnali); Fitrat — Buxoro, Munavvarqori va Avloniy — Toshkent jadidlari.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi asar — muallif juftliklaridan qaysi biri NOTO'G'RI?",
+      "options": [
+        "«Zaharli hayot» — Hamza Hakimzoda Niyoziy",
+        "«Padarkush» — Behbudiy",
+        "«Turkiy guliston» — Munavvarqori",
+        "«Abulfayzxon» — Fitrat"
+      ],
+      "answer": 2,
+      "explanation": "«Turkiy guliston yoxud axloq» Abdulla Avloniyning asari; qolgan juftliklar to'g'ri.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

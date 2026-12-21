@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 288,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Wild animals and insects; The natural world; The weather.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"According to the weather ____, it will be cloudy with some rain tomorrow.\"",
+      "options": [
+        "temperature",
+        "forecast",
+        "season",
+        "climate"
+      ],
+      "answer": 1,
+      "explanation": "Ob-havo bashorati — weather forecast; temperature, season va climate bu o'rinda mos kelmaydi.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"A low area of land between hills or mountains, often with a river, is a ____.\"",
+      "options": [
+        "cliff",
+        "coast",
+        "valley",
+        "peak"
+      ],
+      "answer": 2,
+      "explanation": "Tog'lar yoki tepaliklar orasidagi past joy — valley (vodiy).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"There's a lot of ____ this morning – I can't see the end of the street.\"",
+      "options": [
+        "wind",
+        "thunder",
+        "sun",
+        "fog"
+      ],
+      "answer": 3,
+      "explanation": "Ko'rishni qiyinlashtiradigan ob-havo hodisasi — fog (tuman).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these animals is NOT an insect?",
+      "options": [
+        "spider",
+        "ant",
+        "butterfly",
+        "fly"
+      ],
+      "answer": 0,
+      "explanation": "O'rgimchakning 8 ta oyog'i bor va u hasharot emas; qolganlari hasharotlar.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We swam to a small ____ in the middle of the lake. There was water all around it.\"",
+      "options": [
+        "coast",
+        "valley",
+        "island",
+        "hill"
+      ],
+      "answer": 2,
+      "explanation": "Atrofi suv bilan o'ralgan quruqlik — island (orol).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"It's raining heavily, there's thunder and the wind is very strong. It's ____.\"",
+      "options": [
+        "stormy",
+        "sunny",
+        "foggy",
+        "icy"
+      ],
+      "answer": 0,
+      "explanation": "Kuchli yomg'ir, momaqaldiroq va shamol — stormy (bo'ronli).",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the odd one out: eagle, owl, parrot, bat.",
+      "options": [
+        "eagle",
+        "bat",
+        "owl",
+        "parrot"
+      ],
+      "answer": 1,
+      "explanation": "Ko'rshapalak (bat) — sut emizuvchi; qolganlari qushlar.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The temperature is below 0°C, and driving is dangerous because the roads are ____.\"",
+      "options": [
+        "cloudy",
+        "boiling",
+        "dry",
+        "icy"
+      ],
+      "answer": 3,
+      "explanation": "Harorat noldan past bo'lsa, yo'llar muzlaydi — icy.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"During the storm we saw ____ in the sky and then heard loud ____.\"",
+      "options": [
+        "thunder / lightning",
+        "lightening / thunder",
+        "light / thunders",
+        "lightning / thunder"
+      ],
+      "answer": 3,
+      "explanation": "Ko'rinadigan narsa — lightning (chaqmoq), eshitiladigan — thunder (momaqaldiroq); 'lightening' boshqa so'z.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"It hardly ever rains here, and there are very few plants. It's a ____.\"",
+      "options": [
+        "desert",
+        "dessert",
+        "jungle",
+        "rainforest"
+      ],
+      "answer": 0,
+      "explanation": "Yomg'ir kam, o'simlik kam — desert (cho'l); dessert esa shirinlik.",
+      "source": "Gateway A2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

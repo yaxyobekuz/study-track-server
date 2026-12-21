@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 687,
+  "topicName": "Tinglash: Bitcoins (video); Planning a budget. | Exam success: Completing notes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a note-completion task you see the gap: \"Bitcoin is a type of digital ____.\" Before you listen, what kind of word should you expect?",
+      "options": [
+        "a verb",
+        "an adverb",
+        "a preposition",
+        "a noun"
+      ],
+      "answer": 3,
+      "explanation": "\"A type of digital ...\" dan keyin sifat bilan aniqlanadigan ot keladi (currency); so'z turini oldindan bashorat qilish — Exam success maslahati.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the extract.\n\nBitcoin is a digital currency. It isn't printed by any government or bank. Instead, every transaction is recorded on a public list called the blockchain. Its value can change dramatically in a single day.\n\nComplete the note: \"Transactions recorded on: ____\"",
+      "options": [
+        "a government list",
+        "the blockchain",
+        "a bank statement",
+        "paper money"
+      ],
+      "answer": 1,
+      "explanation": "Matnda: \"every transaction is recorded on a public list called the blockchain\".",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract.\n\nBitcoin is a digital currency. It isn't printed by any government or bank. Instead, every transaction is recorded on a public list called the blockchain. Its value can change dramatically in a single day.\n\nAccording to the extract, which statement is true?",
+      "options": [
+        "The value of bitcoin is stable every day",
+        "Bitcoin transactions are kept secret",
+        "No government or bank produces bitcoins",
+        "Governments print bitcoins on paper"
+      ],
+      "answer": 2,
+      "explanation": "\"It isn't printed by any government or bank\"; ro'yxat ochiq (public), qiymati esa keskin o'zgaradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Instructions: Write NO MORE THAN TWO WORDS. The speaker says: \"The first bitcoins were created in 2009 by someone using the name Satoshi Nakamoto.\" Note: Creator's name: ____",
+      "options": [
+        "Satoshi Nakamoto",
+        "the name Satoshi Nakamoto",
+        "someone using Satoshi",
+        "Nakamoto in 2009"
+      ],
+      "answer": 0,
+      "explanation": "Ikki so'z cheklovi va eshitilgan so'zlardan foydalanish talab qilinadi: faqat ism — Satoshi Nakamoto.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the Exam success advice for completing notes, what should you do before you listen?",
+      "options": [
+        "Read the notes and predict the missing information",
+        "Fill every gap with a guess and never change it",
+        "Ignore the notes until the recording has ended",
+        "Plan to write all answers in your own words"
+      ],
+      "answer": 0,
+      "explanation": "Tinglashdan oldin yozuvlarni o'qib, bo'shliqqa qanday ma'lumot kerakligini bashorat qilish tavsiya etiladi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Check the grammar of your answer. Which word correctly completes the note: \"Planning a budget helps you avoid ____ money.\"",
+      "options": [
+        "waste",
+        "to waste",
+        "wasting",
+        "wasted"
+      ],
+      "answer": 2,
+      "explanation": "Avoid dan keyin fe'l -ing shaklida keladi: avoid wasting.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The speaker says: \"I get £60 a week from my part-time job. I spend about a third of it on transport and put £15 into savings.\" Note: Money left for other things each week: £____",
+      "options": [
+        "45",
+        "25",
+        "20",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "Transport: 60 ÷ 3 = 20; 60 − 20 − 15 = £25.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The speaker says: \"I used to spend £30 a month on my phone, but I've changed my contract and now it's only £18.\" Note: Current phone cost per month: £____",
+      "options": [
+        "30",
+        "12",
+        "48",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "\"Used to\" eski holatni bildiradi; hozirgi narx — £18. 30 — tuzoq (avvalgi narx).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The speaker says: \"Bitcoin is very volatile — its price goes up and down quickly.\" Which word in the notes correctly paraphrases \"volatile\"?",
+      "options": [
+        "fixed",
+        "cheap",
+        "unstable",
+        "secret"
+      ],
+      "answer": 2,
+      "explanation": "Volatile — beqaror, tez o'zgaruvchan; narx tez ko'tarilib-tushishi unstable ma'nosiga mos.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The speaker says: \"When you plan a budget, write down your income first, then your fixed costs like rent, and only then decide how much you can spend on fun.\" Note: Step 2: list your ____",
+      "options": [
+        "fixed costs",
+        "income",
+        "fun activities",
+        "savings goals"
+      ],
+      "answer": 0,
+      "explanation": "Ketma-ketlik: 1) daromad, 2) doimiy xarajatlar (fixed costs), 3) ko'ngilochar xarajatlar.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

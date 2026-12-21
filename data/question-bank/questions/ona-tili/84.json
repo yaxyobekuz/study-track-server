@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 84,
+  "topicName": "Bog'lanish turlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z birikmasida tobe so'z hokim so'z bilan moslashuv yo'li bilan bog'langan?",
+      "options": [
+        "akamning do'sti",
+        "do'stga yozmoq",
+        "yaxshi do'st",
+        "do'st bilan kelmoq"
+      ],
+      "answer": 0,
+      "explanation": "Moslashuvda tobe so'z qaratqich kelishigida (-ning), hokim so'z esa unga mos egalik qo'shimchasida bo'ladi: akam-ning do'st-i.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada bog'lanish boshqaruv yo'li bilan amalga oshgan?",
+      "options": [
+        "chuqur daryo",
+        "daryoning suvi",
+        "daryodan o'tmoq",
+        "tez oqmoq"
+      ],
+      "answer": 2,
+      "explanation": "Boshqaruvda hokim so'z (o'tmoq) tobe so'zning ma'lum kelishikda (chiqish kelishigi -dan) kelishini talab qiladi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada tobe so'z hech qanday grammatik qo'shimchasiz, faqat tartib va ohang orqali bog'langan?",
+      "options": [
+        "sekinlik bilan gapirmoq",
+        "sekin gapirmoq",
+        "ukasiga gapirmoq",
+        "ustozning gapi"
+      ],
+      "answer": 1,
+      "explanation": "Bitishuvda tobe so'z grammatik vosita olmaydi: sekin (ravish) gapirmoq fe'liga tartib va ohang orqali bitishadi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Ko'chaga chiqmoq' birikmasida hokim so'z va bog'lanish turi qaysi?",
+      "options": [
+        "ko'chaga — boshqaruv",
+        "chiqmoq — moslashuv",
+        "ko'chaga — bitishuv",
+        "chiqmoq — boshqaruv"
+      ],
+      "answer": 3,
+      "explanation": "Hokim so'z chiqmoq fe'li bo'lib, u tobe so'zning jo'nalish kelishigida (-ga) kelishini talab qiladi — bu boshqaruv.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi birikmada ko'makchili boshqaruv mavjud?",
+      "options": [
+        "Vatanga sodiq bo'lmoq",
+        "Vatanning tuprog'i",
+        "Vatan uchun kurashmoq",
+        "ulug' Vatan"
+      ],
+      "answer": 2,
+      "explanation": "Ko'makchili boshqaruvda tobe so'z hokim so'zga ko'makchi (uchun) yordamida bog'lanadi.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi birikmalarning barchasi moslashuv yo'li bilan bog'langan?",
+      "options": [
+        "maktabning hovlisi, sening daftaring, ularning uyi",
+        "maktabning hovlisi, maktabga bormoq, sening daftaring",
+        "katta hovli, sening daftaring, ularning uyi",
+        "maktab uchun ishlamoq, sening daftaring, ularning uyi"
+      ],
+      "answer": 0,
+      "explanation": "Moslashuvda tobe so'z qaratqich kelishigida, hokim so'z unga mos egalik qo'shimchasida keladi: maktabning hovli-si, sening daftar-ing, ularning uy-i. Maktabga bormoq va maktab uchun ishlamoq — boshqaruv, katta hovli — bitishuv.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi birikmalarning barchasi bitishuv yo'li bilan bog'langan?",
+      "options": [
+        "baland tog', tog'ning cho'qqisi, tez yozmoq",
+        "uch daftar, daftarga yozmoq, baland tog'",
+        "tez yozmoq, qalam bilan yozmoq, uch daftar",
+        "baland tog', uch daftar, tez yozmoq"
+      ],
+      "answer": 3,
+      "explanation": "Baland tog' (sifat), uch daftar (son), tez yozmoq (ravish) — tobe so'zlar qo'shimchasiz bog'langan; boshqa qatorlarda moslashuv yoki boshqaruv aralashgan.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Ukam kecha kutubxonadan qiziqarli kitob oldi' gapidagi qaysi so'z birikmasi boshqaruv yo'li bilan bog'langan?",
+      "options": [
+        "qiziqarli kitob",
+        "kutubxonadan oldi",
+        "kecha oldi",
+        "ukam oldi"
+      ],
+      "answer": 1,
+      "explanation": "Kutubxonadan oldi — hokim fe'l tobe so'zni chiqish kelishigida talab qilgan; qiziqarli kitob va kecha oldi — bitishuv, ukam oldi esa ega va kesim (so'z birikmasi emas).",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi birikmada moslashuv qoidasi buzilgan?",
+      "options": [
+        "bizning sinfimiz",
+        "sizning uyingiz",
+        "sening ukam",
+        "ularning bog'i"
+      ],
+      "answer": 2,
+      "explanation": "Moslashuvda egalik qo'shimchasi qaratqichdagi so'zning shaxs-soniga mos bo'lishi kerak: sening ukang (II shaxs), sening ukam emas.",
+      "source": "8-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikdagi birikmalar bog'lanish turi bilan bir-biridan farq qiladi?",
+      "options": [
+        "tosh uy – toshdan uy",
+        "toshdan uy – yog'ochdan stol",
+        "tosh uy – oq stol",
+        "uyning tomi – stolning oyog'i"
+      ],
+      "answer": 0,
+      "explanation": "Tosh uy — bitishuv, toshdan uy — boshqaruv (chiqish kelishigi); boshqa juftliklarda ikkala birikma bir xil turda.",
+      "source": "8-sinf ona tili"
+    }
+  ]
+}

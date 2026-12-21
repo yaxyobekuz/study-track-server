@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 809,
+  "topicName": "Grammatika: Conditionals (Zero, first, second, third); unless, in case, provided that, I wish/If only.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Research has shown that if female mosquitoes ______ this modified gene, their eggs ______ to hatch.\" (a general scientific fact)",
+      "options": [
+        "carry / fail",
+        "will carry / fail",
+        "carried / would fail",
+        "carry / would have failed"
+      ],
+      "answer": 0,
+      "explanation": "Umumiy ilmiy haqiqat — zero conditional: If + present simple, present simple.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The forecast says it might rain this afternoon, so I'll pack an umbrella ______ it starts raining during the hike.\"",
+      "options": [
+        "unless",
+        "in case",
+        "provided that",
+        "as long as"
+      ],
+      "answer": 1,
+      "explanation": "\"In case\" — ehtiyot chorasi: yomg'ir yog'ishi mumkinligi sababli soyabon oldindan olinadi.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"If the researchers ______ the samples at the correct temperature, the experiment wouldn't have failed.\"",
+      "options": [
+        "stored",
+        "would store",
+        "had stored",
+        "have stored"
+      ],
+      "answer": 2,
+      "explanation": "Third conditional: If + past perfect, would have + V3 — o'tmishdagi xayoliy vaziyat.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"You won't be allowed into the laboratory ______ you wear protective glasses.\"",
+      "options": [
+        "in case",
+        "provided that",
+        "as long as",
+        "unless"
+      ],
+      "answer": 3,
+      "explanation": "\"Unless\" = \"if ... not\": ko'zoynak taqmasangiz, kirishga ruxsat yo'q.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"My neighbour plays the drums at midnight every night. I wish he ______ doing that!\"",
+      "options": [
+        "will stop",
+        "would stop",
+        "stops",
+        "has stopped"
+      ],
+      "answer": 1,
+      "explanation": "Birovning doimiy, bizni bezovta qiladigan odatini tanqid qilishda \"I wish + would + infinitive\" ishlatiladi.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"If the government ______ ban all animal testing tomorrow, how would scientists test new medicines?\"",
+      "options": [
+        "will",
+        "would",
+        "were to",
+        "has"
+      ],
+      "answer": 2,
+      "explanation": "\"If + were to\" — ehtimoli kam bo'lgan kelajak shartini bildiradi, natija qismida \"would\" keladi.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "Supposing you lost your phone, what would you do?",
+        "If only we hadn't sold our old car last year.",
+        "If you should need any help, just give me a call.",
+        "Unless you don't hurry, you'll miss the last bus."
+      ],
+      "answer": 3,
+      "explanation": "\"Unless\" o'zi inkor ma'nosini beradi (= if not), shuning uchun undan keyin \"don't\" ishlatilmaydi: \"Unless you hurry...\".",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You didn't revise for the test and failed it. Which sentence expresses your regret correctly?",
+      "options": [
+        "I wish I had revised for the test.",
+        "I wish I revised for the test.",
+        "I wish I would revise for the test.",
+        "If only I have revised for the test."
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi afsus: I wish/If only + past perfect.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has the SAME meaning as: \"Unless scientists take action, the disease will spread.\"?",
+      "options": [
+        "If scientists take action, the disease will spread.",
+        "Provided that scientists don't take action, the disease won't spread.",
+        "If scientists don't take action, the disease will spread.",
+        "In case scientists take action, the disease will spread."
+      ],
+      "answer": 2,
+      "explanation": "\"Unless\" = \"if ... not\", shuning uchun ma'no: chora ko'rilmasa, kasallik tarqaladi.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Take some cash with you in case you need a taxi.\" What does the speaker mean?",
+      "options": [
+        "Take cash only at the moment you find out you need a taxi.",
+        "Take cash now as a precaution, because you might need a taxi later.",
+        "Don't take any cash unless you are sure you need a taxi.",
+        "You will definitely need a taxi, so cash is essential."
+      ],
+      "answer": 1,
+      "explanation": "\"In case\" — ehtimoliy vaziyat uchun oldindan ehtiyot chorasini ko'rish, shart emas.",
+      "source": "Gateway B2+ SB p.46, p.54"
+    }
+  ]
+}

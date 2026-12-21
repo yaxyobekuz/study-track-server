@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 526,
+  "topicName": "Ch 16: Radical Equations & Domain Restrictions",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What are all the solutions to √(x + 7) = x − 5?",
+      "options": [
+        "2 only",
+        "9 only",
+        "2 and 9",
+        "−2 and −9"
+      ],
+      "answer": 1,
+      "explanation": "Kvadratga ko'tarish: x^2 − 11x + 18 = 0 ⇒ x = 2 yoki 9; x = 2 da √9 = 3 ≠ −3, begona ildiz.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the domain of f(x) = √(3x − 12)?",
+      "options": [
+        "x ≥ 4",
+        "x > 4",
+        "x ≤ 4",
+        "x ≥ 12"
+      ],
+      "answer": 0,
+      "explanation": "3x − 12 ≥ 0 ⇒ x ≥ 4 (nol ham ruxsat).",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the solution to √(2x − 1) + 3 = 8?",
+      "options": [
+        "x = 3",
+        "x = 12",
+        "x = 13",
+        "x = 15"
+      ],
+      "answer": 2,
+      "explanation": "√(2x − 1) = 5 ⇒ 2x − 1 = 25 ⇒ x = 13; x = 3 — kvadratga ko'tarishni unutish xatosi.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the domain of g(x) = 1/√(5 − x)?",
+      "options": [
+        "x ≤ 5",
+        "x > 5",
+        "x ≠ 5",
+        "x < 5"
+      ],
+      "answer": 3,
+      "explanation": "Ildiz osti musbat bo'lishi kerak (maxrajda nol bo'lmaydi): 5 − x > 0.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many real solutions does the equation √(x − 2) + 6 = 1 have?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "answer": 0,
+      "explanation": "√(x − 2) = −5, arifmetik ildiz manfiy bo'lmaydi — yechim yo'q.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the domain of h(x) = √(x + 3)/(x − 1)?",
+      "options": [
+        "x > −3 and x ≠ 1",
+        "x ≥ −3",
+        "x ≥ −3 and x ≠ 1",
+        "x ≠ 1 and x ≠ −3"
+      ],
+      "answer": 2,
+      "explanation": "x + 3 ≥ 0 va maxraj x − 1 ≠ 0.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the sum of all solutions to √(3x + 1) − √(x − 1) = 2?",
+      "options": [
+        "5",
+        "1",
+        "4",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "√(3x + 1) = 2 + √(x − 1) ⇒ x − 1 = 2√(x − 1) ⇒ x = 1 yoki 5; tekshiruv: ikkalasi ham to'g'ri, yig'indi 6.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The equation √(x + a) = x, where a is a constant, has x = 4 as a solution. Which statement is true?",
+      "options": [
+        "a = 12, and x = −3 is also a valid solution.",
+        "a = 12, and x = −3 is an extraneous solution.",
+        "a = 4, and the equation has no other solution.",
+        "a = 12, and x = 3 is also a valid solution."
+      ],
+      "answer": 1,
+      "explanation": "√(4 + a) = 4 ⇒ a = 12; x^2 − x − 12 = 0 ⇒ x = 4 yoki −3, lekin √9 = 3 ≠ −3.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the domain of f(x) = √(x^2 − 9)?",
+      "options": [
+        "−3 ≤ x ≤ 3",
+        "x ≥ 3",
+        "x ≥ 9",
+        "x ≤ −3 or x ≥ 3"
+      ],
+      "answer": 3,
+      "explanation": "x^2 − 9 ≥ 0 ⇒ |x| ≥ 3; manfiy qism ham kiradi.",
+      "source": "College Panda Math, Ch 16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the solution to (x − 1)^(3/2) = 8?",
+      "options": [
+        "x = 3",
+        "x = 5",
+        "x = 65",
+        "x = 17"
+      ],
+      "answer": 1,
+      "explanation": "x − 1 = 8^(2/3) = 4 ⇒ x = 5 (x − 1 ≥ 0 shart bajariladi).",
+      "source": "College Panda Math, Ch 16"
+    }
+  ]
+}

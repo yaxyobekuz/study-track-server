@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 31,
+  "topicName": "Joy predloglari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: Where's the cat? B: It's ___ the table, on the floor.",
+      "options": [
+        "under",
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "explanation": "Stol tagida, polda — 'under the table'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Your keys are ___ your bag. Open it and look!\"",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "next to"
+      ],
+      "answer": 1,
+      "explanation": "Sumkani ochib qarash kerak — demak kalitlar sumka ichida: 'in your bag'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The lamp is ___ the sofa – on a small table on the left of it.\"",
+      "options": [
+        "in",
+        "under",
+        "on",
+        "next to"
+      ],
+      "answer": 3,
+      "explanation": "Divanning chap tomonida, yonidagi stolchada — 'next to the sofa' (yonida).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where are my glasses? B: Ha-ha! They're ___ your head!",
+      "options": [
+        "in",
+        "under",
+        "on",
+        "next to"
+      ],
+      "answer": 2,
+      "explanation": "Ko'zoynak boshning ustida — sirt ustida turgan narsa uchun 'on'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ B: It's on the desk, next to the computer.",
+      "options": [
+        "Where are the dictionaries?",
+        "What's the dictionary?",
+        "Where's the dictionary?",
+        "Who is the dictionary?"
+      ],
+      "answer": 2,
+      "explanation": "Javob 'It's on the desk' — joy va birlik, demak so'roq 'Where's the dictionary?'.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "The photos are next the TV.",
+        "The photos are next to the TV.",
+        "The photos are next on the TV.",
+        "The photos are to next the TV."
+      ],
+      "answer": 1,
+      "explanation": "'next to' — ikki so'zli predlog, 'to' tushib qolmaydi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"There's a table in the kitchen. The cat is on the chair, and the chair is next to the table. The dog is under the table.\" Which animal is on the floor?",
+      "options": [
+        "The dog – it's under the table.",
+        "The cat – it's on the chair.",
+        "The cat – it's next to the table.",
+        "The dog – it's on the table."
+      ],
+      "answer": 0,
+      "explanation": "It stol tagida (under the table), ya'ni polda; mushuk stul ustida.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"My shoes are under the bed, my coat is in the wardrobe and my bag is next the door.\"",
+      "options": [
+        "my shoes are",
+        "under the bed",
+        "in the wardrobe",
+        "next the door"
+      ],
+      "answer": 3,
+      "explanation": "'next to the door' bo'lishi kerak — 'to' tushib qolgan.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: \"The milk is ___ the fridge, and the fridge is ___ the cooker.\"",
+      "options": [
+        "on / in",
+        "in / next to",
+        "in / under",
+        "under / on"
+      ],
+      "answer": 1,
+      "explanation": "Sut muzlatkich ichida (in), muzlatkich plita yonida (next to) — boshqa juftliklar mantiqsiz.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The ball is under the bed. The shoes are next to the bed. The cat is on the bed. Which sentence is TRUE?",
+      "options": [
+        "The cat is under the bed.",
+        "The ball is next to the bed.",
+        "The ball is under the bed.",
+        "The shoes are under the bed."
+      ],
+      "answer": 2,
+      "explanation": "Matnda ball — under the bed; mushuk karavot ustida, poyabzal karavot yonida.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

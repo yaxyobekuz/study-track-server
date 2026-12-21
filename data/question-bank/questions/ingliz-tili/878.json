@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 878,
+  "topicName": "Grammatika: Articles – 1; Articles – 2.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct articles.\n\"Mia has just been offered ___ job in Madrid. ___ job involves training new staff.\"",
+      "options": [
+        "a / The",
+        "the / A",
+        "a / A",
+        "– / The"
+      ],
+      "answer": 0,
+      "explanation": "Ish birinchi marta tilga olinganda \"a\", ikkinchi marta (ma'lum bo'lgach) \"the\" ishlatiladi.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"My cousin is ___ architect; she works for a small firm in Leeds.\"",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "–"
+      ],
+      "answer": 1,
+      "explanation": "Kasbni aytganda a/an ishlatiladi; \"architect\" unli tovush bilan boshlangani uchun \"an\".",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence makes a GENERAL statement correctly?",
+      "options": [
+        "The technology is changing the way teenagers study.",
+        "Technology is changing the way the teenagers study.",
+        "Technology is changing the way teenagers study.",
+        "A technology is changing the way teenagers study."
+      ],
+      "answer": 2,
+      "explanation": "Umumiy fikrda sanalmaydigan ot (technology) va ko'plikdagi ot (teenagers) artiklsiz ishlatiladi.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"___ elderly often feel isolated in big cities, so the council has opened new day centres.\"",
+      "options": [
+        "An",
+        "–",
+        "A",
+        "The"
+      ],
+      "answer": 3,
+      "explanation": "Sifat orqali guruhni bildirishda \"the\" ishlatiladi (the elderly = keksalar), fe'l ko'plikda.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct articles.\n\"The Garcias go to ___ church every Sunday morning. Last year a team of volunteers repaired the roof of ___ church.\"",
+      "options": [
+        "– / the",
+        "the / –",
+        "a / the",
+        "– / –"
+      ],
+      "answer": 0,
+      "explanation": "Ibodat uchun borish (joyning vazifasi) — artiklsiz; binoning tomi haqida gap ketganda — \"the church\".",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Compare: (1) \"Mark is in prison.\" (2) \"Mark is in the prison.\" Which interpretation is correct?",
+      "options": [
+        "Both sentences mean that Mark is a prisoner.",
+        "(1) means he is visiting; (2) means he is a prisoner.",
+        "(1): he is a prisoner; (2): he may just be in the building.",
+        "(1) is incorrect; only sentence (2) is grammatical English."
+      ],
+      "answer": 2,
+      "explanation": "Artiklsiz \"in prison\" — joyning vazifasi (mahbus); \"the prison\" — bino, u yerda ishlash yoki ziyorat qilish ham mumkin.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains an article MISTAKE?",
+      "options": [
+        "She's the first woman to run the company.",
+        "The patience is an important quality for a nurse.",
+        "My aunt works as a translator in Rome.",
+        "We visited the hospital where I was born."
+      ],
+      "answer": 1,
+      "explanation": "Umumiy ma'nodagi mavhum ot artiklsiz: \"Patience is an important quality...\". Qolganlari to'g'ri (the first, kasb — a, aniq bino — the).",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does \"the\" refer to ALL members of a group rather than one specific thing?",
+      "options": [
+        "The computer in my room is very slow.",
+        "The computer has completely changed office work.",
+        "The computer you lent me has broken.",
+        "I bought a computer, but the computer was faulty."
+      ],
+      "answer": 1,
+      "explanation": "Birlikdagi ot oldidagi \"the\" butun turni umumlashtirishi mumkin (The computer = kompyuter umuman). Boshqalarida aniq bir kompyuter nazarda tutilgan.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is correct?",
+      "options": [
+        "Are rich more likely to vote than poor?",
+        "Are a rich more likely to vote than a poor?",
+        "Are the rich more likely to vote than the poor?",
+        "Are the riches more likely to vote than the poors?"
+      ],
+      "answer": 2,
+      "explanation": "Sifat orqali guruhni bildirishda \"the\" + sifat (ko'plik -s olmaydi): the rich, the poor.",
+      "source": "Gateway B2+ SB p.112, p.120"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct articles.\n\"Leo spent ___ year in Japan, where he worked for ___ company that designs robots. He says ___ year was ___ most exciting time of his life.\"",
+      "options": [
+        "the / a / a / the",
+        "a / the / the / –",
+        "a / a / – / the",
+        "a / a / the / the"
+      ],
+      "answer": 3,
+      "explanation": "Birinchi tilga olish va ko'pdan biri — \"a\"; oldin aytilgan yil — \"the year\"; orttirma daraja — \"the most\".",
+      "source": "Gateway B2+ SB p.112, p.120"
+    }
+  ]
+}

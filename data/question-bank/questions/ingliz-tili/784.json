@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 784,
+  "topicName": "Personal well-being: Making good decisions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Jess has listed three possible ways to get home and is now writing down the pros and cons of each one. Which step of the ICED model is she on?",
+      "options": [
+        "Evaluate each option",
+        "Identify the problem",
+        "Create possible options",
+        "Decide on the best solution"
+      ],
+      "answer": 0,
+      "explanation": "Har variantning ijobiy va salbiy oqibatlarini tortish — ICED dagi E (Evaluate) bosqichi.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of these is an example of a snap decision?",
+      "options": [
+        "asking an expert for advice and comparing courses carefully before choosing a university",
+        "writing a list of pros and cons before changing schools",
+        "buying a phone the moment you see an advert, without comparing any others",
+        "waiting a week to think about whether to accept a job"
+      ],
+      "answer": 2,
+      "explanation": "Snap decision — oqibatlarini o'ylamay, bir zumda qabul qilingan qaror.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A 15-year-old and a 35-year-old both see a 'No diving' sign at a lake. According to the article, why is the teenager more likely to ignore it?",
+      "options": [
+        "The teenager's brain has far fewer synapses than the adult's.",
+        "Adults use the prefrontal cortex more when judging risk.",
+        "The teenager's reward area has not developed yet.",
+        "The teenager relies more on the front of the brain."
+      ],
+      "answer": 1,
+      "explanation": "Maqolaga ko'ra kattalar xavfni hisoblovchi prefrontal korteksdan ko'proq foydalanadi, o'smirlar esa miyaning orqa qismiga tayanadi.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A teenager feels a strong rush of pleasure when his friends cheer him for doing a risky stunt. According to the article, which region is most associated with this feeling?",
+      "options": [
+        "the nucleus accumbens",
+        "the forehead",
+        "the back of the skull",
+        "the prefrontal cortex"
+      ],
+      "answer": 0,
+      "explanation": "Nucleus accumbens — zavq va mukofot bilan bog'liq hudud.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to the article, why do emotions have a stronger influence on teenagers' decisions than on adults'?",
+      "options": [
+        "Teenagers' brains stop developing at the age of fourteen.",
+        "The emotional and reward areas develop earlier than the area that controls risk-taking.",
+        "Teenagers have far fewer brain cells than adults, so they cannot process emotions properly.",
+        "The prefrontal cortex develops before the limbic system."
+      ],
+      "answer": 1,
+      "explanation": "Limbik tizim va nucleus accumbens prefrontal korteksdan oldin rivojlanadi, shu sababli hissiyotlar kuchliroq ta'sir qiladi.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What happens, according to the article, during the process in which the brain removes synapses?",
+      "options": [
+        "New synapses are only created in the prefrontal cortex.",
+        "All connections are removed and rebuilt from scratch.",
+        "The brain removes the connections that are used most often, because they are worn out.",
+        "Connections that are used survive, while unused ones die away."
+      ],
+      "answer": 3,
+      "explanation": "Ishlatiladigan aloqalar saqlanadi, ishlatilmaganlari yo'qoladi (\"use it or lose it\").",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Malika practises the piano every day from age 13 to 18. Her brother gives up all his hobbies and spends most of his free time lying on the sofa. Based on the article, which conclusion is most justified?",
+      "options": [
+        "Her brother's brain will stop removing synapses completely.",
+        "Malika's prefrontal cortex will be fully mature by the age of 14.",
+        "The brain connections Malika uses for music are more likely to remain into adulthood.",
+        "Both of them will have exactly the same brain connections by the time they reach the age of 25."
+      ],
+      "answer": 2,
+      "explanation": "Maqolaga ko'ra o'smirlikda faol ishlatilgan aloqalar miyaning doimiy tizimiga aylanadi.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement is FALSE according to the article?",
+      "options": [
+        "The limbic system plays a central role in emotional responses.",
+        "Teenagers' choices can shape the way their brains develop.",
+        "Removing unused synapses makes the remaining ones work better.",
+        "Synapse removal reaches the prefrontal cortex first."
+      ],
+      "answer": 3,
+      "explanation": "Sinapslarni olib tashlash miyaning orqa qismidan boshlanadi va prefrontal korteksga eng oxirida yetadi — bayonot noto'g'ri.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your hiking group has lost the path in a forest at dusk, one phone has 5% battery, and a storm is forecast. Which contribution belongs to the 'Create possible options' step rather than another step?",
+      "options": [
+        "So the real issue is that we're lost, it's getting dark and a storm's coming.",
+        "We could phone for help now, follow the river down, or build a shelter here.",
+        "Following the river might be quicker, but it could flood if the storm hits.",
+        "OK, we've agreed — we'll use the battery to call for help straight away."
+      ],
+      "answer": 1,
+      "explanation": "C bosqichida faqat variantlar ro'yxati tuziladi; qolganlari Identify, Evaluate va Decide bosqichlari.",
+      "source": "Gateway B2+ SB p.22–23"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which piece of practical advice follows most logically from the article?",
+      "options": [
+        "Take a moment before acting to consider the consequences, or ask an adult for advice.",
+        "Always trust your first instinct because emotions are reliable.",
+        "Avoid making any decisions at all until you are 25.",
+        "Spend more of your free time on video games, as this speeds up the development of the prefrontal cortex."
+      ],
+      "answer": 0,
+      "explanation": "Maqola o'smirlarni harakatdan oldin to'xtab oqibatlarni o'ylashga va muhim qarorlarda kattalar maslahatiga undaydi.",
+      "source": "Gateway B2+ SB p.22–23"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 905,
+  "topicName": "Lug'at: Synonyms – achievement and difficulty; Word formation 1 – prefixes; Colloquial words and expressions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Climbing Everest without extra oxygen was an incredible ____.'",
+      "options": [
+        "hardship",
+        "feat",
+        "setback",
+        "obstacle"
+      ],
+      "answer": 1,
+      "explanation": "'Feat' — katta jasorat yoki mahorat talab qiladigan yutuq; qolganlari qiyinchilikni bildiradi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Losing her sponsor just before the Olympics was a major ____, but she still qualified.'",
+      "options": [
+        "feat",
+        "attainment",
+        "triumph",
+        "setback"
+      ],
+      "answer": 3,
+      "explanation": "'Setback' — rivojlanishni orqaga suruvchi muammo; 'but she still qualified' qiyinchilikni ko'rsatadi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete with the correct prefix: 'The team ____estimated how long the project would take, so they missed the deadline.'",
+      "options": [
+        "under",
+        "over",
+        "out",
+        "re"
+      ],
+      "answer": 0,
+      "explanation": "Vaqtni kam baholashgan (underestimated), shuning uchun muddatdan kechikishgan.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'She ____performed all the other candidates and won the scholarship.'",
+      "options": [
+        "over",
+        "under",
+        "out",
+        "mis"
+      ],
+      "answer": 2,
+      "explanation": "'Outperform' — boshqalardan yaxshiroq natija ko'rsatmoq; to'ldiruvchi (candidates) bilan keladi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the colloquial word that fits: 'I'm absolutely ____ — I've been revising since six this morning.'",
+      "options": [
+        "chuffed",
+        "gutted",
+        "knackered",
+        "gobsmacked"
+      ],
+      "answer": 2,
+      "explanation": "'Knackered' — juda charchagan; chuffed = xursand, gutted = hafsalasi pir, gobsmacked = hayratda.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'The exam was a ____ — I finished it in half the time.'",
+      "options": [
+        "doddle",
+        "hassle",
+        "setback",
+        "hurdle"
+      ],
+      "answer": 0,
+      "explanation": "'A doddle' (so'zlashuv) — juda oson ish; 'hassle' esa mashaqqatli, bezovta qiluvchi narsa.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is LEAST appropriate for a formal university application?",
+      "options": [
+        "I was deeply disappointed not to be selected for the team.",
+        "Overcoming this setback taught me the value of persistence.",
+        "Despite considerable hardship, I completed the course.",
+        "I was totally gutted when I didn't make the team."
+      ],
+      "answer": 3,
+      "explanation": "'Totally gutted' — so'zlashuv (colloquial) ibora, rasmiy arizaga mos emas.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'Despite years of ____ growing up in poverty, he became a successful surgeon.'",
+      "options": [
+        "setback",
+        "adversity",
+        "hurdle",
+        "feat"
+      ],
+      "answer": 1,
+      "explanation": "'Years of ...' sanalmaydigan ot talab qiladi: adversity; setback va hurdle sanaladigan (a setback).",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'Pupils who ____ often do so because of low expectations rather than low ability.'",
+      "options": [
+        "overachieve",
+        "outachieve",
+        "underachieve",
+        "misachieve"
+      ],
+      "answer": 2,
+      "explanation": "'Underachieve' — imkoniyatidan past natija ko'rsatmoq; past kutilmalar bunga sabab bo'ladi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Getting a visa was a real hassle.' Which sentence is closest in meaning?",
+      "options": [
+        "Obtaining a visa turned out to be impossible.",
+        "Obtaining a visa was troublesome and time-consuming.",
+        "Obtaining a visa was surprisingly quick and easy.",
+        "Obtaining a visa was a remarkable achievement."
+      ],
+      "answer": 1,
+      "explanation": "'Hassle' — mashaqqatli, ko'p vaqt va asab talab qiladigan narsa, lekin imkonsiz emas.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    }
+  ]
+}

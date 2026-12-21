@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 568,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Sports and sports venues; Sports equipment and scores; Phrasal verbs connected with sport.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Tennis and basketball are both played on a ___.\"",
+      "options": [
+        "pitch",
+        "track",
+        "court",
+        "rink"
+      ],
+      "answer": 2,
+      "explanation": "Tennis va basketbol maydoni — court.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Ice hockey players compete on a ___.\"",
+      "options": [
+        "course",
+        "ring",
+        "court",
+        "rink"
+      ],
+      "answer": 3,
+      "explanation": "Muz maydoni — rink.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Golfers hit the ball with a ___.\"",
+      "options": [
+        "club",
+        "bat",
+        "racket",
+        "stick"
+      ],
+      "answer": 0,
+      "explanation": "Golf tayog'i — club; bat (beysbol/kriket), racket (tennis), stick (xokkey).",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The final score was 2–2, so the match ended in a ___.\"",
+      "options": [
+        "defeat",
+        "draw",
+        "victory",
+        "nil"
+      ],
+      "answer": 1,
+      "explanation": "Durang — draw.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Swimmers often wear ___ to protect their eyes from the water.\"",
+      "options": [
+        "gloves",
+        "helmets",
+        "goggles",
+        "pads"
+      ],
+      "answer": 2,
+      "explanation": "Suzish ko'zoynagi — goggles.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I ___ judo when I was ten, and I still practise it twice a week.\"",
+      "options": [
+        "gave up",
+        "knocked out",
+        "worked out",
+        "took up"
+      ],
+      "answer": 3,
+      "explanation": "'take up' — yangi sport bilan shug'ullanishni boshlash; hali davom etmoqda, demak 'gave up' emas.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Boxers fight in a ___, and sprinters race on a ___.\"",
+      "options": [
+        "ring / track",
+        "rink / course",
+        "court / pitch",
+        "track / ring"
+      ],
+      "answer": 0,
+      "explanation": "Boks — ring, yugurish — track.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Real Madrid ___ Barcelona 3–1 in last night's match.\"",
+      "options": [
+        "won",
+        "beat",
+        "gained",
+        "earned"
+      ],
+      "answer": 1,
+      "explanation": "Raqib jamoa bilan 'beat' ishlatiladi; 'win' dan keyin o'yin/kubok keladi (win the match).",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Our team was ___ of the competition in the very first round.\"",
+      "options": [
+        "taken up",
+        "warmed up",
+        "knocked out",
+        "joined in"
+      ],
+      "answer": 2,
+      "explanation": "'be knocked out of a competition' — musobaqadan chiqib ketish.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"In tennis a score of zero is called ___, while in British football it is usually called ___.\"",
+      "options": [
+        "nil / love",
+        "zero / love",
+        "love / point",
+        "love / nil"
+      ],
+      "answer": 3,
+      "explanation": "Tennisda 0 — 'love', futbolda (britancha) — 'nil'.",
+      "source": "Gateway B1+, Unit 7 Vocabulary (mavzu nomi asosida)"
+    }
+  ]
+}

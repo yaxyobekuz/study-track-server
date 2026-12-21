@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 71,
+  "topicName": "Tinglash: Identifying the picture (video); Australian statistics. | Exam success: Identifying the correct picture.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Which one is your cousin?\" \"She's the girl with the dog. Not the girl on the bike - that's her friend.\" Which picture shows the cousin?",
+      "options": [
+        "a girl on a bike",
+        "a girl walking with a dog",
+        "a girl on a bike with a dog",
+        "a boy walking with a dog"
+      ],
+      "answer": 1,
+      "explanation": "Cousin - itli qiz; velosipeddagi qiz - uning dugonasi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"The concert is on the fourteenth of March - not the fourth!\" Which calendar picture is correct?",
+      "options": [
+        "4 March",
+        "14 May",
+        "13 March",
+        "14 March"
+      ],
+      "answer": 3,
+      "explanation": "Fourteenth = 14, March = mart; fourth (4) rad etilgan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"About 26 million people live in Australia. Sydney is the biggest city, but the capital is Canberra.\" Which sentence matches the recording?",
+      "options": [
+        "Canberra is the capital, but it isn't the biggest city.",
+        "Sydney is the capital and the biggest city.",
+        "About 26 million people live in Sydney.",
+        "Canberra is the biggest city in Australia."
+      ],
+      "answer": 0,
+      "explanation": "Eng katta shahar - Sidney, poytaxt - Kanberra.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Hurry up! It's quarter to five.\" Which clock shows the time?",
+      "options": [
+        "5:15",
+        "5:45",
+        "4:45",
+        "4:15"
+      ],
+      "answer": 2,
+      "explanation": "Quarter to five = beshga 15 daqiqa qoldi = 4:45.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In an 'identify the correct picture' task, what is the best thing to do BEFORE you listen?",
+      "options": [
+        "Write down every word you hear.",
+        "Choose the picture with the most people.",
+        "Look at the pictures and think about the differences.",
+        "Start reading the next task."
+      ],
+      "answer": 2,
+      "explanation": "Tinglashdan oldin rasmlar orasidagi farqlarni aniqlash kerak - aynan shular eshitiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You hear: \"Our car? It isn't the red one. It's the small white one next to the house.\" Which picture shows the car?",
+      "options": [
+        "a small white car next to a house",
+        "a big white car next to a house",
+        "a small red car next to a house",
+        "a small white car next to a school"
+      ],
+      "answer": 0,
+      "explanation": "Uchala belgi kerak: small, white, next to the house.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"In Australia there are about 26 million people, but there are about 70 million sheep!\" Which chart shows this?",
+      "options": [
+        "sheep and people: about the same",
+        "people: about three times more than sheep",
+        "sheep: about ten times more than people",
+        "sheep: almost three times more than people"
+      ],
+      "answer": 3,
+      "explanation": "70 : 26 = taxminan 2,7 - qo'ylar odamlardan qariyb 3 marta ko'p.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Our flat is on the fifth floor... sorry, the sixth floor. The fifth floor is my grandparents' flat.\" Which picture shows where the speaker lives?",
+      "options": [
+        "a window on the fifth floor",
+        "a window on the sixth floor",
+        "a window on the sixteenth floor",
+        "a window on the sixtieth floor"
+      ],
+      "answer": 1,
+      "explanation": "Gapiruvchi o'zini tuzatdi: sixth floor (6-qavat); 5-qavat - buvisi va bobosiniki.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"Last week the T-shirt was twenty-nine pounds, but today it's only nineteen.\" Which price tag shows today's price?",
+      "options": [
+        "£19",
+        "£29",
+        "£90",
+        "£9"
+      ],
+      "answer": 0,
+      "explanation": "Bugungi narx - nineteen = 19; twenty-nine (29) - o'tgan haftaniki.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You hear: \"That's me with my two sisters and my grandad. My mum isn't in the photo - she's the photographer!\" The speaker is a boy. Which picture is correct?",
+      "options": [
+        "a boy, two girls, an old man and a woman",
+        "a boy, one girl and an old man",
+        "a boy, two girls and an old man",
+        "two boys, two girls and an old man"
+      ],
+      "answer": 2,
+      "explanation": "Rasmda: o'zi, ikki opa-singlisi va bobosi; onasi rasmga tushirgan, rasmda yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

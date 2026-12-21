@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 14,
+  "topicName": "Unli tovushlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda faqat lablangan unlilar qatnashgan?",
+      "options": [
+        "kitob",
+        "daraxt",
+        "olma",
+        "bo'yoq"
+      ],
+      "answer": 3,
+      "explanation": "Bo'yoq so'zidagi o' va o — lablangan unlilar; boshqa so'zlarda lablanmagan i yoki a bor.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zdagi barcha unlilar tor unlilar?",
+      "options": [
+        "kelin",
+        "kulgi",
+        "bodom",
+        "o'rik"
+      ],
+      "answer": 1,
+      "explanation": "Tor unlilar — i va u; «kulgi»da u, i bor. Kelinda e, bodomda o, o'rikda o' qatnashgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda faqat old qator unlilari bor?",
+      "options": [
+        "bulut",
+        "o'rdak",
+        "beshik",
+        "kitob"
+      ],
+      "answer": 2,
+      "explanation": "Old qator unlilari: i, e, a; «beshik»da e va i. Bulutda u, o'rdakda o', kitobda o — orqa qator unlilari.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Ta'lim, ma'no, va'da» so'zlarida tutuq belgisidan oldingi unli qanday talaffuz qilinadi?",
+      "options": [
+        "cho'ziqroq talaffuz qilinadi",
+        "talaffuzda tushib qoladi",
+        "qisqa, deyarli eshitilmaydi",
+        "undosh tovushga aylanadi"
+      ],
+      "answer": 0,
+      "explanation": "Unlidan keyingi tutuq belgisi unlining cho'ziqroq aytilishini ko'rsatadi: [ta:lim], [ma:no].",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi unli ham lablangan, ham orqa qator, ham tor unli hisoblanadi?",
+      "options": [
+        "o",
+        "o'",
+        "u",
+        "i"
+      ],
+      "answer": 2,
+      "explanation": "u — lablangan, orqa qator, tor; o — keng, o' — o'rta keng, i — lablanmagan old qator unli.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Og'iz ochilishiga ko'ra unlilar to'g'ri guruhlangan qatorni toping.",
+      "options": [
+        "keng: a, o; o'rta keng: e, o'; tor: i, u",
+        "keng: a, e; o'rta keng: o, o'; tor: i, u",
+        "keng: a, o; o'rta keng: i, e; tor: u, o'",
+        "keng: o, o'; o'rta keng: a, e; tor: i, u"
+      ],
+      "answer": 0,
+      "explanation": "O'zbek tilida keng unlilar a, o; o'rta keng e, o'; tor unlilar i, u.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Bahor» so'zidagi unlilar haqida qaysi tavsif to'g'ri?",
+      "options": [
+        "ikkalasi ham lablangan unli",
+        "ikkalasi ham keng unli",
+        "ikkalasi ham tor unli",
+        "ikkalasi ham old qator unlisi"
+      ],
+      "answer": 1,
+      "explanation": "Bahor so'zidagi a va o — keng unlilar; a lablanmagan, o lablangan, shuning uchun boshqa tavsiflar mos emas.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Unli tovushlarning undoshlardan asosiy farqi nimada?",
+      "options": [
+        "ular faqat so'z boshida keladi",
+        "ular faqat shovqindan iborat bo'ladi",
+        "talaffuzida lablar doim qatnashadi",
+        "talaffuzida havo og'izda to'siqqa uchramaydi"
+      ],
+      "answer": 3,
+      "explanation": "Unlilar ovozdan iborat, havo oqimi erkin chiqadi; undoshlarda havo to'siqqa uchraydi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zdagi unlilar til harakatiga ko'ra har xil qatorga (biri old, biri orqa) mansub?",
+      "options": [
+        "beshik",
+        "kitob",
+        "bulut",
+        "qo'rqoq"
+      ],
+      "answer": 1,
+      "explanation": "Kitob: i — old qator, o — orqa qator. Beshikda ikkala unli old, bulut va qo'rqoqda ikkalasi orqa qator.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda so'zlar unlining tordan kengga tomon o'zgarishi tartibida berilgan?",
+      "options": [
+        "bor, ber, bir",
+        "ber, bir, bor",
+        "bir, ber, bor",
+        "bir, bor, ber"
+      ],
+      "answer": 2,
+      "explanation": "i — tor, e — o'rta keng, o — keng unli; demak tartib: bir, ber, bor.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

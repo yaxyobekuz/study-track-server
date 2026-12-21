@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 522,
+  "topicName": "Yozish: An informal email describing a place; Statistics for a city.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the most suitable opening for an informal email to a friend describing your new town?",
+      "options": [
+        "Dear Sir or Madam, I am writing to inform you about my town.",
+        "To whom it may concern, please find my town described below.",
+        "Hi Tom, thanks for your email – it was great to hear from you!",
+        "Dear Mr Brown, with reference to your letter of 5 May…"
+      ],
+      "answer": 2,
+      "explanation": "Norasmiy xat do'stga 'Hi + ism' bilan va iliq gap bilan boshlanadi; qolganlari rasmiy xat ochilishlari.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most suitable way to end an informal email to a friend?",
+      "options": [
+        "Write back soon! Love, Aziz",
+        "Yours faithfully, Aziz Karimov",
+        "I await your prompt reply. Regards, A. Karimov",
+        "Yours sincerely, Mr A. Karimov"
+      ],
+      "answer": 0,
+      "explanation": "Do'stga xat 'Write back soon! Love, ...' kabi norasmiy yakun bilan tugaydi; 'Yours faithfully/sincerely' rasmiy xatlar uchun.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which paragraph plan is the most logical for an informal email describing a place?",
+      "options": [
+        "things to do and your opinion → greeting → ask your friend to reply → general description",
+        "ask your friend to reply → general description → greeting and reason for writing → your opinion",
+        "general description → ask your friend to visit → greeting → things to do and your opinion",
+        "greeting and reason for writing → general description → things to do and your opinion → ask your friend to visit or reply"
+      ],
+      "answer": 3,
+      "explanation": "Xat salomlashish va yozish sababi bilan boshlanadi, keyin joy tavsifi, imkoniyatlar va fikr, oxirida javob/taklif so'raladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence for an email describing a city.",
+      "options": [
+        "The view from the old tower is very amazing.",
+        "The view from the old tower is absolutely amazing.",
+        "The view from the old tower is absolutely big.",
+        "The view from the old tower is a bit fantastic."
+      ],
+      "answer": 1,
+      "explanation": "'Amazing' kabi kuchli (extreme) sifatlar 'absolutely' bilan ishlatiladi, 'very' yoki 'a bit' bilan emas; 'big' esa oddiy sifat.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the best in style for an informal email describing where you live?",
+      "options": [
+        "The residence is situated in a central location of the municipality.",
+        "It's right in the centre, so everything's within walking distance.",
+        "It should be noted that the accommodation is centrally located.",
+        "The aforementioned flat is positioned in the city centre."
+      ],
+      "answer": 1,
+      "explanation": "Norasmiy xatda qisqartmalar (it's, everything's) va oddiy so'zlar ishlatiladi; qolganlari juda rasmiy.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about city statistics is grammatically correct?",
+      "options": [
+        "The population grew by 10% since 2015.",
+        "The population is growing by 10% since 2015.",
+        "The population has grown by 10% for 2015.",
+        "The population has grown by 10% since 2015."
+      ],
+      "answer": 3,
+      "explanation": "'Since + boshlanish nuqtasi' present perfect bilan ishlatiladi; 'for' davomiylik bilan keladi, 'since' bilan past simple bo'lmaydi.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A survey shows that 67 out of every 100 residents use the metro every day. Which sentence describes this statistic accurately?",
+      "options": [
+        "Roughly two thirds of residents use the metro daily.",
+        "Almost half of the residents use the metro daily.",
+        "About a quarter of the residents use the metro daily.",
+        "Nearly nine out of ten residents use the metro daily."
+      ],
+      "answer": 0,
+      "explanation": "67/100 taxminan 2/3 ga teng; yarim 50%, chorak 25%, o'ndan to'qqiz 90% bo'ladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a student's email contains a grammar mistake?",
+      "options": [
+        "We moved here two years ago.",
+        "I've never seen such a crowded market.",
+        "I've lived here since three years.",
+        "Have you ever been to a city this big?"
+      ],
+      "answer": 2,
+      "explanation": "Davomiylik (three years) bilan 'for' kerak: 'I've lived here for three years'; 'since' boshlanish nuqtasi bilan ishlatiladi.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student wrote this in an email to a friend: \"Furthermore, the city possesses numerous recreational facilities.\" Which is the best informal rewrite?",
+      "options": [
+        "Moreover, the city has a large number of leisure facilities.",
+        "In addition, numerous facilities are possessed by the city.",
+        "Furthermore, there exist many recreational opportunities.",
+        "What's more, there are loads of fun things to do here."
+      ],
+      "answer": 3,
+      "explanation": "Norasmiy uslubda 'What's more', 'loads of' kabi so'zlashuv iboralari mos; qolganlari hamon rasmiy.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence about a city's statistics is correct?",
+      "options": [
+        "The city has a population of about two million.",
+        "The city has a population about two million people big.",
+        "The population of the city are about two million.",
+        "The city's population is of about two million."
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri birikma: 'have a population of ...'; 'population' birlikda (is), 'is of' va 'people big' noto'g'ri.",
+      "source": "Gateway 2nd ed. B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

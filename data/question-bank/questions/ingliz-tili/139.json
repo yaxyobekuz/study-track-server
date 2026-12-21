@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 139,
+  "topicName": "Tinglash: A phone conversation (video); Advertising techniques. | Exam success: Multiple-choice.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Phone: \"Hello, can I speak to Mark, please?\" Mark answers:",
+      "options": [
+        "Yes, this is Mark speaking.",
+        "Yes, here speaks Mark.",
+        "Yes, I am Mark here speak.",
+        "Yes, Mark is me."
+      ],
+      "answer": 0,
+      "explanation": "Telefonda o'zini tanishtirish: This is Mark speaking.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sorry, he isn't here at the moment. Can I take a ___?\"",
+      "options": [
+        "call",
+        "message",
+        "letter",
+        "phone"
+      ],
+      "answer": 1,
+      "explanation": "Telefonda xabar qoldirishni taklif qilish: Can I take a message?",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Hold ___, please. I'm getting her now.\"",
+      "options": [
+        "off",
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": 3,
+      "explanation": "'Hold on' — kutib turing (telefonda).",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"A: Hi, Jo. Are you busy? B: Yes, I'm doing my homework. Can I call you back in ten minutes? A: Sure.\" What is B going to do?",
+      "options": [
+        "Phone A again soon",
+        "Do homework with A",
+        "Call A tomorrow",
+        "Go out with A now"
+      ],
+      "answer": 0,
+      "explanation": "'Call you back in ten minutes' — o'n daqiqadan keyin qayta qo'ng'iroq qilish.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Assistant: The blue jacket is £50 and the black one is £35. Customer: I'll take the cheaper one.\" How much does the customer pay?",
+      "options": [
+        "£15",
+        "£85",
+        "£50",
+        "£35"
+      ],
+      "answer": 3,
+      "explanation": "Arzonrog'i — qora kurtka, £35.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Radio advert: \"Hurry! Prices this low end on Friday!\" Which technique is it?",
+      "options": [
+        "Giving free samples",
+        "Making people act quickly",
+        "Using a famous person",
+        "Using funny animals"
+      ],
+      "answer": 1,
+      "explanation": "'Hurry', 'end on Friday' — shoshiltirish usuli.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"A: Can I speak to Mrs Brown, please? B: Sorry, there's no Mrs Brown here.\" What is the problem?",
+      "options": [
+        "Mrs Brown is out shopping.",
+        "Mrs Brown is very busy.",
+        "B can't hear A very well.",
+        "A has got the wrong number."
+      ],
+      "answer": 3,
+      "explanation": "Bu uyda Mrs Brown umuman yo'q — demak, noto'g'ri raqam terilgan.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sorry, I can't hear you. Can you say that ___?\"",
+      "options": [
+        "again",
+        "else",
+        "twice again",
+        "more"
+      ],
+      "answer": 0,
+      "explanation": "Qayta so'rash iborasi: Can you say that again?",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"OK, see you later. ___\"",
+      "options": [
+        "Speaking.",
+        "Hold on.",
+        "Bye!",
+        "Hello!"
+      ],
+      "answer": 2,
+      "explanation": "Suhbat xayrlashish bilan tugaydi: Bye!",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Customer: Have you got these trainers in size 39? Assistant: Not in white, sorry, only in black. Customer: That's fine.\" What does the customer buy?",
+      "options": [
+        "White trainers, size 39",
+        "Black trainers, size 38",
+        "Black trainers, size 39",
+        "No trainers at all"
+      ],
+      "answer": 2,
+      "explanation": "Oq rangi yo'q, faqat qorasi bor; xaridor 'That's fine' deb qorasini oladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

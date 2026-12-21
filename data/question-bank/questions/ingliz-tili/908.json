@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 908,
+  "topicName": "Grammatika: Present perfect forms and past simple.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'I ____ three applications this week, and it's only Wednesday.'",
+      "options": [
+        "sent",
+        "have been sending",
+        "had sent",
+        "have sent"
+      ],
+      "answer": 3,
+      "explanation": "Hali tugamagan davr (this week) va natija soni (three) — Present Perfect Simple.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'She ____ for the scholarship in 2023, but she didn't get it.'",
+      "options": [
+        "has applied",
+        "applied",
+        "has been applying",
+        "had been applying"
+      ],
+      "answer": 1,
+      "explanation": "Aniq o'tgan vaqt (in 2023) — Past Simple.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'Your hands are covered in paint!'\nB: 'Yes, I ____ the kitchen. I'll finish it tomorrow.'",
+      "options": [
+        "painted",
+        "have painted",
+        "have been painting",
+        "had painted"
+      ],
+      "answer": 2,
+      "explanation": "Ko'rinib turgan iz (bo'yoq) + ish hali tugamagan ('I'll finish it tomorrow') — Present Perfect Continuous; 'have painted' ish tugaganini bildiradi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'This is the first time I ____ an interview in English.'",
+      "options": [
+        "have done",
+        "did",
+        "am doing",
+        "had done"
+      ],
+      "answer": 0,
+      "explanation": "'This is the first time ...' dan keyin Present Perfect ishlatiladi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'How long ____ each other?'",
+      "options": [
+        "have you been knowing",
+        "have you known",
+        "did you know",
+        "do you know"
+      ],
+      "answer": 1,
+      "explanation": "'Know' — holat fe'li (stative), Continuous shaklda ishlatilmaydi: have you known.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Shakespeare ____ more than thirty plays during his lifetime.'",
+      "options": [
+        "has written",
+        "has been writing",
+        "wrote",
+        "had written"
+      ],
+      "answer": 2,
+      "explanation": "Muallif vafot etgan, davr yakunlangan ('during his lifetime') — Past Simple.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "I've been reading this novel since Monday and I'm nearly at the end.",
+        "I've been reading three novels this month so far.",
+        "I've read this novel since Monday and I'm nearly at the end.",
+        "I've been knowing about the result since Monday."
+      ],
+      "answer": 0,
+      "explanation": "Davom etayotgan harakat + since — Present Perfect Continuous; son (three) bilan Simple kerak; 'know' Continuous bo'lmaydi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "I finished the project last night.",
+        "I've just finished the project.",
+        "Have you finished the project yet?",
+        "I've finished the project last night."
+      ],
+      "answer": 3,
+      "explanation": "Aniq o'tgan vaqt (last night) Present Perfect bilan kelmaydi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Compare: (1) 'I've lived in Tashkent for five years.' (2) 'I lived in Tashkent for five years.' Which statement is true?",
+      "options": [
+        "Speaker 2 still lives there; speaker 1 no longer does.",
+        "Speaker 1 still lives there; speaker 2 no longer does.",
+        "Both speakers still live in Tashkent now.",
+        "Neither speaker lives in Tashkent any more."
+      ],
+      "answer": 1,
+      "explanation": "Present Perfect + for — hozirgacha davom etadi; Past Simple — tugagan davr.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'I haven't seen Aziz for ages.' Complete the transformation: 'It's ages since I ____ Aziz.'",
+      "options": [
+        "have last seen",
+        "was seeing",
+        "last saw",
+        "had last seen"
+      ],
+      "answer": 2,
+      "explanation": "'It's (time) since + Past Simple': It's ages since I last saw Aziz.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    }
+  ]
+}

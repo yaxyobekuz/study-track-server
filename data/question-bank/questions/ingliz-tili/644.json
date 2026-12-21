@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 644,
+  "topicName": "The world of work: Evaluating jobs.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A job where you are very unlikely to lose your position offers good ____.",
+      "options": [
+        "overtime",
+        "perks",
+        "career prospects",
+        "job security"
+      ],
+      "answer": 3,
+      "explanation": "Ishdan bo'shatilish xavfi kamligi — job security (ish barqarorligi).",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Extra benefits such as free gym membership or a company car are called ____.",
+      "options": [
+        "perks",
+        "deadlines",
+        "shifts",
+        "wages"
+      ],
+      "answer": 0,
+      "explanation": "Maoshdan tashqari qo'shimcha imtiyozlar — perks.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Job A: very high salary, 60-hour weeks, frequent weekend work. Job B: lower salary, 35-hour weeks, flexible start times. Which statement about the two jobs is accurate?",
+      "options": [
+        "Both jobs require regular weekend work.",
+        "Job B offers a better work-life balance than Job A.",
+        "Job A offers more flexible working hours than Job B does.",
+        "Job B is better paid than Job A."
+      ],
+      "answer": 1,
+      "explanation": "B ishda soatlar kam va moslashuvchan — ish va shaxsiy hayot muvozanati yaxshiroq; qolganlari matnga zid.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria wants a job with good career prospects. Which detail in a job advert is directly relevant to her?",
+      "options": [
+        "Office is a ten-minute walk from the station",
+        "Promotion to team leader possible within two years",
+        "Free parking is available for all members of staff",
+        "Casual dress code for everyone on Fridays"
+      ],
+      "answer": 1,
+      "explanation": "Career prospects — lavozimda ko'tarilish imkoniyati; parking, joylashuv va kiyim bunga aloqador emas.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Job X pays £1,800 a month and the commute costs £200 a month. Job Y pays £1,650 a month and the commute costs £30 a month. Which statement is true?",
+      "options": [
+        "After commuting costs, Job X leaves you £150 more a month.",
+        "After commuting costs, Job X leaves you £20 more a month.",
+        "After commuting costs, Job Y leaves you £20 more a month.",
+        "After commuting costs, both jobs leave you the same amount."
+      ],
+      "answer": 2,
+      "explanation": "X: 1800 − 200 = 1600; Y: 1650 − 30 = 1620; farq Y foydasiga £20.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The role is demanding and the hours are long, but you're rewarded with a generous salary and you'll never be bored.' Which drawback does the speaker mention?",
+      "options": [
+        "poor pay for the work involved",
+        "a heavy workload and long hours",
+        "a lack of variety in daily tasks",
+        "no chance of future promotion"
+      ],
+      "answer": 1,
+      "explanation": "'Demanding' va 'hours are long' — kamchilik; maosh saxiy, ish zerikarli emas, ko'tarilish tilga olinmagan.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Three jobs are scored 1–5. Job A: salary 5, satisfaction 2, security 3. Job B: salary 3, satisfaction 5, security 3. Job C: salary 4, satisfaction 3, security 2. If satisfaction counts double, which job gets the highest total?",
+      "options": [
+        "Job C",
+        "Jobs A and C (tie)",
+        "Job A",
+        "Job B"
+      ],
+      "answer": 3,
+      "explanation": "A: 5+4+3 = 12; B: 3+10+3 = 16; C: 4+6+2 = 12 — eng yuqori B.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A nurse says her job involves 'unsociable hours'. This means she ____.",
+      "options": [
+        "often works at night and at weekends",
+        "can't socialise with her patients",
+        "rarely talks to colleagues at work",
+        "works fewer hours than most people"
+      ],
+      "answer": 0,
+      "explanation": "Unsociable hours — boshqalar dam oladigan vaqtda (tunda, dam olish kunlari) ishlash.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tom: 'The pay's fine, but it's a dead-end job.' What does Tom mean?",
+      "options": [
+        "It offers no chances of promotion or development.",
+        "It requires him to work late every night.",
+        "It will end as soon as his contract expires.",
+        "It is dangerous and physically very tiring for him."
+      ],
+      "answer": 0,
+      "explanation": "Dead-end job — rivojlanish va ko'tarilish imkoniyati yo'q ish.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An advert describes a position as 'temporary, part-time, with performance-related pay'. Which statement is true?",
+      "options": [
+        "The contract has no fixed end date at all.",
+        "You will be expected to work full-time weeks.",
+        "Your earnings may change depending on your results.",
+        "Your pay stays the same whatever your results."
+      ],
+      "answer": 2,
+      "explanation": "Performance-related pay — natijaga bog'liq maosh; temporary — muddatli, part-time — to'liq bo'lmagan stavka.",
+      "source": "Gateway B2, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 332,
+  "topicName": "Grammatika: The passive; The passive with by.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"This bag ___ in Italy.\"",
+      "options": [
+        "makes",
+        "is made",
+        "is making",
+        "made"
+      ],
+      "answer": 1,
+      "explanation": "Sumka o'zi yasamaydi — passiv: is + V3 (made).",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"The telephone ___ by Alexander Graham Bell.\"",
+      "options": [
+        "is invented",
+        "invented",
+        "was invented",
+        "was invent"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi voqea, passiv: was + V3 (invented).",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Today, millions of smartphones ___ every year.\"",
+      "options": [
+        "are sold",
+        "is sold",
+        "sold",
+        "are sell"
+      ],
+      "answer": 0,
+      "explanation": "Ko'plik ega (smartphones) + hozirgi zamon passiv: are + V3.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Change to the passive: \"Mary Anderson designed the first windscreen wipers.\"",
+      "options": [
+        "The first windscreen wipers was designed by Mary Anderson.",
+        "The first windscreen wipers were designed from Mary Anderson.",
+        "The first windscreen wipers designed by Mary Anderson were.",
+        "The first windscreen wipers were designed by Mary Anderson."
+      ],
+      "answer": 3,
+      "explanation": "Ega ko'plik (wipers) → were + designed; bajaruvchi by bilan.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the question: \"Where ___ these jeans made?\"",
+      "options": [
+        "was",
+        "did",
+        "were",
+        "do"
+      ],
+      "answer": 2,
+      "explanation": "jeans — ko'plik; o'tgan zamon passiv savol: Where were ... made?",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"This song was written ___ a 15-year-old girl.\"",
+      "options": [
+        "from",
+        "by",
+        "of",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Passivda harakatni bajargan shaxs by bilan ko'rsatiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Jo's bike was taken last night, but she doesn't know who took it. Which sentence is the most natural for Jo to say?",
+      "options": [
+        "My bike was stolen last night.",
+        "My bike was stolen by someone last night.",
+        "My bike was stolen by a person last night.",
+        "Someone's bike stole my bike last night."
+      ],
+      "answer": 0,
+      "explanation": "Bajaruvchi noma'lum yoki muhim bo'lmasa, \"by someone\" qo'shilmaydi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "Penicillin was discovered by Alexander Fleming.",
+        "The first computers were built in the 1940s.",
+        "English is spoken in many countries.",
+        "The Mona Lisa was painted from Leonardo da Vinci."
+      ],
+      "answer": 3,
+      "explanation": "Bajaruvchi by bilan kiritiladi: painted by Leonardo da Vinci; \"from\" xato.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"The company's clothes ___ in sweatshops — it checks every factory.\"",
+      "options": [
+        "don't made",
+        "isn't made",
+        "aren't make",
+        "aren't made"
+      ],
+      "answer": 3,
+      "explanation": "Inkor passiv: are not + V3; clothes — ko'plik.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the passive form of \"Somebody cleans the classrooms every evening\"?",
+      "options": [
+        "The classrooms were cleaned every evening.",
+        "The classrooms are cleaned every evening.",
+        "The classrooms clean every evening.",
+        "The classrooms are cleaning every evening."
+      ],
+      "answer": 1,
+      "explanation": "Asl gap present simple → passivda ham present: are + cleaned; somebody tushirib qoldiriladi.",
+      "source": "Gateway 2nd ed. A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

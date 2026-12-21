@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 101,
+  "topicName": "Yozish: A short note – 1; A poster. | Exam success: Style and content.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best short note to a friend?",
+      "options": [
+        "Hi Sam, I'm at the sports centre. See you at 6! Jo",
+        "Dear Sir, I am writing to inform you that I am at the sports centre. Yours faithfully, Jo",
+        "Hi Sam, the sports centre is a big building in our town. Jo",
+        "Sam. Centre. Six. Jo."
+      ],
+      "answer": 0,
+      "explanation": "Qisqa xat do'stga norasmiy, qisqa va kerakli ma'lumot (qayerda, qachon) bilan yoziladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best ending for a short note to a friend?",
+      "options": [
+        "Yours faithfully,",
+        "Best regards, Mr Brown",
+        "See you later!",
+        "I look forward to your reply."
+      ],
+      "answer": 2,
+      "explanation": "Do'stga norasmiy xat oxiri — \"See you later!\"; qolganlari rasmiy uslub.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Note: \"Hi Mum, I'm at Kate's house. On Tuesdays we always ___ our homework together. Liz\"",
+      "options": [
+        "make",
+        "do",
+        "does",
+        "are do"
+      ],
+      "answer": 1,
+      "explanation": "\"do homework\" birikmasi; we bilan does emas, do.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You make a poster for the school chess club. What information is most important?",
+      "options": [
+        "the history of chess in many countries",
+        "a long story about your first chess game",
+        "the names of chess pieces in French",
+        "the day, time and place of the club"
+      ],
+      "answer": 3,
+      "explanation": "Poster o'quvchilarga qachon va qayerga borishni aytishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best title for a poster?",
+      "options": [
+        "I am writing to tell you about a club.",
+        "Dear students, yours sincerely",
+        "the photography club is on mondays",
+        "Join our Photography Club!"
+      ],
+      "answer": 3,
+      "explanation": "Poster sarlavhasi qisqa, jalb qiluvchi va bosh harflar to'g'ri bo'lishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Task: \"Write a note to your friend Alex. Say where you are and what time you can meet.\"\nWhich note includes all the content?",
+      "options": [
+        "Hi Alex, I'm at the library. Let's meet at 4 o'clock. Ben",
+        "Hi Alex, I'm at the library. It's really quiet here. Ben",
+        "Hi Alex, let's meet at 4 o'clock. I love books! Ben",
+        "Hi Alex, I like libraries. Four is my lucky number. Ben"
+      ],
+      "answer": 0,
+      "explanation": "Topshiriq ikki narsani so'raydi: joy (library) va vaqt (4 o'clock) — faqat bitta xatda ikkalasi bor.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT suitable for a short note to a friend?",
+      "options": [
+        "I'm at football practice now.",
+        "Call me after six, OK?",
+        "I would be grateful if you could contact me.",
+        "See you tomorrow at school!"
+      ],
+      "answer": 2,
+      "explanation": "\"I would be grateful...\" — rasmiy uslub, do'stga qisqa xatga mos emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Poster: \"DRAMA CLUB! Every Thursday, Room 12. Come and have fun!\"\nWhat important information is missing?",
+      "options": [
+        "the start time",
+        "the day",
+        "the place",
+        "the name of the club"
+      ],
+      "answer": 0,
+      "explanation": "Kun (Thursday), joy (Room 12) va nom bor, lekin soat ko'rsatilmagan.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What makes a poster easy to read?",
+      "options": [
+        "one long paragraph in very small letters",
+        "a big title, short sentences and a picture",
+        "all the information in a long formal letter",
+        "no title and lots of small extra details"
+      ],
+      "answer": 1,
+      "explanation": "Poster uzoqdan tez o'qilishi kerak: katta sarlavha, qisqa gaplar, rasm.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Note: \"I usually finish school at 3, ___ today I've got a club until 4, ___ I can meet you at 4.30.\"",
+      "options": [
+        "and / because",
+        "so / but",
+        "because / and",
+        "but / so"
+      ],
+      "answer": 3,
+      "explanation": "Odatiy holatga qarama-qarshilik uchun but; natija (4 da tugaydi, shuning uchun 4.30 da uchrasha oladi) uchun so.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 3"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 17,
+  "topicName": "Ratsional sonlar va ular ustida amallar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (−3/4) + 5/6 − (−1/3)",
+      "options": [
+        "−5/12",
+        "−1/4",
+        "5/12",
+        "1/12"
+      ],
+      "answer": 2,
+      "explanation": "−9/12 + 10/12 + 4/12 = 5/12 (manfiy sonni ayirish — qo'shish).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: (−1,5) · (−2/3) − (−4) · 0,25",
+      "options": [
+        "0",
+        "2",
+        "−2",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "(−1,5)·(−2/3) = 1; (−4)·0,25 = −1; 1 − (−1) = 2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: −2 1/3 : (−7/9) + (−4)",
+      "options": [
+        "7",
+        "−1",
+        "−7",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "−7/3 : (−7/9) = 7/3 · 9/7 = 3; 3 + (−4) = −1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Yig'indini hisoblang: −1 + 2 − 3 + 4 − 5 + 6 − ... − 99 + 100",
+      "options": [
+        "−50",
+        "50",
+        "100",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "Hadlarni juftlab olamiz: (−1 + 2) + (−3 + 4) + ... — 50 ta juftning har biri 1 ga teng, yig'indi 50.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'paytmani hisoblang: (1/2 − 1)(1/3 − 1)(1/4 − 1) · ... · (1/10 − 1)",
+      "options": [
+        "−9/10",
+        "1/10",
+        "−1/10",
+        "1/9"
+      ],
+      "answer": 2,
+      "explanation": "Har bir ko'paytuvchi −(k−1)/k; 9 ta manfiy ko'paytuvchi — ishora manfiy, 1/2·2/3·...·9/10 = 1/10. Javob −1/10.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a = −2/3, b = 3/4 bo'lsa, (a + b)/(a·b) ifodaning qiymatini toping.",
+      "options": [
+        "−1/6",
+        "1/6",
+        "17/6",
+        "−17/6"
+      ],
+      "answer": 0,
+      "explanation": "a + b = 1/12, a·b = −1/2; (1/12) : (−1/2) = −1/6.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Quyidagi tengsizliklardan qaysi biri to'g'ri?",
+      "options": [
+        "−3/4 < −5/7",
+        "−2/3 < −5/7",
+        "−4/9 < −1/2",
+        "−7/8 < −8/9"
+      ],
+      "answer": 0,
+      "explanation": "−3/4 = −0,75 va −5/7 ≈ −0,714; manfiy sonlardan moduli kattasi kichik, shuning uchun −3/4 < −5/7.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "k/12 (k — butun son) ko'rinishidagi qisqarmas kasrlardan nechtasi −1/2 dan katta va 1/3 dan kichik?",
+      "options": [
+        "2",
+        "4",
+        "9",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "−6/12 < k/12 < 4/12 ⇒ k = −5, …, 3; 12 bilan o'zaro tub k lar: −5, −1, 1 (0/12 = 0 va 2/12, 3/12 kabilar qisqaradi) — jami 3 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "−2,5; 1 1/4; −0,75 va 4 sonlarining o'rta arifmetigini toping.",
+      "options": [
+        "1,25",
+        "2",
+        "−0,5",
+        "0,5"
+      ],
+      "answer": 3,
+      "explanation": "Yig'indi: −2,5 + 1,25 − 0,75 + 4 = 2; 2 : 4 = 0,5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: (−0,(3) + 1/2) : (−1/6) − (−2) · (−0,25)",
+      "options": [
+        "1,5",
+        "−0,5",
+        "−1,5",
+        "0,5"
+      ],
+      "answer": 2,
+      "explanation": "−1/3 + 1/2 = 1/6; 1/6 : (−1/6) = −1; (−2)·(−0,25) = 0,5; −1 − 0,5 = −1,5.",
+      "source": "IDC 1"
+    }
+  ]
+}

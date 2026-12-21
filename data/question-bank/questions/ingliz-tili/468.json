@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 468,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 7–9): Job hunting, Best friends forever, Bestsellers — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You ___ wear a uniform at our school – it's one of the rules.",
+      "options": [
+        "have to",
+        "don't have to",
+        "shouldn't",
+        "needn't"
+      ],
+      "answer": 0,
+      "explanation": "Majburiyat (qoida) — have to; don't have to/needn't majburiyat yo'qligini bildiradi.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If I ___ more free time, I would learn to play the guitar.",
+      "options": [
+        "have",
+        "would have",
+        "had",
+        "will have"
+      ],
+      "answer": 2,
+      "explanation": "Second conditional: If + past simple, would + infinitive.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Nurses need to be ___: they have to stay calm and wait without getting angry.",
+      "options": [
+        "ambitious",
+        "patient",
+        "punctual",
+        "creative"
+      ],
+      "answer": 1,
+      "explanation": "Sabr bilan, jahl qilmay kutish — patient (sabrli).",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ eat vegetables when I was little – I always left them on my plate – but now I love them.",
+      "options": [
+        "used to",
+        "wasn't used to",
+        "don't use to",
+        "didn't use to"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi, hozir o'zgargan odat inkori — didn't use to + infinitive.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She has decided ___ a book club at school.",
+      "options": [
+        "starting",
+        "start",
+        "to starting",
+        "to start"
+      ],
+      "answer": 3,
+      "explanation": "decide dan keyin to + infinitive keladi.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Their ___ began when they were at primary school and is still strong today.",
+      "options": [
+        "friendness",
+        "friendship",
+        "friendom",
+        "friendly"
+      ],
+      "answer": 1,
+      "explanation": "friend + -ship = friendship (do'stlik); 'friendly' sifat.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "By the time we got to the cinema, the film ___, so we missed the beginning.",
+      "options": [
+        "has started",
+        "was starting",
+        "had started",
+        "starts"
+      ],
+      "answer": 2,
+      "explanation": "Boshqa o'tmish harakatidan oldin tugagan harakat — past perfect.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I'm a big fan of crime novels,\" Ella told me. Choose the correct reported statement.",
+      "options": [
+        "Ella told me she was a big fan of crime novels.",
+        "Ella said me she was a big fan of crime novels.",
+        "Ella told me I was a big fan of crime novels.",
+        "Ella told that she was a big fan of crime novels."
+      ],
+      "answer": 0,
+      "explanation": "tell + kishi; olmosh I → she; 'said me' va kishisiz 'told' xato.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I didn't know the word, so I ___ it ___ in a dictionary.",
+      "options": [
+        "looked / after",
+        "looked / up",
+        "turned / over",
+        "wrote / off"
+      ],
+      "answer": 1,
+      "explanation": "look something up — lug'atdan qidirish (Unit 9 phrasal verbs).",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I clearly remember ___ this book when I was ten – it was the first novel I loved.",
+      "options": [
+        "to read",
+        "read",
+        "reading",
+        "to have read it"
+      ],
+      "answer": 2,
+      "explanation": "remember + -ing — o'tmishdagi xotira; remember + to — bajarishni unutmaslik.",
+      "source": "Gateway B1, Units 7–9 (mavzu nomi asosida)"
+    }
+  ]
+}

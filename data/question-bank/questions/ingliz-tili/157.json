@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 157,
+  "topicName": "Yozish: A story; A presentation. | Exam success: Checking your work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete the story: 'First, we got on the bus. ___, we arrived at the stadium.'",
+      "options": [
+        "Then",
+        "Because",
+        "Or",
+        "Than"
+      ],
+      "answer": 0,
+      "explanation": "Voqealar ketma-ketligini ko'rsatuvchi bog'lovchi — Then.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which tense do we usually use for the main events in a story?",
+      "options": [
+        "present continuous",
+        "future",
+        "past simple",
+        "imperative"
+      ],
+      "answer": 2,
+      "explanation": "Hikoyada bo'lib o'tgan voqealar odatda past simple'da yoziladi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Checking your work: find the spelling mistake in 'We were very exited before the match.'",
+      "options": [
+        "were",
+        "exited",
+        "very",
+        "match"
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri imlo — excited (hayajonlangan); exited 'chiqdi' degan ma'noni beradi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has correct capital letters?",
+      "options": [
+        "Last Sunday we visited manchester with Dad.",
+        "On saturday we went to Paris with Kate.",
+        "My friend and i played tennis on Sunday.",
+        "On Saturday I went to London with Tom."
+      ],
+      "answer": 3,
+      "explanation": "Hafta kunlari, shahar va ismlar hamda 'I' doim bosh harf bilan yoziladi; boshqa gaplarda manchester, saturday, i xato.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to start a presentation?",
+      "options": [
+        "Thank you for listening. Do you have any questions?",
+        "And finally, that is all about my favourite sport.",
+        "After that, the players went home very happy.",
+        "Hello everyone. My talk is about my favourite sport."
+      ],
+      "answer": 3,
+      "explanation": "Taqdimot salomlashish va mavzuni aytish bilan boshlanadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is a good end for a presentation?",
+      "options": [
+        "First, I want to tell you about the rules.",
+        "Thank you for listening. Any questions?",
+        "My topic today is the history of basketball.",
+        "Hello, my name is Sam and I'm in class 7."
+      ],
+      "answer": 1,
+      "explanation": "Taqdimot oxirida minnatdorchilik bildirib, savollarga taklif qilinadi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your work: which sentence has NO mistakes?",
+      "options": [
+        "Last week our team winned the cup.",
+        "Last week our team win the cup.",
+        "Last week our team won the cup.",
+        "last week our team won the cup"
+      ],
+      "answer": 2,
+      "explanation": "win → won; gap bosh harf bilan boshlanib, nuqta bilan tugashi kerak.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the story in order: a) Finally, we won 3–2. b) First, the other team scored two goals. c) Then, I scored a goal. d) After that, my friend scored two goals.",
+      "options": [
+        "b, c, d, a",
+        "c, b, a, d",
+        "b, d, a, c",
+        "a, b, c, d"
+      ],
+      "answer": 0,
+      "explanation": "First → Then → After that → Finally: 0:2, 1:2, 3:2 — mantiqan b, c, d, a.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is punctuated correctly?",
+      "options": [
+        "Wow what a great goal.",
+        "wow, what a great goal?",
+        "Wow, what a great goal!",
+        "Wow, what a great goal,"
+      ],
+      "answer": 2,
+      "explanation": "Undov gap bosh harf bilan boshlanadi, 'Wow' dan keyin vergul va oxirida undov belgisi qo'yiladi.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence makes a story more interesting for the reader?",
+      "options": [
+        "There was a football match in our town.",
+        "I was really nervous, but I was happy too.",
+        "The match was on Saturday afternoon.",
+        "There were two teams and one referee."
+      ],
+      "answer": 1,
+      "explanation": "His-tuyg'ularni tasvirlash hikoyani qiziqarli qiladi; qolganlari quruq faktlar.",
+      "source": "Gateway A1+, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

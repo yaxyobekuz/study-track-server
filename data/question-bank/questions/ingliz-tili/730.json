@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 730,
+  "topicName": "Gapirish: Statistics; Talking about natural disasters; Comparing ideas.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"48% of the students surveyed said they felt prepared for an earthquake.\" Which is the most accurate way to say this?",
+      "options": [
+        "Just over half of the students felt prepared.",
+        "The vast majority of students felt prepared.",
+        "Just under half of the students felt prepared.",
+        "Roughly a quarter of the students felt prepared."
+      ],
+      "answer": 2,
+      "explanation": "48% — yarmidan sal kam, ya'ni 'just under half'.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Only 21% of families have an emergency kit at home.\" Which phrase means the same?",
+      "options": [
+        "about one in two families",
+        "about one in five families",
+        "about one in three families",
+        "about one in ten families"
+      ],
+      "answer": 1,
+      "explanation": "21% ≈ 20% = 1/5, ya'ni 'one in five'.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "medium",
+      "text": "___ floods can often be predicted, earthquakes usually strike without warning.",
+      "options": [
+        "Because",
+        "Therefore",
+        "Whereas",
+        "Moreover"
+      ],
+      "answer": 2,
+      "explanation": "Ikki g'oyani qarama-qarshi qo'yib solishtirishda 'whereas' ishlatiladi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In my view, a flood is nowhere near ___ frightening as an earthquake.",
+      "options": [
+        "more",
+        "than",
+        "very",
+        "as"
+      ],
+      "answer": 3,
+      "explanation": "'Nowhere near as ... as' — solishtirish iborasi; 'as' juftligi bilan keladi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The hurricane ___ the coast last night, leaving thousands of people without electricity.",
+      "options": [
+        "struck",
+        "crashed",
+        "beat",
+        "fell"
+      ],
+      "answer": 0,
+      "explanation": "Tabiiy ofat haqida 'strike/hit the coast' birikmasi ishlatiladi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There were 12 floods in the region in 2014 and 24 in 2024. The number of floods has ___.",
+      "options": [
+        "halved",
+        "tripled",
+        "doubled",
+        "quadrupled"
+      ],
+      "answer": 2,
+      "explanation": "12 dan 24 ga — 2 baravar oshgan, ya'ni doubled.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about survey results is grammatically correct?",
+      "options": [
+        "The majority of people surveyed say they have a plan.",
+        "The most of people surveyed say they have a plan.",
+        "A majority people surveyed say they have a plan.",
+        "Majority of the people surveyed says they have a plan."
+      ],
+      "answer": 0,
+      "explanation": "To'g'ri shakl — 'the majority of + ko'plik ot + ko'plik fe'l'; 'the most of people' xato.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence compares two ideas correctly?",
+      "options": [
+        "Training people is as important than building strong homes.",
+        "Training people is just as important as building strong homes.",
+        "Training people is more important as building strong homes.",
+        "Training people is the most important than building strong homes."
+      ],
+      "answer": 1,
+      "explanation": "Tenglik solishtiruvi 'as ... as', ustunlik 'more ... than'; aralashtirib bo'lmaydi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "hard",
+      "text": "___, sirens are expensive to install, but they could save thousands of lives.",
+      "options": [
+        "Consequently",
+        "Furthermore",
+        "Similarly",
+        "Admittedly"
+      ],
+      "answer": 3,
+      "explanation": "Admittedly — qarshi fikrni tan olib, keyin 'but' bilan o'z fikrini aytish (concession).",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A survey of 200 students found that 150 had never taken part in a fire drill. Which statement is correct?",
+      "options": [
+        "A quarter of the students had never done a drill.",
+        "Two-thirds of the students had never done a drill.",
+        "Most of the students had already done a drill.",
+        "Three-quarters of the students had never done a drill."
+      ],
+      "answer": 3,
+      "explanation": "150/200 = 0,75 = uchdan to'rt (three-quarters).",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Speaking: statistics, natural disasters, comparing ideas"
+    }
+  ]
+}

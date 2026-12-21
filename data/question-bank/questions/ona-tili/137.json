@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 137,
+  "topicName": "Kirish yozish texnikasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi kirish ritorik savol bilan boshlangan?",
+      "options": [
+        "\"Ilm — tuganmas xazina\", deydi xalqimiz.",
+        "Hech o'ylab ko'rganmisiz, telefonsiz bir kun qanday o'tadi?",
+        "Har yili okeanlarga millionlab tonna plastik chiqindi tushadi.",
+        "Kecha bobom menga bolaligidan qiziq voqeani so'zlab berdi."
+      ],
+      "answer": 1,
+      "explanation": "Javob kutmaydigan, o'quvchini o'ylashga undovchi savol — ritorik savol; qolganlari iqtibos, fakt va shaxsiy hikoya.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"'Bilagi zo'r birni yiqar, bilimi zo'r mingni yiqar', — deydi xalqimiz.\" Shu gap bilan boshlangan kirish qaysi usulga kiradi?",
+      "options": [
+        "Ritorik savol bilan boshlash",
+        "Statistik fakt bilan boshlash",
+        "Hayotiy voqea yoki shaxsiy hikoya bilan boshlash",
+        "Iqtibos (hikmatli so'z) bilan boshlash"
+      ],
+      "answer": 3,
+      "explanation": "Maqol — xalq hikmati; uni keltirib boshlash iqtibos bilan boshlash usuliga kiradi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi kirishi: \"Bu esseda men ekologiya haqida yozaman. Ekologiya muhim. Endi asosiy qismga o'taman.\" Bu kirishning asosiy kamchiligi nima?",
+      "options": [
+        "Diqqatni tortuvchi boshlanma ham, aniq tezis ham yo'q",
+        "Kirish haddan tashqari uzun va ortiqcha batafsil yozilgan",
+        "Kirishda iqtibos keltirilgan, bu mumkin emas",
+        "Kirishda juda ko'p statistik raqam keltirilgan"
+      ],
+      "answer": 0,
+      "explanation": "Gaplar quruq e'londan iborat: na qiziqtiruvchi boshlanma, na muallif nimani isbotlashi (tezis) aniq; matnda iqtibos va raqam yo'q.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Suvni asraylik\" mavzusidagi kirishni fakt bilan boshlash uchun qaysi gap eng yaroqli?",
+      "options": [
+        "Suv — hayot manbai, usiz yer yuzida hech bir jonzot yashay olmaydi.",
+        "Menimcha, har birimiz suvni tejashni bugundan boshlashimiz kerak.",
+        "Yer yuzidagi suvning qariyb 97 foizi sho'r, ichishga yaroqlisi juda oz.",
+        "Suvni tejash haqida gazeta va kitoblarda juda ko'p narsa yozilgan."
+      ],
+      "answer": 2,
+      "explanation": "Aniq, tekshiriladigan raqam (suvning ~97 foizi sho'r) muammoning jiddiyligini ko'rsatadi; qolganlari hikmatli umumiy gap, tezis va quruq e'lon.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kirish gaplarini to'g'ri tartibda joylashtiring: 1) Shunday ekan, ona tilini asrash har birimizning burchimizdir. 2) \"Til — millatning ko'zgusi\", deydi donolar. 3) Haqiqatan ham, xalqning tarixi va qadriyatlari uning tilida aks etadi.",
+      "options": [
+        "1 – 2 – 3",
+        "3 – 2 – 1",
+        "2 – 1 – 3",
+        "2 – 3 – 1"
+      ],
+      "answer": 3,
+      "explanation": "Avval iqtibos (2), so'ng uni izohlovchi gap (3, \"Haqiqatan ham\"), oxirida tezis (1, \"Shunday ekan\").",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kirish ritorik savol bilan boshlangan bo'lsa, undan keyin nima kelishi maqsadga muvofiq?",
+      "options": [
+        "Darhol asosiy qismdagi barcha dalillarning batafsil ro'yxati",
+        "Savolni mavzuga bog'lab, tezisni aniq ifodalovchi gap",
+        "Yana bir nechta javobsiz savollar ketma-ketligi",
+        "Mavzudan chetga chiquvchi uzun qiziq hikoya"
+      ],
+      "answer": 1,
+      "explanation": "Boshlanma (savol) o'quvchini qiziqtiradi, keyin esa kirish tezis bilan yakunlanib, esse yo'nalishini belgilashi kerak.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Sport va sog'lik\" mavzusidagi esse uchun qaysi kirish eng samarali?",
+      "options": [
+        "JSST kattalarga haftasiga kamida 150 daqiqa jismoniy faollikni tavsiya etadi, ko'pchiligimiz esa kunni o'tirib o'tkazamiz. Menimcha, sport — sog'lik asosi.",
+        "Sport haqida yozish men uchun ancha qiyin mavzu, chunki u haqda allaqachon juda ko'p gapirilgan. Lekin men baribir bu esseni yozib ko'raman.",
+        "Sport turlari juda ko'p: futbol, kurash, suzish, tennis, boks, shaxmat, gimnastika, voleybol va boshqalar. Ularning har biri o'ziga xos qoidalarga ega.",
+        "Kecha kechqurun televizorda futbol o'yinini tomosha qildim, sevimli jamoamiz hal qiluvchi o'yinda yutqazdi va men juda xafa bo'ldim."
+      ],
+      "answer": 0,
+      "explanation": "JSST tavsiyasi keltirilgan kirishda ishonchli fakt, muammoga ishora va aniq tezis bor; qolganlarida tezis yo'q, gaplar mavzudan chetlashadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kirishni iqtibos bilan boshlaganda ko'p uchraydigan xato qaysi?",
+      "options": [
+        "Iqtibos aynan, o'zgartirilmasdan qo'shtirnoq ichida yoziladi",
+        "Iqtibosning muallifi yoki manbasi ko'rsatiladi",
+        "Iqtibos keltiriladi-yu, mavzuga aloqasi izohlanmaydi",
+        "Iqtibosdan keyin tezis gapi yoziladi"
+      ],
+      "answer": 2,
+      "explanation": "Iqtibos o'z-o'zidan ish bermaydi, u mavzuga bog'lanishi kerak; qolgan variantlar to'g'ri amaliyot.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi kirishda manbasiz shunday yozdi: \"Olimlarning aniqlashicha, odam kuniga 10 ming marta kuladi.\" Bu yondashuvning asosiy xavfi nimada?",
+      "options": [
+        "Kirishda raqam keltirish umuman taqiqlangan",
+        "Asossiz yoki to'qima fakt essening ishonchliligini pasaytiradi",
+        "Fakt bilan boshlash faqat badiiy esselarda mumkin",
+        "Raqam qancha katta bo'lsa, kirish shuncha ta'sirli bo'ladi"
+      ],
+      "answer": 1,
+      "explanation": "Fakt bilan boshlash usuli faqat ishonchli, tekshirilgan ma'lumot bo'lsa samarali; shubhali raqam butun essega ishonchni yo'qotadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kirish: \"Bir kuni dars paytida chiroq o'chib, sinf qorong'ilikka cho'mdi. O'qituvchimiz sham yoqib, darsni to'xtatmay davom ettirdi. Aynan o'sha kuni men o'qituvchilik — fidoyilik kasbi ekanini angladim.\" Kirishda qaysi usul qo'llangan va u qanday yakunlangan?",
+      "options": [
+        "Iqtibos bilan boshlanib, ritorik savol bilan yakunlangan",
+        "Statistik fakt bilan boshlanib, taklif bilan yakunlangan",
+        "Ritorik savol bilan boshlanib, tezissiz qolib ketgan",
+        "Hayotiy voqea bilan boshlanib, tezis bilan yakunlangan"
+      ],
+      "answer": 3,
+      "explanation": "Kirish shaxsiy hayotiy voqea hikoyasi bilan boshlanib, oxirgi gapda muallif pozitsiyasi — tezis (o'qituvchilik fidoyilik) beriladi.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

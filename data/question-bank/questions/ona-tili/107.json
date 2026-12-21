@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 107,
+  "topicName": "Ko'chirma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'chirma gap va muallif gapi orasidagi tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "\"Ertaga albatta kelaman\", — dedi Anvar.",
+        "\"Ertaga albatta kelaman\" — dedi Anvar.",
+        "\"Ertaga albatta kelaman,\" dedi Anvar.",
+        "\"Ertaga albatta kelaman\". — dedi Anvar."
+      ],
+      "answer": 0,
+      "explanation": "Darak mazmunli ko'chirma gap muallif gapidan oldin kelsa, qo'shtirnoqdan keyin vergul va tire qo'yiladi, muallif gapi kichik harf bilan boshlanadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Men ertaga sizga kitobingizni olib kelaman\", — dedi Akmal. Ko'chirma gapdagi \"men\" olmoshi kimni bildiradi?",
+      "options": [
+        "gapni yozayotgan muallifni",
+        "Akmalning o'zini",
+        "Akmal gapirayotgan suhbatdoshni",
+        "noma'lum uchinchi shaxsni"
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma gapda o'zganing nutqi so'zma-so'z, o'zgarishsiz beriladi, shuning uchun \"men\" so'zlovchining — Akmalning o'zini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda so'roq mazmunli ko'chirma gapdan keyin tinish belgilari to'g'ri qo'yilgan?",
+      "options": [
+        "\"Darsni tayyorladingmi?\", — so'radi otam.",
+        "\"Darsni tayyorladingmi\", — so'radi otam.",
+        "\"Darsni tayyorladingmi?\" — so'radi otam.",
+        "\"Darsni tayyorladingmi\"? — so'radi otam."
+      ],
+      "answer": 2,
+      "explanation": "So'roq belgisi qo'shtirnoq ichida, ko'chirma gap oxirida qo'yiladi; undan keyin vergul qo'yilmaydi, faqat tire keladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'chirma gap muallif gapi bilan bo'linib, bir gap bo'lib qolgan holatda qaysi yozuv to'g'ri?",
+      "options": [
+        "\"Men bu kitobni, — dedi Lola. — Uch kunda o'qib chiqdim.\"",
+        "\"Men bu kitobni\", — dedi Lola, — \"uch kunda o'qib chiqdim.\"",
+        "\"Men bu kitobni — dedi Lola — uch kunda o'qib chiqdim.\"",
+        "\"Men bu kitobni, — dedi Lola, — uch kunda o'qib chiqdim.\""
+      ],
+      "answer": 3,
+      "explanation": "Bitta gapdan iborat ko'chirma bo'linganda muallif gapining ikki tomoniga vergul va tire qo'yiladi, davomi kichik harf bilan yoziladi, qo'shtirnoq butun ko'chirmani o'rab turadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ko'chirma gapning birinchi qismi tugallangan so'roq gap bo'lsa, qaysi yozuv to'g'ri?",
+      "options": [
+        "\"Qachon kelding, — so'radi buvim, — seni kutaverib charchadik.\"",
+        "\"Qachon kelding? — so'radi buvim. — Seni kutaverib charchadik.\"",
+        "\"Qachon kelding? — so'radi buvim, — seni kutaverib charchadik.\"",
+        "\"Qachon kelding?, — so'radi buvim. — Seni kutaverib charchadik.\""
+      ],
+      "answer": 1,
+      "explanation": "Birinchi qism alohida so'roq gap bo'lgani uchun undan keyin so'roq belgisi va tire, muallif gapidan keyin nuqta va tire qo'yiladi; ikkinchi qism bosh harf bilan boshlanadi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qanday go'zal manzara!\" — ( ) Zuhra. Bo'sh o'ringa ko'chirma gap mazmuniga mos gapirish fe'lini tanlang.",
+      "options": [
+        "xitob qildi",
+        "so'radi",
+        "savol berdi",
+        "buyurdi"
+      ],
+      "answer": 0,
+      "explanation": "Ko'chirma gap his-hayajonli undov gap, shuning uchun hayajonni ifodalovchi \"xitob qildi\" fe'li mos; \"so'radi\", \"savol berdi\" so'roqqa, \"buyurdi\" buyruqqa mos keladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muallif gapi ko'chirma gapni o'rab kelgan qaysi gapda tinish belgilari to'g'ri?",
+      "options": [
+        "Ota: \"Ishni boshlaymiz\" dedi-da, qo'liga ketmon oldi.",
+        "Ota \"Ishni boshlaymiz\", — dedi-da qo'liga ketmon oldi.",
+        "Ota: \"Ishni boshlaymiz\", — dedi-da, qo'liga ketmon oldi.",
+        "Ota: \"Ishni boshlaymiz.\" — dedi-da, qo'liga ketmon oldi."
+      ],
+      "answer": 2,
+      "explanation": "Muallif gapining boshlang'ich qismidan (Ota) keyin ikki nuqta, ko'chirmadan keyin vergul va tire qo'yiladi; \"dedi-da\" dan keyingi davomi vergul bilan ajratiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Dialog (suhbat) shaklidagi ko'chirma nutqda har bir replika qanday yoziladi?",
+      "options": [
+        "Har bir replika qo'shtirnoq ichida, bir satrda ketma-ket yoziladi.",
+        "Replikalar bir-biridan nuqtali vergul bilan ajratib yoziladi.",
+        "Har bir replikadan oldin ikki nuqta qo'yilib, qo'shtirnoqqa olinadi.",
+        "Har bir replika yangi satrdan, boshida tire bilan, qo'shtirnoqsiz yoziladi."
+      ],
+      "answer": 3,
+      "explanation": "Dialogda suhbatdoshlar nutqi alohida satrdan tire bilan boshlanadi va qo'shtirnoqqa olinmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi xatosi bor?",
+      "options": [
+        "\"Kitobni o'qidingmi?\" — so'radi do'stim.",
+        "Onam dedi: \"Dasturxonni yoz.\"",
+        "\"Men kelaman, — dedi u, — faqat biroz kech qolaman.\"",
+        "\"Vaqt bo'ldi\" — dedi murabbiy, — \"mashg'ulotni boshlaymiz\"."
+      ],
+      "answer": 3,
+      "explanation": "Bo'lingan ko'chirmada qo'shtirnoq butun ko'chirmani o'rab turadi, birinchi qismdan keyin vergul va tire qo'yiladi: \"Vaqt bo'ldi, — dedi murabbiy, — mashg'ulotni boshlaymiz.\"",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Bugun havo ajoyib\", — dedi singlim. Shu gapni muallif gapi oldin keladigan qilib qayta yozing.",
+      "options": [
+        "Singlim dedi: \"Bugun havo ajoyib\",",
+        "Singlim dedi: \"Bugun havo ajoyib.\"",
+        "Singlim dedi, \"Bugun havo ajoyib.\"",
+        "Singlim dedi — \"Bugun havo ajoyib.\""
+      ],
+      "answer": 1,
+      "explanation": "Muallif gapi oldin kelsa, undan keyin ikki nuqta qo'yiladi, ko'chirma bosh harf bilan boshlanib, oxirida qo'shtirnoq ichida nuqta qo'yiladi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

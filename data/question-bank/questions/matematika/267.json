@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 267,
+  "topicName": "Vektorlar. 2-qism",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "a(3; −4) va b(2; 1) vektorlar berilgan. (2a − b)·(a + b) skalyar ko'paytmani toping.",
+      "options": [
+        "43",
+        "51",
+        "37",
+        "47"
+      ],
+      "answer": 3,
+      "explanation": "2a − b = (4; −9), a + b = (5; −3); skalyar ko'paytma 4·5 + (−9)·(−3) = 20 + 27 = 47.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "|a| = 3, |b| = 4 va a, b vektorlar orasidagi burchak 60°. |a + 2b| ni toping.",
+      "options": [
+        "7",
+        "11",
+        "√97",
+        "√85"
+      ],
+      "answer": 2,
+      "explanation": "|a + 2b|^2 = |a|^2 + 4a·b + 4|b|^2 = 9 + 4·6 + 64 = 97, chunki a·b = 3·4·cos60° = 6.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a(m; 3) va b(5; 0) vektorlar uchun a + b va a − b vektorlar perpendikulyar. m ning musbat qiymatini toping.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "(a + b)·(a − b) = |a|^2 − |b|^2 = 0, ya'ni m^2 + 9 = 25, m = 4.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a(2; k) va b(k + 1; 6) vektorlar kollinear bo'ladigan k ning barcha qiymatlari yig'indisini toping.",
+      "options": [
+        "−1",
+        "1",
+        "−12",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Kollinearlik sharti: 2·6 = k(k + 1), ya'ni k^2 + k − 12 = 0, k = 3 yoki k = −4; yig'indi −1.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a(1; 2) va b(3; 1) vektorlar orasidagi burchakni toping.",
+      "options": [
+        "30°",
+        "60°",
+        "45°",
+        "135°"
+      ],
+      "answer": 2,
+      "explanation": "cosφ = (1·3 + 2·1)/(√5·√10) = 5/√50 = √2/2, demak φ = 45°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "a(2; 5) vektorning b(3; 4) vektor yo'nalishidagi proyeksiyasini (son qiymatini) toping.",
+      "options": [
+        "26/√29",
+        "5",
+        "13/5",
+        "26/5"
+      ],
+      "answer": 3,
+      "explanation": "Proyeksiya = a·b/|b| = (6 + 20)/5 = 26/5.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A(1; 1), B(4; 5), C(5; −2) nuqtalar berilgan. ABC uchburchakning A burchagini toping.",
+      "options": [
+        "60°",
+        "90°",
+        "45°",
+        "120°"
+      ],
+      "answer": 1,
+      "explanation": "AB(3; 4), AC(4; −3), AB·AC = 12 − 12 = 0, demak ∠A = 90°.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "|a| = 2, |b| = 3 va |a + b| = 4 bo'lsa, |a − b| ni toping.",
+      "options": [
+        "√22",
+        "√10",
+        "2√3",
+        "√6"
+      ],
+      "answer": 1,
+      "explanation": "|a + b|^2 + |a − b|^2 = 2(|a|^2 + |b|^2) = 26, shuning uchun |a − b|^2 = 26 − 16 = 10.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a + b + c = 0 va |a| = 3, |b| = 5, |c| = 7 bo'lsa, a·b + b·c + c·a ni toping.",
+      "options": [
+        "−83/2",
+        "83/2",
+        "−83",
+        "−41"
+      ],
+      "answer": 0,
+      "explanation": "(a + b + c)^2 = 0 dan 9 + 25 + 49 + 2(a·b + b·c + c·a) = 0, demak yig'indi −83/2.",
+      "source": "IDC Geometriya"
+    },
+    {
+      "difficulty": "hard",
+      "text": "e1 va e2 — orasidagi burchak 60° bo'lgan birlik vektorlar. a = 2e1 + e2 va b = −3e1 + 2e2 vektorlar orasidagi burchakni toping.",
+      "options": [
+        "60°",
+        "90°",
+        "120°",
+        "150°"
+      ],
+      "answer": 2,
+      "explanation": "e1·e2 = 1/2; a·b = −6 + 4·(1/2) − 3·(1/2) + 2 = −7/2, |a| = |b| = √7, cosφ = −1/2, φ = 120°.",
+      "source": "IDC Geometriya"
+    }
+  ]
+}

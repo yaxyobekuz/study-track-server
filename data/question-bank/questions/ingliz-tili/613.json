@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 613,
+  "topicName": "Grammatika: I wish and If only.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I don't have a car and I have to take the bus everywhere. I wish I ___ a car.",
+      "options": [
+        "have",
+        "had",
+        "would have",
+        "have had"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi holatdan norozilik: wish + past simple (had).",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I shouted at my best friend yesterday. If only I ___ at her!",
+      "options": [
+        "didn't shout",
+        "wouldn't shout",
+        "hadn't shouted",
+        "don't shout"
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi afsus: if only + past perfect.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My neighbour plays loud music every night. I wish he ___ it!",
+      "options": [
+        "would stop",
+        "stops",
+        "had stopped",
+        "will stop"
+      ],
+      "answer": 0,
+      "explanation": "Boshqa odamning bezovta qiluvchi odati haqida: wish + would + fe'l.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I'm so tired today. I wish I ___ to bed so late last night.",
+      "options": [
+        "didn't go",
+        "wouldn't go",
+        "haven't gone",
+        "hadn't gone"
+      ],
+      "answer": 3,
+      "explanation": "last night — o'tmish, shuning uchun wish + past perfect.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Aziz can't swim, and his friends are going to the beach. He wishes he ___ swim.",
+      "options": [
+        "can",
+        "will",
+        "could",
+        "would"
+      ],
+      "answer": 2,
+      "explanation": "Hozirgi qobiliyat yo'qligi: wish + could.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence expresses regret about the PAST?",
+      "options": [
+        "I wish I studied more.",
+        "I wish you would study more.",
+        "I wish I could study more.",
+        "I wish I had studied more."
+      ],
+      "answer": 3,
+      "explanation": "O'tmishga afsus wish + past perfect (had studied) bilan ifodalanadi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct?",
+      "options": [
+        "I wish I would be taller.",
+        "I wish I were taller.",
+        "If only I had more free time.",
+        "I wish it would stop raining."
+      ],
+      "answer": 0,
+      "explanation": "O'zimiz haqida wish + would ishlatilmaydi: I wish I were taller.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It's a pity I didn't buy that dress when it was in the sale. → I wish ___ that dress when it was in the sale.",
+      "options": [
+        "I bought",
+        "I had bought",
+        "I would buy",
+        "I have bought"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi qilinmagan ish uchun afsus: wish + past perfect.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lena: \"I'm always losing my keys — it's so annoying!\" Which wish matches her situation?",
+      "options": [
+        "I wish I wouldn't lose my keys.",
+        "I wish I hadn't kept losing my keys.",
+        "I wish I didn't keep losing my keys.",
+        "I wish I don't lose my keys."
+      ],
+      "answer": 2,
+      "explanation": "Hozirgi takrorlanuvchi vaziyat o'zi haqida: wish + past simple; o'zi haqida would ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My sister keeps borrowing my clothes without asking. Which reaction is grammatically correct?",
+      "options": [
+        "I wish she will ask me first.",
+        "I wish she would ask me first.",
+        "I wish she has asked me first.",
+        "I wish she asks me first."
+      ],
+      "answer": 1,
+      "explanation": "Boshqa odamning xatti-harakatini o'zgartirish istagi: wish + would; wish dan keyin will/present ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

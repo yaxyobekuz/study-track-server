@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 656,
+  "topicName": "Grammatika: Future continuous, future perfect simple and future perfect continuous.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "This time tomorrow I ____ on a beach in Spain.",
+      "options": [
+        "am lying",
+        "will lie",
+        "will have lain",
+        "will be lying"
+      ],
+      "answer": 3,
+      "explanation": "Kelajakdagi aniq paytda davom etayotgan harakat — future continuous.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By the end of this year, I ____ twenty books.",
+      "options": [
+        "read",
+        "will be reading",
+        "will have read",
+        "will have been reading"
+      ],
+      "answer": 2,
+      "explanation": "Kelajakdagi nuqtagacha tugallangan, sanaladigan natija — future perfect simple.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By next June, she ____ at the company for ten years.",
+      "options": [
+        "will have been working",
+        "will be working",
+        "will work",
+        "is working"
+      ],
+      "answer": 0,
+      "explanation": "Kelajakdagi nuqtagacha davom etadigan muddat (for ten years) — future perfect continuous.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Don't phone me at eight — I ____ dinner then.",
+      "options": [
+        "'ll be having",
+        "'ll have had",
+        "have",
+        "'m having had"
+      ],
+      "answer": 0,
+      "explanation": "Soat sakkizda jarayon davom etadi — future continuous; 'will have had' tugagan bo'lardi, unda qo'ng'iroq qilsa bo'lardi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "____ you ____ the car tonight? If not, can I borrow it?",
+      "options": [
+        "Will / be using",
+        "Are / use",
+        "Will / have been using",
+        "Will / have used"
+      ],
+      "answer": 0,
+      "explanation": "Rejani muloyim so'rash — future continuous: Will you be using...?",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By the time you get home, I ____ the cake, so you can taste it.",
+      "options": [
+        "will be baking",
+        "will have baked",
+        "will have been baked",
+        "bake"
+      ],
+      "answer": 1,
+      "explanation": "Uyga kelguncha tugallanadi — future perfect simple; majhul shakl ma'noga to'g'ri kelmaydi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence shows that the action will be complete before a point in the future?",
+      "options": [
+        "I'm going to finish the report on Friday.",
+        "By Friday, I'll have finished the report.",
+        "On Friday, I'll be finishing the report.",
+        "On Friday, I'll be working on the report."
+      ],
+      "answer": 1,
+      "explanation": "'By Friday' + future perfect — juma kunigacha tugagan bo'ladi; qolganlari harakat juma kuni sodir bo'lishini bildiradi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "By then, we'll have been owning the house for ten years.",
+        "By next month, we'll have been knowing each other for a year.",
+        "By then, we'll be knowing the results of the exam.",
+        "By next month, we'll have known each other for a year."
+      ],
+      "answer": 3,
+      "explanation": "'Know', 'own' — holat fe'llari, continuous shakllar olmaydi; to'g'risi future perfect simple.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I'll have finished all my exams ____ 15 June.",
+      "options": [
+        "during",
+        "until",
+        "by",
+        "since"
+      ],
+      "answer": 2,
+      "explanation": "Future perfect bilan muddat chegarasi — 'by' (shu sanagacha); 'until' davomiy holat bilan ishlatiladi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "When Mia graduates next year, she ____ English for twelve years, and she ____ two international exams.",
+      "options": [
+        "will be studying / will be passing",
+        "will have been studying / will have passed",
+        "will have studied / will be passing",
+        "will study / will pass"
+      ],
+      "answer": 1,
+      "explanation": "Davomiylik (for twelve years) — future perfect continuous; tugallangan natija (two exams) — future perfect simple.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

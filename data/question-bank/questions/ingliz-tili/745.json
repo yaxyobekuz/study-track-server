@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 745,
+  "topicName": "Yozish: A report; A plan for using technology. | Exam success: Reports.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence would be the most suitable ending for a report on technology at school?",
+      "options": [
+        "Bye for now, I really hope you enjoyed reading this report!",
+        "To conclude, we recommend more charging points in the library.",
+        "Have you ever thought about charging points?",
+        "Once upon a time, there was no Wi-Fi at all."
+      ],
+      "answer": 1,
+      "explanation": "Hisobot rasmiy xulosa va tavsiya bilan tugaydi; xayrlashuv, ritorik savol va hikoya boshlanishi bu janrga mos emas.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which set of headings is in the most logical order for a report?",
+      "options": [
+        "Dear Sir – Main body – Yours faithfully",
+        "Recommendations – Introduction – Problems – Current use",
+        "Opening scene – Climax – Happy ending",
+        "Introduction – Current use – Problems – Recommendations"
+      ],
+      "answer": 3,
+      "explanation": "Hisobot kirish (maqsad), hozirgi holat, muammolar va oxirida tavsiyalar ketma-ketligida tuziladi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence has the most appropriate style for a report?",
+      "options": [
+        "It was found that most students check deadlines online.",
+        "I reckon loads of kids check stuff online.",
+        "Guess what? Most of us check deadlines online!",
+        "Honestly, like, absolutely everyone is online all the time, right?"
+      ],
+      "answer": 0,
+      "explanation": "Hisobot rasmiy va shaxssiz uslubda yoziladi (It was found that...); qolganlari so'zlashuv uslubi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the report sentence: \"___ of the students surveyed (52%) said they used a laptop at home.\"",
+      "options": [
+        "The vast majority",
+        "A small minority",
+        "Just over half",
+        "Nearly all"
+      ],
+      "answer": 2,
+      "explanation": "52% — yarmidan sal ko'p, ya'ni 'just over half'; 'vast majority' va 'nearly all' 90% atrofini bildiradi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a report, 75% of students said they use online dictionaries. Which phrase expresses this figure correctly?",
+      "options": [
+        "Two out of three students",
+        "Four out of five students",
+        "One in four students",
+        "Three out of four students"
+      ],
+      "answer": 3,
+      "explanation": "75% = 3/4, ya'ni har to'rt o'quvchidan uchtasi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"Many students do not have a printer at home. ___, the library printers should remain available after lessons.\"",
+      "options": [
+        "However",
+        "Therefore",
+        "Although",
+        "Despite"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi gap birinchisining natijasi, shuning uchun 'Therefore' kerak; 'However' zidlik, 'Although/Despite' gap boshida bunday ishlatilmaydi.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the recommendation: \"We recommend that the school ___ a short course on online safety.\"",
+      "options": [
+        "offer",
+        "offers to",
+        "offering",
+        "to offer"
+      ],
+      "answer": 0,
+      "explanation": "'recommend that + subject + fe'lning bosh shakli' (subjunctive): that the school offer.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is NOT typical of a report?",
+      "options": [
+        "Using clear headings for each section",
+        "Giving recommendations at the end",
+        "Addressing the reader as 'Dear friend'",
+        "Using a formal, impersonal style"
+      ],
+      "answer": 2,
+      "explanation": "Hisobotda sarlavhalar, tavsiyalar va rasmiy uslub bo'ladi; 'Dear friend' murojaati norasmiy xatga xos.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the plan: \"In the first stage of the plan, every classroom ___ with an interactive whiteboard.\"",
+      "options": [
+        "will be equipping",
+        "will be equipped",
+        "is equipping",
+        "equips"
+      ],
+      "answer": 1,
+      "explanation": "Sinf o'zi jihozlamaydi, uni jihozlashadi — kelajak zamon majhul nisbati: will be equipped.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is the best formal replacement for \"a lot of students told us\" in a report?",
+      "options": [
+        "Tons of guys told us",
+        "Some people kind of said",
+        "Basically everybody was like, totally saying",
+        "A significant number of respondents stated"
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy hisobotda 'a significant number of respondents stated' kabi neytral ibora ishlatiladi; qolganlari so'zlashuv.",
+      "source": "Gateway B2, Unit 9 (mavzu nomi asosida)"
+    }
+  ]
+}

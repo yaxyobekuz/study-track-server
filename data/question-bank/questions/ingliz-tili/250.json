@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 250,
+  "topicName": "Grammatika: Past simple affirmative (regular and irregular verbs).",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Last summer we ___ to Italy by plane.",
+      "options": [
+        "flied",
+        "flyed",
+        "flew",
+        "fly"
+      ],
+      "answer": 2,
+      "explanation": "Fly — noto'g'ri fe'l, o'tgan zamon shakli flew.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She ___ the bus to school this morning.",
+      "options": [
+        "catched",
+        "catch",
+        "caughted",
+        "caught"
+      ],
+      "answer": 3,
+      "explanation": "Catch — noto'g'ri fe'l: catch → caught.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "They ___ in a small hotel near the beach for a week.",
+      "options": [
+        "stayed",
+        "staied",
+        "stayied",
+        "stay"
+      ],
+      "answer": 0,
+      "explanation": "Unli + y bilan tugagan fe'lga shunchaki -ed qo'shiladi: stay → stayed.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The train ___ at 9:15 and we arrived in Edinburgh at noon.",
+      "options": [
+        "leaved",
+        "left",
+        "leaves",
+        "lefted"
+      ],
+      "answer": 1,
+      "explanation": "Leave — noto'g'ri fe'l: leave → left; gap o'tgan zamonda (arrived).",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ a lot of photos of the old castle yesterday.",
+      "options": [
+        "took",
+        "taked",
+        "take",
+        "tooked"
+      ],
+      "answer": 0,
+      "explanation": "Take — noto'g'ri fe'l: take → took.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The tour bus ___ in front of the museum and everyone got off.",
+      "options": [
+        "stoped",
+        "stopt",
+        "stopped",
+        "stoping"
+      ],
+      "answer": 2,
+      "explanation": "Bir bo'g'inli, undosh-unli-undosh bilan tugagan fe'lda oxirgi undosh ikkilanadi: stop → stopped.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a mistake?",
+      "options": [
+        "We visited Paris and saw the Eiffel Tower.",
+        "My dad drived us to the airport.",
+        "She studied French for two years.",
+        "They bought souvenirs at the market."
+      ],
+      "answer": 1,
+      "explanation": "Drive — noto'g'ri fe'l, o'tgan zamoni drove; 'drived' xato.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which past form belongs to a REGULAR verb?",
+      "options": [
+        "wrote",
+        "met",
+        "spent",
+        "travelled"
+      ],
+      "answer": 3,
+      "explanation": "Travel → travelled -ed bilan yasaladi (to'g'ri fe'l); qolganlari noto'g'ri fe'llar.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two years ago my cousin ___ a small company, and it ___ very quickly.",
+      "options": [
+        "starts / grew",
+        "started / growed",
+        "started / grew",
+        "start / grown"
+      ],
+      "answer": 2,
+      "explanation": "Two years ago — o'tgan zamon: start → started (to'g'ri), grow → grew (noto'g'ri).",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Last week Tom ___ his phone on the bus, but a girl ___ it back to him.",
+      "options": [
+        "lose / gives",
+        "losed / gived",
+        "lost / gaved",
+        "lost / gave"
+      ],
+      "answer": 3,
+      "explanation": "Lose → lost, give → gave: ikkalasi ham noto'g'ri fe'l, 'last week' — o'tgan zamon.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 41,
+  "topicName": "Ago va ta'til haqida yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "I visited Rome three years ___.",
+      "options": [
+        "ago",
+        "before",
+        "last",
+        "later"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi paytdan orqaga hisoblangan vaqt: three years ago.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Today is 20 May. I arrived here on 13 May. I arrived here ___.",
+      "options": [
+        "two weeks ago",
+        "a week before",
+        "one week ago",
+        "in one week"
+      ],
+      "answer": 2,
+      "explanation": "20 − 13 = 7 kun, ya'ni one week ago.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "We went to Paris ago two years.",
+        "We went to Paris two years ago.",
+        "Two years ago we go to Paris.",
+        "We go to Paris two years ago."
+      ],
+      "answer": 1,
+      "explanation": "ago vaqt miqdoridan keyin keladi va fe'l o'tgan zamonda: went ... two years ago.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: When did you start learning English?\nB: ___",
+      "options": [
+        "Since three years.",
+        "For three years ago.",
+        "Three years before ago.",
+        "Three years ago."
+      ],
+      "answer": 3,
+      "explanation": "When...? savoliga o'tgan payt bilan javob: Three years ago.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "On our holiday we went ___ in the old town and visited the castle.",
+      "options": [
+        "sights",
+        "sightseeing",
+        "sightsee",
+        "sightseen"
+      ],
+      "answer": 1,
+      "explanation": "Birikma: go sightseeing — diqqatga sazovor joylarni ko'rish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Postcard: 'We ___ a lot of photos of the beautiful old buildings.'",
+      "options": [
+        "made",
+        "took",
+        "did",
+        "got"
+      ],
+      "answer": 1,
+      "explanation": "Birikma: take photos → took photos.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Holiday writing: 'Last August my family and I ___ (stay) in a small hotel near the beach. The weather ___ (be) wonderful.'",
+      "options": [
+        "stayed / was",
+        "stay / is",
+        "stayed / were",
+        "staied / was"
+      ],
+      "answer": 0,
+      "explanation": "O'tgan ta'til — Past Simple: stayed; weather birlikda — was.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about a past holiday is NOT correct?",
+      "options": [
+        "Two weeks ago we flew to Istanbul.",
+        "We visited a lot of museums.",
+        "Last year we go to the mountains.",
+        "We had a great time."
+      ],
+      "answer": 2,
+      "explanation": "Last year o'tgan zamonni talab qiladi: went, go emas.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It is now 2026. Ali's family moved to Tashkent in 2016. Which sentence is true?",
+      "options": [
+        "They moved to Tashkent ago ten years.",
+        "They move to Tashkent ten years ago.",
+        "They moved to Tashkent ten years later.",
+        "They moved to Tashkent ten years ago."
+      ],
+      "answer": 3,
+      "explanation": "2026 − 2016 = 10; o'tgan zamon + ten years ago.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'We arrived in London five days ago. On the first day we visited the Tower of London. Yesterday we went on a boat trip on the river.'\nWhen did they go on the boat trip?",
+      "options": [
+        "five days ago",
+        "four days ago",
+        "one day ago",
+        "two days ago"
+      ],
+      "answer": 2,
+      "explanation": "Yesterday = one day ago; five days ago — kelgan kuni.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

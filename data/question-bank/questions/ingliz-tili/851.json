@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 851,
+  "topicName": "Grammatika: Passives, passive infinitives and gerunds; Passives with verbs with two objects.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Most teenagers hate ______ what to wear by their parents.\"",
+      "options": [
+        "being told",
+        "telling",
+        "to tell",
+        "be told"
+      ],
+      "answer": 0,
+      "explanation": "Hate dan keyin gerund keladi; o'smirlarga aytilgani uchun passiv gerund (being + V3) kerak.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"The new shopping centre is expected ______ by next spring.\"",
+      "options": [
+        "to complete",
+        "to be completed",
+        "being completed",
+        "completing"
+      ],
+      "answer": 1,
+      "explanation": "Expect + to-infinitive; markaz o'zi qurmaydi, uni qurishadi — passiv infinitive (to be + V3).",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rewrite the sentence in the passive, using the person as the subject.\n\"They promised me a refund.\"",
+      "options": [
+        "I was promised for a refund.",
+        "A refund was promised by me.",
+        "I was promised a refund.",
+        "I have promised a refund."
+      ],
+      "answer": 2,
+      "explanation": "Ikki to'ldiruvchili fe'llarda odatda shaxs ega bo'ladi: I was promised a refund.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT correct?",
+      "options": [
+        "The winners were given a prize.",
+        "A prize was given to the winners.",
+        "The winners were given to a prize.",
+        "The winners have been given a prize."
+      ],
+      "answer": 2,
+      "explanation": "Shaxs ega bo'lganda narsa to'g'ridan-to'g'ri keladi (were given a prize); \"to\" faqat narsa ega bo'lganda shaxs oldidan ishlatiladi.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"We can't use the hall right now because it ______.\"",
+      "options": [
+        "is cleaned",
+        "has cleaned",
+        "is cleaning",
+        "is being cleaned"
+      ],
+      "answer": 3,
+      "explanation": "Hozir davom etayotgan passiv harakat: Present continuous passive (is being + V3).",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"I can't stand ______ in front of the whole class when I make a mistake.\"",
+      "options": [
+        "laughing at",
+        "being laughed at",
+        "to laugh at",
+        "be laughed"
+      ],
+      "answer": 1,
+      "explanation": "Can't stand + gerund; ustidan kulishadi, shuning uchun passiv gerund: being laughed at (predlog saqlanadi).",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option.\n\"This application form must ______ before Friday.\"",
+      "options": [
+        "been returned",
+        "being returned",
+        "be returned",
+        "to be returned"
+      ],
+      "answer": 2,
+      "explanation": "Modal fe'ldan keyin \"to\"siz passiv infinitive: must be + V3.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rewrite the sentence in the passive.\n\"Someone showed us the way to the station.\"",
+      "options": [
+        "We were shown to the way to the station.",
+        "We were showing the way to the station.",
+        "The way to the station showed us.",
+        "We were shown the way to the station."
+      ],
+      "answer": 3,
+      "explanation": "Show ikki to'ldiruvchi oladi; shaxs ega: We were shown the way.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which passive sentence would it be better to LEAVE OUT the agent (by ...), because it is obvious?",
+      "options": [
+        "The thief was arrested by the police.",
+        "Guernica was painted by Picasso.",
+        "The telephone was invented by Bell.",
+        "This poem was written by my grandmother."
+      ],
+      "answer": 0,
+      "explanation": "O'g'rini politsiya hibsga olishi tabiiy, agent hech qanday yangi ma'lumot bermaydi; boshqa gaplarda agent muhim ma'lumot.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"After ______ by the nurse, the patient was allowed to go home.\"",
+      "options": [
+        "examining",
+        "be examined",
+        "examined",
+        "being examined"
+      ],
+      "answer": 3,
+      "explanation": "Predlog (after) dan keyin gerund keladi; bemorni tekshirishgan — passiv gerund being + V3.",
+      "source": "Gateway B2+ SB p.86, p.94"
+    }
+  ]
+}

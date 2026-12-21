@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 59,
+  "topicName": "Arifmetik kvadrat ildiz va uning xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: √0.36 + √(1 9/16)",
+      "options": [
+        "1.65",
+        "2.05",
+        "1.85",
+        "1.6"
+      ],
+      "answer": 2,
+      "explanation": "√0.36 = 0.6; 1 9/16 = 25/16, √(25/16) = 5/4 = 1.25; yig'indi 1.85.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: √50 · √2 − √3 · √12",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "√50 · √2 = √100 = 10, √3 · √12 = √36 = 6; ayirma 10 − 6 = 4.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: √(3^4 · 5^2)",
+      "options": [
+        "225",
+        "15",
+        "45",
+        "75"
+      ],
+      "answer": 2,
+      "explanation": "√(3^4) = 3^2 = 9, √(5^2) = 5; ko'paytma 45.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "x ning qanday qiymatlarida √(6 − 2x) ifoda ma'noga ega?",
+      "options": [
+        "x ≥ 3",
+        "x < 3",
+        "x ≥ −3",
+        "x ≤ 3"
+      ],
+      "answer": 3,
+      "explanation": "Ildiz ostidagi ifoda manfiy bo'lmasligi kerak: 6 − 2x ≥ 0 ⇒ x ≤ 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "√57 qaysi ikki ketma-ket butun son orasida joylashgan?",
+      "options": [
+        "6 va 7",
+        "7 va 8",
+        "8 va 9",
+        "28 va 29"
+      ],
+      "answer": 1,
+      "explanation": "7^2 = 49 < 57 < 64 = 8^2, demak 7 < √57 < 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hisoblang: √(17^2 − 8^2)",
+      "options": [
+        "9",
+        "15",
+        "25",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "17^2 − 8^2 = (17 − 8)(17 + 8) = 9 · 25 = 225; √225 = 15.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "0 < a < 3 bo'lsa, √(a^2) + √((a − 3)^2) ifodani soddalashtiring.",
+      "options": [
+        "3",
+        "2a − 3",
+        "−3",
+        "3 − 2a"
+      ],
+      "answer": 0,
+      "explanation": "√(a^2) = |a| = a, √((a − 3)^2) = |a − 3| = 3 − a; yig'indi 3.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "x ning qanday qiymatlarida √(x^2) = −x tenglik o'rinli bo'ladi?",
+      "options": [
+        "x ≥ 0",
+        "x < 0",
+        "faqat x = 0",
+        "x ≤ 0"
+      ],
+      "answer": 3,
+      "explanation": "√(x^2) = |x|, |x| = −x faqat x ≤ 0 da bajariladi (x = 0 ham kiradi).",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hisoblang: √((√7 − 3)^2) + √((√7 − 2)^2)",
+      "options": [
+        "1",
+        "2√7 − 5",
+        "5 − 2√7",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "√7 ≈ 2.65: |√7 − 3| = 3 − √7, |√7 − 2| = √7 − 2; yig'indi 1.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "a = −1 bo'lganda √(a^2 − 6a + 9) + √(a^2 + 4a + 4) ifodaning qiymatini toping.",
+      "options": [
+        "−3",
+        "5",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Ifoda |a − 3| + |a + 2| ga teng: |−4| + |1| = 4 + 1 = 5.",
+      "source": "IDC 1"
+    }
+  ]
+}

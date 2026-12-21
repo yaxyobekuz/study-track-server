@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 134,
+  "topicName": "Takrorlash: O'qib tushunish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Gazetani 2 daqiqada varaqlab, qaysi maqola o'zingizga kerakligini umumiy mazmunidan aniqlab olish qaysi o'qish turiga misol bo'ladi?",
+      "options": [
+        "Aniq ma'lumotni izlab o'qish (scanning)",
+        "Chuqur o'qish (intensive)",
+        "Tezkor o'qish (skimming)",
+        "Ifodali ovoz chiqarib o'qish"
+      ],
+      "answer": 2,
+      "explanation": "Umumiy mazmunni tez ilg'ash uchun ko'z yugurtirish — skimming; scanning esa aniq bir ma'lumotni izlash.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Ko'pchilik muvaffaqiyatni omad bilan bog'laydi. Biroq mashhur sportchi va olimlar hayotiga nazar tashlasak, ularning yillab har kuni mashq qilgani, xatolaridan saboq olgani ma'lum bo'ladi. Demak, muvaffaqiyat poydevori — tinimsiz mehnat.\" Matnning asosiy fikri qaysi?",
+      "options": [
+        "Muvaffaqiyat omaddan ko'ra muntazam mehnatga bog'liq",
+        "Sportchilar olimlarga nisbatan ko'proq mehnat qiladi",
+        "Omad muvaffaqiyatga erishishning yagona shartidir",
+        "Xato qilish insonni muvaffaqiyatsizlikka olib keladi"
+      ],
+      "answer": 0,
+      "explanation": "Asosiy fikr \"Demak\" bilan boshlangan xulosa gapda berilgan: muvaffaqiyat asosi — mehnat.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "E'lon: \"Ko'rgazma 12-martdan 20-martgacha davom etadi. Kirish soat 10:00 dan. Kattalar chiptasi — 20 ming so'm, talabalarga 50 foiz chegirma.\" Ikki talaba va bir katta kishi birga borsa, jami qancha to'laydi?",
+      "options": [
+        "60 ming so'm",
+        "30 ming so'm",
+        "50 ming so'm",
+        "40 ming so'm"
+      ],
+      "answer": 3,
+      "explanation": "Talaba chiptasi 20 ning yarmi — 10 ming so'm; 2 · 10 + 20 = 40 ming so'm.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Matn: \"Agar har bir xonadon kuniga bir litr suvni tejasa, shahrimiz bo'yicha yiliga million litrlab suv saqlab qolinadi. Jo'mrakni yopishni unutmang!\" Muallifning maqsadi nima?",
+      "options": [
+        "Suv quvurlari tarixidan xabar berish",
+        "O'quvchini suvni tejashga undash",
+        "O'quvchini kuldirib, ko'nglini ochish",
+        "Suvning kimyoviy tarkibini tushuntirish"
+      ],
+      "answer": 1,
+      "explanation": "Hisob-kitob dalil sifatida keltirilib, buyruq gap bilan harakatga chaqirilmoqda — maqsad ishontirish va undash.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Uning gapi shunchalik mujmal ediki, yig'ilganlarning hech biri nima demoqchi ekanini tushunmadi.\" Kontekstga ko'ra \"mujmal\" so'zi qanday ma'noni bildiradi?",
+      "options": [
+        "Noaniq, tushunarsiz",
+        "Qo'pol, odobsiz",
+        "Qisqa, lo'nda",
+        "Baland, shovqinli"
+      ],
+      "answer": 0,
+      "explanation": "\"Hech kim tushunmadi\" degan natija so'zning noaniqlik ma'nosini ochib beradi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kino haqidagi maqoladan olingan qaysi gap fakt emas, balki fikr (baho)?",
+      "options": [
+        "Film 2 soat 10 daqiqa davom etadi.",
+        "Filmda qirqdan ortiq aktyor ishtirok etgan.",
+        "Bu film so'nggi o'n yilning eng yaxshi asaridir.",
+        "Premyera 5-noyabr kuni bo'lib o'tgan."
+      ],
+      "answer": 2,
+      "explanation": "\"Eng yaxshi asar\" — tekshirib bo'lmaydigan shaxsiy baho; qolganlari tekshiriladigan ma'lumotlar.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bo'sh o'rinlarga mantiqan mos bog'lovchi vositalarni tanlang: \"Zavod yangi avtomatlashtirilgan uskunalar o'rnatdi; ___ mahsulot hajmi oshdi, ___ ishchilar soni qisqarmadi.\"",
+      "options": [
+        "biroq / natijada",
+        "natijada / biroq",
+        "chunki / shuning uchun",
+        "avval / keyin"
+      ],
+      "answer": 1,
+      "explanation": "Mahsulot oshishi uskunalar natijasi (\"natijada\"); avtomatlashtirishda kutiladigan qisqarish bo'lmagani — zidlik (\"biroq\").",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Doiraviy diagramma: oilaning oylik 8 mln so'mlik byudjeti — oziq-ovqat 40%, kommunal to'lovlar 15%, transport 10%, ta'lim 20%, boshqa 15%. Ta'limga oziq-ovqatdan qancha kam mablag' sarflanadi?",
+      "options": [
+        "1,2 mln so'm",
+        "2 mln so'm",
+        "3,2 mln so'm",
+        "1,6 mln so'm"
+      ],
+      "answer": 3,
+      "explanation": "Farq 40% − 20% = 20%; 8 mln ning 20 foizi 1,6 mln so'm.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parcha: \"U eshikni sekin yopdi-da, xatni o'qimasdan stol tortmasiga solib qo'ydi. Qo'llari titrardi.\" Qahramonning holati haqida qaysi xulosa matnga eng mos?",
+      "options": [
+        "Xatda og'ir xabar bo'lishidan cho'chib, uni o'qishga botina olmayapti",
+        "Xat mazmunini avvaldan bilgani uchun unga mutlaqo befarq",
+        "Xatni yo'qotib qo'yishdan qo'rqib, uni darhol o'qib chiqdi",
+        "Xat egasidan g'azablanib, xatni yirtib tashlamoqchi"
+      ],
+      "answer": 0,
+      "explanation": "Xatni ochmasdan yashirish va qo'llarning titrashi qo'rquv-xavotirni bildiradi; befarqlik va o'qib chiqish matnga zid.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matn: \"Kuzatuvlarga ko'ra, muzqaymoq savdosi oshgan oylarda suvda cho'kish holatlari ham ko'paygan.\" Qaysi xulosa mantiqan to'g'ri?",
+      "options": [
+        "Muzqaymoq iste'mol qilish odamlarning cho'kishiga sabab bo'ladi",
+        "Ikkalasining ortishi umumiy sabab — issiq havo bilan bog'liq bo'lishi mumkin",
+        "Cho'kish holatlari ko'payishi muzqaymoq savdosini oshiradi",
+        "Bu ikki hodisa o'rtasida hech qanday bog'liqlik bo'la olmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Ikki hodisaning birga o'zgarishi biri ikkinchisiga sabab degani emas; yozda issiq havo ikkalasini ham oshiradi.",
+      "source": "TESTLAYN"
+    }
+  ]
+}

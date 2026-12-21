@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 5,
+  "topicName": "Omonimlar va paronimlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'yoz' so'zi qolganlaridan omonim sifatida farqlanadi?",
+      "options": [
+        "Ukam xatni chiroyli yozdi.",
+        "Ismingizni daftarga yozing.",
+        "Yozda dengiz bo'yida dam oldik.",
+        "Mashqni ruchka bilan yozdim."
+      ],
+      "answer": 2,
+      "explanation": "'Yozda' — yil fasli; qolganlarida 'yozmoq' — harf bilan ifodalash. Shakli bir xil, ma'nolari bog'lanmagan — omonim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlik ko'p ma'noli so'z emas, balki omonimdir?",
+      "options": [
+        "ko'z (a'zo) – ko'z (igna ko'zi)",
+        "o't (olov) – o't (ko'kat)",
+        "bosh (a'zo) – bosh (ishning boshi)",
+        "oyoq (a'zo) – oyoq (stol oyog'i)"
+      ],
+      "answer": 1,
+      "explanation": "Olov va ko'kat ma'nolari o'rtasida hech qanday bog'liqlik yo'q — omonim; qolgan juftliklarda ko'chma ma'no bosh ma'nodan kelib chiqqan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlik paronimlarga misol bo'ladi?",
+      "options": [
+        "asr – asir",
+        "katta – kichik",
+        "ot (hayvon) – ot (ism)",
+        "chiroyli – go'zal"
+      ],
+      "answer": 0,
+      "explanation": "'Asr' (yuz yil) va 'asir' (tutqun) talaffuzi yaqin, ma'nosi har xil — paronim; 'ot – ot' omonim, qolganlari sinonim va antonim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda paronim noto'g'ri qo'llangan?",
+      "options": [
+        "Bemorning holi biroz yaxshilandi.",
+        "Bu voqea o'tgan asrda yuz bergan.",
+        "Jangda bir necha dushman asir olindi.",
+        "Qizning yonog'ida kichkina hol bor."
+      ],
+      "answer": 3,
+      "explanation": "Teridagi dog' 'xol' deb yoziladi; 'hol' — ahvol ma'nosida. Shuning uchun 'yonog'ida xol bor' bo'lishi kerak.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quyidagi gaplarda 'ot' so'zi necha xil (omonim) ma'noda qo'llangan? 1) Bola otga mindi. 2) Uning oti Anvar. 3) Toshni uzoqqa ot. 4) Chavandoz otini sug'ordi.",
+      "options": [
+        "1 xil",
+        "2 xil",
+        "3 xil",
+        "4 xil"
+      ],
+      "answer": 2,
+      "explanation": "1 va 4 — hayvon, 2 — ism, 3 — otmoq (harakat): jami 3 xil ma'no.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlik grammatik omonimga (omoformaga) misol bo'ladi: biri lug'atdagi so'z, ikkinchisi boshqa so'zning grammatik shakli bo'lib, tasodifan bir xil bo'lib qolgan?",
+      "options": [
+        "qir (tepalik) – qir (qirmoq fe'li)",
+        "olma (meva) – olma (qo'lingga olma)",
+        "til (a'zo) – til (qo'ng'iroq tili)",
+        "sher (hayvon) – she'r (nazm)"
+      ],
+      "answer": 1,
+      "explanation": "'Olma' (meva) — ot, 'olma' (olma!) — olmoq fe'lining buyruq-inkor shakli: grammatik shakllar mos kelgan. Qir–qir leksik omonim, til–til ko'p ma'noli so'z, sher–she'r paronim.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bir omonim so'z ikki xil ma'noda qatnashgan?",
+      "options": [
+        "Bu yil yoz juda issiq keldi.",
+        "Ishning boshida boshim og'riy boshladi.",
+        "Stolning oyog'i oyog'imga tegdi.",
+        "Qo'ylarni qo'raga qo'y, qorong'i tushdi."
+      ],
+      "answer": 3,
+      "explanation": "'Qo'y' (hayvon) va 'qo'y' (qo'ymoq fe'li) — ma'nolari bog'lanmagan leksik omonimlar; B va C da ko'p ma'noli so'zning bog'liq ma'nolari, A da so'z bir ma'noda.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Amr (buyruq)' va 'amir (hukmdor)' so'zlari o'zaro qanday munosabatda?",
+      "options": [
+        "paronim",
+        "omonim",
+        "sinonim",
+        "ko'p ma'noli so'z"
+      ],
+      "answer": 0,
+      "explanation": "Talaffuzi va yozilishi bir-biriga yaqin, lekin bir xil emas, ma'nolari har xil — paronimlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlik paronim emas?",
+      "options": [
+        "tut (daraxt) – tut (ushla)",
+        "abzal (ot jabdug'i) – afzal (yaxshiroq)",
+        "bob (bo'lim) – bop (mos)",
+        "hokim (rahbar) – hakim (donishmand)"
+      ],
+      "answer": 0,
+      "explanation": "'Tut – tut' shakli butunlay bir xil, ma'nosi bog'lanmagan — omonim; abzal–afzal, bob–bop, hokim–hakim talaffuzi yaqin, lekin bir xil emas — paronimlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Gapdagi nuqtalar o'rniga mos so'zni qo'ying: «Bu bola juda ... va quvnoq.»",
+      "options": [
+        "shox",
+        "sho'x",
+        "shoh",
+        "sho'r"
+      ],
+      "answer": 1,
+      "explanation": "Bolaning xarakteri — 'sho'x' (o'ynoqi); 'shox' — daraxt yoki hayvon shoxi, 'shoh' — podshoh, 'sho'r' — tuzli.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

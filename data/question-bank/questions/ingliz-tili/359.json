@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 359,
+  "topicName": "O'qish: Crime stories (video); Discussing values; A blog post.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Detective Ross looked at the broken window. The glass was on the ground outside the house, not inside. \"Nobody broke in,\" she said. \"Someone broke out.\"\nWhat does Ross believe?",
+      "options": [
+        "A burglar came in through the window.",
+        "The owner cleaned up the broken glass.",
+        "Nobody was in the house that night.",
+        "It was broken from inside the house."
+      ],
+      "answer": 3,
+      "explanation": "Shisha tashqarida — demak deraza ichkaridan sindirilgan; 'Someone broke out' shuni bildiradi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Blog post: \"Last week I found a wallet with £200 in it. My friends said I was crazy, but I took it to the police station. I kept thinking about how I'd feel if it was mine.\"\nWhy did the writer return the wallet?",
+      "options": [
+        "He imagined losing his own wallet.",
+        "His friends told him to do it.",
+        "He wanted to get a big reward.",
+        "The police asked him to bring it."
+      ],
+      "answer": 0,
+      "explanation": "'How I'd feel if it was mine' — o'zini egasi o'rniga qo'yib ko'rgan; do'stlari aksincha 'crazy' degan.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Witnesses said a man was acting suspiciously outside the bank just before the robbery.\"\nWhat does 'suspiciously' mean here?",
+      "options": [
+        "in a very calm and relaxed way",
+        "in a way that seemed wrong or dishonest",
+        "in a way that showed he was lost and confused",
+        "in a friendly and helpful way"
+      ],
+      "answer": 1,
+      "explanation": "'Suspiciously' — shubha uyg'otadigan tarzda.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Maya believes honesty matters more than anything. When her best friend cheated in an exam, Maya told the teacher, even though it ended their friendship.\"\nWhich value did Maya put first?",
+      "options": [
+        "friendship",
+        "success",
+        "honesty",
+        "loyalty"
+      ],
+      "answer": 2,
+      "explanation": "Maya do'stligini yo'qotsa ham haqiqatni aytgan — halollik (honesty) birinchi o'rinda.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"OMG, you won't believe what happened to me yesterday! ... Leave a comment below and tell me what you'd do!\"\nWhich feature shows this text is a blog post?",
+      "options": [
+        "It gives the full names of the police officers.",
+        "It uses formal, impersonal language.",
+        "It is written in the third person.",
+        "It talks to readers and invites comments."
+      ],
+      "answer": 3,
+      "explanation": "Blog o'quvchiga to'g'ridan-to'g'ri murojaat qiladi va izoh qoldirishga chaqiradi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The museum guard said he had been awake all night. But the coffee on his desk was cold and untouched, and his newspaper was still folded.\"\nWhat do these details suggest?",
+      "options": [
+        "The guard was probably asleep.",
+        "The guard drank a lot of coffee.",
+        "The guard read the newspaper.",
+        "The guard arrived very early."
+      ],
+      "answer": 0,
+      "explanation": "Qahva ichilmagan, gazeta ochilmagan — qo'riqchi uxlagan bo'lishi mumkin.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"Prison should be hard, so people are afraid of it.\"\nB: \"Criminals need education and jobs, so they don't commit crimes again.\"\nC: \"Victims should decide the punishment.\"\nWho thinks punishment should help criminals change?",
+      "options": [
+        "Person A",
+        "Person B",
+        "Person C",
+        "Persons A and C"
+      ],
+      "answer": 1,
+      "explanation": "Faqat B jinoyatchilarga ta'lim va ish berib, ularni o'zgartirishni taklif qiladi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Blog post: \"I always thought I'd never lie. Then my little brother broke Mum's vase and begged me not to tell. When Mum asked me, I just shrugged. I still don't know if that was a lie.\"\nWhat is the writer's attitude?",
+      "options": [
+        "proud of protecting her little brother",
+        "angry with her mum for asking her",
+        "unsure whether staying silent was dishonest",
+        "certain that she told a terrible lie"
+      ],
+      "answer": 2,
+      "explanation": "'I still don't know if that was a lie' — muallif ikkilanmoqda.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The police questioned three suspects. The first had an alibi, and the second was abroad at the time. That left only one person who could have done it.\"\nWho is 'one person'?",
+      "options": [
+        "the police officer",
+        "the first suspect",
+        "the second suspect",
+        "the third suspect"
+      ],
+      "answer": 3,
+      "explanation": "Birinchisining alibisi bor, ikkinchisi chet elda — faqat uchinchi gumondor qoladi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A crime story begins: \"It was a dark, rainy night when Inspector Hale's phone rang. The voice on the line was shaking.\"\nWhat is the main purpose of this opening?",
+      "options": [
+        "to create atmosphere and tension",
+        "to reveal who the criminal is",
+        "to describe the criminal's face",
+        "to explain the inspector's past"
+      ],
+      "answer": 0,
+      "explanation": "Qorong'i, yomg'irli tun va titroq ovoz — muhit va hayajon yaratadi.",
+      "source": "Gateway B1, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 188,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: The weather; Things to take on holiday; Types of transport.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Drive slowly! You can't see the road because of the ___.",
+      "options": [
+        "sunshine",
+        "fog",
+        "wind",
+        "heat"
+      ],
+      "answer": 1,
+      "explanation": "Yo'lni ko'rishga tuman (fog) xalaqit beradi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's very sunny at the beach. Don't forget your ___ to protect your skin.",
+      "options": [
+        "sunglasses",
+        "passport",
+        "toothbrush",
+        "sun cream"
+      ],
+      "answer": 3,
+      "explanation": "Terini quyoshdan himoya qiladigan narsa — sun cream; sunglasses ko'zni himoya qiladi.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To travel to another country by plane, you need a ___.",
+      "options": [
+        "passport",
+        "guidebook",
+        "towel",
+        "swimsuit"
+      ],
+      "answer": 0,
+      "explanation": "Chet elga uchish uchun pasport majburiy; qolganlari ixtiyoriy narsalar.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which type of transport carries people and cars across a short stretch of sea?",
+      "options": [
+        "coach",
+        "tram",
+        "ferry",
+        "helicopter"
+      ],
+      "answer": 2,
+      "explanation": "Odam va mashinalarni suv orqali olib o'tadigan kema — ferry (parom).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We went to Samarkand ___ train.",
+      "options": [
+        "on",
+        "in",
+        "with",
+        "by"
+      ],
+      "answer": 3,
+      "explanation": "Transport turi bilan \"by\": by train, by bus, by plane.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I usually go to school ___ foot, but today I went ___ my dad's car.",
+      "options": [
+        "by / by",
+        "on / in",
+        "on / by",
+        "by / on"
+      ],
+      "answer": 1,
+      "explanation": "Piyoda — on foot; egalik so'zi bo'lsa \"by\" emas, \"in my dad's car\".",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There's a lot of wind today. It's very ___.",
+      "options": [
+        "windy",
+        "wind",
+        "windly",
+        "winded"
+      ],
+      "answer": 0,
+      "explanation": "Ob-havo sifati ot + -y: wind → windy.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which list has ONLY types of transport?",
+      "options": [
+        "suitcase, ferry, tram",
+        "storm, taxi, bike",
+        "coach, underground, motorbike",
+        "map, plane, ship"
+      ],
+      "answer": 2,
+      "explanation": "suitcase va map — sayohat buyumlari, storm — ob-havo; faqat coach, underground, motorbike ro'yxatida hammasi transport.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In London, many people travel under the city on the ___.",
+      "options": [
+        "coach",
+        "underground",
+        "ferry",
+        "tram"
+      ],
+      "answer": 1,
+      "explanation": "Shahar ostidan yuradigan transport — underground (metro).",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It's -10°C and snowy in the mountains. What do you need for your holiday there?",
+      "options": [
+        "sun cream and a swimsuit",
+        "a beach towel and shorts",
+        "flip-flops and a sunhat",
+        "a warm coat and gloves"
+      ],
+      "answer": 3,
+      "explanation": "Sovuq va qorli ob-havoda issiq kiyim — palto va qo'lqop kerak.",
+      "source": "Gateway A1+ syllabus, Unit 10 — Vocabulary: The weather; Things to take on holiday; Types of transport"
+    }
+  ]
+}

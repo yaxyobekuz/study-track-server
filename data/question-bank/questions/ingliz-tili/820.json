@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 820,
+  "topicName": "Lug'at: Minor offences and punishment; Prepositional phrases; Formal register.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The magistrate gave him a ______ sentence, so he won't go to prison unless he commits another offence.\"",
+      "options": [
+        "community",
+        "heavy",
+        "suspended",
+        "formal"
+      ],
+      "answer": 2,
+      "explanation": "Suspended sentence — shartli jazo: yangi jinoyat qilinmasa, qamalmaydi.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"If you drop litter in the park, you may be ______ a small fine.\"",
+      "options": [
+        "prosecuted with",
+        "banned with",
+        "lodged with",
+        "issued with"
+      ],
+      "answer": 3,
+      "explanation": "Birikma: be issued with a fine — jarima solinmoq.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Unhappy with the noise from the building site, she decided to ______ a formal complaint with the council.\"",
+      "options": [
+        "lodge",
+        "issue",
+        "judge",
+        "prosecute"
+      ],
+      "answer": 0,
+      "explanation": "Birikma: lodge a formal complaint — rasmiy shikoyat bermoq.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The school concert raised £5,000 in ______ of the local children's hospital.\"",
+      "options": [
+        "case",
+        "aid",
+        "account",
+        "means"
+      ],
+      "answer": 1,
+      "explanation": "\"In aid of\" — kimgadir yordam sifatida (xayriya).",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Our manager couldn't attend, so I'm accepting this award ______ the whole team.\"",
+      "options": [
+        "on account of",
+        "by means of",
+        "in the process of",
+        "on behalf of"
+      ],
+      "answer": 3,
+      "explanation": "\"On behalf of\" — kimning nomidan, vakil sifatida.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The football match was postponed ______ the heavy snow.\"",
+      "options": [
+        "on account of",
+        "on the strength of",
+        "in aid of",
+        "in touch with"
+      ],
+      "answer": 0,
+      "explanation": "\"On account of\" = because of.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a prepositional phrase INCORRECTLY?",
+      "options": [
+        "My grandfather is out of touch with modern technology.",
+        "The school is in the process to change its rules about phones.",
+        "The police caught the thief by means of CCTV footage.",
+        "In addition to a fine, he now has a criminal record."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri shakl: \"in the process of changing\" — \"of + -ing\".",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the most formal version of: \"Lots of students think the rule is just a way to control them.\"?",
+      "options": [
+        "Loads of students reckon the rule's just a way to control them.",
+        "Lots of students think the rule is only there to boss them around.",
+        "Numerous students believe the rule is merely a means of controlling them.",
+        "Many kids feel like the rule is just about control."
+      ],
+      "answer": 2,
+      "explanation": "Rasmiy uslub: lots of → numerous, just → merely, way → means.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"In my opinion, it is ______ inappropriate to punish students for using slang during break times.\" (formal letter)",
+      "options": [
+        "highly",
+        "merely",
+        "numerous",
+        "really"
+      ],
+      "answer": 0,
+      "explanation": "Rasmiy registrda \"very\" o'rniga \"highly\" ishlatiladi; \"really\" — so'zlashuv uslubi.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"He was ______ for shoplifting, but the court found him not guilty.\"",
+      "options": [
+        "convicted",
+        "sentenced",
+        "fined",
+        "prosecuted"
+      ],
+      "answer": 3,
+      "explanation": "Prosecute — sudga berish (ayblash); convicted/sentenced/fined aybdor deb topilganni bildiradi, bu \"not guilty\" ga zid.",
+      "source": "Gateway B2+ SB p.58, p.61, p.66, p.139"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 202,
+  "topicName": "Dastur yakuniy testi (Units 1–10 va Starter): grammar, vocabulary, reading, listening, writing. Natija dastur yakuni hisoboti uchun asos bo'ladi.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My brother ___ got a new bike, but he ___ got a helmet.",
+      "options": [
+        "has / hasn't",
+        "have / haven't",
+        "is / isn't",
+        "has / haven't"
+      ],
+      "answer": 0,
+      "explanation": "He (3-shaxs birlik) bilan \"has got / hasn't got\".",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Lucy usually ___ to school by bus, but today she ___ because it's sunny.",
+      "options": [
+        "is going / walks",
+        "goes / is walking",
+        "go / walking",
+        "goes / walks"
+      ],
+      "answer": 1,
+      "explanation": "Odat — Present simple (goes), hozirgi vaqtdagi harakat (today) — Present continuous (is walking).",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "There ___ any milk in the fridge, but there ___ some eggs.",
+      "options": [
+        "aren't / is",
+        "isn't / is",
+        "isn't / are",
+        "aren't / are"
+      ],
+      "answer": 2,
+      "explanation": "milk — sanalmaydigan (isn't), eggs — ko'plik (are).",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yesterday we ___ to the museum and ___ a lot of photos.",
+      "options": [
+        "go / take",
+        "goed / taked",
+        "went / taked",
+        "went / took"
+      ],
+      "answer": 3,
+      "explanation": "go va take — noto'g'ri fe'llar: went, took.",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Elephants are ___ than horses, but blue whales are the ___ animals in the world.",
+      "options": [
+        "more big / most big",
+        "bigger / biggest",
+        "biggest / bigger",
+        "big / bigger"
+      ],
+      "answer": 1,
+      "explanation": "Qisqa sifat: big → bigger (than) → the biggest (undosh ikkilanadi).",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's going to be very cold tomorrow. You ___ wear a warm coat.",
+      "options": [
+        "shouldn't",
+        "mustn't",
+        "should",
+        "don't have to"
+      ],
+      "answer": 2,
+      "explanation": "Maslahat — should; sovuqda issiq kiyim kiyish tavsiya etiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which mini-dialogue is correct?",
+      "options": [
+        "Did you ever be to London? — Yes, I have gone there last year.",
+        "Have you ever went to London? — Yes, I have.",
+        "Are you ever been to London? — Yes, I was.",
+        "Have you ever been to London? — Yes, I went there last year."
+      ],
+      "answer": 3,
+      "explanation": "Tajriba — Present perfect (have you ever been), aniq vaqt (last year) — Past simple (went).",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At our school we ___ wear a uniform — it's a rule. But we ___ come on Saturdays; there are no lessons.",
+      "options": [
+        "have to / don't have to",
+        "don't have to / have to",
+        "must / must",
+        "mustn't / have to"
+      ],
+      "answer": 0,
+      "explanation": "Qoida — have to; zarurat yo'q — don't have to.",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct prepositions: 'The concert is ___ Friday ___ 8 o'clock ___ the evening.'",
+      "options": [
+        "in / on / at",
+        "at / in / on",
+        "on / at / in",
+        "on / in / at"
+      ],
+      "answer": 2,
+      "explanation": "Kun — on, aniq soat — at, kun qismi — in the evening.",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the sentence with a mistake.",
+      "options": [
+        "She can swim, but she can't ski.",
+        "How much apples do you want?",
+        "There were a lot of people at the party.",
+        "I wasn't at home last night."
+      ],
+      "answer": 1,
+      "explanation": "apples — sanaladigan ot, shuning uchun \"How many apples\".",
+      "source": "Gateway A1+ Scope & Sequence, Starter–Unit 10"
+    }
+  ]
+}

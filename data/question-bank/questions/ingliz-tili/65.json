@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 65,
+  "topicName": "O'qish: 21st century kids (video); The UK in numbers; A personal profile.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"The UK in numbers. About 67 million people live in the UK. There are four countries: England, Scotland, Wales and Northern Ireland. England is the biggest - about 57 million people live there. London is the capital of England and of the UK, and about 9 million people live there. The longest river is the Severn (354 km), not the Thames (346 km). The highest mountain is Ben Nevis in Scotland (1,345 m).\"\nWhich sentence is true according to the text?",
+      "options": [
+        "Ben Nevis is a mountain in England.",
+        "The Thames is shorter than the Severn.",
+        "London is the capital of Scotland.",
+        "There are five countries in the UK."
+      ],
+      "answer": 1,
+      "explanation": "Matnda Severn 354 km, Thames 346 km - demak Thames qisqaroq.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"The UK in numbers. About 67 million people live in the UK. There are four countries: England, Scotland, Wales and Northern Ireland. England is the biggest - about 57 million people live there. London is the capital of England and of the UK, and about 9 million people live there. The longest river is the Severn (354 km), not the Thames (346 km). The highest mountain is Ben Nevis in Scotland (1,345 m).\"\nAbout how many people in the UK do NOT live in England?",
+      "options": [
+        "about 9 million",
+        "about 57 million",
+        "about 67 million",
+        "about 10 million"
+      ],
+      "answer": 3,
+      "explanation": "67 mln - 57 mln = taxminan 10 mln kishi Angliyadan tashqarida yashaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"The UK in numbers. About 67 million people live in the UK. There are four countries: England, Scotland, Wales and Northern Ireland. England is the biggest - about 57 million people live there. London is the capital of England and of the UK, and about 9 million people live there. The longest river is the Severn (354 km), not the Thames (346 km). The highest mountain is Ben Nevis in Scotland (1,345 m).\"\nWhat is the main purpose of the text?",
+      "options": [
+        "to give facts and figures about the UK",
+        "to tell a story about a trip to London",
+        "to compare the UK and Scotland",
+        "to describe the writer's family"
+      ],
+      "answer": 0,
+      "explanation": "Matn raqamlar va faktlardan iborat - Buyuk Britaniya haqida statistik ma'lumot beradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the profile.\n\"Hi! My name's Leyla and I'm 13. I'm from Bukhara, but my family and I live in Tashkent now. I'm in Year 8 at School 110. My best friend is Nilufar. She's in my class. My favourite things are books and basketball. My mum is a doctor and my dad is a teacher. My little brother, Timur, is six. He's very funny!\"\nWhere is Leyla from?",
+      "options": [
+        "Tashkent",
+        "School 110",
+        "Bukhara",
+        "Year 8"
+      ],
+      "answer": 2,
+      "explanation": "'I'm from Bukhara' - u Buxorodan; Toshkentda hozir yashaydi, xolos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the profile.\n\"Hi! My name's Leyla and I'm 13. I'm from Bukhara, but my family and I live in Tashkent now. I'm in Year 8 at School 110. My best friend is Nilufar. She's in my class. My favourite things are books and basketball. My mum is a doctor and my dad is a teacher. My little brother, Timur, is six. He's very funny!\"\nTimur is Leyla's ___.",
+      "options": [
+        "best friend",
+        "classmate",
+        "younger brother",
+        "cousin"
+      ],
+      "answer": 2,
+      "explanation": "'My little brother, Timur' - Timur uning ukasi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the profile.\n\"Hi! My name's Leyla and I'm 13. I'm from Bukhara, but my family and I live in Tashkent now. I'm in Year 8 at School 110. My best friend is Nilufar. She's in my class. My favourite things are books and basketball. My mum is a doctor and my dad is a teacher. My little brother, Timur, is six. He's very funny!\"\nWhich information is NOT in the profile?",
+      "options": [
+        "her home address",
+        "her age",
+        "her parents' jobs",
+        "her school"
+      ],
+      "answer": 0,
+      "explanation": "Yoshi (13), ota-onasining kasbi va maktabi aytilgan, uy manzili esa yo'q.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the profile.\n\"Hi! My name's Leyla and I'm 13. I'm from Bukhara, but my family and I live in Tashkent now. I'm in Year 8 at School 110. My best friend is Nilufar. She's in my class. My favourite things are books and basketball. My mum is a doctor and my dad is a teacher. My little brother, Timur, is six. He's very funny!\"\nIn 'my little brother', the word 'little' means ___.",
+      "options": [
+        "very short",
+        "not important",
+        "thin",
+        "younger"
+      ],
+      "answer": 3,
+      "explanation": "Oila a'zosi haqida little brother/sister - kichik (yoshi kichik) degani.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text.\n\"21st century kids are digital natives - they use technology from the time they are babies. Many 12-year-olds in Britain are online for about three hours a day. They use phones to chat with friends, watch videos and do homework. But they still like traditional things too: 70% say their favourite free-time activity is meeting friends in person, and only 20% say it is playing video games.\"\nWhat is the main idea of the text?",
+      "options": [
+        "Kids today never meet friends in person.",
+        "Kids use technology a lot, but they still enjoy meeting friends.",
+        "Most kids prefer video games to friends.",
+        "Kids in Britain don't use phones for homework."
+      ],
+      "answer": 1,
+      "explanation": "Matn: texnologiyani ko'p ishlatishadi, lekin 70% do'stlar bilan uchrashishni yoqtiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"21st century kids are digital natives - they use technology from the time they are babies. Many 12-year-olds in Britain are online for about three hours a day. They use phones to chat with friends, watch videos and do homework. But they still like traditional things too: 70% say their favourite free-time activity is meeting friends in person, and only 20% say it is playing video games.\"\nWhat percentage of the kids choose a different favourite activity (not friends and not video games)?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "90%"
+      ],
+      "answer": 0,
+      "explanation": "100% - 70% - 20% = 10%.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text.\n\"21st century kids are digital natives - they use technology from the time they are babies. Many 12-year-olds in Britain are online for about three hours a day. They use phones to chat with friends, watch videos and do homework. But they still like traditional things too: 70% say their favourite free-time activity is meeting friends in person, and only 20% say it is playing video games.\"\nIn the text, 'digital natives' are people who ___.",
+      "options": [
+        "were born in another country",
+        "don't know how to use computers",
+        "have used technology since they were very young",
+        "only use technology at school"
+      ],
+      "answer": 2,
+      "explanation": "Matnda tushuntirilgan: 'use technology from the time they are babies'.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

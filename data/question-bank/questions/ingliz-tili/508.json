@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 508,
+  "topicName": "Yozish: A blog post; A presentation about responsible tourism. | Exam success: Checking your work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening line for a travel blog post?",
+      "options": [
+        "Dear Sir or Madam, I am writing about my trip.",
+        "Guess where I spent last week? Somewhere amazing!",
+        "In conclusion, my trip was very interesting.",
+        "The purpose of this report is to describe a trip."
+      ],
+      "answer": 1,
+      "explanation": "Blog post norasmiy va o'quvchini qiziqtiradigan jumla bilan boshlanadi; qolganlari rasmiy xat, xulosa yoki hisobotga xos.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Blog post: \"We ___ along the beach when we suddenly saw a group of dolphins.\"",
+      "options": [
+        "had walked",
+        "have walked",
+        "were walking",
+        "are walking"
+      ],
+      "answer": 2,
+      "explanation": "Davom etayotgan fon harakati (past continuous) qisqa voqea (past simple) bilan to'xtatilgan.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The hostel was quite basic. ___, the staff were incredibly friendly.\"",
+      "options": [
+        "Because",
+        "So",
+        "Although",
+        "However"
+      ],
+      "answer": 3,
+      "explanation": "Ikki zid fikrni alohida gaplarda bog'lash uchun \"However,\" ishlatiladi; \"Although\" bitta gap ichida keladi.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a presentation, which phrase is best for introducing the next point?",
+      "options": [
+        "Moving on to my second point, …",
+        "To sum up what I've said so far, …",
+        "First of all, …",
+        "For example, …"
+      ],
+      "answer": 0,
+      "explanation": "\"Moving on to…\" keyingi fikrga o'tishni bildiradi; \"To sum up\" — xulosa, \"First of all\" — birinchi fikr.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your work: which sentence contains NO mistakes?",
+      "options": [
+        "We set of early and arrived to the campsite before dark.",
+        "We setted off early and arrived at the campsite before dark.",
+        "We set off early and arrive at the campsite before dark.",
+        "We set off early and arrived at the campsite before dark."
+      ],
+      "answer": 3,
+      "explanation": "\"Set off\" (o'tgan zamoni ham set), \"arrive at\" va zamonlar mosligi to'g'ri bo'lgan gap shu.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Find the mistake: \"Last summer I travelled to Peru, where I have visited Machu Picchu and stayed in a small guesthouse.\"",
+      "options": [
+        "have visited",
+        "travelled",
+        "stayed",
+        "guesthouse"
+      ],
+      "answer": 0,
+      "explanation": "\"Last summer\" — tugagan o'tgan vaqt, shuning uchun \"visited\" (past simple) bo'lishi kerak.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is a suitable conclusion for a presentation about responsible tourism?",
+      "options": [
+        "Hello everyone, today I'm going to talk about tourism.",
+        "So, next time you travel, remember: small choices matter.",
+        "My first point today is about plastic water bottles on beaches.",
+        "For instance, many hotels waste a lot of water every single day."
+      ],
+      "answer": 1,
+      "explanation": "Xulosa asosiy fikrni yakunlab, tinglovchiga murojaat qiladi; qolganlari kirish, birinchi fikr yoki misol.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Checking your spelling: which word is spelt correctly?",
+      "options": [
+        "accomodation",
+        "acommodation",
+        "accommodation",
+        "accommodasion"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri imlo: ikki \"c\" va ikki \"m\" — accommodation.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the blog post sentences in order: a) The next morning we explored the old town. b) After a long wait, we finally arrived in Lisbon late at night. c) Before leaving, we promised ourselves we'd come back. d) Our journey started with a delayed flight.",
+      "options": [
+        "b – d – a – c",
+        "d – b – a – c",
+        "d – a – b – c",
+        "a – b – d – c"
+      ],
+      "answer": 1,
+      "explanation": "Kechikkan reys (d) → kechasi yetib kelish (b) → ertasi tong (a) → ketishdan oldin (c).",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is the most effective for persuading the audience to act?",
+      "options": [
+        "Some tourists stayed in hotels in the city in 2019.",
+        "Tourism is a word that means travelling.",
+        "Why not choose a local guide on your next holiday?",
+        "I went on holiday with my family once."
+      ],
+      "answer": 2,
+      "explanation": "\"Why not…?\" — tinglovchini harakatga undovchi ritorik savol.",
+      "source": "Gateway B1+, Unit 2 (mavzu nomi asosida)"
+    }
+  ]
+}

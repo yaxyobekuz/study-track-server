@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 49,
+  "topicName": "Like va would like",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ you like a cup of tea?\nB: Yes, please.",
+      "options": [
+        "Do",
+        "Would",
+        "Are",
+        "Did"
+      ],
+      "answer": 1,
+      "explanation": "Taklif: Would you like...? — javob Yes, please.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Do you like football?\nB: ___",
+      "options": [
+        "Yes, please.",
+        "Yes, I would.",
+        "Yes, I do.",
+        "Yes, I'd like."
+      ],
+      "answer": 2,
+      "explanation": "Do you like...? — umumiy yoqtirish; javob Yes, I do.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ swimming. I go to the pool every week.",
+      "options": [
+        "like",
+        "'d like",
+        "would",
+        "am like"
+      ],
+      "answer": 0,
+      "explanation": "Doimiy yoqtirish — like; would like hozirgi xohish uchun.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Would you like a biscuit?\nB: ___",
+      "options": [
+        "Yes, I like.",
+        "Yes, I do.",
+        "No, I don't like.",
+        "No, thank you."
+      ],
+      "answer": 3,
+      "explanation": "Taklifni muloyim rad etish: No, thank you.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "It's your friend's birthday. What do you say?",
+      "options": [
+        "Good luck!",
+        "Merry birthday!",
+        "Happy birthday!",
+        "Well done!"
+      ],
+      "answer": 2,
+      "explanation": "Tug'ilgan kun tabrigi: Happy birthday! (Merry — Christmas bilan).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence means 'I want one now'?",
+      "options": [
+        "I like an ice cream.",
+        "I'd like an ice cream.",
+        "I like ice cream.",
+        "I liked ice cream."
+      ],
+      "answer": 1,
+      "explanation": "I'd like = I want (hozir, muloyim); I like — umuman yoqtirish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "Would you like coming to my party?",
+        "Do you like come to my party?",
+        "Would you like to come to my party?",
+        "Would you like come to my party?"
+      ],
+      "answer": 2,
+      "explanation": "would like + to + fe'l: Would you like to come...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What would you like for your birthday?\nB: ___",
+      "options": [
+        "I like new trainers.",
+        "I'd like some new trainers.",
+        "I'd like to some trainers.",
+        "I would some new trainers."
+      ],
+      "answer": 1,
+      "explanation": "would like savoliga I'd like + ot bilan javob beriladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Anna likes chocolate cake, but today she'd like a fruit salad because she's on a diet.'\nWhat does Anna want today?",
+      "options": [
+        "chocolate cake",
+        "some ice cream",
+        "a chocolate drink",
+        "a fruit salad"
+      ],
+      "answer": 3,
+      "explanation": "she'd like = hozir xohlaydi: a fruit salad; likes — umumiy yoqtirish.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which question is about a general preference, not an offer?",
+      "options": [
+        "Do you like sandwiches?",
+        "Would you like a sandwich?",
+        "Would you like to sit down?",
+        "Would you like some water?"
+      ],
+      "answer": 0,
+      "explanation": "Do you like...? — umumiy yoqtirish; Would you like...? — taklif.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

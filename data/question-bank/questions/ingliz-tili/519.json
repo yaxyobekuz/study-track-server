@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 519,
+  "topicName": "Tinglash: A podcast (video); Explaining statistics.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Podcast host: \"Our listeners told us that just over half of them commute by bike — 52 per cent, to be precise.\" Which is true?",
+      "options": [
+        "Exactly half of the listeners cycle to work.",
+        "Nearly all of the listeners cycle to work.",
+        "Slightly more than half of the listeners cycle to work.",
+        "Fewer than half of the listeners cycle to work these days."
+      ],
+      "answer": 2,
+      "explanation": "\"Just over half\" = 52% — yarmidan biroz ko'p.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Host: \"The number of bike lanes has nearly doubled, from 3,000 to 5,800 kilometres.\" What does 'nearly doubled' mean?",
+      "options": [
+        "It became exactly twice as big as it was before.",
+        "It grew to more than twice the size.",
+        "It went down by about a half.",
+        "It almost reached twice the original figure."
+      ],
+      "answer": 3,
+      "explanation": "3000 × 2 = 6000; 5800 ga yetgan — ikki baravarga yaqin, lekin to'liq emas.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Host: \"In 2010, around 40% of the city's households owned a car. Today that figure is down to 28%.\" Which statement is NOT GIVEN?",
+      "options": [
+        "Car ownership fell because buses got better.",
+        "Car ownership has fallen since 2010.",
+        "About 40% of households had a car in 2010.",
+        "Under a third of households own a car today."
+      ],
+      "answer": 0,
+      "explanation": "Pasayish sababi haqida podkastda hech narsa aytilmagan; 28% uchdan birdan kam — bu to'g'ri.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Guest: \"People often say the city is getting more dangerous, but in fact crime has gone down by 15% in five years.\" What is the guest doing?",
+      "options": [
+        "Agreeing with what most people think",
+        "Correcting a common belief with data",
+        "Saying that crime has risen by 15%",
+        "Admitting that she has no figures"
+      ],
+      "answer": 1,
+      "explanation": "\"People often say … but in fact\" — keng tarqalgan fikrni raqam bilan rad etmoqda.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Host: \"A tiny minority — about 3% — work from home full-time.\" 'A tiny minority' means…",
+      "options": [
+        "very few people",
+        "almost everyone",
+        "about half of people",
+        "a large group"
+      ],
+      "answer": 0,
+      "explanation": "Tiny minority — juda oz qism (3%).",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Host: \"We surveyed 400 listeners, and one in eight said they had never visited the city centre.\" How many listeners is that?",
+      "options": [
+        "80",
+        "50",
+        "32",
+        "48"
+      ],
+      "answer": 1,
+      "explanation": "400 / 8 = 50.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The host says: \"Let's put that number into perspective.\" What is she probably going to do next?",
+      "options": [
+        "change the topic completely",
+        "end the podcast episode",
+        "compare it with something familiar",
+        "repeat the same figure again"
+      ],
+      "answer": 2,
+      "explanation": "\"Put into perspective\" — raqamni tushunarli narsa bilan solishtirib ko'rsatish.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Host: \"The population grew from 5 to 6 million between 2000 and 2010, and then from 6 to 8 million between 2010 and 2020.\" Which statement is TRUE?",
+      "options": [
+        "The population doubled between 2000 and 2020.",
+        "Growth was the same in both decades.",
+        "The population grew by 4 million in total.",
+        "Growth was faster in the second decade."
+      ],
+      "answer": 3,
+      "explanation": "Birinchi o'n yillikda +1 mln, ikkinchisida +2 mln; jami +3 mln, ikki baravar emas.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker: \"Only 10% of our rubbish is recycled — that's a shockingly low figure.\" The speaker's attitude is…",
+      "options": [
+        "proud",
+        "neutral",
+        "amused",
+        "critical"
+      ],
+      "answer": 3,
+      "explanation": "\"Only\" va \"shockingly low\" — vaziyatni tanqid qilmoqda.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Host: \"The vast majority — 91% — said they feel at home in the city.\" Which statement matches the extract?",
+      "options": [
+        "About nine out of ten listeners feel at home.",
+        "Nine per cent of listeners feel at home.",
+        "Most listeners don't feel at home in the city at all.",
+        "Exactly ninety listeners feel at home."
+      ],
+      "answer": 0,
+      "explanation": "91% ≈ o'ndan to'qqiz.",
+      "source": "Gateway B1+, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

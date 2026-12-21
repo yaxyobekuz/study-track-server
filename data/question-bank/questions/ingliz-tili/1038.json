@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 1038,
+  "topicName": "Gapirish: A debate; Discussing heroes.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "In a formal debate, what is 'the motion'?",
+      "options": [
+        "The statement that the two sides argue for or against",
+        "The time limit given to each speaker",
+        "The final vote taken by the audience",
+        "The person who keeps order in the debate"
+      ],
+      "answer": 0,
+      "explanation": "'Motion' — munozara qilinadigan taklif/bayonot (masalan, 'This house believes...').",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You want to interrupt politely during a debate. Which phrase is appropriate?",
+      "options": [
+        "\"You're wrong, just stop talking.\"",
+        "\"Sorry to interrupt, but may I add something?\"",
+        "\"Wait, it's my turn now.\"",
+        "\"That's rubbish and you know it.\""
+      ],
+      "answer": 1,
+      "explanation": "Muloyim to'xtatish: kechirim so'rab, ruxsat so'rash.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used to concede a point before arguing against it?",
+      "options": [
+        "\"To sum up, our side has shown...\"",
+        "\"Firstly, I'd like to argue that...\"",
+        "\"I take your point, but...\"",
+        "\"Could you repeat that, please?\""
+      ],
+      "answer": 2,
+      "explanation": "'I take your point, but...' — raqib fikrini qisman tan olib, keyin qarshi chiqish (concession).",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase does a speaker use to sum up at the end of a debate speech?",
+      "options": [
+        "\"To begin with, let me explain...\"",
+        "\"On the other hand, some say...\"",
+        "\"Sorry, could I just say...\"",
+        "\"All things considered, it is clear that...\""
+      ],
+      "answer": 3,
+      "explanation": "'All things considered' — yakuniy xulosa iborasi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Everyone admired the firefighter's ____ when she ran back into the burning house.\" (BRAVE)",
+      "options": [
+        "bravely",
+        "bravery",
+        "braver",
+        "bravest"
+      ],
+      "answer": 1,
+      "explanation": "Egalik shaklidan ('firefighter's') keyin ot kerak: bravery — jasorat.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence correctly uses vocabulary for heroes?",
+      "options": [
+        "\"Firefighters are unsung heroes — they rarely get thanks.\"",
+        "\"Firefighters are unsung heroes because they are famous.\"",
+        "\"An unsung hero is a hero everybody praises.\"",
+        "\"Unsung heroes are characters who sing badly.\""
+      ],
+      "answer": 0,
+      "explanation": "'Unsung hero' — xizmati e'tirof etilmagan, maqtalmagan qahramon.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your opponent says: \"Celebrities are good role models because they are rich.\" Which reply is a rebuttal that attacks the argument rather than the person?",
+      "options": [
+        "\"You only say that because you're a fan.\"",
+        "\"Wealth alone doesn't show good character.\"",
+        "\"Nobody cares what you think about this.\"",
+        "\"I'd like to change the subject now.\""
+      ],
+      "answer": 1,
+      "explanation": "Rebuttal dalilga qarshi chiqadi: boylik yaxshi xulq belgisi emas; boshqalari shaxsga hujum.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which phrase is used to challenge the evidence behind an opponent's claim?",
+      "options": [
+        "\"I couldn't agree more with that.\"",
+        "\"That's a fair point, I suppose.\"",
+        "\"Where exactly does that figure come from?\"",
+        "\"Let me move on to my next point.\""
+      ],
+      "answer": 2,
+      "explanation": "Dalil manbasini so'rash — da'voning asosini shubha ostiga olish.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In a debate on 'Sports stars should be called heroes', which argument is on the OPPOSITION side?",
+      "options": [
+        "Athletes inspire millions of young people.",
+        "Winning medals takes huge sacrifice.",
+        "Sports stars raise money for charity.",
+        "Talent in sport is not the same as courage."
+      ],
+      "answer": 3,
+      "explanation": "Opposition taklifga qarshi: sport iste'dodi jasorat emas, demak ular qahramon emas.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A speaker says: \"Admittedly, some heroes are flawed. Nevertheless, their actions can still inspire us.\" What is the function of 'Admittedly'?",
+      "options": [
+        "It introduces a concession before the main argument.",
+        "It gives an example to support the argument.",
+        "It sums up the speaker's whole speech.",
+        "It asks the opponent to reply directly."
+      ],
+      "answer": 0,
+      "explanation": "'Admittedly' — qarshi fikrni tan olish (concession), keyin 'Nevertheless' bilan asosiy fikr keladi.",
+      "source": "Gateway C1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 672,
+  "topicName": "Learning to learn: Learning about intelligence.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Someone who learns best by moving, building models and using their hands probably has strong ___ intelligence.",
+      "options": [
+        "bodily-kinaesthetic",
+        "intrapersonal",
+        "naturalistic",
+        "linguistic"
+      ],
+      "answer": 0,
+      "explanation": "Harakat va qo'l bilan ishlash orqali o'rganish — bodily-kinaesthetic intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student who notices patterns in numbers and enjoys solving logic puzzles shows strong ___ intelligence.",
+      "options": [
+        "musical",
+        "spatial",
+        "interpersonal",
+        "logical-mathematical"
+      ],
+      "answer": 3,
+      "explanation": "Sonlar va mantiqiy masalalar — logical-mathematical intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which study technique best suits a learner with strong visual-spatial intelligence?",
+      "options": [
+        "turning notes into mind maps and diagrams",
+        "keeping a diary about personal feelings",
+        "discussing every topic in a study group",
+        "recording notes and listening to them later"
+      ],
+      "answer": 0,
+      "explanation": "Visual-spatial intellekt tasvir va sxemalar bilan bog'liq — mind map va diagrammalar.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone who easily recognises and classifies plants, animals and rocks has strong ___ intelligence.",
+      "options": [
+        "logical-mathematical",
+        "linguistic",
+        "naturalistic",
+        "spatial"
+      ],
+      "answer": 2,
+      "explanation": "Tabiatdagi narsalarni tanib, tasniflash — naturalistic intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which student is mainly using interpersonal intelligence to learn?",
+      "options": [
+        "Dilnoza, who learns by explaining grammar to her classmates",
+        "Bekzod, who keeps a diary about his own progress, goals and feelings",
+        "Laylo, who draws timelines to remember historical events",
+        "Sardor, who memorises new words by tapping out a rhythm on his desk"
+      ],
+      "answer": 0,
+      "explanation": "Interpersonal — boshqalar bilan muloqot orqali o'rganish; Bekzodniki intrapersonal, Sardorniki musical, Laylo esa spatial intellektdan foydalanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Writers, poets and skilled public speakers usually have strong ___ intelligence.",
+      "options": [
+        "musical",
+        "linguistic",
+        "bodily-kinaesthetic",
+        "naturalistic"
+      ],
+      "answer": 1,
+      "explanation": "So'z va tildan mohirona foydalanish — linguistic intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the extract: \"Gardner stressed that everyone has all the intelligences, but in different combinations, and that each of them can be developed.\" Which conclusion follows from the extract?",
+      "options": [
+        "Only gifted people have musical intelligence.",
+        "A weaker intelligence can improve with practice.",
+        "Each person has only one type of intelligence.",
+        "Intelligence levels are fixed from birth."
+      ],
+      "answer": 1,
+      "explanation": "Matnda har bir intellektni rivojlantirish mumkinligi aytilgan — demak, zaifroq tomon mashq bilan yaxshilanadi.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Keeping a learning diary to reflect on your own strengths and weaknesses develops ___ intelligence.",
+      "options": [
+        "interpersonal",
+        "naturalistic",
+        "intrapersonal",
+        "logical-mathematical"
+      ],
+      "answer": 2,
+      "explanation": "O'zini tahlil qilish, o'z kuchli va zaif tomonlarini anglash — intrapersonal intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about Gardner's theory of multiple intelligences is accurate?",
+      "options": [
+        "It claims spatial intelligence is the most important one.",
+        "It challenged the view that one IQ score shows ability.",
+        "It states that IQ tests measure every intelligence well.",
+        "It was designed to rank students from best to worst."
+      ],
+      "answer": 1,
+      "explanation": "Gardner nazariyasi aqlni bitta IQ ko'rsatkichi bilan o'lchash g'oyasiga e'tiroz sifatida paydo bo'lgan.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Someone who quickly remembers melodies and easily recognises rhythms has strong ___ intelligence.",
+      "options": [
+        "spatial",
+        "interpersonal",
+        "linguistic",
+        "musical"
+      ],
+      "answer": 3,
+      "explanation": "Ohang va ritmni sezish — musical intellekt.",
+      "source": "Gateway 2nd ed. B2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

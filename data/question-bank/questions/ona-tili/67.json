@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 67,
+  "topicName": "Belgilash olmoshlari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat belgilash olmoshlari berilgan?",
+      "options": [
+        "har, o'zim, barcha, bari",
+        "hamma, men, butun, har bir",
+        "barcha, bu, hamma, har kim",
+        "har, hamma, barcha, butun"
+      ],
+      "answer": 3,
+      "explanation": "O'zim — o'zlik, men — kishilik, bu — ko'rsatish olmoshi; to'rtinchi qatordagi har, hamma, barcha, butun — belgilash olmoshlari.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi belgilash olmoshi kelishik qo'shimchasini olmaydi va faqat otdan oldin aniqlovchi bo'lib keladi?",
+      "options": [
+        "hamma",
+        "barcha",
+        "har",
+        "bari"
+      ],
+      "answer": 2,
+      "explanation": "Har faqat otga bog'lanib keladi (har kuni, har bola); hamma, barcha, bari kelishik oladi: hammaga, barchani, barini.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda belgilash olmoshi egalik qo'shimchasini olib, ega vazifasida kelgan?",
+      "options": [
+        "Hamma bayramga tayyorlandi.",
+        "Hammamiz bayramga tayyorlandik.",
+        "Barcha o'quvchilar bayramga tayyorlandi.",
+        "Bayramga hammani taklif qildik."
+      ],
+      "answer": 1,
+      "explanation": "Hammamiz — hamma + miz (egalik), ega; birinchi gapda hamma egasiz (egalik qo'shimchasiz) ega, qolganlarida aniqlovchi va to'ldiruvchi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda 'butun' so'zi belgilash olmoshi?",
+      "options": [
+        "Butun shahar bayramni nishonladi.",
+        "Bu choynak hali butun, sinmagan.",
+        "Butun sonlar mavzusini takrorladik.",
+        "Idish yerga tushsa ham, butun qoldi."
+      ],
+      "answer": 0,
+      "explanation": "Butun shahar — shaharning hammasi ma'nosida, belgilash olmoshi; qolganlarida butun — 'sinmagan' yoki termin ma'nosidagi sifat.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda 'har' bilan tuzilgan qo'shma belgilash olmoshi ega vazifasida kelgan?",
+      "options": [
+        "Har kuni o'z vazifasini bajaradi.",
+        "Har kim o'z vazifasini bajarsin.",
+        "Hech kim o'z vazifasini unutmadi.",
+        "Kim o'z vazifasini bajardi?"
+      ],
+      "answer": 1,
+      "explanation": "Har kim — qo'shma belgilash olmoshi, ega; har kuni da har otga bog'langan, hech kim — bo'lishsizlik, kim — so'roq.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Barchangiz' so'zining tarkibi to'g'ri ko'rsatilgan qatorni toping.",
+      "options": [
+        "barcha + ngiz (fe'lning shaxs-son qo'shimchasi)",
+        "barch + angiz (II shaxs ko'plik egalik)",
+        "barcha + ngiz (II shaxs ko'plik egalik)",
+        "barcha + ngiz (I shaxs ko'plik egalik)"
+      ],
+      "answer": 2,
+      "explanation": "barcha — belgilash olmoshi, -ngiz — II shaxs ko'plik egalik qo'shimchasi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda belgilash olmoshi to'ldiruvchi vazifasida kelgan?",
+      "options": [
+        "Barcha bayramga yig'ildi.",
+        "Barcha mehmonlar bayramga yig'ildi.",
+        "Mehmonlarning barchasi bayramga yig'ildi.",
+        "Ustoz barchani bayram bilan tabrikladi."
+      ],
+      "answer": 3,
+      "explanation": "Barchani — kimni? so'rog'iga javob, to'ldiruvchi; boshqalarida ega va aniqlovchi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda ikkala so'z ham belgilash olmoshi?",
+      "options": [
+        "har kim – shu",
+        "har qanday – har qaysi",
+        "barcha – o'zi",
+        "hamma – ular"
+      ],
+      "answer": 1,
+      "explanation": "Har qanday, har qaysi — ikkalasi belgilash olmoshi; shu — ko'rsatish, o'zi — o'zlik, ular — kishilik olmoshi.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda belgilash olmoshi qatnashmagan?",
+      "options": [
+        "Barcha o'quvchilar musobaqaga qatnashdi.",
+        "O'quvchilarning hammasi musobaqaga qatnashdi.",
+        "Sinfdagi o'quvchilar musobaqaga qatnashdi.",
+        "Har bir o'quvchi musobaqaga qatnashdi."
+      ],
+      "answer": 2,
+      "explanation": "Uchinchi gapda olmosh yo'q; barcha, hammasi, har bir — belgilash olmoshlari.",
+      "source": "7-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Har bir o'quvchi barcha kitoblarni o'qidi.' Gapdagi belgilash olmoshlari qanday vazifada kelgan?",
+      "options": [
+        "ikkalasi ham aniqlovchi",
+        "biri ega, biri to'ldiruvchi",
+        "biri aniqlovchi, biri to'ldiruvchi",
+        "ikkalasi ham hol"
+      ],
+      "answer": 0,
+      "explanation": "Har bir (o'quvchi) va barcha (kitoblarni) — qaysi? so'rog'iga javob beruvchi aniqlovchilar.",
+      "source": "7-sinf ona tili"
+    }
+  ]
+}

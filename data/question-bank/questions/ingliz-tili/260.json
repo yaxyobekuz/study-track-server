@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 260,
+  "topicName": "Lug'at: Places of work; Jobs and work; Culture and work.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A ___ repairs cars in a garage.",
+      "options": [
+        "chef",
+        "lawyer",
+        "mechanic",
+        "receptionist"
+      ],
+      "answer": 2,
+      "explanation": "Mechanic — garajda mashina ta'mirlaydigan usta.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Doctors and nurses usually work in a ___.",
+      "options": [
+        "factory",
+        "studio",
+        "garage",
+        "hospital"
+      ],
+      "answer": 3,
+      "explanation": "Shifokor va hamshiralar kasalxonada (hospital) ishlaydi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A person who designs buildings is an ___.",
+      "options": [
+        "architect",
+        "accountant",
+        "actor",
+        "assistant"
+      ],
+      "answer": 0,
+      "explanation": "Architect — binolarni loyihalaydigan mutaxassis.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She works ___ — only twenty hours a week, in the mornings.",
+      "options": [
+        "full-time",
+        "part-time",
+        "overtime",
+        "night shifts"
+      ],
+      "answer": 1,
+      "explanation": "Haftasiga 20 soat — to'liq bo'lmagan ish kuni: part-time.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A ___ writes articles and reports for a newspaper.",
+      "options": [
+        "journalist",
+        "librarian",
+        "sculptor",
+        "pilot"
+      ],
+      "answer": 0,
+      "explanation": "Journalist — gazeta uchun maqola va xabar yozadi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which person does NOT usually work in an office?",
+      "options": [
+        "an accountant",
+        "a secretary",
+        "a farmer",
+        "a receptionist"
+      ],
+      "answer": 2,
+      "explanation": "Fermer (farmer) dalada, ochiq havoda ishlaydi; qolganlari ofisda.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'My uncle earns a lot of money, but he works long hours.' What does 'earns' mean here?",
+      "options": [
+        "spends money on things",
+        "gets money for his work",
+        "keeps money in a bank",
+        "borrows money from people"
+      ],
+      "answer": 1,
+      "explanation": "Earn — ish uchun pul olish (topish).",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Firefighters have to work ___ a team, so they help each other all the time.",
+      "options": [
+        "on",
+        "at",
+        "by",
+        "in"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri birikma: work in a team.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A person who makes statues out of stone or metal is a ___.",
+      "options": [
+        "painter",
+        "composer",
+        "sculptor",
+        "designer"
+      ],
+      "answer": 2,
+      "explanation": "Sculptor — haykaltarosh; painter rasm chizadi, composer musiqa yozadi.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses the word 'salary' correctly?",
+      "options": [
+        "Her monthly salary is about €2,000.",
+        "She salaries hard every day at work.",
+        "He found a salary in the restaurant.",
+        "They built a new salary near the farm."
+      ],
+      "answer": 0,
+      "explanation": "Salary — oylik maosh (ot); boshqa gaplarda so'z noto'g'ri ma'no/so'z turkumida ishlatilgan.",
+      "source": "Gateway A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

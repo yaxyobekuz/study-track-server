@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 661,
+  "topicName": "Gapirish: Comparing photos; Talking about transport; Making predictions.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are comparing two photos of people commuting. Which phrase do you use to point out a similarity?",
+      "options": [
+        "The main difference between them is that ...",
+        "Whereas the man on the left looks relaxed, ...",
+        "In both photos, people are on their way to work.",
+        "I'm not sure, but this one might be ..."
+      ],
+      "answer": 2,
+      "explanation": "\"In both photos\" — ikki rasmdagi o'xshashlikni ko'rsatadi; qolganlari farq yoki taxminni bildiradi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a photo, a woman is running towards a bus. You can't be sure why. Which phrase is best for speculating?",
+      "options": [
+        "She is in a hurry, and that's a fact.",
+        "Could you repeat the question, please?",
+        "It looks as if she's in a hurry.",
+        "I totally disagree with that idea."
+      ],
+      "answer": 2,
+      "explanation": "\"It looks as if ...\" — rasmda aniq bo'lmagan narsa haqida taxmin qilish iborasi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which prediction about transport expresses the HIGHEST level of certainty?",
+      "options": [
+        "Cities may well have more electric buses.",
+        "Cities will definitely have more electric buses.",
+        "Cities might have more electric buses.",
+        "I doubt cities will have more electric buses."
+      ],
+      "answer": 1,
+      "explanation": "\"will definitely\" — eng yuqori ishonch; \"may well\" — ehtimoli katta, \"might\" — kam ehtimol, \"I doubt\" — ishonchsizlik.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence presents a prediction as UNLIKELY?",
+      "options": [
+        "People will probably use their cars less.",
+        "I'm sure people will use their cars less.",
+        "People are bound to use their cars less.",
+        "It's unlikely that people will stop using cars."
+      ],
+      "answer": 3,
+      "explanation": "\"It's unlikely that ...\" — voqea bo'lishi ehtimoli past ekanini bildiradi; \"bound to\", \"I'm sure\", \"probably\" esa ehtimolni yuqori deb biladi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the comparison of two photos: \"___ the bus in the first photo looks cheap, the train in the second one is much faster.\"",
+      "options": [
+        "Despite",
+        "Whereas",
+        "Because",
+        "However"
+      ],
+      "answer": 1,
+      "explanation": "\"Whereas\" ikki gapni zidlab bog'laydi; \"despite\" dan keyin gap emas, ot keladi; \"however\" alohida gapni boshlaydi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Talking about transport: \"Commuters often get stuck in ___ during the rush hour.\"",
+      "options": [
+        "parking spaces",
+        "traffic jams",
+        "cycle lanes",
+        "ticket offices"
+      ],
+      "answer": 1,
+      "explanation": "\"Get stuck in traffic jams\" — tirbandlikda qolib ketish; tabiiy birikma.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a speaking exam, you need a few seconds to think before answering a question about the photos. Which phrase is the most natural way to gain time?",
+      "options": [
+        "That's an interesting question. Let me think ...",
+        "Can we change the photos, please?",
+        "I don't know anything about this topic.",
+        "Next question, please. I can't answer it."
+      ],
+      "answer": 0,
+      "explanation": "\"Let me think ...\" — javobdan oldin vaqt yutish uchun ishlatiladigan funksional ibora; qolganlari muloqotni to'xtatadi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Making a prediction from present evidence: \"Look at those dark clouds! The ferry ___ late.\"",
+      "options": [
+        "is being",
+        "is to have been",
+        "will have been",
+        "is going to be"
+      ],
+      "answer": 3,
+      "explanation": "Hozirgi dalil (qora bulutlar) asosidagi bashorat uchun \"be going to\" ishlatiladi.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Making a prediction about your own future: \"This time next year, I ___ to school by electric scooter.\"",
+      "options": [
+        "travel",
+        "will have travelled",
+        "will be travelling",
+        "am travelling"
+      ],
+      "answer": 2,
+      "explanation": "\"This time next year\" — kelajakdagi aniq paytda davom etayotgan harakat, Future continuous.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Making predictions: \"In twenty years' time, most cars ___ by computers rather than by people.\"",
+      "options": [
+        "will be driven",
+        "are driving",
+        "will drive",
+        "have been driven"
+      ],
+      "answer": 0,
+      "explanation": "Mashinalarni kompyuterlar boshqaradi — majhul nisbat kerak: will be + V3.",
+      "source": "Gateway 2nd ed. B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

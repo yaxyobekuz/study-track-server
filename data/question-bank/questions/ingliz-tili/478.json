@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 478,
+  "topicName": "Gapirish: Comparing and contrasting photos; The importance of the Internet; Trivia quiz. | Exam success: Speculating about photos.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which phrase shows a SIMILARITY between two photos?",
+      "options": [
+        "Whereas the first photo ...",
+        "Unlike the first photo, ...",
+        "In both photos, ...",
+        "On the other hand, ..."
+      ],
+      "answer": 2,
+      "explanation": "'In both photos' — o'xshashlik; qolganlari farqni bildiradi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: '___ the first photo shows a family at home, the second one shows people at work.'",
+      "options": [
+        "Whereas",
+        "Despite",
+        "Similarly",
+        "However"
+      ],
+      "answer": 0,
+      "explanation": "Whereas — ikki qismni qarama-qarshi qo'yadi; Despite otdan oldin, Similarly/However gap boshida vergul bilan keladi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speculate: 'The man in the photo is wearing a suit and carrying a briefcase. He ___ be going to work.'",
+      "options": [
+        "can't",
+        "mustn't",
+        "shouldn't",
+        "might"
+      ],
+      "answer": 3,
+      "explanation": "might — ehtimol taxmin; can't dalillarga zid, mustn't/shouldn't taqiq/maslahat.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Speculate: 'She's laughing at her phone, so she ___ be reading something funny.'",
+      "options": [
+        "can't",
+        "must",
+        "mustn't",
+        "doesn't have to"
+      ],
+      "answer": 1,
+      "explanation": "Kuchli dalil (kulyapti) — must be: 'aniq shunday bo'lsa kerak'.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is used for speculating about a photo?",
+      "options": [
+        "It looks as if they're on holiday.",
+        "I'm going on holiday soon.",
+        "They went on holiday last year.",
+        "Let's go on holiday together."
+      ],
+      "answer": 0,
+      "explanation": "'It looks as if...' — rasmga qarab taxmin qilish iborasi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Examiner: 'How important is the Internet for students?' Which answer gives an opinion AND a reason?",
+      "options": [
+        "I think the Internet is really, really essential for us all.",
+        "The Internet was invented many years ago, in fact.",
+        "Do you use the Internet every day, like me?",
+        "I think it's essential because we can find information fast."
+      ],
+      "answer": 3,
+      "explanation": "Fikr ('I think') + sabab ('because') birga bo'lishi kerak.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The boy in the photo is standing in the snow wearing only a T-shirt. Which speculation is most logical?",
+      "options": [
+        "He must be feeling very hot.",
+        "He can't be outside now.",
+        "He can't be feeling very warm.",
+        "He must be wearing a coat."
+      ],
+      "answer": 2,
+      "explanation": "Qorda futbolkada — issiq bo'lishi mumkin emas: can't be.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Trivia quiz: 'When did the Titanic sink?' You are not sure. What do you say?",
+      "options": [
+        "It was definitely 1912, no doubt at all.",
+        "I'm not sure, but I think it was 1912.",
+        "Never. The Titanic doesn't really exist.",
+        "I'm sure it's 1912, everyone knows."
+      ],
+      "answer": 1,
+      "explanation": "Ishonchsiz bo'lsangiz — 'I'm not sure, but I think...' bilan taxmin qilinadi.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence correctly contrasts the two photos?",
+      "options": [
+        "The first is in a city, but the second is in a city too.",
+        "The first is in a city, while the second is also in one.",
+        "Both are in a city, whereas they are exactly the same.",
+        "The first is in a city, while the second is in the countryside."
+      ],
+      "answer": 3,
+      "explanation": "while/whereas — haqiqiy farqni qiyoslash uchun; qolganlarida farq yo'q.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: 'Compare the photos and say which way of learning is better.' Which answer completes the task best?",
+      "options": [
+        "Both show learning, but one is online and one is in class; I'd choose class because I can ask questions.",
+        "The first photo shows a girl with a laptop in her room, and the second shows a full classroom of students.",
+        "I prefer learning in class because the teacher can help us when we don't understand something difficult.",
+        "One photo is online and the other is in class, so they are very different from each other, I think."
+      ],
+      "answer": 0,
+      "explanation": "Topshiriq: qiyoslash + tanlov va sabab; qolgan variantlarda bu uch qismdan biri yetishmaydi (faqat tavsif, faqat tanlov yoki faqat farq).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

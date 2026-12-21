@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 472,
+  "topicName": "Grammatika: The passive – present simple; The passive – other tenses.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'English ___ as an official language in many countries.'",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking",
+        "spoken"
+      ],
+      "answer": 0,
+      "explanation": "Ingliz tili o'zi gapirmaydi — present simple passive: is + V3 (spoken).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Millions of emails ___ every day.'",
+      "options": [
+        "is sent",
+        "are sent",
+        "send",
+        "are sending"
+      ],
+      "answer": 1,
+      "explanation": "Ko'plikdagi ega (emails) + odatiy harakat: are + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Penicillin ___ by Alexander Fleming in 1928.'",
+      "options": [
+        "is discovered",
+        "discovered",
+        "was discovered",
+        "has discovered"
+      ],
+      "answer": 2,
+      "explanation": "O'tgan zamondagi aniq sana (1928) — past simple passive: was + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'The new software ___ next week, so don't update your computer yet.'",
+      "options": [
+        "will install",
+        "is installing",
+        "will been installed",
+        "will be installed"
+      ],
+      "answer": 3,
+      "explanation": "Kelasi zamon passive: will be + V3; 'will been' xato shakl.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'The broken screen ___ right now, so you can't use that computer.'",
+      "options": [
+        "is repairing",
+        "is being repaired",
+        "is been repaired",
+        "has repairing"
+      ],
+      "answer": 1,
+      "explanation": "Hozir davom etayotgan passive: is being + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the passive form of: 'Someone has hacked my account.'",
+      "options": [
+        "My account had been hacked.",
+        "My account has hacked.",
+        "My account has been hacked.",
+        "My account was hacking."
+      ],
+      "answer": 2,
+      "explanation": "Present perfect passive: has been + V3; zamon o'zgarmasligi kerak (had been — past perfect).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a grammar mistake?",
+      "options": [
+        "The files were being downloaded when the power went off.",
+        "The report will be finished by Friday.",
+        "This laptop was bought last year.",
+        "The problem has been solve by the technician."
+      ],
+      "answer": 3,
+      "explanation": "Passive'da fe'lning V3 shakli kerak: has been solved, 'solve' emas.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'By the time we arrived, all the tickets ___.'",
+      "options": [
+        "had been sold",
+        "have been sold",
+        "had sold",
+        "were selling"
+      ],
+      "answer": 0,
+      "explanation": "O'tgan harakatdan oldin tugagan passive harakat: had been + V3.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence is 'by + agent' really necessary?",
+      "options": [
+        "My bike was stolen by someone.",
+        "Rice is grown by farmers in Asia.",
+        "The Harry Potter books were written by J.K. Rowling.",
+        "The road is being repaired by people."
+      ],
+      "answer": 2,
+      "explanation": "Agent faqat muhim/yangi ma'lumot bo'lsa qo'shiladi; 'someone', 'people', 'farmers' ortiqcha.",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'Where ___ the 2012 Olympic Games ___?'",
+      "options": [
+        "did / hold",
+        "were / held",
+        "were / holding",
+        "was / held"
+      ],
+      "answer": 1,
+      "explanation": "Ega ko'plik (Games) va passive savol: were + ega + V3 (held).",
+      "source": "Gateway B1, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 22,
+  "topicName": "Orfografiya: ajratib yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ko'makchi to'g'ri yozilgan?",
+      "options": [
+        "Men do'stimbilan kinoga bordim.",
+        "Men do'stim bilan kinoga bordim.",
+        "Bu kitobni senuchun oldim.",
+        "Biz maktabsari yo'l oldik."
+      ],
+      "answer": 1,
+      "explanation": "Ko'makchilar (bilan, uchun, sari) o'zi bog'langan so'zdan ajratib yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda qo'shimcha va ko'makchi to'g'ri yozilgan?",
+      "options": [
+        "tosh dek qattiq – tosh kabi qattiq",
+        "toshdek qattiq – toshkabi qattiq",
+        "tosh dek qattiq – toshkabi qattiq",
+        "toshdek qattiq – tosh kabi qattiq"
+      ],
+      "answer": 3,
+      "explanation": "-dek qo'shimcha bo'lgani uchun qo'shib (toshdek), kabi ko'makchi bo'lgani uchun ajratib (tosh kabi) yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda yuklamalar to'g'ri yozilgan?",
+      "options": [
+        "Sen ham biz bilan borasanmi?",
+        "Senham biz bilan borasanmi?",
+        "Sen ham biz bilan borasan mi?",
+        "Senham biz bilan borasan mi?"
+      ],
+      "answer": 0,
+      "explanation": "ham yuklamasi ajratib, -mi yuklamasi esa qo'shib yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda to'liqsiz fe'l to'g'ri yozilgan?",
+      "options": [
+        "U kecha kelganekan.",
+        "Ular avval ko'rishganedi.",
+        "U kecha kelgan ekan.",
+        "Bu gap rost emas-ekan."
+      ],
+      "answer": 2,
+      "explanation": "edi, ekan, emish to'liq shaklda ajratib yoziladi: kelgan ekan; qisqargan shakli qo'shib yoziladi (ko'rishgandi).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qo'shma fe'l to'g'ri yozilgan?",
+      "options": [
+        "olibkeldi",
+        "sotiboldi",
+        "yordam berdi",
+        "o'qibchiqdi"
+      ],
+      "answer": 2,
+      "explanation": "Qo'shma fe'llar ajratib yoziladi: yordam berdi, olib keldi, sotib oldi, o'qib chiqdi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha birikmalar ajratib yoziladi?",
+      "options": [
+        "har kim, hech qachon, bir necha",
+        "har kim, biroz, bir necha",
+        "hech qachon, bugun, har bir",
+        "shu kuni, shunday, bu yil"
+      ],
+      "answer": 0,
+      "explanation": "har kim, hech qachon, bir necha ajratib yoziladi; biroz, bugun, shunday esa qo'shib yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda emas so'zi to'g'ri yozilgan?",
+      "options": [
+        "Bu masala osonemas.",
+        "Bu masala oson-emas.",
+        "Bu masala osonmas.",
+        "Bu masala oson emas."
+      ],
+      "answer": 3,
+      "explanation": "Inkor ma'nosidagi emas to'liqsiz fe'li o'zidan oldingi so'zdan ajratib yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rang darajasini bildiruvchi birikma qaysi qatorda to'g'ri yozilgan?",
+      "options": [
+        "ochyashil ko'ylak",
+        "och yashil ko'ylak",
+        "och-yashil ko'ylak",
+        "to'q-qizil ko'ylak"
+      ],
+      "answer": 1,
+      "explanation": "och, to'q so'zlari rang nomidan ajratib yoziladi: och yashil, to'q qizil.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda imlo xatosi bor?",
+      "options": [
+        "Kunsayin havo isib bormoqda.",
+        "Ular darsdan keyin kutubxonaga borishdi.",
+        "Bu sovg'ani onam uchun oldim.",
+        "Biz qishloq tomon yo'l oldik."
+      ],
+      "answer": 0,
+      "explanation": "sayin ko'makchisi ajratib yoziladi: kun sayin; qolgan gaplarda keyin, uchun, tomon ko'makchilari to'g'ri ajratilgan.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qo'shma son to'g'ri yozilgan?",
+      "options": [
+        "bir ming to'qqizyuz to'qson besh",
+        "birming to'qqiz yuz to'qsonbesh",
+        "bir ming to'qqiz yuz to'qsonbesh",
+        "bir ming to'qqiz yuz to'qson besh"
+      ],
+      "answer": 3,
+      "explanation": "Qo'shma sonlarning har bir qismi ajratib yoziladi: bir ming to'qqiz yuz to'qson besh.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

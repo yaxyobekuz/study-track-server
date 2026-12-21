@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 655,
+  "topicName": "Grammatika: Future forms.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Look at those black clouds! It ____.",
+      "options": [
+        "is rain",
+        "is going to rain",
+        "rains",
+        "will have been raining"
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi dalilga asoslangan bashorat — be going to.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My flight ____ at 6.15 tomorrow morning, so I need to leave home at 4.",
+      "options": [
+        "leave",
+        "is leave",
+        "leaves",
+        "will have left"
+      ],
+      "answer": 2,
+      "explanation": "Jadval bo'yicha kelajak — present simple (flight leaves).",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ____ my grandparents this weekend — I've already bought the train tickets.",
+      "options": [
+        "am visiting",
+        "visit",
+        "will have visited",
+        "am visit"
+      ],
+      "answer": 0,
+      "explanation": "Oldindan kelishilgan reja (chipta olingan) — present continuous.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: 'The phone's ringing.' B: 'Don't worry, I ____ it.'",
+      "options": [
+        "'ll get",
+        "get",
+        "am getting",
+        "will have got"
+      ],
+      "answer": 0,
+      "explanation": "Gapirish paytida qabul qilingan to'satdan qaror — will.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I think Brazil ____ the next World Cup.",
+      "options": [
+        "win",
+        "will win",
+        "wins",
+        "is winning"
+      ],
+      "answer": 1,
+      "explanation": "Shaxsiy fikrga asoslangan bashorat (I think) — will.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is grammatically correct?",
+      "options": [
+        "I'll call you when I arrive at the hotel.",
+        "I'm calling you when I will arrive at the hotel.",
+        "I call you when I'll arrive at the hotel.",
+        "I'll call you when I will arrive at the hotel."
+      ],
+      "answer": 0,
+      "explanation": "Vaqt ergash gapida (when) kelajak uchun present simple ishlatiladi.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does the present continuous refer to the future?",
+      "options": [
+        "She’s working in the garden at the moment.",
+        "Look! They're boarding the plane.",
+        "He's always complaining about trains.",
+        "We're meeting the clients on Thursday afternoon."
+      ],
+      "answer": 3,
+      "explanation": "Kelishilgan uchrashuv + kelajak vaqti (on Thursday) — kelajak ma'nosi; qolganlari hozirgi vaqtinchalik holat, ayni paytdagi harakat va odat.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ____ Spanish next year, but I haven't signed up for a course or found a teacher yet.",
+      "options": [
+        "learn",
+        "'m going to learn",
+        "'ll have been learning",
+        "'m learning"
+      ],
+      "answer": 1,
+      "explanation": "Niyat bor, lekin kelishuv yo'q — be going to; present continuous aniq kelishuvni bildirgani uchun mos emas.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which sentence does 'will' express a promise?",
+      "options": [
+        "It will probably snow tonight.",
+        "I'll have the chicken, please.",
+        "The meeting will start at nine.",
+        "Don't worry, I won't be late again."
+      ],
+      "answer": 3,
+      "explanation": "'Won't be late again' — va'da; qolganlari bashorat, kelajak fakti va to'satdan tanlov.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: 'Have you decided about your birthday?' B: 'Yes, ____ a small party at home.'",
+      "options": [
+        "I have",
+        "I'll have been having",
+        "I'm going to have",
+        "I'll have"
+      ],
+      "answer": 2,
+      "explanation": "Avvaldan qilingan qaror (Yes, decided) — be going to; 'will' — gapirish paytidagi qaror.",
+      "source": "Gateway B2, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

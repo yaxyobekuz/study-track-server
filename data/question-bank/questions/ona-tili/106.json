@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 106,
+  "topicName": "Murakkab qo'shma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap murakkab qo'shma gap hisoblanadi?",
+      "options": [
+        "Qor yog'di, ammo havo uncha sovuq emas edi.",
+        "Bahor kelgach, qor eridi, ariqlarda suv jildiray boshladi.",
+        "Kitob o'qigan odam ko'p narsani biladi.",
+        "Men aniq bilamanki, u bugun kechqurun albatta keladi."
+      ],
+      "answer": 1,
+      "explanation": "Murakkab qo'shma gap kamida uchta predikativ qismdan iborat: bahor kelgach; qor eridi; suv jildiradi. Boshqalari ikki qismli qo'shma gap yoki sodda gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kim mehnat qilsa, u izzat topadi, kim dangasa bo'lsa, u xor bo'ladi.\" Gapda nechta predikativ qism bor?",
+      "options": [
+        "2 ta",
+        "3 ta",
+        "4 ta",
+        "5 ta"
+      ],
+      "answer": 2,
+      "explanation": "Qismlar: kim mehnat qilsa; u izzat topadi; kim dangasa bo'lsa; u xor bo'ladi — har birida o'z egasi va kesimi bor, jami 4 ta.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bitta bosh gapga bir xil turdagi ergash gaplar uyushib kelgan?",
+      "options": [
+        "Havo ochildi, yo'llar qurib qoldi, biz safarga chiqdik.",
+        "Havo ochilgach, biz safarga chiqdik, lekin yo'llar hali loy edi.",
+        "Biz safarga chiqdik, chunki havo ochilgan edi.",
+        "Havo ochilsa, yo'llar qurisa, biz safarga chiqamiz."
+      ],
+      "answer": 3,
+      "explanation": "\"Havo ochilsa\" va \"yo'llar qurisa\" — ikkita shart ergash gap bo'lib, ikkalasi bir bosh gapga (biz safarga chiqamiz) bir xil munosabatda bog'langan, ya'ni qismlari uyushgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap aralash turdagi (ham teng, ham tobe bog'lanishli) murakkab qo'shma gap?",
+      "options": [
+        "Quyosh botgach, salqin tushdi va odamlar ko'chaga chiqishdi.",
+        "Quyosh botdi, salqin tushdi, odamlar asta-sekin ko'chaga chiqishdi.",
+        "Quyosh botgach, havo ancha salqin tortdi.",
+        "Quyosh botdi va kechki salqin tusha boshladi."
+      ],
+      "answer": 0,
+      "explanation": "\"Quyosh botgach\" ergash gap (tobe bog'lanish), \"salqin tushdi\" va \"odamlar chiqishdi\" esa \"va\" orqali teng bog'langan; vergullar bilan bog'langan uch qismli gapda esa faqat teng bog'lanish bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Agar ertaga havo yaxshi bo'lsa, biz tog'ga chiqamiz, chunki u yerdan butun vodiy ko'rinadi.\" Gap qismlari qanday bog'langan?",
+      "options": [
+        "Bitta bosh gapga ikki xil ergash gap — shart va sabab ergash gaplar bog'langan.",
+        "Bosh gapga ikkita uyushiq shart ergash gap bir xil munosabatda bog'langan.",
+        "Uchta teng huquqli qism ohang yordamida bog'lovchisiz bog'langan.",
+        "Ikkinchi ergash gap birinchi ergash gapga tobe bo'lib, ketma-ket ergashgan."
+      ],
+      "answer": 0,
+      "explanation": "Bosh gap \"biz tog'ga chiqamiz\"; \"agar ... bo'lsa\" — shart, \"chunki ... ko'rinadi\" — sabab ergash gap. Ikkalasi ham bosh gapga bog'langan, lekin turlari har xil, shuning uchun uyushgan emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'quvchi \"Ukam kitob o'qidi, singlim rasm chizdi.\" gapini murakkab qo'shma gap deb aytdi. Uning xatosi nimada?",
+      "options": [
+        "Gapda bog'lovchi yo'q, murakkab qo'shma gap esa doimo faqat bog'lovchili bo'ladi.",
+        "Gapda ikkita predikativ qism bor, murakkab bo'lishi uchun kamida uchta kerak.",
+        "Gapda ergash gap yo'q, murakkab qo'shma gapda u albatta qatnashadi.",
+        "Gap qismlari vergul bilan emas, ikki nuqta bilan ajratilishi kerak edi."
+      ],
+      "answer": 1,
+      "explanation": "Murakkab qo'shma gap uch va undan ortiq predikativ qismdan tuziladi; bu gapda faqat ikki qism bor. Murakkab qo'shma gap bog'lovchisiz va faqat teng bog'lanishli ham bo'lishi mumkin.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Garchi havo sovuq bo'lsa ham, garchi yo'l uzoq bo'lsa ham, biz yo'lga chiqdik.\" Gapda qaysi turdagi ergash gaplar uyushib kelgan?",
+      "options": [
+        "shart ergash gaplar",
+        "sabab ergash gaplar",
+        "payt ergash gaplar",
+        "to'siqsiz ergash gaplar"
+      ],
+      "answer": 3,
+      "explanation": "\"Garchi ... -sa ham\" to'siqsiz ergash gapni shakllantiradi; ikki to'siqsiz ergash gap bir bosh gapga (biz yo'lga chiqdik) bir xil bog'langani uchun qismlari uyushgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap faqat teng bog'lanishli qismlardan tuzilgan murakkab qo'shma gap?",
+      "options": [
+        "Bahor kelgach, daraxtlar kurtak chiqardi, ammo tunlar hali sovuq edi.",
+        "Daraxtlar kurtak chiqardi, chunki bahor keldi, kunlar isidi.",
+        "Bahor keldi, daraxtlar kurtak chiqardi, ammo tunlar hali sovuq edi.",
+        "Bahor kelganda daraxtlar kurtak chiqara boshladi."
+      ],
+      "answer": 2,
+      "explanation": "Uch qism bog'lovchisiz va \"ammo\" zidlov bog'lovchisi orqali teng bog'langan. \"Bahor kelgach\" va \"chunki bahor keldi\" bo'lgan gaplarda ergash gap (tobe bog'lanish) bor, \"kelganda\" bilan tuzilgani esa ikki qismli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Men shuni angladimki, inson qancha ko'p o'qisa, uning dunyoqarashi shuncha kengayadi, lekin bilimni amalda qo'llamasa, undan foyda kam.\" Gapda nechta predikativ qism bor?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "5 ta",
+        "6 ta"
+      ],
+      "answer": 2,
+      "explanation": "Qismlar: men angladim; inson o'qisa; dunyoqarashi kengayadi; (inson) qo'llamasa; foyda kam — jami 5 ta. Ega tushirilgan \"qo'llamasa\" qismi ham alohida predikativ qism hisoblanadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kech kirdi, ko'chalar jimib qoldi\" gapiga qaysi qism qo'shilsa, aralash turdagi (teng va tobe bog'lanishli) murakkab qo'shma gap hosil bo'ladi?",
+      "options": [
+        "osmonda to'lin oy ko'rindi",
+        "va shamol ham butunlay tindi",
+        "ammo uzoqda it hurardi",
+        "chunki hamma uyiga qaytgan edi"
+      ],
+      "answer": 3,
+      "explanation": "\"Chunki ...\" sabab ergash gap bo'lib, tobe bog'lanish qo'shadi; mavjud ikki qism esa o'zaro teng bog'langan. Qolgan variantlar faqat teng bog'lanishli qism qo'shadi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

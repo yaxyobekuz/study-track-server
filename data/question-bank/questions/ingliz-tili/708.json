@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 708,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Music and film; Media habits; Compound nouns and adjectives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The ___ of the film, composed by Hans Zimmer, won several awards.",
+      "options": [
+        "screenplay",
+        "soundtrack",
+        "subtitle",
+        "trailer"
+      ],
+      "answer": 1,
+      "explanation": "Kompozitor yozgan film musiqasi — soundtrack.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The part of a song that is repeated several times, often after each verse, is the ___.",
+      "options": [
+        "lyrics",
+        "track",
+        "album",
+        "chorus"
+      ],
+      "answer": 3,
+      "explanation": "Har banddan keyin takrorlanadigan qism — chorus (naqarot).",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I watched the ___ online, and those two minutes made me want to see the whole film.",
+      "options": [
+        "trailer",
+        "sequel",
+        "cast",
+        "plot"
+      ],
+      "answer": 0,
+      "explanation": "Filmning qisqa reklama videosi — trailer.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I ___ the entire series in one weekend — all ten episodes!",
+      "options": [
+        "tuned in",
+        "switched off",
+        "binge-watched",
+        "zapped"
+      ],
+      "answer": 2,
+      "explanation": "Binge-watch — ko'p epizodni ketma-ket tomosha qilish.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "It was a ___ concert — I couldn't believe how amazing it was.",
+      "options": [
+        "mind-blown",
+        "blowing-mind",
+        "mind-blew",
+        "mind-blowing"
+      ],
+      "answer": 3,
+      "explanation": "Hayratlantiruvchi narsani tasvirlovchi qo'shma sifat: ot + -ing (mind-blowing).",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The film earned over a billion dollars at the ___ in its first month.",
+      "options": [
+        "box office",
+        "film set",
+        "front row",
+        "stage door"
+      ],
+      "answer": 0,
+      "explanation": "Box office — kassa, filmning sotuvdan tushumi.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A film which lasts two hours is a ___ film.",
+      "options": [
+        "two-hours",
+        "two-hour's",
+        "two-hour",
+        "two hours' long"
+      ],
+      "answer": 2,
+      "explanation": "Son + ot qo'shma sifatida ot birlikda bo'ladi: a two-hour film.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "She's a ___ singer — almost everyone knows her name.",
+      "options": [
+        "good-known",
+        "well-known",
+        "well-knowing",
+        "known-well"
+      ],
+      "answer": 1,
+      "explanation": "Qo'shma sifat: well + V3 (well-known).",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the sentence where the words are used correctly.",
+      "options": [
+        "The film has a brilliant cast, including three Oscar winners.",
+        "The director wrote the lyrics of the film's plot.",
+        "I read the subtitles of the song on the radio.",
+        "The sequel came out before the original film."
+      ],
+      "answer": 0,
+      "explanation": "Cast — filmdagi aktyorlar tarkibi; lyrics qo'shiqqa, subtitles ekranga tegishli, sequel asl filmdan keyin chiqadi.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I listen to a weekly ___ about science on my phone while I walk to school.",
+      "options": [
+        "headline",
+        "blockbuster",
+        "screen",
+        "podcast"
+      ],
+      "answer": 3,
+      "explanation": "Telefonda tinglanadigan muntazam audio dastur — podcast.",
+      "source": "Gateway B2, Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

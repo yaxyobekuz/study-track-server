@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 335,
+  "topicName": "ICT: Checking information on the Internet.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You find a website about the history of the telephone. Which detail is the BEST sign that the information is reliable?",
+      "options": [
+        "It has a lot of colourful photos and videos.",
+        "It names the author and lists its sources.",
+        "It has many adverts for new smartphones.",
+        "It is the first result in your search engine."
+      ],
+      "answer": 1,
+      "explanation": "Muallif va manbalar ko'rsatilgani ma'lumotni tekshirish imkonini beradi; rasm, reklama yoki qidiruvdagi o'rin ishonchlilikni bildirmaydi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A web page says: 'Last updated: 2009.' Why could this be a problem for a project about smartphones?",
+      "options": [
+        "The page is probably too long to read.",
+        "The author must be a famous scientist.",
+        "Old pages always contain adverts.",
+        "The information may be out of date."
+      ],
+      "answer": 3,
+      "explanation": "Smartfonlar tez o'zgaradi — 2009-yilgi ma'lumot eskirgan bo'lishi mumkin.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the best way to check a surprising fact you read on one website?",
+      "options": [
+        "Compare it with two or three other reliable sites.",
+        "Share it with friends to see if they like it.",
+        "Read the same page again more slowly.",
+        "Believe it if the page looks professional."
+      ],
+      "answer": 0,
+      "explanation": "Faktni bir nechta ishonchli manba bilan solishtirish — eng to'g'ri tekshirish usuli.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence from a website is an OPINION, not a fact?",
+      "options": [
+        "Alexander Graham Bell got a patent for the telephone in 1876.",
+        "The first email was sent in 1971.",
+        "The telephone is the most amazing invention ever.",
+        "Tim Berners-Lee invented the World Wide Web."
+      ],
+      "answer": 2,
+      "explanation": "'The most amazing' — shaxsiy baho (fikr); qolganlari tekshirsa bo'ladigan faktlar.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which website is probably written to SELL something rather than to inform?",
+      "options": [
+        "A university page about the history of computers",
+        "A museum page with dates of famous inventions",
+        "An encyclopedia article with a list of references",
+        "A page about a tablet with 'Buy now — 50% off!' buttons"
+      ],
+      "answer": 3,
+      "explanation": "'Buy now' tugmalari sahifaning maqsadi sotish ekanini ko'rsatadi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before you trust a website, check who the ____ is — the person or organisation that wrote it.",
+      "options": [
+        "author",
+        "reader",
+        "user",
+        "visitor"
+      ],
+      "answer": 0,
+      "explanation": "Matnni yozgan shaxs yoki tashkilot — author (muallif).",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two websites give different years for the same invention. Site A is a personal blog with no sources. Site B is a science museum website with references. What should you do?",
+      "options": [
+        "Use Site A's year because blogs are usually updated more often.",
+        "Write both years in your project and let the reader choose.",
+        "Use Site B's year, but check it in one more reliable source.",
+        "Choose the year that appears on more personal blogs."
+      ],
+      "answer": 2,
+      "explanation": "Manbali muzey sayti ishonchliroq, lekin baribir yana bir ishonchli manba bilan tasdiqlash kerak.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "On a site full of adverts, with no names or links, you read: 'Scientists say chocolate makes you clever!' Which question is the MOST useful to ask first?",
+      "options": [
+        "How many people have liked or shared this post?",
+        "Who are these scientists, and where is the research?",
+        "Is the design of the website modern and attractive?",
+        "Does the page load quickly on my phone?"
+      ],
+      "answer": 1,
+      "explanation": "Da'voning asl manbasini (kim, qayerda tadqiq qilgan) aniqlash — ishonchlilikni tekshirishning birinchi qadami.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which statement about checking information online is FALSE?",
+      "options": [
+        "If a lot of websites repeat a fact, it must be true.",
+        "A website's date helps you see if the information is current.",
+        "Comparing sources can help you find mistakes.",
+        "Knowing the author helps you judge reliability."
+      ],
+      "answer": 0,
+      "explanation": "Ko'p saytlar bir-biridan ko'chirgan bo'lishi mumkin — takrorlanish haqiqatni isbotlamaydi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Website: bestinventions4u.com. Author: unknown. Updated: 2011. It says: 'Women have never invented anything important.' No sources. What is the strongest reason NOT to use it?",
+      "options": [
+        "Its web address contains a number, which looks strange.",
+        "It is about inventions, and that topic is too general.",
+        "No author or sources, and its claim is easy to prove wrong.",
+        "It was written in English, not in your own language."
+      ],
+      "answer": 2,
+      "explanation": "Muallif/manba yo'q va da'vo noto'g'ri (masalan, Mary Anderson, Hedy Lamarr ixtirolari) — sayt ishonchsiz.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

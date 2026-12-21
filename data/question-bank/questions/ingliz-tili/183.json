@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 183,
+  "topicName": "Gapirish: Agreeing and disagreeing; Surprising facts.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: I think dolphins are really clever animals.\nB: ___ They're amazing!",
+      "options": [
+        "I don't agree.",
+        "I'm not sure.",
+        "No way.",
+        "I agree."
+      ],
+      "answer": 3,
+      "explanation": "B ning davomi (They're amazing!) qo'shilishni bildiradi — \"I agree.\"",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I don't like cold weather.\nB: Me ___. I prefer the summer.",
+      "options": [
+        "too",
+        "neither",
+        "so",
+        "also"
+      ],
+      "answer": 1,
+      "explanation": "Inkor gapga qo'shilganda \"Me neither\" ishlatiladi; \"Me too\" — tasdiq gapga.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Did you know a blue whale is the biggest animal in the world?\nB: ___",
+      "options": [
+        "Yes, please.",
+        "You're welcome.",
+        "Really? That's amazing!",
+        "Nice to meet you."
+      ],
+      "answer": 2,
+      "explanation": "Qiziq faktga hayrat bilan javob beriladi: \"Really? That's amazing!\" (ko'k kit haqiqatan eng katta hayvon).",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most polite way to disagree with a friend?",
+      "options": [
+        "I'm not sure about that.",
+        "That's a stupid idea.",
+        "You're wrong. Stop talking.",
+        "No. Bad idea."
+      ],
+      "answer": 0,
+      "explanation": "\"I'm not sure about that\" — muloyim rozi bo'lmaslik; qolganlari qo'pol.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Cats are better pets than dogs.\nB: I don't agree. ___",
+      "options": [
+        "Cats are the best pets of all.",
+        "Dogs are friendlier and more fun.",
+        "Yes, cats are much better.",
+        "I think the same as you."
+      ],
+      "answer": 1,
+      "explanation": "\"I don't agree\" dan keyin o'z fikrini sabab bilan aytish kerak — itlar haqida qarama-qarshi dalil.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression shows that you are SURPRISED?",
+      "options": [
+        "I see what you mean.",
+        "That's right.",
+        "I think so too.",
+        "I can't believe it!"
+      ],
+      "answer": 3,
+      "explanation": "\"I can't believe it!\" — hayratni bildiradi; qolganlari qo'shilish iboralari.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct sentence to tell a friend a surprising fact.",
+      "options": [
+        "The cheetah is the most fast animal on land.",
+        "The cheetah is faster animal on land.",
+        "The cheetah is the fastest animal on land.",
+        "The cheetah is the fastest animal in land."
+      ],
+      "answer": 2,
+      "explanation": "fast — fastest (most emas), \"the\" kerak va \"on land\" birikmasi to'g'ri.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Mount Everest is the highest mountain in the world.\nB: ___ It's 8,849 metres high.",
+      "options": [
+        "That's true.",
+        "I disagree.",
+        "I don't think so.",
+        "Me neither."
+      ],
+      "answer": 0,
+      "explanation": "B fakt bilan tasdiqlayapti, demak qo'shiladi: \"That's true.\"",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Have you ever heard that octopuses have three hearts?\nB: ___ That's incredible!",
+      "options": [
+        "No, I didn't.",
+        "Yes, I haven't.",
+        "No, I don't.",
+        "No, I haven't."
+      ],
+      "answer": 3,
+      "explanation": "\"Have you ever...?\" ga qisqa javob have bilan: \"No, I haven't.\" B hayron bo'lgani uchun avval eshitmagan.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Summer is the best season because it's hot.\nB: ___ but sometimes it's too hot for me.",
+      "options": [
+        "I totally disagree,",
+        "That's true,",
+        "Me neither,",
+        "No way,"
+      ],
+      "answer": 1,
+      "explanation": "B qisman qo'shiladi: avval rozi bo'lib (That's true), keyin \"but\" bilan e'tiroz qo'shadi.",
+      "source": "Gateway A1+ syllabus, Unit 9 (Mother nature) — Speaking: Agreeing and disagreeing"
+    }
+  ]
+}

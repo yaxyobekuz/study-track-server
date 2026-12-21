@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 765,
+  "topicName": "Lug'at: Body idioms and human interaction; Word formation – Noun suffixes; Similes; Ways of talking.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"You've been worried about the exam results all week. Why don't you talk to me and get it ______?\"",
+      "options": [
+        "out of your neck",
+        "under your thumb",
+        "off your chest",
+        "off your back"
+      ],
+      "answer": 2,
+      "explanation": "\"Get something off your chest\" — tashvishlantirayotgan narsani kimgadir aytib, yengil tortish degani.",
+      "source": "Gateway B2+ SB p.6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"Nobody else supported Tom's plan, but his manager ______ for him at the meeting, even though it could have damaged her own reputation.\"",
+      "options": [
+        "pulled his leg",
+        "gave him the cold shoulder",
+        "went behind his back",
+        "stuck her neck out"
+      ],
+      "answer": 3,
+      "explanation": "\"Stick your neck out for someone\" — kimgadir ishonib, o'zini xavf ostiga qo'yish; gapdagi \"damaged her own reputation\" shuni ko'rsatadi.",
+      "source": "Gateway B2+ SB p.6"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence uses a body idiom INCORRECTLY?",
+      "options": [
+        "Don't panic – I was only pulling your leg about the test.",
+        "He's completely under his girlfriend's back – she makes every decision for him.",
+        "Since our argument, Lisa has been giving me the cold shoulder.",
+        "My brother and I rarely see eye-to-eye about politics."
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri idioma \"be under someone's thumb\" (birovning nazoratida bo'lish); \"under someone's back\" degan ibora yo'q.",
+      "source": "Gateway B2+ SB p.6"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which pair of words BOTH form nouns with the suffix -ity?",
+      "options": [
+        "similar / popular",
+        "lonely / happy",
+        "intelligent / frequent",
+        "free / wise"
+      ],
+      "answer": 0,
+      "explanation": "similar → similarity, popular → popularity; lonely/happy -ness oladi (loneliness, happiness), intelligent/frequent -ence/-ency (intelligence, frequency), free/wise esa -dom (freedom, wisdom).",
+      "source": "Gateway B2+ SB p.9, p.136"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In which word does the suffix form a noun for a PERSON?",
+      "options": [
+        "appearance",
+        "freedom",
+        "importance",
+        "participant"
+      ],
+      "answer": 3,
+      "explanation": "-ant qo'shimchasi shaxs otini yasaydi (participant — ishtirokchi); -ance va -dom mavhum ot yasaydi.",
+      "source": "Gateway B2+ SB p.9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence with the correct word formed from COINCIDE.\n\"It was pure ______ that we both turned up at the party wearing exactly the same shirt.\"",
+      "options": [
+        "coincidence",
+        "coincidental",
+        "coincident",
+        "coinciding"
+      ],
+      "answer": 0,
+      "explanation": "\"Pure\" dan keyin ot kerak: coincide + -ence → coincidence (tasodif); coincidental va coincident sifat, coinciding esa fe'l shakli.",
+      "source": "Gateway B2+ SB p.9, p.136"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the simile that best completes the sentence.\n\"Even when the fire alarm went off in the middle of her exam, Maria stayed ______ and calmly finished her answers.\"",
+      "options": [
+        "as clear as mud",
+        "as strong as an ox",
+        "as cool as a cucumber",
+        "as easy as ABC"
+      ],
+      "answer": 2,
+      "explanation": "\"As cool as a cucumber\" — qiyin vaziyatda ham mutlaqo xotirjam degani.",
+      "source": "Gateway B2+ SB p.14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which simile actually means the OPPOSITE of what its adjective suggests?",
+      "options": [
+        "as light as a feather",
+        "as clear as mud",
+        "as solid as a rock",
+        "as quick as a flash"
+      ],
+      "answer": 1,
+      "explanation": "\"As clear as mud\" kinoya: loy tiniq emas, shuning uchun bu ibora \"umuman tushunarsiz\" degan ma'noni beradi.",
+      "source": "Gateway B2+ SB p.14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best verb to replace \"said\".\n\"'Please, Dad, can't I stay up a bit longer? Everyone else can!' the little boy said.\"",
+      "options": [
+        "whined",
+        "gasped",
+        "whispered",
+        "muttered"
+      ],
+      "answer": 0,
+      "explanation": "\"Whine\" — zerikarli, norozi ohangda yolvorib shikoyat qilish; bola iltimosi aynan shunday.",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the best verb to complete the sentence.\n\"'I suppose we'll just have to start all over again,' she ______ wearily, letting out a long, slow breath as she looked at the ruined model.\"",
+      "options": [
+        "gasped",
+        "shrieked",
+        "yelled",
+        "sighed"
+      ],
+      "answer": 3,
+      "explanation": "\"Sigh\" — charchoq yoki hafsala pir bo'lganda sekin, uzoq nafas chiqarib gapirish; gasp — to'satdan nafas olish, shriek va yell esa baland ovozda qichqirish.",
+      "source": "Gateway B2+ SB p.15"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 531,
+  "topicName": "Ch 17: Complex Numbers (i = sqrt(-1))",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is equal to (3 + 2i)(4 − i)? (Note: i = √−1)",
+      "options": [
+        "10 + 5i",
+        "14 + 5i",
+        "14 + 11i",
+        "12 − 2i"
+      ],
+      "answer": 1,
+      "explanation": "12 − 3i + 8i − 2i^2 = 12 + 5i + 2 = 14 + 5i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the value of i^47, where i = √−1?",
+      "options": [
+        "i",
+        "−1",
+        "1",
+        "−i"
+      ],
+      "answer": 3,
+      "explanation": "47 = 4·11 + 3, shuning uchun i^47 = i^3 = −i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is equal to (5 − 3i) − (−2 + 4i)?",
+      "options": [
+        "7 − 7i",
+        "3 + i",
+        "7 + i",
+        "3 − 7i"
+      ],
+      "answer": 0,
+      "explanation": "Haqiqiy: 5 − (−2) = 7; mavhum: −3 − 4 = −7. Natija 7 − 7i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following is equal to (2 + i)^2?",
+      "options": [
+        "5 + 4i",
+        "4 + 4i",
+        "3 + 4i",
+        "3 + 2i"
+      ],
+      "answer": 2,
+      "explanation": "4 + 4i + i^2 = 4 + 4i − 1 = 3 + 4i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the product (4 + 3i)(4 − 3i)?",
+      "options": [
+        "25",
+        "7",
+        "16 − 9i",
+        "7 + 24i"
+      ],
+      "answer": 0,
+      "explanation": "Qo'shma sonlar ko'paytmasi: 16 − 9i^2 = 16 + 9 = 25.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If (a + 2) + (b − 3)i = 5 + 4i, where a and b are real numbers, what is the value of a + b?",
+      "options": [
+        "4",
+        "8",
+        "10",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "a + 2 = 5 → a = 3; b − 3 = 4 → b = 7; a + b = 10.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the following is equal to (7 + i)/(1 − i)?",
+      "options": [
+        "4 + 3i",
+        "7 − i",
+        "3 + 3i",
+        "3 + 4i"
+      ],
+      "answer": 3,
+      "explanation": "Surat va maxrajni (1 + i) ga ko'paytiramiz: (7 + 7i + i + i^2)/2 = (6 + 8i)/2 = 3 + 4i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the value of i + i^2 + i^3 + ... + i^102?",
+      "options": [
+        "0",
+        "−1 + i",
+        "i",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "Har 4 ketma-ket daraja yig'indisi 0; dastlabki 100 ta had yig'indisi 0, qoladi i^101 + i^102 = i − 1.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the following is equal to (3 − 2i)^2 − (1 + i)(1 − i)?",
+      "options": [
+        "3 − 12i",
+        "7 − 12i",
+        "11 − 12i",
+        "3 − 6i"
+      ],
+      "answer": 0,
+      "explanation": "(3 − 2i)^2 = 9 − 12i − 4 = 5 − 12i; (1 + i)(1 − i) = 2; 5 − 12i − 2 = 3 − 12i.",
+      "source": "College Panda Math, Ch 17"
+    },
+    {
+      "difficulty": "hard",
+      "text": "For what real value of k is (2 + ki)(3 − i) a real number?",
+      "options": [
+        "−2/3",
+        "3/2",
+        "−6",
+        "2/3"
+      ],
+      "answer": 3,
+      "explanation": "Ko'paytma = (6 + k) + (3k − 2)i; haqiqiy bo'lishi uchun 3k − 2 = 0, k = 2/3.",
+      "source": "College Panda Math, Ch 17"
+    }
+  ]
+}

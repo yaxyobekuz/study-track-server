@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 830,
+  "topicName": "Yozish: A letter of complaint; Preparing a presentation. | Exam success: Formal letters of complaint.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n(formal letter) \"I believe that this measure would be ______ unpopular with students and parents alike.\"",
+      "options": [
+        "merely",
+        "numerous",
+        "majority",
+        "highly"
+      ],
+      "answer": 3,
+      "explanation": "Rasmiy uslubda \"very\" o'rniga \"highly\" ishlatiladi: highly unpopular.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which option is the MOST FORMAL way to complete the sentence?\n\"A ______ of students have complained about the new rule.\"",
+      "options": [
+        "lot",
+        "number",
+        "bunch",
+        "load"
+      ],
+      "answer": 1,
+      "explanation": "\"A number of\" — \"some\" ning rasmiy sinonimi; \"a lot/bunch/load of\" norasmiy.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most appropriate opening sentence for a formal letter of complaint to a cinema manager?",
+      "options": [
+        "Hi! Just wanted to tell you about the awful thing that happened at your cinema.",
+        "I'm writing 'cause your staff were really rude to me and my mates.",
+        "I am writing to complain about the treatment we received at your cinema.",
+        "Let me tell you a little story about what happened at your cinema."
+      ],
+      "answer": 2,
+      "explanation": "Shikoyat xati yozish sababini rasmiy ibora (\"I am writing to complain about ...\") bilan boshlanadi, qisqartma va so'zlashuv so'zlarisiz.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A formal letter of complaint begins \"Dear Mr Thompson,\". How should it end?",
+      "options": [
+        "Yours sincerely,",
+        "Yours faithfully,",
+        "Lots of love,",
+        "Cheers,"
+      ],
+      "answer": 0,
+      "explanation": "Qabul qiluvchining ismi bilan (Dear Mr/Mrs/Ms) boshlangan xat \"Yours sincerely\" bilan tugaydi; \"Yours faithfully\" — \"Dear Sir/Madam\" dan keyin.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is NOT appropriate in a formal letter of complaint?",
+      "options": [
+        "I should like to draw your attention to the behaviour of your manager.",
+        "The staff didn't bother to listen to us at all.",
+        "To make matters worse, we were asked to wait outside in the rain.",
+        "I would ask you to review your policy on young customers."
+      ],
+      "answer": 1,
+      "explanation": "Rasmiy xatda qisqartmalar (didn't) va norasmiy iboralar (didn't bother) ishlatilmaydi; qolgan gaplar Writing bank iboralari.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best option to complete the sentence.\n\"______ I agree that some young people can be noisy, the vast majority behave perfectly well.\"",
+      "options": [
+        "Despite",
+        "However",
+        "Although",
+        "In conclusion"
+      ],
+      "answer": 2,
+      "explanation": "\"Although\" + to'liq gap qarama-qarshilikni bildiradi; \"Despite\" dan keyin ot/gerund keladi, \"However\" gapni bunday bog'lamaydi.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the correct rewriting of \"This is just another way to control students.\" in a formal register?",
+      "options": [
+        "This is merely another means of controlling students.",
+        "This is merely another way for control students.",
+        "This is highly another way to control students.",
+        "This is just another means to controlling students."
+      ],
+      "answer": 0,
+      "explanation": "\"Just\" ning rasmiy sinonimi \"merely\"; \"means of + -ing\" grammatik to'g'ri; boshqa variantlarda grammatik yoki uslubiy xato bor.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You are planning a letter of complaint. Which paragraph order is the most logical?\nA – your reason for writing\nB – details of the main complaint\nC – a further problem (\"To make matters worse, ...\")\nD – what you want the reader to do",
+      "options": [
+        "B – A – D – C",
+        "A – C – D – B",
+        "D – B – C – A",
+        "A – B – C – D"
+      ],
+      "answer": 3,
+      "explanation": "Shikoyat xati: yozish sababi → asosiy shikoyat → qo'shimcha muammo → talab/taklif bilan yakun.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence best introduces a request for action in the final paragraph of a letter of complaint?",
+      "options": [
+        "To make matters worse, the manager threatened to call the police.",
+        "I am writing on behalf of a group of students.",
+        "Might I suggest that you apologise to the students involved?",
+        "Although I understand that the cinema was busy, ..."
+      ],
+      "answer": 2,
+      "explanation": "\"Might I suggest that you ...?\" — xat oxirida harakat talab qilish/taklif iborasi; boshqalari xat boshi yoki o'rtasiga xos.",
+      "source": "Gateway B2+ SB p.66–67"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your group is preparing a short slide presentation on three 'golden rules' of netiquette. Which plan is the most effective?",
+      "options": [
+        "Pick three rules, give an example of each, and let every member present.",
+        "Copy the whole article onto the slides so the audience can read everything.",
+        "Let one confident speaker present while the others just change the slides.",
+        "Write every rule in capital letters so the audience will notice them."
+      ],
+      "answer": 0,
+      "explanation": "Taqdimot rejasi: qoidalarni tanlash, misol bilan tasvirlash, har bir a'zo ishtirok etishi; katta harf netiketda \"baqirish\" hisoblanadi.",
+      "source": "Gateway B2+ SB p.66–67"
+    }
+  ]
+}

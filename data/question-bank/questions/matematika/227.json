@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 227,
+  "topicName": "Romb va uning xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Rombning diagonallari 10 va 24 ga teng. Uning perimetrini toping.",
+      "options": [
+        "68",
+        "48",
+        "52",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Diagonallar perpendikulyar va teng ikkiga bo'linadi: tomon √(25 + 144) = 13, P = 52.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning tomoni 8 ga, o'tkir burchagi 30° ga teng. Romb yuzini toping.",
+      "options": [
+        "64",
+        "32√3",
+        "16",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "S = a²·sinα = 64 · 1/2 = 32.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning diagonallari 12 va 16 ga teng. Uning balandligini toping.",
+      "options": [
+        "4,8",
+        "9,6",
+        "12",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "S = 12·16/2 = 96, tomon √(36 + 64) = 10, balandlik h = S/a = 9,6.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rombning perimetri 52 ga, diagonallari ayirmasi 14 ga teng. Romb yuzini toping.",
+      "options": [
+        "120",
+        "60",
+        "240",
+        "144"
+      ],
+      "answer": 0,
+      "explanation": "Tomon 13. Yarim diagonallar x va x + 7: x² + (x + 7)² = 169 ⇒ x = 5. Diagonallar 10 va 24, S = 120.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Romb tomonining diagonallar bilan hosil qilgan burchaklari 2 : 7 nisbatda. Rombning o'tmas burchagini toping.",
+      "options": [
+        "160°",
+        "126°",
+        "110°",
+        "140°"
+      ],
+      "answer": 3,
+      "explanation": "Diagonallar perpendikulyar: burchaklar yig'indisi 90°, ular 20° va 70°. Diagonal burchakni teng ikkiga bo'ladi: o'tmas burchak 2 · 70° = 140°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rombning o'tkir burchagi 60° ga, kichik diagonali 6 ga teng. Romb yuzini toping.",
+      "options": [
+        "36√3",
+        "36",
+        "18√3",
+        "9√3"
+      ],
+      "answer": 2,
+      "explanation": "Kichik diagonal teng tomonli uchburchak hosil qiladi, tomon 6. Katta diagonal 6√3, S = 6 · 6√3/2 = 18√3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD rombning o'tmas burchagi B uchidan AD tomonga BH balandlik tushirilgan, AH = 7, HD = 18. Romb yuzini toping.",
+      "options": [
+        "600",
+        "300",
+        "175",
+        "450"
+      ],
+      "answer": 0,
+      "explanation": "Tomon AD = AB = 25, BH = √(625 − 49) = 24, S = AD · BH = 25 · 24 = 600.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning diagonallaridan biri uning tomoniga teng. Rombning o'tmas burchagini toping.",
+      "options": [
+        "150°",
+        "120°",
+        "135°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "Bu diagonal rombni ikkita teng tomonli uchburchakka ajratadi, o'tkir burchak 60°, o'tmas burchak 120°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rombning balandligi 12 ga, kichik diagonali 15 ga teng. Romb yuzini toping.",
+      "options": [
+        "180",
+        "90",
+        "75",
+        "150"
+      ],
+      "answer": 3,
+      "explanation": "BH ⊥ AD, BD = 15 ⇒ HD = 9. AB = a, AH = a − 9: a² = (a − 9)² + 144 ⇒ a = 12,5. S = 12,5 · 12 = 150.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Rombning perimetri 24 ga, yuzi 18 ga teng. Rombning o'tkir burchagini toping.",
+      "options": [
+        "60°",
+        "45°",
+        "30°",
+        "15°"
+      ],
+      "answer": 2,
+      "explanation": "Tomon 6, S = a²·sinα ⇒ sinα = 18/36 = 1/2, α = 30°.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 755,
+  "topicName": "Critical thinking: Analysing news stories.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence states a FACT rather than an opinion?",
+      "options": [
+        "The bridge was closed for repairs on Monday.",
+        "The council's decision was ridiculous.",
+        "This is surely the town's worst problem ever.",
+        "Drivers deserve a much better service."
+      ],
+      "answer": 0,
+      "explanation": "Faktni tekshirish mumkin (ko'prik dushanba kuni yopilgan); qolganlarida baho beruvchi so'zlar bor.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The council's disastrous plan will cost £2 million.\" Which word shows the writer's opinion?",
+      "options": [
+        "council's",
+        "plan",
+        "disastrous",
+        "cost"
+      ],
+      "answer": 2,
+      "explanation": "'disastrous' — muallifning salbiy bahosi; qolgan so'zlar neytral ma'lumot.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Two newspapers report the same event: \"PROTESTERS BRING CITY TO STANDSTILL\" and \"THOUSANDS MARCH PEACEFULLY FOR CLEAN AIR\". What does this comparison show?",
+      "options": [
+        "One of the two headlines must be false.",
+        "One event can be presented negatively or positively.",
+        "Both newspapers support the protesters.",
+        "Both headlines use completely neutral, factual language."
+      ],
+      "answer": 1,
+      "explanation": "Birinchisi tartibsizlikka, ikkinchisi tinch maqsadga urg'u beradi — bitta voqea turlicha yoritilgan.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which source gives first-hand, verifiable information about the number of people injured in an accident?",
+      "options": [
+        "A comment by an anonymous social media user",
+        "A celebrity's post retelling a friend's story about it",
+        "A blog post written a year before the accident",
+        "A statement from the hospital that treated them"
+      ],
+      "answer": 3,
+      "explanation": "Jarohatlanganlarni davolagan shifoxona — bevosita va tekshiriladigan manba; qolganlari anonim yoki ikkinchi qo'l.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence uses neutral language rather than loaded language?",
+      "options": [
+        "The greedy company axed 200 jobs on Friday.",
+        "Heartless bosses threw 200 people out.",
+        "The company announced 200 job cuts on Friday.",
+        "The firm shamefully destroyed 200 careers."
+      ],
+      "answer": 2,
+      "explanation": "Neytral gapda baho beruvchi so'zlar (greedy, heartless, shamefully) yo'q.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which headline is designed mainly to get clicks rather than to inform?",
+      "options": [
+        "You won't believe what this boy found!",
+        "Flood warning issued for three regions",
+        "City council approves new cycle lanes",
+        "School exam results published today"
+      ],
+      "answer": 0,
+      "explanation": "Clickbait sarlavha ma'lumot bermaydi, faqat qiziqish uyg'otadi; qolganlarida aniq fakt bor.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An article says: \"Experts say the new app is dangerous.\" What key information is missing for a reader to judge this claim?",
+      "options": [
+        "how much the new app costs to download and install",
+        "how many words the whole article contains",
+        "which device the reporter used to write it",
+        "who the experts are and what evidence they have"
+      ],
+      "answer": 3,
+      "explanation": "Da'voni baholash uchun manba (qaysi mutaxassislar) va dalil kerak; qolganlari da'vo ishonchliligiga aloqasiz.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A headline says \"CRIME UP 100%!\", but the article shows that incidents rose from 2 to 4. What is the problem?",
+      "options": [
+        "The number of incidents has actually fallen.",
+        "The percentage sounds dramatic, but the numbers are tiny.",
+        "The percentage has been calculated completely incorrectly.",
+        "The headline gives the exact number of crimes."
+      ],
+      "answer": 1,
+      "explanation": "2 dan 4 ga — haqiqatan 100%, lekin real son juda kichik; foiz qo'rqituvchi taassurot uyg'otadi.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A news story about factory pollution quotes only the factory owner. What is the main weakness of the story?",
+      "options": [
+        "It contains far too many statistics.",
+        "It quotes too many different people.",
+        "It presents only one side of the story.",
+        "It was published in the business section."
+      ],
+      "answer": 2,
+      "explanation": "Faqat bitta manfaatdor tomon fikri berilgan — boshqa tomonlar (aholi, mutaxassislar) eshitilmagan.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"The man allegedly stole the paintings.\" What does 'allegedly' tell the reader?",
+      "options": [
+        "It has been claimed but not yet proven.",
+        "It has been proven in court.",
+        "The man has already admitted the whole crime.",
+        "The reporter saw the theft happen."
+      ],
+      "answer": 0,
+      "explanation": "'allegedly' — da'vo qilinmoqda, ammo hali isbotlanmagan.",
+      "source": "Gateway B2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

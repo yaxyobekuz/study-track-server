@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 159,
+  "topicName": "She'riy san'atlar I",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Yuzing oydek yorug'dir\" misrasidagi \"-dek\" qo'shimchasi tashbihning qaysi unsuri hisoblanadi?",
+      "options": [
+        "O'xshatilayotgan narsa (mushabbah)",
+        "O'xshatish vositasi (adoti tashbih)",
+        "O'xshatish asosi (vajhi shabah)",
+        "O'xshatilgan narsa (mushabbahun bih)"
+      ],
+      "answer": 1,
+      "explanation": "-dek, kabi, yanglig', singari — tashbih vositalari; yuz — mushabbah, oy — mushabbahun bih, yorug'lik — vajhi shabah.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qadding sarv kabi tik va baland\" misrasida o'xshatilgan narsa (mushabbahun bih) qaysi so'z?",
+      "options": [
+        "qadd",
+        "tik",
+        "sarv",
+        "kabi"
+      ],
+      "answer": 2,
+      "explanation": "Qadd (bo'y) sarvga o'xshatilmoqda: qadd — mushabbah, sarv — mushabbahun bih, \"kabi\" — vosita, \"tik\" — o'xshatish asosi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Istiora deb nimaga aytiladi?",
+      "options": [
+        "Ikki narsani \"kabi\", \"-dek\" vositalari bilan ochiq o'xshatish, ikkalasi ham tilga olinadi",
+        "Narsa yoki hodisaning belgisini aql bovar qilmaydigan darajada oshirib tasvirlash",
+        "So'zni o'z ma'nosiga teskari, piching yoki kesatiq ma'nosida qo'llash",
+        "O'xshashlik asosida bir narsa nomini boshqasiga ko'chirish; o'xshatilayotgan narsa tilga olinmaydi"
+      ],
+      "answer": 3,
+      "explanation": "Istiora — yashirin o'xshatish: yor o'rniga faqat \"oy\", \"sarv\" kabi o'xshatilgan narsa nomi qo'llanadi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misrada mubolag'a qo'llangan?",
+      "options": [
+        "Ko'z yoshim daryo bo'lib, olamni suv bosdi",
+        "Yuzing gul kabi nozik va latifdir",
+        "Bog'imga bugun bir oy kirib keldi",
+        "Bahor keldi, daraxtlar oppoq gulladi"
+      ],
+      "answer": 0,
+      "explanation": "Ko'z yoshining olamni suv bosishi — haddan tashqari oshirib tasvirlash, ya'ni mubolag'a.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ishga har kuni kechikib keladigan xodimga rahbar: \"Barakalla, siz-ku vaqtni juda qadrlaysiz!\" dedi. Bu gapda qaysi badiiy san'at qo'llangan?",
+      "options": [
+        "Kinoya",
+        "Tashbih",
+        "Istiora",
+        "Mubolag'a"
+      ],
+      "answer": 0,
+      "explanation": "Gap teskari, kesatiq ma'nosida aytilgan: maqtov shaklida tanqid ifodalangan — bu kinoya.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi misrada tashbih emas, istiora qo'llangan?",
+      "options": [
+        "Yuzing oy kabi tunni yoritur",
+        "Ko'zlaring yulduzdek charaqlar",
+        "Lablaring g'uncha yanglig' nozik",
+        "Kecha kulbamga bir oy mehmon bo'ldi"
+      ],
+      "answer": 3,
+      "explanation": "\"Oy\" deb yorning o'zi nazarda tutilgan, yor tilga olinmagan — istiora; qolganlarida ikkala tomon va vosita bor — tashbih.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Aqlan ham, amalda ham mumkin bo'lmagan mubolag'a turi qanday ataladi?",
+      "options": [
+        "Tablig'",
+        "G'uluv",
+        "Ig'roq",
+        "Kinoya"
+      ],
+      "answer": 1,
+      "explanation": "Tablig' — aqlan ham, amalda ham mumkin; ig'roq — aqlan mumkin, amalda emas; g'uluv — ikkalasida ham mumkin emas.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Faryodimdan butun mahalla uyg'ondi\" misrasidagi mubolag'a turini aniqlang.",
+      "options": [
+        "Tablig'",
+        "Ig'roq",
+        "G'uluv",
+        "Istiora"
+      ],
+      "answer": 0,
+      "explanation": "Faryoddan mahallaning uyg'onishi oshirilgan bo'lsa-da, hayotda ham mumkin — bu tablig'.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tashbih va istioraning farqi to'g'ri ko'rsatilgan javobni toping.",
+      "options": [
+        "Istiorada ikki tomon tilga olinadi; tashbihda faqat o'xshatilgan narsa nomi qoladi",
+        "Tashbihda narsa belgisi oshirib ko'rsatiladi; istiorada esa kamaytirib ko'rsatiladi",
+        "Tashbihda ikki tomon tilga olinadi; istiorada faqat o'xshatilgan narsa nomi qoladi",
+        "Tashbih faqat nasrda, istiora esa faqat she'riyatda qo'llanadigan san'atdir"
+      ],
+      "answer": 2,
+      "explanation": "Tashbihda mushabbah ham, mushabbahun bih ham bor; istiorada mushabbah tushib qoladi, faqat o'xshatilgan narsa qoladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Labing g'unchadek nozik, ko'zing — ikki yulduz, / Firoqingda ko'z yoshim to'ldirdi yetti dengiz\" baytida qaysi san'atlar qo'llangan?",
+      "options": [
+        "Istiora va kinoya",
+        "Tashbih va mubolag'a",
+        "Kinoya va mubolag'a",
+        "Istiora va tashbih"
+      ],
+      "answer": 1,
+      "explanation": "Lab — g'unchaga, ko'z — yulduzga o'xshatilgan, ikki tomon ham bor (tashbih); ko'z yoshi yetti dengizni to'ldirishi — mubolag'a.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

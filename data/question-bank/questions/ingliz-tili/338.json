@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 338,
+  "topicName": "Gapirish: A presentation; Inventions by women; Discussing useful inventions. | Exam success: Giving presentations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is the best way to START a presentation?",
+      "options": [
+        "Today I'm going to talk about Mary Anderson.",
+        "To sum up, Mary Anderson was very clever.",
+        "Thank you for listening to me today.",
+        "Another thing about Mary Anderson is that..."
+      ],
+      "answer": 0,
+      "explanation": "Taqdimot mavzuni e'lon qilish bilan boshlanadi: 'Today I'm going to talk about...'.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which phrase is best for the END of a presentation?",
+      "options": [
+        "First of all, let me tell you a little about who she was.",
+        "My presentation today is about inventions.",
+        "In conclusion, her invention made driving safer.",
+        "To begin with, she was born in 1866."
+      ],
+      "answer": 2,
+      "explanation": "'In conclusion' — xulosa iborasi, taqdimot oxirida ishlatiladi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"First of all, I'll tell you who Josephine Cochrane was. ____, I'll explain why her dishwasher was important.\"",
+      "options": [
+        "In conclusion",
+        "After that",
+        "For example",
+        "However"
+      ],
+      "answer": 1,
+      "explanation": "Ketma-ketlikni bildiruvchi 'After that' ikkinchi bosqichni ochadi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Which invention do you think is the most useful?\nB: ____ the washing machine, because it saves hours of work.",
+      "options": [
+        "I agree with you that",
+        "For instance, it",
+        "Thank you for",
+        "In my opinion, it's"
+      ],
+      "answer": 3,
+      "explanation": "Fikr bildirish iborasi — 'In my opinion, ...'.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: I think the smartphone is the most useful invention ever.\nB disagrees politely. What does B say?",
+      "options": [
+        "You're completely wrong about that, as always.",
+        "I see your point, but I think the fridge is more important.",
+        "That's a silly idea and I don't want to discuss it.",
+        "Yes, exactly — I totally agree with you."
+      ],
+      "answer": 1,
+      "explanation": "'I see your point, but...' — muloyim e'tiroz; oxirgisi rozilik, qolganlari qo'pol.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Women have invented many everyday things. ____, Josephine Cochrane invented the dishwasher.\"",
+      "options": [
+        "However",
+        "In conclusion",
+        "Because",
+        "For example"
+      ],
+      "answer": 3,
+      "explanation": "Umumiy fikrga misol keltirish — 'For example'.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best advice for giving a presentation in a speaking exam?",
+      "options": [
+        "Read every word from your paper as quickly as you can.",
+        "Speak very fast so that you finish before the time ends.",
+        "Look at the audience and use short notes, not a full script.",
+        "Never stop or pause, even when you lose your place."
+      ],
+      "answer": 2,
+      "explanation": "Auditoriyaga qarab, qisqa qaydlar bilan gapirish — taqdimotning asosiy imtihon maslahati.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which plan for a presentation about Hedy Lamarr is the best organised?",
+      "options": [
+        "Introduction → who she was → her invention → why it is useful today → conclusion",
+        "Conclusion → her invention → introduction → who she was → why it is useful",
+        "Her invention → conclusion → who she was → introduction → why it is useful",
+        "Why it is useful → introduction → conclusion → her invention → who she was"
+      ],
+      "answer": 0,
+      "explanation": "Taqdimot kirish bilan boshlanib, mantiqiy ketma-ketlikda xulosa bilan tugashi kerak.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: \"Margaret Knight invented a paper-bag machine. The machine was fast. It made flat-bottomed bags. Shops used the bags.\" How can the student improve this part of the presentation?",
+      "options": [
+        "Add even more short sentences with the same structure.",
+        "Join the short sentences with linking words like 'and' and 'because'.",
+        "Stop the presentation and start again from the beginning.",
+        "Remove the inventor's name so the audience can guess it."
+      ],
+      "answer": 1,
+      "explanation": "Bog'lovchilar (and, because, so) gaplarni ravon va tabiiy qiladi.",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "At the end of your talk, someone asks: \"Sorry, when did Josephine Cochrane get her patent?\" What is the best response?",
+      "options": [
+        "I'm sorry, but I don't answer any questions.",
+        "You weren't listening to my presentation.",
+        "Questions are not part of my presentation.",
+        "That's a good question — she got it in 1886."
+      ],
+      "answer": 3,
+      "explanation": "Savolni muloyim qabul qilib, aniq javob berish kerak (Cochrane patenti — 1886).",
+      "source": "Gateway A2, Unit 10 (mavzu nomi asosida)"
+    }
+  ]
+}

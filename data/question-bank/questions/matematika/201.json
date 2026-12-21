@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 201,
+  "topicName": "Uchburchakda burchaklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Uchburchak burchaklari 2 : 3 : 7 nisbatda. Eng katta burchakni toping.",
+      "options": [
+        "75°",
+        "105°",
+        "90°",
+        "120°"
+      ],
+      "answer": 1,
+      "explanation": "12 qism = 180°, 1 qism = 15°, eng kattasi 7·15° = 105°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning tashqi burchagi 120°, unga qo'shni bo'lmagan ichki burchaklardan biri 50°. Ikkinchisini toping.",
+      "options": [
+        "60°",
+        "50°",
+        "10°",
+        "70°"
+      ],
+      "answer": 3,
+      "explanation": "Tashqi burchak qo'shni bo'lmagan ikki ichki burchak yig'indisiga teng: 120° − 50° = 70°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Teng yonli uchburchakning uchidagi burchak 40°. Asosidagi tashqi burchakni toping.",
+      "options": [
+        "110°",
+        "70°",
+        "140°",
+        "100°"
+      ],
+      "answer": 0,
+      "explanation": "Asosdagi burchak (180° − 40°)/2 = 70°, unga qo'shni tashqi burchak 180° − 70° = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda ∠C = 64°. A va B burchaklarning bissektrisalari I nuqtada kesishadi. ∠AIB ni toping.",
+      "options": [
+        "116°",
+        "58°",
+        "122°",
+        "32°"
+      ],
+      "answer": 2,
+      "explanation": "∠AIB = 180° − (∠A + ∠B)/2 = 180° − (180° − 64°)/2 = 90° + 32° = 122°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Teng yonli uchburchakning asosidagi burchagi uchidagi burchakdan 2 marta katta. Uchidagi burchakni toping.",
+      "options": [
+        "36°",
+        "72°",
+        "45°",
+        "60°"
+      ],
+      "answer": 0,
+      "explanation": "Uchidagi burchak x bo'lsa, x + 2x + 2x = 180°, x = 36°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning ikkita uchidagi tashqi burchaklari 110° va 130°. Uchinchi uchidagi ichki burchakni toping.",
+      "options": [
+        "120°",
+        "70°",
+        "60°",
+        "50°"
+      ],
+      "answer": 2,
+      "explanation": "Har uchdan bittadan olingan tashqi burchaklar yig'indisi 360°: uchinchisi 120°, ichki burchak 180° − 120° = 60°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'tkir burchakli ABC uchburchakda ∠C = 70°, AA1 va BB1 balandliklar H nuqtada kesishadi. ∠AHB ni toping.",
+      "options": [
+        "70°",
+        "125°",
+        "140°",
+        "110°"
+      ],
+      "answer": 3,
+      "explanation": "Uchburchaklarda: ∠HAB = 90° − ∠B, ∠HBA = 90° − ∠A, shuning uchun ∠AHB = 180° − (90° − ∠B) − (90° − ∠A) = ∠A + ∠B = 180° − 70° = 110°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To'g'ri burchakli uchburchakning o'tkir burchaklari ayirmasi 20°. Katta o'tkir burchakni toping.",
+      "options": [
+        "35°",
+        "55°",
+        "100°",
+        "45°"
+      ],
+      "answer": 1,
+      "explanation": "O'tkir burchaklar yig'indisi 90°: (90° + 20°)/2 = 55°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda ∠B = 70°, ∠C = 40°. A uchidan o'tkazilgan bissektrisa va balandlik orasidagi burchakni toping.",
+      "options": [
+        "30°",
+        "15°",
+        "55°",
+        "20°"
+      ],
+      "answer": 1,
+      "explanation": "∠A = 70°; bissektrisa AB bilan 35°, balandlik AB bilan 90° − 70° = 20° hosil qiladi: 35° − 20° = 15° (= (∠B − ∠C)/2).",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Uchburchak burchaklari arifmetik progressiya tashkil etadi, eng kichigi 25°. Eng katta burchakni toping.",
+      "options": [
+        "95°",
+        "60°",
+        "85°",
+        "100°"
+      ],
+      "answer": 0,
+      "explanation": "O'rta burchak 180°/3 = 60°, ayirma 35°, eng kattasi 60° + 35° = 95°.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

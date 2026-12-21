@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 516,
+  "topicName": "2-Chorak Panda Math & Meltzer Review",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What is the sum of all solutions to the equation |2x − 5| = 9?",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "2x − 5 = 9 ⇒ x = 7; 2x − 5 = −9 ⇒ x = −2; yig'indi 5.",
+      "source": "College Panda Math, Ch 9"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The new training program aims to improve employees' communication skills, ______ their confidence, and reduce workplace conflicts.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "boosting",
+        "boost",
+        "to be boosting",
+        "the boosting of"
+      ],
+      "answer": 1,
+      "explanation": "Parallellik: improve ..., boost ..., reduce ... — hammasi bir xil fe'l shaklida.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If r and s are the solutions of 2x^2 − 6x − 9 = 0, what is the value of r + s + rs?",
+      "options": [
+        "15/2",
+        "−15",
+        "−3/2",
+        "3/2"
+      ],
+      "answer": 2,
+      "explanation": "Viet: r + s = 6/2 = 3, rs = −9/2; 3 − 9/2 = −3/2.",
+      "source": "College Panda Math, Ch 10"
+    },
+    {
+      "difficulty": "medium",
+      "text": "By the time the rescue team arrived, the hikers ______ for nearly two days without food.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have been waiting",
+        "are waiting",
+        "will have waited",
+        "had been waiting"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi voqeadan (arrived) oldin davom etgan harakat — past perfect continuous.",
+      "source": "Erica Meltzer Verbal, Ch 11"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The experimental drug performed well in laboratory tests. ______, it failed to show any benefit in a large clinical trial, and its development was halted.\n\nWhich choice completes the text with the most logical transition?",
+      "options": [
+        "Therefore",
+        "Similarly",
+        "However",
+        "For example"
+      ],
+      "answer": 2,
+      "explanation": "Laboratoriyadagi muvaffaqiyat va klinik muvaffaqiyatsizlik zid — However.",
+      "source": "Erica Meltzer Verbal, Ch 12"
+    },
+    {
+      "difficulty": "medium",
+      "text": "For what value of c does the equation x^2 + 6x + c = 0 have exactly one real solution?",
+      "options": [
+        "9",
+        "36",
+        "3",
+        "−9"
+      ],
+      "answer": 0,
+      "explanation": "Diskriminant 36 − 4c = 0 ⇒ c = 9.",
+      "source": "College Panda Math, Ch 11"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The graph of y = 2x^2 − 12x + 10 has its vertex at (h, k). What is the value of h + k?",
+      "options": [
+        "4",
+        "−11",
+        "1",
+        "−5"
+      ],
+      "answer": 3,
+      "explanation": "y = 2(x − 3)^2 − 8: h = 3, k = −8, h + k = −5.",
+      "source": "College Panda Math, Ch 12"
+    },
+    {
+      "difficulty": "hard",
+      "text": "If x + 2 is a factor of p(x) = x^3 − 2x^2 + ax + 6, what is the value of a?",
+      "options": [
+        "5",
+        "−5",
+        "−1",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "p(−2) = −8 − 8 − 2a + 6 = −10 − 2a = 0 ⇒ a = −5.",
+      "source": "College Panda Math, Ch 13"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Researchers found that the average lifespan of wild parrots is considerably shorter than ______ kept in well-managed sanctuaries.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "those of parrots",
+        "parrots",
+        "that of parrots",
+        "parrots are"
+      ],
+      "answer": 2,
+      "explanation": "Umr davomiyligi umr davomiyligi bilan solishtiriladi (birlik): \"that of parrots\"; \"parrots\" — noto'g'ri taqqoslash.",
+      "source": "Erica Meltzer Verbal, Ch 10"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While researching a topic, a student has taken the following notes:\n• The Registan is a public square in Samarkand, Uzbekistan.\n• It is framed by three madrasas.\n• The Ulugh Beg Madrasa was completed in 1420.\n• The Tilya-Kori Madrasa was completed in 1660.\n\nThe student wants to emphasize the time span over which the Registan's madrasas were built. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "The Registan, a public square in Samarkand, is framed by three large madrasas.",
+        "The Registan's madrasas went up over more than two centuries, from the Ulugh Beg (1420) to the Tilya-Kori (1660).",
+        "The Ulugh Beg Madrasa, completed in 1420, is one of three madrasas on the Registan.",
+        "The Tilya-Kori Madrasa on the Registan in Samarkand was completed in 1660."
+      ],
+      "answer": 1,
+      "explanation": "Vaqt oralig'ini ko'rsatish uchun ikki sana birga kerak: 1420 dan 1660 gacha — 240 yil.",
+      "source": "Erica Meltzer Verbal, Ch 13"
+    }
+  ]
+}

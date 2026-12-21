@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 572,
+  "topicName": "Grammatika: Non-defining relative clauses. | Exam success: Cloze.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"Usain Bolt, ___ won eight Olympic gold medals, retired in 2017.\"",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whose"
+      ],
+      "answer": 1,
+      "explanation": "Non-defining gapda odam uchun 'who'; vergulli gapda 'that' ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Wimbledon, ___ is the oldest tennis tournament in the world, takes place in London.\"",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "where"
+      ],
+      "answer": 2,
+      "explanation": "Narsa/tadbir haqida non-defining gap — which; 'that' vergul bilan ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is punctuated correctly?",
+      "options": [
+        "My best friend who lives in Bukhara, plays volleyball.",
+        "My best friend, who lives in Bukhara plays volleyball.",
+        "My best friend, that lives in Bukhara, plays volleyball.",
+        "My best friend, who lives in Bukhara, plays volleyball."
+      ],
+      "answer": 3,
+      "explanation": "Qo'shimcha ma'lumot ikki tomondan vergul bilan ajratiladi va 'that' ishlatilmaydi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Our coach, ___ car is bright red, always arrives early.\"",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": "Egalik (murabbiyning mashinasi) — whose.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We visited Barcelona, ___ we watched a football match.\"",
+      "options": [
+        "which",
+        "where",
+        "that",
+        "when"
+      ],
+      "answer": 1,
+      "explanation": "Joy haqida qo'shimcha ma'lumot, predlogsiz — where.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which sentence is the relative clause NON-defining?",
+      "options": [
+        "The girl who sits next to me is a runner.",
+        "The shoes that I bought are too small.",
+        "My mother, who is a nurse, loves tennis.",
+        "The place where we train is near here."
+      ],
+      "answer": 2,
+      "explanation": "Vergul bilan ajratilgan, qo'shimcha ma'lumot beruvchi gap — non-defining.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Our team lost the final, ___ made everyone very sad.\"",
+      "options": [
+        "what",
+        "that",
+        "who",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "Butun oldingi gapga ishora qiluvchi non-defining olmosh — which.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Compare: (A) \"My brother who lives in London is a footballer.\" (B) \"My brother, who lives in London, is a footballer.\" Which statement is true?",
+      "options": [
+        "A suggests that I have more than one brother.",
+        "Both A and B show that I have only one brother.",
+        "B suggests that I have several brothers.",
+        "A and B have exactly the same meaning."
+      ],
+      "answer": 0,
+      "explanation": "Vergulsiz (defining) gap qaysi aka ekanini aniqlaydi — demak, bir nechta aka bor; vergulli gap qo'shimcha ma'lumot.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Cloze task: \"Rugby, ___ started at a school in England, is now played all over the world.\" Which word fits the gap?",
+      "options": [
+        "it",
+        "which",
+        "that",
+        "what"
+      ],
+      "answer": 1,
+      "explanation": "Vergullar orasida non-defining gap — which; 'that' va 'what' bu yerda xato, 'it' gapni buzadi.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam success: Cloze. In an open cloze task (no options given), what should you do first?",
+      "options": [
+        "Fill in the gaps in order without reading the rest of the text.",
+        "Write the same common word in every gap you are unsure about.",
+        "Read the whole text quickly to understand its general meaning.",
+        "Look only at the single word just before each of the gaps."
+      ],
+      "answer": 2,
+      "explanation": "Avval matnni to'liq o'qib, umumiy ma'noni tushunish kerak; keyin har bo'sh joy uchun so'z turini aniqlash.",
+      "source": "Gateway B1+, Unit 7 Grammar (mavzu nomi asosida)"
+    }
+  ]
+}

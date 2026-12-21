@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 7,
+  "topicName": "Bo'linuvchanlik. Sonning natural bo'luvchilar soni va yig'indisi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "360 sonining natural bo'luvchilari nechta?",
+      "options": [
+        "24",
+        "18",
+        "20",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "360 = 2^3·3^2·5, bo'luvchilar soni (3+1)(2+1)(1+1) = 24.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "72 sonining barcha natural bo'luvchilari yig'indisini toping.",
+      "options": [
+        "123",
+        "180",
+        "195",
+        "168"
+      ],
+      "answer": 2,
+      "explanation": "72 = 2^3·3^2, yig'indi (1+2+4+8)(1+3+9) = 15·13 = 195.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "n = 2^k·3^2 sonining natural bo'luvchilari soni 24 ta. k ni toping.",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Bo'luvchilar soni (k+1)(2+1) = 24 ⇒ k + 1 = 8 ⇒ k = 7.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "180 sonining nechta natural bo'luvchisi juft son?",
+      "options": [
+        "18",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "180 = 2^2·3^2·5. Juft bo'luvchida 2 ning darajasi 1 yoki 2: 2·3·2 = 12 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "100 dan kichik nechta natural sonning aynan 3 ta natural bo'luvchisi bor?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Aynan 3 ta bo'luvchi faqat tub sonning kvadratida bo'ladi: 4, 9, 25, 49 — 4 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "1 dan 50 gacha bo'lgan natural sonlardan nechtasining natural bo'luvchilari soni toq?",
+      "options": [
+        "7",
+        "6",
+        "25",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Bo'luvchilar soni faqat to'liq kvadratlarda toq bo'ladi: 1, 4, 9, 16, 25, 36, 49 — 7 ta.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Natural bo'luvchilari soni aynan 12 ta bo'lgan eng kichik natural sonni toping.",
+      "options": [
+        "72",
+        "48",
+        "96",
+        "60"
+      ],
+      "answer": 3,
+      "explanation": "12 = 3·2·2 ko'rinishda eng kichik son 2^2·3·5 = 60; 2^3·3^2 = 72 va 2^5·3 = 96 kattaroq; 48 = 2^4·3 ning esa 10 ta bo'luvchisi bor.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "600 sonining nechta natural bo'luvchisi 10 ga karrali?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "600 = 2^3·3·5^2 = 10·60, 10 ga karrali bo'luvchilar soni 60 ning bo'luvchilari soniga teng: 60 = 2^2·3·5 ⇒ 3·2·2 = 12.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ketma-ket kelgan har qanday to'rtta natural sonning ko'paytmasi doimo bo'linadigan eng katta natural sonni toping.",
+      "options": [
+        "24",
+        "12",
+        "48",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "To'rtta ketma-ket sonning biri 4 ga, yana biri 2 ga, kamida bittasi 3 ga bo'linadi ⇒ ko'paytma 8·3 = 24 ga bo'linadi. 1·2·3·4 = 24 bo'lgani uchun kattaroq son bo'lolmaydi.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "3600 sonining nechta natural bo'luvchisi to'liq kvadrat?",
+      "options": [
+        "9",
+        "45",
+        "12",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "3600 = 2^4·3^2·5^2. Kvadrat bo'luvchida darajalar juft: 2 uchun 0, 2, 4 (3 xil), 3 va 5 uchun 0, 2 (2 xildan). 3·2·2 = 12.",
+      "source": "IDC 1"
+    }
+  ]
+}

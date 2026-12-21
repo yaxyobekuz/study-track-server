@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 73,
+  "topicName": "Gapirish: Personal questions – 1; Your favourite hobby. | Exam success: Spelling.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The examiner asks: \"Where are you from?\" Choose the best answer.",
+      "options": [
+        "I'm Samarkand, in Uzbekistan.",
+        "I from Samarkand, in Uzbekistan.",
+        "I'm from Samarkand, in Uzbekistan.",
+        "Yes, I'm from Uzbekistan."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri shakl: I'm from + joy. Where savoliga 'Yes' bilan javob berilmaydi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The examiner asks: \"How do you spell your surname?\" Choose the best answer.",
+      "options": [
+        "It's K-A-R-I-M-O-V.",
+        "It's Karimov, yes.",
+        "I spell it very good.",
+        "My surname is spelling Karimov."
+      ],
+      "answer": 0,
+      "explanation": "Spell - harflab aytish; javob harfma-harf bo'lishi kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A student spells J-A-M-E-S. Which letter is pronounced /dʒeɪ/?",
+      "options": [
+        "G",
+        "Y",
+        "H",
+        "J"
+      ],
+      "answer": 3,
+      "explanation": "J - /dʒeɪ/; G - /dʒiː/, Y - /waɪ/, H - /eɪtʃ/.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The examiner asks: \"What's your favourite hobby?\" Choose the best answer.",
+      "options": [
+        "Yes, I have got a hobby.",
+        "I love photography. I take photos at weekends.",
+        "My hobby are football and chess.",
+        "Is football, I think."
+      ],
+      "answer": 1,
+      "explanation": "Savolga aniq javob + qo'shimcha ma'lumot - eng yaxshi javob; qolganlarida grammatik xato yoki savolga mos emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you spell the name 'Anna' in English?",
+      "options": [
+        "A, N, A",
+        "double A, N, N",
+        "A, N, N, A, A",
+        "A, double N, A"
+      ],
+      "answer": 3,
+      "explanation": "Ketma-ket ikki bir xil harf - 'double N' deb aytiladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the correct question to ask about someone's age?",
+      "options": [
+        "How many years have you?",
+        "How old are you?",
+        "What age you are?",
+        "How old you are?"
+      ],
+      "answer": 1,
+      "explanation": "Yosh so'ralganda: How old are you? (fe'l egadan oldin).",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The examiner asks: \"Have you got any brothers or sisters?\" Which answer is best in a speaking exam?",
+      "options": [
+        "Yes.",
+        "Yes, I have got.",
+        "Yes, I've got one sister. She's ten.",
+        "Yes, I've got sister."
+      ],
+      "answer": 2,
+      "explanation": "Imtihonda qisqa 'Yes' yetarli emas; qisqa javobda 'got' yo'q, 'sister' oldida 'a/one' kerak.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which two letters have the same vowel sound?",
+      "options": [
+        "B and V",
+        "A and E",
+        "I and E",
+        "U and O"
+      ],
+      "answer": 0,
+      "explanation": "B /biː/ va V /viː/ - ikkalasida /iː/; A /eɪ/, E /iː/, I /aɪ/, U /juː/, O /əʊ/.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The examiner spells a name: \"W-I-double L-I-A-M\". Which name is it?",
+      "options": [
+        "Wiliam",
+        "William",
+        "Willam",
+        "Williem"
+      ],
+      "answer": 1,
+      "explanation": "Double L = ikkita L ketma-ket: W-I-L-L-I-A-M = William.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: \"What do you do in your free time?\" B: \"I play chess. ___\" Which phrase keeps the conversation going?",
+      "options": [
+        "Goodbye.",
+        "Yes, I do.",
+        "I'm thirteen.",
+        "What about you?"
+      ],
+      "answer": 3,
+      "explanation": "'What about you?' suhbatdoshga savolni qaytaradi va suhbatni davom ettiradi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 1"
+    }
+  ]
+}

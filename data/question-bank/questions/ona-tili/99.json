@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 99,
+  "topicName": "Zidlov va ayruv bog'lovchili",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap zidlov bog'lovchili qo'shma gap?",
+      "options": [
+        "Havo sovuq edi, lekin bolalar tashqarida o'ynashdi.",
+        "Havo sovuq edi va bolalar uyda o'tirishdi.",
+        "Yo sen kelasan, yo men boraman.",
+        "Bolalar o'ynashdi, lekin charchashmadi."
+      ],
+      "answer": 0,
+      "explanation": "Ikki predikativ qism \"lekin\" bilan bog'lanib, zid mazmun ifodalagan; oxirgi variant uyushiq kesimli oddiy gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Men uni chaqirdim ammo u eshitmadi.",
+        "Men uni chaqirdim, ammo u eshitmadi.",
+        "Men uni chaqirdim ammo, u eshitmadi.",
+        "Men, uni chaqirdim ammo u eshitmadi."
+      ],
+      "answer": 1,
+      "explanation": "Zidlov bog'lovchisi (ammo, lekin, biroq) dan oldin vergul qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ayruv bog'lovchilari qaysi qatorda berilgan?",
+      "options": [
+        "lekin, ammo, biroq",
+        "va, hamda, ham",
+        "yoki, yo, goh ... goh",
+        "chunki, agar, garchi"
+      ],
+      "answer": 2,
+      "explanation": "\"yoki, yo, goh ... goh\" — voqealardan birini ajratish, navbatlashishni bildiruvchi ayruv bog'lovchilari.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap to'g'ri yozilgan?",
+      "options": [
+        "Goh yomg'ir yog'adi goh quyosh chiqadi.",
+        "Goh, yomg'ir yog'adi, goh quyosh chiqadi.",
+        "Goh yomg'ir yog'adi, goh quyosh chiqadi.",
+        "Goh yomg'ir yog'adi, goh, quyosh chiqadi."
+      ],
+      "answer": 2,
+      "explanation": "Takroriy ayruv bog'lovchisida vergul ikkinchi \"goh\" dan oldin qo'yiladi, bog'lovchidan keyin qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Yo sen u yerga borasan, yo u bu yerga keladi.\" gapida qismlar orasida qanday munosabat bor?",
+      "options": [
+        "Ikki voqeaning bir-biriga zid qo'yilishi, qarshiligi",
+        "Ikki voqeadan birining amalga oshishi (tanlov)",
+        "Payt ketma-ketligi",
+        "Sabab va natija"
+      ],
+      "answer": 1,
+      "explanation": "\"yo ... yo\" ayruv bog'lovchisi ikki voqeadan faqat biri yuz berishini bildiradi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap zidlov bog'lovchili qo'shma gap EMAS?",
+      "options": [
+        "Ukam ko'p o'qidi, ammo akam o'qimadi.",
+        "Kun issiq edi, biroq dengiz suvi sovuq edi.",
+        "U ko'p o'qidi, ammo imtihondan o'ta olmadi.",
+        "Biz kutdik, lekin mehmonlar kelmadi."
+      ],
+      "answer": 2,
+      "explanation": "Bu gapda bitta ega (\"u\") ga ikki kesim bog'langan — zidlov bog'lovchili uyushiq kesimli oddiy gap.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kitob qiziqarli edi, ammo uning hajmi juda katta edi.\" gapidagi \"ammo\" o'rnida ma'noni o'zgartirmay qaysi bog'lovchini qo'llash mumkin?",
+      "options": [
+        "yoki",
+        "hamda",
+        "goh",
+        "biroq"
+      ],
+      "answer": 3,
+      "explanation": "\"ammo\" va \"biroq\" — ma'nodosh zidlov bog'lovchilari.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ayruv bog'lovchisi ikki gapni (predikativ qismni) bog'lagan?",
+      "options": [
+        "Ertaga yoki men kelaman, yoki akam keladi.",
+        "Ertaga men yoki akam kelamiz.",
+        "Ertaga men kelaman, lekin akam kelmaydi.",
+        "Ertaga men kelaman va akam ham albatta keladi."
+      ],
+      "answer": 0,
+      "explanation": "\"Ertaga yoki men kelaman, yoki akam keladi\" gapida har qismning o'z egasi va kesimi bor; \"Ertaga men yoki akam kelamiz\" gapida \"yoki\" uyushiq egalarni bog'lagan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tinish belgisi XATO qo'yilgan?",
+      "options": [
+        "Dam kun yorishadi, dam qorayadi.",
+        "Men qo'ng'iroq qildim, biroq hech kim javob bermadi.",
+        "Yo sen ayt, yo men aytaman.",
+        "Darsga bordim lekin, ustoz kelmagan ekan."
+      ],
+      "answer": 3,
+      "explanation": "Vergul zidlov bog'lovchisidan keyin emas, oldin qo'yilishi kerak: \"Darsga bordim, lekin ...\".",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Dam shamol esadi, dam yomg'ir savalaydi.\" gapida qismlar orasida qanday munosabat bor?",
+      "options": [
+        "Voqealarning bir-biriga zidligi",
+        "Voqealarning navbatma-navbat almashinuvi",
+        "Birinchi voqea ikkinchisiga sabab bo'lishi",
+        "Bir voqeaning ikkinchisini izohlashi"
+      ],
+      "answer": 1,
+      "explanation": "Takroriy \"dam ... dam\" ayruv bog'lovchisi voqealarning navbatlashib turishini bildiradi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

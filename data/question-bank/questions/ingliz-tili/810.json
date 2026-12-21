@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 810,
+  "topicName": "Grammatika: Mixed conditionals. | Exam success: Sentence transformations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"If she hadn't stayed up watching films until 3 a.m., she ______ so exhausted in class right now.\"",
+      "options": [
+        "wouldn't have been",
+        "wouldn't be",
+        "won't be",
+        "isn't"
+      ],
+      "answer": 1,
+      "explanation": "Mixed conditional: o'tmishdagi xayoliy shart (past perfect) + hozirgi natija (would + infinitive).",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"I'm terrified of flying. If I ______ afraid of planes, I would have gone to Australia with my friends last summer.\"",
+      "options": [
+        "am not",
+        "won't be",
+        "weren't",
+        "wouldn't be"
+      ],
+      "answer": 2,
+      "explanation": "Hozirgi doimiy holat (qo'rqish) — past simple shart; o'tmishdagi natija — would have + V3.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"If we hadn't destroyed their habitats, these animals wouldn't be endangered now.\" What does this sentence describe?",
+      "options": [
+        "An imaginary present situation and its past consequence",
+        "A real possibility in the future and its result",
+        "A general truth that is always true",
+        "An imaginary past situation and its present consequence"
+      ],
+      "answer": 3,
+      "explanation": "Shart qismi past perfect (o'tmish), natija qismi would + infinitive + now (hozir).",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"If Tom spoke Spanish, he ______ the job in Madrid last month.\"",
+      "options": [
+        "would have got",
+        "would get",
+        "will get",
+        "had got"
+      ],
+      "answer": 0,
+      "explanation": "Hozirgi xayoliy holat (spoke) + o'tmishdagi natija (last month) → would have + V3.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct rewrite of: \"I didn't study medicine, so I'm not a doctor now.\"",
+      "options": [
+        "If I studied medicine, I would have been a doctor now.",
+        "If I had studied medicine, I would have been a doctor now.",
+        "If I had studied medicine, I would be a doctor now.",
+        "If I didn't study medicine, I wouldn't be a doctor now."
+      ],
+      "answer": 2,
+      "explanation": "O'tmishdagi sabab → past perfect; hozirgi natija (now) → would + be.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the second sentence so that it has a similar meaning to the first.\n\"He worked all night, so he is very tired today.\" (NOT)\n\"If he ______ all night, he wouldn't be so tired today.\"",
+      "options": [
+        "did not work",
+        "would not work",
+        "has not worked",
+        "had not worked"
+      ],
+      "answer": 3,
+      "explanation": "O'tmishdagi harakat inkori past perfect bilan beriladi: had not worked; natija hozirgi — wouldn't be.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Key word transformation (use 3–6 words, don't change the word given).\n\"What a shame I didn't bring my camera!\" (WISH)\n\"I ______ my camera.\"",
+      "options": [
+        "wish I had brought",
+        "wish I brought",
+        "wish I would bring",
+        "wished I had bring"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi afsus: wish + past perfect; berilgan so'z o'zgartirilmagan va ma'no saqlangan.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which rewrite keeps the meaning of: \"I'm not rich, so I didn't buy that sports car.\"?",
+      "options": [
+        "If I were rich, I would buy that sports car.",
+        "If I were rich, I would have bought that sports car.",
+        "If I weren't rich, I wouldn't have bought that sports car.",
+        "If I had been rich, I would be buying that sports car."
+      ],
+      "answer": 1,
+      "explanation": "Hozirgi doimiy holat (not rich) → were; o'tmishdagi natija (didn't buy) → would have bought. Boshqalari vaqt yoki ma'noni o'zgartiradi.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "If he had taken his medicine, he would feel better now.",
+        "If I didn't have an exam tomorrow, I would have gone to the concert last night.",
+        "If you had listened to me, we wouldn't be lost now.",
+        "If she wasn't so shy, she would speak to him at the party last week."
+      ],
+      "answer": 3,
+      "explanation": "\"Last week\" — o'tmishdagi natija, shuning uchun \"would have spoken\" bo'lishi kerak.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Anna is allergic to cats. Her friend has three cats, so Anna didn't visit her last weekend. Which sentence describes this situation correctly?",
+      "options": [
+        "If Anna hadn't been allergic to cats, she would visit her friend.",
+        "If Anna isn't allergic to cats, she will visit her friend.",
+        "If Anna weren't allergic to cats, she would have visited her friend.",
+        "If Anna were allergic to cats, she wouldn't have visited her friend."
+      ],
+      "answer": 2,
+      "explanation": "Allergiya — hozirgi doimiy holat (weren't), tashrif — o'tmishdagi natija (would have visited). Oxirgi variant real holatni xayoliy qilib ko'rsatadi.",
+      "source": "Gateway B2+ SB p.50, p.54"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 59,
+  "topicName": "Mayl shakllari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda fe'l buyruq maylida qo'llangan?",
+      "options": [
+        "Darsga o'z vaqtida kelsang, yaxshi.",
+        "Darsga o'z vaqtida kel!",
+        "Darsga o'z vaqtida kelding.",
+        "Darsga o'z vaqtida kelaman."
+      ],
+      "answer": 1,
+      "explanation": "'Kel!' — buyruq(-istak) maylining II shaxs birlik shakli, harakatni bajarishga undaydi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda shart mayli shakli bor?",
+      "options": [
+        "Vaqt topsam, albatta kelaman.",
+        "Vaqt topdim va keldim.",
+        "Vaqt topib, albatta kelib ketgin.",
+        "Vaqt topishim qiyin."
+      ],
+      "answer": 0,
+      "explanation": "'Topsam' — -sa qo'shimchali shart mayli: ikkinchi harakat bajarilishining shartini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda -sa qo'shimchali fe'l shart emas, istak (orzu) ma'nosini bildiradi?",
+      "options": [
+        "Yoz kelsa, dengizga boramiz.",
+        "Qani endi, yoz tezroq kelsa!",
+        "Yomg'ir yog'sa, ekinlar ko'karadi.",
+        "Sen o'qisang, men yozaman."
+      ],
+      "answer": 1,
+      "explanation": "'Qani endi' bilan kelgan -sa shakli shartni emas, so'zlovchining orzusini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Buyruq maylining III shaxs birlik shakli qaysi?",
+      "options": [
+        "boray",
+        "borgin",
+        "borsin",
+        "boringlar"
+      ],
+      "answer": 2,
+      "explanation": "-sin qo'shimchasi III shaxs birlik buyrug'ini bildiradi; boray — I shaxs, borgin — II shaxs birlik.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Keling, hammamiz birga ishlaylik' gapidagi 'ishlaylik' fe'li haqida to'g'ri fikrni toping.",
+      "options": [
+        "shart mayli, I shaxs ko'plik",
+        "buyruq mayli, II shaxs ko'plik",
+        "hozirgi-kelasi zamon, I shaxs ko'plik",
+        "buyruq mayli, I shaxs ko'plik"
+      ],
+      "answer": 3,
+      "explanation": "-(a)ylik qo'shimchasi so'zlovchi o'zini ham qo'shib harakatga undashini bildiradi — buyruq(-istak) maylining I shaxs ko'plik shakli.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi buyruq shakli to'g'ri yozilgan?",
+      "options": [
+        "ekgin",
+        "ekkin",
+        "ekin",
+        "ekqin"
+      ],
+      "answer": 1,
+      "explanation": "k bilan tugagan o'zakka -gin emas, -kin qo'shiladi: ek + kin = ekkin; 'ekin' esa ot (ekin maydoni).",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Agar sen ertaga ..., biz o'zimiz ketamiz' gapini mos shakl bilan to'ldiring.",
+      "options": [
+        "kelmasangiz",
+        "kelmagin",
+        "kelmasang",
+        "kelmasam"
+      ],
+      "answer": 2,
+      "explanation": "'Sen' bilan II shaxs birlikdagi shart mayli -sang moslashadi; bo'lishsiz shakl: kel-ma-sa-ng.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda shart maylidagi fe'l shaxs-son bo'yicha to'g'ri o'zgargan?",
+      "options": [
+        "borsaman, borsasan, borsa, borsamiz, borsasiz",
+        "borsam, borsang, borsa, borsamiz, borsangiz",
+        "borsam, borsan, borsa, borsak, borsasiz",
+        "borsam, borsang, borsa, borsak, borsangiz"
+      ],
+      "answer": 3,
+      "explanation": "Shart mayli -m, -ng, -k, -ngiz qo'shimchalarini oladi: borsak, borsangiz.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi buyruq shakli kattalarga hurmat bilan murojaatda qo'llanadi?",
+      "options": [
+        "Marhamat, o'tiring.",
+        "Qani, o'tir!",
+        "Shu yerga o'tirgin.",
+        "U shu yerga o'tirsin."
+      ],
+      "answer": 0,
+      "explanation": "-(i)ng qo'shimchali II shaxs shakli hurmat ma'nosini bildiradi; o'tir, o'tirgin — sensirash, o'tirsin — III shaxs.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Agar vaqting bo'lsa, menga qo'ng'iroq qilgin' gapida qaysi mayl shakllari qo'llangan?",
+      "options": [
+        "faqat shart mayli",
+        "faqat buyruq mayli",
+        "shart mayli va buyruq mayli",
+        "buyruq mayli va hozirgi-kelasi zamon"
+      ],
+      "answer": 2,
+      "explanation": "'Bo'lsa' — -sa qo'shimchali shart mayli, 'qilgin' — -gin qo'shimchali buyruq mayli.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

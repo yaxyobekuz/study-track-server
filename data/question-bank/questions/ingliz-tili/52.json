@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 52,
+  "topicName": "Present Simple va Present Continuous",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "My father usually ___ to work by bus, but today he ___ his car.",
+      "options": [
+        "is going / drives",
+        "goes / drives",
+        "is going / is driving",
+        "goes / is driving"
+      ],
+      "answer": 3,
+      "explanation": "usually — odat (Present Simple), today — hozirgi vaqtinchalik holat (Present Continuous).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where's Kate?\nB: She's in the kitchen. She ___ a cake.",
+      "options": [
+        "makes",
+        "is making",
+        "make",
+        "making"
+      ],
+      "answer": 1,
+      "explanation": "Hozir oshxonada bajarayotgan ish — Present Continuous: she is making.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We ___ football every Saturday.",
+      "options": [
+        "are playing",
+        "plays",
+        "play",
+        "playing"
+      ],
+      "answer": 2,
+      "explanation": "every Saturday — muntazam odat, Present Simple: we play.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which time expression is usually used with the Present Continuous?",
+      "options": [
+        "at the moment",
+        "every day",
+        "usually",
+        "on Sundays"
+      ],
+      "answer": 0,
+      "explanation": "at the moment — ayni paytni bildiradi; qolganlari odat (Present Simple) belgilari.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Listen! Somebody ___ at the door.",
+      "options": [
+        "is knocking",
+        "knocks",
+        "knock",
+        "knocking"
+      ],
+      "answer": 0,
+      "explanation": "Listen! — hozir eshitilayotgan harakat: Present Continuous.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: ___ you often ___ jeans?\nB: Yes, I wear them every day.",
+      "options": [
+        "Are / wearing",
+        "Do / wearing",
+        "Do / wear",
+        "Are / wear"
+      ],
+      "answer": 2,
+      "explanation": "often — odat, Present Simple so'rog'i: Do you often wear...?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is WRONG?",
+      "options": [
+        "Anna is watching TV at the moment.",
+        "We are going to school every day.",
+        "I watch TV every evening.",
+        "They're having lunch now."
+      ],
+      "answer": 1,
+      "explanation": "every day — odat, Present Simple kerak: We go to school every day. Qolgan gaplar to'g'ri.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Sara is a teacher. She ___ in a school, but this week she ___ because the school is closed.",
+      "options": [
+        "is working / doesn't work",
+        "works / doesn't work",
+        "is working / isn't working",
+        "works / isn't working"
+      ],
+      "answer": 3,
+      "explanation": "Kasbi — doimiy (works), bu hafta — vaqtinchalik holat (isn't working).",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: What does your mother do?\nB: ___",
+      "options": [
+        "She's cooking dinner.",
+        "She does fine, thanks.",
+        "She's a doctor.",
+        "She's doing the shopping."
+      ],
+      "answer": 2,
+      "explanation": "What does she do? — kasb haqidagi savol; hozirgi harakat uchun What is she doing? so'raladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Look! Why ___ an umbrella today? It's sunny.\nB: Because it often ___ in the afternoon here.",
+      "options": [
+        "do you carry / is raining",
+        "are you carrying / rains",
+        "are you carrying / is raining",
+        "do you carry / rains"
+      ],
+      "answer": 1,
+      "explanation": "Look! today — hozirgi harakat (are you carrying); often — odat (rains).",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

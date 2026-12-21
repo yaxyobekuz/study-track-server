@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 153,
+  "topicName": "Zahiriddin Muhammad Bobur",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Zahiriddin Muhammad Bobur necha yoshida va qaysi viloyat taxtiga o'tirgan?",
+      "options": [
+        "12 yoshida, Samarqand taxtiga",
+        "21 yoshida, Kobul taxtiga",
+        "17 yoshida, Farg'ona viloyati taxtiga",
+        "12 yoshida, Farg'ona viloyati taxtiga"
+      ],
+      "answer": 3,
+      "explanation": "Otasi Umarshayx Mirzo vafotidan so'ng 1494-yil 12 yoshli Bobur Farg'ona taxtiga o'tirgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Boburnoma\" qaysi tilda va qanday shaklda yozilgan?",
+      "options": [
+        "Fors tilida yozilgan, voqealar she'riy bayon etilgan doston",
+        "Arab tilida yozilgan, yillar bo'yicha tuzilgan solnoma",
+        "Turkiy tilda yozilgan, shoirlar haqidagi she'riy tazkira",
+        "Turkiy (eski o'zbek) tilda yozilgan nasriy memuar asar"
+      ],
+      "answer": 3,
+      "explanation": "\"Boburnoma\" — muallif boshidan kechirganlari asosida turkiy tilda yozilgan nasriy memuar (esdalik) asar.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Boburnoma\" voqealari qaysi davrni o'z ichiga oladi?",
+      "options": [
+        "1494-yildan 1529-yilgacha",
+        "1483-yildan 1530-yilgacha",
+        "1501-yildan 1526-yilgacha",
+        "1469-yildan 1506-yilgacha"
+      ],
+      "answer": 0,
+      "explanation": "Asar Boburning taxtga o'tirgan yili (1494) dan boshlanib, 1529-yil voqealari bilan tugaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Boburning Hindistonda saltanat tuzishiga asos bo'lgan voqea qaysi?",
+      "options": [
+        "1504-yil Kobulni egallab, u yerda hukmdor bo'lishi",
+        "1526-yil Panipat jangida Ibrohim Lodini yengishi",
+        "1512-yil Samarqandni uchinchi bor qo'lga kiritishi",
+        "1501-yil Saripul jangida Shayboniyxonni yengishi"
+      ],
+      "answer": 1,
+      "explanation": "Panipatdagi g'alaba (1526) Boburiylar saltanatiga asos soldi; Saripulda esa Bobur aksincha yengilgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Boburnoma\" uslubiga xos xususiyatni toping.",
+      "options": [
+        "Murakkab, san'atlarga to'la; muallif faqat g'alabalarini yozadi",
+        "Sodda, ravon va xolis; muallif o'z xatolarini ham yashirmaydi",
+        "Afsonaviy voqealarga boy, real tarixiy voqealar deyarli yo'q",
+        "Asosan she'riy parchalardan iborat, madhiya uslubida yozilgan"
+      ],
+      "answer": 1,
+      "explanation": "Bobur voqealarni sodda tilda, rostgo'ylik bilan, o'z mag'lubiyat va xatolarini ham yashirmay bayon qiladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Boburning \"Jonimdin o'zga yori vafodor topmadim, / Ko'nglimdin o'zga mahrami asror topmadim\" misralarida qanday kayfiyat ifodalangan?",
+      "options": [
+        "Hayotda sodiq do'st va sirdosh topa olmagan shoirning yolg'izlik iztirobi",
+        "Vatanga qaytish umidi va yaqinlashib kelayotgan g'alaba quvonchi",
+        "Yorga vafodorlik va nihoyat visolga yetishgan oshiq shodligi",
+        "Adolatsiz hukmdorlar zulmidan xalq nomidan qilingan shikoyat"
+      ],
+      "answer": 0,
+      "explanation": "Shoir o'z jonidan boshqa vafodor yor, ko'nglidan boshqa sirdosh topmaganini aytib, yolg'izlik dardini ifodalaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Boburning \"O'z yerni qo'yib, Hind sori yuzlandim, / Yo Rab, netayin, ne yuz qarolig' bo'ldi\" misralarining asosiy g'oyasi nima?",
+      "options": [
+        "Ona yurtini tark etib, Hindistonga yuz burganidan afsus va vatan dardi",
+        "Hindistonni zabt etganidan faxrlanish va g'alabani ulug'lash",
+        "Hind xalqining urf-odatlari va tabiatining go'zalligini madh etish",
+        "Yangi yurtda baxtli hayot boshlaganidan shukronalik va quvonch"
+      ],
+      "answer": 0,
+      "explanation": "Shoir o'z yurtini tashlab Hind tomon ketganini \"yuz qarolig'\" deb atab, pushaymonlik va vatan sog'inchini ifodalaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bobur asari va uning mazmuni to'g'ri juftlangan qatorni toping.",
+      "options": [
+        "Mubayyin — Hindiston tabiati va hayvonot dunyosi tasviri",
+        "Aruz risolasi — Farg'ona viloyati tarixi va geografiyasi",
+        "Mubayyin — fiqh (islom huquqi) masalalarining she'riy bayoni",
+        "Xatti Boburiy — ishqiy dostonlar va g'azallar to'plami"
+      ],
+      "answer": 2,
+      "explanation": "\"Mubayyin\" — fiqhga oid she'riy asar; \"Xatti Boburiy\" — Bobur ixtiro qilgan yozuv, aruz risolasi esa she'r vazni haqida.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Boburnoma\" Akbarshoh davrida fors tiliga kim tomonidan tarjima qilingan?",
+      "options": [
+        "Gulbadanbegim",
+        "Abdurahim Xonixonon",
+        "Mirzo Haydar Dug'latiy",
+        "Abulfazl Allomiy"
+      ],
+      "answer": 1,
+      "explanation": "Asarni Akbar topshirig'i bilan Abdurahim Xonixonon forschaga o'girgan; Abulfazl \"Akbarnoma\"ni, Gulbadanbegim \"Humoyunnoma\"ni, Mirzo Haydar \"Tarixi Rashidiy\"ni yozgan.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Bobur qayerda vafot etgan va vasiyatiga ko'ra qayerga dafn etilgan?",
+      "options": [
+        "Kobulda vafot etib, Andijonga dafn etilgan",
+        "Dehlida vafot etib, Samarqandga dafn etilgan",
+        "Agrada vafot etib, Kobulga dafn etilgan",
+        "Agrada vafot etib, Andijonga dafn etilgan"
+      ],
+      "answer": 2,
+      "explanation": "Bobur 1530-yil Agrada vafot etgan; vasiyatiga ko'ra xoki keyinroq Kobulga keltirilib dafn etilgan.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

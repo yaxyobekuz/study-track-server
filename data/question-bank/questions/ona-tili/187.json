@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 187,
+  "topicName": "Takrorlash: esse yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Esse rejasidagi qismlar aralash berilgan: 1) tezisni qayta ta'kidlash va taklif; 2) mavzuga kirish va tezis; 3) birinchi dalil va misol; 4) qarama-qarshi fikr va unga javob. Mantiqiy to'g'ri tartibni toping.",
+      "options": [
+        "2, 3, 4, 1",
+        "2, 4, 1, 3",
+        "3, 2, 4, 1",
+        "2, 1, 3, 4"
+      ],
+      "answer": 0,
+      "explanation": "Esse kirish (tezis) bilan boshlanadi, asosiy qismda dalil va qarshi fikrga javob beriladi, xulosada tezis qayta ta'kidlanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh joyga mazmunga mos bog'lovchi vositani qo'ying: \"Internet ma'lumot topishni osonlashtirdi. ___, undagi har bir ma'lumot ham ishonchli emas.\"",
+      "options": [
+        "Natijada",
+        "Biroq",
+        "Shuningdek",
+        "Masalan"
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi gap birinchisiga zid fikr bildiradi, shuning uchun zidlov ma'nosidagi \"biroq\" mos keladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Mavzu: \"Kitob o'qish va yoshlar kamoloti\". Qaysi gap esse kirishi uchun aniq pozitsiyani ifodalovchi tezis bo'la oladi?",
+      "options": [
+        "Mamlakatimizda har yili turli janrdagi ko'plab yangi kitoblar nashr etiladi.",
+        "Yoshlar kitob o'qiydimi yoki yo'qmi, bu haqda turli fikrlar bor.",
+        "Kitob o'qish tafakkurni boyitadi, shu bois bu odatni erta shakllantirish zarur.",
+        "Xulosa qilib aytganda, kitob har bir insonning eng yaqin, sodiq do'stidir."
+      ],
+      "answer": 2,
+      "explanation": "Tezis muallifning aniq fikri va uni asoslash yo'nalishini ko'rsatadi; qolganlari fakt, noaniq savol yoki xulosa iborasi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Asosiy qism paragrafidagi qaysi gap paragraf birligini (bir paragraf — bir fikr) buzadi? (1) Masofaviy ta'lim vaqtni tejaydi. (2) O'quvchi yo'lga ketadigan vaqtni mustaqil o'qishga sarflaydi. (3) Shu sababli bu shakl ish bilan band kishilar uchun qulay. (4) Ko'plab mamlakatlarda futbol eng ommabop sport turi hisoblanadi.",
+      "options": [
+        "1-gap",
+        "2-gap",
+        "3-gap",
+        "4-gap"
+      ],
+      "answer": 3,
+      "explanation": "4-gap paragrafning mavzu gapi (masofaviy ta'limning vaqtni tejashi) bilan bog'liq emas.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda bog'lovchi vosita gap mazmuniga zid ishlatilgan?",
+      "options": [
+        "Sport sog'liqni mustahkamlaydi, shuning uchun uni kundalik odatga aylantirish kerak.",
+        "Telefon foydali vosita; boshqa tomondan, undan ortiqcha foydalanish ko'zni charchatadi.",
+        "Kutubxona yangilandi, natijada kitobxonlar soni sezilarli ortdi.",
+        "U kun bo'yi puxta tayyorlandi, biroq imtihonni a'lo bahoga topshirdi."
+      ],
+      "answer": 3,
+      "explanation": "\"Biroq\" zidlikni bildiradi, ammo puxta tayyorlanish va a'lo baho o'zaro zid emas — bu yerda \"shuning uchun\" kerak edi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse xulosasida qaysi gap o'rinsiz hisoblanadi?",
+      "options": [
+        "Demak, kitobxonlik shaxs kamolotining muhim omilidir.",
+        "Bundan tashqari, yana bir yangi dalil shuki, kitob o'qish xotirani ham kuchaytiradi.",
+        "Shu bois har bir oila uyda kichik kutubxona tashkil etishi maqsadga muvofiq.",
+        "Yuqoridagi fikrlar kitobning ahamiyati naqadar katta ekanini ko'rsatadi."
+      ],
+      "answer": 1,
+      "explanation": "Xulosada yangi dalil keltirilmaydi; u asosiy qismda bo'lishi kerak. Xulosa tezisni umumlashtiradi va taklif beradi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Mavzu: \"Oilada kitobxonlik madaniyati\". Qaysi esse rejasi mavzudan chetga chiqqan?",
+      "options": [
+        "Kitob bosish texnikasining Yevropada paydo bo'lishi va rivojlanish tarixi",
+        "Ota-onaning shaxsiy namunasi farzandni kitobga qanday qiziqtiradi",
+        "Oilaviy kutubxona an'anasi va uning avloddan avlodga o'tishi",
+        "Oilaviy kitob kechalarining bolalar nutqiga ta'siri"
+      ],
+      "answer": 0,
+      "explanation": "Mavzu oiladagi kitobxonlik haqida; kitob bosish tarixi mavzuga moslik mezonini buzadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezis: \"Me'yoridagi uy vazifasi o'quvchi uchun foydali.\" Qaysi gap qarshi fikrni to'g'ri ko'rsatib, uni asosli rad etadi?",
+      "options": [
+        "Uy vazifasiga qarshi bo'lganlar hech qanday asossiz, mutlaqo noto'g'ri o'ylaydi.",
+        "Ba'zilar uy vazifasi o'quvchini charchatadi, deb hisoblaydi va ular mutlaqo haq.",
+        "Ba'zilar uy vazifasi charchatadi, deydi; ammo me'yoridagisi mavzuni mustahkamlaydi.",
+        "Uy vazifasi kerakmi yoki yo'qmi, buni aniq aytib bo'lmaydi."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri usul — qarshi fikrni tan olib, dalil bilan javob berish; qolganlari dalilsiz inkor, tezisga zidlik yoki pozitsiyasizlik.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Asosiy qism paragrafining to'g'ri ichki tuzilishini toping.",
+      "options": [
+        "Mavzu gapi → izoh → misol yoki dalil → kichik xulosa",
+        "Misol yoki dalil → kichik xulosa → mavzu gapi → izoh",
+        "Kichik xulosa → misol → izoh → mavzu gapi",
+        "Izoh → mavzu gapi → kichik xulosa → misol"
+      ],
+      "answer": 0,
+      "explanation": "Paragraf asosiy fikrni bildiruvchi mavzu gapi bilan boshlanadi, keyin izohlanadi, dalil bilan asoslanadi va yakunlanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap esse uslubiga mos va grammatik jihatdan xatosiz?",
+      "options": [
+        "Menimcha, telefon degani zo'r narsa-da.",
+        "Fikrimcha, zamonaviy texnologiyalar ta'lim sifatini oshirishga xizmat qiladi.",
+        "Texnologiyalar ta'limni sifatini oshiradi deb o'ylayman.",
+        "Hozirgi kunda zamonaviy texnologiyalar bugungi ta'limda juda katta ahamiyatga ega."
+      ],
+      "answer": 1,
+      "explanation": "Bu gap adabiy va xatosiz; \"zo'r narsa-da\" so'zlashuv uslubiga xos, \"ta'limni sifatini ... deb\" da kelishik va vergul xatosi, \"hozirgi kunda ... bugungi\" esa ortiqcha takror.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

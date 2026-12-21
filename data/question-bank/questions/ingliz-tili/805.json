@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 805,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Review test (Units 1–3): Interact!, Road trips, Mind power — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"I'm exhausted. I've ______ three long reports this morning.\"",
+      "options": [
+        "been writing",
+        "written",
+        "being written",
+        "had written"
+      ],
+      "answer": 1,
+      "explanation": "Natija/miqdor (three reports) ta'kidlanganda Present Perfect Simple ishlatiladi; Continuous esa jarayonni bildiradi.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "My grandad would tell us stories every evening.",
+        "She used to work in a bank for ten years.",
+        "He's always leaving his socks on the floor!",
+        "When I was small, I didn't use to like vegetables."
+      ],
+      "answer": 1,
+      "explanation": "\"Used to\" muayyan davr (for ten years) bilan ishlatilmaydi — Past Simple kerak: She worked in a bank for ten years.",
+      "source": "Gateway B2+ SB p.16"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"My brother and I rarely see ______ about politics, so we avoid the topic at dinner.\"",
+      "options": [
+        "face to face",
+        "hand in hand",
+        "eye to eye",
+        "back to back"
+      ],
+      "answer": 2,
+      "explanation": "\"See eye to eye\" — kimdir bilan fikri bir xil bo'lish (Unit 1 body idioms).",
+      "source": "Gateway B2+ SB p.6, p.136"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"You ______ me you were coming! I would have cooked something special.\"",
+      "options": [
+        "should have told",
+        "must have told",
+        "had to tell",
+        "needn't have told"
+      ],
+      "answer": 0,
+      "explanation": "O'tmishdagi xatti-harakatni tanqid qilish uchun should have + past participle ishlatiladi.",
+      "source": "Gateway B2+ SB p.28"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"Jack ______ the email – he replied to it an hour ago.\"",
+      "options": [
+        "must have missed",
+        "might have missed",
+        "shouldn't have missed",
+        "can't have missed"
+      ],
+      "answer": 3,
+      "explanation": "U xatga javob bergan, demak uni o'tkazib yubormaganiga deyarli ishonchimiz komil — can't have + past participle.",
+      "source": "Gateway B2+ SB p.28"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which collocation is INCORRECT?",
+      "options": [
+        "make a decision",
+        "do research",
+        "take a risk",
+        "make your best"
+      ],
+      "answer": 3,
+      "explanation": "To'g'risi \"do your best\"; make a decision, do research, take a risk — to'g'ri birikmalar.",
+      "source": "Gateway B2+ SB p.137"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"The ______ on this road is 50 km/h, but many drivers ignore it.\"",
+      "options": [
+        "speed limit",
+        "road sign",
+        "traffic jam",
+        "driving licence"
+      ],
+      "answer": 0,
+      "explanation": "\"Speed limit\" — ruxsat etilgan eng yuqori tezlik; 50 km/h aynan shuni bildiradi.",
+      "source": "Gateway B2+ SB p.137"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Choose the correct option to complete the sentence.\n\"I'll never forget ______ the Grand Canyon for the first time – it was breathtaking.\"",
+      "options": [
+        "to see",
+        "seeing",
+        "see",
+        "to seeing"
+      ],
+      "answer": 1,
+      "explanation": "\"Forget doing\" — o'tmishda qilingan ishni (unutmaslik) eslash; \"forget to do\" esa qilish kerak bo'lgan ishni unutish.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Their parents don't let them ______ out after ten o'clock on school nights.\"",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "gone"
+      ],
+      "answer": 0,
+      "explanation": "\"Let + object + infinitive without to\": let them go.",
+      "source": "Gateway B2+ SB p.42"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word does NOT match its meaning?",
+      "options": [
+        "sub-zero – below zero",
+        "co-producer – a person who shares the work of producing something",
+        "overpaid – not paid enough",
+        "reconsider – think about something again"
+      ],
+      "answer": 2,
+      "explanation": "\"Over-\" — haddan ortiq: overpaid = keragidan ortiq maosh olgan; \"not paid enough\" esa underpaid.",
+      "source": "Gateway B2+ SB p.40, p.43"
+    }
+  ]
+}

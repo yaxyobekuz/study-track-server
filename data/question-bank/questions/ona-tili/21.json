@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 21,
+  "topicName": "Orfografiya: chiziqcha bilan yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda juft so'zlar to'g'ri yozilgan?",
+      "options": [
+        "ota-ona, aka-uka, katta-kichik",
+        "ota ona, aka-uka, katta-kichik",
+        "ota-ona, akauka, katta-kichik",
+        "ota-ona, aka-uka, katta kichik"
+      ],
+      "answer": 0,
+      "explanation": "Juft so'zlar chiziqcha bilan yoziladi: ota-ona, aka-uka, katta-kichik.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juft so'z noto'g'ri yozilgan?",
+      "options": [
+        "kecha-kunduz",
+        "otayu ona",
+        "kechayu-kunduz",
+        "aka-uka"
+      ],
+      "answer": 2,
+      "explanation": "Qismlar -u/-yu bog'lovchisi orqali bog'langanda chiziqcha qo'yilmaydi: kechayu kunduz, otayu ona.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Kuchaytiruvchi shakldagi qaysi sifat to'g'ri yozilgan?",
+      "options": [
+        "yapyangi",
+        "qip-qizil",
+        "op oq",
+        "ko'mko'k"
+      ],
+      "answer": 1,
+      "explanation": "Kuchaytirish shakli chiziqcha bilan yoziladi: qip-qizil, yap-yangi, op-oq, ko'm-ko'k.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda chiziqcha qo'yilishi kerak bo'lgan joyda u tushib qolgan?",
+      "options": [
+        "Ukam yugura-yugura uyga keldi.",
+        "Kechayu kunduz tinmay ishladi.",
+        "Ular bir-biriga yordam berishdi.",
+        "Kitob qo'lma qo'l o'tib yurdi."
+      ],
+      "answer": 3,
+      "explanation": "-ma qo'shimchasi bilan takrorlangan so'zlar chiziqcha bilan yoziladi: qo'lma-qo'l; yugura-yugura, bir-biriga chiziqcha bilan to'g'ri yozilgan, kechayu kunduz esa ajratib yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Arab raqami bilan yozilgan tartib sonlar qaysi qatorda to'g'ri?",
+      "options": [
+        "5-chi sinf, 2024-yil",
+        "5 sinf, 2024 yil",
+        "5-sinf, 2024-chi yil",
+        "5-sinf, 2024-yil"
+      ],
+      "answer": 3,
+      "explanation": "Arab raqami bilan yozilgan tartib sondan keyin faqat chiziqcha qo'yiladi: 5-sinf, 2024-yil (-chi yozilmaydi).",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Rim raqami bilan yozilgan qaysi birikma to'g'ri?",
+      "options": [
+        "XXI-asr",
+        "XXI-chi asr",
+        "XXI asr",
+        "XXI-nchi asr"
+      ],
+      "answer": 2,
+      "explanation": "Rim raqamidan keyin chiziqcha ham, qo'shimcha ham yozilmaydi: XXI asr.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Taqlid so'zlar qaysi qatorda to'g'ri yozilgan?",
+      "options": [
+        "taqtuq, g'ij-g'ij, lip-lip",
+        "taq-tuq, g'ij-g'ij, lip-lip",
+        "taq-tuq, g'ijg'ij, lip-lip",
+        "taq-tuq, g'ij-g'ij, liplip"
+      ],
+      "answer": 1,
+      "explanation": "Juft va takroriy taqlid so'zlar chiziqcha bilan yoziladi: taq-tuq, g'ij-g'ij, lip-lip.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juft so'zning ikkinchi qismi alohida ma'noga ega bo'lmasa ham, chiziqcha bilan yoziladi?",
+      "options": [
+        "choy-poy",
+        "ota-ona",
+        "kecha-kunduz",
+        "yaxshi-yomon"
+      ],
+      "answer": 0,
+      "explanation": "choy-poy so'zidagi poy qismi mustaqil ma'noga ega emas, lekin juft so'z sifatida chiziqcha bilan yoziladi.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Taxminiy miqdorni bildiruvchi sonlar qaysi gapda to'g'ri yozilgan?",
+      "options": [
+        "Majlisga besh olti kishi keldi.",
+        "Majlisga besholti kishi keldi.",
+        "Majlisga besh-olti kishi keldi.",
+        "Majlisga beshu-olti kishi keldi."
+      ],
+      "answer": 2,
+      "explanation": "Taxminiy miqdor bildiruvchi juft sonlar chiziqcha bilan yoziladi: besh-olti.",
+      "source": "5-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi ikkala birikma ham chiziqcha bilan yozilishi kerak? (chiziqcha o'rnida … belgisi qo'yilgan)",
+      "options": [
+        "ozmi…ko'pmi, ertami…kechmi",
+        "kechayu…kunduz, katta…kichik",
+        "yigirma…besh, besh…olti",
+        "XXI…asr, 2024…yil"
+      ],
+      "answer": 0,
+      "explanation": "-mi qo'shimchali juft so'zlar chiziqcha bilan yoziladi: ozmi-ko'pmi, ertami-kechmi; boshqa qatorlarda bittadan ajratib yoziladigan birikma bor: kechayu kunduz, yigirma besh, XXI asr.",
+      "source": "5-sinf ona tili"
+    }
+  ]
+}

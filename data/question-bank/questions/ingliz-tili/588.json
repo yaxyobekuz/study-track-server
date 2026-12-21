@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 588,
+  "topicName": "Tinglash: An artwork (video); Describing paintings.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "The part of a painting that seems closest to the viewer is the ___.",
+      "options": [
+        "background",
+        "horizon",
+        "foreground",
+        "frame"
+      ],
+      "answer": 2,
+      "explanation": "Foreground — oldingi plan, tomoshabinga eng yaqin qism; background — orqa plan.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: '___ the background, you can see some snowy mountains.'",
+      "options": [
+        "On",
+        "At",
+        "By",
+        "In"
+      ],
+      "answer": 3,
+      "explanation": "Rasmni tasvirlashda 'in the background / in the foreground' ishlatiladi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence SPECULATES about what is happening in a painting?",
+      "options": [
+        "It looks as if the woman is waiting for someone.",
+        "The painting is exactly two metres wide.",
+        "The artist was born in a small village in the south of Spain.",
+        "This painting was sold at auction last year."
+      ],
+      "answer": 0,
+      "explanation": "'It looks as if' — taxmin qilish iborasi; qolganlari aniq faktlar.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'The man looks ___ he has just received some bad news.'",
+      "options": [
+        "like as",
+        "as if",
+        "such as",
+        "so that"
+      ],
+      "answer": 1,
+      "explanation": "'Look as if + gap' — xuddi ... dek ko'rinadi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'In the middle of the picture there is a table. A girl is sitting on the left of it.' Where is the girl?",
+      "options": [
+        "On top of the table, in the middle",
+        "Beside the table, on its left side",
+        "To the right of the table",
+        "Under the table, near the floor"
+      ],
+      "answer": 1,
+      "explanation": "'On the left of it' — stolning chap tomonida, uning yonida.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read: 'The guide explains that the artist painted the picture outside, in just one afternoon, to capture the changing light.' Statement: 'The artist spent several weeks painting it in his studio.'",
+      "options": [
+        "True — the light changed over several weeks.",
+        "True — artists usually work in their studios.",
+        "False — it was painted outdoors in a day.",
+        "False — the guide doesn't say where he painted."
+      ],
+      "answer": 2,
+      "explanation": "Matnda rassom tashqarida, bir kun tushdan keyin chizgani aytilgan — bayonot zid.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which description of a painting is organised most clearly for a listener?",
+      "options": [
+        "There's hills, a river, something else, I don't know, and also a sky maybe, I think.",
+        "Background hills, foreground river, sky top, that's the picture.",
+        "The painting has many things in it, and they are all there.",
+        "In the foreground there's a river; behind it, in the background, there are hills."
+      ],
+      "answer": 3,
+      "explanation": "Aniq tasvir joylashuv iboralari bilan tartibli beriladi: foreground → background.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Created in 1931, Salvador Dalí's The Persistence of Memory shows soft, melting clocks in a strange, dreamlike landscape. Although it is one of the most famous paintings in the world, it is surprisingly small — about 24 by 33 centimetres.' Statement: 'The painting is famous because it is very large.'",
+      "options": [
+        "False — it is famous although small.",
+        "True — famous paintings are usually large.",
+        "True — it shows a very big landscape.",
+        "Not given — the text does not mention its size."
+      ],
+      "answer": 0,
+      "explanation": "Matnda rasm juda mashhur bo'lsa ham 'surprisingly small' (24×33 sm) ekani aytilgan — bayonot zid.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence describes a painting CORRECTLY?",
+      "options": [
+        "On the top of picture, the sky are very grey and stormy today.",
+        "In top of the picture, sky is grey and stormy.",
+        "At the top of the picture, the sky is grey and stormy.",
+        "At top the picture, the sky grey and stormy."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri ibora: at the top of the picture; ega sky — birlik, 'is' bilan.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'I'm not sure, but she might be a dancer, because she's wearing ballet shoes.' What is the speaker doing?",
+      "options": [
+        "Guessing and giving a reason",
+        "Stating a known fact about the woman",
+        "Saying where the woman is in the picture",
+        "Asking the listener about the picture"
+      ],
+      "answer": 0,
+      "explanation": "'Might be' — taxmin, 'because...' — uning sababi; bu rasm tasvirlashdagi taxmin strategiyasi.",
+      "source": "Gateway B1+, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}

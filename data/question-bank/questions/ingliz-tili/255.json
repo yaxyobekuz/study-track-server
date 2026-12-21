@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 255,
+  "topicName": "Gapirish: Talking about a holiday; Your opinion on graffiti; Tourism. | Exam success: Talking about past events.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "A: ___ B: It was fantastic! The weather was great and the hotel was lovely.",
+      "options": [
+        "What is your holiday like?",
+        "How was your holiday?",
+        "Where is your holiday?",
+        "Who was on your holiday?"
+      ],
+      "answer": 1,
+      "explanation": "Javob taassurot haqida, o'tgan zamonda — 'How was your holiday?'.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your friend says, 'Graffiti makes the city ugly.' You want to agree. What do you say?",
+      "options": [
+        "I don't think so. It's a kind of art.",
+        "I'm not sure. It depends on the picture.",
+        "I agree with you. It can damage the walls.",
+        "Really? I think it's very beautiful."
+      ],
+      "answer": 2,
+      "explanation": "Rozilik iborasi — 'I agree with you' va sabab; boshqalari rozi emaslik yoki ikkilanish.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the most polite way to DISAGREE with someone's opinion about graffiti?",
+      "options": [
+        "That's a stupid idea. You're wrong.",
+        "No. Stop talking about graffiti.",
+        "Whatever. I don't care about it.",
+        "I see your point, but I think some graffiti is art."
+      ],
+      "answer": 3,
+      "explanation": "Muloyim rozi emaslik: avval fikrni tan olish ('I see your point'), keyin 'but' bilan o'z fikrini aytish.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "First, we arrived at the hotel. ___, we went to the beach and swam in the sea.",
+      "options": [
+        "Then",
+        "Before",
+        "Until",
+        "Because"
+      ],
+      "answer": 0,
+      "explanation": "Voqealar ketma-ketligini aytishda 'First... Then...' ishlatiladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "We stayed in Spain ___ two weeks last summer.",
+      "options": [
+        "during",
+        "since",
+        "ago",
+        "for"
+      ],
+      "answer": 3,
+      "explanation": "Davomiylik (qancha vaqt) for bilan beriladi: for two weeks.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I went to Paris with my family three years ___.",
+      "options": [
+        "before",
+        "ago",
+        "last",
+        "since"
+      ],
+      "answer": 1,
+      "explanation": "O'tmishdagi vaqtni hozirdan hisoblaganda 'three years ago' deyiladi.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: I went to Edinburgh last summer. Which reply keeps the conversation going best?",
+      "options": [
+        "Really? What was it like?",
+        "Yes. I go to school.",
+        "OK. Goodbye.",
+        "No, I wasn't."
+      ],
+      "answer": 0,
+      "explanation": "Suhbatni davom ettirish uchun qiziqish bildirib qo'shimcha savol beriladi: 'What was it like?'.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence gives an opinion about tourism AND a reason?",
+      "options": [
+        "There were a lot of tourists in my town last year, maybe thousands.",
+        "Tourists usually visit my town in the summer.",
+        "I think tourism is good for my town because it creates jobs.",
+        "My town has two hotels and a museum."
+      ],
+      "answer": 2,
+      "explanation": "Fikr (I think...) va sabab (because...) faqat shu gapda bor; qolganlari faqat fakt.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence about a past holiday is correct?",
+      "options": [
+        "Last year we go to the mountains and it was amazing.",
+        "Last year we went to the mountains and it was amazing.",
+        "Last year we went to the mountains and it is amazing.",
+        "Last year we goed to the mountains and it was amazing."
+      ],
+      "answer": 1,
+      "explanation": "'Last year' — ikkala fe'l ham o'tgan zamonda: went va was.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Examiner: 'Tell me about a special day in your life.' Which answer is the best in a speaking exam?",
+      "options": [
+        "I like birthdays. I usually have a party every year.",
+        "Special day. Birthday. Very good. I like it a lot, yes.",
+        "I'm going to have a party next month for my birthday.",
+        "It was my birthday last May. We had a picnic and I got a bike."
+      ],
+      "answer": 3,
+      "explanation": "O'tgan voqea haqida o'tgan zamonda, tafsilotlar bilan to'liq gaplarda gapirish kerak.",
+      "source": "Gateway A2, Unit 4 (mavzu nomi asosida)"
+    }
+  ]
+}

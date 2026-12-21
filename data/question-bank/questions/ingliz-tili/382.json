@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 382,
+  "topicName": "Yozish: A language biography; Preparing a presentation.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "What does a language biography usually describe?",
+      "options": [
+        "a list of the grammar rules of your first language",
+        "the life story of a famous writer from your country",
+        "the languages you know, how you learned them and your plans",
+        "the whole history of one language from ancient times to today"
+      ],
+      "answer": 2,
+      "explanation": "Language biography — shaxsning qaysi tillarni bilishi, ularni qanday o'rgangani va kelajak rejalari haqidagi yozuv.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct form for a language biography: \"When I was seven, I ___ to learn English at primary school.\"",
+      "options": [
+        "started",
+        "starting",
+        "starts",
+        "start"
+      ],
+      "answer": 0,
+      "explanation": "'When I was seven' — o'tgan zamondagi tugallangan voqea, Past simple.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct form: \"At the moment I ___ for an English exam, so I study every evening.\"",
+      "options": [
+        "prepared",
+        "prepares",
+        "prepare",
+        "am preparing"
+      ],
+      "answer": 3,
+      "explanation": "'At the moment' hozir davom etayotgan vaqtinchalik ishni bildiradi — Present continuous.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What is the most logical order of paragraphs in a language biography?",
+      "options": [
+        "future plans → languages at school → first language and family → using languages abroad",
+        "first language and family → languages at school → using languages abroad → future plans",
+        "languages at school → future plans → using languages abroad → first language and family",
+        "using languages abroad → future plans → first language and family → languages at school"
+      ],
+      "answer": 1,
+      "explanation": "Biografiya xronologik tuziladi: ona tili, maktab, tajriba, va oxirida kelajak rejalari.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linking word: \"I can read French quite well. ___, my speaking is still weak.\"",
+      "options": [
+        "However",
+        "So",
+        "Because",
+        "Then"
+      ],
+      "answer": 0,
+      "explanation": "Ikki gap qarama-qarshi fikrni bildiradi — 'However'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is the best way to END a language biography?",
+      "options": [
+        "I was born in Tashkent and my first language is Uzbek.",
+        "When I was ten, I went to a summer camp in Malta with my class.",
+        "My first English teacher at school was very strict.",
+        "In the future, I'd like to learn Arabic to work in Dubai."
+      ],
+      "answer": 3,
+      "explanation": "Biografiya kelajak rejalari bilan yakunlanadi; boshqa gaplar boshlanish yoki o'rta qismga mos.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Preparing a presentation. Which slide is the most effective?",
+      "options": [
+        "lots of different fonts and very bright colours",
+        "one very long paragraph copied straight from the internet",
+        "a title, three short bullet points and one picture",
+        "no title and a long list of numbers and dates"
+      ],
+      "answer": 2,
+      "explanation": "Yaxshi slayd qisqa: sarlavha, bir necha qisqa band va rasm — tinglovchi o'qishga emas, tinglashga e'tibor beradi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence from a language biography contains a mistake?",
+      "options": [
+        "When I was ten, I went to a summer camp in Malta.",
+        "My English teacher, which was from Scotland, was great.",
+        "I can understand a lot of Russian, but I can't write it.",
+        "I would like to improve my pronunciation next year."
+      ],
+      "answer": 1,
+      "explanation": "Shaxs haqida 'which' emas, 'who' ishlatiladi: '..., who was from Scotland, ...'.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Preparing a presentation. What should you do in the introduction?",
+      "options": [
+        "answer all of the audience's questions about the topic",
+        "repeat everything from your conclusion",
+        "give all the detailed numbers and statistics",
+        "say what the topic is and how the talk is organised"
+      ],
+      "answer": 3,
+      "explanation": "Kirish qismida mavzu va nutq tuzilishi e'lon qilinadi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct for a language biography?",
+      "options": [
+        "I know a little Spanish, so I can order food in a café.",
+        "I know a few Spanish, so I can order food in a café.",
+        "I know many Spanish, so I can order food in a café.",
+        "I know few Spanish, so I can order food in a café."
+      ],
+      "answer": 0,
+      "explanation": "Til nomi (Spanish) sanalmaydi — 'a little'; 'a few/many' sanaladigan otlar bilan ishlatiladi.",
+      "source": "Gateway B1, Unit 3 (mavzu nomi asosida)"
+    }
+  ]
+}

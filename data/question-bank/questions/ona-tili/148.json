@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 148,
+  "topicName": "Takrorlash: Esse",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Esse qismlari va ularning vazifalari to'g'ri juftlangan qatorni toping.",
+      "options": [
+        "kirish — tezisni bayon qilish; asosiy qism — dalillash; xulosa — umumlashtirish",
+        "kirish — dalillash; asosiy qism — umumlashtirish; xulosa — tezisni bayon qilish",
+        "kirish — umumlashtirish; asosiy qism — tezisni bayon qilish; xulosa — dalillash",
+        "kirish — dalillash; asosiy qism — tezisni bayon qilish; xulosa — umumlashtirish"
+      ],
+      "answer": 0,
+      "explanation": "Kirishda tezis beriladi, asosiy qismda u dalillanadi, xulosada fikrlar umumlashtiriladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Kitob va film: bir asarni qabul qilishdagi o'xshashlik va farqlar» mavzusi qaysi esse turiga mos?",
+      "options": [
+        "muammoli esse",
+        "qiyoslash essesi",
+        "fikr bildirish essesi",
+        "tahliliy esse"
+      ],
+      "answer": 1,
+      "explanation": "Ikki obyektning o'xshashlik va farqlarini ochish — qiyoslash essesining vazifasi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi kirish fakt bilan boshlash usulida yozilgan?",
+      "options": [
+        "Siz hech o'ylab ko'rganmisiz: suvsiz bir kun qanday o'tadi?",
+        "«Suv — hayot manbai», — derdi bobom har safar ariq bo'yida.",
+        "Yer yuzidagi suvning juda kichik qismigina ichishga yaroqli chuchuk suvdir — bu uni tejashni zaruratga aylantiradi.",
+        "Bolaligimda qishlog'imizdagi ariq yoz bo'yi hech qurimas edi."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri variant aniq, tekshirsa bo'ladigan faktdan boshlanadi; qolganlari savol, iqtibos va xotira usullari.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Xulosa qilib aytganda», «qisqasi», «demak» vositalari esseda asosan qaysi vazifani bajaradi?",
+      "options": [
+        "qarama-qarshi fikrni kiritadi",
+        "fikrga misol keltirishni bildiradi",
+        "dalillarni sanash tartibini ko'rsatib beradi",
+        "fikrni yakunlab, umumlashtirishni bildiradi"
+      ],
+      "answer": 3,
+      "explanation": "Bu vositalar oldingi fikrlardan xulosa chiqarish va yakunlash uchun qo'llanadi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap imlo va tinish belgilari jihatidan to'liq to'g'ri?",
+      "options": [
+        "Shunday qilib mas'uliyat har birimizdan boshlanadi.",
+        "Shunday qilib, mas'uliyat har birimizdan boshlanadi.",
+        "Shunday qilib, masuliyat har birimizdan boshlanadi.",
+        "Shunday qilib, mas'uliyat harbirimizdan boshlanadi."
+      ],
+      "answer": 1,
+      "explanation": "Kirish ibora vergul bilan ajratiladi, «mas'uliyat» tutuq belgisi bilan, «har birimiz» ajratib yoziladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Esse xulosasida tezisga qaytish nima uchun kerak?",
+      "options": [
+        "Asosiy qismdagi dalillarni so'zma-so'z qayta ko'chirib, ularni yodda qoldirish uchun",
+        "Esse hajmini talab qilingan so'z soniga yetkazish uchun",
+        "Esse yaxlitligini ta'minlab, asosiy fikrni yakuniy tarzda eslatish uchun",
+        "Yangi, kutilmagan mavzuni boshlab berish uchun"
+      ],
+      "answer": 2,
+      "explanation": "Tezisga qaytish kirish va xulosani bog'lab, esseni yaxlit qiladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Matnda qaysi gap esse mantig'ini buzadi?\n(1) Kitobxonlik — yoshlar ma'naviyatining asosi. (2) Birinchidan, kitob tafakkurni kengaytiradi. (3) Masalan, tarixiy romanlar o'quvchini o'tmish haqida fikrlashga undaydi. (4) Biroq ko'p o'qigan odam doimo baxtsiz bo'ladi. (5) Demak, kitob shaxs kamolotining muhim vositasidir.",
+      "options": [
+        "2-gap",
+        "3-gap",
+        "5-gap",
+        "4-gap"
+      ],
+      "answer": 3,
+      "explanation": "4-gap dalilsiz, tezisga zid va mutlaq da'vo bo'lib, keyingi xulosa bilan ham ziddiyatga kiradi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Natijada biz bu masalani haqida o'yladik.» gapida qanday xatolar bor?",
+      "options": [
+        "tinish belgisi xatosi va kelishik xatosi",
+        "faqat so'zning imlosi bilan bog'liq xato",
+        "zamon izchilligi xatosi va pleonazm",
+        "ega bilan kesimning moslashmaslik xatosi"
+      ],
+      "answer": 0,
+      "explanation": "«Natijada»dan keyin vergul yo'q, «haqida» ko'makchisi bilan esa bosh kelishik kerak: «bu masala haqida».",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Tezis: «Ertalabki badantarbiya kun davomida ish qobiliyatini oshiradi.» Qaysi paragraf rejasi «fikr — izoh — misol — xulosa» tuzilmasiga to'liq mos?",
+      "options": [
+        "Fikr aytiladi va keyin uch marta turli so'zlar bilan aynan takrorlanadi",
+        "Misol keltiriladi, so'ng mavzuga aloqasi yo'q yangi fikr boshlab yuboriladi",
+        "Fikr aytiladi, qon aylanishi yaxshilanishi izohlanadi, shaxsiy tajriba misol qilinadi va fikr qayta tasdiqlanadi",
+        "Fikr aytiladi va darhol unga zid fikr bilan paragraf yakunlanadi"
+      ],
+      "answer": 2,
+      "explanation": "To'liq paragrafda fikr, uning sababi (izoh), aniq misol va yakuniy tasdiq bo'ladi.",
+      "source": "Mukammal esse"
+    },
+    {
+      "difficulty": "hard",
+      "text": "O'quvchi essesida kirish yo'q — matn darhol misol bilan boshlangan; asosiy qismdagi dalillar kuchli; xulosa «Xullas, shunaqa gaplar» bilan tugagan. Esseni yaxshilash uchun eng muhim ikki tuzatish qaysi?",
+      "options": [
+        "Tezisli kirish qo'shish va xulosani umumlashtiruvchi, adabiy uslubda qayta yozish",
+        "Dalillarni kamaytirish va matndan barcha bog'lovchi so'zlarni butunlay olib tashlash",
+        "Asosiy qismni qisqartirib, xulosaga bir nechta yangi dalil qo'shish",
+        "Sarlavhani o'zgartirish va butun esseni bitta paragrafga birlashtirish"
+      ],
+      "answer": 0,
+      "explanation": "Kamchilik kirish va xulosada: tezisli kirish va me'yoriy, umumlashtiruvchi xulosa kerak; kuchli asosiy qismni buzish shart emas.",
+      "source": "Mukammal esse"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 20,
+  "topicName": "Orfografiya: qo'shib yozish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi barcha qo'shma so'zlar qo'shib yozilishi kerak?",
+      "options": [
+        "o'n + besh, yigirma + uch",
+        "olib + kel, sotib + ol",
+        "hech + kim, har + bir",
+        "ot + quloq (o'simlik), qo'zi + qorin (zamburug')"
+      ],
+      "answer": 3,
+      "explanation": "Qismlari ma'nosi ko'chib, yangi narsa nomini bildirgan qo'shma otlar qo'shib yoziladi: otquloq, qo'ziqorin; qolganlari ajratib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z to'g'ri yozilgan?",
+      "options": [
+        "tele ko'rsatuv",
+        "fotoapparat",
+        "avto mashina",
+        "radio eshittirish"
+      ],
+      "answer": 1,
+      "explanation": "foto-, tele-, avto-, radio- kabi qismlar bilan kelgan so'zlar qo'shib yoziladi: fotoapparat, teleko'rsatuv, avtomashina, radioeshittirish.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qo'shma so'z to'g'ri yozilgan?",
+      "options": [
+        "Bobomning oqsoqoli ko'kragiga tushardi.",
+        "Bog'da ot quloq ko'karib chiqdi.",
+        "Mahalla oqsoqoli yig'ilishni ochdi.",
+        "Bolalar o'rmondan qo'zi qorin terishdi."
+      ],
+      "answer": 2,
+      "explanation": "Keksa, obro'li kishi ma'nosidagi oqsoqol qo'shib yoziladi; oq soqol ma'nosida esa ajratib yoziladi; otquloq, qo'ziqorin qo'shib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z imloviy jihatdan noto'g'ri yozilgan?",
+      "options": [
+        "o'nbesh",
+        "uchburchak",
+        "beshbarmoq",
+        "mingoyoq"
+      ],
+      "answer": 0,
+      "explanation": "Qo'shma sonlar ajratib yoziladi: o'n besh; birinchi qismi son bo'lgan qo'shma otlar (uchburchak, beshbarmoq, mingoyoq) qo'shib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi ravishlar to'g'ri yozilgan?",
+      "options": [
+        "bu gun, bir dan, alla qachon",
+        "bugun, birdan, allaqachon",
+        "bugun, bir dan, allaqachon",
+        "bu gun, birdan, alla qachon"
+      ],
+      "answer": 1,
+      "explanation": "bugun, birdan, allaqachon kabi qo'shma ravishlar qo'shib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi juftlikda birinchi birikma qo'shib, ikkinchisi ajratib to'g'ri yozilgan?",
+      "options": [
+        "harkim – har bir",
+        "o'nbir – o'n ikki",
+        "olibkeldi – sotib oldi",
+        "bugun – bu yil"
+      ],
+      "answer": 3,
+      "explanation": "bugun qo'shib, bu yil ajratib yoziladi; har kim, o'n bir, olib keldi ham ajratib yozilishi kerak.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z to'g'ri yozilgan?",
+      "options": [
+        "mehmondo'st",
+        "kutub xona",
+        "tabrik noma",
+        "vatan parvar"
+      ],
+      "answer": 0,
+      "explanation": "-do'st, -xona, -noma, -parvar qismlari bilan kelgan so'zlar qo'shib yoziladi: mehmondo'st, kutubxona, tabriknoma, vatanparvar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z ikkinchi qismi fe'l asosli bo'lgani uchun qo'shib yoziladi?",
+      "options": [
+        "toshbaqa",
+        "beshbarmoq",
+        "o'rinbosar",
+        "kinofilm"
+      ],
+      "answer": 2,
+      "explanation": "o'rinbosar so'zining ikkinchi qismi bos- fe'lidan (bosar); toshbaqa — ma'no ko'chishi, beshbarmoq — son, kinofilm — kino- qismi tufayli qo'shib yoziladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi joy nomi to'g'ri yozilgan?",
+      "options": [
+        "Yangi yo'l",
+        "Qashqadaryo",
+        "Qizil qum",
+        "Oq tepa"
+      ],
+      "answer": 1,
+      "explanation": "Qo'shma joy nomlari qo'shib yoziladi: Qashqadaryo, Yangiyo'l, Qizilqum, Oqtepa.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qo'shib yozilishi kerak bo'lgan so'z ajratib yozilgan?",
+      "options": [
+        "Dalada qizil lolalar ochilib yotibdi.",
+        "Biz bu yil Samarqandga sayohat qildik.",
+        "Bobom ko'z oynak taqib olib, gazeta o'qidi.",
+        "Har bir o'quvchi kutubxonaga a'zo bo'ldi."
+      ],
+      "answer": 2,
+      "explanation": "ko'zoynak — yangi narsa nomini bildiruvchi qo'shma ot, qo'shib yoziladi; qolgan gaplarda xato yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

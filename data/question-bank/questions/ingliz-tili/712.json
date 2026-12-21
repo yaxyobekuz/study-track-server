@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 712,
+  "topicName": "Grammatika: Reported speech – other reporting verbs; Reported speech – other reporting structures.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "'I'll definitely call you tomorrow,' Tom said to me.\nChoose the correct reported sentence.",
+      "options": [
+        "Tom promised calling me the next day.",
+        "Tom promised to call me the next day.",
+        "Tom suggested to call me the next day.",
+        "Tom insisted to call me the next day."
+      ],
+      "answer": 1,
+      "explanation": "Promise + to-infinitive; tomorrow → the next day.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Why don't we go to the concert?' said Ana.\nChoose the correct reported sentence.",
+      "options": [
+        "Ana suggested to go to the concert.",
+        "Ana suggested us to go to the concert.",
+        "Ana suggested that we going to the concert.",
+        "Ana suggested going to the concert."
+      ],
+      "answer": 3,
+      "explanation": "Suggest + -ing yoki suggest that + subject + verb; suggest + to-infinitive / suggest + object + to-infinitive noto'g'ri.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'You should see a doctor,' she told him.\nChoose the correct reported sentence.",
+      "options": [
+        "She advised him to see a doctor.",
+        "She advised him seeing a doctor.",
+        "She advised to him to see a doctor.",
+        "She advised that him see a doctor."
+      ],
+      "answer": 0,
+      "explanation": "Advise + object + to-infinitive: advised him to see.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'I didn't take the money,' said Leo.\nChoose the correct reported sentence.",
+      "options": [
+        "Leo denied to take the money.",
+        "Leo refused taking the money.",
+        "Leo denied taking the money.",
+        "Leo admitted to take the money."
+      ],
+      "answer": 2,
+      "explanation": "Inkor qilish — deny + -ing; refuse 'rad etmoq (qilishni xohlamaslik)' ma'nosida va to-infinitive bilan keladi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'I'm sorry I was late,' said Mia.\nChoose the correct reported sentence.",
+      "options": [
+        "Mia apologised for being late.",
+        "Mia apologised to be late.",
+        "Mia apologised for be late.",
+        "Mia apologised that being late."
+      ],
+      "answer": 0,
+      "explanation": "Apologise for + -ing: apologised for being late.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Don't touch the cables!' the technician told us.\nChoose the correct reported sentence.",
+      "options": [
+        "The technician warned us to not touching the cables.",
+        "The technician warned us don't touch the cables.",
+        "The technician warned us not to touch the cables.",
+        "The technician warned not us to touch the cables."
+      ],
+      "answer": 2,
+      "explanation": "Warn + object + not + to-infinitive: warned us not to touch.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'You broke the window, Sam!' said the neighbour.\nChoose the correct reported sentence.",
+      "options": [
+        "The neighbour accused Sam for breaking the window.",
+        "The neighbour blamed Sam of breaking the window.",
+        "The neighbour accused Sam to break the window.",
+        "The neighbour accused Sam of breaking the window."
+      ],
+      "answer": 3,
+      "explanation": "Accuse + object + of + -ing; blame esa 'for' bilan keladi (blame sb for).",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which reported sentence is grammatically INCORRECT?",
+      "options": [
+        "She refused to sign the contract.",
+        "We insisted to pay for the meal.",
+        "He admitted cheating in the test.",
+        "They encouraged me to apply."
+      ],
+      "answer": 1,
+      "explanation": "Insist + on + -ing bo'ladi: We insisted on paying. Qolganlari: refuse to do, admit doing, encourage sb to do — to'g'ri.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Remember to lock the door, Kim,' said Dad.\nChoose the correct reported sentence.",
+      "options": [
+        "Dad reminded Kim locking the door.",
+        "Dad remembered Kim to lock the door.",
+        "Dad reminded Kim to lock the door.",
+        "Dad reminded to Kim to lock the door."
+      ],
+      "answer": 2,
+      "explanation": "Boshqaga eslatish — remind + object + to-infinitive; remember bu tuzilmada ishlatilmaydi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'OK, I'll help you with the video, but only this once,' said Raj.\nChoose the correct reported sentence.",
+      "options": [
+        "Raj agreed to help me with the video.",
+        "Raj agreed helping me with the video.",
+        "Raj accepted helping me with the video.",
+        "Raj agreed me to help with the video."
+      ],
+      "answer": 0,
+      "explanation": "Rozilik — agree + to-infinitive (obyektsiz); accept bu ma'noda -ing/to bilan ishlatilmaydi.",
+      "source": "Gateway B2 (2nd ed.), Unit 7 (mavzu nomi asosida)"
+    }
+  ]
+}

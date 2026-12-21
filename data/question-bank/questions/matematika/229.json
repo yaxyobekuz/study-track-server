@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 229,
+  "topicName": "Parallelogramm va uning xossalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "ABCD parallelogrammda A burchak bissektrisasi BC tomonni K nuqtada kesadi, BK = 7, KC = 3. Parallelogramm perimetrini toping.",
+      "options": [
+        "34",
+        "26",
+        "40",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "∠BKA = ∠KAD = ∠BAK, demak AB = BK = 7. BC = 10, P = 2(7 + 10) = 34.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parallelogrammning tomonlari 5 va 7 ga, bir diagonali 8 ga teng. Ikkinchi diagonalini toping.",
+      "options": [
+        "2√19",
+        "6√2",
+        "10",
+        "2√21"
+      ],
+      "answer": 3,
+      "explanation": "d₁² + d₂² = 2(a² + b²): d₂² = 148 − 64 = 84, d₂ = 2√21.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parallelogrammning tomonlari 8 va 12 ga, ular orasidagi burchak 30° ga teng. Yuzini toping.",
+      "options": [
+        "96",
+        "48√3",
+        "48",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "S = ab·sinα = 8 · 12 · 1/2 = 48.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parallelogrammning tomonlari 6 va 10 ga, kichik balandligi 3 ga teng. Katta balandligini toping.",
+      "options": [
+        "1,8",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Kichik balandlik katta tomonga tushadi: S = 10 · 3 = 30. Katta balandlik 30/6 = 5.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD parallelogrammning A va D burchaklari bissektrisalari BC tomonda yotuvchi nuqtada kesishadi. AB = 6 bo'lsa, parallelogramm perimetrini toping.",
+      "options": [
+        "24",
+        "30",
+        "48",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "Har bir bissektrisa teng yonli uchburchak kesadi: BK = AB = 6, KC = CD = 6. BC = 12, P = 2(6 + 12) = 36.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD parallelogrammning AC = 10 va BD = 16 diagonallari O nuqtada kesishadi. AB = 7 bo'lsa, ∠AOB ni toping.",
+      "options": [
+        "60°",
+        "120°",
+        "45°",
+        "30°"
+      ],
+      "answer": 0,
+      "explanation": "Diagonallar teng ikkiga bo'linadi: AO = 5, BO = 8. Kosinuslar teoremasi: cos∠AOB = (25 + 64 − 49)/80 = 1/2, ∠AOB = 60°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Parallelogrammning diagonallari 8 va 10 ga, ular orasidagi burchak 30° ga teng. Parallelogramm yuzini toping.",
+      "options": [
+        "40",
+        "10",
+        "20",
+        "20√3"
+      ],
+      "answer": 2,
+      "explanation": "S = (1/2)·d₁·d₂·sinφ = (1/2)·8·10·(1/2) = 20.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parallelogrammning tomonlari 4 va 6 ga, o'tkir burchagi 60° ga teng. Katta diagonalini toping.",
+      "options": [
+        "2√7",
+        "2√19",
+        "2√13",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Katta diagonal o'tmas burchak (120°) qarshisida: d² = 16 + 36 + 2·4·6·(1/2) = 76, d = 2√19.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCD parallelogrammda BD diagonal AB tomonga perpendikulyar, AB = 5, AD = 13. Parallelogramm yuzini toping.",
+      "options": [
+        "60",
+        "65",
+        "30",
+        "120"
+      ],
+      "answer": 0,
+      "explanation": "ABD to'g'ri burchakli: BD = √(169 − 25) = 12. S = 2·S(ABD) = 2 · (1/2)·5·12 = 60.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABCD parallelogrammning yuzi 48 ga teng, M — BC tomonning o'rtasi. ABM uchburchak yuzini toping.",
+      "options": [
+        "24",
+        "16",
+        "8",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "S(ABC) = 48/2 = 24, AM mediana uni teng ikkiga bo'ladi: S(ABM) = 12.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

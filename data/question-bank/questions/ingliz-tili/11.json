@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 11,
+  "topicName": "Has/have va sifat + ot",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "She ___ two brothers.",
+      "options": [
+        "have",
+        "is",
+        "has",
+        "are"
+      ],
+      "answer": 2,
+      "explanation": "He/she/it bilan \"has\" ishlatiladi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "My parents ___ a big house.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "is"
+      ],
+      "answer": 0,
+      "explanation": "\"My parents\" = they, ko'plik bilan \"have\" ishlatiladi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct phrase: \"He has ___.\"",
+      "options": [
+        "a car new",
+        "new a car",
+        "an new car",
+        "a new car"
+      ],
+      "answer": 3,
+      "explanation": "Ingliz tilida sifat otdan oldin keladi: a + new + car.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "She has ___ old bike.",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "answer": 1,
+      "explanation": "\"old\" unli tovush bilan boshlanadi — \"an old bike\"; bike birlikda.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct sentence.",
+      "options": [
+        "They are expensives cars.",
+        "They are cars expensive.",
+        "They are expensive cars.",
+        "They are an expensive cars."
+      ],
+      "answer": 2,
+      "explanation": "Sifat ko'plikda o'zgarmaydi va otdan oldin turadi: expensive cars.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is the opposite of \"short\" when we describe a person?",
+      "options": [
+        "small",
+        "tall",
+        "young",
+        "fat"
+      ],
+      "answer": 1,
+      "explanation": "Odam bo'yi haqida: short (past) — tall (baland).",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "My brother has a black dog.",
+        "My brother have a black dog.",
+        "My brother has a dog black.",
+        "My brother have a dog black."
+      ],
+      "answer": 0,
+      "explanation": "\"My brother\" = he — \"has\"; sifat otdan oldin: a black dog.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "I ___ a sister and she ___ two children.",
+      "options": [
+        "has / have",
+        "have / have",
+        "has / has",
+        "have / has"
+      ],
+      "answer": 3,
+      "explanation": "\"I\" bilan \"have\", \"she\" bilan \"has\".",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "We have two bigs bedrooms.",
+        "We have two big bedrooms.",
+        "We has two big bedrooms.",
+        "We have two bedrooms bigs."
+      ],
+      "answer": 1,
+      "explanation": "\"We\" bilan \"have\"; sifat ko'plik qo'shimchasini olmaydi va otdan oldin keladi.",
+      "source": "New Headway Beginner, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: \"Anna has long black hair and blue eyes. Her brother Max has short brown hair and green eyes.\"\nWhich sentence is TRUE?",
+      "options": [
+        "Anna has short hair.",
+        "Max has blue eyes.",
+        "Max has green eyes.",
+        "Anna has brown hair."
+      ],
+      "answer": 2,
+      "explanation": "Matnda Maxning ko'zlari yashil (green eyes) deyilgan; qolganlari matnga zid.",
+      "source": "New Headway Beginner, Unit 4"
+    }
+  ]
+}

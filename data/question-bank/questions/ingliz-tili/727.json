@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 727,
+  "topicName": "Citizenship: Helping a charity.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Our school ___ £500 for the earthquake victims by organising a sponsored run.",
+      "options": [
+        "rose",
+        "arose",
+        "raised",
+        "lifted"
+      ],
+      "answer": 2,
+      "explanation": "'Raise money' — pul yig'moq; raise o'timli fe'l. Rise/arise o'timsiz, lift esa jismoniy ko'tarish.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Maria spends every Saturday sorting clothes at a charity shop and receives no salary for it. Maria is a ___.",
+      "options": [
+        "donor",
+        "volunteer",
+        "sponsor",
+        "beneficiary"
+      ],
+      "answer": 1,
+      "explanation": "Haq olmasdan vaqtini sarflab ishlaydigan odam — volunteer; donor pul/narsa beradi, beneficiary yordam oluvchi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a sponsored swim, the people who promise to pay money for every length you complete are your ___.",
+      "options": [
+        "volunteers",
+        "sponsors",
+        "beneficiaries",
+        "organisers"
+      ],
+      "answer": 1,
+      "explanation": "Sponsored tadbirda har bajarilgan natija uchun pul va'da qilganlar — sponsors.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The campaign aims to raise ___ of the problem of homelessness among young people.",
+      "options": [
+        "notice",
+        "attention",
+        "awareness",
+        "recognition"
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri birikma — 'raise awareness of'; attention bilan 'draw attention to' ishlatiladi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Would you like to make a ___ to our animal shelter? Every pound helps.",
+      "options": [
+        "donor",
+        "donate",
+        "donation",
+        "donating"
+      ],
+      "answer": 2,
+      "explanation": "'Make a donation' — ot kerak; donor shaxs, donate fe'l.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which activity is an example of FUNDRAISING rather than volunteering your time?",
+      "options": [
+        "Organising a cake sale and giving the profits to a shelter",
+        "Reading stories to elderly people at a care home",
+        "Helping to clean up rubbish on a local beach",
+        "Serving hot meals at a homeless centre every week"
+      ],
+      "answer": 0,
+      "explanation": "Fundraising — xayriya uchun pul yig'ish; qolganlari bevosita vaqt va mehnat bilan yordam berish.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "hard",
+      "text": "More than 2,000 blankets ___ to the flood victims last week.",
+      "options": [
+        "have been donated",
+        "donated",
+        "had donated",
+        "were donated"
+      ],
+      "answer": 3,
+      "explanation": "Ko'rpalar o'zi bermaydi — passiv kerak; 'last week' aniq o'tgan vaqt, shuning uchun Past Simple Passive.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence contains a grammatical mistake?",
+      "options": [
+        "She volunteers at a local food bank.",
+        "They raised £300 for the hospital.",
+        "We collected old clothes for refugees.",
+        "He donated the charity fifty pounds."
+      ],
+      "answer": 3,
+      "explanation": "Donate ikki to'ldiruvchi olmaydi: 'donate something TO someone' — He donated fifty pounds to the charity.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Her parents ___ a charity in 2010 to help children with serious illnesses.",
+      "options": [
+        "set up",
+        "put up",
+        "brought up",
+        "made up"
+      ],
+      "answer": 0,
+      "explanation": "Set up — tashkilot tashkil etmoq; put up — qurmoq/joylashtirmoq, bring up — tarbiyalamoq, make up — to'qib chiqarmoq.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The money from the concert will ___ families who lost their homes in the floods.",
+      "options": [
+        "profit",
+        "benefit",
+        "earn",
+        "gain"
+      ],
+      "answer": 1,
+      "explanation": "Benefit someone — kimgadir foyda keltirmoq; profit 'from' bilan, earn/gain esa insonni to'ldiruvchi sifatida olmaydi.",
+      "source": "Gateway B2, Unit 8 (mavzu nomi asosida) — Citizenship: Helping a charity"
+    }
+  ]
+}

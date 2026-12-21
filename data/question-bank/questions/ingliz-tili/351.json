@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 351,
+  "topicName": "Autonomy: Contributing to family life.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "After dinner, can you ____ the table and put the plates in the dishwasher?",
+      "options": [
+        "make",
+        "do",
+        "take",
+        "clear"
+      ],
+      "answer": 3,
+      "explanation": "Ovqatdan keyin stolni yig'ishtirish — clear the table.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which collocation is correct?",
+      "options": [
+        "make the washing-up",
+        "do the washing-up",
+        "make the ironing",
+        "do your bed"
+      ],
+      "answer": 1,
+      "explanation": "Uy ishlari ko'pincha 'do' bilan (do the washing-up, do the ironing), lekin 'make your bed'.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Before a meal, you ____ the table: you put out the knives, forks and plates.",
+      "options": [
+        "lay",
+        "clear",
+        "tidy",
+        "wash"
+      ],
+      "answer": 0,
+      "explanation": "Ovqatdan oldin stol tuzash — lay (set) the table; clear — ovqatdan keyin.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Our family has a weekly plan that shows who does which chore on each day. It's a ____.",
+      "options": [
+        "recipe",
+        "receipt",
+        "rota",
+        "report"
+      ],
+      "answer": 2,
+      "explanation": "Navbatchilik jadvali — rota.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best way to suggest sharing a chore fairly?",
+      "options": [
+        "You always do it, so you can carry on doing it.",
+        "How about taking turns doing the washing-up?",
+        "I'm never going to do the washing-up again.",
+        "The washing-up is boring, so let's leave it."
+      ],
+      "answer": 1,
+      "explanation": "'How about + -ing' — taklif; navbatma-navbat qilish adolatli yechim.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Helping at home can help teenagers become more ____.",
+      "options": [
+        "independence",
+        "independently",
+        "dependence",
+        "independent"
+      ],
+      "answer": 3,
+      "explanation": "'become more' dan keyin sifat kerak — independent.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Lola, 15, cooks dinner twice a week, does her own laundry and looks after her little brother on Saturdays. Which conclusion is best supported?",
+      "options": [
+        "She will never have time to see her friends again.",
+        "She doesn't need to do any homework at all.",
+        "She is learning skills she'll need when she lives alone.",
+        "Her parents don't do any housework themselves."
+      ],
+      "answer": 2,
+      "explanation": "Ovqat pishirish, kir yuvish, ukaga qarash — mustaqil hayot uchun kerakli ko'nikmalar; qolganlari matndan kelib chiqmaydi.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence has a mistake?",
+      "options": [
+        "He makes the vacuuming every day.",
+        "I make my bed every morning.",
+        "She does the shopping on Saturdays.",
+        "We take out the rubbish on Mondays."
+      ],
+      "answer": 0,
+      "explanation": "To'g'risi: 'does the vacuuming' — uy ishlari 'do' bilan.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Parent: \"Your room is a mess again!\" Which reply is the most constructive?",
+      "options": [
+        "It's my room, so I really don't care what it looks like.",
+        "You're always complaining about something in this house.",
+        "Fine — if it bothers you so much, you can tidy it yourself.",
+        "Sorry — I'll tidy it tonight. Could we agree on a day for it each week?"
+      ],
+      "answer": 3,
+      "explanation": "Kechirim + aniq va'da + kelishuv taklifi — konstruktiv muloqot.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "My little brother is only five, so I sometimes ____ him while my parents are at work.",
+      "options": [
+        "look for",
+        "look after",
+        "look up",
+        "look into"
+      ],
+      "answer": 1,
+      "explanation": "'Look after' — g'amxo'rlik qilmoq, qarab turmoq; look for — qidirmoq.",
+      "source": "Gateway B1, Unit 1 (mavzu nomi asosida)"
+    }
+  ]
+}

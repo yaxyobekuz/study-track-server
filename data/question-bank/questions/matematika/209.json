@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 209,
+  "topicName": "Sinuslar va kosinuslar teoremasi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Uchburchakning ikki tomoni 5 va 8, ular orasidagi burchak 60°. Uchinchi tomonni toping.",
+      "options": [
+        "√89",
+        "13",
+        "7",
+        "√129"
+      ],
+      "answer": 2,
+      "explanation": "c^2 = 25 + 64 − 2·5·8·cos 60° = 89 − 40 = 49, c = 7.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda a = 2, b = 3, cos C = 1/4. c tomonni toping.",
+      "options": [
+        "√10",
+        "√13",
+        "√7",
+        "√16"
+      ],
+      "answer": 0,
+      "explanation": "c^2 = 4 + 9 − 2·2·3·1/4 = 13 − 3 = 10, c = √10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 7, 8 va 13 bo'lgan uchburchakning eng katta burchagini toping.",
+      "options": [
+        "150°",
+        "135°",
+        "90°",
+        "120°"
+      ],
+      "answer": 3,
+      "explanation": "Eng katta burchak 13 qarshisida: cos = (49 + 64 − 169)/(2·7·8) = −56/112 = −1/2, burchak 120°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda BC = 6√2, ∠A = 45°, ∠B = 30°. AC ni toping.",
+      "options": [
+        "12",
+        "6",
+        "6√3",
+        "3√2"
+      ],
+      "answer": 1,
+      "explanation": "Sinuslar teoremasi: AC/sin B = BC/sin A, AC = 6√2·(1/2)/(√2/2) = 6.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 5, 6 va 8 bo'lgan uchburchak qanday uchburchak?",
+      "options": [
+        "o'tkir burchakli",
+        "o'tmas burchakli",
+        "to'g'ri burchakli",
+        "teng yonli"
+      ],
+      "answer": 1,
+      "explanation": "5^2 + 6^2 = 61 < 64 = 8^2, demak eng katta burchak kosinusi manfiy — o'tmas burchakli.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "ABC uchburchakda AB = 10, ∠C = 30°. Uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "5",
+        "20",
+        "10√3",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "AB/sin C = 2R: 10/(1/2) = 20 = 2R, R = 10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakning ikki tomoni 8 va 5, ular orasidagi burchak 60°. Uchburchakka tashqi chizilgan aylana radiusini toping.",
+      "options": [
+        "7√3/3",
+        "7/2",
+        "14√3/3",
+        "7√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Uchinchi tomon c^2 = 64 + 25 − 40 = 49, c = 7; R = c/(2 sin 60°) = 7/√3 = 7√3/3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchakda a = 7, b = 5, ∠A = 120°. c tomonni toping.",
+      "options": [
+        "8",
+        "√39",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "a^2 = b^2 + c^2 − 2bc·cos A: 49 = 25 + c^2 + 5c, c^2 + 5c − 24 = 0, c = 3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Uchburchakda sin A : sin B : sin C = 5 : 7 : 8. B burchakni toping.",
+      "options": [
+        "45°",
+        "90°",
+        "60°",
+        "30°"
+      ],
+      "answer": 2,
+      "explanation": "Sinuslar teoremasiga ko'ra tomonlar 5k, 7k, 8k; cos B = (25 + 64 − 49)/(2·5·8) = 1/2, B = 60°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABC uchburchak tomonlari uchun c^2 = a^2 + b^2 − ab√3 tenglik o'rinli. C burchakni toping.",
+      "options": [
+        "60°",
+        "30°",
+        "150°",
+        "45°"
+      ],
+      "answer": 1,
+      "explanation": "Kosinuslar teoremasi bilan solishtirsak, 2ab·cos C = ab√3, cos C = √3/2, C = 30°.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

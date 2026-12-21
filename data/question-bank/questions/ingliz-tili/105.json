@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 105,
+  "topicName": "[Dars boshida oldingi test tahlili — 10 daqiqa.] Lug'at: Rooms; Furniture; Food and drink.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Dad is making breakfast. He is standing next to the cooker, the sink and the fridge. Where is Dad?",
+      "options": [
+        "in the bathroom",
+        "in the bedroom",
+        "in the kitchen",
+        "in the garage"
+      ],
+      "answer": 2,
+      "explanation": "Cooker, sink va fridge — oshxona (kitchen) jihozlari.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "I put my clothes in the ___ in my bedroom.",
+      "options": [
+        "wardrobe",
+        "cooker",
+        "bath",
+        "sofa"
+      ],
+      "answer": 0,
+      "explanation": "Kiyimlar shkafda (wardrobe) saqlanadi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which item do you NOT usually find in a bathroom?",
+      "options": [
+        "shower",
+        "cooker",
+        "washbasin",
+        "toilet"
+      ],
+      "answer": 1,
+      "explanation": "Cooker (plita) oshxonada bo'ladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Keep the milk in the ___ so it stays cold.",
+      "options": [
+        "cupboard",
+        "oven",
+        "armchair",
+        "fridge"
+      ],
+      "answer": 3,
+      "explanation": "Sovuq saqlash uchun muzlatgich — fridge.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which word is NOT a drink?",
+      "options": [
+        "juice",
+        "water",
+        "tea",
+        "bread"
+      ],
+      "answer": 3,
+      "explanation": "Bread — non, ichimlik emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the living room we sit on the ___ and watch TV.",
+      "options": [
+        "sink",
+        "sofa",
+        "shelf",
+        "wardrobe"
+      ],
+      "answer": 1,
+      "explanation": "Mehmonxonada divanda (sofa) o'tirib TV ko'riladi.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which group contains ONLY furniture?",
+      "options": [
+        "bed, desk, armchair",
+        "bed, kitchen, chair",
+        "sofa, pasta, shelf",
+        "table, garden, bed"
+      ],
+      "answer": 0,
+      "explanation": "kitchen, garden — xona/joy, pasta — ovqat; faqat birinchi guruhda mebel.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is logical?",
+      "options": [
+        "I wash my hands in the fridge every day.",
+        "My dad cooks pasta in the wardrobe.",
+        "We have dinner at the table in the dining room.",
+        "We sleep in the armchair in the garage."
+      ],
+      "answer": 2,
+      "explanation": "Faqat bu gapda xona, mebel va harakat bir-biriga mos.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which group of food comes from milk?",
+      "options": [
+        "cheese, butter, yoghurt",
+        "cheese, bread, yoghurt",
+        "butter, eggs, cheese",
+        "yoghurt, honey, rice"
+      ],
+      "answer": 0,
+      "explanation": "Pishloq, sariyog', yogurt — sut mahsulotlari; bread, eggs, honey, rice emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which pair of room and object is NOT typical?",
+      "options": [
+        "kitchen – cooker",
+        "bathroom – fridge",
+        "bedroom – wardrobe",
+        "living room – sofa"
+      ],
+      "answer": 1,
+      "explanation": "Muzlatgich odatda oshxonada bo'ladi, hammomda emas.",
+      "source": "Gateway A1+ Scope & Sequence, Unit 4"
+    }
+  ]
+}

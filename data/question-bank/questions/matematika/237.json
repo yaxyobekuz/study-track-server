@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 237,
+  "topicName": "Ko'pburchaklar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qavariq ko'pburchak ichki burchaklarining yig'indisi 1440° ga teng. Uning nechta tomoni bor?",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "180°(n − 2) = 1440° ⇒ n − 2 = 8, n = 10.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam ko'pburchakning ichki burchagi 156° ga teng. Uning tomonlari sonini toping.",
+      "options": [
+        "15",
+        "12",
+        "18",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Tashqi burchak 180° − 156° = 24°, tashqi burchaklar yig'indisi 360°: n = 360/24 = 15.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qavariq o'n ikki burchakning nechta diagonali bor?",
+      "options": [
+        "66",
+        "108",
+        "60",
+        "54"
+      ],
+      "answer": 3,
+      "explanation": "Diagonallar soni n(n − 3)/2 = 12 · 9/2 = 54.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qavariq ko'pburchakning 44 ta diagonali bor. Uning tomonlari sonini toping.",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "n(n − 3)/2 = 44 ⇒ n² − 3n − 88 = 0 ⇒ n = 11.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam oltiburchakning tomoni 4 ga teng. Uning kichik diagonalini toping.",
+      "options": [
+        "4√3",
+        "8",
+        "2√3",
+        "4√2"
+      ],
+      "answer": 0,
+      "explanation": "Kichik diagonal 120° li burchak qarshisida: d² = 16 + 16 − 2·16·cos120° = 48, d = 4√3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Muntazam oltiburchakning tomoni 6 ga teng. Uning yuzini toping.",
+      "options": [
+        "36√3",
+        "108√3",
+        "27√3",
+        "54√3"
+      ],
+      "answer": 3,
+      "explanation": "Oltiburchak 6 ta teng tomonli uchburchakka bo'linadi: S = 6 · 36√3/4 = 54√3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qavariq ko'pburchak ichki burchaklarining yig'indisi tashqi burchaklari yig'indisidan (har uchda bittadan) 3 marta katta. Ko'pburchak tomonlari sonini toping.",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "180°(n − 2) = 3 · 360° = 1080° ⇒ n − 2 = 6, n = 8.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qavariq beshburchak burchaklari 2 : 3 : 4 : 5 : 6 nisbatda. Uning eng katta burchagini toping.",
+      "options": [
+        "135°",
+        "162°",
+        "144°",
+        "150°"
+      ],
+      "answer": 1,
+      "explanation": "Beshburchak burchaklari yig'indisi 540°, bir qism 540°/20 = 27°, eng kattasi 6 · 27° = 162°.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "ABCDEF muntazam oltiburchakning tomoni 2 ga teng. ACE uchburchak yuzini toping.",
+      "options": [
+        "2√3",
+        "6√3",
+        "3√3",
+        "4√3"
+      ],
+      "answer": 2,
+      "explanation": "ACE — tomoni kichik diagonalga (2√3) teng bo'lgan teng tomonli uchburchak: S = (2√3)²·√3/4 = 3√3.",
+      "source": "IDC_GEOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qavariq ko'pburchakning bir burchagi 120° ga, qolgan barcha burchaklari 150° dan. Ko'pburchakning nechta tomoni bor?",
+      "options": [
+        "11",
+        "12",
+        "10",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "120° + 150°(n − 1) = 180°(n − 2) ⇒ 30n = 330, n = 11.",
+      "source": "IDC_GEOMETRIYA"
+    }
+  ]
+}

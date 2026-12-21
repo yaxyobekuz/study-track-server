@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 44,
+  "topicName": "Ravish turlari davomi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat miqdor-daraja ravishlari berilgan?",
+      "options": [
+        "juda, ancha, sal, g'oyat",
+        "juda, sekin, ancha, sal",
+        "ataylab, biroz, juda, ancha",
+        "kam, ertaga, ancha, juda"
+      ],
+      "answer": 0,
+      "explanation": "Sekin — holat, ataylab — maqsad, ertaga — payt ravishi; A qatordagi so'zlarning barchasi daraja, miqdor bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda maqsad ravishi qatnashgan?",
+      "options": [
+        "U noiloj uyiga qaytib ketdi.",
+        "U eshikni ataylab ochiq qoldirdi.",
+        "U kun bo'yi juda charchadi.",
+        "U bugun darsga kelmadi."
+      ],
+      "answer": 1,
+      "explanation": "'Ataylab' harakatning qasddan, biror maqsadda bajarilganini bildiradi — maqsad ravishi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda miqdor-daraja ravishi sifatga bog'lanib, belgining darajasini ko'rsatgan?",
+      "options": [
+        "U bekatda ancha kutib qoldi.",
+        "Darsdan keyin biroz dam oldik.",
+        "Bu gul juda chiroyli ekan.",
+        "Ukam kitobni ko'p o'qiydi."
+      ],
+      "answer": 2,
+      "explanation": "'Juda' 'chiroyli' sifatiga bog'lanib, belgining darajasini kuchaytirgan; boshqa gaplarda ancha, biroz, ko'p fe'lga bog'langan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda barcha so'zlar ravish yasovchi qo'shimcha bilan hosil qilingan?",
+      "options": [
+        "do'stona, mardlik, tasodifan",
+        "do'stlik, mardlarcha, tasodifiy",
+        "do'stlar, mardlarcha, tasodifan",
+        "do'stona, mardlarcha, tasodifan"
+      ],
+      "answer": 3,
+      "explanation": "-ona, -larcha, -an — ravish yasovchilar; -lik ot, -iy sifat yasaydi, -lar esa ko'plik qo'shimchasi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi -cha qo'shimchasi ravish yasagan?",
+      "options": [
+        "Mehmon biz bilan o'zbekcha gaplashdi.",
+        "Ukam kichik kitobcha o'qidi.",
+        "Bog'da bir qizcha o'ynab yurardi.",
+        "Daftarcha stol ustida qoldi."
+      ],
+      "answer": 0,
+      "explanation": "'O'zbekcha gaplashdi' — qanday? so'rog'iga javob beruvchi ravish; boshqalarida -cha otga kichraytirish ma'nosini qo'shgan.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "'Men ataylab juda erta keldim' gapidagi ravishlar qaysi ketma-ketlikda to'g'ri ko'rsatilgan?",
+      "options": [
+        "sabab – miqdor-daraja – payt",
+        "maqsad – miqdor-daraja – payt",
+        "maqsad – holat – payt",
+        "sabab – holat – o'rin"
+      ],
+      "answer": 1,
+      "explanation": "Ataylab — maqsad, juda — miqdor-daraja, erta — payt ravishi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juft yoki takroriy ravishning yozilishida xato bor?",
+      "options": [
+        "oz-oz",
+        "asta-sekin",
+        "tez tez",
+        "ertaga-indin"
+      ],
+      "answer": 2,
+      "explanation": "Juft va takroriy ravishlar chiziqcha bilan yoziladi: tez-tez.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "'Jo'rttaga' so'zi ravishning qaysi turiga kiradi va qaysi so'roqqa javob beradi?",
+      "options": [
+        "sabab ravishi; nima sababdan?",
+        "holat ravishi; qanday? qay holda?",
+        "miqdor-daraja ravishi; qay darajada?",
+        "maqsad ravishi; nima maqsadda?"
+      ],
+      "answer": 3,
+      "explanation": "'Jo'rttaga' (ataylab, qasddan) harakatning maqsadini bildiradi.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapdagi katta harflar bilan ajratilgan so'z ravish EMAS?",
+      "options": [
+        "U juda KAMTAR yigit edi.",
+        "U xatni ATAYLAB yo'qotdi.",
+        "Bola BIROZ dam oldi.",
+        "Askarlar QAHRAMONLARCHA jang qildi."
+      ],
+      "answer": 0,
+      "explanation": "'Kamtar' 'yigit' otiga bog'lanib, qanday? so'rog'iga javob beruvchi sifat; qolganlari maqsad, miqdor-daraja, holat ravishlari.",
+      "source": "6-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda vaqt miqdorini bildiruvchi yasama ravish bor?",
+      "options": [
+        "Yillik hisobot tayyorlandi.",
+        "U yillab shu orzu bilan yashadi.",
+        "Yillar o'tib, u qishlog'iga qaytdi.",
+        "Bu yilda hosil mo'l bo'ldi."
+      ],
+      "answer": 1,
+      "explanation": "Yil + -lab = yillab (ravish); 'yillik' — sifat, 'yillar', 'yilda' — otning shakllari.",
+      "source": "6-sinf ona tili"
+    }
+  ]
+}

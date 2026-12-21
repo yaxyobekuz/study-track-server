@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 798,
+  "topicName": "Learning to learn: Improving your memory.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "To remember a 12-digit code, Dina splits it into four groups of three digits. Which memory technique is she using?",
+      "options": [
+        "visualisation",
+        "chunking",
+        "rehearsal",
+        "mind mapping"
+      ],
+      "answer": 1,
+      "explanation": "Raqamlarni 3–5 talik guruhlarga bo'lish — chunking; bu qisqa muddatli xotira hajmini kengaytiradi.",
+      "source": "Gateway B2+ SB p.36–37"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To remember that his new classmate is called Rose, Amir imagines her standing in a garden holding a huge red rose. Which technique is this?",
+      "options": [
+        "chunking",
+        "organising",
+        "visualisation",
+        "repetition"
+      ],
+      "answer": 2,
+      "explanation": "Ismni yorqin tasvir bilan bog'lash — visualisation (mnemonic device turi).",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option to complete the sentence.\n\"Before her speech, Malika ______ her opening lines aloud again and again until she could say them without looking at her notes.\"",
+      "options": [
+        "rehearsed",
+        "perceived",
+        "wandered",
+        "assimilated"
+      ],
+      "answer": 0,
+      "explanation": "\"Rehearse\" — eslab qolish uchun qayta-qayta aytib mashq qilish (Key concepts); \"aloud again and again\" faqat shunga mos. Perceive — idrok etmoq, wander — chalg'imoq (to'ldiruvchisiz), assimilate — o'zlashtirmoq.",
+      "source": "Gateway B2+ SB p.36"
+    },
+    {
+      "difficulty": "hard",
+      "text": "According to the advice in 'Tricks to improve your memory', which study plan is the LEAST effective?",
+      "options": [
+        "Studying for an hour, taking a short break, then reviewing the notes aloud.",
+        "Grouping new vocabulary into topics and drawing a mind map.",
+        "Linking new facts to things you already know and repeating them aloud.",
+        "Studying for four hours without a break with the TV on in the background."
+      ],
+      "answer": 3,
+      "explanation": "Maqolada diqqatni chalg'itmaslik (TV, musiqa) va muntazam tanaffus qilish kerakligi aytilgan; taxminan 1,5 soatdan keyin yangi ma'lumot o'zlashtirilmaydi.",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Lola writes 'Photosynthesis' in the middle of a page and draws lines to the words 'light', 'water' and 'carbon dioxide'. Which technique is she using, and why does it work?",
+      "options": [
+        "A mind map – we store information in related groups.",
+        "Chunking – it expands the short-term memory.",
+        "Visualisation – bizarre images are easy to remember.",
+        "Rehearsal – saying things aloud helps recall."
+      ],
+      "answer": 0,
+      "explanation": "Markaziy g'oya va unga bog'langan tarmoqlar — mind map; maqolaga ko'ra xotira ma'lumotni o'zaro bog'langan guruhlarda saqlaydi, shuning uchun tartiblash yordam beradi.",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Why does Nelson Dellis recommend making the images you associate with words as bizarre as possible?",
+      "options": [
+        "Bizarre images are quicker to draw in your notebook.",
+        "Bizarre images help you group items into sets of three.",
+        "Unusual images are easier to remember than ordinary ones.",
+        "Unusual images make you concentrate for exactly eight seconds."
+      ],
+      "answer": 2,
+      "explanation": "Dellis uchun kalit — ma'lumotni \"unforgettable\" qilish; g'ayrioddiy tasvir oddiysidan ko'ra yaxshiroq esda qoladi (\"the more bizarre the better\").",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "medium",
+      "text": "To remember a shopping list – eggs, a lamp and a fish – Ben imagines an egg switching on a lamp that shines on a fish swimming in a bowl. What is Ben doing?",
+      "options": [
+        "chunking the items into smaller groups",
+        "making up a story that links the items",
+        "repeating the items out loud several times",
+        "organising the items into categories"
+      ],
+      "answer": 1,
+      "explanation": "Ro'yxatni eslab qolish uchun Dellis narsalarni bir-biriga bog'laydigan hikoya to'qishni tavsiya qiladi.",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Dellis remembers numbers by associating each one with a word or picture, for example James Bond for the number 7. Which strategy follows the SAME principle?",
+      "options": [
+        "Picturing a swan for the number 2 because of its shape.",
+        "Saying the number 2 aloud ten times.",
+        "Splitting 2222 into 22 and 22.",
+        "Writing the number 2 on a sticky note."
+      ],
+      "answer": 0,
+      "explanation": "Prinsip — raqamni tasvir yoki so'z bilan bog'lash (mnemonic association); qolganlari takrorlash, chunking yoki shunchaki yozib qo'yish.",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Timur reads a new definition while scrolling through messages on his phone, and a minute later he can't recall it at all. According to 'Tricks to improve your memory', what is the most likely reason?",
+      "options": [
+        "He didn't group it with related words.",
+        "He didn't link the word to a bizarre picture in his mind.",
+        "He studied for longer than an hour and a half.",
+        "He didn't give it a few seconds of undivided focus."
+      ],
+      "answer": 3,
+      "explanation": "\"Concentrate\" bo'limi: ma'lumotni o'zlashtirish uchun taxminan sakkiz soniya chalg'imasdan diqqat kerak; Timur xabarlar bilan chalg'igan. Qolgan sabablar vaziyatda ko'rsatilmagan.",
+      "source": "Gateway B2+ SB p.37"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A student says: 'I'll just learn my 40 new words as one long list in random order – sorting them takes too much time.' Which idea from the lesson best explains why this is a poor strategy?",
+      "options": [
+        "You should take a break after about an hour and a half.",
+        "Grouping words or facts into related sets helps memory.",
+        "Saying words out loud makes them 50% easier to remember.",
+        "Bizarre images are the key to remembering names."
+      ],
+      "answer": 1,
+      "explanation": "Maqolaning \"Organise\" bo'limiga ko'ra xotira ma'lumotni bog'liq guruhlarda saqlaydi, shuning uchun so'zlarni mavzular bo'yicha guruhlash samaraliroq.",
+      "source": "Gateway B2+ SB p.37"
+    }
+  ]
+}

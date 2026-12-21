@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 689,
+  "topicName": "Gapirish: Talking about photos; Talking about money; Discussing bitcoins. | Exam success: Talking about photos.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "You are comparing two photos. Which sentence talks about a similarity?",
+      "options": [
+        "Whereas the first photo shows cash, the second doesn't.",
+        "Both photos show people paying for things.",
+        "In contrast, the second photo is taken in a bank.",
+        "Unlike the first photo, the second one is outdoors."
+      ],
+      "answer": 1,
+      "explanation": "\"Both\" o'xshashlikni bildiradi; whereas, in contrast, unlike — farqni ifodalaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence speculates about a photo rather than just describing it?",
+      "options": [
+        "There are two people standing in the photo.",
+        "In the background there is a small shop.",
+        "The woman is wearing a long blue coat.",
+        "The man looks as if he's worried about money."
+      ],
+      "answer": 3,
+      "explanation": "\"Looks as if ...\" ko'rinishdan xulosa chiqarish (taxmin); qolganlari faqat ko'rinib turgan narsalarni tasvirlaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete the sentence: \"It looks ____ they are in a busy street market.\"",
+      "options": [
+        "as if",
+        "as",
+        "that",
+        "so"
+      ],
+      "answer": 0,
+      "explanation": "Look + as if + gap — taxminiy tasvir; \"looks as/that/so they are\" grammatik jihatdan xato.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "According to typical exam advice for talking about photos, what should you do?",
+      "options": [
+        "Describe every small detail of just one photo",
+        "Stop talking as soon as you have described them",
+        "Compare the photos and speculate, not only describe them",
+        "Talk only about the photo that you like more"
+      ],
+      "answer": 2,
+      "explanation": "Fotosurat topshirig'ida rasmlarni solishtirish va taxmin qilish kerak, faqat tasvirlash yetarli emas.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "While talking about a photo, you can't remember the word \"wallet\". What does exam advice tell you to do?",
+      "options": [
+        "Stop and tell the examiner \"I don't know\"",
+        "Say the word in your own language instead",
+        "Paraphrase it, e.g. \"the thing you keep money in\"",
+        "Change the subject to another photo quickly"
+      ],
+      "answer": 2,
+      "explanation": "So'z esdan chiqsa, uni boshqa so'zlar bilan tushuntirish (paraphrase) tavsiya etiladi va gapirishni to'xtatmaslik kerak.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which expression gives you time to think before you answer?",
+      "options": [
+        "Well, let me think about that for a moment...",
+        "To sum up, both photos show money.",
+        "In the first photo there is a bank.",
+        "Both of them are paying by card."
+      ],
+      "answer": 0,
+      "explanation": "\"Well, let me think ...\" — o'ylash uchun vaqt oladigan ibora; qolganlari xulosa yoki tasvir.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Speaker A: \"I think bitcoin is the future of money.\" Speaker B wants to disagree politely. Which response is best for this purpose?",
+      "options": [
+        "That's a completely stupid idea, to be honest.",
+        "Yes, I totally agree with you about that.",
+        "I couldn't agree more with what you said.",
+        "I see what you mean, but its value changes too much."
+      ],
+      "answer": 3,
+      "explanation": "\"I see what you mean, but ...\" — muloyim e'tiroz; birinchisi qo'pol, qolgan ikkitasi rozilik bildiradi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete the sentence: \"In the first photo people are using cash, ____ in the second one they are paying by phone.\"",
+      "options": [
+        "both",
+        "whereas",
+        "also",
+        "as well"
+      ],
+      "answer": 1,
+      "explanation": "Whereas ikki holatni zidlab bog'laydi; both, also, as well o'xshashlik bildiradi va gapni bunday bog'lamaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"The man in the photo is wearing a suit and carrying a briefcase, so he ____ be on his way to work — I'm almost sure.\"",
+      "options": [
+        "must",
+        "can't",
+        "might not",
+        "mustn't"
+      ],
+      "answer": 0,
+      "explanation": "Kuchli dalilga asoslangan ishonchli taxmin — must; mustn't taxmin uchun ishlatilmaydi.",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence correctly describes where something is in a photo?",
+      "options": [
+        "On the background, there's a bank.",
+        "At the background, there's a bank.",
+        "In the background, there's a bank.",
+        "In background, there's a bank."
+      ],
+      "answer": 2,
+      "explanation": "To'g'ri ibora — in the background (in + the).",
+      "source": "Gateway B2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

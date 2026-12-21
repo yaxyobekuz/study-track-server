@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 118,
+  "topicName": "Punktuatsiya amaliy mashqlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "«Bahor keldi. Bog'larda olma o'rik shaftoli gulladi. Albatta bu manzara hammani quvontirdi.» Matnda nechta vergul tushib qolgan?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "4 ta"
+      ],
+      "answer": 2,
+      "explanation": "Uyushiq bo'laklar orasida ikki vergul (olma, o'rik, shaftoli) va «Albatta» kirish so'zidan keyin bitta vergul kerak — jami 3 ta.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«(1) Kecha kutubxonaga bordim. (2) U yerda yangi kitoblar ko'p ekan. (3) Kutubxonachi menga yangi asarlarni ko'rsatdi. (4) Men ikki kitob oldim, lekin, ulardan faqat birini o'qidim.» Qaysi gapda tinish belgisi xatosi bor?",
+      "options": [
+        "4-gapda",
+        "1-gapda",
+        "2-gapda",
+        "3-gapda"
+      ],
+      "answer": 0,
+      "explanation": "Zidlov bog'lovchisi «lekin» dan keyin vergul qo'yilmaydi, vergul faqat undan oldin keladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Otam bog'dan uch xil meva olib keldi (1) olma (2) nok va behi.» Raqamlar o'rniga qaysi belgilar qo'yiladi?",
+      "options": [
+        "(1) tire; (2) vergul",
+        "(1) vergul; (2) vergul",
+        "(1) ikki nuqta; (2) tire",
+        "(1) ikki nuqta; (2) vergul"
+      ],
+      "answer": 3,
+      "explanation": "Umumlashtiruvchi so'z (uch xil meva) dan keyin uyushiq bo'laklar oldidan ikki nuqta qo'yiladi, uyushiq bo'laklar orasida esa vergul.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Men uyga, kech qaytdim chunki darslar uzoq davom etdi.» Gapdagi xatolarni to'g'ri tuzatgan variantni toping.",
+      "options": [
+        "Men uyga kech, qaytdim chunki darslar uzoq davom etdi.",
+        "Men uyga kech qaytdim, chunki darslar uzoq davom etdi.",
+        "Men uyga, kech qaytdim, chunki darslar uzoq davom etdi.",
+        "Men uyga kech qaytdim chunki, darslar uzoq davom etdi."
+      ],
+      "answer": 1,
+      "explanation": "«uyga» dan keyingi vergul ortiqcha; «chunki» bilan boshlangan ergash gap oldidan vergul qo'yilishi kerak.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«(1) Ukam qachon qaytishimni so'radi. (2) Sen ertaga ham kelasanmi. (3) Kim kelganini hech kim bilmasdi. (4) Ustoz kim kechikkanini so'radi.» Qaysi gap oxiriga nuqta o'rniga so'roq belgisi qo'yilishi kerak?",
+      "options": [
+        "2-gap",
+        "1-gap",
+        "3-gap",
+        "4-gap"
+      ],
+      "answer": 0,
+      "explanation": "2-gap -mi yuklamasi bilan tuzilgan so'roq gap; qolganlarida so'roq mazmuni gap ichida bo'lsa ham, gapning o'zi darak gap.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Shubhasiz u g'olib chiqadi. Menimcha bu musobaqa qiziq o'tadi. Afsuski biz bora olmaymiz.» Matnda nechta vergul qo'yilishi kerak?",
+      "options": [
+        "2 ta",
+        "4 ta",
+        "5 ta",
+        "3 ta"
+      ],
+      "answer": 3,
+      "explanation": "Har gapdagi kirish so'z (shubhasiz, menimcha, afsuski) dan keyin bittadan vergul qo'yiladi — jami 3 ta.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi variantda matn tinish belgilari jihatidan to'liq to'g'ri?",
+      "options": [
+        "Ertalab yomg'ir yog'di lekin, tushga yaqin havo ochildi. Biz bog'ga chiqdik: u yerda gullar endigina ochilgan edi.",
+        "Ertalab yomg'ir yog'di, lekin tushga yaqin havo ochildi. Biz, bog'ga chiqdik: u yerda gullar endigina ochilgan edi.",
+        "Ertalab yomg'ir yog'di, lekin tushga yaqin havo ochildi. Biz bog'ga chiqdik: u yerda gullar endigina ochilgan edi.",
+        "Ertalab, yomg'ir yog'di, lekin tushga yaqin havo ochildi. Biz bog'ga chiqdik, u yerda: gullar endigina ochildi."
+      ],
+      "answer": 2,
+      "explanation": "Vergul «lekin» dan oldin qo'yiladi; ega (Biz) kesimdan vergul bilan ajratilmaydi; ikkinchi qism birinchisini izohlagani uchun ikki nuqta o'rinli.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Aziz do'stim: men senga, shuni aytmoqchiman, kitob, eng yaxshi do'st.» Gapda nechta tinish belgisi xato qo'yilgan?",
+      "options": [
+        "2 ta",
+        "4 ta",
+        "3 ta",
+        "5 ta"
+      ],
+      "answer": 1,
+      "explanation": "To'g'risi: «Aziz do'stim, men senga shuni aytmoqchiman: kitob — eng yaxshi do'st.» Undalmadan keyin ikki nuqta, «senga» dan keyin vergul, «aytmoqchiman» dan keyin vergul va «kitob» dan keyin vergul xato — jami 4 ta.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Agar vaqt topsang (1) bizga kel» (2) dedi Akmal. Raqamlar o'rniga qaysi belgilar qo'yiladi?",
+      "options": [
+        "(1) vergul; (2) faqat tire",
+        "(1) vergul; (2) vergul va tire",
+        "(1) belgi qo'yilmaydi; (2) vergul va tire",
+        "(1) tire; (2) vergul va tire"
+      ],
+      "answer": 1,
+      "explanation": "Ko'chirma ichidagi shart ergash gap vergul bilan ajratiladi; darak mazmunidagi ko'chirmadan keyin vergul va tire qo'yiladi.",
+      "source": "TESTLAYN"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda tire noto'g'ri ishlatilgan?",
+      "options": [
+        "Navoiy — buyuk shoir.",
+        "Ikki karra ikki — to'rt.",
+        "U — tajribali shifokor.",
+        "Olma, nok, uzum — hammasi pishdi."
+      ],
+      "answer": 2,
+      "explanation": "Ega kishilik olmoshi bilan ifodalansa, ega va kesim orasiga tire qo'yilmaydi: «U tajribali shifokor.»",
+      "source": "TESTLAYN"
+    }
+  ]
+}

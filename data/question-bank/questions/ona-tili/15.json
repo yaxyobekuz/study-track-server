@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 15,
+  "topicName": "Undosh tovushlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat jarangli undoshlar berilgan?",
+      "options": [
+        "b, d, z, g",
+        "b, p, d, t",
+        "s, z, k, g",
+        "p, t, k, s"
+      ],
+      "answer": 0,
+      "explanation": "b, d, z, g — jarangli; p, t, k, s — jarangsiz undoshlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi so'zlar jarangli va jarangsiz juft undosh bilan farqlanadi?",
+      "options": [
+        "tor — kor",
+        "bol — mol",
+        "tor — dor",
+        "qo'l — qo'r"
+      ],
+      "answer": 2,
+      "explanation": "t (jarangsiz) va d (jarangli) — juft undoshlar; t–k ikkalasi jarangsiz, b–m, l–r ikkalasi jarangli.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zda jarangsiz undosh yo'q?",
+      "options": [
+        "kitob",
+        "bodom",
+        "shamol",
+        "tuz"
+      ],
+      "answer": 1,
+      "explanation": "Bodomdagi b, d, m — jarangli; kitobda k, t, shamolda sh, tuzda t jarangsiz.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi undoshlar sonor (ovozi shovqindan ustun) undoshlar?",
+      "options": [
+        "b, d, g, z",
+        "p, t, k, s",
+        "sh, ch, x, h",
+        "m, n, l, r"
+      ],
+      "answer": 3,
+      "explanation": "Sonor undoshlar — m, n, ng, l, r, y; ularda ovoz shovqindan ustun turadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Hosil bo'lish o'rniga ko'ra lab undoshlari qaysi qatorda berilgan?",
+      "options": [
+        "k, g, ng",
+        "q, g', x",
+        "t, d, s",
+        "b, p, m"
+      ],
+      "answer": 3,
+      "explanation": "b, p, m ikki labning ishtirokida hosil bo'ladi; k, g, ng — til orqa, q, g', x — chuqur til orqa undoshlari.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda chuqur til orqa undoshi (q, g', x) yo'q?",
+      "options": [
+        "qalam",
+        "kitob",
+        "bog'",
+        "xat"
+      ],
+      "answer": 1,
+      "explanation": "k — til orqa undoshi, chuqur til orqa emas; qalamda q, bog'da g', xatda x bor.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda jarangli — jarangsiz juftlari to'g'ri berilgan?",
+      "options": [
+        "b–p, d–t, m–n",
+        "g–k, z–s, l–r",
+        "b–p, d–t, z–s",
+        "v–f, b–m, d–t"
+      ],
+      "answer": 2,
+      "explanation": "m–n, l–r, b–m juftliklarida ikkala undosh ham jarangli; to'g'ri juftlar: b–p, d–t, z–s.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«Shaftoli» so'zida nechta undosh tovush bor?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "3 ta",
+        "6 ta"
+      ],
+      "answer": 0,
+      "explanation": "sh, f, t, l — 4 undosh tovush; «sh» ikki harf bilan yozilsa ham bitta tovush.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda jarangli undoshlar jarangsiz undoshlardan ko'p?",
+      "options": [
+        "daraxt",
+        "kitobcha",
+        "bodring",
+        "paxta"
+      ],
+      "answer": 2,
+      "explanation": "Bodring: b, d, r, ng — hammasi jarangli. Daraxtda 2 ga 2, kitobchada 1 ga 3, paxtada jarangli undosh yo'q.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Hosil bo'lish o'rniga ko'ra bo'g'iz undoshi qaysi?",
+      "options": [
+        "x",
+        "h",
+        "q",
+        "k"
+      ],
+      "answer": 1,
+      "explanation": "h — bo'g'izda hosil bo'ladi; x va q — chuqur til orqa, k — til orqa undoshi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

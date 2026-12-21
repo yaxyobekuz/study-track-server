@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 26,
+  "topicName": "Takrorlash: Fonetika va orfografiya",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'zdagi barcha unlilar til oldi unlilari?",
+      "options": [
+        "ellik",
+        "olma",
+        "kitob",
+        "uzum"
+      ],
+      "answer": 0,
+      "explanation": "ellik so'zidagi e va i — til oldi unlilari; o, u unlilari til orqa unlilariga kiradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'zda yopiq bo'g'inlar soni ochiq bo'g'inlardan ko'p?",
+      "options": [
+        "kitobxona",
+        "o'quvchi",
+        "do'stlik",
+        "bolalar"
+      ],
+      "answer": 2,
+      "explanation": "do'st-lik — ikkala bo'g'in yopiq; ki-tob-xo-na (1 yopiq, 3 ochiq), o'-quv-chi (1/2), bo-la-lar (1/2).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda tovush tushishi, tovush almashinuvi va tovush ortishiga misollar shu tartibda berilgan?",
+      "options": [
+        "shunga – burni – yuragi",
+        "burni – yuragi – shunga",
+        "yuragi – shunga – burni",
+        "burni – shunga – yuragi"
+      ],
+      "answer": 1,
+      "explanation": "burun+i → burni (tushish), yurak+i → yuragi (almashinuv), shu+ga → shunga (n ortishi).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda imlo xatosi bor?",
+      "options": [
+        "Biz bu yil dengizga bordik.",
+        "Bolalar ota-onasiga yordam berishdi.",
+        "Kitobni do'stim uchun oldim.",
+        "U hechqachon yolg'on gapirmaydi."
+      ],
+      "answer": 3,
+      "explanation": "hech qachon ajratib yozilishi kerak; qolgan gaplarda imlo to'g'ri.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi juftlikdagi so'zlar faqat bitta tovush (fonema) bilan farqlanib, ma'nosi o'zgargan?",
+      "options": [
+        "tor – tuyoq",
+        "kitob – kitoblar",
+        "olma – o'rik",
+        "tor – tol"
+      ],
+      "answer": 3,
+      "explanation": "tor va tol faqat oxirgi undosh bilan farq qiladi — bu fonemaning ma'no farqlash vazifasini ko'rsatadi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatordagi qo'sh undoshli so'zlar to'g'ri yozilgan?",
+      "options": [
+        "achiq, katta, ikki",
+        "achchiq, kata, ikki",
+        "achchiq, katta, ikki",
+        "achchiq, katta, iki"
+      ],
+      "answer": 2,
+      "explanation": "Bu so'zlarda undosh qo'sh holda talaffuz qilinadi va yoziladi: achchiq, katta, ikki.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatordagi barcha so'z va birikmalar to'g'ri yozilgan?",
+      "options": [
+        "ot quloq, ota-ona, har kim, Orol dengizi",
+        "otquloq, ota-ona, har kim, Orol dengizi",
+        "otquloq, ota ona, har kim, Orol dengizi",
+        "otquloq, ota-ona, harkim, Orol Dengizi"
+      ],
+      "answer": 1,
+      "explanation": "otquloq qo'shib, ota-ona chiziqcha bilan, har kim ajratib, Orol dengizi — faqat atoqli qism bosh harf bilan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tovush tushishi hisobga olinmay, xato yozilgan?",
+      "options": [
+        "Jirafaning bo'yini juda uzun.",
+        "Bolaning og'zi qulog'ida edi.",
+        "Ukamning burni sovuqdan qizardi.",
+        "Akamning o'g'li maktabga bordi."
+      ],
+      "answer": 0,
+      "explanation": "bo'yin + i → bo'yni bo'lishi kerak: ikkinchi bo'g'indagi i tushadi; og'zi, burni, o'g'li to'g'ri.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z uch bo'g'inli bo'lib, faqat oxirgi bo'g'ini yopiq?",
+      "options": [
+        "maktabda",
+        "kitobxon",
+        "bolalar",
+        "do'stlik"
+      ],
+      "answer": 2,
+      "explanation": "bo-la-lar: ochiq, ochiq, yopiq; mak-tab-da, ki-tob-xon, do'st-lik bu shartga mos emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bosh harf bilan bog'liq xato bor?",
+      "options": [
+        "Biz Dushanba kuni Samarqandga bordik.",
+        "Akam Toshkent davlat universitetida o'qiydi.",
+        "Bizning sinfda o'zbek va rus o'quvchilar bor.",
+        "\"O'tkan kunlar\" romanini o'qib chiqdim."
+      ],
+      "answer": 0,
+      "explanation": "Hafta kunlari kichik harf bilan yoziladi: dushanba.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

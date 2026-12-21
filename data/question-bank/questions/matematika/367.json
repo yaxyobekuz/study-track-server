@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 367,
+  "topicName": "Cilindr",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Silindr o'q kesimining diagonali 10 ga, asos radiusi 3 ga teng. Silindrning to'la sirti yuzini toping.",
+      "options": [
+        "66π",
+        "48π",
+        "60π",
+        "78π"
+      ],
+      "answer": 0,
+      "explanation": "Balandlik h = √(10² − 6²) = 8; S = 2πr(r + h) = 2π·3·11 = 66π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Silindrning o'q kesimi yuzi 36 ga teng kvadratdan iborat. Silindrning hajmini toping.",
+      "options": [
+        "216π",
+        "108π",
+        "36π",
+        "54π"
+      ],
+      "answer": 3,
+      "explanation": "Kvadrat tomoni 6: h = 6, r = 3; V = π·9·6 = 54π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Silindrning yon sirti 24π ga, balandligi 4 ga teng. Silindrning hajmini toping.",
+      "options": [
+        "48π",
+        "36π",
+        "24π",
+        "144π"
+      ],
+      "answer": 1,
+      "explanation": "2πr·4 = 24π dan r = 3; V = π·9·4 = 36π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Silindrning balandligi asos radiusiga teng, hajmi esa 64π. Silindrning to'la sirti yuzini toping.",
+      "options": [
+        "32π",
+        "48π",
+        "64π",
+        "96π"
+      ],
+      "answer": 2,
+      "explanation": "πr³ = 64π dan r = h = 4; S = 2πr(r + h) = 2π·4·8 = 64π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tomonlari 4 va 6 bo'lgan to'g'ri to'rtburchak uzunligi 6 bo'lgan tomoni atrofida aylantirildi. Hosil bo'lgan jismning hajmini toping.",
+      "options": [
+        "144π",
+        "24π",
+        "48π",
+        "96π"
+      ],
+      "answer": 3,
+      "explanation": "Aylanish o'qi bo'lgan tomon balandlik (h = 6), ikkinchi tomon radius (r = 4): V = π·16·6 = 96π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Silindrning asos radiusi 2 marta orttirildi, balandligi esa 4 marta kamaytirildi. Silindrning hajmi qanday o'zgaradi?",
+      "options": [
+        "o'zgarmaydi",
+        "2 marta ortadi",
+        "2 marta kamayadi",
+        "4 marta ortadi"
+      ],
+      "answer": 0,
+      "explanation": "V = πr²h; yangi hajm π(2r)²(h/4) = πr²h, ya'ni hajm o'zgarmaydi.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asos radiusi 5 va balandligi 8 bo'lgan silindr o'qiga parallel va undan 3 masofada o'tuvchi tekislik bilan kesildi. Kesim yuzini toping.",
+      "options": [
+        "80",
+        "48",
+        "64",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "Kesim — to'g'ri to'rtburchak: asosdagi vatar 2√(25 − 9) = 8, balandlik 8; yuzi 64.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Silindr o'q kesimining diagonali 13 ga, balandligi 12 ga teng. Silindrning hajmini toping.",
+      "options": [
+        "300π",
+        "75π",
+        "150π",
+        "60π"
+      ],
+      "answer": 1,
+      "explanation": "Asos diametri √(169 − 144) = 5, r = 5/2; V = π·25/4·12 = 75π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Silindrning yon sirti yoyilmasi tomoni 6π bo'lgan kvadratdan iborat. Silindrning hajmini toping.",
+      "options": [
+        "54π",
+        "18π²",
+        "108π²",
+        "54π²"
+      ],
+      "answer": 3,
+      "explanation": "h = 6π va 2πr = 6π dan r = 3; V = π·9·6π = 54π².",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Quvur (ichi bo'sh silindr)ning tashqi radiusi 5, ichki radiusi 4, uzunligi 10 ga teng. Quvur devorining hajmini toping.",
+      "options": [
+        "10π",
+        "90π",
+        "160π",
+        "250π"
+      ],
+      "answer": 1,
+      "explanation": "V = π(R² − r²)·l = π(25 − 16)·10 = 90π.",
+      "source": "IDC STEREOMETRIYA"
+    }
+  ]
+}

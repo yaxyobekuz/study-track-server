@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 270,
+  "topicName": "Yozish: A story; A poster.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which is the best first sentence for a story?",
+      "options": [
+        "Stories are very interesting for me.",
+        "My name is Ali and I am fifteen.",
+        "In conclusion, reading is very good.",
+        "It was a cold, dark night and the wind was blowing."
+      ],
+      "answer": 3,
+      "explanation": "Hikoya boshi vaqt va muhitni tasvirlab, o'quvchini qiziqtiradi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"I was walking home. ___, I heard a strange noise behind me.\"",
+      "options": [
+        "Suddenly",
+        "Firstly",
+        "In conclusion",
+        "However"
+      ],
+      "answer": 0,
+      "explanation": "Kutilmagan qisqa harakat uchun 'Suddenly' ishlatiladi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"While we ___ dinner, the lights went out.\"",
+      "options": [
+        "was having",
+        "were having",
+        "are having",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "While + past continuous; ega 'we' - were having.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Put the parts of the story in the best order.\n(a) In the end, everybody laughed.\n(b) One day, Sam was walking to school.\n(c) Suddenly, he saw a dog with his homework in its mouth.",
+      "options": [
+        "a - b - c",
+        "c - a - b",
+        "b - c - a",
+        "b - a - c"
+      ],
+      "answer": 2,
+      "explanation": "Boshlanish (One day), voqea (Suddenly), yakun (In the end).",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are making a poster for a school book fair. Which information is the MOST important?",
+      "options": [
+        "the life story of the head teacher",
+        "the date, time and place of the fair",
+        "what the weather was like last week",
+        "the names of every book in the library"
+      ],
+      "answer": 1,
+      "explanation": "Plakatda asosiy ma'lumot: qachon va qayerda.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which sentence is best for a poster?",
+      "options": [
+        "Yesterday we were swapping old books in the hall.",
+        "Books are things that people read in many countries.",
+        "Come and swap your old books - free entry!",
+        "I think that books are quite interesting."
+      ],
+      "answer": 2,
+      "explanation": "Plakat tili qisqa, buyruq maylida va jalb qiluvchi bo'ladi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence in this story has a mistake?",
+      "options": [
+        "Last summer I stayed with my grandparents.",
+        "One afternoon I was reading in the garden.",
+        "In the end, we caught it and let it go.",
+        "Suddenly a bird was flying into the house."
+      ],
+      "answer": 3,
+      "explanation": "Suddenly bilan qisqa, kutilmagan harakat past simple'da: Suddenly a bird flew into the house (was flying emas). Qolgan gaplar to'g'ri.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence makes a story more interesting?",
+      "options": [
+        "The old man opened the door slowly and smiled.",
+        "The man opened the door.",
+        "The man opened the door and the man smiled.",
+        "The man was open the door slowly."
+      ],
+      "answer": 0,
+      "explanation": "Sifat (old) va ravish (slowly) hikoyani jonli qiladi; oxirgisi grammatik xato.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A story starts: \"Sam lost his favourite book on the bus.\" Which is the best ending?",
+      "options": [
+        "First, Sam got on the bus in the morning.",
+        "Suddenly, Sam was losing his book.",
+        "In the end, the driver found it and Sam was happy.",
+        "One day, Sam lost his book on the bus."
+      ],
+      "answer": 2,
+      "explanation": "Yakun 'In the end' bilan muammoning hal bo'lishini aytadi.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Poster: \"Reading Club! Room 12, Library building. Bring your favourite book! All students welcome.\" Which line should you ADD?",
+      "options": [
+        "Books are great fun.",
+        "Room 12 is in the Library building.",
+        "Bring your favourite book.",
+        "Every Tuesday at 4 p.m."
+      ],
+      "answer": 3,
+      "explanation": "Plakatda vaqt (qachon) yetishmayapti; qolganlari bor yoki keraksiz.",
+      "source": "Gateway 2nd ed. A2, Unit 5 (mavzu nomi asosida)"
+    }
+  ]
+}

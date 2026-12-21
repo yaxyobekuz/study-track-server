@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 13,
+  "topicName": "Alifbo, spelling va telefon suhbati",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which letter has the same sound as the word \"you\"?",
+      "options": [
+        "U",
+        "Y",
+        "W",
+        "Q"
+      ],
+      "answer": 0,
+      "explanation": "U harfi /juː/ deb aytiladi — \"you\" so'zi bilan bir xil; Y /waɪ/, W /ˈdʌbljuː/, Q /kjuː/.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which group do ALL the letters have the same vowel sound as \"day\" /eɪ/?",
+      "options": [
+        "A, E, I, O",
+        "B, C, D, E",
+        "A, H, J, K",
+        "F, L, M, N"
+      ],
+      "answer": 2,
+      "explanation": "A, H, J, K harflarining barchasida /eɪ/ tovushi bor; B, C, D, E — /iː/, F, L, M, N — /e/.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In which group do ALL the letters have the same vowel sound as \"see\" /iː/?",
+      "options": [
+        "A, J, K, H",
+        "I, Y, R, O",
+        "F, S, X, L",
+        "B, C, D, G"
+      ],
+      "answer": 3,
+      "explanation": "B, C, D, G — hammasi /iː/ bilan aytiladi; boshqa guruhlarda tovushlar har xil yoki /eɪ/, /e/.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How do you say this email address: sam_brown@gmail.com?",
+      "options": [
+        "sam underscore brown at gmail dot com",
+        "sam dash brown at gmail point com",
+        "sam underscore brown and gmail dot com",
+        "sam hyphen brown at gmail full stop com"
+      ],
+      "answer": 0,
+      "explanation": "\"_\" — underscore, \"@\" — at, \".\" email manzilda — dot deb aytiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "How do British people usually say the phone number 01334?",
+      "options": [
+        "oh one three four",
+        "oh one double three four",
+        "zero thirteen thirty-four",
+        "oh one triple three four"
+      ],
+      "answer": 1,
+      "explanation": "Telefon raqamida 0 — \"oh\", ketma-ket ikki bir xil raqam — \"double three\"; raqamlar bittadan aytiladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A receptionist wants you to spell your surname. Which question is correct?",
+      "options": [
+        "How do you spell you surname?",
+        "How you spell your surname?",
+        "What do you spell your surname?",
+        "How do you spell your surname?"
+      ],
+      "answer": 3,
+      "explanation": "To'g'ri savol: How + do + you + spell + your (egalik olmoshi) surname?",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A man spells his first name on the phone: \"G-R-E-double G\". What is his name?",
+      "options": [
+        "Gregg",
+        "Greg",
+        "Grieg",
+        "Gregor"
+      ],
+      "answer": 0,
+      "explanation": "\"Double G\" — ikkita G harfi: G-R-E-G-G = Gregg.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What's your email address?\nB: ___",
+      "options": [
+        "My email is in Maria.",
+        "It's maria.lopez@yahoo.com.",
+        "It's Maria Lopez, from Spain.",
+        "I'm at 22 Park Road."
+      ],
+      "answer": 1,
+      "explanation": "Email manzil so'ralganda manzilning o'zi aytiladi: It's maria.lopez@yahoo.com.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Put the phone conversation in the correct order.\na) Hi, Sue! This is Kate.\nb) Hello?\nc) Hi, Kate! How are you?\nd) Fine, thanks.",
+      "options": [
+        "a – b – c – d",
+        "b – c – a – d",
+        "b – a – c – d",
+        "a – c – b – d"
+      ],
+      "answer": 2,
+      "explanation": "Telefonni ko'targan odam \"Hello?\" deydi, qo'ng'iroq qilgan o'zini tanishtiradi (This is Kate), keyin hol-ahvol so'raladi va javob beriladi.",
+      "source": "New Headway Beginner"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Three of these letters have the same vowel sound as \"ten\" /e/. Which letter is different?",
+      "options": [
+        "F",
+        "S",
+        "X",
+        "Q"
+      ],
+      "answer": 3,
+      "explanation": "F /ef/, S /es/, X /eks/ — /e/ tovushi bilan; Q esa /kjuː/ deb aytiladi.",
+      "source": "New Headway Beginner"
+    }
+  ]
+}

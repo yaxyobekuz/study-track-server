@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 98,
+  "topicName": "Biriktiruvli qo'shma gap",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap biriktiruv bog'lovchili qo'shma gap?",
+      "options": [
+        "Biz bog'ga bordik va daraxt o'tqazdik.",
+        "Yomg'ir to'xtadi va osmonda kamalak paydo bo'ldi.",
+        "Akam va ukam shaharga ketishdi.",
+        "Yomg'ir to'xtadi, lekin shamol tinmadi."
+      ],
+      "answer": 1,
+      "explanation": "\"Yomg'ir to'xtadi\" va \"osmonda kamalak paydo bo'ldi\" — ikki predikativ qism \"va\" bilan bog'langan; \"Biz bog'ga bordik va ... o'tqazdik\" uyushiq kesimli oddiy gap, \"lekin\"li gap zidlov bog'lovchili.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "Qo'ng'iroq chalindi, va dars boshlandi.",
+        "Qo'ng'iroq chalindi va, dars boshlandi.",
+        "Qo'ng'iroq, chalindi va dars boshlandi.",
+        "Qo'ng'iroq chalindi va dars boshlandi."
+      ],
+      "answer": 3,
+      "explanation": "Qo'shma gap qismlari yakka \"va\" bilan bog'langanda vergul qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Takroriy \"ham ... ham\" bilan bog'langan qo'shma gap qaysi variantda to'g'ri yozilgan?",
+      "options": [
+        "Ham yomg'ir yog'di, ham shamol esdi.",
+        "Ham yomg'ir yog'di ham shamol esdi.",
+        "Ham yomg'ir yog'di, ham, shamol esdi.",
+        "Ham, yomg'ir yog'di, ham shamol esdi."
+      ],
+      "answer": 0,
+      "explanation": "Takroriy bog'lovchi bilan bog'langan qismlar orasiga, ikkinchi \"ham\" oldidan vergul qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Qo'ng'iroq chalindi va o'quvchilar sinfga kirishdi.\" gapida qismlar orasida qanday munosabat bor?",
+      "options": [
+        "Zidlik",
+        "Navbatlashish",
+        "Payt ketma-ketligi",
+        "Inkor"
+      ],
+      "answer": 2,
+      "explanation": "Avval qo'ng'iroq chalindi, keyin o'quvchilar kirishdi — voqealar ketma-ket sodir bo'lgan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda qismlar bir paytda yuz bergan voqealarni bildiradi?",
+      "options": [
+        "Eshik ochildi va xonaga mehmon kirdi.",
+        "Chiroq o'chdi va hamma yoq qorong'i bo'ldi.",
+        "Qo'ng'iroq chalindi va dars tugadi.",
+        "Bolalar o'ynashardi va kattalar suhbatlashib o'tirishardi."
+      ],
+      "answer": 3,
+      "explanation": "Bolalarning o'ynashi va kattalarning suhbatlashishi bir vaqtda davom etgan; qolgan gaplarda ketma-ketlik yoki sabab-natija munosabati bor.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ikkinchi qism birinchi qismdagi voqeaning natijasini bildiradi?",
+      "options": [
+        "Men kitob o'qidim va ukam rasm chizdi.",
+        "Otam ishda edi va onam uyda edi.",
+        "Kuchli shamol turdi va daraxtlar sindi.",
+        "Quyosh porlardi va qushlar sayrardi."
+      ],
+      "answer": 2,
+      "explanation": "Daraxtlarning sinishi kuchli shamolning natijasi — sabab-natija munosabati.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Biriktiruv bog'lovchili qo'shma gap haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Yakka \"va\" dan oldin vergul qo'yilmaydi",
+        "Takroriy \"ham ... ham\" orasida vergul qo'yilmaydi",
+        "\"va\" faqat uyushiq bo'laklarni bog'laydi",
+        "Biriktiruv bog'lovchisi zidlik ma'nosini bildiradi"
+      ],
+      "answer": 0,
+      "explanation": "Yakka \"va\" bilan bog'langan qismlar orasiga vergul qo'yilmaydi; takroriy \"ham ... ham\"da esa qo'yiladi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Kuz keldi, barglar sarg'aydi hamda havo soviy boshladi.\" gapi nechta qismdan iborat va qaysi bog'lovchi qatnashgan?",
+      "options": [
+        "2 qism, va",
+        "3 qism, hamda",
+        "3 qism, va",
+        "2 qism, hamda"
+      ],
+      "answer": 1,
+      "explanation": "Uchta predikativ qism bor: \"kuz keldi\", \"barglar sarg'aydi\", \"havo soviy boshladi\"; oxirgi ikkisi \"hamda\" bilan bog'langan.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda \"ham\" bog'lovchi emas, yuklama vazifasida kelgan?",
+      "options": [
+        "Ham kitob o'qidik, ham kino ko'rdik.",
+        "Men ham bu kitobni o'qiganman.",
+        "Ham opam keldi, ham akam keldi.",
+        "Ham oy chiqdi, ham yulduzlar charaqladi."
+      ],
+      "answer": 1,
+      "explanation": "Yakka \"ham\" bitta so'zdan keyin kelib qo'shish-ta'kid ma'nosini beradi — yuklama; takroriy \"ham ... ham\" esa bog'lovchi.",
+      "source": "9-sinf ona tili"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Dars tugadi. O'quvchilar uyga tarqalishdi.\" gaplari biriktiruv bog'lovchisi yordamida qaysi variantda to'g'ri birlashtirilgan?",
+      "options": [
+        "Dars tugadi va o'quvchilar uyga tarqalishdi.",
+        "Dars tugadi, lekin o'quvchilar uyga tarqalishdi.",
+        "Dars tugadi yoki o'quvchilar uyga tarqalishdi.",
+        "Dars tugadi, va o'quvchilar uyga tarqalishdi."
+      ],
+      "answer": 0,
+      "explanation": "Biriktiruv bog'lovchisi \"va\" ketma-ketlikni ifodalaydi va undan oldin vergul qo'yilmaydi.",
+      "source": "9-sinf ona tili"
+    }
+  ]
+}

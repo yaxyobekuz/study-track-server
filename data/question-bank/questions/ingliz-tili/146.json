@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 146,
+  "topicName": "Review test (Units 4–6): Home time, Connected, Good buys — grammar va vocabulary bo'yicha test.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "\"There ___ some milk in the fridge.\"",
+      "options": [
+        "is",
+        "any",
+        "be",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "'milk' sanalmaydigan ot — 'There is'.",
+      "source": "Gateway A1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"There aren't ___ eggs, so I can't make a cake.\"",
+      "options": [
+        "some",
+        "any",
+        "a",
+        "an"
+      ],
+      "answer": 1,
+      "explanation": "Inkor gapda 'any' ishlatiladi.",
+      "source": "Gateway A1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"We cook in the ___ and we have a shower in the ___.\"",
+      "options": [
+        "kitchen / bathroom",
+        "bathroom / kitchen",
+        "garden / hall",
+        "bedroom / living room"
+      ],
+      "answer": 0,
+      "explanation": "Ovqat oshxonada (kitchen), dush hammomda (bathroom).",
+      "source": "Gateway A1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Can I have any breads and an orange?",
+        "Can I have some bread and an orange?",
+        "Can I have some bread and a orange?",
+        "Can I have a bread and an orange?"
+      ],
+      "answer": 1,
+      "explanation": "'bread' sanalmaydi (some bread), unli bilan boshlangan so'zdan oldin 'an'.",
+      "source": "Gateway A1+, Unit 4 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"My grandma can't use a computer very ___.\"",
+      "options": [
+        "goodly",
+        "best",
+        "well",
+        "nice"
+      ],
+      "answer": 2,
+      "explanation": "'good' sifatining ravishi — well.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"I love ___ photos and my brother likes ___ computer games.\"",
+      "options": [
+        "taking / play",
+        "taking / playing",
+        "to taking / playing",
+        "take / playing"
+      ],
+      "answer": 1,
+      "explanation": "like/love dan keyin fe'l -ing shaklida keladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Click on the ___ to open the website.\"",
+      "options": [
+        "speaker",
+        "printer",
+        "keyboard",
+        "link"
+      ],
+      "answer": 3,
+      "explanation": "Veb-saytni ochish uchun havola (link) bosiladi.",
+      "source": "Gateway A1+, Unit 5 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"What ___ now?\" — \"I'm looking for a present for my mum.\"",
+      "options": [
+        "are you do",
+        "do you do",
+        "are you doing",
+        "you are doing"
+      ],
+      "answer": 2,
+      "explanation": "'now' — present continuous savoli: What are you doing?",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You buy bread and cakes at the ___.",
+      "options": [
+        "butcher's",
+        "chemist's",
+        "baker's",
+        "newsagent's"
+      ],
+      "answer": 2,
+      "explanation": "Non va pishiriqlar baker's da sotiladi.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Look! There ___ a man outside. He ___ at our house.\"",
+      "options": [
+        "is / looks",
+        "are / looks",
+        "are / is looking",
+        "is / is looking"
+      ],
+      "answer": 3,
+      "explanation": "Birlik: There is; 'Look!' — hozirgi harakat: is looking.",
+      "source": "Gateway A1+, Unit 6 (mavzu nomi asosida)"
+    }
+  ]
+}

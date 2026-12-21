@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 157,
+  "topicName": "She'riy shakllar: g'azal va ruboiy",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "G'azalning \"matla\"si deb nimaga aytiladi?",
+      "options": [
+        "Har ikki misrasi o'zaro qofiyalangan birinchi baytiga",
+        "Shoir taxallusi keltirilgan oxirgi baytiga",
+        "Qofiyadan keyin aynan takrorlanuvchi so'z yoki so'zlarga",
+        "Eng mazmunli deb topilgan o'rta baytiga"
+      ],
+      "answer": 0,
+      "explanation": "Matla — g'azalning ochuvchi bayti, uning ikkala misrasi qofiyalanadi (a-a).",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "G'azalning so'nggi baytida \"Ey Foniy, bu dunyoga ko'ngil bog'lama...\" deb shoir o'z taxallusini keltirgan. Bu bayt qanday ataladi?",
+      "options": [
+        "Maqta",
+        "Matla",
+        "Radif",
+        "Fard"
+      ],
+      "answer": 0,
+      "explanation": "Taxallus keladigan oxirgi bayt — maqta; matla — birinchi bayt, radif — takrorlanuvchi so'z.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sahar bo'ldi-yu, bulbul nola qildi yana, / Ko'ngil g'amdin o'zini lola qildi yana\" matlasidagi radifni aniqlang.",
+      "options": [
+        "nola – lola",
+        "bulbul",
+        "sahar",
+        "qildi yana"
+      ],
+      "answer": 3,
+      "explanation": "Radif — qofiyadan keyin aynan takrorlanuvchi so'zlar: \"qildi yana\"; \"nola – lola\" esa qofiyadosh so'zlar.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Yuzing ko'rgach, ko'ngil shodmon bo'lur, / Firoqingda bu jon giryon bo'lur\" baytidagi qofiyadosh so'zlarni toping.",
+      "options": [
+        "shodmon – giryon",
+        "bo'lur – bo'lur",
+        "yuzing – firoqingda",
+        "ko'ngil – jon"
+      ],
+      "answer": 0,
+      "explanation": "Qofiya radifdan oldin keluvchi ohangdosh so'zlar: shodmon – giryon; takrorlangan \"bo'lur\" — radif.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "G'azalga xos qofiyalanish tartibi qaysi?",
+      "options": [
+        "a-a, b-b, v-v, g-g...",
+        "a-a, b-a, v-a, g-a...",
+        "a-b, a-b, a-b...",
+        "a-a-b-a"
+      ],
+      "answer": 1,
+      "explanation": "G'azalda matla misralari qofiyalanadi, keyingi baytlarning faqat ikkinchi misrasi matla qofiyasini takrorlaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ruboiy haqidagi to'g'ri fikrni toping.",
+      "options": [
+        "Besh misrali bandlardan tashkil topadi, har bandda radif bo'lishi shart",
+        "To'rt misradan iborat, odatda a-a-b-a tarzida qofiyalanib, tugal fikr ifodalaydi",
+        "Ikki misradan iborat bo'lib, albatta shoir taxallusi bilan tugaydi",
+        "To'rt misrali, a-b-a-b tarzida qofiyalanadigan ko'p bandli she'r"
+      ],
+      "answer": 1,
+      "explanation": "Ruboiy — to'rt misrali she'r, a-a-b-a (ba'zan a-a-a-a) qofiyalanadi va bir tugal falsafiy fikrni ifodalaydi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ruboiy an'anaviy ravishda qaysi vaznda yoziladi?",
+      "options": [
+        "Barmoq vaznining yetti bo'g'inli shaklida",
+        "Aruzning ramal bahrida",
+        "Erkin (sarbast) vaznda",
+        "Aruzning hazaj bahrida (axrab va axram tarmoqlari)"
+      ],
+      "answer": 3,
+      "explanation": "Ruboiy aruzning hazaj bahri axrab va axram shajaralaridagi maxsus vaznlarda yoziladi.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Ilm izla, bu ilm ila topgaysan jahon, / Ilm ila g'olib bo'lur kishi har zamon, / Johil kishi umrini o'tkazar bekor, / Olimdan qolur dunyoda go'zal nishon\" ruboiysida qaysi misra qofiyalanmagan va qofiyalanish tartibi qanday?",
+      "options": [
+        "4-misra; a-a-a-b",
+        "2-misra; a-b-a-a",
+        "3-misra; a-a-b-a",
+        "1-misra; b-a-a-a"
+      ],
+      "answer": 2,
+      "explanation": "jahon – zamon – nishon qofiyalanadi, 3-misradagi \"bekor\" qofiyasiz; tartib a-a-b-a.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "G'azal va ruboiyni farqlovchi to'g'ri belgini toping.",
+      "options": [
+        "G'azal faqat barmoq vaznida, ruboiy esa faqat erkin vaznda yoziladi",
+        "Ruboiyda matla va maqta bo'lishi shart, g'azalda esa ular bo'lmaydi",
+        "G'azal ko'p baytli bo'lib, matla va maqtaga ega; ruboiy to'rt misrada tugal fikr beradi",
+        "G'azal bir baytdan iborat bo'ladi, ruboiy esa ko'p bandli bo'ladi"
+      ],
+      "answer": 2,
+      "explanation": "G'azal bir necha baytdan tuzilib, matla bilan boshlanib maqta bilan tugaydi; ruboiy esa to'rt misrali yaxlit she'r.",
+      "source": "Universal qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radif haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Qofiyadan oldin keladi va har baytda shakli o'zgarib turadi",
+        "Qofiyadan keyin kelib, baytlar oxirida aynan takrorlanadi; har g'azalda bo'lishi shart emas",
+        "Faqat maqtada keladi va shoir taxallusining o'rnini bosadi",
+        "Har g'azalda bo'lishi shart, radifsiz she'r g'azal hisoblanmaydi"
+      ],
+      "answer": 1,
+      "explanation": "Radif qofiyadan keyin takrorlanuvchi so'z(lar); radifli va radifsiz g'azallar bo'ladi.",
+      "source": "Universal qo'llanma"
+    }
+  ]
+}

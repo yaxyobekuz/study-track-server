@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 5,
+  "topicName": "Mamlakatlar va odamlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "This is Pedro. ___ from Brazil.",
+      "options": [
+        "He's",
+        "She's",
+        "His",
+        "They're"
+      ],
+      "answer": 0,
+      "explanation": "Pedro — erkak, bitta odam: \"He's\" (He is) from Brazil; \"His\" egalikni bildiradi.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "This is my friend. ___ name is Anna.",
+      "options": [
+        "His",
+        "She",
+        "Her",
+        "He"
+      ],
+      "answer": 2,
+      "explanation": "Anna — ayol, ot oldidan egalik olmoshi \"her\" keladi.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: Where ___ Hans from?\nB: He's from Germany.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "his"
+      ],
+      "answer": 1,
+      "explanation": "Bitta odam (Hans = he) haqida so'roq: \"Where is ... from?\"",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Sofia and Marco are from Italy.\" Which sentence means the same?",
+      "options": [
+        "He's from Italy.",
+        "She's from Italy.",
+        "It's from Italy.",
+        "They're from Italy."
+      ],
+      "answer": 3,
+      "explanation": "Ikki kishi uchun \"they\" olmoshi ishlatiladi: They're = They are.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A: What's ___ name?\nB: His name's Kenji.",
+      "options": [
+        "her",
+        "his",
+        "he",
+        "your"
+      ],
+      "answer": 1,
+      "explanation": "Javob \"His name's\" — demak savol ham erkak haqida: \"What's his name?\"",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Tokyo is a city in ___.",
+      "options": [
+        "China",
+        "Spain",
+        "Brazil",
+        "Japan"
+      ],
+      "answer": 3,
+      "explanation": "Tokio — Yaponiya (Japan) poytaxti.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which word is wrong?\n\"This is Maria. His from Spain.\"",
+      "options": [
+        "This",
+        "from",
+        "His",
+        "Spain"
+      ],
+      "answer": 2,
+      "explanation": "Maria — ayol va bu yerda fe'l kerak: \"She's from Spain\"; \"His\" — erkak egalik olmoshi.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "He's from England. ___ name is James.",
+      "options": [
+        "His",
+        "He's",
+        "He",
+        "Her"
+      ],
+      "answer": 0,
+      "explanation": "Ot (name) oldidan egalik olmoshi kerak: \"His name\"; \"He's\" = He is.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "A: Where are Ali and Leyla from?\nB: ___",
+      "options": [
+        "He's from Turkey.",
+        "She's from Turkey.",
+        "They're from Turkey.",
+        "They from Turkey."
+      ],
+      "answer": 2,
+      "explanation": "Ikki kishi — \"they\", va \"to be\" fe'li tushib qolmasligi kerak: They're = They are.",
+      "source": "New Headway Beginner, Unit 2"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which answer is correct?\nA: What's her name and where's she from?",
+      "options": [
+        "Her name's Carla. She's from Mexico.",
+        "She's name's Carla. Her from Mexico.",
+        "Her name's Carla. Her from Mexico.",
+        "She name's Carla. She's from Mexico."
+      ],
+      "answer": 0,
+      "explanation": "Ot oldidan \"her\" (Her name), fe'l bilan \"she's\" (She's from) ishlatiladi.",
+      "source": "New Headway Beginner, Unit 2"
+    }
+  ]
+}

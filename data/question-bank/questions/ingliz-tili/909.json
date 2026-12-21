@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 909,
+  "topicName": "Grammatika: Modifying comparative and superlative forms. | Exam success: Word formation, Transformations.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Living in the capital is ____ more expensive than living in a small town.'",
+      "options": [
+        "far",
+        "very",
+        "too",
+        "so"
+      ],
+      "answer": 0,
+      "explanation": "Qiyosiy daraja oldidan kuchaytiruvchi: far/much/a lot; 'very more' noto'g'ri.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'It was ____ the best result in the class — nobody else came close.'",
+      "options": [
+        "much more",
+        "far more",
+        "by far",
+        "very"
+      ],
+      "answer": 2,
+      "explanation": "Orttirma daraja (the best) oldidan: by far.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'This year's exam was ____ as difficult as last year's — almost everyone passed.'",
+      "options": [
+        "far more",
+        "slightly",
+        "a lot",
+        "nowhere near"
+      ],
+      "answer": 3,
+      "explanation": "'Nowhere near as ... as' — umuman unchalik emas; 'as ... as' bilan faqat shu variant mos.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: 'Her English is ____ better than mine, but only a little.'",
+      "options": [
+        "considerably",
+        "slightly",
+        "far",
+        "by far"
+      ],
+      "answer": 1,
+      "explanation": "'Only a little' — kichik farq: slightly.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Word formation: 'Her ____ in science earned her a place at a top university.' (ACHIEVE)",
+      "options": [
+        "achievable",
+        "achiever",
+        "achieving",
+        "achievements"
+      ],
+      "answer": 3,
+      "explanation": "'Her' dan keyin ot kerak; ma'no bo'yicha 'achievements' (yutuqlar) — 'achiever' shaxsni bildiradi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Word formation: 'The results were completely ____ — nobody saw them coming.' (PREDICT)",
+      "options": [
+        "predictable",
+        "unpredictably",
+        "unpredictable",
+        "predictably"
+      ],
+      "answer": 2,
+      "explanation": "'Were' dan keyin sifat kerak, 'nobody saw them coming' — inkor prefiksi: unpredictable.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Transformation: 'This course is much less demanding than I expected.' (NEAR)\n'This course is ____ demanding as I expected.'",
+      "options": [
+        "not near as",
+        "nowhere near as",
+        "near as not",
+        "nearly not as"
+      ],
+      "answer": 1,
+      "explanation": "To'g'ri birikma: nowhere near as ... as.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is INCORRECT?",
+      "options": [
+        "She is very taller than her sister.",
+        "She is a great deal taller than her sister.",
+        "She's easily the tallest in her class.",
+        "She is considerably taller than her sister."
+      ],
+      "answer": 0,
+      "explanation": "'Very' qiyosiy daraja bilan ishlatilmaydi; much/far/a great deal kerak.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Transformation: 'Nobody in the team is anywhere near as fast as Bek.' (FAR)\n'Bek is ____ in the team.'",
+      "options": [
+        "by far the fastest",
+        "by far fastest",
+        "far faster",
+        "the far fastest"
+      ],
+      "answer": 0,
+      "explanation": "Orttirma darajani kuchaytirish: by far + the + superlative; artikl tushib qolishi mumkin emas.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Complete: 'Fees this year are ____ higher than last year — they have almost doubled.'",
+      "options": [
+        "marginally",
+        "slightly",
+        "fractionally",
+        "considerably"
+      ],
+      "answer": 3,
+      "explanation": "Deyarli ikki baravar — katta farq: considerably; qolganlari kichik farqni bildiradi.",
+      "source": "Gateway C1 syllabus, Unit 1"
+    }
+  ]
+}

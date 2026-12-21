@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 137,
+  "topicName": "Asosiy trigonometrik ayniyatlar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "sinα = 3/5 va π/2 < α < π bo'lsa, tgα ni toping.",
+      "options": [
+        "3/4",
+        "−4/3",
+        "4/3",
+        "−3/4"
+      ],
+      "answer": 3,
+      "explanation": "cosα = −√(1 − 9/25) = −4/5 (II chorak), tgα = (3/5) : (−4/5) = −3/4.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "tgα = 2 bo'lsa, (sinα + cosα)/(sinα − cosα) ni hisoblang.",
+      "options": [
+        "3",
+        "1/3",
+        "−3",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Surat va maxrajni cosα ga bo'lamiz: (tgα + 1)/(tgα − 1) = 3/1 = 3.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soddalashtiring: (1 − cos²α)(1 + ctg²α)",
+      "options": [
+        "sin²α",
+        "1",
+        "cos²α",
+        "tg²α"
+      ],
+      "answer": 1,
+      "explanation": "1 − cos²α = sin²α, 1 + ctg²α = 1/sin²α; ko'paytma 1 ga teng.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sinα + cosα = 1/2 bo'lsa, sinα·cosα ni toping.",
+      "options": [
+        "3/8",
+        "−3/4",
+        "−3/8",
+        "1/8"
+      ],
+      "answer": 2,
+      "explanation": "Kvadratga oshiramiz: 1 + 2sinα·cosα = 1/4 ⇒ sinα·cosα = −3/8.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "tgα + ctgα = 3 bo'lsa, tg²α + ctg²α ni toping.",
+      "options": [
+        "9",
+        "11",
+        "7",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "(tgα + ctgα)² = tg²α + 2tgα·ctgα + ctg²α = tg²α + ctg²α + 2; demak 9 − 2 = 7.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "cosα = −5/13 va π < α < 3π/2 bo'lsa, 13sinα + 12tgα ni hisoblang.",
+      "options": [
+        "−84/5",
+        "204/5",
+        "−204/5",
+        "84/5"
+      ],
+      "answer": 3,
+      "explanation": "III chorakda sinα = −12/13, tgα = 12/5. 13·(−12/13) + 12·12/5 = −12 + 144/5 = 84/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Soddalashtiring: sin⁴α − cos⁴α + cos²α",
+      "options": [
+        "sin²α",
+        "cos²α",
+        "1",
+        "2sin²α − 1"
+      ],
+      "answer": 0,
+      "explanation": "sin⁴α − cos⁴α = (sin²α − cos²α)(sin²α + cos²α) = sin²α − cos²α; unga cos²α qo'shilsa sin²α.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "tgα = 1/3 bo'lsa, 2sin²α + 3sinα·cosα − cos²α ni hisoblang.",
+      "options": [
+        "2/9",
+        "1/5",
+        "1/3",
+        "2/5"
+      ],
+      "answer": 1,
+      "explanation": "Ifodani sin²α + cos²α ga bo'lib, cos²α ga qisqartiramiz: (2tg²α + 3tgα − 1)/(tg²α + 1) = (2/9)/(10/9) = 1/5.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "medium",
+      "text": "1 + tg²α = 4 va α IV chorakda yotsa, sinα ni toping.",
+      "options": [
+        "√3/2",
+        "−1/2",
+        "1/2",
+        "−√3/2"
+      ],
+      "answer": 3,
+      "explanation": "1 + tg²α = 1/cos²α = 4 ⇒ cosα = 1/2 (IV chorak), sinα = −√(1 − 1/4) = −√3/2.",
+      "source": "IDC 3"
+    },
+    {
+      "difficulty": "hard",
+      "text": "sinα·cosα = 1/3 bo'lsa, sin⁴α + cos⁴α ni toping.",
+      "options": [
+        "1/9",
+        "7/9",
+        "5/9",
+        "2/3"
+      ],
+      "answer": 1,
+      "explanation": "sin⁴α + cos⁴α = (sin²α + cos²α)² − 2sin²α·cos²α = 1 − 2·1/9 = 7/9.",
+      "source": "IDC 3"
+    }
+  ]
+}

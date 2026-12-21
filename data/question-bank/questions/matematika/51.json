@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 51,
+  "topicName": "Tenglama va tenglamalar sistemasi orqali yechiladigan matnli masalalar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ikki sonning yig'indisi 48 ga teng. Birinchi son ikkinchisining 3 baravaridan 4 ta kam. Birinchi sonni toping.",
+      "options": [
+        "35",
+        "13",
+        "36",
+        "33"
+      ],
+      "answer": 0,
+      "explanation": "b + (3b − 4) = 48 ⇒ 4b = 52 ⇒ b = 13; birinchi son 3·13 − 4 = 35.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Oralig'i 360 km bo'lgan ikki shahardan bir vaqtda bir-biriga qarab avtobus va yengil mashina yo'lga chiqdi va 3 soatdan keyin uchrashdi. Mashinaning tezligi avtobusnikidan 20 km/soat ortiq. Avtobusning tezligini toping (km/soat).",
+      "options": [
+        "70",
+        "60",
+        "50",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "3(v + v + 20) = 360 ⇒ 2v + 20 = 120 ⇒ v = 50.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "20 ta bilet sotildi: kattalar bileti 5000 so'm, bolalar bileti 3000 so'm. Jami 76 000 so'm tushgan bo'lsa, nechta kattalar bileti sotilgan?",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "5000k + 3000(20 − k) = 76 000 ⇒ 2000k = 16 000 ⇒ k = 8.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ota 40 yoshda, o'g'li 10 yoshda. Necha yildan keyin ota o'g'lidan 3 marta katta bo'ladi?",
+      "options": [
+        "10",
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "40 + t = 3(10 + t) ⇒ 40 + t = 30 + 3t ⇒ t = 5.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "10% li 200 g tuzli eritmaga necha gramm suv qo'shilsa, 8% li eritma hosil bo'ladi?",
+      "options": [
+        "40",
+        "25",
+        "50",
+        "250"
+      ],
+      "answer": 2,
+      "explanation": "Tuz 20 g. 20/(200 + w) = 0.08 ⇒ 200 + w = 250 ⇒ w = 50.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ikki xonali sonning raqamlari yig'indisi 9 ga teng. Raqamlari o'rni almashtirilsa, son 27 ga ortadi. Sonni toping.",
+      "options": [
+        "63",
+        "45",
+        "27",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "a + b = 9 va (10b + a) − (10a + b) = 27 ⇒ b − a = 3; a = 3, b = 6, son 36.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qayiq daryo oqimi bo'yicha 48 km ni 3 soatda, oqimga qarshi shu masofani 4 soatda bosib o'tdi. Daryo oqimining tezligini toping (km/soat).",
+      "options": [
+        "2",
+        "14",
+        "4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "v + c = 48/3 = 16, v − c = 48/4 = 12 ⇒ 2c = 4 ⇒ c = 2.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "3 ta daftar va 2 ta ruchka 11 000 so'm, 2 ta daftar va 3 ta ruchka 9 000 so'm turadi. Bitta daftarning narxini toping (so'm).",
+      "options": [
+        "1000",
+        "3000",
+        "4000",
+        "2000"
+      ],
+      "answer": 1,
+      "explanation": "Qo'shsak 5(d + r) = 20 000 ⇒ d + r = 4000; ayirsak d − r = 2000 ⇒ d = 3000.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Piyoda 4 km/soat tezlik bilan yo'lga chiqdi. 3 soatdan keyin uning ortidan shu joydan velosipedchi 12 km/soat tezlik bilan yo'lga chiqdi. Velosipedchi piyodaga boshlang'ich joydan necha km masofada yetib oladi?",
+      "options": [
+        "12",
+        "18",
+        "6",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "12t = 4(t + 3) ⇒ 8t = 12 ⇒ t = 1.5 soat; masofa 12·1.5 = 18 km.",
+      "source": "IDC 1"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ikki sonning yig'indisi 120 ga teng. Birinchi sonning 40% i ikkinchi sonning 60% iga teng. Birinchi sonni toping.",
+      "options": [
+        "48",
+        "72",
+        "60",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "0.4a = 0.6(120 − a) ⇒ a = 72 (ikkinchisi 48).",
+      "source": "IDC 1"
+    }
+  ]
+}

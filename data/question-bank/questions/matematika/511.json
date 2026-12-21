@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 511,
+  "topicName": "Ch 14: Exponential Growth & Compound Interest",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Ali deposits $2,000 in an account that earns 5% interest compounded annually. If he makes no other deposits or withdrawals, what will the balance be after 3 years?",
+      "options": [
+        "$2,300.00",
+        "$2,431.01",
+        "$2,310.00",
+        "$2,315.25"
+      ],
+      "answer": 3,
+      "explanation": "2000 · 1,05^3 = 2315,25. $2,300 — oddiy foiz xatosi.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A bacteria population starts at 500 and doubles every 4 hours. What will the population be after 12 hours?",
+      "options": [
+        "2,000",
+        "1,500",
+        "4,000",
+        "8,000"
+      ],
+      "answer": 2,
+      "explanation": "12/4 = 3 marta ikki baravar: 500 · 2^3 = 4000.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A car worth $1,200 loses 8% of its value each year. Which function models its value, in dollars, after t years?",
+      "options": [
+        "f(t) = 1,200(0.08)^t",
+        "f(t) = 1,200(0.92)^t",
+        "f(t) = 1,200(1.08)^t",
+        "f(t) = 1,200 − 0.08t"
+      ],
+      "answer": 1,
+      "explanation": "Har yil 8% kamaysa, 92% qoladi: ko'paytuvchi 1 − 0,08 = 0,92.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "The function f(t) = 350(1.12)^t models the number of members of a club t years after it was founded. What does 1.12 represent?",
+      "options": [
+        "The membership increases by 12% each year.",
+        "The membership increases by 1.12 members each year.",
+        "The club began with 1.12 times 350 members.",
+        "The membership increases by 112% each year."
+      ],
+      "answer": 0,
+      "explanation": "Asos 1,12 = 1 + 0,12: har yili 12% o'sish.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A $1,000 investment earns 8% annual interest compounded quarterly. To the nearest cent, what is its value after 2 years?",
+      "options": [
+        "$1,166.40",
+        "$1,171.66",
+        "$1,160.00",
+        "$1,173.51"
+      ],
+      "answer": 1,
+      "explanation": "1000(1 + 0,08/4)^(4·2) = 1000 · 1,02^8 ≈ 1171,66.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A sample of 80 grams of a substance has a half-life of 5 years. How many grams will remain after 20 years?",
+      "options": [
+        "10",
+        "20",
+        "2.5",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "20/5 = 4 yarim yemirilish: 80 · (1/2)^4 = 5.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The amount of a resource, in tons, t months from now is modeled by A = 600(1.21)^(t/12). Which statement best describes how the amount changes?",
+      "options": [
+        "It increases by 10% every 6 months.",
+        "It increases by 21% every 6 months.",
+        "It increases by 10.5% every 6 months.",
+        "It increases by 1.21% every month."
+      ],
+      "answer": 0,
+      "explanation": "1,21^(t/12) = (1,1^2)^(t/12) = 1,1^(t/6): har 6 oyda 10%.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "The value of an investment increases by 44% every 2 years. Assuming the same yearly percent increase each year, by what percent does the value increase each year?",
+      "options": [
+        "22%",
+        "44%",
+        "20%",
+        "12%"
+      ],
+      "answer": 2,
+      "explanation": "(1 + r)^2 = 1,44 ⇒ 1 + r = 1,2; 22% — 44% ni 2 ga bo'lish xatosi.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Account A starts with $1,000 and earns 6% simple interest per year. Account B starts with $1,000 and earns 6% interest compounded annually. To the nearest dollar, how much more is in Account B than in Account A after 10 years?",
+      "options": [
+        "$149",
+        "$600",
+        "$0",
+        "$191"
+      ],
+      "answer": 3,
+      "explanation": "B: 1000 · 1,06^10 ≈ 1790,85; A: 1000 + 10 · 60 = 1600; farq ≈ 191.",
+      "source": "College Panda Math, Ch 14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "An exponential function f(t) = a · b^t, where b > 0, satisfies f(2) = 180 and f(4) = 405. What is the value of f(0)?",
+      "options": [
+        "80",
+        "120",
+        "45",
+        "90"
+      ],
+      "answer": 0,
+      "explanation": "b^2 = 405/180 = 2,25 ⇒ b = 1,5; a = 180/2,25 = 80.",
+      "source": "College Panda Math, Ch 14"
+    }
+  ]
+}

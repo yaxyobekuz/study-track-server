@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 75,
+  "topicName": "Ergashtiruvchi bog'lovchilar",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda sabab ma'nosini bildiruvchi ergashtiruvchi bog'lovchi bor?",
+      "options": [
+        "Darsga kech qoldim, chunki avtobus kelmadi.",
+        "U go'yo hech narsa eshitmagandek o'tirardi.",
+        "Garchi charchagan bo'lsa ham, ishni tugatdi.",
+        "Agar vaqt bo'lsa, kinoga boramiz."
+      ],
+      "answer": 0,
+      "explanation": "«Chunki» — sabab bog'lovchisi; agar — shart, garchi — to'siqsiz, go'yo — o'xshatish.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat shart bog'lovchilari berilgan?",
+      "options": [
+        "garchi, go'yo, basharti",
+        "agar, basharti, mabodo",
+        "mabodo, chunki, go'yoki",
+        "chunki, negaki, agar"
+      ],
+      "answer": 1,
+      "explanation": "Agar, basharti, mabodo — shart ma'nosini bildiruvchi ergashtiruvchi bog'lovchilar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Garchi» bog'lovchisi qanday ma'no ifodalaydi?",
+      "options": [
+        "Harakat amalga oshishi uchun zarur shartni",
+        "Bir harakatning boshqasiga o'xshatilishini",
+        "Bir harakat ikkinchisining yuz berishiga to'sqinlik qilmaganini",
+        "Ikkinchi harakatning yuz berish sababini"
+      ],
+      "answer": 2,
+      "explanation": "«Garchi» — to'siqsiz bog'lovchi: «Garchi charchagan bo'lsa ham, ishladi» — charchoq ishlashga to'siq bo'lmagan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Bo'sh o'ringa mos bog'lovchini qo'ying: «... ertaga yomg'ir yog'sa, sayohat qoldiriladi.»",
+      "options": [
+        "Go'yo",
+        "Chunki",
+        "Garchi",
+        "Mabodo"
+      ],
+      "answer": 3,
+      "explanation": "Gapda shart ma'nosi bor (-sa shakli), shart bog'lovchisi «mabodo» mos keladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda o'xshatish ma'nosidagi ergashtiruvchi bog'lovchi qo'llangan?",
+      "options": [
+        "Garchi kech bo'lsa ham, yo'lga chiqdik.",
+        "U menga go'yo birinchi marta ko'rayotgandek qaradi.",
+        "U kelmadi, chunki kasal edi.",
+        "Agar so'rasang, aytib beraman."
+      ],
+      "answer": 1,
+      "explanation": "«Go'yo» — o'xshatish (chog'ishtirish) bog'lovchisi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ergashtiruvchi bog'lovchilarning teng bog'lovchilardan asosiy farqi nimada?",
+      "options": [
+        "Faqat uyushiq bo'laklarni teng holda bog'laydi",
+        "Faqat so'z birikmasi ichida qo'llanadi",
+        "Gapda doim takroriy holda keladi",
+        "Qismlardan birini ikkinchisiga tobe qilib bog'laydi"
+      ],
+      "answer": 3,
+      "explanation": "Ergashtiruvchi bog'lovchi bog'langan qismlardan birini (sabab, shart va h.k.) ikkinchisiga tobe qiladi; teng bog'lovchilar teng huquqli qismlarni bog'laydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "«Kech qoldim, chunki yo'l tirband edi» gapini ma'nosini saqlagan holda qayta tuzing.",
+      "options": [
+        "Agar yo'l tirband bo'lsa, kech qoldim.",
+        "Garchi yo'l tirband bo'lsa ham, kech qoldim.",
+        "Yo'l tirband edi, shuning uchun kech qoldim.",
+        "Kech qoldim, shuning uchun yo'l tirband edi."
+      ],
+      "answer": 2,
+      "explanation": "«Chunki» sababni, «shuning uchun» natijani boshlaydi: sabab (tirbandlik) — natija (kech qolish) tartibi saqlanishi kerak.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda bog'lovchi mazmunga mos tanlanmagan?",
+      "options": [
+        "Havo juda issiq edi, shuning uchun soyaga o'tirdik.",
+        "Havo juda issiq edi, chunki biz soyaga o'tirdik.",
+        "Havo issiq bo'lsa ham, biz quyoshda o'tirdik.",
+        "Biz soyaga o'tirdik, chunki havo juda issiq edi."
+      ],
+      "answer": 1,
+      "explanation": "Ikkinchi gapda sabab va natija almashib ketgan: issiq havo soyaga o'tirishning sababi, natijasi emas, shuning uchun «chunki» bu yerda mos emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "«... yordam kerak bo'lsa, menga qo'ng'iroq qiling» gapidagi bo'sh o'ringa qaysi bog'lovchi mazmunan MOS KELMAYDI?",
+      "options": [
+        "garchi",
+        "agar",
+        "basharti",
+        "mabodo"
+      ],
+      "answer": 0,
+      "explanation": "Gapda shart ma'nosi bor: agar, basharti, mabodo — shart bog'lovchilari; «garchi» to'siqsiz bog'lovchi bo'lib, «-sa ham» bilan keladi va bu yerga mos emas.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ergashtiruvchi bog'lovchi qatnashmagan?",
+      "options": [
+        "Kun isidi, ammo shamol tinmadi.",
+        "Garchi kun isigan bo'lsa ham, shamol tinmadi.",
+        "Agar kun isisa, ekin ekamiz.",
+        "Kun isidi, shuning uchun ekin ekdik."
+      ],
+      "answer": 0,
+      "explanation": "«Ammo» — teng (zidlov) bog'lovchi; agar, shuning uchun, garchi — ergashtiruvchi bog'lovchilar.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

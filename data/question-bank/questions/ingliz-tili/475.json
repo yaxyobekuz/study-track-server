@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 475,
+  "topicName": "ICT: Protecting yourself on the Internet.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which password is the strongest?",
+      "options": [
+        "password123",
+        "Alisher2008",
+        "qwertyuiop",
+        "T7#mq!Lr2v"
+      ],
+      "answer": 3,
+      "explanation": "Kuchli parol — tasodifiy harf, raqam va belgilar aralashmasi; ism, yil va oddiy so'zlar oson topiladi.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You get an email: 'Your bank account is blocked. Click this link and enter your PIN to unlock it.' This is most likely ___.",
+      "options": [
+        "a firewall",
+        "an update",
+        "phishing",
+        "a backup"
+      ],
+      "answer": 2,
+      "explanation": "Soxta xat orqali parol/PIN o'g'irlash — phishing.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What is the safest thing to do on a public Wi-Fi network in a café?",
+      "options": [
+        "Check your bank account quickly",
+        "Avoid entering bank details",
+        "Download any free app offered",
+        "Accept all connection requests"
+      ],
+      "answer": 1,
+      "explanation": "Ochiq Wi-Fi'da ma'lumot ushlab olinishi mumkin — bank/parol kiritmaslik kerak.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "A stranger from an online game asks for your school name and a photo. What should you do?",
+      "options": [
+        "Refuse and tell a trusted adult",
+        "Send them if he seems friendly",
+        "Send only the photo, not the school",
+        "Give a fake school but a real photo"
+      ],
+      "answer": 0,
+      "explanation": "Notanish odamga shaxsiy ma'lumot berilmaydi va kattalarga aytiladi.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Software that protects your computer from viruses is called ___ software.",
+      "options": [
+        "spyware",
+        "malware",
+        "antivirus",
+        "freeware"
+      ],
+      "answer": 2,
+      "explanation": "antivirus — viruslardan himoya; spyware/malware — zararli dasturlar.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which piece of advice about passwords is correct?",
+      "options": [
+        "Use your birthday so you remember it",
+        "Use a different one for each account",
+        "Keep it on a note on your screen",
+        "Use the same one everywhere"
+      ],
+      "answer": 1,
+      "explanation": "Bitta parol buzilsa, boshqa akkauntlar xavfsiz qolishi uchun har biriga alohida parol.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read: 'Before posting a photo, think about who can see it. Once something is online, it can be copied and shared, even if you delete it later.' What is the main message?",
+      "options": [
+        "Online content can stay public forever",
+        "Photos should never be posted online",
+        "Deleting a post removes every copy",
+        "Only your friends are able to copy photos"
+      ],
+      "answer": 0,
+      "explanation": "Matn: o'chirsangiz ham nusxasi qolishi mumkin — internetdagi narsa doimiy bo'lishi mumkin.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which is the best sign that a website is secure for payment details?",
+      "options": [
+        "The site has lots of very colourful adverts on it",
+        "The prices are much lower than anywhere else",
+        "A pop-up says 'This site is 100% safe!'",
+        "The address starts with https and shows a padlock"
+      ],
+      "answer": 3,
+      "explanation": "https va qulf belgisi — shifrlangan ulanish; reklama va '100% safe' yozuvi kafolat emas.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Your friend clicked a link in a strange message, and now his account is sending spam. What should he do first?",
+      "options": [
+        "Send the link to friends to check",
+        "Change his password at once",
+        "Ignore it until it stops",
+        "Buy a new phone straight away"
+      ],
+      "answer": 1,
+      "explanation": "Akkaunt buzilgan — birinchi navbatda parolni almashtirish kerak.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Why should you check your privacy settings on social networks?",
+      "options": [
+        "To make your posts load faster",
+        "To get more followers automatically",
+        "To control who sees your information",
+        "To stop viruses from entering your phone"
+      ],
+      "answer": 2,
+      "explanation": "Privacy settings — shaxsiy ma'lumotni kim ko'rishini boshqaradi.",
+      "source": "Gateway B1, Unit 10 Life skills (mavzu nomi asosida)"
+    }
+  ]
+}

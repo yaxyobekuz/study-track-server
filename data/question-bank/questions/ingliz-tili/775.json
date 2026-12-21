@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 775,
+  "topicName": "Yozish: A story; Commenting on communication skills. | Exam success: Narratives.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which of these is NOT one of the useful linguistic devices for a story in the Writing bank?",
+      "options": [
+        "a variety of past tenses",
+        "similes",
+        "a final paragraph summarising arguments for and against",
+        "short sections of direct speech"
+      ],
+      "answer": 2,
+      "explanation": "Hikoyada o'tgan zamonlar, sifat/ravish, to'g'ridan-to'g'ri nutq, o'xshatish va bog'lovchilar ishlatiladi; \"for and against\" — insho xususiyati.",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the best linker.\n\"Zara searched the whole house for her passport. ______, just as the taxi arrived, she found it in her coat pocket.\"",
+      "options": [
+        "Finally",
+        "Firstly",
+        "On the other hand",
+        "In addition"
+      ],
+      "answer": 0,
+      "explanation": "Uzoq izlanishdan keyingi natija — vaqt va ketma-ketlik bog'lovchisi \"Finally\".",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence would make the most effective opening for a story?",
+      "options": [
+        "In my opinion, rainy nights are the best setting for stories.",
+        "Lola left the station. It was raining. The streets were empty.",
+        "This story is about a girl called Lola and a rainy night.",
+        "The rain had been falling all night, and the streets were empty when Lola finally left the station."
+      ],
+      "answer": 3,
+      "explanation": "Oxirgi variant turli o'tgan zamonlar (Past Perfect Continuous, Past Simple) va tafsilotlar bilan sahnani jonli tasvirlaydi; qolganlari quruq, fikr bildiruvchi yoki hikoyani e'lon qiluvchi gaplar.",
+      "source": "Gateway B2+ SB p.14–15"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence of direct speech is punctuated correctly?",
+      "options": [
+        "I'll never find it,' he sighed.",
+        "'I'll never find it', He sighed.",
+        "'I'll never find it,' he sighed.",
+        "'I'll never find it.' he sighed."
+      ],
+      "answer": 2,
+      "explanation": "Gap so'zlovchi fe'l bilan davom etsa, iqtibos ichida vergul qo'yiladi va \"he\" kichik harf bilan yoziladi.",
+      "source": "Gateway B2+ SB p.14"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the simile that best completes the sentence in a story.\n\"The storm had been raging all night, but the old stone bridge stood ______, just as it had for two hundred years.\"",
+      "options": [
+        "as solid as a rock",
+        "as light as a feather",
+        "as cool as a cucumber",
+        "as clear as mud"
+      ],
+      "answer": 0,
+      "explanation": "\"As solid as a rock\" — juda mustahkam, qimirlamaydigan; ko'prik bo'ronga bardosh bergani shuni bildiradi.",
+      "source": "Gateway B2+ SB p.14"
+    },
+    {
+      "difficulty": "hard",
+      "text": "You have to write a 200–250-word story. Which approach follows the Exam success advice?",
+      "options": [
+        "Start writing at once and stop when you run out of ideas.",
+        "Plan carefully, but don't waste any time checking the length or editing at the end.",
+        "Write as much as possible – longer stories always get higher marks.",
+        "Plan the beginning, middle and end, write, then check the word count and edit."
+      ],
+      "answer": 3,
+      "explanation": "Exam success: yozishdan oldin reja tuzing, tugatgach so'zlar sonini tekshirib, tahrir qiling.",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Your story must end with the sentence \"It had been the most surprising thing that had ever happened to them.\" What is the best approach?",
+      "options": [
+        "Change the wording of the sentence slightly so that it fits the plot of your story better.",
+        "Build the plot towards a surprise and use the sentence unchanged as the final line.",
+        "Add one more paragraph after the sentence to explain it.",
+        "Start the story with that sentence to grab attention."
+      ],
+      "answer": 1,
+      "explanation": "Topshiriq shartiga ko'ra berilgan gap o'zgartirilmasdan oxirgi gap bo'lishi, voqealar esa unga mantiqan olib kelishi kerak.",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Choose the correct option.\n\"Kamila ______ post the letter when she noticed that she hadn't signed it, so she ran back home.\"",
+      "options": [
+        "was about to",
+        "has been about to",
+        "is about to",
+        "will be about to"
+      ],
+      "answer": 0,
+      "explanation": "Future in the past: o'tmishda endi bajarilmoqchi bo'lgan, lekin bajarilmagan harakat — \"was about to + infinitive\".",
+      "source": "Gateway B2+ SB p.15, p.16"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which of the verb forms A–D should be changed in this story extract?\n\"When I (A) arrived at the station, the train (B) already left, so I (C) sat on a bench and (D) waited for the next one.\"",
+      "options": [
+        "A – arrived",
+        "B – already left",
+        "C – sat",
+        "D – waited"
+      ],
+      "answer": 1,
+      "explanation": "Poyezd men kelishimdan OLDIN ketgan — Past Perfect kerak: \"had already left\".",
+      "source": "Gateway B2+ SB p.15"
+    },
+    {
+      "difficulty": "medium",
+      "text": "You are commenting on a classmate's communication skills. Which sentence is the most appropriate?",
+      "options": [
+        "Ali talked. Then his partner talked.",
+        "Ali is my best friend, so I think he was great at everything in the discussion.",
+        "Ali was quite bad, to be honest.",
+        "Ali expressed his ideas clearly, although he could make more eye contact."
+      ],
+      "answer": 3,
+      "explanation": "Yaxshi izoh aniq kuchli tomonni va takomillashtirish yo'lini xolis aytadi.",
+      "source": "Gateway B2+ SB p.11"
+    }
+  ]
+}

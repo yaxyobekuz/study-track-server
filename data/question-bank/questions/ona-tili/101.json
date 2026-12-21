@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 101,
+  "topicName": "Ergashgan qo'shma gap kirish",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gap ergashgan qo'shma gap?",
+      "options": [
+        "Men kelmadim, chunki kasal edim.",
+        "Men keldim, lekin u kelmadi.",
+        "Men keldim va u ketdi.",
+        "Yo men kelaman, yo u keladi."
+      ],
+      "answer": 0,
+      "explanation": "\"chunki kasal edim\" qismi bosh gapdagi voqeaning sababini izohlab, unga tobe bo'lgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "\"Agar sen kelsang, birga boramiz.\" gapida bosh gap qaysi?",
+      "options": [
+        "Agar sen kelsang",
+        "birga boramiz",
+        "Agar",
+        "sen kelsang, birga"
+      ],
+      "answer": 1,
+      "explanation": "\"Agar sen kelsang\" — ergash gap (shartni bildiradi), u \"birga boramiz\" bosh gapiga tobe.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "\"Shuni bilginki, mehnat inson ziynatidir.\" gapida bosh gap va ergash gap qaysi javobda to'g'ri ko'rsatilgan?",
+      "options": [
+        "Bosh gap: \"mehnat inson ziynatidir\"; ergash gap: \"Shuni bilginki\"",
+        "Ikkala qism teng huquqli, bosh gap yo'q",
+        "Bosh gap: \"Shuni\"; ergash gap: \"bilginki mehnat inson ziynatidir\"",
+        "Bosh gap: \"Shuni bilginki\"; ergash gap: \"mehnat inson ziynatidir\""
+      ],
+      "answer": 3,
+      "explanation": "-ki bosh gap kesimiga qo'shiladi; \"shuni\" so'zining mazmunini ochib bergan \"mehnat inson ziynatidir\" — ergash gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ergashgan qo'shma gap bog'langan qo'shma gapdan nimasi bilan farq qiladi?",
+      "options": [
+        "Qismlari teng huquqli va teng bog'lovchilar bilan bog'lanadi",
+        "Qismlari faqat \"va\" bilan bog'lanadi",
+        "Unda faqat bitta kesim bo'ladi",
+        "Qismlari teng emas: biri bosh, ikkinchisi unga tobe"
+      ],
+      "answer": 3,
+      "explanation": "Bog'langan qo'shma gap qismlari teng huquqli, ergashgan qo'shma gapda esa ergash gap bosh gapga tobe bo'ladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda ergash gap bosh gapga shart maylidagi fe'l (-sa) orqali bog'langan?",
+      "options": [
+        "Kitob o'qidim, chunki qiziq edi.",
+        "Kitob o'qisang, bilimli bo'lasan.",
+        "Shuni aytayki, kitob – bilim manbai.",
+        "Kitob o'qidim va ko'p narsa bildim."
+      ],
+      "answer": 1,
+      "explanation": "\"o'qisang\" — shart maylidagi fe'l; u ergash gapni bosh gapga bog'lagan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda ergash gap bosh gapdan keyin kelgan?",
+      "options": [
+        "Garchi charchagan bo'lsa ham, u ishni tugatdi.",
+        "Agar yomg'ir yog'sa, sayrga chiqmaymiz.",
+        "Biz uyga qaytdik, chunki havo sovib ketdi.",
+        "Kim mehnat qilsa, u rohat ko'radi."
+      ],
+      "answer": 2,
+      "explanation": "\"chunki havo sovib ketdi\" — ergash gap, u bosh gapdan keyin joylashgan.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gap ergashgan qo'shma gap EMAS?",
+      "options": [
+        "Havo bulutli edi, ammo yomg'ir yog'madi.",
+        "Havo bulutli bo'lsa ham, yomg'ir yog'madi.",
+        "Yomg'ir yog'madi, chunki shamol bulutlarni haydab ketdi.",
+        "Agar yomg'ir yog'sa, ekinlar ko'karadi."
+      ],
+      "answer": 0,
+      "explanation": "\"ammo\" teng huquqli qismlarni bog'laydi — bu bog'langan qo'shma gap.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi gapda tinish belgisi to'g'ri qo'yilgan?",
+      "options": [
+        "U kelmadi chunki, kasal edi.",
+        "U, kelmadi chunki kasal edi.",
+        "U kelmadi, chunki kasal edi.",
+        "U kelmadi chunki kasal, edi."
+      ],
+      "answer": 2,
+      "explanation": "Bosh gap bilan ergash gap orasiga, \"chunki\" dan oldin vergul qo'yiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Ergash gap haqidagi qaysi fikr to'g'ri?",
+      "options": [
+        "Bosh gapdan ajratilsa ham ma'nosi to'liq saqlanadi",
+        "U doim bosh gapdan keyin keladi",
+        "Ergash gapda kesim bo'lmaydi",
+        "U bosh gapdagi biror bo'lakni yoki butun bosh gapni izohlaydi"
+      ],
+      "answer": 3,
+      "explanation": "Ergash gap bosh gapga tobe bo'lib, uning biror bo'lagini yoki butun mazmunini izohlaydi; u bosh gapdan oldin ham kela oladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Ergashtiruvchi bog'lovchilar qaysi qatorda berilgan?",
+      "options": [
+        "lekin, ammo, biroq",
+        "va, hamda, ham",
+        "chunki, agar, garchi",
+        "yoki, yo, goh ... goh"
+      ],
+      "answer": 2,
+      "explanation": "\"chunki, agar, garchi\" ergash gapni bosh gapga tobe qilib bog'laydi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

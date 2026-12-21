@@ -1,0 +1,137 @@
+{
+  "subject": "Ona Tili",
+  "topicOrder": 27,
+  "topicName": "So'z turkumlari umumiy tasnifi",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qaysi qatorda faqat mustaqil so'z turkumlari berilgan?",
+      "options": [
+        "ot, sifat, ko'makchi, fe'l",
+        "ot, sifat, son, fe'l",
+        "olmosh, ravish, yuklama, son",
+        "bog'lovchi, ot, ravish, sifat"
+      ],
+      "answer": 1,
+      "explanation": "Ot, sifat, son, olmosh, fe'l, ravish — mustaqil; ko'makchi, bog'lovchi, yuklama — yordamchi so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Yordamchi so'zlarning mustaqil so'zlardan asosiy farqi nimada?",
+      "options": [
+        "Doim qo'shimcha oladi va so'roqqa javob beradi",
+        "Doim gap boshida keladi va bosh harf bilan yoziladi",
+        "Narsa nomini bildiradi va shakl jihatdan o'zgaradi",
+        "Lug'aviy ma'noga ega emas va gap bo'lagi bo'lmaydi"
+      ],
+      "answer": 3,
+      "explanation": "Yordamchi so'zlar mustaqil lug'aviy ma'noga ega emas, so'roqqa javob bermaydi va gap bo'lagi vazifasini bajarmaydi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Men kitobni do'stim uchun oldim gapida nechta yordamchi so'z bor?",
+      "options": [
+        "1 ta",
+        "2 ta",
+        "3 ta",
+        "0 ta"
+      ],
+      "answer": 0,
+      "explanation": "Faqat uchun — ko'makchi (yordamchi so'z); men, kitobni, do'stim, oldim — mustaqil so'zlar.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi so'z shakl o'zgartirmasa ham, so'roqqa javob berib, gap bo'lagi bo'la olgani uchun mustaqil so'z turkumiga kiradi?",
+      "options": [
+        "lekin",
+        "faqat",
+        "doim",
+        "bilan"
+      ],
+      "answer": 2,
+      "explanation": "doim — ravish: qachon? so'rog'iga javob beradi va hol vazifasida keladi; lekin — bog'lovchi, faqat — yuklama, bilan — ko'makchi (yordamchi so'zlar).",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "So'zlarni turkumlarga ajratishda qaysi mezonlar asos qilib olinadi?",
+      "options": [
+        "talaffuzi, bo'g'inlar soni va urg'usi",
+        "kelib chiqishi, yozilishi va harflar soni",
+        "ma'nosi, morfologik belgilari va sintaktik vazifasi",
+        "imlosi, urg'usi va qo'llanish doirasi"
+      ],
+      "answer": 2,
+      "explanation": "So'z turkumlari ma'no (umumiy ma'no), shakl (morfologik belgilar) va vazifa (gapdagi vazifasi) mezonlari asosida ajratiladi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi qatorda ot, sifat, son, fe'l shu tartibda berilgan?",
+      "options": [
+        "daraxt, yashil, uchta, o'sdi",
+        "yashil, daraxt, uchta, o'sdi",
+        "daraxt, uchta, yashil, o'sdi",
+        "daraxt, yashil, o'sdi, uchta"
+      ],
+      "answer": 0,
+      "explanation": "daraxt — ot, yashil — sifat, uchta — son, o'sdi — fe'l.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z yordamchi so'z turkumiga kiradi?",
+      "options": [
+        "bugun",
+        "biz",
+        "o'tkir",
+        "uchun"
+      ],
+      "answer": 3,
+      "explanation": "uchun — ko'makchi; bugun — ravish, biz — olmosh, o'tkir — sifat.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Kecha akam va singlim bilan bozorga bordik gapida nechta mustaqil so'z bor?",
+      "options": [
+        "4 ta",
+        "5 ta",
+        "6 ta",
+        "7 ta"
+      ],
+      "answer": 1,
+      "explanation": "kecha, akam, singlim, bozorga, bordik — mustaqil (5 ta); va — bog'lovchi, bilan — ko'makchi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qaysi so'z turkumi hech qanday so'roqqa javob bermaydi?",
+      "options": [
+        "bog'lovchi",
+        "ot",
+        "son",
+        "olmosh"
+      ],
+      "answer": 0,
+      "explanation": "Bog'lovchi yordamchi so'z bo'lib, so'roqqa javob bermaydi; ot, son, olmosh mustaqil so'zlar so'roqqa javob beradi.",
+      "source": "Tilshunoslik qo'llanma"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Qaysi gapda yuklama qatnashgan?",
+      "options": [
+        "Akam va ukam maktabga borishdi.",
+        "Biz daryo tomon yurib ketdik.",
+        "Men sen uchun gul olib keldim.",
+        "Hatto bolalar ham bu ishga qo'shildi."
+      ],
+      "answer": 3,
+      "explanation": "hatto va ham — yuklama; va — bog'lovchi, tomon va uchun — ko'makchi.",
+      "source": "Tilshunoslik qo'llanma"
+    }
+  ]
+}

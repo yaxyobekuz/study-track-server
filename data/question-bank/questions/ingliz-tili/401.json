@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 401,
+  "topicName": "O'qish: Slow TV (video); I just want to be famous!; A review.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Read the text. 'In 2009, Norwegian TV showed a seven-hour train journey from Bergen to Oslo, filmed from the front of the train. There was no story and no presenter, just the view. Over a million people watched at least part of it. Since then, Norway has shown hours of knitting, fishing and even a fire burning.' What is the main idea?",
+      "options": [
+        "Norway has the fastest trains in Europe",
+        "Most viewers found the train programme boring",
+        "Slow TV programmes always have a presenter",
+        "Very long programmes with no story became popular"
+      ],
+      "answer": 3,
+      "explanation": "Matn hikoyasiz, uzun dasturlar kutilmaganda ko'p tomoshabin yig'ganini aytadi.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. 'In 2009, Norwegian TV showed a seven-hour train journey from Bergen to Oslo, filmed from the front of the train. There was no story and no presenter, just the view. Over a million people watched at least part of it. Since then, Norway has shown hours of knitting, fishing and even a fire burning.' According to the text, the train programme ___",
+      "options": [
+        "had no presenter",
+        "was filmed from a helicopter",
+        "lasted seven days",
+        "had very few viewers"
+      ],
+      "answer": 0,
+      "explanation": "Matnda 'no story and no presenter' deyilgan.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. Mia, 15: 'Everyone at my school wants to be a YouTuber. They think fame means money and free clothes. But my cousin has a channel with 200,000 followers, and she says it's exhausting. She films every day and reads horrible comments. I just want to be a vet.' What is Mia's opinion of fame?",
+      "options": [
+        "It is the best way to get rich",
+        "It is harder than many people think",
+        "It is something she really wants",
+        "It is easy for anyone with a phone"
+      ],
+      "answer": 1,
+      "explanation": "Mia amakivachchasi misolida shuhrat charchatuvchi ekanini ko'rsatadi.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Read the text. Mia, 15: 'Everyone at my school wants to be a YouTuber. They think fame means money and free clothes. But my cousin has a channel with 200,000 followers, and she says it's exhausting. She films every day and reads horrible comments. I just want to be a vet.' The word 'exhausting' is closest in meaning to ___",
+      "options": [
+        "very exciting",
+        "very boring",
+        "very tiring",
+        "very cheap"
+      ],
+      "answer": 2,
+      "explanation": "exhausting — juda charchatuvchi; kontekstda har kuni suratga olish haqida gap ketyapti.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In a TV review, which sentence is a recommendation?",
+      "options": [
+        "If you like crime dramas, don't miss it.",
+        "The series has eight episodes.",
+        "It is set in a small Scottish town.",
+        "The main character is a young detective."
+      ],
+      "answer": 0,
+      "explanation": "Tavsiya o'quvchiga ko'rish-ko'rmaslik haqida maslahat beradi; qolganlari faktlar.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Review extract: 'The acting is brilliant and the plot is gripping, but the last episode is a bit disappointing.' The reviewer's overall opinion is ___",
+      "options": [
+        "completely negative",
+        "mostly positive",
+        "completely positive",
+        "not clear at all"
+      ],
+      "answer": 1,
+      "explanation": "Ikki kuchli ijobiy fikr va bitta kichik tanqid — umuman ijobiy baho.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text. 'Slow TV is the opposite of modern life. We usually watch fifteen-second videos and change channel when we are bored. With Slow TV, viewers relax, chat with their family and look back at the screen when they want. Nothing important is missed.' Why do people enjoy Slow TV, according to the writer?",
+      "options": [
+        "It has more exciting action than short videos",
+        "It teaches them how to make videos quickly",
+        "They can relax without worrying about missing anything",
+        "It is only shown late at night"
+      ],
+      "answer": 2,
+      "explanation": "Muallif tomoshabin dam olishi va muhim narsani o'tkazib yubormasligini aytadi.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text. 'Reality show winners are often famous for a few months,' says psychologist Dr Lee. 'Then the cameras go away. Some winners feel lonely and confused because they expected fame to last forever. That's why programmes should prepare contestants for life after the show.' What does Dr Lee suggest?",
+      "options": [
+        "Reality shows should be banned completely",
+        "Winners should stay on TV forever",
+        "Fame makes most people happier",
+        "Contestants need help for when fame ends"
+      ],
+      "answer": 3,
+      "explanation": "Dr Lee dasturlar ishtirokchilarni shoudan keyingi hayotga tayyorlashi kerakligini aytadi.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Read the text. 'Reality show winners are often famous for a few months,' says psychologist Dr Lee. 'Then the cameras go away. Some winners feel lonely and confused because they expected fame to last forever. That's why programmes should prepare contestants for life after the show.' Which statement is NOT supported by the text?",
+      "options": [
+        "Fame from reality shows can be short",
+        "All reality show winners become lonely",
+        "Some winners expected fame to continue",
+        "The cameras eventually stop following winners"
+      ],
+      "answer": 1,
+      "explanation": "Matnda 'some winners' deyilgan, hammasi emas.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which paragraph order is the most logical for a TV review?",
+      "options": [
+        "introduction → plot and characters → good and bad points → recommendation",
+        "recommendation → introduction → plot and characters → good and bad points",
+        "good and bad points → recommendation → plot and characters → introduction",
+        "plot and characters → recommendation → introduction → good and bad points"
+      ],
+      "answer": 0,
+      "explanation": "Taqriz kirish bilan boshlanib, mazmun, baho va oxirida tavsiya bilan tugaydi.",
+      "source": "Gateway B1, Unit 5 Reading (mavzu nomi asosida)"
+    }
+  ]
+}

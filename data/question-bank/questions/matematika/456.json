@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 456,
+  "topicName": "Ch 4: Linear Equations & Special Solutions",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "If 3(x − 4) + 5 = 2x + 7, what is the value of x?",
+      "options": [
+        "6",
+        "14",
+        "4",
+        "−2"
+      ],
+      "answer": 1,
+      "explanation": "3x − 12 + 5 = 2x + 7 → x − 7 = 7 → x = 14. (6 — qavsni ochishda 3·4 o'rniga 4 olingan.)",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "In the equation 4x + 7 = kx − 3, k is a constant. For what value of k does the equation have no solution?",
+      "options": [
+        "−4",
+        "10",
+        "0",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "x oldidagi koeffitsiyentlar teng (k = 4), ozod hadlar esa har xil (7 ≠ −3) bo'lsa, tenglama yechimga ega emas.",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "How many solutions does the equation 2(3x − 5) = 6x − 10 have?",
+      "options": [
+        "Infinitely many",
+        "Exactly one",
+        "Exactly two",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Chap tomon 6x − 10 ga teng — ikki tomon bir xil, shuning uchun har qanday x yechim.",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which of the following equations has no solution?",
+      "options": [
+        "2(x + 3) = 2x + 6",
+        "4x + 2 = 2(x + 1)",
+        "3x − 4 = 3(x − 1)",
+        "5 − x = x − 5"
+      ],
+      "answer": 2,
+      "explanation": "3x − 4 = 3x − 3 → −4 = −3 — noto'g'ri tenglik, yechim yo'q. 2(x + 3) = 2x + 6 — cheksiz ko'p, qolgan ikkitasi bitta yechimga ega.",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "What value of x satisfies the equation 2x/3 − 1 = (x + 4)/2 ?",
+      "options": [
+        "14",
+        "10",
+        "6",
+        "18"
+      ],
+      "answer": 3,
+      "explanation": "Ikki tomonni 6 ga ko'paytiramiz: 4x − 6 = 3x + 12 → x = 18. (14 — 3·4 o'rniga 4·2 olingan.)",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "medium",
+      "text": "If 3a + 6 = 21, what is the value of a + 2 ?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "3a + 6 = 3(a + 2) = 21 → a + 2 = 7. (5 — bu a ning o'zi.)",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the equation ax + 3(x − 2) = 5x + b, a and b are constants. If the equation has infinitely many solutions, what is the value of a + b ?",
+      "options": [
+        "8",
+        "4",
+        "−4",
+        "−1"
+      ],
+      "answer": 2,
+      "explanation": "(a + 3)x − 6 = 5x + b: a + 3 = 5 → a = 2, b = −6; a + b = −4.",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the equation (k − 2)x + 9 = 3x + c, k and c are constants. If the equation has no solution, which of the following must be true?",
+      "options": [
+        "k = 5 and c ≠ 9",
+        "k = 5 and c = 9",
+        "k = 1 and c ≠ 9",
+        "k = 3 and c = 9"
+      ],
+      "answer": 0,
+      "explanation": "Yechim yo'q: x koeffitsiyentlari teng (k − 2 = 3 → k = 5), ozod hadlar har xil (c ≠ 9). c = 9 bo'lsa, cheksiz ko'p yechim.",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "What value of x satisfies the equation (x − 3)/4 − (2x + 1)/6 = 1 ?",
+      "options": [
+        "−19",
+        "−23",
+        "23",
+        "−1"
+      ],
+      "answer": 1,
+      "explanation": "12 ga ko'paytiramiz: 3(x − 3) − 2(2x + 1) = 12 → 3x − 9 − 4x − 2 = 12 → x = −23. (−19 — minus ishorani qavsning ikkinchi hadiga tarqatmaslik xatosi.)",
+      "source": "College Panda Math, Ch 4"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In the equation px − 5 = 7x + q, p and q are constants. Which of the following pairs of values gives an equation with exactly one solution?",
+      "options": [
+        "p = 7, q = −5",
+        "p = 7, q = 3",
+        "p = 7, q = 0",
+        "p = −7, q = −5"
+      ],
+      "answer": 3,
+      "explanation": "Bitta yechim uchun x koeffitsiyentlari har xil bo'lishi kerak: p ≠ 7. p = −7 da −7x − 5 = 7x − 5 → x = 0. p = 7 da yechim yo'q yoki cheksiz ko'p.",
+      "source": "College Panda Math, Ch 4"
+    }
+  ]
+}

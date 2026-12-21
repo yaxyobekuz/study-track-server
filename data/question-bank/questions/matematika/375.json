@@ -1,0 +1,137 @@
+{
+  "subject": "Matematika",
+  "topicOrder": 375,
+  "topicName": "Jismlarning kombinatsiyalari",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Qirrasi 6 ga teng kubga shar ichki chizilgan. Sharning hajmini toping.",
+      "options": [
+        "108√3π",
+        "288π",
+        "36π",
+        "72π"
+      ],
+      "answer": 2,
+      "explanation": "Ichki chizilgan shar radiusi qirraning yarmi: R = 3; V = (4/3)π·27 = 36π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qirrasi 2 ga teng kubga sfera tashqi chizilgan. Sfera sirtining yuzini toping.",
+      "options": [
+        "4π",
+        "12π",
+        "8π",
+        "16π"
+      ],
+      "answer": 1,
+      "explanation": "Sfera diametri kub diagonaliga teng: 2√3, R = √3; S = 4π·3 = 12π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Qirrasi 4 ga teng kubga silindr ichki chizilgan (silindr asoslari kubning qarama-qarshi yoqlariga ichki chizilgan). Silindrning hajmini toping.",
+      "options": [
+        "16π",
+        "64π",
+        "32π",
+        "8π"
+      ],
+      "answer": 0,
+      "explanation": "r = 4/2 = 2, h = 4; V = π·4·4 = 16π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Konus va silindrning asoslari umumiy, balandliklari teng. Silindrning hajmi 45 ga teng bo'lsa, konusning hajmini toping.",
+      "options": [
+        "30",
+        "9",
+        "5",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Bir xil asos va balandlikda V_konus = V_silindr/3 = 45/3 = 15.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Silindrga shar ichki chizilgan (shar silindrning ikkala asosiga va yon sirtiga urinadi). Shar hajmining silindr hajmiga nisbatini toping.",
+      "options": [
+        "1/2",
+        "3/4",
+        "2/3",
+        "4/9"
+      ],
+      "answer": 2,
+      "explanation": "Silindrda h = 2R: V_shar/V_sil = (4/3)πR³ / (2πR³) = 2/3.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "medium",
+      "text": "O'lchamlari 2, 3 va 6 bo'lgan to'g'ri burchakli parallelepipedga sfera tashqi chizilgan. Sfera sirtining yuzini toping.",
+      "options": [
+        "196π",
+        "98π",
+        "49π/4",
+        "49π"
+      ],
+      "answer": 3,
+      "explanation": "Diagonal √(4 + 9 + 36) = 7 = 2R; S = 4πR² = π·49 = 49π.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asos radiusi 6 va balandligi 8 bo'lgan konusga shar ichki chizilgan. Sharning radiusini toping.",
+      "options": [
+        "4",
+        "3",
+        "24/5",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "O'q kesimi — tomonlari 10, 10, 12 bo'lgan uchburchak; ichki aylana radiusi S/p = 48/16 = 3.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Asos radiusi 6 va balandligi 8 bo'lgan konusga shar tashqi chizilgan. Sharning radiusini toping.",
+      "options": [
+        "25/4",
+        "5",
+        "13/2",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Markaz balandlikda: (8 − R)² + 6² = R², bundan 16R = 100, R = 25/4.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Muntazam to'rtburchakli piramidaning asos tomoni 4√2 ga, balandligi 8 ga teng. Piramidaga tashqi chizilgan sferaning radiusini toping.",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "4√2"
+      ],
+      "answer": 1,
+      "explanation": "Asos diagonalining yarmi 4; (8 − R)² + 4² = R² dan 16R = 80, R = 5.",
+      "source": "IDC STEREOMETRIYA"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Radiusi 3 ga teng sferaga kub ichki chizilgan (kubning barcha uchlari sferada yotadi). Kubning hajmini toping.",
+      "options": [
+        "216",
+        "54√2",
+        "24√3",
+        "27"
+      ],
+      "answer": 2,
+      "explanation": "Kub diagonali a√3 = 2R = 6, a = 2√3; V = (2√3)³ = 24√3.",
+      "source": "IDC STEREOMETRIYA"
+    }
+  ]
+}

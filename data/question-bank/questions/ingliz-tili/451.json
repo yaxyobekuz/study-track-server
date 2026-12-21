@@ -1,0 +1,137 @@
+{
+  "subject": "Ingliz tili",
+  "topicOrder": 451,
+  "topicName": "Yozish: An email of advice; A leaflet or a webpage. | Exam success: Answering the question.",
+  "questions": [
+    {
+      "difficulty": "medium",
+      "text": "Which sentence gives advice correctly in an email to a friend?",
+      "options": [
+        "If I were you, I'd join the drama club.",
+        "If I am you, I'd join the drama club.",
+        "If I were you, I'll join the drama club.",
+        "If I would be you, I join the drama club."
+      ],
+      "answer": 0,
+      "explanation": "Maslahat iborasi: 'If I were you, I'd (would) + fe'l'.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Why don't you ___ to your teacher about the problem?\"",
+      "options": [
+        "to talk",
+        "talk",
+        "talking",
+        "talked"
+      ],
+      "answer": 1,
+      "explanation": "'Why don't you' dan keyin 'to' siz fe'l keladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"It might be a good idea ___ a list of the clubs you'd like to try.\"",
+      "options": [
+        "making",
+        "make",
+        "to make",
+        "made"
+      ],
+      "answer": 2,
+      "explanation": "'It might be a good idea' + to-infinitive.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which is the best opening for an email of advice replying to a friend?",
+      "options": [
+        "Dear Sir or Madam, I am writing to make a complaint.",
+        "Hello. My name is Bekzod and I am fifteen years old.",
+        "To whom it may concern: please find my advice below.",
+        "Thanks for your email. I'm sorry you're having problems."
+      ],
+      "answer": 3,
+      "explanation": "Do'stga javob xati: xat uchun minnatdorchilik va muammoga hamdardlik.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Which feature is typical of a leaflet or a webpage but NOT of an email to a friend?",
+      "options": [
+        "A greeting like 'Hi Sam'",
+        "Headings and bullet points",
+        "An ending like 'Best wishes'",
+        "Answers to the friend's questions"
+      ],
+      "answer": 1,
+      "explanation": "Varaqa/veb-sahifada ma'lumotni tez topish uchun sarlavha va bandlar ishlatiladi.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "medium",
+      "text": "Complete: \"Join a club. ___, you'll meet people who share your interests.\"",
+      "options": [
+        "However",
+        "Although",
+        "That way",
+        "Despite this"
+      ],
+      "answer": 2,
+      "explanation": "'That way' — shu yo'l bilan; maslahat natijasini bildiradi. 'However/Despite this' — zidlik.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam task: Your friend writes: \"I'm moving to a new school and I'm worried I won't make friends. What should I do? And what was your first day at your school like?\"\nWhich plan answers the question fully?",
+      "options": [
+        "Give advice on making friends and describe your first day",
+        "Give lots of advice on making friends at a new school",
+        "Describe your school building, teachers and lessons",
+        "Describe your first day at school in great detail"
+      ],
+      "answer": 0,
+      "explanation": "Topshiriqda ikki savol bor: maslahat VA o'z birinchi kuningiz — ikkalasiga javob berish kerak.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "In an email of advice to a friend who is worried about making friends at a new school, which sentence is IRRELEVANT?",
+      "options": [
+        "Try to smile and say hello to people in your class.",
+        "Clubs are a great way to meet people with similar interests.",
+        "Don't worry if it takes a few weeks to feel at home.",
+        "Our school canteen serves pizza every Friday."
+      ],
+      "answer": 3,
+      "explanation": "Oshxona menyusi do'st orttirish haqidagi savolga aloqador emas.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Which sentence is most suitable for a student leaflet called \"Feeling lonely at university?\"",
+      "options": [
+        "One might consider the possibility of contacting an adviser.",
+        "I told my friend about my problems yesterday evening.",
+        "Don't keep it to yourself — talk to our friendly advisers.",
+        "Loneliness was studied by a researcher in the 1980s."
+      ],
+      "answer": 2,
+      "explanation": "Varaqa o'quvchiga to'g'ridan-to'g'ri murojaat qiladi (buyruq mayli, 'you/our'), uslub do'stona.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    },
+    {
+      "difficulty": "hard",
+      "text": "Exam task: \"Write a webpage for new students giving tips on how to make friends.\" Which paragraph plan answers the task best?",
+      "options": [
+        "Intro; history of the university; list of all courses",
+        "Intro; tips on clubs, events and classes; where to get help",
+        "Intro; your own problems at school; a funny story",
+        "Intro; prices in the canteen; opening times of the library"
+      ],
+      "answer": 1,
+      "explanation": "Topshiriq — do'st orttirish bo'yicha maslahatlar; reja aynan shu mavzuga bag'ishlangan bo'lishi kerak.",
+      "source": "Gateway B1, Unit 8 (mavzu nomi asosida)"
+    }
+  ]
+}
