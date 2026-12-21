@@ -25,6 +25,7 @@
     "activity:demo": "node src/scripts/seed-activity-demo/index.js",
     "seed:academic": "node src/scripts/seedAcademicDemo.js",
     "diagnostics:demo": "node src/scripts/seed-diagnostics-demo/index.js",
+    "import:question-bank": "node src/scripts/import-question-bank.js",
     "penalty:recheck": "node src/scripts/recheck-grade-penalties.js",
     "avatar:backfill": "node src/scripts/avatar-backfill.js",
     "chat:bootstrap-class-groups": "node src/scripts/bootstrap-class-groups.js",
