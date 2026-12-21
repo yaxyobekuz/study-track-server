@@ -564,7 +564,8 @@ test("bank: qator kesimida nechta savol borligi daraja bo'yicha sanaladi", async
   });
 
   const counted = await testService.countBankForRow(rows[0], scopes[0]);
-  assert.equal(counted.levels.easy.available, 10);
+  // "Oson" hovuziga o'rta ham kiradi (LEVEL_POOLS.easy) — 10 oson + 10 o'rta.
+  assert.equal(counted.levels.easy.available, 20);
   assert.equal(counted.levels.medium.available, 10);
   assert.equal(counted.levels.hard.available, 10);
   assert.equal(counted.availableTotal, 30);
