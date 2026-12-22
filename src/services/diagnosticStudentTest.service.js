@@ -64,6 +64,7 @@ const { LEVEL_LABELS, noQuestionsMessage } = require("../helpers/diagnostic.help
 const {
   LEVEL_KEYS,
   LEVEL_POOLS,
+  LEVEL_SUBSTITUTES,
   LEVEL_KEY_LABELS,
   SOURCE_LABELS,
   TOPIC_MODE_LABELS,
@@ -297,6 +298,7 @@ async function _collectForGroup({
   budget,
   generated,
   books,
+  cache = null,
 }) {
   const byRow = new Map();
   const warnings = [];
@@ -350,9 +352,16 @@ async function _collectForGroup({
     let items = saved.created;
     const missing = rowTotal(row) - items.length;
     if (missing > 0 && (row.skill || "general") === "general") {
+      // Yetmagani AYNI daraja bo'yicha: "qiyin 10" so'ralib AI bermasa,
+      // bankdan ham qiyin olinadi (o'rta emas).
+      const wantLevels = levelCounts(row);
+      for (const item of items) {
+        const key = LEVEL_KEY_BY_DIFFICULTY.get(item.difficulty) || "medium";
+        if (wantLevels[key] > 0) wantLevels[key] -= 1;
+      }
       const fill = await testService.selectByBlueprint(
-        [{ ...row, source: "bank", easy: 0, medium: missing, hard: 0 }],
-        { scopes: [scope], language },
+        [{ ...row, source: "bank", ...wantLevels }],
+        { scopes: [scope], language, excludeIds: items.map((item) => item.id) },
       );
       const ids = fill.byRow.get(0) || [];
       if (ids.length) {
@@ -371,7 +380,7 @@ async function _collectForGroup({
   }
 
   // ── BANK QATORLARI ──
-  const bank = await _collectBank({ rows, scopes, language });
+  const bank = await _collectBank({ rows, scopes, language, aiByRow: byRow, cache });
   for (const [index, items] of bank.byRow) byRow.set(index, items);
   warnings.push(...bank.warnings);
 
@@ -387,7 +396,7 @@ async function _collectForGroup({
  * yonma-yon o'tirganlar javob ko'chira olmaydi. AI qatorlari esa guruhda
  * bir marta yoziladi (har bola uchun AI chaqirish qimmat).
  */
-async function _collectBank({ rows, scopes, language }) {
+async function _collectBank({ rows, scopes, language, aiByRow = null, cache = null }) {
   const byRow = new Map();
   const warnings = [];
   const bankIndexes = rows
@@ -397,9 +406,16 @@ async function _collectBank({ rows, scopes, language }) {
   if (bankIndexes.length) {
     const bankRows = bankIndexes.map((index) => rows[index]);
     const bankScopes = bankIndexes.map((index) => scopes[index]);
+    // AI qatorlari (va ularning bankdan to'ldirilgani) shu o'quvchiga
+    // allaqachon berilgan — bank qatori ularni QAYTA tanlamasin.
+    const excludeIds = aiByRow
+      ? [...aiByRow.values()].flat().map((item) => item.id)
+      : [];
     const result = await testService.selectByBlueprint(bankRows, {
       scopes: bankScopes,
       language,
+      excludeIds,
+      cache,
     });
     warnings.push(...result.warnings);
 
@@ -435,6 +451,48 @@ async function _collectBank({ rows, scopes, language }) {
  * @param {string} actorId
  * @param {{canUseAi?: boolean}} options
  */
+/**
+ * BITTA O'QUVCHINING QATORLAR BO'YICHA TO'PLAMI.
+ *
+ * Qamrov guruhidagi BIRINCHI o'quvchi guruh to'plamini oladi; qolganlariga
+ * bank qatorlari QAYTA (tasodifiy, qamrov bo'ylab tarqalgan) tanlanadi —
+ * shuning uchun bir xil oraliqdagi bolalar ham boshqa-boshqa savol oladi.
+ * AI qatorlari guruhda umumiy qoladi (har bolaga AI chaqirish qimmat) va
+ * bank qatori ularni takrorlamaydi. `buildStudentTest` va `retryStudents`
+ * AYNI qoidadan o'tadi.
+ */
+async function _picksForStudent({
+  rows,
+  entry,
+  picksBySignature,
+  usedSignatures,
+  language,
+  cache,
+  warnings,
+}) {
+  const signature = topicScopeService.scopeSignature(entry.scopes);
+  let byRow = picksBySignature.get(signature);
+  if (usedSignatures.has(signature) && rows.some((row) => row.source === "bank")) {
+    const aiOnly = new Map(
+      [...(byRow || new Map())].filter(([index]) => rows[index]?.source === "ai"),
+    );
+    const own = await _collectBank({
+      rows,
+      scopes: entry.scopes,
+      language,
+      aiByRow: aiOnly,
+      cache,
+    });
+    byRow = new Map(byRow || []);
+    for (const [index, items] of own.byRow) byRow.set(index, items);
+    for (const warning of own.warnings) {
+      if (!warnings.includes(warning)) warnings.push(warning);
+    }
+  }
+  usedSignatures.add(signature);
+  return byRow;
+}
+
 async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
   const classId = Array.isArray(data.classIds) ? data.classIds[0] : data.classId;
   if (!classId) throw new BadRequestError("Guruh (sinf) tanlanishi shart");
@@ -533,6 +591,7 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
   }
 
   const picksBySignature = new Map();
+  const poolCache = new Map();
   for (const group of groups.values()) {
     const { byRow, warnings: groupWarnings } = await _collectForGroup({
       rows,
@@ -543,6 +602,7 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
       budget,
       generated,
       books,
+      cache: poolCache,
     });
     picksBySignature.set(group.signature, byRow);
     warnings.push(...groupWarnings);
@@ -575,16 +635,15 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
       continue;
     }
 
-    const signature = topicScopeService.scopeSignature(entry.scopes);
-    let byRow = picksBySignature.get(signature);
-    // Guruhdagi birinchi o'quvchi guruh to'plamini oladi, qolganlariga bank
-    // qatorlari QAYTA (tasodifiy) tanlanadi — AI qatorlari umumiy qoladi.
-    if (usedSignatures.has(signature) && rows.some((row) => row.source === "bank")) {
-      const own = await _collectBank({ rows, scopes: entry.scopes, language: resolved.language });
-      byRow = new Map(byRow || []);
-      for (const [index, items] of own.byRow) byRow.set(index, items);
-    }
-    usedSignatures.add(signature);
+    const byRow = await _picksForStudent({
+      rows,
+      entry,
+      picksBySignature,
+      usedSignatures,
+      language: resolved.language,
+      cache: poolCache,
+      warnings,
+    });
     const picked = [];
     const seenId = new Set();
 
@@ -1009,28 +1068,27 @@ async function _replacementFor({
   }
 
   // ── BANKDAN: AYNI qamrov, AYNI qiyinlik, lekin BOSHQA savol ──
-  const pool = await prisma.diagnosticQuestion.findMany({
-    where: {
-      status: "approved",
-      type: { not: "essay" },
-      subjectId: row.subjectId,
-      // Sinfsiz (mavzu orqali bog'langan) savol ham mos — `_rowFilter` bilan bir xil.
-      ...(row.grade ? { OR: [{ grade: row.grade }, { grade: null }] } : {}),
-      ...(language ? { language } : {}),
-      ...(scope.topicIds ? { topicId: { in: scope.topicIds } } : {}),
-      difficulty: { in: LEVEL_POOLS[LEVEL_KEY_BY_DIFFICULTY.get(difficulty) || "medium"] },
-      id: { notIn: [...excludeIds] },
-    },
-    select: { id: true, text: true, difficulty: true },
-    orderBy: [{ usageCount: "asc" }, { createdAt: "asc" }],
-    take: 40,
-  });
+  // ⚠️ FILTR `_rowFilter` DAN: ko'nikma (reading/writing), matn borligi va
+  // sinfsiz savol qoidasi test qurilishi bilan AYNI bo'lsin — ilgari bu
+  // yerda alohida yozilgan filtr writing qatoriga oddiy savol, reading
+  // qatoriga matnsiz savol qo'yib yuborardi. Tanlov ham qamrov bo'ylab
+  // tarqalgan (`_spreadPool`), "eng eski 40 ta" emas.
+  const levelKey = LEVEL_KEY_BY_DIFFICULTY.get(difficulty) || "medium";
+  const base = testService._rowFilter(row, scope, language);
+  let pool = [];
+  for (const key of [levelKey, ...(LEVEL_SUBSTITUTES[levelKey] || [])]) {
+    pool = await testService._spreadPool(
+      { ...base, difficulty: { in: LEVEL_POOLS[key] }, id: { notIn: [...excludeIds] } },
+      1,
+    );
+    if (pool.length) break;
+  }
 
   for (const candidate of pool) {
     const key = String(candidate.text || "").toLowerCase().replace(/\s+/g, " ").trim();
     if (seenText.has(key)) continue;
     seenText.add(key);
-    return { id: candidate.id, difficulty: candidate.difficulty };
+    return { id: candidate.id, difficulty: candidate.difficulty || difficulty };
   }
 
   return null;
@@ -1211,12 +1269,25 @@ async function regenerateQuestions({ testId, items = [], all = false, actorId, c
 
   // Takror ushlagich: testdagi HAMMA savol matni (yangi savol ularni
   // takrorlamasligi kerak)
-  const seenText = new Set(
-    links.map((link) =>
-      String(link.question?.text || "").toLowerCase().replace(/\s+/g, " ").trim(),
-    ),
-  );
-  const excludeIds = new Set(links.map((link) => link.questionId));
+  //
+  // ⚠️ PER-STUDENT TESTDA — FAQAT O'SHA O'QUVCHINING SAVOLLARI. Har bolaga
+  // endi boshqa-boshqa to'plam tushadi (2026-12-22); butun testning
+  // savollari chiqarib tashlansa, 30 bola × 20 savol qamrovning ko'p qismini
+  // yopib qo'yar va almashtirish "boshqa savol qolmadi" derdi.
+  const textKey = (link) =>
+    String(link.question?.text || "").toLowerCase().replace(/\s+/g, " ").trim();
+  const ownerKey = (link) => (test.perStudent ? link.studentId : "_class");
+  const excludeByOwner = new Map();
+  const seenByOwner = new Map();
+  for (const link of links) {
+    const key = ownerKey(link);
+    if (!excludeByOwner.has(key)) {
+      excludeByOwner.set(key, new Set());
+      seenByOwner.set(key, new Set());
+    }
+    excludeByOwner.get(key).add(link.questionId);
+    seenByOwner.get(key).add(textKey(link));
+  }
 
   const budget = { value: aiQuestionService.MAX_REQUESTS_PER_BUILD };
   const books = bookGrounding.createCache();
@@ -1225,6 +1296,8 @@ async function regenerateQuestions({ testId, items = [], all = false, actorId, c
   const skipped = [];
 
   for (const link of targets) {
+    const excludeIds = excludeByOwner.get(ownerKey(link)) || new Set();
+    const seenText = seenByOwner.get(ownerKey(link)) || new Set();
     const index = test.perStudent
       ? link.rowIndex
       : _resolveRowIndex(link.question, rows, test.blueprint);
@@ -1655,6 +1728,7 @@ async function retryStudents({ testId, studentIds = [], actorId, canUseAi = fals
     }
   }
 
+  const poolCache = new Map();
   for (const group of groups.values()) {
     const { byRow, warnings: groupWarnings } = await _collectForGroup({
       rows,
@@ -1665,6 +1739,7 @@ async function retryStudents({ testId, studentIds = [], actorId, canUseAi = fals
       budget,
       generated,
       books,
+      cache: poolCache,
     });
     picksBySignature.set(group.signature, byRow);
     warnings.push(...groupWarnings);
@@ -1676,8 +1751,17 @@ async function retryStudents({ testId, studentIds = [], actorId, canUseAi = fals
   const fixed = [];
   const failed = [];
 
+  const usedSignatures = new Set();
   for (const entry of ready) {
-    const byRow = picksBySignature.get(topicScopeService.scopeSignature(entry.scopes));
+    const byRow = await _picksForStudent({
+      rows,
+      entry,
+      picksBySignature,
+      usedSignatures,
+      language: resolved.language,
+      cache: poolCache,
+      warnings,
+    });
     const picked = [];
     const seenId = new Set();
 

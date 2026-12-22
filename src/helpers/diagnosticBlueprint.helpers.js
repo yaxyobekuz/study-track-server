@@ -97,11 +97,24 @@ const SKILL_LEVEL = "medium";
 /** Odam o'ylaydigan uch daraja va ularning bankdagi qiyinliklari. */
 const LEVEL_KEYS = ["easy", "medium", "hard"];
 
+/**
+ * DARAJA YETMASA — QAYSI DARAJADAN O'RNINI TO'LDIRISH.
+ *
+ * ⚠️ "OSON" SO'RALSA O'RTA BERILADI (2026-12-22, maktab qarori): bank
+ * ataylab faqat o'rta/qiyin savollardan tuzilgan. O'rinbosar HOVUZGA
+ * QO'SHILMAYDI (ilgari `easy: ["easy","medium"]` edi): u holda oson qatori
+ * o'rta savollarni "yeb qo'yardi", o'rta qatoriga qiyin tushardi va
+ * oldindan ko'rish bitta savolni ikki ustunda sanardi. Endi o'rinbosar
+ * FAQAT o'z darajalari to'lgandan KEYIN qolganidan olinadi.
+ */
+const LEVEL_SUBSTITUTES = {
+  easy: ["medium"],
+  medium: [],
+  hard: [],
+};
+
 const LEVEL_POOLS = {
-  // ⚠️ "OSON" SO'RALSA O'RTA HAM BERILADI: bank ataylab faqat o'rta/qiyin
-  // savollardan tuzilgan (2026-12-21, maktab qarori) — oson ustuni bo'sh
-  // qolib, test "savol yetmadi" deb ogohlantirmasin.
-  easy: ["easy", "medium"],
+  easy: ["easy"],
   medium: ["medium"],
   hard: ["hard", "expert"],
 };
@@ -238,6 +251,10 @@ function parseBlueprint(raw, { legacy = false } = {}) {
     }
 
     const parsed = {
+      // Paneldagi ASL qator raqami: reading/writing qatori pastda alohida
+      // qatorlarga yoyiladi va `index` siljiydi — panel natijani shu
+      // raqam bo'yicha o'z qatoriga bog'laydi.
+      inputIndex: index,
       subjectId,
       grade,
       source,
@@ -396,6 +413,7 @@ function spreadTopics(topics, count) {
 }
 
 module.exports = {
+  LEVEL_SUBSTITUTES,
   BLUEPRINT_SOURCES,
   SOURCE_LABELS,
   SKILLS,

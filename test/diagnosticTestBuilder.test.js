@@ -564,8 +564,9 @@ test("bank: qator kesimida nechta savol borligi daraja bo'yicha sanaladi", async
   });
 
   const counted = await testService.countBankForRow(rows[0], scopes[0]);
-  // "Oson" hovuziga o'rta ham kiradi (LEVEL_POOLS.easy) — 10 oson + 10 o'rta.
-  assert.equal(counted.levels.easy.available, 20);
+  // "Oson"ga o'rinbosar sifatida o'rta qatoriga KERAKLIDAN ORTGANI qo'shiladi:
+  // 10 oson + (10 o'rta − 3 so'ralgan) = 17 — bitta savol ikki marta sanalmaydi.
+  assert.equal(counted.levels.easy.available, 17);
   assert.equal(counted.levels.medium.available, 10);
   assert.equal(counted.levels.hard.available, 10);
   assert.equal(counted.availableTotal, 30);

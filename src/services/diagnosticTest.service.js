@@ -25,6 +25,7 @@ const {
 const {
   LEVEL_KEYS,
   LEVEL_POOLS,
+  LEVEL_SUBSTITUTES,
   LEVEL_KEY_LABELS,
   SOURCE_LABELS,
   TOPIC_MODE_LABELS,
@@ -625,6 +626,15 @@ async function countBankForRow(row, scope, { language = null } = {}) {
     });
     levels[key] = { want: Number(row[key]) || 0, available };
   }
+  // O'rinbosar: o'z qatoriga kerakli qismidan ORTGANI sanaladi — bitta
+  // savol ikki ustunda ikki marta ko'rinmasin (`selectByBlueprint` tartibi).
+  for (const [key, substitutes] of Object.entries(LEVEL_SUBSTITUTES)) {
+    if (!levels[key]) continue;
+    for (const substitute of substitutes) {
+      const spare = Math.max(0, (levels[substitute]?.available ?? 0) - (levels[substitute]?.want ?? 0));
+      levels[key].available += spare;
+    }
+  }
 
   const availableTotal = await prisma.diagnosticQuestion.count({ where: base });
   const want = rowTotal(row);
@@ -664,13 +674,23 @@ const SPREAD_POOL_LIMIT = 4000;
  * qamrovini qoplaydi. Mavzu ichida kam ishlatilgani oldinda (tenglikda
  * tasodif), shuning uchun bank bo'ylab yuk baribir teng taqsimlanadi.
  */
-async function _spreadPool(where, need) {
-  const rows = await prisma.diagnosticQuestion.findMany({
-    where,
-    select: { id: true, text: true, topicId: true, usageCount: true },
-    orderBy: [{ usageCount: "asc" }],
-    take: SPREAD_POOL_LIMIT,
-  });
+async function _spreadPool(where, need, cache = null) {
+  // ⚠️ KESH — HAR O'QUVCHIGA QAYTA O'QILMAYDI: bir testda 60 bola × bir
+  // necha qator × 4000 qator bazani bekorga ezardi. Kesh BITTA test
+  // qurilishi davomida yashaydi (`buildStudentTest`), tanlov esa har
+  // chaqiruvda baribir qaytadan aralashtiriladi.
+  const key = cache ? JSON.stringify(where) : null;
+  let rows = key ? cache.get(key) : null;
+  if (!rows) {
+    rows = await prisma.diagnosticQuestion.findMany({
+      where,
+      select: { id: true, text: true, topicId: true, usageCount: true },
+      orderBy: [{ usageCount: "asc" }],
+      take: SPREAD_POOL_LIMIT,
+    });
+    if (key) cache.set(key, rows);
+  }
+  rows = rows.slice();
   if (rows.length <= need) return _shuffle(rows);
 
   const byTopic = new Map();
@@ -695,11 +715,28 @@ async function _spreadPool(where, need) {
   return out;
 }
 
-async function selectByBlueprint(blueprint, { language = null, scopes = null } = {}) {
+/**
+ * @param {object} [options]
+ * @param {string[]} [options.excludeIds] - shu o'quvchiga allaqachon
+ *   berilgan savollar (masalan AI qatori va uning bankdan to'ldirilgani):
+ *   ular ham, ularning MATNI ham qayta tanlanmaydi.
+ * @param {Map} [options.cache] - `_spreadPool` keshi (bitta test qurilishi)
+ */
+async function selectByBlueprint(
+  blueprint,
+  { language = null, scopes = null, excludeIds = [], cache = null } = {},
+) {
   const selected = [];
   const warnings = [];
   const seenText = new Set();
-  const seenId = new Set();
+  const seenId = new Set(excludeIds);
+  if (excludeIds.length) {
+    const taken = await prisma.diagnosticQuestion.findMany({
+      where: { id: { in: excludeIds } },
+      select: { text: true },
+    });
+    for (const row of taken) seenText.add(_normalizeText(row.text));
+  }
   /** Qator → tanlangan savol id'lari (test qurilishida tartib uchun). */
   const byRow = new Map();
 
@@ -728,16 +765,36 @@ async function selectByBlueprint(blueprint, { language = null, scopes = null } =
 
     const before = selected.length;
     let picked = 0;
+    // O'z darajasi avval HAMMA qatorda to'ladi, o'rinbosar (oson → o'rta)
+    // keyin — aks holda oson qatori o'rta savollarni o'rta qatoridan
+    // oldin olib qo'yardi.
+    const missingByLevel = new Map();
     for (const [key, difficulties] of BLUEPRINT_LEVELS) {
       const need = Number(row[key]) || 0;
       if (need <= 0) continue;
 
-      const pool = await _spreadPool({ ...base, difficulty: { in: difficulties } }, need);
-      picked += take(pool, need);
+      const pool = await _spreadPool({ ...base, difficulty: { in: difficulties } }, need, cache);
+      const got = take(pool, need);
+      picked += got;
+      if (got < need) missingByLevel.set(key, need - got);
+    }
+    for (const [key, missing] of missingByLevel) {
+      let left = missing;
+      for (const substitute of LEVEL_SUBSTITUTES[key] || []) {
+        if (left <= 0) break;
+        const pool = await _spreadPool(
+          { ...base, difficulty: { in: LEVEL_POOLS[substitute] } },
+          left,
+          cache,
+        );
+        const got = take(pool, left);
+        picked += got;
+        left -= got;
+      }
     }
 
     if (picked < want) {
-      const filler = await _spreadPool(base, want - picked);
+      const filler = await _spreadPool(base, want - picked, cache);
       picked += take(filler, want - picked);
     }
 
@@ -883,6 +940,7 @@ async function planTest({ classId, blueprint, actorId }) {
 
     const entry = {
       index,
+      inputIndex: row.inputIndex ?? index,
       subjectId: row.subjectId,
       subjectName: scope.subjectName,
       // ⚠️ Panel KO'NIKMA USTUNINI shu bayroqqa qarab ko'rsatadi —
@@ -918,7 +976,7 @@ async function planTest({ classId, blueprint, actorId }) {
           entry.reason = "AI o'chirilgan — savollarni bankdan oling";
         }
       } else {
-        entry.bank = await countBankForRow(row, scope);
+        entry.bank = await countBankForRow(row, scope, { language });
         if (entry.bank.shortfall > 0) {
           warnings.push(
             `${entry.label}: ${want} ta so'raldi, bankda ${entry.bank.availableTotal} ta mos savol bor`,
@@ -1665,6 +1723,8 @@ module.exports = {
   approveTestQuestions,
   countBankForRow,
   selectByBlueprint,
+  _rowFilter,
+  _spreadPool,
   // Fan darvozasi — test bilan qamrab olinadi (`diagnosticSkills.test.js`).
   assertSkillSubjects,
   listTests,

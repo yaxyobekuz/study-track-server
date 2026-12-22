@@ -90,6 +90,7 @@ async function loadSubjectProgress(subjectIds, { actorId, ensure = false }) {
                  */
                 totalTopics: row.totalTopics ?? null,
                 language: row.language ?? null,
+                languageMismatch: Boolean(row.languageMismatch),
               },
             ]),
         ),

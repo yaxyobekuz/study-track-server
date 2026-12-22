@@ -171,7 +171,15 @@ async function resolveStudentTopics({
 
   const students = studentIds?.length
     ? await prisma.user.findMany({
-        where: { id: { in: [...new Set(studentIds)] }, role: ROLES.STUDENT },
+        // ⚠️ SINF A'ZOLIGI QAYTA TEKSHIRILADI: so'rovdagi ro'yxat boshqa
+        // guruhning yoki arxivlangan bolani olib kelsa, u shu sinfning
+        // o'rnini "meros" qilib, o'tmagan mavzudan test olardi.
+        where: {
+          id: { in: [...new Set(studentIds)] },
+          role: ROLES.STUDENT,
+          isArchived: false,
+          classes: { some: { classId } },
+        },
         select: { id: true, firstName: true, lastName: true, username: true },
         orderBy: [{ lastName: "asc" }, { firstName: "asc" }],
       })

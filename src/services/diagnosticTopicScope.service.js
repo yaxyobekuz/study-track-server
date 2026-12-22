@@ -29,6 +29,7 @@
 
 const prisma = require("../config/prisma");
 const { NotFoundError } = require("../utils/errors");
+const { ROLES } = require("../utils/constants");
 const {
   PROGRESS_REASONS,
   loadSubjectProgress,
@@ -170,6 +171,16 @@ async function resolveScopes({ classId, blueprint, actorId, ensure = true }) {
 
     if (!classProgress) {
       return fail(PROGRESS_REASONS.noClassLesson);
+    }
+
+    // ⚠️ ANKOR BOSHQA TILDA — TO'SIQ, KESILMAYDI. Sinfning tili o'zgargan
+    // bo'lsa, eski ankorning raqami boshqa kitobning mavzusiga tushadi va
+    // "mavzular tugagan" shoxi butun yangi ro'yxatni "o'tilgan" qilib
+    // ko'rsatardi — oraliq to'qib chiqarilardi (2026-12-22).
+    if (classProgress.languageMismatch) {
+      return fail(
+        "Sinfning mavzu o'rni boshqa tildagi reja bo'yicha belgilangan — joriy mavzuni qayta belgilang",
+      );
     }
 
     scope.currentTopicNumber = classProgress.currentTopicNumber ?? null;
@@ -358,7 +369,12 @@ async function resolveStudentScopes({
   if (students.length === 0) {
     students = studentIds?.length
       ? await prisma.user.findMany({
-          where: { id: { in: [...new Set(studentIds)] } },
+          where: {
+            id: { in: [...new Set(studentIds)] },
+            role: ROLES.STUDENT,
+            isArchived: false,
+            classes: { some: { classId } },
+          },
           select: { id: true, firstName: true, lastName: true, username: true },
           orderBy: [{ lastName: "asc" }, { firstName: "asc" }],
         })
@@ -412,7 +428,14 @@ async function resolveStudentScopes({
 
       if (!position.inherited) entry.inherited = false;
 
-      const covered = position.coveredThrough ?? position.currentTopicNumber ?? null;
+      let covered = position.coveredThrough ?? position.currentTopicNumber ?? null;
+      // "Mavzular tugagan" — to'siq emas, chegara: o'quvchi HAMMA mavzuni
+      // o'tgan (sinf yo'lidagi `topicsExhausted` bilan AYNI). Ilgari bu
+      // holatda butun guruh "Mavzular tugagan" deb testdan chetda qolardi.
+      if (covered == null && position.reason === TOPIC_MISS_REASONS.exhausted) {
+        const all = base.topicsBySubject.get(row.subjectId) ?? [];
+        covered = all.length ? Math.max(...all.map((topic) => topic.order)) : null;
+      }
       if (covered == null) {
         entry.status = "failed";
         entry.reason = `${baseScope.subjectName}: ${position.reason || STUDENT_SCOPE_REASONS.noPosition}`;
