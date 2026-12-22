@@ -1199,6 +1199,23 @@ async function _generateWriting({
  * @param {{corpora: Map}} [params.books] - kitob korpusi keshi (yig'ish davomida)
  * @returns {Promise<{items: Array, warnings: Array<string>, requests: number, grounding: object}>}
  */
+/**
+ * AI UCHUN FAQAT MAZMUNLI MAVZULAR.
+ *
+ * ⚠️ "26-27-mavzular bo'yicha takrorlash testi", "Nazorat ishi", "Diagnostik
+ * test" kabi qatorlar mavzu emas, dars turi. AI ularga savol yozganda mavzu
+ * NOMI ustidan ma'nosiz savol chiqardi ("...takrorlash testida qaysi ifoda
+ * to'g'ri?", 2026-12-22). Bunday qatorlar AI'ga berilmaydi; qamrovda boshqa
+ * mavzu qolmasa ro'yxat o'zgarishsiz qaytadi.
+ */
+const NON_CONTENT_TOPIC =
+  /takrorlash|\btesti?\b|nazorat|imtihon|tahlil|diagnosti|\bmock\b|progress test|workbook/i;
+
+function contentTopics(topics = []) {
+  const kept = topics.filter((topic) => !NON_CONTENT_TOPIC.test(topic?.name || ""));
+  return kept.length ? kept : topics;
+}
+
 async function generateForRow({
   subject,
   grade,
@@ -1210,6 +1227,7 @@ async function generateForRow({
   budget = { value: MAX_REQUESTS_PER_BUILD },
   books = null,
 }) {
+  topics = contentTopics(topics);
   const topicByOrder = new Map(topics.map((topic) => [topic.order, topic]));
 
   /**

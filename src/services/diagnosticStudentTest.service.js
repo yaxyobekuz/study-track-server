@@ -344,10 +344,52 @@ async function _collectForGroup({
       );
     }
 
-    byRow.set(index, saved.created);
+    // ⚠️ AI YETKAZMASA — BANKDAN TO'LDIRILADI (2026-12-22). Provayder
+    // xatosi (masalan 429 "kredit tugadi") yoki yaroqsiz javobda o'quvchi
+    // chala test olmasin: yetmagan son ayni qamrovdagi bankdan olinadi.
+    let items = saved.created;
+    const missing = rowTotal(row) - items.length;
+    if (missing > 0 && (row.skill || "general") === "general") {
+      const fill = await testService.selectByBlueprint(
+        [{ ...row, source: "bank", easy: 0, medium: missing, hard: 0 }],
+        { scopes: [scope], language },
+      );
+      const ids = fill.byRow.get(0) || [];
+      if (ids.length) {
+        const meta = await prisma.diagnosticQuestion.findMany({
+          where: { id: { in: ids } },
+          select: { id: true, difficulty: true },
+        });
+        items = [...items, ...meta];
+        warnings.push(
+          `${scope.subjectName}: AI ${missing} ta savol yoza olmadi — ${meta.length} tasi bankdan olindi`,
+        );
+      }
+    }
+
+    byRow.set(index, items);
   }
 
   // ── BANK QATORLARI ──
+  const bank = await _collectBank({ rows, scopes, language });
+  for (const [index, items] of bank.byRow) byRow.set(index, items);
+  warnings.push(...bank.warnings);
+
+  return { byRow, warnings };
+}
+
+/**
+ * Bank qatorlari uchun savollar — BITTA o'quvchi (yoki qamrov guruhi) uchun.
+ *
+ * ⚠️ HAR O'QUVCHIGA ALOHIDA CHAQIRILADI (2026-12-22): tanlov tasodifiy va
+ * qamrov bo'ylab tarqalgan (`selectByBlueprint` → `_spreadPool`), shuning
+ * uchun bir xil oraliqdagi ikki o'quvchi ham boshqa-boshqa savol oladi —
+ * yonma-yon o'tirganlar javob ko'chira olmaydi. AI qatorlari esa guruhda
+ * bir marta yoziladi (har bola uchun AI chaqirish qimmat).
+ */
+async function _collectBank({ rows, scopes, language }) {
+  const byRow = new Map();
+  const warnings = [];
   const bankIndexes = rows
     .map((row, index) => (row.source === "bank" ? index : null))
     .filter((index) => index !== null);
@@ -510,6 +552,7 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
   const studentRows = [];
   const linkRows = [];
   const uniqueQuestionIds = new Set();
+  const usedSignatures = new Set();
 
   for (const entry of resolved.students) {
     const snapshot = {
@@ -532,7 +575,16 @@ async function buildStudentTest(data, actorId, { canUseAi = false } = {}) {
       continue;
     }
 
-    const byRow = picksBySignature.get(topicScopeService.scopeSignature(entry.scopes));
+    const signature = topicScopeService.scopeSignature(entry.scopes);
+    let byRow = picksBySignature.get(signature);
+    // Guruhdagi birinchi o'quvchi guruh to'plamini oladi, qolganlariga bank
+    // qatorlari QAYTA (tasodifiy) tanlanadi — AI qatorlari umumiy qoladi.
+    if (usedSignatures.has(signature) && rows.some((row) => row.source === "bank")) {
+      const own = await _collectBank({ rows, scopes: entry.scopes, language: resolved.language });
+      byRow = new Map(byRow || []);
+      for (const [index, items] of own.byRow) byRow.set(index, items);
+    }
+    usedSignatures.add(signature);
     const picked = [];
     const seenId = new Set();
 

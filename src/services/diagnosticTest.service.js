@@ -637,6 +637,64 @@ async function countBankForRow(row, scope, { language = null } = {}) {
   };
 }
 
+/** Fisher–Yates — joyida aralashtiradi. */
+function _shuffle(items) {
+  for (let i = items.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  return items;
+}
+
+/** Hovuz o'qishning yuqori chegarasi — butun bankni xotiraga olmaslik uchun. */
+const SPREAD_POOL_LIMIT = 4000;
+
+/**
+ * QAMROV BO'YLAB TARQALGAN, TASODIFIY TARTIBDAGI NOMZODLAR.
+ *
+ * ⚠️ AVVAL `usageCount asc, createdAt asc` BILAN `take: N` OLINARDI va bu
+ * ikki xato berardi (2026-12-22): (1) bank mavzu tartibida import qilingani
+ * uchun "eng eski" savollar doim 1–3-mavzudan chiqardi — 100 ta mavzu
+ * o'qigan ham, 150 ta o'qigan ham AYNI boshlang'ich mavzulardan test
+ * olardi; (2) tasodif yo'qligi uchun hamma o'quvchiga bir xil to'plam
+ * tushardi.
+ *
+ * Endi: nomzodlar mavzu bo'yicha guruhlanadi, mavzular aralashtiriladi va
+ * navbatma-navbat (round-robin) bittadan olinadi — test o'quvchining BUTUN
+ * qamrovini qoplaydi. Mavzu ichida kam ishlatilgani oldinda (tenglikda
+ * tasodif), shuning uchun bank bo'ylab yuk baribir teng taqsimlanadi.
+ */
+async function _spreadPool(where, need) {
+  const rows = await prisma.diagnosticQuestion.findMany({
+    where,
+    select: { id: true, text: true, topicId: true, usageCount: true },
+    orderBy: [{ usageCount: "asc" }],
+    take: SPREAD_POOL_LIMIT,
+  });
+  if (rows.length <= need) return _shuffle(rows);
+
+  const byTopic = new Map();
+  for (const row of _shuffle(rows)) {
+    const key = row.topicId || "_";
+    if (!byTopic.has(key)) byTopic.set(key, []);
+    byTopic.get(key).push(row);
+  }
+  const queues = _shuffle(
+    [...byTopic.values()].map((list) => list.sort((a, b) => a.usageCount - b.usageCount)),
+  );
+
+  // Takror matnlar `take` da tushib qolishi mumkin — zaxira bilan qaytariladi.
+  const out = [];
+  const limit = Math.max(need * 4, 40);
+  while (out.length < limit && queues.some((queue) => queue.length)) {
+    for (const queue of queues) {
+      if (queue.length) out.push(queue.shift());
+      if (out.length >= limit) break;
+    }
+  }
+  return out;
+}
+
 async function selectByBlueprint(blueprint, { language = null, scopes = null } = {}) {
   const selected = [];
   const warnings = [];
@@ -674,23 +732,12 @@ async function selectByBlueprint(blueprint, { language = null, scopes = null } =
       const need = Number(row[key]) || 0;
       if (need <= 0) continue;
 
-      const pool = await prisma.diagnosticQuestion.findMany({
-        where: { ...base, difficulty: { in: difficulties } },
-        select: { id: true, text: true },
-        // Kam ishlatilgani birinchi — bank bo'ylab yuk teng taqsimlanadi.
-        orderBy: [{ usageCount: "asc" }, { createdAt: "asc" }],
-        take: Math.max(need * 4, 40),
-      });
+      const pool = await _spreadPool({ ...base, difficulty: { in: difficulties } }, need);
       picked += take(pool, need);
     }
 
     if (picked < want) {
-      const filler = await prisma.diagnosticQuestion.findMany({
-        where: base,
-        select: { id: true, text: true },
-        orderBy: [{ usageCount: "asc" }, { createdAt: "asc" }],
-        take: (want - picked) * 4 + 40,
-      });
+      const filler = await _spreadPool(base, want - picked);
       picked += take(filler, want - picked);
     }
 
